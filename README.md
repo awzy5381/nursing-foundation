@@ -1,5 +1,26 @@
 # Nursing Foundation
 
-A lightweight educational website for nursing students and newly qualified nurses.
+A simple, mobile-friendly learning website for nursing students and newly qualified nurses. No account, backend, payment, AI, or advanced ICU modules are required for the first prototype.
 
-Open `index.html` locally or serve this directory with a static web server. No accounts or backend are needed. Content is a draft for nursing educator review, not clinical guidance.
+## Run
+
+Open index.html in a browser, or run python -m http.server 8000 in this directory and visit http://localhost:8000. No dependency installation is necessary. Progress is stored in the browser on the current device (browser settings may restrict storage for local files).
+
+## First version
+
+- Learn: 16 original three-minute lessons in four modules (nursing basics, the body, basic skills, first shift).
+- Practice: 16 single-best-answer questions with explanations and lesson links.
+- Progress: completed lessons, answered questions, accuracy on most recent answers; reset option.
+- Responsive layout, keyboard navigation, accessible text controls, no patient data collection.
+
+## Clinical and content guardrails
+
+Draft teaching material; qualified nursing educator review is required before public release. References are further-reading links, not a claim of formal clinical validation. Do not copy licensed diagrams, questions or textbook passages. No procedural sign-off, patient-specific diagnosis, medication dose recommendations or advanced ICU management. Local policy, instructor guidance and professional scope supersede educational examples. No identifiable patient data should be entered or stored.
+
+## Next steps
+
+Add short lessons for infection control, physiology, patient assessment, comfort, nutrition, medication basics and placement readiness. Keep year labels optional because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
+
+## Verify
+
+Run node test.js and node --check app.js.
