@@ -8,9 +8,10 @@ Open index.html in a browser, or run python -m http.server 8000 in this director
 
 ## First version
 
-- Learn: 117 original three-minute lessons in fourteen modules (nursing basics, the body, basic skills, first shift, medication basics, comfort and daily care, common conditions, patient observations, basic laboratory tests, medical-surgical care, infection prevention, children's nursing, maternity and newborn care, mental health basics).
-- Practice: 117 single-best-answer questions with explanations and lesson links; quick ten-question practice, module quizzes and retry missed questions.
-- Twelve original simplified educational diagrams.
+- Learn: 143 original three-minute lessons in eighteen modules (nursing basics, the body, basic skills, first shift, medication basics, comfort and daily care, common conditions, patient observations, basic laboratory tests, medical-surgical care, infection prevention, children's nursing, maternity and newborn care, mental health basics, community nursing, older adult care, nutrition basics, recognizing emergencies).
+- Practice: 143 single-best-answer questions with explanations and lesson links; quick ten-question practice, module quizzes and retry missed questions.
+- Fifteen original simplified educational diagrams.
+- Six fictional clinical scenarios in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
 - Progress: completed lessons, answered questions, accuracy on most recent answers; reset option.
 - Responsive layout, keyboard navigation, accessible text controls, no patient data collection.
 
