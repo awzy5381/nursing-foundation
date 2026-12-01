@@ -166,3 +166,31 @@ assert.ok(check("quizIds.every(id=>lessons.find(l=>l.id===id).group==='body')"))
 assert.equal(check('quizIds.length'),check("subjectsForStage('y1').find(g=>g.id==='body').lessons.length"));
 click('Exit practice');
 console.log('PASS: subject covers, unique symbols, numbered lesson rows, continue subject and scoped practice');
+
+ // Session-specific review: revision and scenario retries must preserve mode and never overwrite lesson answers.
+check("changeStage('y1')");nav[1].click();
+assert.equal(walk(main).filter(n=>n.className==='card practice-activity').length,2);
+assert.ok(walk(main).some(n=>n.className==='practice-overview'));
+for(const [mode,source] of [['revision','anatomyReview'],['scenario','scenariosForStage(state.stage)']]){
+ const items=check(source+'.slice(0,2)');
+ const oldAnswers=check('JSON.stringify(state.answers)');
+ check('startQuiz('+JSON.stringify(items.map(x=>x.id))+','+JSON.stringify(mode)+')');
+ assert.ok(walk(main).some(n=>n.className==='quiz-tracker'));
+ if(mode==='scenario')assert.ok(walk(main).some(n=>n.className==='scenario-story'));
+ click(items[0].question[1][(items[0].question[2]+1)%3]);
+ assert.equal(check('sessionMissed.length'),1);
+ click('Review lesson');click('Return to practice question');
+ assert.equal(check('sessionMissed[0]'),items[0].id);
+ click('Next question →');click(items[1].question[1][items[1].question[2]]);click('Finish practice');
+ assert.ok(walk(main).some(n=>n.className?.includes('result-card')));
+ assert.equal(check('sessionCorrect'),1);
+ assert.equal(walk(main).filter(n=>n.className==='missed-topic').length,1);
+ click('Retry this session’s missed questions');
+ assert.equal(check('quizMode'),mode);assert.equal(check('quizIds.length'),1);assert.equal(check('quizIds[0]'),items[0].id);
+ assert.equal(check('sessionMissed.length'),0);
+ click(items[0].question[1][items[0].question[2]]);click('Finish practice');
+ assert.equal(check('sessionCorrect'),1);assert.ok(!walk(main).some(n=>n.className?.includes('session-review')));
+ assert.equal(check('JSON.stringify(state.answers)'),oldAnswers);
+ click('Back to practice');
+}
+console.log('PASS: redesigned practice home, scenario panels, result breakdown, missed-session retry and quiz mode preservation');
