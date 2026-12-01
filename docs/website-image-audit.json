@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 81 source mappings; 76/76 packaged in protected Vercel preview dpl_233FCozpunHZMrYtDaPbJX1VDUNC. Five additional Commons file pages checked for descriptions, authors, dimensions and license; source paths derived using Wikimedia filename hash convention. Binary packaging, image-level visual inspection and browser rendering of new batch pending. Independent educator review pending; generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 86 source mappings; 76/76 files confirmed packaged in protected preview dpl_233FCozpunHZMrYtDaPbJX1VDUNC. 81-image build still pending at time of edit. Five additional Commons file descriptions, dimensions, authors and copyright licenses checked. Binary packaging, visual inspection, any additional patient-image rights checks, browser rendering and independent educator review pending. Generated drafts excluded.",
   "counts": {
-    "no-image": 103,
-    "sourced-image": 81,
+    "no-image": 98,
+    "sourced-image": 86,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -801,8 +801,10 @@
       "id": "antenatal",
       "group": "maternity",
       "title": "Antenatal appointments",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Pregnancy_Check_Up.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "labor",
@@ -1337,8 +1339,10 @@
       "id": "newbornchecks",
       "group": "maternity",
       "title": "Understanding newborn observations",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Newborn_checkup.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "stress",
@@ -1455,8 +1459,10 @@
       "id": "bls-child",
       "group": "bls",
       "title": "Child CPR",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:CPR_Child_Chest_Compression.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bls-infant",
@@ -1478,8 +1484,10 @@
       "id": "bls-choking-adult",
       "group": "bls",
       "title": "Choking in adults and children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Act+Fast_anti_choking_trainer_training.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "bls-choking-infant",
@@ -1566,8 +1574,10 @@
       "id": "code-quality",
       "group": "codepractice",
       "title": "Helping maintain CPR quality",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:CPR_Training_sessions_in_CERT_Academy.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "code-documentation",
