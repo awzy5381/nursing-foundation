@@ -117,3 +117,7 @@ Review URL: https://nursing-foundation.vercel.app
 ## Visual redesign — December 1, 2026
 
 Reworked the year selector, learning dashboard, subject cards, lesson reading, practice home, answer choices and progress screens into a cohesive responsive visual system. Custom decorative CSS/SVG interface icons, color-coded stages, clearer visual hierarchy, larger touch controls, numbered lesson takeaways and subject progress meters. No new clinical images, external fonts or dependencies; pending image assets remain excluded. All existing button labels, stage isolation and learning progress are retained. Adapted JavaScript regression suite: 1,908 content assertions and 366 navigation assertions passed. Real-browser matrix extended to cover the redesigned screens; actual fresh browser execution remains outstanding because repository cloning is blocked by DNS in the execution environment. This is a restricted review candidate, not clinical approval.
+
+## Learning experience redesign — second pass
+
+Added compact year-level learning metrics, an accessible search field restricted to the selected year's lesson titles and subject names (up to 12 results at once), subject completion percentages, reading context, and next-lesson preview. Existing progress and quiz state behavior retained. No new clinical visuals or content. Adapted JavaScript harness passed 1,908 content and 386 navigation assertions, including new search, focus and reader tests. Real-browser checks were expanded but not executed in this pass.
