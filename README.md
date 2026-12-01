@@ -13,10 +13,10 @@ Open index.html in a browser, or run python -m http.server 8000 in this director
 - Practice: 180 single-best-answer questions with explanations and lesson links; quick ten-question practice, module quizzes and retry missed questions.
 - Plain-language definitions for selected unfamiliar terms, one-tap completion and next lesson in curriculum order.
 - Thirty-eight simplified teaching visuals (including three original anatomical schematics).
-- Fourteen additional Year 1 anatomy revision questions twenty Year 2 revision questions, twenty Year 3 revision questions, fifteen Year 4 revision questions, and twelve new-nurse revision questions; these do not change the main question progress statistics.
+- Fourteen additional Year 1 anatomy revision questions, twenty Year 2 revision questions, twenty Year 3 revision questions, fifteen Year 4 revision questions, and twelve new-nurse revision questions; these do not change the main question progress statistics.
 - Six fictional clinical scenarios in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
 - Progress: completed lessons, answered questions, accuracy on most recent answers; reset option.
-- Responsive layout, keyboard navigation, accessible text controls, no patient data collection.
+- Responsive layout, keyboard navigation, accessible text controls, year and subject progress meters, practice session results, missed-question retry, and no patient data collection.
 
 ## Clinical and content guardrails
 
@@ -28,4 +28,4 @@ Initial 180-lesson draft target reached. All five learning stages have received 
 
 ## Verify
 
-Run node test.js and node --check app.js.
+Run `node test.js`, `node test-navigation.js`, `node --check content.js` and `node --check app.js`. The navigation test uses a lightweight DOM harness, not a real browser; physical-device and accessibility testing are separate.
