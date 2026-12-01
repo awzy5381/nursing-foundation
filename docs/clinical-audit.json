@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons; latest batch rechecked six records against indexed public sources, four moved to targeted status. 165 targeted and 36 partial. Historical checks not independently reproduced. Educator approval and local procedural validation pending.",
+  "scope": "201 lessons; latest batch rechecked eight professional practice records against public indexed excerpts. 169 targeted and 32 partial. Historical checks not independently reproduced. No independent educator approval or local procedural validation.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -1656,16 +1656,48 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "Clarified consent and refusal; legal requirements depend on jurisdiction.",
-      "educatorApproval": "pending"
+      "change": "NMC indexed section 4.2 supports informed consent and documentation; refusal, capacity and local legal processes remain jurisdiction dependent.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "Clarified consent and refusal; legal requirements depend on jurisdiction.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "additional": [],
+        "scope": "NMC indexed section 4.2 supports informed consent and documentation; refusal, capacity and local legal processes remain jurisdiction dependent."
+      }
     },
     {
       "lesson": "privacy",
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "Checked confidentiality principles; applicable local law and institutional policy still need review.",
-      "educatorApproval": "pending"
+      "change": "NMC indexed confidentiality section supports protecting patient information; additional GMC anonymisation guidance inspected as a general educational reference. Local law and institutional policy remain pending.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "Checked confidentiality principles; applicable local law and institutional policy still need review.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.gmc-uk.org/education/standards-guidance-and-curricula/guidance/reflective-practice/the-reflective-practitioner---supplementary-guidance-for-medical-students/anonymising-reflective-notes"
+      ],
+      "verificationEvidence": {
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "additional": [
+          "https://www.gmc-uk.org/education/standards-guidance-and-curricula/guidance/reflective-practice/the-reflective-practitioner---supplementary-guidance-for-medical-students/anonymising-reflective-notes"
+        ],
+        "scope": "NMC indexed confidentiality section supports protecting patient information; additional GMC anonymisation guidance inspected as a general educational reference. Local law and institutional policy remain pending."
+      }
     },
     {
       "lesson": "cells",
@@ -1852,10 +1884,24 @@
     {
       "lesson": "team",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "Checked teamwork and competence principles; delegation rules are local.",
-      "educatorApproval": "pending"
+      "change": "NMC indexed section 11.1 explicitly supports delegation within competence and understanding instructions. Local authorized scope and supervision rules apply.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "Checked teamwork and competence principles; delegation rules are local.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "additional": [],
+        "scope": "NMC indexed section 11.1 explicitly supports delegation within competence and understanding instructions. Local authorized scope and supervision rules apply."
+      }
     },
     {
       "lesson": "reflection",
@@ -2541,22 +2587,26 @@
       "lesson": "orientation",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "NMC Code excerpt supports competence and raising concerns; ward orientation contacts/equipment require local checklist.",
+      "source": "https://www.nmc.org.uk/standards/guidance/preceptorship/",
+      "change": "NMC public excerpt supports transition into new workplace with structured support, distinct from mandatory induction. Emergency contacts/equipment checklist remains local.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "NMC Code excerpt supports competence and raising concerns; ward orientation contacts/equipment require local checklist.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nmc.org.uk/standards/code/read-the-code-online/"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
         "date": "2026-12-01",
-        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-        "additional": [],
-        "scope": "NMC Code excerpt supports competence and raising concerns; ward orientation contacts/equipment require local checklist."
+        "primary": "https://www.nmc.org.uk/standards/guidance/preceptorship/",
+        "additional": [
+          "https://www.nmc.org.uk/standards/code/read-the-code-online/"
+        ],
+        "scope": "NMC public excerpt supports transition into new workplace with structured support, distinct from mandatory induction. Emergency contacts/equipment checklist remains local."
       }
     },
     {
@@ -2564,30 +2614,44 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "NMC Code excerpt and joint communication support timely concerns about workload and ability to practise safely; local escalation and missed-care reporting not verified.",
+      "change": "NMC indexed sections 16.1 and 16.3 support raising concerns and promptly notifying authority of barriers to safe practice. Local missed-care reporting process remains pending.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "NMC Code excerpt and joint communication support timely concerns about workload and ability to practise safely; local escalation and missed-care reporting not verified.",
         "date": "2026-12-01"
       },
       "additionalSources": [],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
         "date": "2026-12-01",
         "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
         "additional": [],
-        "scope": "NMC Code excerpt and joint communication support timely concerns about workload and ability to practise safely; local escalation and missed-care reporting not verified."
+        "scope": "NMC indexed sections 16.1 and 16.3 support raising concerns and promptly notifying authority of barriers to safe practice. Local missed-care reporting process remains pending."
       }
     },
     {
       "lesson": "speakingup",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "Checked general duty to raise concerns; local escalation channels apply.",
-      "educatorApproval": "pending"
+      "change": "NMC indexed section 16.1 explicitly supports escalating unresolved patient safety concerns through available local channels.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "Checked general duty to raise concerns; local escalation channels apply.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "additional": [],
+        "scope": "NMC indexed section 16.1 explicitly supports escalating unresolved patient safety concerns through available local channels."
+      }
     },
     {
       "lesson": "incident",
@@ -2750,10 +2814,24 @@
     {
       "lesson": "respect",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "Checked respect and individual preferences; local cultural and consent policies apply.",
-      "educatorApproval": "pending"
+      "change": "NMC indexed sections 2 and 7.2 support listening to preferences and arranging communication assistance. Local policies remain applicable.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "Checked respect and individual preferences; local cultural and consent policies apply.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "additional": [],
+        "scope": "NMC indexed sections 2 and 7.2 support listening to preferences and arranging communication assistance. Local policies remain applicable."
+      }
     },
     {
       "lesson": "clinicalnotes",
@@ -2866,23 +2944,27 @@
     {
       "lesson": "feedbacknew",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-      "change": "Student feedback standards support the underlying educational concept; newly qualified nurse mentoring and confidentiality need role-specific guidance.",
+      "status": "targeted-source-check",
+      "source": "https://www.england.nhs.uk/long-read/national-preceptorship-framework-for-nursing/",
+      "change": "NHS public excerpt supports individual learning needs, reflection and feedback for newly registered nurses. Prior student standards retained; UK framework not a universal requirement.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "change": "Student feedback standards support the underlying educational concept; newly qualified nurse mentoring and confidentiality need role-specific guidance.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
         "date": "2026-12-01",
-        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-        "additional": [],
-        "scope": "Student feedback standards support the underlying educational concept; newly qualified nurse mentoring and confidentiality need role-specific guidance."
+        "primary": "https://www.england.nhs.uk/long-read/national-preceptorship-framework-for-nursing/",
+        "additional": [
+          "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/"
+        ],
+        "scope": "NHS public excerpt supports individual learning needs, reflection and feedback for newly registered nurses. Prior student standards retained; UK framework not a universal requirement."
       }
     },
     {
