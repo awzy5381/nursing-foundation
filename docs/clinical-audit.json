@@ -1,5 +1,5 @@
 {
-  "scope": "Targeted educational editorial review with source-check status recorded per lesson; reference-located entries require full claim-level checking. Not clinical sign-off.",
+  "scope": "All 180 lessons have received an editorial review. Targeted and partial source checks are not full claim-level validation or clinical approval; all educator approvals pending. UK and international sources are educational references, not Saudi-specific licensure or facility protocols.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -861,6 +861,593 @@
       "status": "targeted-source-check",
       "source": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
       "change": "Checked hydration support and fluid-balance precautions in delirium prevention.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "role",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Checked general safe practice principles; UK professional code is an educational reference, not local licensure guidance.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "identity",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "heart",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "lungs",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "change": "Gas exchange verified against OpenStax respiratory physiology; beginner text retained.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "kidneys",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "change": "Clarified urine transport and kidney functions.",
+      "additionalSources": [
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works"
+      ],
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "digestion",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "change": "Clarified digestive sequence and large intestine function.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "vitals",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "pain",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/30-summary",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "mobility",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "communication",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Clarified communication and patient participation; local consent and interpreter policy applies.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "documentation",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Improved record keeping and traceable corrections; jurisdiction-specific rules remain local.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "priorities",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
+      "change": "Existing NICE deterioration reference identified; detailed claim check outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "placement",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "consent",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Clarified consent and refusal; legal requirements depend on jurisdiction.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "privacy",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Checked confidentiality principles; applicable local law and institutional policy still need review.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "cells",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+      "change": "Improved tissue definition; source claim check remains pending.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "brain",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "skin",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-chapter-review",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "muscles",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "assessment",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "oralcare",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/clinical-nursing-skills",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "fluidchart",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+      "change": "Clarified intake and output categories and missing measurements.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "handover",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+      "change": "Clarified handover ownership and questions using AHRQ communication guidance.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "falls",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "team",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Checked teamwork and competence principles; delegation rules are local.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "reflection",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "nutrition",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+      "change": "Checked nutrition/swallowing principles from indexed NICE excerpts; full page access blocked.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "hydration",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+      "change": "Checked basic fluid assessment; fluid targets remain individualized.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "sleep",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "hygiene",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/clinical-nursing-skills",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "edema",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nhs.uk/conditions/oedema/",
+      "change": "Distinguished urgent swelling from emergency respiratory or chest symptoms.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "conscious",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+      "change": "Aligned wording with existing emergency lesson; dedicated source verification pending.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "wound",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/clinical-nursing-skills",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "specimen",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/clinical-nursing-skills",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "bedspace",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "anxiety",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "cleanaseptic",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+      "change": "Checked aseptic principles for vascular catheter care only; other procedures require specific sources.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "oxygenintro",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/clinical-nursing-skills",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "ivintro",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+      "change": "Clarified signs of inflammation and device problems; infiltration and extravasation protocols require local guidance.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "bedbath",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/clinical-nursing-skills",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "bowelcare",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "endocrine",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "immunity",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "liver",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "change": "Checked bile production and nutrient processing; clotting-protein statement requires additional anatomy source.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "medrecon",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/patient-safety/settings/hospital/match/chapter-3.html",
+      "change": "Replaced unrelated reference with AHRQ MATCH medication reconciliation guidance.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "nutrients",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/nutrition.html",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "nutritionrisk",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
+      "change": "Aligned with NICE nutrition screening principles; full guideline access returned 403, so only retrieved quality statement and search excerpts checked.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "swallow",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+      "change": "Clarified signs and safe response; further dysphagia-specific source verification needed.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "dietorders",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+      "change": "Retrieved NICE nutrition guidance but full page blocked; local diet orders and meal-check procedure require further review.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "weight",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+      "change": "Improved consistent weight documentation; exact weighing procedure remains local.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "foodrecord",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+      "change": "Improved food chart wording; NICE full page was inaccessible, detailed check pending.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "studyplan",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "prioritization",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "handoverpractice",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+      "change": "Improved practice of structured information transfer without introducing another tool.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "examrevision",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "orientation",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "workload",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "speakingup",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Checked general duty to raise concerns; local escalation channels apply.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "incident",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Distinguished clinical record from incident reporting; local reporting and disclosure rules require validation.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "wellbeing",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "blood",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+      "change": "Added plasma to complete beginner overview; detailed source check remains pending.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "joints",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "homeostasis",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "microbes",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "bedmaking",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/clinical-nursing-skills",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "respect",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Checked respect and individual preferences; local cultural and consent policies apply.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "clinicalnotes",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "skillcheck",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/details/books/clinical-nursing-skills",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "examquestions",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "askhelp",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "Checked limits of competence and need for assistance; local scope applies.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "startshift",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "endshift",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+      "change": "Checked handoff responsibilities; documentation and transfer procedure remain local.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "feedbacknew",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
       "educatorApproval": "pending"
     }
   ]
