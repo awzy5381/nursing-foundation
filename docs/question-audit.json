@@ -809,6 +809,717 @@
       "status": "lesson-aligned-editorial-review",
       "date": "2026-12-01",
       "educatorApproval": "pending"
+    },
+    {
+      "id": "pain",
+      "kind": "lesson",
+      "lesson": "pain",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "mobility",
+      "kind": "lesson",
+      "lesson": "mobility",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "placement",
+      "kind": "lesson",
+      "lesson": "placement",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "oralcare",
+      "kind": "lesson",
+      "lesson": "oralcare",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "pressure",
+      "kind": "lesson",
+      "lesson": "pressure",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "reflection",
+      "kind": "lesson",
+      "lesson": "reflection",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "hydration",
+      "kind": "lesson",
+      "lesson": "hydration",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "hygiene",
+      "kind": "lesson",
+      "lesson": "hygiene",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "diabetes",
+      "kind": "lesson",
+      "lesson": "diabetes",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "hypertension",
+      "kind": "lesson",
+      "lesson": "hypertension",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "asthma",
+      "kind": "lesson",
+      "lesson": "asthma",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "anemia",
+      "kind": "lesson",
+      "lesson": "anemia",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "constipation",
+      "kind": "lesson",
+      "lesson": "constipation",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "spo2",
+      "kind": "lesson",
+      "lesson": "spo2",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "edema",
+      "kind": "lesson",
+      "lesson": "edema",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bedspace",
+      "kind": "lesson",
+      "lesson": "bedspace",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "anxiety",
+      "kind": "lesson",
+      "lesson": "anxiety",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "oxygenintro",
+      "kind": "lesson",
+      "lesson": "oxygenintro",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "ivintro",
+      "kind": "lesson",
+      "lesson": "ivintro",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "catheterintro",
+      "kind": "lesson",
+      "lesson": "catheterintro",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bedbath",
+      "kind": "lesson",
+      "lesson": "bedbath",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bowelcare",
+      "kind": "lesson",
+      "lesson": "bowelcare",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "endocrine",
+      "kind": "lesson",
+      "lesson": "endocrine",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "immunity",
+      "kind": "lesson",
+      "lesson": "immunity",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "liver",
+      "kind": "lesson",
+      "lesson": "liver",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "prevention",
+      "kind": "lesson",
+      "lesson": "prevention",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "screening",
+      "kind": "lesson",
+      "lesson": "screening",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "vaccines",
+      "kind": "lesson",
+      "lesson": "vaccines",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "teachback",
+      "kind": "lesson",
+      "lesson": "teachback",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "homecare",
+      "kind": "lesson",
+      "lesson": "homecare",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "access",
+      "kind": "lesson",
+      "lesson": "access",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "aging",
+      "kind": "lesson",
+      "lesson": "aging",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "dementia",
+      "kind": "lesson",
+      "lesson": "dementia",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "olderfalls",
+      "kind": "lesson",
+      "lesson": "olderfalls",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "polypharmacy",
+      "kind": "lesson",
+      "lesson": "polypharmacy",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "sensory",
+      "kind": "lesson",
+      "lesson": "sensory",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "independence",
+      "kind": "lesson",
+      "lesson": "independence",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "nutrients",
+      "kind": "lesson",
+      "lesson": "nutrients",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "nutritionrisk",
+      "kind": "lesson",
+      "lesson": "nutritionrisk",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "swallow",
+      "kind": "lesson",
+      "lesson": "swallow",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "dietorders",
+      "kind": "lesson",
+      "lesson": "dietorders",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "weight",
+      "kind": "lesson",
+      "lesson": "weight",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "foodrecord",
+      "kind": "lesson",
+      "lesson": "foodrecord",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "emerghelp",
+      "kind": "lesson",
+      "lesson": "emerghelp",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "chestpain",
+      "kind": "lesson",
+      "lesson": "chestpain",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "stroke",
+      "kind": "lesson",
+      "lesson": "stroke",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "hypoglycemia",
+      "kind": "lesson",
+      "lesson": "hypoglycemia",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "allergicemergency",
+      "kind": "lesson",
+      "lesson": "allergicemergency",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "seizure",
+      "kind": "lesson",
+      "lesson": "seizure",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bleeding",
+      "kind": "lesson",
+      "lesson": "bleeding",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "deterioration",
+      "kind": "lesson",
+      "lesson": "deterioration",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "studyplan",
+      "kind": "lesson",
+      "lesson": "studyplan",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "prioritization",
+      "kind": "lesson",
+      "lesson": "prioritization",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "handoverpractice",
+      "kind": "lesson",
+      "lesson": "handoverpractice",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "examrevision",
+      "kind": "lesson",
+      "lesson": "examrevision",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "escalationpractice",
+      "kind": "lesson",
+      "lesson": "escalationpractice",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "orientation",
+      "kind": "lesson",
+      "lesson": "orientation",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "workload",
+      "kind": "lesson",
+      "lesson": "workload",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "speakingup",
+      "kind": "lesson",
+      "lesson": "speakingup",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "incident",
+      "kind": "lesson",
+      "lesson": "incident",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "wellbeing",
+      "kind": "lesson",
+      "lesson": "wellbeing",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "blood",
+      "kind": "lesson",
+      "lesson": "blood",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "joints",
+      "kind": "lesson",
+      "lesson": "joints",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "homeostasis",
+      "kind": "lesson",
+      "lesson": "homeostasis",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bedmaking",
+      "kind": "lesson",
+      "lesson": "bedmaking",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "respect",
+      "kind": "lesson",
+      "lesson": "respect",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "heartfailure",
+      "kind": "lesson",
+      "lesson": "heartfailure",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "copdbasic",
+      "kind": "lesson",
+      "lesson": "copdbasic",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "vomiting",
+      "kind": "lesson",
+      "lesson": "vomiting",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "familyeducation",
+      "kind": "lesson",
+      "lesson": "familyeducation",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "olderhydration",
+      "kind": "lesson",
+      "lesson": "olderhydration",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "clinicalnotes",
+      "kind": "lesson",
+      "lesson": "clinicalnotes",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "skillcheck",
+      "kind": "lesson",
+      "lesson": "skillcheck",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "emergencycall",
+      "kind": "lesson",
+      "lesson": "emergencycall",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "examquestions",
+      "kind": "lesson",
+      "lesson": "examquestions",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "askhelp",
+      "kind": "lesson",
+      "lesson": "askhelp",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "startshift",
+      "kind": "lesson",
+      "lesson": "startshift",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "endshift",
+      "kind": "lesson",
+      "lesson": "endshift",
+      "status": "lesson-aligned-editorial-review",
+      "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "feedbacknew",
+      "kind": "lesson",
+      "lesson": "feedbacknew",
+      "status": "lesson-aligned-editorial-review",
+      "action": "retained after editorial review",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
     }
   ]
 }

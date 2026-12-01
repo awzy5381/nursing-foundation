@@ -54,6 +54,8 @@ Fifth clinical audit batch: all remaining 73 lessons received an editorial revie
 
 Second practice audit batch: 51 more primary questions revised using the existing lesson as the source. 101/279 practice items now have documented editorial alignment review. No new lessons or questions added. Independent clinical validation and piloting remain outstanding.
 
+Third practice audit batch: reviewed the remaining 79 primary lesson questions; 55 revised, 24 retained. All 180 primary questions have now received documented lesson-alignment editorial review. The remaining 99 items are revision questions and scenarios. No changes to the curriculum or question count.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
