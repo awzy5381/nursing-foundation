@@ -1,6 +1,6 @@
 # Nursing Foundation clinical audit
 
-December 1, 2026. Editorial review only; all content remains draft and qualified educator approval is pending. Targeted source checks cover selected statements, not exhaustive validation. Reference-located entries have had editorial review but need full claim-level checks.
+December 1, 2026. Editorial review only; all content remains draft and qualified educator approval is pending. Targeted source checks cover selected statements, not exhaustive validation. Other entries require further claim-level verification.
 
 | Lesson | Status | Change | Reference |
 |---|---|---|---|
@@ -55,5 +55,33 @@ December 1, 2026. Editorial review only; all content remains draft and qualified
 | labprep | targeted-source-check | Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass. | [Reference](https://medlineplus.gov/lab-tests/how-to-prepare-for-a-lab-test/) |
 | sodiumbasic | targeted-source-check | Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass. | [Reference](https://medlineplus.gov/lab-tests/electrolyte-panel/) |
 | potassiumbasic | targeted-source-check | Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass. | [Reference](https://medlineplus.gov/lab-tests/electrolyte-panel/) |
+| childgrowth | targeted-source-check | Clarified developmental monitoring and the limits of milestone checklists. | [Reference](https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html) |
+| childcommunication | editorial-review-reference-located | Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding. | [Reference](https://medlineplus.gov/childrenshealth.html) |
+| childvitals | targeted-source-check | Added trend and age-specific interpretation. | [Reference](https://www.rch.org.au/clinicalguide/guideline_index/Normal_Ranges_for_Physiological_Variables/) |
+| childpain | targeted-source-check | Distinguished self-report and behavioral assessment. | [Reference](https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Pain_assessment_and_measurement/) |
+| childfluid | targeted-source-check | Added signs of illness and urgency in young children. | [Reference](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/) |
+| childmed | editorial-review-reference-located | Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding. | [Reference](https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration) |
+| childfamily | editorial-review-reference-located | Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding. | [Reference](https://medlineplus.gov/childrenshealth.html) |
+| childbreath | targeted-source-check | Added recognizable respiratory warning signs. | [Reference](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/) |
+| pregnancy | editorial-review-reference-located | Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding. | [Reference](https://medlineplus.gov/pregnancy.html) |
+| antenatal | targeted-source-check | Updated examples of urgent pregnancy warning signs. | [Reference](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) |
+| labor | targeted-source-check | Added a simple overview of the stages of labor. | [Reference](https://medlineplus.gov/childbirth.html) |
+| postpartum | targeted-source-check | Added ongoing postpartum warning signs. | [Reference](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) |
+| newbornwarm | targeted-source-check | Added basic thermal care with airway safety. | [Reference](https://www.nhs.uk/pregnancy/labour-and-birth/what-happens-straight-after/) |
+| feeding | editorial-review-reference-located | Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding. | [Reference](https://medlineplus.gov/infantandnewborncare.html) |
+| newbornsafety | targeted-source-check | Added routine infant safe-sleep guidance. | [Reference](https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html) |
+| maternalmental | targeted-source-check | Checked urgent thoughts of self-harm or harm to baby against maternal warning guidance; broader mental health review remains necessary. | [Reference](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) |
+| emerghelp | targeted-source-check | Added basic cardiac arrest recognition and immediate response without advanced life support. | [Reference](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines) |
+| chestpain | targeted-source-check | Prioritized emergency assessment over routine tasks. | [Reference](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines) |
+| stroke | targeted-source-check | Added time-of-onset information and transient symptoms. | [Reference](https://www.cdc.gov/stroke/signs-symptoms/) |
+| hypoglycemia | targeted-source-check | Clarified oral-treatment safety and urgency. | [Reference](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html) |
+| allergicemergency | targeted-source-check | Added first-line treatment recognition without dosing or independent prescribing. | [Reference](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines) |
+| seizure | targeted-source-check | Added seizure timing and emergency warning signs. | [Reference](https://www.cdc.gov/epilepsy/first-aid-for-seizures/) |
+| bleeding | targeted-source-check | Added a basic first-aid action for external bleeding. | [Reference](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines) |
+| deterioration | targeted-source-check | Clarified clinical concern and prompt escalation. | [Reference](https://www.nice.org.uk/guidance/cg50/chapter/Recommendations) |
+| escalationpractice | targeted-source-check | Checked prompt response to adult deterioration; local communication instructions remain facility-specific. | [Reference](https://www.nice.org.uk/guidance/cg50/chapter/Recommendations) |
+| play | editorial-review-reference-located | Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding. | [Reference](https://medlineplus.gov/childrenshealth.html) |
+| newbornchecks | targeted-source-check | Clarified urgency of newborn warning signs. | [Reference](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/) |
+| emergencycall | targeted-source-check | Checked the priority of activating emergency help; local call number and escalation process remain facility-specific. | [Reference](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines) |
 
-Remaining: review all other lessons and questions, finish claim-level checks, verify clinical media, obtain qualified educator sign-off, and test in real browsers. No public release.
+Remaining: all unreviewed lessons, full claim-level and question checks, image review, educator approval and real-browser testing. No public release.

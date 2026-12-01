@@ -42,6 +42,8 @@ December 1, 2026: checked twelve selected safety-related lessons and updated rel
 
 Second clinical audit batch: 39 additional lesson editorial reviews, including 19 targeted source checks. 17 lesson texts or references updated. One broken urinalysis link replaced. See the clinical audit register for per-lesson status; full clinical validation remains pending.
 
+Third clinical audit batch: 28 pediatric, maternity and emergency-recognition lessons received editorial review; 22 had targeted reference checks and reference or teaching updates. Includes 2025 Resuscitation Council UK guidance, CDC, NHS, NICE and Royal Children's Hospital references. Scope remains introductory; no advanced resuscitation or drug dosing. See the audit register.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.

@@ -411,6 +411,230 @@
       "source": "https://medlineplus.gov/lab-tests/electrolyte-panel/",
       "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
       "educatorApproval": "pending"
+    },
+    {
+      "lesson": "childgrowth",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html",
+      "change": "Clarified developmental monitoring and the limits of milestone checklists.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "childcommunication",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/childrenshealth.html",
+      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "childvitals",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Normal_Ranges_for_Physiological_Variables/",
+      "change": "Added trend and age-specific interpretation.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "childpain",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Pain_assessment_and_measurement/",
+      "change": "Distinguished self-report and behavioral assessment.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "childfluid",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "change": "Added signs of illness and urgency in young children.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "childmed",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "childfamily",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/childrenshealth.html",
+      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "childbreath",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "change": "Added recognizable respiratory warning signs.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "pregnancy",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/pregnancy.html",
+      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "antenatal",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "change": "Updated examples of urgent pregnancy warning signs.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "labor",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/childbirth.html",
+      "change": "Added a simple overview of the stages of labor.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "postpartum",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "change": "Added ongoing postpartum warning signs.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "newbornwarm",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens-straight-after/",
+      "change": "Added basic thermal care with airway safety.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "feeding",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/infantandnewborncare.html",
+      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "newbornsafety",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+      "change": "Added routine infant safe-sleep guidance.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "maternalmental",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "change": "Checked urgent thoughts of self-harm or harm to baby against maternal warning guidance; broader mental health review remains necessary.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "emerghelp",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+      "change": "Added basic cardiac arrest recognition and immediate response without advanced life support.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "chestpain",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+      "change": "Prioritized emergency assessment over routine tasks.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "stroke",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/stroke/signs-symptoms/",
+      "change": "Added time-of-onset information and transient symptoms.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "hypoglycemia",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+      "change": "Clarified oral-treatment safety and urgency.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "allergicemergency",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+      "change": "Added first-line treatment recognition without dosing or independent prescribing.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "seizure",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/",
+      "change": "Added seizure timing and emergency warning signs.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "bleeding",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+      "change": "Added a basic first-aid action for external bleeding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "deterioration",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
+      "change": "Clarified clinical concern and prompt escalation.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "escalationpractice",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
+      "change": "Checked prompt response to adult deterioration; local communication instructions remain facility-specific.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "play",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/childrenshealth.html",
+      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "newbornchecks",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "change": "Clarified urgency of newborn warning signs.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "emergencycall",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+      "change": "Checked the priority of activating emergency help; local call number and escalation process remain facility-specific.",
+      "educatorApproval": "pending"
     }
   ]
 }
