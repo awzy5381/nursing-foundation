@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 121 distinct source mappings. 119/119 confirmed packaged in protected preview dpl_5vXfBHbtmBoJW2Qi2S7PZSTZHtuw. Two new lesson mappings and two higher-resolution source replacements. Four Commons original file pages inspected for authors, dimensions, subjects and copyright licenses; original paths computed with filename MD5. The medicine photograph carries a trademark notice; no endorsement or dosing instruction. Packaging, visual inspection, browser rendering and independent educator review pending for revised images. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 136 distinct source mappings. 119/119 confirmed packaged in protected preview dpl_5vXfBHbtmBoJW2Qi2S7PZSTZHtuw; 121-image preview processing at initial check. Fifteen new Commons original file metadata pages checked for source descriptions, dimensions, authors and copyright licenses. Historical, contextual and simulation examples explicitly labeled. Additional patient-image rights, visual accuracy, browser rendering and independent educator review pending. New build checks SHA-256 of original binaries for exact duplicates; visually similar files still require review. Generated drafts excluded.",
   "counts": {
-    "no-image": 63,
-    "sourced-image": 121,
+    "no-image": 48,
+    "sourced-image": 136,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -117,8 +117,10 @@
       "id": "communication",
       "group": "shift",
       "title": "Talking with patients",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_with_patient.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "documentation",
@@ -335,8 +337,10 @@
       "id": "sleep",
       "group": "comfort",
       "title": "Supporting rest and sleep",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hospital_bed_for_patients.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "hygiene",
@@ -520,8 +524,10 @@
       "id": "prn",
       "group": "medication",
       "title": "As-needed medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Adminstering_oral_medication.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "wound",
@@ -713,8 +719,10 @@
       "id": "linen",
       "group": "infection",
       "title": "Handling used linen",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Laundry_2084.jpg",
+      "license": "CC BY 3.0"
     },
     {
       "id": "exposure",
@@ -800,8 +808,10 @@
       "id": "childfluid",
       "group": "pediatric",
       "title": "Fluid balance in children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Assess_capillary_refill.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "childmed",
@@ -880,8 +890,10 @@
       "id": "newbornsafety",
       "group": "maternity",
       "title": "Safe newborn handling",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Safe_Infant_Sleep_Tip_Firm_Flat_Surface_(44707786394).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "maternalmental",
@@ -901,8 +913,10 @@
       "id": "therapeutic",
       "group": "mental",
       "title": "Therapeutic communication",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Soft_Skill_Training_for_nursing_students.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "depression",
@@ -981,15 +995,19 @@
       "id": "medrecon",
       "group": "medication",
       "title": "Medication reconciliation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medication_cart.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "prevention",
       "group": "community",
       "title": "Health promotion",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Promoting_better_hygiene_in_Solomon_Islands_(10715348584).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "screening",
@@ -1018,8 +1036,10 @@
       "id": "homecare",
       "group": "community",
       "title": "Safety during home care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Geriatrics_home_health_care.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "access",
@@ -1200,8 +1220,10 @@
       "id": "studyplan",
       "group": "shift",
       "title": "Planning your final clinical placement",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nursing_students.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "prioritization",
@@ -1244,8 +1266,10 @@
       "id": "workload",
       "group": "shift",
       "title": "Managing a busy shift",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:ER_-_Nurse_Station_-_RSU_MMC.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "speakingup",
@@ -1417,8 +1441,10 @@
       "id": "familyeducation",
       "group": "community",
       "title": "Involving families in care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_educating_patient.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "olderhydration",
@@ -1489,8 +1515,10 @@
       "id": "bls-recognition",
       "group": "bls",
       "title": "Recognizing cardiac arrest",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Resusci_Anne_-_First_aid_training_dummies.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "bls-adult-cpr",
@@ -1630,8 +1658,10 @@
       "id": "code-role",
       "group": "codepractice",
       "title": "Your role during a code",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:USNS_Mercy_medical_personnel_check_equipment_150609-F-YW474-080.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "code-communication",
