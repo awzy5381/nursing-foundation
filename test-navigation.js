@@ -124,3 +124,27 @@ for(const [stage,group,count] of [['y2','bls',9],['y4','acls',8],['grad','codepr
 console.log('PASS: dedicated resuscitation quizzes and scenario shortcuts in all three stages');
 
 check("changeStage('y1')");check("openLesson('cells')");click('← Year lessons');assert.equal(check('current'),null);assert.equal(check('expandedGroup'),'body');assert.equal(focused.id,'lesson-row-cells');console.log('PASS: returning to year lessons restores the original lesson focus');
+
+ // Search never crosses the selected year, and opening a result retains progress.
+check("changeStage('y1')");
+const search=()=>walk(main).find(n=>n.id==='lesson-search');
+const searchResults=()=>walk(main).find(n=>n.id==='lesson-search-results');
+assert.ok(search());assert.equal(searchResults().hidden,true);
+search().value='  CELLS  ';search().events.input();
+assert.equal(searchResults().hidden,false);
+assert.ok(walk(searchResults()).some(n=>n.textContent==='Cells and tissues'));
+walk(searchResults()).find(n=>n.tagName==='button'&&n.textContent==='Cells and tissues').click();
+assert.equal(check('current'),'cells');assert.ok(check("state.done.includes('cells')"));
+assert.ok(walk(main).some(n=>n.className==='reader-context'));
+assert.ok(walk(main).some(n=>n.className==='next-lesson'));
+click('← Year lessons');assert.equal(focused.id,'lesson-row-cells');
+search().value='acls';search().events.input();
+assert.ok(walk(searchResults()).some(n=>n.textContent==='No matching lessons in this year. Try another word.'));
+click('Clear');assert.equal(search().value,'');assert.equal(searchResults().hidden,true);assert.equal(focused.id,'lesson-search');
+search().value='anatomy';search().events.input();
+assert.ok(walk(searchResults()).some(n=>n.className==='finder-result'));
+assert.ok(walk(searchResults()).filter(n=>n.className==='finder-result').length<=12);
+check("changeStage('y4')");assert.equal(searchResults().hidden,true);search().value='acls';search().events.input();
+assert.ok(walk(searchResults()).some(n=>n.className==='finder-result'));
+assert.equal(walk(main).filter(n=>n.className==='summary-tile').length,3);
+console.log('PASS: scoped lesson search, clear and focus, reader context and next lesson, dashboard summary and year isolation');
