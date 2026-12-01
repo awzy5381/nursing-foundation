@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against the active renderer. Sourced-image means source mapping, not confirmed rendering. Latest batch: 16 additional Commons file pages retrieved for descriptions, authors, licenses, dimensions and original file sizes. Original paths constructed from filename MD5 prefixes. Excluded unsuitable or oversized candidates. Pixel-level inspection, binary acquisition, browser rendering and independent educator review remain pending. Earlier source mappings have not been independently reverified in this batch. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means a source mapping, not confirmed rendering. Latest batch: 10 additional Wikimedia Commons file pages checked for description, author, license, original dimensions and file size. All 120 previous Wikimedia original URL paths checked against their filename MD5 prefixes; 0 mismatches corrected. Source existence and license metadata for previous batches not independently reverified in this pass. Image binary acquisition, pixel-level review, browser rendering and independent educator review remain pending. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 64,
-    "sourced-image": 120,
+    "no-image": 54,
+    "sourced-image": 130,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -287,8 +287,10 @@
       "id": "drugnames",
       "group": "medication",
       "title": "Medicine names",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:A_bottle_of_a_generic_version_of_Truvada.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "routes",
@@ -301,8 +303,10 @@
       "id": "allergy",
       "group": "medication",
       "title": "Allergies and side effects",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:RashUrticaria.jpg",
+      "license": "CC BY 3.0"
     },
     {
       "id": "labels",
@@ -507,8 +511,10 @@
       "id": "diuretic",
       "group": "medication",
       "title": "Diuretics",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Furorese_40_mg_tbl.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "prn",
@@ -707,8 +713,10 @@
       "id": "linen",
       "group": "infection",
       "title": "Handling used linen",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Laundry_worker_in_Nigerian_Hospital.jpg",
+      "license": "CC BY 3.0"
     },
     {
       "id": "exposure",
@@ -794,15 +802,19 @@
       "id": "childfluid",
       "group": "pediatric",
       "title": "Fluid balance in children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Oral_Rehydration_Salts_BP-UNICEF.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "childmed",
       "group": "pediatric",
       "title": "Medication safety in children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Child_receives_liquid_medicine_from_a_syringe_closeup.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "childfamily",
@@ -1202,8 +1214,10 @@
       "id": "studyplan",
       "group": "shift",
       "title": "Planning your final clinical placement",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:More_than_meets_the_eye%2C_Marriage%2C_math%2C_medicine_130607-F-CV765-005.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "prioritization",
@@ -1326,8 +1340,10 @@
       "id": "heartfailure",
       "group": "conditions",
       "title": "Heart failure",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_with_signs_of_congestive_heart_failure_-_annotated.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "copdbasic",
@@ -1589,8 +1605,10 @@
       "id": "acls-cycle",
       "group": "acls",
       "title": "Adult cardiac arrest: understanding the cycle",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:CPR_Training_sessions_in_CERT_Academy.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "acls-medicines",
@@ -1612,8 +1630,10 @@
       "id": "acls-periarrest",
       "group": "acls",
       "title": "Slow and fast rhythms with a pulse",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:E265_(CardioNetworks_ECGpedia).jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "acls-rosc",
