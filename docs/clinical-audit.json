@@ -635,6 +635,233 @@
       "source": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
       "change": "Checked the priority of activating emergency help; local call number and escalation process remain facility-specific.",
       "educatorApproval": "pending"
+    },
+    {
+      "lesson": "preop",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK143244/",
+      "change": "Specified identity, procedure, site, consent and allergy checks. Fasting instructions remain local.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "postop",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
+      "change": "Strengthened observation and escalation principles; perioperative-specific monitoring remains policy-dependent.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "dressings",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+      "change": "Added wound-infection signs and aseptic dressing technique principle.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "drains",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://medlineplus.gov/ency/patientinstructions/000039.htm",
+      "change": "Added drainage observations; reference describes one drain type, not every device.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "postmobility",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
+      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "discharge",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/patient-safety/patients-families/engagingfamilies/strategy4/index.html",
+      "change": "Added practical discharge teaching and readiness checks.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "mentalintro",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/mentalhealth.html",
+      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "therapeutic",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "depression",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nimh.nih.gov/health/publications/depression",
+      "change": "Added common symptoms without turning the lesson into a diagnostic checklist.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "anxietydisorder",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/anxiety.html",
+      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "confusion",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+      "change": "Added recognition of quieter, hypoactive delirium.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "boundaries",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "prevention",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.who.int/health-topics/health-promotion",
+      "change": "Clarified that health promotion includes circumstances, not only individual habits.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "screening",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.who.int/publications/i/item/9789289054782",
+      "change": "Added limitations and follow-up principles.",
+      "additionalSources": [
+        "https://www.who.int/europe/news-room/02-02-2022-when-is-screening-for-cancer-the-right-course-of-action"
+      ],
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "vaccines",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
+      "change": "Clarified eligibility and precautions without prescribing a schedule.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "teachback",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback.html",
+      "change": "Emphasized teach-back as a check on the explanation.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "homecare",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+      "change": "Checked environmental fall-prevention examples; wider home-care procedures remain local.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "access",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health",
+      "change": "Replaced general directory with a relevant social determinants source.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "aging",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/olderadulthealth.html",
+      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "dementia",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+      "change": "Strengthened person-centered care and functional support.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "olderfalls",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+      "change": "Updated to NICE 2025 individualized falls guidance.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "polypharmacy",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+      "change": "Linked medicine review to falls risk; general prescribing review remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "sensory",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.nia.nih.gov/health/hearing-and-hearing-loss/hearing-loss-common-problem-older-adults",
+      "change": "Improved hearing support; vision-specific reference check remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "independence",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "surgerycomfort",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/ng180/chapter/Recommendations",
+      "change": "Linked pain management to recovery and function.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "stress",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nimh.nih.gov/health/publications/my-mental-health-do-i-need-help",
+      "change": "Clarified when additional support is appropriate.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "familyeducation",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/patient-safety/patients-families/engagingfamilies/strategy4/index.html",
+      "change": "Strengthened family education and continuity of care.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "olderhydration",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+      "change": "Checked hydration support and fluid-balance precautions in delirium prevention.",
+      "educatorApproval": "pending"
     }
   ]
 }
