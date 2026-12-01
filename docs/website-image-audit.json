@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer: 184 sourced image mappings and 17 text-only diagrams; no unmapped lessons. Latest eight Commons file pages checked for source descriptions, authors, licenses, original dimensions and file sizes. ANXIETY.jpg preview retrieved and inspected; other seven original images not downloaded or visually inspected in this batch. Original URLs constructed using filename MD5 prefixes. No full original binary, visual quality, clinical accuracy, or live rendering verification claimed. Some images are contextual rather than procedural; all remain subject to independent educator review. Earlier mappings not independently reverified.",
+  "scope": "All 201 lessons inventoried against the active renderer. This batch added 11 picture mappings to previously text-diagram-only lessons, preserving original diagrams in the source. Commons description pages checked for attribution, license, original dimensions and size; original CBC and blank care-plan images retrieved and visually inspected, other originals not inspected. No full binary packaging, live rendering or independent clinical review claimed. Earlier mappings not independently reverified. Clinical and personality rights review pending.",
   "counts": {
     "no-image": 0,
-    "sourced-image": 184,
-    "text-diagram-only": 17
+    "sourced-image": 195,
+    "text-diagram-only": 6
   },
   "lessons": [
     {
@@ -254,8 +254,10 @@
       "id": "fluidchart",
       "group": "skills",
       "title": "Recording intake and output",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:A_graduated_measuring_cylinder.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "handover",
@@ -302,8 +304,10 @@
       "id": "routes",
       "group": "medication",
       "title": "How medicines enter the body",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Metered_dose.JPG",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "allergy",
@@ -633,8 +637,10 @@
       "id": "labflags",
       "group": "labs",
       "title": "Reading a laboratory report",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Complete_blood_count_and_differential.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "labprep",
@@ -649,15 +655,19 @@
       "id": "preop",
       "group": "surgical",
       "title": "Before surgery",
-      "status": "text-diagram-only",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:SalaUno_pacientes_antes_operaci%C3%B3n.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "postop",
       "group": "surgical",
       "title": "After surgery",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Anesthesia_recovery.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "dressings",
@@ -699,8 +709,10 @@
       "id": "chain",
       "group": "infection",
       "title": "How infections spread",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Sneeze.JPG",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "gloves",
@@ -814,8 +826,10 @@
       "id": "childvitals",
       "group": "pediatric",
       "title": "Children's vital signs",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Physical_exam_of_child_with_stethoscope_on_chest.jpeg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "childpain",
@@ -1116,8 +1130,10 @@
       "id": "olderfalls",
       "group": "older",
       "title": "Falls prevention in older adults",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "polypharmacy",
@@ -1454,8 +1470,10 @@
       "id": "medunits",
       "group": "medication",
       "title": "Understanding medicine units",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Aa_syringe_graduations.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "sodiumbasic",
@@ -1533,8 +1551,10 @@
       "id": "clinicalnotes",
       "group": "shift",
       "title": "Reading the nursing care plan",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Figure_3-2._An_example_of_a_nursing_care_plan_in_an_Australian_residential_aged_care_home..png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "skillcheck",
@@ -1549,8 +1569,10 @@
       "id": "emergencycall",
       "group": "emergency",
       "title": "Making an emergency call",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hospital_Telephone.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "examquestions",
