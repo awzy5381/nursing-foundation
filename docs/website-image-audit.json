@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image denotes a mapping, not confirmed website rendering. This batch added 12 Wikimedia Commons mappings with retrieved descriptions, dimensions, size and license/author metadata. Actual original remote images successfully opened through web retrieval for rr (Human Patient Simulation), cells and heart; other mapped originals have not been comprehensively checked. No local binary packaging, hosted rendering or independent educator review claimed. Historic or oversized candidates excluded; clinical photos are contextual, not procedure guides.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image denotes a source mapping, not confirmed rendering. Latest batch: ten Commons source pages opened and checked for descriptions, authors, licensing, dimensions and file sizes. Original URLs constructed using filename MD5 prefixes; original image downloads and visual inspection were not performed in this batch. Earlier mappings not independently reverified. Independent educator review and hosted rendering remain pending. Contextual images are not procedure demonstrations or diagnoses of pictured persons.",
   "counts": {
-    "no-image": 18,
-    "sourced-image": 166,
+    "no-image": 8,
+    "sourced-image": 176,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -354,8 +354,10 @@
       "id": "hygiene",
       "group": "comfort",
       "title": "Personal hygiene and comfort",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Salvation_Army_personal_hygiene_kits.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "diabetes",
@@ -496,8 +498,10 @@
       "id": "conscious",
       "group": "assessment2",
       "title": "Alertness and responsiveness",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:KFOR_RC-E_medics_conduct_CPR_training_for_teachers_in_Pristina_(9788833).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "antibiotic",
@@ -564,8 +568,10 @@
       "id": "anxiety",
       "group": "comfort",
       "title": "Supporting an anxious patient",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Mental_Health_First_Aider_course_provides_first_responders_tools_to_give_vital_help_to_those_in_need_(7930310).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "cbc",
@@ -967,8 +973,10 @@
       "id": "boundaries",
       "group": "mental",
       "title": "Professional boundaries",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Maintaining_Resilience_Through_Mental_Health_(9178156).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "endocrine",
@@ -1150,8 +1158,10 @@
       "id": "swallow",
       "group": "nutrition2",
       "title": "Swallowing safety",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0861_Tonsils%26Throat_Anatomy2.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "dietorders",
@@ -1261,8 +1271,10 @@
       "id": "prioritization",
       "group": "shift",
       "title": "Organizing routine care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Staff_around_the_nurses_station.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "handoverpractice",
@@ -1311,15 +1323,19 @@
       "id": "speakingup",
       "group": "shift",
       "title": "Speaking up about safety",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_Hospital_Promotes_Patient_Safety_Culture_(8940306).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "incident",
       "group": "shift",
       "title": "Learning from a safety incident",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Reunion_Equipe_personnel_de_sant%C3%A9_Hopital_Laquintinie.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "wellbeing",
@@ -1693,8 +1709,10 @@
       "id": "acls-causes",
       "group": "acls",
       "title": "Reversible causes of cardiac arrest",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0089_BloodClot_Motion.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "acls-periarrest",
@@ -1709,8 +1727,10 @@
       "id": "acls-rosc",
       "group": "acls",
       "title": "After circulation returns",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Patient_lying_in_bed_in_intensive_care_unit_of_hospital_with_apparatuses_and_hemodialysis_machine.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "code-role",
