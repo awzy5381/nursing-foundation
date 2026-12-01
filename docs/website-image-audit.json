@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 157 distinct source mappings. 136/136 confirmed packaged with distinct SHA-256 hashes; 147-image preview was building at initial check. Ten new Wikimedia file pages inspected for attribution, copyright and dimensions; source paths computed from exact filenames. Historical and contextual examples labeled. New files pending packaging, exact duplicate check, visual/clinical review, privacy and patient-image permissions and browser checks. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 165 distinct source mappings. 147/147 confirmed packaged with 147 distinct SHA-256 hashes in protected preview dpl_Catvp7y1TrR7D99utPaYMaZUHLmd; 157-image preview was building at initial check. Eight new original Commons file pages checked for attribution, copyright, description and dimensions; source paths computed with MD5. Four existing text-only lessons now have source images. Source pages for other candidates inaccessible. Child exam photo explicitly warns of personality rights; patient-image permissions, visual and clinical review, privacy and browser checks remain pending. New files pending packaging and duplicate check. Generated drafts excluded.",
   "counts": {
-    "no-image": 35,
-    "sourced-image": 157,
-    "text-diagram-only": 9
+    "no-image": 31,
+    "sourced-image": 165,
+    "text-diagram-only": 5
   },
   "lessons": [
     {
@@ -286,8 +286,10 @@
       "id": "reflection",
       "group": "shift",
       "title": "Learning from feedback",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Ruth_and_Conrad_Morris_Medical_Simulation_Center,_Ariel_University,_Israel.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "drugnames",
@@ -633,8 +635,10 @@
       "id": "labflags",
       "group": "labs",
       "title": "Reading a laboratory report",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:GNU_Health_lab_report_sample.png",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "labprep",
@@ -812,8 +816,10 @@
       "id": "childvitals",
       "group": "pediatric",
       "title": "Children's vital signs",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Martha_Schwebach_with_Girl.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "childpain",
@@ -885,8 +891,10 @@
       "id": "postpartum",
       "group": "maternity",
       "title": "Care after birth",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:After_deliverying.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "newbornwarm",
@@ -1155,8 +1163,10 @@
       "id": "dietorders",
       "group": "nutrition2",
       "title": "Understanding prescribed diets",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken,_penne,_greens_hospital_food.JPG",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "weight",
@@ -1171,8 +1181,10 @@
       "id": "foodrecord",
       "group": "nutrition2",
       "title": "Recording food intake",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hospital_Lunch.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "emerghelp",
@@ -1516,8 +1528,10 @@
       "id": "examquestions",
       "group": "shift",
       "title": "Reading nursing exam questions",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Students_in_class.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "askhelp",
@@ -1530,8 +1544,10 @@
       "id": "startshift",
       "group": "shift",
       "title": "Starting your shift",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:A_nurse_uses_a_smart_hand_washing_device.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "endshift",
