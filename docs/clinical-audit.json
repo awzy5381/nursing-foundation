@@ -1,5 +1,5 @@
 {
-  "scope": "201 editorial lesson records. This batch reviewed 6 prior partial records using retrieved public HTML and indexed excerpts. Four moved to targeted status; two remain partial. Historical audit statuses have not been independently reproduced in this batch. No independent educator approval or local procedural validation.",
+  "scope": "201 editorial lesson records. Latest batch rechecked temperature, laboratory glucose and mental health communication using public indexed excerpts. Three moved to targeted status; 42 remain partial. Historical checks not independently reproduced. Educator approval and local procedural validation pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -548,27 +548,29 @@
     {
       "lesson": "temp",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.medlineplus.gov/ency/article/003400.htm",
-      "change": "Full MedlinePlus HTML lines 67–87 and 109 supports site and time variability, no exact relationship across methods, documenting the measurement method and escalation of extreme temperatures. Clinical deterioration despite normal temperature not specifically supported by this reference; retain partial pending additional evidence. No site conversion or universal cutoffs added.",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/NG253/chapter/could-this-be-sepsis",
+      "change": "NICE NG253 indexed recommendation supports absence of fever in suspected sepsis; previous MedlinePlus reference supports measurement-site variability. Wording narrowed to sepsis and prompt escalation. Local measurement procedure remains applicable.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
-        "change": "HTML temperature measurement section identified; comparison across measurement sites and clinical escalation require additional procedure-specific verification.",
+        "source": "https://www.medlineplus.gov/ency/article/003400.htm",
+        "change": "Full MedlinePlus HTML lines 67–87 and 109 supports site and time variability, no exact relationship across methods, documenting the measurement method and escalation of extreme temperatures. Clinical deterioration despite normal temperature not specifically supported by this reference; retain partial pending additional evidence. No site conversion or universal cutoffs added.",
         "date": "2026-12-01"
       },
       "additionalSources": [
+        "https://www.medlineplus.gov/ency/article/003400.htm",
         "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs"
       ],
       "verificationEvidence": {
-        "method": "Public HTML passages or indexed excerpts retrieved 2026-12-01; access limits noted in scope.",
+        "method": "Public indexed excerpts retrieved and inspected; not full-text or exhaustive validation.",
         "date": "2026-12-01",
-        "primary": "https://www.medlineplus.gov/ency/article/003400.htm",
+        "primary": "https://www.nice.org.uk/guidance/NG253/chapter/could-this-be-sepsis",
         "additional": [
+          "https://www.medlineplus.gov/ency/article/003400.htm",
           "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs"
         ],
-        "scope": "Full MedlinePlus HTML lines 67–87 and 109 supports site and time variability, no exact relationship across methods, documenting the measurement method and escalation of extreme temperatures. Clinical deterioration despite normal temperature not specifically supported by this reference; retain partial pending additional evidence. No site conversion or universal cutoffs added."
+        "scope": "NICE NG253 indexed recommendation supports absence of fever in suspected sepsis; previous MedlinePlus reference supports measurement-site variability. Wording narrowed to sepsis and prompt escalation. Local measurement procedure remains applicable."
       }
     },
     {
@@ -634,27 +636,29 @@
     {
       "lesson": "labglucose",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
-      "change": "MedlinePlus Blood Glucose Test, test types and fasting preparation; home glucose testing, meal/illness context. Bedside versus laboratory comparison in existing revision question needs device-specific reference; retained as partial.",
+      "status": "targeted-source-check",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK555976/",
+      "change": "NCBI Bookshelf Blood Glucose Monitoring indexed passages support precision differences and laboratory confirmation of discordant bedside values. Previous MedlinePlus reference supports timing and fasting context. Device-specific instructions and local confirmation procedures remain applicable.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
+        "status": "partial-reference-check",
         "source": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
-        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "change": "MedlinePlus Blood Glucose Test, test types and fasting preparation; home glucose testing, meal/illness context. Bedside versus laboratory comparison in existing revision question needs device-specific reference; retained as partial.",
         "date": "2026-12-01"
       },
       "additionalSources": [
+        "https://medlineplus.gov/lab-tests/blood-glucose-test/",
         "https://medlineplus.gov/ency/patientinstructions/000324.htm"
       ],
       "verificationEvidence": {
-        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "method": "Public indexed excerpts retrieved and inspected; not full-text or exhaustive validation.",
         "date": "2026-12-01",
-        "primary": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+        "primary": "https://www.ncbi.nlm.nih.gov/books/NBK555976/",
         "additional": [
+          "https://medlineplus.gov/lab-tests/blood-glucose-test/",
           "https://medlineplus.gov/ency/patientinstructions/000324.htm"
         ],
-        "scope": "MedlinePlus Blood Glucose Test, test types and fasting preparation; home glucose testing, meal/illness context. Bedside versus laboratory comparison in existing revision question needs device-specific reference; retained as partial."
+        "scope": "NCBI Bookshelf Blood Glucose Monitoring indexed passages support precision differences and laboratory confirmation of discordant bedside values. Previous MedlinePlus reference supports timing and fasting context. Device-specific instructions and local confirmation procedures remain applicable."
       }
     },
     {
@@ -1134,23 +1138,27 @@
     {
       "lesson": "mentalintro",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://medlineplus.gov/mentalhealth.html",
-      "change": "MedlinePlus excerpts support physical/mental health connection; person-centered language and stigma guidance need separate source.",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/niosh/healthcare/communication-resources/stigma-free.html",
+      "change": "CDC indexed guidance supports respectful person-first language; previous MedlinePlus reference supports physical and mental health connection. No diagnostic or treatment claims added.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
+        "status": "partial-reference-check",
         "source": "https://medlineplus.gov/mentalhealth.html",
-        "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+        "change": "MedlinePlus excerpts support physical/mental health connection; person-centered language and stigma guidance need separate source.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://medlineplus.gov/mentalhealth.html"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed excerpts retrieved and inspected; not full-text or exhaustive validation.",
         "date": "2026-12-01",
-        "primary": "https://medlineplus.gov/mentalhealth.html",
-        "additional": [],
-        "scope": "MedlinePlus excerpts support physical/mental health connection; person-centered language and stigma guidance need separate source."
+        "primary": "https://www.cdc.gov/niosh/healthcare/communication-resources/stigma-free.html",
+        "additional": [
+          "https://medlineplus.gov/mentalhealth.html"
+        ],
+        "scope": "CDC indexed guidance supports respectful person-first language; previous MedlinePlus reference supports physical and mental health connection. No diagnostic or treatment claims added."
       }
     },
     {
