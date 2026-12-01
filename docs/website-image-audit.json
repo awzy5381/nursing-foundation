@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 97 source mappings. 86/86 confirmed packaged in protected preview dpl_9FsgbFNpURRBeVpT68HgqeczyA1t; 92-image preview was processing at last check. Five new Commons file pages checked for authors, dimensions, licenses and subject (kidney dish identified by filename/category, description missing). Original paths computed from filename MD5. Binary packaging, visual inspection, browser rendering and independent educator review pending for new batch. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 101 source mappings. 92/92 confirmed packaged in protected preview dpl_Fng1iDSyVNSMjfLWPhrwDKL5zK7P; 97-image preview processing at last check. Four new Commons file pages checked for authors, dimensions, licenses and subject. Original paths computed from filename MD5. Binary packaging, visual inspection, browser rendering and independent educator review pending for new batch. Generated drafts excluded.",
   "counts": {
-    "no-image": 87,
-    "sourced-image": 97,
+    "no-image": 83,
+    "sourced-image": 101,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -316,8 +316,10 @@
       "id": "hydration",
       "group": "comfort",
       "title": "Understanding hydration",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Water_at_glass.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "sleep",
@@ -643,8 +645,10 @@
       "id": "postmobility",
       "group": "surgical",
       "title": "Moving after surgery",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medical_Walker.JPG",
+      "license": "CC0 1.0"
     },
     {
       "id": "discharge",
@@ -682,8 +686,10 @@
       "id": "equipment",
       "group": "infection",
       "title": "Cleaning shared equipment",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Disinfectant_wipes.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "linen",
@@ -1568,8 +1574,10 @@
       "id": "acls-periarrest",
       "group": "acls",
       "title": "Slow and fast rhythms with a pulse",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Sinus_Tachycardia_Unlabeled.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "acls-rosc",
