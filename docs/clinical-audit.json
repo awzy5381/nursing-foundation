@@ -1,5 +1,5 @@
 {
-  "scope": "Targeted educational safety review; not clinical sign-off. Does not cover every lesson or source.",
+  "scope": "Targeted educational editorial review with source-check status recorded per lesson; reference-located entries require full claim-level checking. Not clinical sign-off.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -95,6 +95,321 @@
       "status": "targeted-source-check",
       "source": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
       "change": "Added basic closed-system and drainage-bag safety.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "meds",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+      "change": "Expanded safe administration checks and patient participation.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "drugnames",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "routes",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "allergy",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/ency/article/000819.htm",
+      "change": "Distinguished allergy history from a suspected emergency.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "labels",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "antibiotic",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/antibiotics.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "analgesic",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-3-the-medication-administration-process",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "diuretic",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/ency/article/007484.htm",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "prn",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-3-the-medication-administration-process",
+      "change": "Made the previous-dose and response checks explicit.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "insulinbasic",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/diabetesmedicines.html",
+      "change": "Added single-patient insulin pen safety (CDC) and retained product verification.",
+      "additionalSources": [
+        "https://www.cdc.gov/injection-safety/hcp/infection-control/"
+      ],
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "anticoag",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/bloodthinners.html",
+      "change": "Distinguished prevention of clot growth from clot dissolution.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "medforms",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "medunits",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+      "change": "Introduced concentration concept without dose calculation.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "diabetes",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/diabetes.html",
+      "change": "Added essential type 1 versus type 2 distinction.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "hypertension",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/highbloodpressure.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "asthma",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/asthma.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "pneumonia",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/pneumonia.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "uti",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/urinarytractinfections.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "anemia",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/anemia.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "dehydration",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/dehydration.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "constipation",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/constipation.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "heartfailure",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/heartfailure.html",
+      "change": "Clarified that heart failure may involve filling or pumping problems.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "copdbasic",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/copd.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "vomiting",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/nauseaandvomiting.html",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "glucose",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/injection-safety/hcp/infection-control/",
+      "change": "Added CDC bloodborne infection safeguards.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "bp",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+      "change": "Added the meaning of both numbers and a positioning principle.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "temp",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "pulse",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+      "change": "Clarified assessment of irregular pulses.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "rr",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+      "change": "Included breathing regularity without adding treatment protocols.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "cbc",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+      "change": "Clarified CBC components.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "electrolytes",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/lab-tests/electrolyte-panel/",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "creatinine",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/lab-tests/creatinine-test/",
+      "change": "Added limitation of a single normal creatinine.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "labglucose",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "urinalysis",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/ency/article/003579.htm",
+      "change": "Replaced broken reference with a specific working urinalysis page.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "culture",
+      "date": "2026-12-01",
+      "status": "editorial-review-reference-located",
+      "source": "https://medlineplus.gov/lab-tests/bacteria-culture-test/",
+      "change": "Clarified the basic purpose of culture.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "labflags",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+      "change": "Clarified that reference intervals are not universal diagnostic limits.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "labprep",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/lab-tests/how-to-prepare-for-a-lab-test/",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "sodiumbasic",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/lab-tests/electrolyte-panel/",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "potassiumbasic",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/lab-tests/electrolyte-panel/",
+      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
       "educatorApproval": "pending"
     }
   ]

@@ -40,6 +40,8 @@ Revised 39 existing lesson questions with clearer stems and more relevant altern
 
 December 1, 2026: checked twelve selected safety-related lessons and updated relevant statements and references. See `docs/clinical-audit.md` and `docs/clinical-audit.json`. This is a partial editorial audit, not clinical sign-off. All lessons and generated images remain draft until qualified educator review.
 
+Second clinical audit batch: 39 additional lesson editorial reviews, including 19 targeted source checks. 17 lesson texts or references updated. One broken urinalysis link replaced. See the clinical audit register for per-lesson status; full clinical validation remains pending.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
