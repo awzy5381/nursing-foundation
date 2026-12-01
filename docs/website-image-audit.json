@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inspected against active renderer. Sourced-image means mapped to a source page; full browser rendering is not implied. Eleven new source descriptions and licenses checked against Wikimedia Commons file pages. Generated drafts remain excluded from normal student mode.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Nine newly added Commons descriptions, author and license details inspected. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 149,
-    "sourced-image": 30,
-    "text-diagram-only": 22
+    "no-image": 142,
+    "sourced-image": 39,
+    "text-diagram-only": 20
   },
   "lessons": [
     {
@@ -491,8 +491,10 @@
       "id": "cbc",
       "group": "labs",
       "title": "Complete blood count",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hematology_Analyzer.png",
+      "license": "CC0 1.0"
     },
     {
       "id": "electrolytes",
@@ -519,15 +521,19 @@
       "id": "urinalysis",
       "group": "labs",
       "title": "Urinalysis",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Dipstick_urinalysis.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "culture",
       "group": "labs",
       "title": "Understanding cultures",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Bacterial_culture_in_Blood_Agar.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "labflags",
@@ -568,8 +574,10 @@
       "id": "drains",
       "group": "surgical",
       "title": "Understanding surgical drains",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Jackson-Pratt_Drain.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "postmobility",
@@ -596,8 +604,10 @@
       "id": "gloves",
       "group": "infection",
       "title": "Using gloves safely",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Protective_nitrile_gloves.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "cleanaseptic",
@@ -672,8 +682,10 @@
       "id": "childgrowth",
       "group": "pediatric",
       "title": "Growth and development",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Public_baby_weighing_scale.JPG",
+      "license": "Public domain (author dedication)"
     },
     {
       "id": "childcommunication",
@@ -857,8 +869,10 @@
       "id": "insulinbasic",
       "group": "medication",
       "title": "Understanding insulin",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Insulin_pen_(labeled).jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "anticoag",
@@ -1203,8 +1217,10 @@
       "id": "medforms",
       "group": "medication",
       "title": "Tablets, liquids and other medicine forms",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Gelules-et-comprimes.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "medunits",
@@ -1336,8 +1352,10 @@
       "id": "bls-adult-cpr",
       "group": "bls",
       "title": "Adult chest compressions",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Resusci_Anne_-_CPR_dummy.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "bls-breaths",
