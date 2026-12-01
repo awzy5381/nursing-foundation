@@ -15,6 +15,24 @@ if(Object.values(drafts).some(item=>item.review!=='pending'))throw Error('Draft 
 if(new Set(Object.values(media).map(item=>item.src)).size!==Object.keys(media).length)throw Error('Duplicate source image');
 if(fs.existsSync(dest))throw Error('review-dist already exists. Move or remove it explicitly before rebuilding.');
 function isImage(bytes,name){return name.endsWith('.png')?bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])):name.endsWith('.jpg')&&bytes[0]===255&&bytes[1]===216&&bytes[2]===255;}
+const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function fetchImage(url){
+ const options={headers:{'User-Agent':'NursingFoundationReview/1.0 (educational image packaging; https://github.com/awzy5381/nursing-foundation)'},signal:AbortSignal.timeout(30000)};
+ for(let attempt=0;attempt<3;attempt++){
+  await sleep(2000);
+  const res=await fetch(url,{...options,signal:AbortSignal.timeout(30000)});
+  if(res.ok)return res;
+  if(res.status!==429&&res.status!==503)throw Error('HTTP '+res.status);
+  const retryAfter=res.headers.get('retry-after');
+  const retryMs=retryAfter?(Number.isFinite(Number(retryAfter))?Number(retryAfter)*1000:Date.parse(retryAfter)-Date.now()):0;
+  const wait=Math.max(15000*(attempt+1),Number.isFinite(retryMs)?retryMs:0);
+  await res.body?.cancel();
+  if(attempt===2||wait>120000)throw Error('HTTP '+res.status+'; rate limit persists or requests a longer wait');
+  console.log('Source requested a pause; honoring rate limit before retry.');
+  await sleep(wait);
+ }
+ throw Error('Image download retry exhausted');
+}
 async function run(){
  fs.mkdirSync(dest);for(const file of files)fs.copyFileSync(path.join(root,file),path.join(dest,file));
  fs.mkdirSync(path.join(dest,'assets/educational'),{recursive:true});
@@ -22,8 +40,7 @@ async function run(){
  for(const [id,item] of Object.entries(media)){
   if(!/^assets\/educational\/[a-z0-9-]+\.(png|jpg)$/.test(item.local)||!item.src.startsWith('https://upload.wikimedia.org/wikipedia/commons/'))throw Error('Invalid image mapping: '+id);
   try{
-   const res=await fetch(item.src,{headers:{'User-Agent':'NursingFoundationReview/1.0 (educational image packaging; https://github.com/awzy5381/nursing-foundation)'},signal:AbortSignal.timeout(20000)});
-   if(!res.ok)throw Error('HTTP '+res.status);
+   const res=await fetchImage(item.src);
    const bytes=Buffer.from(await res.arrayBuffer());
    if(bytes.length>10*1024*1024||!isImage(bytes,item.local))throw Error('Unexpected image size or format');
    fs.writeFileSync(path.join(dest,item.local),bytes);count++;console.log('PACKED '+id+' '+bytes.length+' bytes');
