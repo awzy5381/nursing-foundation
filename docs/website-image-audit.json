@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 110 source mappings. 97/97 confirmed packaged in protected preview dpl_Bs9kcdqr5PskuW9uGCB359D9PbEa; 101- and 106-image previews processing at start of this pass. Four new Commons original file metadata pages checked for authors, dimensions, licenses and subject; original paths computed with MD5. Binary packaging, visual inspection, browser rendering and independent educator review pending. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 113 source mappings. 106/106 confirmed packaged in protected preview dpl_CeRzddmNN9VqWMH3V5DXhK3ox7R1. Three additional Commons file metadata pages checked for authors, dimensions, licenses and subject; original paths computed with MD5. Binary packaging for later mappings, image-level visual inspection, browser rendering and independent educator review pending. Generated drafts excluded.",
   "counts": {
-    "no-image": 74,
-    "sourced-image": 110,
+    "no-image": 71,
+    "sourced-image": 113,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -295,8 +295,10 @@
       "id": "allergy",
       "group": "medication",
       "title": "Allergies and side effects",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:SOS-bracelet.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "labels",
@@ -1292,8 +1294,10 @@
       "id": "bedmaking",
       "group": "comfort",
       "title": "Preparing a clean bed",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Bed_Making_Ergonomics.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "respect",
@@ -1374,8 +1378,10 @@
       "id": "play",
       "group": "pediatric",
       "title": "Play and comfort in hospital",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:New_childrens_hospital_helsinki_playroom_in_cafeteria_01.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "newbornchecks",
