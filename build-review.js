@@ -70,6 +70,13 @@ async function run(){
  }
  console.log('EDUCATIONAL IMAGE PACKAGING: '+count+'/'+Object.keys(media).length+' original files available; '+reused+' reused from cache.');
  if(failures.length)throw Error('Missing image binaries: '+failures.join(', ')+'. Successful files cached; rerun to resume. No review-dist created.');
+ const hashes=new Map();
+ for(const {item,bytes} of packed){
+  const hash=crypto.createHash('sha256').update(bytes).digest('hex');
+  if(hashes.has(hash))throw Error('Duplicate image bytes: '+hashes.get(hash)+' and '+item.local);
+  hashes.set(hash,item.local);
+ }
+ console.log('EXACT IMAGE DUPLICATE CHECK: '+hashes.size+' unique SHA-256 hashes.');
  // Publish the local candidate only after all image files have been collected.
  const stage=fs.mkdtempSync(path.join(cache,'review-stage-'));
  try{
