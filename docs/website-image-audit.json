@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 147 distinct source mappings. 136/136 confirmed packaged with 136 distinct SHA-256 hashes in protected preview dpl_HsKcAGn4qYF2sMrKCsfJVpPy6xhj. Eleven newly checked Wikimedia file pages; original paths derived from filename MD5. Three previous text-only lessons now have sourced photographs; existing diagrams not deliberately removed. Patient-image permissions, visual accuracy, trademark and browser review still pending. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 157 distinct source mappings. 136/136 confirmed packaged with distinct SHA-256 hashes; 147-image preview was building at initial check. Ten new Wikimedia file pages inspected for attribution, copyright and dimensions; source paths computed from exact filenames. Historical and contextual examples labeled. New files pending packaging, exact duplicate check, visual/clinical review, privacy and patient-image permissions and browser checks. Generated drafts excluded.",
   "counts": {
-    "no-image": 40,
-    "sourced-image": 147,
-    "text-diagram-only": 14
+    "no-image": 35,
+    "sourced-image": 157,
+    "text-diagram-only": 9
   },
   "lessons": [
     {
@@ -500,8 +500,10 @@
       "id": "conscious",
       "group": "assessment2",
       "title": "Alertness and responsiveness",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Gnu_health_gsc.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "antibiotic",
@@ -656,8 +658,10 @@
       "id": "postop",
       "group": "surgical",
       "title": "After surgery",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Anesthesia_recovery_modified.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "dressings",
@@ -697,8 +701,10 @@
       "id": "chain",
       "group": "infection",
       "title": "How infections spread",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Transmission_of_infection.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "gloves",
@@ -836,8 +842,10 @@
       "id": "childfamily",
       "group": "pediatric",
       "title": "Family-centered care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_talks_with_mother.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "childbreath",
@@ -1084,8 +1092,10 @@
       "id": "olderfalls",
       "group": "older",
       "title": "Falls prevention in older adults",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Staff_for_old_age-walking_aid2.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "polypharmacy",
@@ -1127,8 +1137,10 @@
       "id": "nutritionrisk",
       "group": "nutrition2",
       "title": "Recognizing nutrition risk",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Mid-Upper-Arm_Circumference_Band.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "swallow",
@@ -1477,8 +1489,10 @@
       "id": "clinicalnotes",
       "group": "shift",
       "title": "Reading the nursing care plan",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Figure_2-1._A_sample_nursing_assessment_form_for_an_Australian_residential_aged_care_home..png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "skillcheck",
@@ -1493,8 +1507,10 @@
       "id": "emergencycall",
       "group": "emergency",
       "title": "Making an emergency call",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:U.S._Navy_hospitalman_on_phone.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "examquestions",
@@ -1528,8 +1544,10 @@
       "id": "feedbacknew",
       "group": "shift",
       "title": "Growing through feedback",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Training_side_by_side_150530-A-UA479-904.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "bls-recognition",
@@ -1641,8 +1659,10 @@
       "id": "acls-cycle",
       "group": "acls",
       "title": "Adult cardiac arrest: understanding the cycle",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:MTACS-28_Marines_learn_life-saving_techniques_140219-M-GY210-795.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "acls-medicines",
