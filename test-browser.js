@@ -48,6 +48,15 @@ async function testView(browser,engine,viewport,base){
   eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
   await click(page,'Year 1 · Foundations');
   await visible(page.locator('.learning-hero'),'redesigned learning hero');
+  eq(await page.locator('.learning-summary .summary-tile').count(),3,'dashboard summary');
+  await page.getByRole('searchbox',{name:'Find a lesson'}).fill('cells');
+  await visible(page.locator('.finder-result').filter({hasText:'Cells and tissues'}),'scoped lesson search result');
+  await layout(page,tag+' lesson search');
+  await page.getByRole('searchbox',{name:'Find a lesson'}).fill('acls');
+  await visible(page.getByText('No matching lessons in this year. Try another word.',{exact:true}),'search stays within year');
+  await click(page,'Clear');
+  eq(await page.locator('#lesson-search-results').isVisible(),false,'clear hides search results');
+  eq(await page.evaluate(()=>document.activeElement?.id),'lesson-search','clear restores search focus');
   eq(await page.locator('.subject-grid .subject-card').count(),5,'five year 1 subject cards');
   eq(await page.locator('.subject-grid .subject-mark').count(),5,'subject icons present');
   await layout(page,tag+' learning dashboard');
@@ -55,6 +64,8 @@ async function testView(browser,engine,viewport,base){
   await visible(heading(page,'Cells and tissues'),'first lesson');
   await layout(page,tag+' lesson');
   eq(await page.locator('.key-points li').count(),3,'three styled key points');
+  await visible(page.locator('.reader-context'),'lesson context');
+  await visible(page.locator('.next-lesson'),'next lesson preview');
   await visible(page.locator('.lesson-example'),'lesson example');
   // Returning to the year should preserve the subject and focus the originating lesson.
   await click(page,'← Year lessons');
