@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 101 source mappings. 92/92 confirmed packaged in protected preview dpl_Fng1iDSyVNSMjfLWPhrwDKL5zK7P; 97-image preview processing at last check. Four new Commons file pages checked for authors, dimensions, licenses and subject. Original paths computed from filename MD5. Binary packaging, visual inspection, browser rendering and independent educator review pending for new batch. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 106 source mappings. 92/92 confirmed packaged in protected preview dpl_Fng1iDSyVNSMjfLWPhrwDKL5zK7P; 97- and 101-image previews processing at last check. Five new Commons original file metadata pages checked for authors, dimensions, licenses and subject; original paths computed with MD5. Binary packaging, visual inspection, browser rendering and independent educator review pending. Generated drafts excluded.",
   "counts": {
-    "no-image": 83,
-    "sourced-image": 101,
+    "no-image": 78,
+    "sourced-image": 106,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -108,8 +108,10 @@
       "id": "meds",
       "group": "skills",
       "title": "Medication safety",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Empty_5ml_plastic_syringe.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "communication",
@@ -429,8 +431,10 @@
       "id": "rr",
       "group": "assessment2",
       "title": "Respiratory rate",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Clock_in_hospital.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bp",
@@ -556,8 +560,10 @@
       "id": "electrolytes",
       "group": "labs",
       "title": "Electrolytes",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Electrolyte_diagram.png",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "creatinine",
@@ -1158,8 +1164,10 @@
       "id": "bleeding",
       "group": "emergency",
       "title": "Recognizing significant bleeding",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:USMC-100908-M-3740P-022.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "deterioration",
@@ -1207,8 +1215,10 @@
       "id": "orientation",
       "group": "shift",
       "title": "Your first day on a new ward",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_Call_Button_at_Hospital_(17238701230).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "workload",
