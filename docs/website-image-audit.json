@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Nine newly added Commons descriptions, author and license details inspected. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Nine newly added Commons file pages checked for source descriptions, dimensions, author and licenses. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 142,
-    "sourced-image": 39,
-    "text-diagram-only": 20
+    "no-image": 135,
+    "sourced-image": 48,
+    "text-diagram-only": 18
   },
   "lessons": [
     {
@@ -91,8 +91,10 @@
       "id": "mobility",
       "group": "skills",
       "title": "Helping patients move",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Rollator.jpg",
+      "license": "CC BY 3.0"
     },
     {
       "id": "meds",
@@ -213,8 +215,10 @@
       "id": "pressure",
       "group": "skills",
       "title": "Preventing pressure injuries",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Pressure_Ulcer_Sites.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "fluidchart",
@@ -311,15 +315,19 @@
       "id": "diabetes",
       "group": "conditions",
       "title": "Diabetes",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0309_Diabetes_Type2.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "hypertension",
       "group": "conditions",
       "title": "High blood pressure",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0486_HighBloodPressure_01.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "asthma",
@@ -343,15 +351,19 @@
       "id": "uti",
       "group": "conditions",
       "title": "Urinary tract infection",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Bladder_Infection.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "anemia",
       "group": "conditions",
       "title": "Anemia",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Iron_deficiency_anemia_blood_film.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "dehydration",
@@ -421,8 +433,10 @@
       "id": "edema",
       "group": "assessment2",
       "title": "Recognizing swelling",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Pitting_Edema2008.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "conscious",
@@ -613,8 +627,10 @@
       "id": "cleanaseptic",
       "group": "infection",
       "title": "Clean and aseptic technique",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Sterile_instruments_ready_for_use.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "equipment",
@@ -772,8 +788,10 @@
       "id": "newbornwarm",
       "group": "maternity",
       "title": "Keeping a newborn warm",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Incubator_04.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "feeding",
