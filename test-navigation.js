@@ -1,0 +1,40 @@
+'use strict';
+const assert=require('node:assert/strict');
+const vm=require('node:vm');
+const fs=require('node:fs');
+class Element {
+ constructor(tag){this.tagName=tag;this.children=[];this.attrs={};this.events={};this.style={};this.dataset={};this.textContent='';}
+ append(...nodes){this.children.push(...nodes);}
+ replaceChildren(...nodes){this.children=nodes;}
+ insertBefore(n,b){const i=this.children.indexOf(b);this.children.splice(i<0?this.children.length:i,0,n);}
+ setAttribute(k,v){this.attrs[k]=v;}
+ removeAttribute(k){delete this.attrs[k];}
+ addEventListener(k,fn){this.events[k]=fn;}
+ focus(){}
+ click(){if(!this.disabled)this.events.click?.();}
+}
+const main=new Element('main');
+const nav=['learn','practice','progress'].map(v=>{const n=new Element('button');n.dataset.view=v;return n;});
+const walk=n=>[n,...n.children.flatMap(walk)];
+const find=(label)=>{const n=walk(main).find(e=>e.tagName==='button'&&e.textContent===label);assert.ok(n,'Missing button: '+label);return n;};
+const click=label=>find(label).click();
+const storage=new Map();
+const ctx=vm.createContext({document:{querySelector:()=>main,querySelectorAll:()=>nav,createElement:t=>new Element(t),getElementById:id=>walk(main).find(n=>n.id===id)},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},window:{confirm:()=>true}});
+for(const file of ['content.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),ctx,{filename:file});
+const check=expr=>vm.runInContext(expr,ctx);
+click('Year 1 · Foundations');
+click('Continue: Cells and tissues');
+assert.equal(check('current'),'cells');
+click('Done · continue');
+assert.equal(check('current'),'skin');assert.ok(check("state.done.includes('cells')"));
+nav[1].click();click('Review anatomy');
+assert.equal(check('quizMode'),'revision');
+const answer=check('anatomyReview[0].question[1][anatomyReview[0].question[2]]');
+click(answer);assert.ok(walk(main).some(n=>n.textContent==='Correct!'));
+click('Review lesson');assert.equal(check('current'),'cells');
+nav[0].click();click('Change year');click('Year 2 · Clinical foundations');
+assert.equal(check('state.stage'),'y2');assert.ok(check("state.done.includes('cells')"));
+nav[1].click();assert.ok(!walk(main).some(n=>n.textContent==='Review anatomy'));
+click('Quick quiz · 10 questions');assert.ok(check("quizIds.every(id=>lessonsForStage('y2').some(l=>l.id===id))"));
+nav[2].click();click('Reset this year');assert.ok(check("state.done.includes('cells')"));
+console.log('PASS: year selection, lesson progression, revision quiz, year isolation, progress preservation');
