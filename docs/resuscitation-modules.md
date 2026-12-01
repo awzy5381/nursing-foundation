@@ -9,3 +9,7 @@
 - https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care
 - https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science
 - https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms
+
+## Targeted review and practice access
+
+Reviewed 21 lessons with public 2025 AHA chapters; updated 10 lessons. Pediatric severe bradycardia with poor perfusion despite effective oxygenation and ventilation, age-specific AED attenuation, infant choking technique and adult medication timing were clarified. Added dedicated resuscitation question and case shortcuts in Practice for Year 2, Year 4 and New Nurse. Existing bank size unchanged. No copied algorithms or images. Full competency and independent educator review still pending.

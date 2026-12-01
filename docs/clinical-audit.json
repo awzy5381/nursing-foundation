@@ -1,5 +1,5 @@
 {
-  "scope": "180 original lessons editorially reviewed; 21 new resuscitation lessons are guideline-referenced drafts. Independent clinical and local-policy validation pending.",
+  "scope": "Original 180 editorially reviewed; 21 resuscitation lessons received a targeted AHA 2025 guideline check. Not exhaustive independent validation; educator and local protocol review pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -1453,169 +1453,169 @@
     {
       "lesson": "bls-recognition",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Distinguished trained-provider and lay-rescuer recognition.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "bls-adult-cpr",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Clarified adult compression depth limits.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "bls-breaths",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Clarified respiratory arrest reassessment.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "bls-aed",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "bls-child",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Clarified hand placement and depth.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "bls-infant",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Explicit infant hand placement and ratios.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "bls-pediatric-breathing",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Added missing pediatric CPR decision point and age-specific AED guidance.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "bls-choking-adult",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Clarified adult exception and unresponsive choking sequence.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "bls-choking-infant",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Added current infant chest-thrust technique and transition to CPR.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "acls-overview",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "acls-shockable",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "acls-nonshockable",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "acls-cycle",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reinforced rhythm-specific treatment.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "acls-medicines",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Clarified epinephrine timing and nonroutine medications.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "acls-causes",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "acls-periarrest",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "acls-rosc",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "code-role",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "code-communication",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "code-quality",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     },
     {
       "lesson": "code-documentation",
       "date": "2026-12-01",
-      "status": "new-guideline-referenced-draft",
+      "status": "targeted-source-check",
       "source": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care",
-      "change": "Original beginner lesson referencing public 2025 AHA guidance; independent review pending.",
+      "change": "Reviewed introductory statements against the relevant AHA 2025 chapter; no change needed in this pass.",
       "educatorApproval": "pending"
     }
   ]

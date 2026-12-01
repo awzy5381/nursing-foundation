@@ -66,6 +66,8 @@ Quiz feedback opens the linked lesson with an explicit return to the same answer
 
 201 lessons and 306 practice items: nine BLS lessons in Year 2, eight introductory ACLS lessons in Year 4, four new-nurse team lessons and six fictional cases added. The 180 original lessons and 279 practice items are preserved. New items are guideline-referenced drafts requiring educator review; no certification claimed. See `docs/resuscitation-modules.md`.
 
+Resuscitation follow-up: targeted guideline checks on 21 new lessons, 10 corrected lesson records, 27 lesson-linked items editorially reviewed, and dedicated quiz and scenario shortcuts. All 306 practice items now have editorial alignment review, not independent clinical approval.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.

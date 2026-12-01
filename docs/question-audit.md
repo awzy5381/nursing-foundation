@@ -289,3 +289,7 @@ Outstanding: independent reference and claim checks, educator approval, learner 
 ## Resuscitation extension
 
 27 new lesson-linked drafts (21 questions and 6 scenarios). Total 306; prior editorial review covers 279. Independent validation pending.
+
+## Resuscitation question alignment check
+
+The 27 new items have been reviewed against their lessons. The pediatric breathing question now tests the severe bradycardia decision. All 306 items have received editorial alignment checks, not independent clinical or psychometric validation.

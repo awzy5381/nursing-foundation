@@ -216,3 +216,7 @@ Next: verify each source and outstanding claims, validate all lesson and revisio
 - code-communication: [Communication during resuscitation](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science)
 - code-quality: [Helping maintain CPR quality](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 - code-documentation: [Code recording and debriefing](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care)
+
+## Resuscitation targeted review — December 1, 2026
+
+Checked 21 introductory resuscitation lessons against AHA public HTML chapters and available guideline algorithm descriptions; 10 records revised. See JSON ledger for per-lesson notes. No claim of formal certification or independent educator approval.
