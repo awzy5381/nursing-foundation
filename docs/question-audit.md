@@ -285,3 +285,7 @@ December 1, 2026. All 279 practice items have received an editorial alignment ch
 | case-workload | scenario | workload | revised |
 
 Outstanding: independent reference and claim checks, educator approval, learner piloting, image review and real-device testing. No public deployment.
+
+## Resuscitation extension
+
+27 new lesson-linked drafts (21 questions and 6 scenarios). Total 306; prior editorial review covers 279. Independent validation pending.

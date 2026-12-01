@@ -1,6 +1,6 @@
 {
-  "scope": "Lesson-alignment and question-writing editorial review, not independent clinical or psychometric validation. Source is the current lesson text; no external clinical claims added in this batch. All items remain draft.",
-  "totalPracticeItems": 279,
+  "scope": "279 prior items editorially reviewed; 27 new lesson-linked draft items pending independent review.",
+  "totalPracticeItems": 306,
   "reviewed": [
     {
       "id": "role",
@@ -2409,6 +2409,222 @@
       "lesson": "workload",
       "status": "lesson-aligned-editorial-review",
       "action": "revised",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-recognition",
+      "kind": "lesson",
+      "lesson": "bls-recognition",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-adult-cpr",
+      "kind": "lesson",
+      "lesson": "bls-adult-cpr",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-breaths",
+      "kind": "lesson",
+      "lesson": "bls-breaths",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-aed",
+      "kind": "lesson",
+      "lesson": "bls-aed",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-child",
+      "kind": "lesson",
+      "lesson": "bls-child",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-infant",
+      "kind": "lesson",
+      "lesson": "bls-infant",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-pediatric-breathing",
+      "kind": "lesson",
+      "lesson": "bls-pediatric-breathing",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-choking-adult",
+      "kind": "lesson",
+      "lesson": "bls-choking-adult",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "bls-choking-infant",
+      "kind": "lesson",
+      "lesson": "bls-choking-infant",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "acls-overview",
+      "kind": "lesson",
+      "lesson": "acls-overview",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "acls-shockable",
+      "kind": "lesson",
+      "lesson": "acls-shockable",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "acls-nonshockable",
+      "kind": "lesson",
+      "lesson": "acls-nonshockable",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "acls-cycle",
+      "kind": "lesson",
+      "lesson": "acls-cycle",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "acls-medicines",
+      "kind": "lesson",
+      "lesson": "acls-medicines",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "acls-causes",
+      "kind": "lesson",
+      "lesson": "acls-causes",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "acls-periarrest",
+      "kind": "lesson",
+      "lesson": "acls-periarrest",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "acls-rosc",
+      "kind": "lesson",
+      "lesson": "acls-rosc",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "code-role",
+      "kind": "lesson",
+      "lesson": "code-role",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "code-communication",
+      "kind": "lesson",
+      "lesson": "code-communication",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "code-quality",
+      "kind": "lesson",
+      "lesson": "code-quality",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "code-documentation",
+      "kind": "lesson",
+      "lesson": "code-documentation",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "case-bls-collapse",
+      "kind": "scenario",
+      "lesson": "bls-recognition",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "case-bls-infant",
+      "kind": "scenario",
+      "lesson": "bls-choking-infant",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "case-acls-vf",
+      "kind": "scenario",
+      "lesson": "acls-shockable",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "case-acls-pea",
+      "kind": "scenario",
+      "lesson": "acls-nonshockable",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "case-code-role",
+      "kind": "scenario",
+      "lesson": "code-role",
+      "status": "new-lesson-linked-draft",
+      "date": "2026-12-01",
+      "educatorApproval": "pending"
+    },
+    {
+      "id": "case-code-quality",
+      "kind": "scenario",
+      "lesson": "code-quality",
+      "status": "new-lesson-linked-draft",
       "date": "2026-12-01",
       "educatorApproval": "pending"
     }

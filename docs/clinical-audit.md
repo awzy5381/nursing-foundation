@@ -190,3 +190,29 @@ December 1, 2026 — editorial coverage: 180/180. This does not mean clinical va
 | feedbacknew | editorial-review-reference-located | Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding. | [Reference](https://openstax.org/books/fundamentals-nursing/pages/1-introduction) |
 
 Next: verify each source and outstanding claims, validate all lesson and revision questions and scenarios, review generated images and obtain qualified educator approval, run real-browser testing. No public release.
+
+## Resuscitation extension
+
+21 new guideline-referenced draft lessons (201 total), separate from the earlier editorial review of 180. Independent educator and local policy review pending.
+
+- bls-recognition: [Recognizing cardiac arrest](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
+- bls-adult-cpr: [Adult chest compressions](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
+- bls-breaths: [Rescue breaths and CPR cycles](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
+- bls-aed: [Using an AED](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
+- bls-child: [Child CPR](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support)
+- bls-infant: [Infant CPR](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support)
+- bls-pediatric-breathing: [Pediatric breathing support and AEDs](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support)
+- bls-choking-adult: [Choking in adults and children](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
+- bls-choking-infant: [Choking in an infant](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support)
+- acls-overview: [ACLS: how the team responds](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
+- acls-shockable: [Shockable rhythms: VF and pulseless VT](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
+- acls-nonshockable: [Nonshockable rhythms: asystole and PEA](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
+- acls-cycle: [Adult cardiac arrest: understanding the cycle](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms)
+- acls-medicines: [Emergency medicines: recognition only](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
+- acls-causes: [Reversible causes of cardiac arrest](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms)
+- acls-periarrest: [Slow and fast rhythms with a pulse](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support)
+- acls-rosc: [After circulation returns](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care)
+- code-role: [Your role during a code](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care)
+- code-communication: [Communication during resuscitation](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science)
+- code-quality: [Helping maintain CPR quality](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
+- code-documentation: [Code recording and debriefing](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care)
