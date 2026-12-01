@@ -2,6 +2,7 @@
 const assert=require('node:assert/strict');
 const vm=require('node:vm');
 const fs=require('node:fs');
+let focused=null;
 class Element {
  constructor(tag){this.tagName=tag;this.children=[];this.attrs={};this.events={};this.style={};this.dataset={};this.textContent='';}
  append(...nodes){this.children.push(...nodes);}
@@ -10,7 +11,7 @@ class Element {
  setAttribute(k,v){this.attrs[k]=v;}
  removeAttribute(k){delete this.attrs[k];}
  addEventListener(k,fn){this.events[k]=fn;}
- focus(){}
+ focus(){focused=this;}
  click(){if(!this.disabled)this.events.click?.();}
 }
 const main=new Element('main');
@@ -121,3 +122,5 @@ console.log('PASS: resuscitation subjects, lesson quizzes and return navigation'
 
 for(const [stage,group,count] of [['y2','bls',9],['y4','acls',8],['grad','codepractice',4]]){check("changeStage("+JSON.stringify(stage)+")");nav[1].click();click('Start resuscitation quiz · '+count+' questions');assert.equal(check('quizIds.length'),count);assert.ok(check("quizIds.every(id=>lessons.find(l=>l.id===id).group==="+JSON.stringify(group)+")"));click('Exit practice');click('Start resuscitation scenarios · 2');assert.equal(check('quizMode'),'scenario');assert.equal(check('quizIds.length'),2);assert.ok(check("quizIds.every(id=>lessons.find(l=>l.id===scenarios.find(c=>c.id===id).lesson).group==="+JSON.stringify(group)+")"));click('Exit practice');}
 console.log('PASS: dedicated resuscitation quizzes and scenario shortcuts in all three stages');
+
+check("changeStage('y1')");check("openLesson('cells')");click('← Year lessons');assert.equal(check('current'),null);assert.equal(check('expandedGroup'),'body');assert.equal(focused.id,'lesson-row-cells');console.log('PASS: returning to year lessons restores the original lesson focus');
