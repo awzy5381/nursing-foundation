@@ -198,9 +198,9 @@ console.log('PASS: redesigned practice home, scenario panels, result breakdown, 
 
  // Real pictures must be mapped to every anatomy lesson; verify attribution and fallback paths.
 assert.equal(check("lessons.filter(l=>l.group==='body'&&educationalMedia[l.id]).length"),14);
-assert.equal(check("Object.keys(educationalMedia).length"),120);
-assert.equal(check("new Set(Object.values(educationalMedia).map(x=>x.src)).size"),120);
-assert.equal(check("new Set(Object.values(educationalMedia).map(x=>x.local)).size"),120);
+assert.equal(check("Object.keys(educationalMedia).length"),130);
+assert.equal(check("new Set(Object.values(educationalMedia).map(x=>x.src)).size"),130);
+assert.equal(check("new Set(Object.values(educationalMedia).map(x=>x.local)).size"),130);
 for(const id of check("Object.keys(educationalMedia)")){
  check("openLesson("+JSON.stringify(id)+")");
  const item=check("educationalMedia["+JSON.stringify(id)+"]");
