@@ -1,5 +1,5 @@
 {
-  "scope": "201 lesson records; latest batch checked IV safety, oxygen and wound observation using public indexed excerpts. 161 targeted and 40 partial. Historical checks not independently reproduced; educator approval and local procedure validation pending.",
+  "scope": "201 lessons; latest batch rechecked six records against indexed public sources, four moved to targeted status. 165 targeted and 36 partial. Historical checks not independently reproduced. Educator approval and local procedural validation pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -1335,18 +1335,54 @@
     {
       "lesson": "polypharmacy",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
-      "change": "Linked medicine review to falls risk; general prescribing review remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/ng5/chapter/Recommendations",
+      "change": "NG5 indexed recommendations support structured review and prescribed, OTC and complementary medicines list; prior falls guideline retained. No independent prescribing advice.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+        "change": "Linked medicine review to falls risk; general prescribing review remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+      ],
+      "verificationEvidence": {
+        "method": "Public indexed source excerpts retrieved and inspected on 2026-12-01; no full-text or exhaustive claim validation.",
+        "date": "2026-12-01",
+        "primary": "https://www.nice.org.uk/guidance/ng5/chapter/Recommendations",
+        "additional": [
+          "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+        ],
+        "scope": "NG5 indexed recommendations support structured review and prescribed, OTC and complementary medicines list; prior falls guideline retained. No independent prescribing advice."
+      }
     },
     {
       "lesson": "sensory",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nia.nih.gov/health/hearing-and-hearing-loss/hearing-loss-common-problem-older-adults",
-      "change": "Improved hearing support; vision-specific reference check remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/",
+      "change": "NHS England indexed guidance explicitly supports alternative formats including audio and large print, and individualized communication support; prior hearing reference retained. UK implementation requirements are not asserted as local law.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nia.nih.gov/health/hearing-and-hearing-loss/hearing-loss-common-problem-older-adults",
+        "change": "Improved hearing support; vision-specific reference check remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nia.nih.gov/health/hearing-and-hearing-loss/hearing-loss-common-problem-older-adults"
+      ],
+      "verificationEvidence": {
+        "method": "Public indexed source excerpts retrieved and inspected on 2026-12-01; no full-text or exhaustive claim validation.",
+        "date": "2026-12-01",
+        "primary": "https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/",
+        "additional": [
+          "https://www.nia.nih.gov/health/hearing-and-hearing-loss/hearing-loss-common-problem-older-adults"
+        ],
+        "scope": "NHS England indexed guidance explicitly supports alternative formats including audio and large print, and individualized communication support; prior hearing reference retained. UK implementation requirements are not asserted as local law."
+      }
     },
     {
       "lesson": "independence",
@@ -1726,23 +1762,27 @@
     {
       "lesson": "assessment",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
-      "change": "Assessment chapter excerpt supports listening and observation; urgent escalation and baseline comparison need separate protocol review.",
+      "status": "targeted-source-check",
+      "source": "https://www.resus.org.uk/library/abcde-approach",
+      "change": "RCUK indexed ABCDE guidance supports early help and reassessment; prior nursing assessment source retained for patient interview and observation. Local escalation protocol applies.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
+        "status": "partial-reference-check",
         "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "change": "Assessment chapter excerpt supports listening and observation; urgent escalation and baseline comparison need separate protocol review.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed source excerpts retrieved and inspected on 2026-12-01; no full-text or exhaustive claim validation.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
-        "additional": [],
-        "scope": "Assessment chapter excerpt supports listening and observation; urgent escalation and baseline comparison need separate protocol review."
+        "primary": "https://www.resus.org.uk/library/abcde-approach",
+        "additional": [
+          "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment"
+        ],
+        "scope": "RCUK indexed ABCDE guidance supports early help and reassessment; prior nursing assessment source retained for patient interview and observation. Local escalation protocol applies."
       }
     },
     {
@@ -2314,27 +2354,27 @@
     {
       "lesson": "nutritionrisk",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
-      "change": "NICE indexed quality statement and CG32 excerpts support BMI, unintentional weight loss and duration of reduced intake. Full quality statement returned 403. No numeric thresholds introduced; screening tool choice and referral remain local.",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+      "change": "NICE CG32 and QS24 indexed recommendations explicitly support BMI, unintentional weight loss and duration of reduced intake. Approved local screening and referral processes remain applicable.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
         "source": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
-        "change": "Aligned with NICE nutrition screening principles; full guideline access returned 403, so only retrieved quality statement and search excerpts checked.",
+        "change": "NICE indexed quality statement and CG32 excerpts support BMI, unintentional weight loss and duration of reduced intake. Full quality statement returned 403. No numeric thresholds introduced; screening tool choice and referral remain local.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+        "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition"
       ],
       "verificationEvidence": {
-        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "method": "Public indexed source excerpts retrieved and inspected on 2026-12-01; no full-text or exhaustive claim validation.",
         "date": "2026-12-01",
-        "primary": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
+        "primary": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
         "additional": [
-          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+          "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition"
         ],
-        "scope": "NICE indexed quality statement and CG32 excerpts support BMI, unintentional weight loss and duration of reduced intake. Full quality statement returned 403. No numeric thresholds introduced; screening tool choice and referral remain local."
+        "scope": "NICE CG32 and QS24 indexed recommendations explicitly support BMI, unintentional weight loss and duration of reduced intake. Approved local screening and referral processes remain applicable."
       }
     },
     {
@@ -2368,8 +2408,22 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-      "change": "Retrieved NICE nutrition guidance but full page blocked; local diet orders and meal-check procedure require further review.",
-      "educatorApproval": "pending"
+      "change": "Added explicit identity and prescribed texture/fluid checks. NICE indexed nutrition guidance provides general support but tray verification and specific restrictions require local policy; retain partial.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+        "change": "Retrieved NICE nutrition guidance but full page blocked; local diet orders and meal-check procedure require further review.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Public indexed source excerpts retrieved and inspected on 2026-12-01; no full-text or exhaustive claim validation.",
+        "date": "2026-12-01",
+        "primary": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+        "additional": [],
+        "scope": "Added explicit identity and prescribed texture/fluid checks. NICE indexed nutrition guidance provides general support but tray verification and specific restrictions require local policy; retain partial."
+      }
     },
     {
       "lesson": "weight",
@@ -2383,9 +2437,27 @@
       "lesson": "foodrecord",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-      "change": "Improved food chart wording; NICE full page was inaccessible, detailed check pending.",
-      "educatorApproval": "pending"
+      "source": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
+      "change": "NICE indexed guidance supports inclusion of oral supplements in total intake; facility chart methodology and unknown-intake documentation not independently verified; retain partial.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+        "change": "Improved food chart wording; NICE full page was inaccessible, detailed check pending.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+      ],
+      "verificationEvidence": {
+        "method": "Public indexed source excerpts retrieved and inspected on 2026-12-01; no full-text or exhaustive claim validation.",
+        "date": "2026-12-01",
+        "primary": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
+        "additional": [
+          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+        ],
+        "scope": "NICE indexed guidance supports inclusion of oral supplements in total intake; facility chart methodology and unknown-intake documentation not independently verified; retain partial."
+      }
     },
     {
       "lesson": "studyplan",
