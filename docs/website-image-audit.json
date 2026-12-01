@@ -1,0 +1,1456 @@
+{
+  "date": "2026-12-01",
+  "scope": "All 201 lessons inspected against active renderer. Sourced-image means mapped to a source page with license checked, not confirmed browser load. Generated draft media remains excluded from normal student mode.",
+  "counts": {
+    "no-image": 157,
+    "sourced-image": 19,
+    "text-diagram-only": 25
+  },
+  "lessons": [
+    {
+      "id": "role",
+      "group": "basics",
+      "title": "What does a nurse do?",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "hand",
+      "group": "basics",
+      "title": "Hand hygiene",
+      "status": "no-image",
+      "draft": true
+    },
+    {
+      "id": "ppe",
+      "group": "basics",
+      "title": "Standard precautions",
+      "status": "no-image",
+      "draft": true
+    },
+    {
+      "id": "identity",
+      "group": "basics",
+      "title": "Patient identification",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "heart",
+      "group": "body",
+      "title": "The heart and circulation",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0462_HeartAnatomy.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "lungs",
+      "group": "body",
+      "title": "Breathing and oxygen",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0770_RespiratorySystem_02.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "kidneys",
+      "group": "body",
+      "title": "Kidneys and urine",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0592_KidneyAnatomy_01.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "digestion",
+      "group": "body",
+      "title": "Food and digestion",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0316_DigestiveSystem.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "vitals",
+      "group": "skills",
+      "title": "Vital signs",
+      "status": "no-image",
+      "draft": true
+    },
+    {
+      "id": "pain",
+      "group": "skills",
+      "title": "Pain assessment",
+      "status": "no-image",
+      "draft": true
+    },
+    {
+      "id": "mobility",
+      "group": "skills",
+      "title": "Helping patients move",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "meds",
+      "group": "skills",
+      "title": "Medication safety",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "communication",
+      "group": "shift",
+      "title": "Talking with patients",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "documentation",
+      "group": "shift",
+      "title": "Nursing documentation",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "priorities",
+      "group": "shift",
+      "title": "What to do first",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "placement",
+      "group": "shift",
+      "title": "Preparing for clinical placement",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "consent",
+      "group": "basics",
+      "title": "Consent and dignity",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "sharps",
+      "group": "basics",
+      "title": "Sharps safety",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "isolation",
+      "group": "basics",
+      "title": "Understanding isolation signs",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "privacy",
+      "group": "basics",
+      "title": "Keeping patient information private",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "cells",
+      "group": "body",
+      "title": "Cells and tissues",
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0208_CellAnatomy.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "brain",
+      "group": "body",
+      "title": "The brain and nerves",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0115_BrainStructures.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "skin",
+      "group": "body",
+      "title": "Skin and its protective role",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0810_SkinAnatomy_01.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "muscles",
+      "group": "body",
+      "title": "Bones and muscles",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0801_SkeletalMuscle.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "assessment",
+      "group": "skills",
+      "title": "A simple patient assessment",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "oralcare",
+      "group": "skills",
+      "title": "Mouth care",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "pressure",
+      "group": "skills",
+      "title": "Preventing pressure injuries",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "fluidchart",
+      "group": "skills",
+      "title": "Recording intake and output",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "handover",
+      "group": "shift",
+      "title": "Giving a clear handover",
+      "status": "text-diagram-only",
+      "draft": true
+    },
+    {
+      "id": "falls",
+      "group": "shift",
+      "title": "When a patient falls",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "team",
+      "group": "shift",
+      "title": "Working with the care team",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "reflection",
+      "group": "shift",
+      "title": "Learning from feedback",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "drugnames",
+      "group": "medication",
+      "title": "Medicine names",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "routes",
+      "group": "medication",
+      "title": "How medicines enter the body",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "allergy",
+      "group": "medication",
+      "title": "Allergies and side effects",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "labels",
+      "group": "medication",
+      "title": "Reading medication labels",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "nutrition",
+      "group": "comfort",
+      "title": "Helping with meals",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "hydration",
+      "group": "comfort",
+      "title": "Understanding hydration",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "sleep",
+      "group": "comfort",
+      "title": "Supporting rest and sleep",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "hygiene",
+      "group": "comfort",
+      "title": "Personal hygiene and comfort",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "diabetes",
+      "group": "conditions",
+      "title": "Diabetes",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "hypertension",
+      "group": "conditions",
+      "title": "High blood pressure",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "asthma",
+      "group": "conditions",
+      "title": "Asthma",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "pneumonia",
+      "group": "conditions",
+      "title": "Pneumonia",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "uti",
+      "group": "conditions",
+      "title": "Urinary tract infection",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "anemia",
+      "group": "conditions",
+      "title": "Anemia",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "dehydration",
+      "group": "conditions",
+      "title": "Dehydration",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "constipation",
+      "group": "conditions",
+      "title": "Constipation",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "temp",
+      "group": "assessment2",
+      "title": "Temperature",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "pulse",
+      "group": "assessment2",
+      "title": "Pulse rate",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "rr",
+      "group": "assessment2",
+      "title": "Respiratory rate",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bp",
+      "group": "assessment2",
+      "title": "Blood pressure",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blood_pressure_monitoring.jpg",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": "spo2",
+      "group": "assessment2",
+      "title": "Oxygen saturation",
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Pulox_Pulse_Oximeter.JPG",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": "glucose",
+      "group": "assessment2",
+      "title": "Blood glucose checks",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Glucosemeters.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "edema",
+      "group": "assessment2",
+      "title": "Recognizing swelling",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "conscious",
+      "group": "assessment2",
+      "title": "Alertness and responsiveness",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "antibiotic",
+      "group": "medication",
+      "title": "Antibiotics",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "analgesic",
+      "group": "medication",
+      "title": "Pain-relieving medicines",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "diuretic",
+      "group": "medication",
+      "title": "Diuretics",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "prn",
+      "group": "medication",
+      "title": "As-needed medicines",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "wound",
+      "group": "skills",
+      "title": "Observing wounds",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "specimen",
+      "group": "skills",
+      "title": "Collecting specimens",
+      "status": "no-image",
+      "draft": true
+    },
+    {
+      "id": "bedspace",
+      "group": "comfort",
+      "title": "A safe bedside",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "anxiety",
+      "group": "comfort",
+      "title": "Supporting an anxious patient",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "cbc",
+      "group": "labs",
+      "title": "Complete blood count",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "electrolytes",
+      "group": "labs",
+      "title": "Electrolytes",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "creatinine",
+      "group": "labs",
+      "title": "Creatinine",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "labglucose",
+      "group": "labs",
+      "title": "Laboratory glucose",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "urinalysis",
+      "group": "labs",
+      "title": "Urinalysis",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "culture",
+      "group": "labs",
+      "title": "Understanding cultures",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "labflags",
+      "group": "labs",
+      "title": "Reading a laboratory report",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "labprep",
+      "group": "labs",
+      "title": "Preparing for a lab test",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "preop",
+      "group": "surgical",
+      "title": "Before surgery",
+      "status": "text-diagram-only",
+      "draft": true
+    },
+    {
+      "id": "postop",
+      "group": "surgical",
+      "title": "After surgery",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "dressings",
+      "group": "surgical",
+      "title": "Surgical dressings",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "drains",
+      "group": "surgical",
+      "title": "Understanding surgical drains",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "postmobility",
+      "group": "surgical",
+      "title": "Moving after surgery",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "discharge",
+      "group": "surgical",
+      "title": "Preparing for discharge",
+      "status": "no-image",
+      "draft": true
+    },
+    {
+      "id": "chain",
+      "group": "infection",
+      "title": "How infections spread",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "gloves",
+      "group": "infection",
+      "title": "Using gloves safely",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "cleanaseptic",
+      "group": "infection",
+      "title": "Clean and aseptic technique",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "equipment",
+      "group": "infection",
+      "title": "Cleaning shared equipment",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "linen",
+      "group": "infection",
+      "title": "Handling used linen",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "exposure",
+      "group": "infection",
+      "title": "Reporting an occupational exposure",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "oxygenintro",
+      "group": "skills",
+      "title": "Understanding oxygen therapy",
+      "status": "no-image",
+      "draft": true
+    },
+    {
+      "id": "ivintro",
+      "group": "skills",
+      "title": "Understanding peripheral IV access",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Intravenous_catheter.jpg",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": "catheterintro",
+      "group": "skills",
+      "title": "Understanding urinary catheters",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "bedbath",
+      "group": "comfort",
+      "title": "Helping with a bed bath",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bowelcare",
+      "group": "comfort",
+      "title": "Supporting bowel care",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "childgrowth",
+      "group": "pediatric",
+      "title": "Growth and development",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "childcommunication",
+      "group": "pediatric",
+      "title": "Talking with children",
+      "status": "no-image",
+      "draft": true
+    },
+    {
+      "id": "childvitals",
+      "group": "pediatric",
+      "title": "Children's vital signs",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "childpain",
+      "group": "pediatric",
+      "title": "Pain in children",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "childfluid",
+      "group": "pediatric",
+      "title": "Fluid balance in children",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "childmed",
+      "group": "pediatric",
+      "title": "Medication safety in children",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "childfamily",
+      "group": "pediatric",
+      "title": "Family-centered care",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "childbreath",
+      "group": "pediatric",
+      "title": "Recognizing breathing difficulty in children",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "pregnancy",
+      "group": "maternity",
+      "title": "Understanding pregnancy",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "antenatal",
+      "group": "maternity",
+      "title": "Antenatal appointments",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "labor",
+      "group": "maternity",
+      "title": "Understanding labor",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "postpartum",
+      "group": "maternity",
+      "title": "Care after birth",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "newbornwarm",
+      "group": "maternity",
+      "title": "Keeping a newborn warm",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "feeding",
+      "group": "maternity",
+      "title": "Supporting infant feeding",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "newbornsafety",
+      "group": "maternity",
+      "title": "Safe newborn handling",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "maternalmental",
+      "group": "maternity",
+      "title": "Emotional wellbeing after birth",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "mentalintro",
+      "group": "mental",
+      "title": "Mental health in nursing",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "therapeutic",
+      "group": "mental",
+      "title": "Therapeutic communication",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "depression",
+      "group": "mental",
+      "title": "Understanding depression",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "anxietydisorder",
+      "group": "mental",
+      "title": "Understanding anxiety",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "confusion",
+      "group": "mental",
+      "title": "Confusion and delirium",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "boundaries",
+      "group": "mental",
+      "title": "Professional boundaries",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "endocrine",
+      "group": "body",
+      "title": "Hormones and glands",
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0346_EndocrineSystem_Male2.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "immunity",
+      "group": "body",
+      "title": "The immune system",
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0909_WhiteBloodCells.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "liver",
+      "group": "body",
+      "title": "The liver",
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0616_Liver_Location.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "insulinbasic",
+      "group": "medication",
+      "title": "Understanding insulin",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "anticoag",
+      "group": "medication",
+      "title": "Anticoagulants",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "medrecon",
+      "group": "medication",
+      "title": "Medication reconciliation",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "prevention",
+      "group": "community",
+      "title": "Health promotion",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "screening",
+      "group": "community",
+      "title": "Understanding screening",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "vaccines",
+      "group": "community",
+      "title": "Vaccination basics",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "teachback",
+      "group": "community",
+      "title": "Teaching patients simply",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "homecare",
+      "group": "community",
+      "title": "Safety during home care",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "access",
+      "group": "community",
+      "title": "Barriers to healthcare",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "aging",
+      "group": "older",
+      "title": "Understanding normal aging",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "dementia",
+      "group": "older",
+      "title": "Understanding dementia",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "olderfalls",
+      "group": "older",
+      "title": "Falls prevention in older adults",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "polypharmacy",
+      "group": "older",
+      "title": "Understanding multiple medicines",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "sensory",
+      "group": "older",
+      "title": "Supporting hearing and vision",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "independence",
+      "group": "older",
+      "title": "Supporting independence",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "nutrients",
+      "group": "nutrition2",
+      "title": "Carbohydrates, proteins and fats",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "nutritionrisk",
+      "group": "nutrition2",
+      "title": "Recognizing nutrition risk",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "swallow",
+      "group": "nutrition2",
+      "title": "Swallowing safety",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "dietorders",
+      "group": "nutrition2",
+      "title": "Understanding prescribed diets",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "weight",
+      "group": "nutrition2",
+      "title": "Measuring weight",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "foodrecord",
+      "group": "nutrition2",
+      "title": "Recording food intake",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "emerghelp",
+      "group": "emergency",
+      "title": "Recognizing an emergency",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "chestpain",
+      "group": "emergency",
+      "title": "Recognizing concerning chest pain",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "stroke",
+      "group": "emergency",
+      "title": "Recognizing possible stroke",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "hypoglycemia",
+      "group": "emergency",
+      "title": "Recognizing possible low blood glucose",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "allergicemergency",
+      "group": "emergency",
+      "title": "Recognizing a serious allergic reaction",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "seizure",
+      "group": "emergency",
+      "title": "Recognizing a seizure",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bleeding",
+      "group": "emergency",
+      "title": "Recognizing significant bleeding",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "deterioration",
+      "group": "emergency",
+      "title": "Recognizing deterioration",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "studyplan",
+      "group": "shift",
+      "title": "Planning your final clinical placement",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "prioritization",
+      "group": "shift",
+      "title": "Organizing routine care",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "handoverpractice",
+      "group": "shift",
+      "title": "Preparing a short handover",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "examrevision",
+      "group": "shift",
+      "title": "Preparing for a practical assessment",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "escalationpractice",
+      "group": "emergency",
+      "title": "Practicing escalation",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "orientation",
+      "group": "shift",
+      "title": "Your first day on a new ward",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "workload",
+      "group": "shift",
+      "title": "Managing a busy shift",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "speakingup",
+      "group": "shift",
+      "title": "Speaking up about safety",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "incident",
+      "group": "shift",
+      "title": "Learning from a safety incident",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "wellbeing",
+      "group": "shift",
+      "title": "Building healthy working habits",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "blood",
+      "group": "body",
+      "title": "What is blood made of?",
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0425_Formed_Elements.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "joints",
+      "group": "body",
+      "title": "How joints work",
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0597_KneeAnatomy_Side.png",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "homeostasis",
+      "group": "body",
+      "title": "Keeping the body balanced",
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:105_Negative_Feedback_Loops.jpg",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "microbes",
+      "group": "infection",
+      "title": "What are microorganisms?",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bedmaking",
+      "group": "comfort",
+      "title": "Preparing a clean bed",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "respect",
+      "group": "basics",
+      "title": "Respecting culture and preferences",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "heartfailure",
+      "group": "conditions",
+      "title": "Heart failure",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "copdbasic",
+      "group": "conditions",
+      "title": "COPD",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "vomiting",
+      "group": "conditions",
+      "title": "Nausea and vomiting",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "medforms",
+      "group": "medication",
+      "title": "Tablets, liquids and other medicine forms",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "medunits",
+      "group": "medication",
+      "title": "Understanding medicine units",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "sodiumbasic",
+      "group": "labs",
+      "title": "Understanding sodium",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "potassiumbasic",
+      "group": "labs",
+      "title": "Understanding potassium",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "surgerycomfort",
+      "group": "surgical",
+      "title": "Comfort after surgery",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "play",
+      "group": "pediatric",
+      "title": "Play and comfort in hospital",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "newbornchecks",
+      "group": "maternity",
+      "title": "Understanding newborn observations",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "stress",
+      "group": "mental",
+      "title": "Understanding stress",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "familyeducation",
+      "group": "community",
+      "title": "Involving families in care",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "olderhydration",
+      "group": "older",
+      "title": "Supporting hydration in older adults",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "clinicalnotes",
+      "group": "shift",
+      "title": "Reading the nursing care plan",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "skillcheck",
+      "group": "shift",
+      "title": "Practicing a skill safely",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "emergencycall",
+      "group": "emergency",
+      "title": "Making an emergency call",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "examquestions",
+      "group": "shift",
+      "title": "Reading nursing exam questions",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "askhelp",
+      "group": "shift",
+      "title": "Asking for help as a new nurse",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "startshift",
+      "group": "shift",
+      "title": "Starting your shift",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "endshift",
+      "group": "shift",
+      "title": "Ending your shift",
+      "status": "text-diagram-only",
+      "draft": false
+    },
+    {
+      "id": "feedbacknew",
+      "group": "shift",
+      "title": "Growing through feedback",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bls-recognition",
+      "group": "bls",
+      "title": "Recognizing cardiac arrest",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bls-adult-cpr",
+      "group": "bls",
+      "title": "Adult chest compressions",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bls-breaths",
+      "group": "bls",
+      "title": "Rescue breaths and CPR cycles",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bls-aed",
+      "group": "bls",
+      "title": "Using an AED",
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Automated_external_defibrillator.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "bls-child",
+      "group": "bls",
+      "title": "Child CPR",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bls-infant",
+      "group": "bls",
+      "title": "Infant CPR",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bls-pediatric-breathing",
+      "group": "bls",
+      "title": "Pediatric breathing support and AEDs",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bls-choking-adult",
+      "group": "bls",
+      "title": "Choking in adults and children",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "bls-choking-infant",
+      "group": "bls",
+      "title": "Choking in an infant",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "acls-overview",
+      "group": "acls",
+      "title": "ACLS: how the team responds",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "acls-shockable",
+      "group": "acls",
+      "title": "Shockable rhythms: VF and pulseless VT",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "acls-nonshockable",
+      "group": "acls",
+      "title": "Nonshockable rhythms: asystole and PEA",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "acls-cycle",
+      "group": "acls",
+      "title": "Adult cardiac arrest: understanding the cycle",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "acls-medicines",
+      "group": "acls",
+      "title": "Emergency medicines: recognition only",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "acls-causes",
+      "group": "acls",
+      "title": "Reversible causes of cardiac arrest",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "acls-periarrest",
+      "group": "acls",
+      "title": "Slow and fast rhythms with a pulse",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "acls-rosc",
+      "group": "acls",
+      "title": "After circulation returns",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "code-role",
+      "group": "codepractice",
+      "title": "Your role during a code",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "code-communication",
+      "group": "codepractice",
+      "title": "Communication during resuscitation",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "code-quality",
+      "group": "codepractice",
+      "title": "Helping maintain CPR quality",
+      "status": "no-image",
+      "draft": false
+    },
+    {
+      "id": "code-documentation",
+      "group": "codepractice",
+      "title": "Code recording and debriefing",
+      "status": "no-image",
+      "draft": false
+    }
+  ]
+}
