@@ -59,6 +59,7 @@ async function testView(browser,engine,viewport,base){
   eq(await page.evaluate(()=>document.activeElement?.id),'lesson-search','clear restores search focus');
   eq(await page.locator('.subject-grid .subject-card').count(),5,'five year 1 subject cards');
   eq(await page.locator('.subject-grid .subject-mark').count(),5,'subject icons present');
+  eq(await page.locator('.subject-grid .subject-cover').count(),5,'subject covers present');
   await layout(page,tag+' learning dashboard');
   await click(page,'Continue: Cells and tissues');
   await visible(heading(page,'Cells and tissues'),'first lesson');
@@ -72,6 +73,10 @@ async function testView(browser,engine,viewport,base){
   await visible(page.locator('#lesson-row-cells'),'originating lesson remains visible');
   eq(await page.evaluate(()=>document.activeElement?.id),'lesson-row-cells','return restores lesson focus');
   eq(await page.locator('#module-body').getAttribute('aria-expanded'),'true','originating subject remains expanded');
+  await visible(page.locator('.subject-overview'),'expanded subject overview');
+  await visible(page.getByRole('button',{name:'Continue subject',exact:true}),'continue subject action');
+  await visible(page.getByRole('button',{name:'Practice this subject',exact:true}),'subject practice action');
+  eq(await page.locator('.subject-lesson-item').count(),lessonsForStage('y1').filter(l=>l.group==='body').length,'numbered subject lessons');
   await layout(page,tag+' returned subject');
   await page.locator('#lesson-row-cells').click();
   await visible(heading(page,'Cells and tissues'),'reopen originating lesson');
