@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image denotes a source mapping, not confirmed rendering. Latest batch: ten Commons source pages opened and checked for descriptions, authors, licensing, dimensions and file sizes. Original URLs constructed using filename MD5 prefixes; original image downloads and visual inspection were not performed in this batch. Earlier mappings not independently reverified. Independent educator review and hosted rendering remain pending. Contextual images are not procedure demonstrations or diagnoses of pictured persons.",
+  "scope": "All 201 lessons inventoried against active renderer: 184 sourced image mappings and 17 text-only diagrams; no unmapped lessons. Latest eight Commons file pages checked for source descriptions, authors, licenses, original dimensions and file sizes. ANXIETY.jpg preview retrieved and inspected; other seven original images not downloaded or visually inspected in this batch. Original URLs constructed using filename MD5 prefixes. No full original binary, visual quality, clinical accuracy, or live rendering verification claimed. Some images are contextual rather than procedural; all remain subject to independent educator review. Earlier mappings not independently reverified.",
   "counts": {
-    "no-image": 8,
-    "sourced-image": 176,
+    "no-image": 0,
+    "sourced-image": 184,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -534,8 +534,10 @@
       "id": "prn",
       "group": "medication",
       "title": "As-needed medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hands_hold_a_pack_of_pills_while_preparing_for_medication.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "wound",
@@ -776,8 +778,10 @@
       "id": "bedbath",
       "group": "comfort",
       "title": "Helping with a bed bath",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Plastic_washbasin_bin.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "bowelcare",
@@ -952,22 +956,28 @@
       "id": "depression",
       "group": "mental",
       "title": "Understanding depression",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:NIHR-infographic-depression-young-people.png",
+      "license": "CC BY 4.0"
     },
     {
       "id": "anxietydisorder",
       "group": "mental",
       "title": "Understanding anxiety",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:ANXIETY.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "confusion",
       "group": "mental",
       "title": "Confusion and delirium",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Reality_Orientation_Board.png",
+      "license": "CC0 1.0"
     },
     {
       "id": "boundaries",
@@ -1185,8 +1195,10 @@
       "id": "foodrecord",
       "group": "nutrition2",
       "title": "Recording food intake",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Finished_meal_empty_plate_at_Highgate_Cricket_Club%2C_Crouch_End%2C_plan_view.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "emerghelp",
@@ -1316,8 +1328,10 @@
       "id": "workload",
       "group": "shift",
       "title": "Managing a busy shift",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurses_at_Work.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "speakingup",
@@ -1763,8 +1777,10 @@
       "id": "code-documentation",
       "group": "codepractice",
       "title": "Code recording and debriefing",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Cross-training_between_U_S_Army_Soldiers_and_Medical_Students_(7047830).jpg",
+      "license": "Public domain (US federal government)"
     }
   ]
 }
