@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 76 source mappings; 71/71 packaged in protected Vercel preview dpl_6Rxryb5jdnQoV5b2PxTnmyF2ra53. Five additional Commons source descriptions, authors, dimensions and licenses verified from file pages; binary packaging, visual inspection and browser rendering of new batch pending. Independent educator review pending; generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 81 source mappings; 76/76 packaged in protected Vercel preview dpl_233FCozpunHZMrYtDaPbJX1VDUNC. Five additional Commons file pages checked for descriptions, authors, dimensions and license; source paths derived using Wikimedia filename hash convention. Binary packaging, image-level visual inspection and browser rendering of new batch pending. Independent educator review pending; generated drafts excluded.",
   "counts": {
-    "no-image": 108,
-    "sourced-image": 76,
+    "no-image": 103,
+    "sourced-image": 81,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -301,8 +301,10 @@
       "id": "nutrition",
       "group": "comfort",
       "title": "Helping with meals",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Byoin-shoku_001.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "hydration",
@@ -469,22 +471,28 @@
       "id": "antibiotic",
       "group": "medication",
       "title": "Antibiotics",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Antibiotic_pills.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "analgesic",
       "group": "medication",
       "title": "Pain-relieving medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Panadol_pill_package_closeup.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "diuretic",
       "group": "medication",
       "title": "Diuretics",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Furorese_40_mg_tbl.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "prn",
@@ -926,8 +934,10 @@
       "id": "anticoag",
       "group": "medication",
       "title": "Anticoagulants",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Warfarintablets5-3-1.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "medrecon",
