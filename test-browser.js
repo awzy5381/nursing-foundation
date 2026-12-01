@@ -7,15 +7,18 @@ const path=require('node:path');
 const {chromium,webkit}=require('playwright');
 const {lessons,stages,lessonsForStage}=require('./content.js');
 const root=__dirname;
-const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js']);
-const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8'};
+const reviewRoot=path.join(root,'review-dist');
+const media=JSON.parse(fs.readFileSync(path.join(root,'app.js'),'utf8').match(/const educationalMedia=(\{[^\n]*\});/)[1]);
+const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js',...Object.values(media).map(item=>'/'+item.local)]);
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg'};
+for(const item of Object.values(media))assert.ok(fs.existsSync(path.join(reviewRoot,item.local)),'Run node build-review.js before browser testing: missing '+item.local);
 const server=http.createServer((req,res)=>{
  const url=new URL(req.url,'http://localhost');
  const p=url.pathname;
  if(!allowed.has(p)){res.writeHead(404);res.end();return;}
  const file=p==='/'?'index.html':p.slice(1);
  res.writeHead(200,{'Content-Type':mime[path.extname(file)],'Cache-Control':'no-store'});
- fs.createReadStream(path.join(root,file)).pipe(res);
+ fs.createReadStream(path.join(reviewRoot,file)).pipe(res);
 });
 const views=[{width:320,height:640},{width:360,height:800},{width:390,height:844},{width:768,height:1024},{width:1280,height:800},{width:844,height:390}];
 const out=path.join(root,'browser-test-results');
@@ -130,6 +133,14 @@ async function testView(browser,engine,viewport,base){
   eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).done.includes('cells')),true,'year switching preserves completion');
   // Normal student mode must not load draft generated illustrations.
   await click(page,"Continue: Skin and its protective role");
+  for(const item of Object.values(media)){
+   const response=await ctx.request.get(base+item.local);
+   eq(response.status(),200,'packaged image '+item.local);
+   assert.ok(response.headers()['content-type'].startsWith('image/'),'image response type');checks++;
+  }
+  await page.locator('.educational-media img').waitFor({state:'visible'});
+  await page.waitForFunction(()=>{const img=document.querySelector('.educational-media img');return img&&img.complete&&img.naturalWidth>0});
+  eq(await page.locator('.image-load-warning').isVisible(),false,'skin image successfully displayed');
   eq(await page.locator('main img.generated-visual, main .generated-visual img').count(),0,'draft visual hidden');
   eq(errors.length,0,tag+' JavaScript errors: '+errors.join('; '));
   console.log('PASS '+tag);
