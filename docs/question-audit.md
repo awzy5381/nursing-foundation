@@ -1,56 +1,109 @@
 # Practice bank editorial audit
 
-December 1, 2026. First documented lesson-alignment pass: 50 of 279 items. Revised 50 lesson questions to use realistic scenarios, relevant distractors and clear explanations. Correct answer positions and lesson IDs preserved. The existing lesson is the basis of the review; this is not independent clinical validation or psychometric testing. All questions remain draft.
+December 1, 2026. 101 of 279 items have received documented lesson-alignment editorial review. This batch revises 51 primary questions across medication, laboratory, surgical, infection, pediatric, maternity and mental health nursing. Items draw on their existing lesson, not independent verification of clinical claims. Correct answer positions and lesson IDs are preserved. All content remains draft; educator approval and student piloting remain pending.
 
-- role: lesson-aligned editorial review; educator approval pending.
-- hand: lesson-aligned editorial review; educator approval pending.
-- ppe: lesson-aligned editorial review; educator approval pending.
-- identity: lesson-aligned editorial review; educator approval pending.
-- heart: lesson-aligned editorial review; educator approval pending.
-- lungs: lesson-aligned editorial review; educator approval pending.
-- kidneys: lesson-aligned editorial review; educator approval pending.
-- digestion: lesson-aligned editorial review; educator approval pending.
-- vitals: lesson-aligned editorial review; educator approval pending.
-- meds: lesson-aligned editorial review; educator approval pending.
-- communication: lesson-aligned editorial review; educator approval pending.
-- documentation: lesson-aligned editorial review; educator approval pending.
-- priorities: lesson-aligned editorial review; educator approval pending.
-- consent: lesson-aligned editorial review; educator approval pending.
-- sharps: lesson-aligned editorial review; educator approval pending.
-- isolation: lesson-aligned editorial review; educator approval pending.
-- privacy: lesson-aligned editorial review; educator approval pending.
-- cells: lesson-aligned editorial review; educator approval pending.
-- brain: lesson-aligned editorial review; educator approval pending.
-- skin: lesson-aligned editorial review; educator approval pending.
-- muscles: lesson-aligned editorial review; educator approval pending.
-- assessment: lesson-aligned editorial review; educator approval pending.
-- fluidchart: lesson-aligned editorial review; educator approval pending.
-- handover: lesson-aligned editorial review; educator approval pending.
-- falls: lesson-aligned editorial review; educator approval pending.
-- team: lesson-aligned editorial review; educator approval pending.
-- drugnames: lesson-aligned editorial review; educator approval pending.
-- routes: lesson-aligned editorial review; educator approval pending.
-- allergy: lesson-aligned editorial review; educator approval pending.
-- labels: lesson-aligned editorial review; educator approval pending.
-- nutrition: lesson-aligned editorial review; educator approval pending.
-- sleep: lesson-aligned editorial review; educator approval pending.
-- pneumonia: lesson-aligned editorial review; educator approval pending.
-- uti: lesson-aligned editorial review; educator approval pending.
-- dehydration: lesson-aligned editorial review; educator approval pending.
-- temp: lesson-aligned editorial review; educator approval pending.
-- pulse: lesson-aligned editorial review; educator approval pending.
-- rr: lesson-aligned editorial review; educator approval pending.
-- bp: lesson-aligned editorial review; educator approval pending.
-- glucose: lesson-aligned editorial review; educator approval pending.
-- conscious: lesson-aligned editorial review; educator approval pending.
-- antibiotic: lesson-aligned editorial review; educator approval pending.
-- diuretic: lesson-aligned editorial review; educator approval pending.
-- prn: lesson-aligned editorial review; educator approval pending.
-- wound: lesson-aligned editorial review; educator approval pending.
-- specimen: lesson-aligned editorial review; educator approval pending.
-- cbc: lesson-aligned editorial review; educator approval pending.
-- electrolytes: lesson-aligned editorial review; educator approval pending.
-- creatinine: lesson-aligned editorial review; educator approval pending.
-- labglucose: lesson-aligned editorial review; educator approval pending.
+| Item | Status |
+|---|---|
+| role | lesson-aligned-editorial-review |
+| hand | lesson-aligned-editorial-review |
+| ppe | lesson-aligned-editorial-review |
+| identity | lesson-aligned-editorial-review |
+| heart | lesson-aligned-editorial-review |
+| lungs | lesson-aligned-editorial-review |
+| kidneys | lesson-aligned-editorial-review |
+| digestion | lesson-aligned-editorial-review |
+| vitals | lesson-aligned-editorial-review |
+| meds | lesson-aligned-editorial-review |
+| communication | lesson-aligned-editorial-review |
+| documentation | lesson-aligned-editorial-review |
+| priorities | lesson-aligned-editorial-review |
+| consent | lesson-aligned-editorial-review |
+| sharps | lesson-aligned-editorial-review |
+| isolation | lesson-aligned-editorial-review |
+| privacy | lesson-aligned-editorial-review |
+| cells | lesson-aligned-editorial-review |
+| brain | lesson-aligned-editorial-review |
+| skin | lesson-aligned-editorial-review |
+| muscles | lesson-aligned-editorial-review |
+| assessment | lesson-aligned-editorial-review |
+| fluidchart | lesson-aligned-editorial-review |
+| handover | lesson-aligned-editorial-review |
+| falls | lesson-aligned-editorial-review |
+| team | lesson-aligned-editorial-review |
+| drugnames | lesson-aligned-editorial-review |
+| routes | lesson-aligned-editorial-review |
+| allergy | lesson-aligned-editorial-review |
+| labels | lesson-aligned-editorial-review |
+| nutrition | lesson-aligned-editorial-review |
+| sleep | lesson-aligned-editorial-review |
+| pneumonia | lesson-aligned-editorial-review |
+| uti | lesson-aligned-editorial-review |
+| dehydration | lesson-aligned-editorial-review |
+| temp | lesson-aligned-editorial-review |
+| pulse | lesson-aligned-editorial-review |
+| rr | lesson-aligned-editorial-review |
+| bp | lesson-aligned-editorial-review |
+| glucose | lesson-aligned-editorial-review |
+| conscious | lesson-aligned-editorial-review |
+| antibiotic | lesson-aligned-editorial-review |
+| diuretic | lesson-aligned-editorial-review |
+| prn | lesson-aligned-editorial-review |
+| wound | lesson-aligned-editorial-review |
+| specimen | lesson-aligned-editorial-review |
+| cbc | lesson-aligned-editorial-review |
+| electrolytes | lesson-aligned-editorial-review |
+| creatinine | lesson-aligned-editorial-review |
+| labglucose | lesson-aligned-editorial-review |
+| analgesic | lesson-aligned-editorial-review |
+| urinalysis | lesson-aligned-editorial-review |
+| culture | lesson-aligned-editorial-review |
+| labflags | lesson-aligned-editorial-review |
+| labprep | lesson-aligned-editorial-review |
+| preop | lesson-aligned-editorial-review |
+| postop | lesson-aligned-editorial-review |
+| dressings | lesson-aligned-editorial-review |
+| drains | lesson-aligned-editorial-review |
+| postmobility | lesson-aligned-editorial-review |
+| discharge | lesson-aligned-editorial-review |
+| chain | lesson-aligned-editorial-review |
+| gloves | lesson-aligned-editorial-review |
+| cleanaseptic | lesson-aligned-editorial-review |
+| equipment | lesson-aligned-editorial-review |
+| linen | lesson-aligned-editorial-review |
+| exposure | lesson-aligned-editorial-review |
+| childgrowth | lesson-aligned-editorial-review |
+| childcommunication | lesson-aligned-editorial-review |
+| childvitals | lesson-aligned-editorial-review |
+| childpain | lesson-aligned-editorial-review |
+| childfluid | lesson-aligned-editorial-review |
+| childmed | lesson-aligned-editorial-review |
+| childfamily | lesson-aligned-editorial-review |
+| childbreath | lesson-aligned-editorial-review |
+| pregnancy | lesson-aligned-editorial-review |
+| antenatal | lesson-aligned-editorial-review |
+| labor | lesson-aligned-editorial-review |
+| postpartum | lesson-aligned-editorial-review |
+| newbornwarm | lesson-aligned-editorial-review |
+| feeding | lesson-aligned-editorial-review |
+| newbornsafety | lesson-aligned-editorial-review |
+| maternalmental | lesson-aligned-editorial-review |
+| mentalintro | lesson-aligned-editorial-review |
+| therapeutic | lesson-aligned-editorial-review |
+| depression | lesson-aligned-editorial-review |
+| anxietydisorder | lesson-aligned-editorial-review |
+| confusion | lesson-aligned-editorial-review |
+| boundaries | lesson-aligned-editorial-review |
+| insulinbasic | lesson-aligned-editorial-review |
+| anticoag | lesson-aligned-editorial-review |
+| medrecon | lesson-aligned-editorial-review |
+| microbes | lesson-aligned-editorial-review |
+| medforms | lesson-aligned-editorial-review |
+| medunits | lesson-aligned-editorial-review |
+| sodiumbasic | lesson-aligned-editorial-review |
+| potassiumbasic | lesson-aligned-editorial-review |
+| surgerycomfort | lesson-aligned-editorial-review |
+| play | lesson-aligned-editorial-review |
+| newbornchecks | lesson-aligned-editorial-review |
+| stress | lesson-aligned-editorial-review |
 
-Remaining: 130 primary questions, 81 revision questions, 18 scenarios (229 items). Earlier question edits are not counted as independently reviewed in this register. Full reference checks, independent educator review and student piloting remain outstanding.
+Remaining: 79 primary lesson questions, 81 revision questions and 18 scenarios (178 total). No new clinical claims or lessons are intended. Full reference validation and question piloting remain outstanding.
