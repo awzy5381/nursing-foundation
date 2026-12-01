@@ -9,8 +9,9 @@ Open index.html in a browser, or run python -m http.server 8000 in this director
 ## First version
 
 - Year pathway: select Year 1, Year 2, Year 3, Year 4 or New nurse. Learn, Practice and Progress show only the selected stage; change year anytime without losing progress. Suggested structure, not an official university curriculum.
-- Learn: 153 original three-minute lessons in eighteen modules (nursing basics, the body, basic skills, first shift, medication basics, comfort and daily care, common conditions, patient observations, basic laboratory tests, medical-surgical care, infection prevention, children's nursing, maternity and newborn care, mental health basics, community nursing, older adult care, nutrition basics, recognizing emergencies).
-- Practice: 153 single-best-answer questions with explanations and lesson links; quick ten-question practice, module quizzes and retry missed questions.
+- Learn: 180 original three-minute lessons in eighteen modules (nursing basics, the body, basic skills, first shift, medication basics, comfort and daily care, common conditions, patient observations, basic laboratory tests, medical-surgical care, infection prevention, children's nursing, maternity and newborn care, mental health basics, community nursing, older adult care, nutrition basics, recognizing emergencies).
+- Practice: 180 single-best-answer questions with explanations and lesson links; quick ten-question practice, module quizzes and retry missed questions.
+- Plain-language definitions for selected unfamiliar terms, one-tap completion and next lesson in curriculum order.
 - Fifteen original simplified educational diagrams.
 - Six fictional clinical scenarios in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
 - Progress: completed lessons, answered questions, accuracy on most recent answers; reset option.
@@ -22,7 +23,7 @@ Draft teaching material; qualified nursing educator review is required before pu
 
 ## Next steps
 
-Add short lessons for infection control, physiology, patient assessment, comfort, nutrition, medication basics and placement readiness. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
+Initial 180-lesson draft target reached. Prioritize plain-language editing, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
 
 ## Verify
 
