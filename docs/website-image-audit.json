@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against the active renderer. This batch added 11 picture mappings to previously text-diagram-only lessons, preserving original diagrams in the source. Commons description pages checked for attribution, license, original dimensions and size; original CBC and blank care-plan images retrieved and visually inspected, other originals not inspected. No full binary packaging, live rendering or independent clinical review claimed. Earlier mappings not independently reverified. Clinical and personality rights review pending.",
+  "scope": "All 201 lessons have one unique sourced-picture mapping; original text teaching diagrams remain in source. Final 17 Commons file-description pages checked for license, author, dimensions, relevance and file size. Two images in first sub-batch (CBC and blank care plan) visually retrieved; other originals not visually reviewed. Several are contextual equipment or team photographs, not validated technique demonstrations. Full download, exact-byte duplicate detection, runtime rendering, clinical appropriateness, personality rights and deployment verification remain outstanding; earlier metadata not independently reverified.",
   "counts": {
     "no-image": 0,
-    "sourced-image": 195,
-    "text-diagram-only": 6
+    "sourced-image": 201,
+    "text-diagram-only": 0
   },
   "lessons": [
     {
@@ -263,8 +263,10 @@
       "id": "handover",
       "group": "shift",
       "title": "Giving a clear handover",
-      "status": "text-diagram-only",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Lt._Col._Wendie_Skala%2C_left%2C_a_chief_nurse_with_the_455th_Expeditionary_Aeromedical_Evacuation_Squadron%2C_tells_Army_medics_about_training_and_transfer_procedures_for_patients_at_Bagram_Airfield_130822-F-IW762-003.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "falls",
@@ -288,8 +290,10 @@
       "id": "reflection",
       "group": "shift",
       "title": "Learning from feedback",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Soft_Skill_Training_for_nursing_students.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "drugnames",
@@ -1087,8 +1091,10 @@
       "id": "teachback",
       "group": "community",
       "title": "Teaching patients simply",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Doctor_advises_patient.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "homecare",
@@ -1283,8 +1289,10 @@
       "id": "deterioration",
       "group": "emergency",
       "title": "Recognizing deterioration",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hospital_Patient_Monitor_(17239884329).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "studyplan",
@@ -1596,15 +1604,19 @@
       "id": "startshift",
       "group": "shift",
       "title": "Starting your shift",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Staff_of_the_Hospital.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "endshift",
       "group": "shift",
       "title": "Ending your shift",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurses_on_the_frontlines_against_COVID-19.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "feedbacknew",
