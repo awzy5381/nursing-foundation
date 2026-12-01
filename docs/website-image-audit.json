@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 113 source mappings. 106/106 confirmed packaged in protected preview dpl_CeRzddmNN9VqWMH3V5DXhK3ox7R1. Three additional Commons file metadata pages checked for authors, dimensions, licenses and subject; original paths computed with MD5. Binary packaging for later mappings, image-level visual inspection, browser rendering and independent educator review pending. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 116 source mappings. 106/106 confirmed packaged in protected preview dpl_CeRzddmNN9VqWMH3V5DXhK3ox7R1; 113-image build processing at start of pass. Three additional original file descriptions, dimensions, authors and copyright licenses checked on Commons. Original paths computed by filename MD5. Prescription bottle has limited original resolution and source reports patient details obscured; pixel-level inspection, rights/privacy review, packaging and browser checks pending. Historical simulation photo is not current technique instruction. Independent educator review pending. Generated drafts excluded.",
   "counts": {
-    "no-image": 71,
-    "sourced-image": 113,
+    "no-image": 68,
+    "sourced-image": 116,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -124,8 +124,10 @@
       "id": "documentation",
       "group": "shift",
       "title": "Nursing documentation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Princess_Alexandra_Hospital_nurse_with_mobile_computer_work_station.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "priorities",
@@ -304,8 +306,10 @@
       "id": "labels",
       "group": "medication",
       "title": "Reading medication labels",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Walgreens_Prescription_Bottle.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "nutrition",
@@ -1527,8 +1531,10 @@
       "id": "bls-pediatric-breathing",
       "group": "bls",
       "title": "Pediatric breathing support and AEDs",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:US_Navy_071219-N-4649C-057_Hospitalman_Nicholas_Ullrich_performs_artificial_ventilation_on_a_baby_mannequin_during_a_training_evolution_at_the_U.S._Naval_Hospital_Yokosuka,_Japan.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "bls-choking-adult",
