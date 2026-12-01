@@ -39,15 +39,23 @@ async function testView(browser,engine,viewport,base){
   await page.goto(base,{waitUntil:'load'});
   await visible(heading(page,'Choose your nursing year'),'year picker');
   await layout(page,tag+' picker');
+  eq(await page.locator('.year-card').count(),5,'five redesigned year cards');
+  eq(await page.locator('.year-card .stage-mark').count(),5,'five decorative year marks');
   eq(await page.locator('nav button').count(),3,'exactly three main tabs');
   await page.keyboard.press('Tab');
   eq(await page.evaluate(()=>document.activeElement?.textContent),'Skip to content','keyboard skip link');
   await page.keyboard.press('Enter');
   eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
   await click(page,'Year 1 · Foundations');
+  await visible(page.locator('.learning-hero'),'redesigned learning hero');
+  eq(await page.locator('.subject-grid .subject-card').count(),5,'five year 1 subject cards');
+  eq(await page.locator('.subject-grid .subject-mark').count(),5,'subject icons present');
+  await layout(page,tag+' learning dashboard');
   await click(page,'Continue: Cells and tissues');
   await visible(heading(page,'Cells and tissues'),'first lesson');
   await layout(page,tag+' lesson');
+  eq(await page.locator('.key-points li').count(),3,'three styled key points');
+  await visible(page.locator('.lesson-example'),'lesson example');
   // Returning to the year should preserve the subject and focus the originating lesson.
   await click(page,'← Year lessons');
   await visible(page.locator('#lesson-row-cells'),'originating lesson remains visible');
@@ -61,7 +69,7 @@ async function testView(browser,engine,viewport,base){
   await page.reload({waitUntil:'load'});
   await visible(heading(page,'Small lessons. Real confidence.'),'restore stage');
   eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).done.includes('cells')),true,'saved lesson survives reload');
-  await click(page,'Practice');await click(page,'Review anatomy');
+  await click(page,'Practice');await visible(page.locator('.practice-hero'),'quick quiz banner');await layout(page,tag+' practice home');await click(page,'Review anatomy');
   const item=require('./content.js').anatomyReview[0];
   await click(page,item.question[1][item.question[2]]);
   await visible(page.getByText('Correct!',{exact:true}),'feedback');
@@ -72,6 +80,8 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Exit practice');
   await click(page,'Progress');
   await visible(heading(page,'Your progress'),'progress');
+  eq(await page.locator('.progress-overview .stat-card').count(),3,'three redesigned statistics');
+  eq(await page.locator('.progress-subject').count(),5,'year one progress cards');
   await layout(page,tag+' progress');
   // Every resuscitation pathway is reached by real visible navigation.
   for(const [id,group,n] of [['y2','bls',9],['y4','acls',8],['grad','codepractice',4]]){
