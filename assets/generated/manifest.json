@@ -1,0 +1,62 @@
+{
+  "blood": {
+    "src": "assets/generated/blood.webp",
+    "alt": "Conceptual 3D view of red and white blood cells and platelets. Relative sizes are illustrative.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "skin": {
+    "src": "assets/generated/skin.webp",
+    "alt": "Conceptual skin cross-section showing the surface, deeper tissue and fat below the skin.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "bp": {
+    "src": "assets/generated/bp.webp",
+    "alt": "An upper-arm cuff and electronic blood pressure monitor. The displayed numbers are illustrative only.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "digestion": {
+    "src": "assets/generated/digestion.webp",
+    "alt": "Conceptual 3D view of the digestive organs.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "ivintro": {
+    "src": "assets/generated/ivintro.webp",
+    "alt": "Illustrative peripheral IV site with a dressing. Not a placement or maintenance guide.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "hand": {
+    "src": "assets/generated/hand.webp",
+    "alt": "Hands being washed under running water. Not a complete hand hygiene technique guide.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "pain": {
+    "src": "assets/generated/pain.webp",
+    "alt": "A nurse speaking with a patient about discomfort.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "vitals": {
+    "src": "assets/generated/vitals.webp",
+    "alt": "A nurse checking a patient at the bedside. Monitor readings are illustrative.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "oxygenintro": {
+    "src": "assets/generated/oxygenintro.webp",
+    "alt": "A patient wearing an oxygen face mask. No device settings or treatment guidance are implied.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  },
+  "glucose": {
+    "src": "assets/generated/glucose.webp",
+    "alt": "An illustrative handheld glucose meter showing a sample reading, with a test strip. The reading is not a target or a testing guide.",
+    "review": "pending",
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+  }
+}

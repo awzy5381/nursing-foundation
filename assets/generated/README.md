@@ -1,0 +1,3 @@
+# Generated visual pilot
+
+Ten WebP image files are prepared in a separate asset package and have not been uploaded to this repository. Copy the package's assets/generated directory here to enable the images. The app prefers these files when present and falls back to existing illustrations or text when absent. Do not treat AI images as real clinical photographs. Each image is marked pending qualified nursing educator review. Review the labels, anatomy, proportions, equipment and any numerical display before publication. The archive contains individual image files and a manifest; no deployment is authorized by this code change.

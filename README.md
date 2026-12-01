@@ -32,6 +32,10 @@ December 1, 2026 (second pass): reassigned 33 lessons to more relevant reading p
 
 Revised 39 existing lesson questions with clearer stems and more relevant alternatives. Added twelve short fictional cases, including Year 1 and new-nurse cases. No new menu or advanced clinical management. The changes are educational drafts, not externally validated exam items.
 
+## Generated visual pilot
+
+Ten lesson image slots are ready for high-quality generated WebP assets. Binary files are prepared separately and have not been committed; missing assets fall back safely to the existing lesson visuals or text. All generated images are draft educational material, labeled as AI-generated, and require qualified educator review. See `assets/generated/README.md`.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.

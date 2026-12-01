@@ -78,3 +78,16 @@ for(const stage of ['y1','y2','y3','y4','grad']){
 }
 console.log('PASS: scenario navigation for all five pathways');
 console.log('PASS: year selection, lesson progression, all five revision pathways, year isolation, progress preservation, quiz scoring, missed-question retry and practice navigation');
+
+// Generated image pilot: linked lesson IDs, accessible labels, and graceful missing-file fallback.
+assert.equal(check('Object.keys(generatedVisuals).length'),10);
+for(const id of check('Object.keys(generatedVisuals)')){
+ assert.ok(check("lessons.some(l=>l.id==="+JSON.stringify(id)+")"));
+ check("openLesson("+JSON.stringify(id)+")");
+ const img=walk(main).find(n=>n.tagName==='img'&&n.src==='assets/generated/'+id+'.webp');
+ assert.ok(img);assert.ok(img.alt);assert.equal(img.loading,'lazy');
+ assert.ok(walk(main).some(n=>n.textContent.includes('AI-generated teaching visual')));
+ img.events.error();
+ assert.ok(!walk(main).some(n=>n.tagName==='img'&&n.src==='assets/generated/'+id+'.webp'&&!n.hidden)||walk(main).some(n=>n.hidden&&n.children.includes(img)));
+}
+console.log('PASS: generated visual pilot mapping, alternative text and missing-file fallback');
