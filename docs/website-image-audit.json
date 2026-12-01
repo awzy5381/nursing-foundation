@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inspected against active renderer. Sourced-image means mapped to a source page with license checked, not confirmed browser load. Generated draft media remains excluded from normal student mode.",
+  "scope": "All 201 lessons inspected against active renderer. Sourced-image means mapped to a source page; full browser rendering is not implied. Eleven new source descriptions and licenses checked against Wikimedia Commons file pages. Generated drafts remain excluded from normal student mode.",
   "counts": {
-    "no-image": 157,
-    "sourced-image": 19,
-    "text-diagram-only": 25
+    "no-image": 149,
+    "sourced-image": 30,
+    "text-diagram-only": 22
   },
   "lessons": [
     {
@@ -18,8 +18,10 @@
       "id": "hand",
       "group": "basics",
       "title": "Hand hygiene",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Hand_washing_with_soap.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "ppe",
@@ -138,8 +140,10 @@
       "id": "sharps",
       "group": "basics",
       "title": "Sharps safety",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Sharps_container.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "isolation",
@@ -321,15 +325,19 @@
       "id": "asthma",
       "group": "conditions",
       "title": "Asthma",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0620_Lungs_NormalvsInflamedAirway.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "pneumonia",
       "group": "conditions",
       "title": "Pneumonia",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0994_Pneumonia.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "uti",
@@ -363,8 +371,10 @@
       "id": "temp",
       "group": "assessment2",
       "title": "Temperature",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Thermometer_(Digital).png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "pulse",
@@ -621,8 +631,10 @@
       "id": "oxygenintro",
       "group": "skills",
       "title": "Understanding oxygen therapy",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Nasal_Cannula_(Adult).png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "ivintro",
@@ -637,8 +649,10 @@
       "id": "catheterintro",
       "group": "skills",
       "title": "Understanding urinary catheters",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Closed_Urinary_Drainage.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bedbath",
@@ -714,8 +728,10 @@
       "id": "pregnancy",
       "group": "maternity",
       "title": "Understanding pregnancy",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0747_Pregnancy.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "antenatal",
@@ -728,8 +744,10 @@
       "id": "labor",
       "group": "maternity",
       "title": "Understanding labor",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Stages_of_Childbirth.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "postpartum",
@@ -1000,8 +1018,10 @@
       "id": "stroke",
       "group": "emergency",
       "title": "Recognizing possible stroke",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0836_Stroke.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "hypoglycemia",
@@ -1167,8 +1187,10 @@
       "id": "copdbasic",
       "group": "conditions",
       "title": "COPD",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0343_Emphysema.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "vomiting",
