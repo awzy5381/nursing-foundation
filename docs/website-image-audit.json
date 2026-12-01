@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Last nine Commons source descriptions, dimensions, authors and licenses checked. Local packaging, browser rendering and independent educator review pending for these nine. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 67 source mappings; 64/64 previously packaged in protected Vercel preview, 3 additional source descriptions, dimensions and licenses checked; local packaging and browser rendering of new batch pending. AI-generated drafts excluded; independent educator review pending.",
   "counts": {
-    "no-image": 120,
-    "sourced-image": 64,
+    "no-image": 117,
+    "sourced-image": 67,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -36,8 +36,10 @@
       "id": "identity",
       "group": "basics",
       "title": "Patient identification",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Patient_Identification.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "heart",
@@ -492,8 +494,10 @@
       "id": "specimen",
       "group": "skills",
       "title": "Collecting specimens",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medical_sampling_equipment.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bedspace",
@@ -975,8 +979,10 @@
       "id": "dementia",
       "group": "older",
       "title": "Understanding dementia",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Alzheimers_Disease.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "olderfalls",
