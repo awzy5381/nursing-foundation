@@ -1,5 +1,5 @@
 {
-  "scope": "201 lesson editorial records; this batch checked 29 lessons against retrieved indexed public HTML excerpts, not full guideline text. Historical audit statuses are not independently reproduced in this batch. All educator approvals and local protocol reviews pending.",
+  "scope": "All 201 lesson records have targeted or partial reference-check status. This batch genuinely inspected public HTML search excerpts for ten lessons, including the final eight previously editorial-only records. Other historical statuses are not independently reproduced by this pass. No independent clinical, procedural, or local-policy approval.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -76,10 +76,30 @@
     {
       "lesson": "linen",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
-      "change": "Retained the existing basic linen-handling precautions; broader linen source remains to be checked.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html",
+      "change": "CDC laundry and bedding and environmental-control recommendations support minimizing agitation and designated containers, preventing contamination of staff and environment. Local PPE and container handling rules apply.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+        "change": "Retained the existing basic linen-handling precautions; broader linen source remains to be checked.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html",
+        "https://www.cdc.gov/infection-control/hcp/isolation-precautions/prevention.html"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html",
+        "additional": [
+          "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html",
+          "https://www.cdc.gov/infection-control/hcp/isolation-precautions/prevention.html"
+        ],
+        "scope": "CDC laundry and bedding and environmental-control recommendations support minimizing agitation and designated containers, preventing contamination of staff and environment. Local PPE and container handling rules apply."
+      }
     },
     {
       "lesson": "exposure",
@@ -1267,10 +1287,28 @@
     {
       "lesson": "independence",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/9-1-assessing-functional-ability",
+      "change": "OpenStax functional ability passage supports supplying items and appropriate supervision for daily activities; NIA dementia-specific caregiving passage supports balancing independence and assistance. NIA context is not generalized as a dementia diagnosis.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nia.nih.gov/alzheimers/publication/grooming-and-dressing"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/9-1-assessing-functional-ability",
+        "additional": [
+          "https://www.nia.nih.gov/alzheimers/publication/grooming-and-dressing"
+        ],
+        "scope": "OpenStax functional ability passage supports supplying items and appropriate supervision for daily activities; NIA dementia-specific caregiving passage supports balancing independence and assistance. NIA context is not generalized as a dementia diagnosis."
+      }
     },
     {
       "lesson": "surgerycomfort",
@@ -1810,10 +1848,28 @@
     {
       "lesson": "conscious",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
-      "change": "Aligned wording with existing emergency lesson; dedicated source verification pending.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.resus.org.uk/library/abcde-approach",
+      "change": "RCUK ABCDE approach (updated July 2024), initial assessment and disability excerpts: early escalation, new confusion and depressed consciousness; abnormal breathing in an unresponsive person requires the BLS response.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+        "change": "Aligned wording with existing emergency lesson; dedicated source verification pending.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://www.resus.org.uk/library/abcde-approach",
+        "additional": [
+          "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+        ],
+        "scope": "RCUK ABCDE approach (updated July 2024), initial assessment and disability excerpts: early escalation, new confusion and depressed consciousness; abnormal breathing in an unresponsive person requires the BLS response."
+      }
     },
     {
       "lesson": "wound",
@@ -1862,10 +1918,28 @@
     {
       "lesson": "bedspace",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/9-1-assessing-functional-ability",
+      "change": "OpenStax functional ability excerpt supports accessible call bell and essential items; FDA bed-rail safety page supports individualized assessment and monitoring, not universal use.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.fda.gov/medical-devices/hospital-beds/guide-bed-safety-bed-rails-hospitals-nursing-homes-and-home-health-care-facts"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/9-1-assessing-functional-ability",
+        "additional": [
+          "https://www.fda.gov/medical-devices/hospital-beds/guide-bed-safety-bed-rails-hospitals-nursing-homes-and-home-health-care-facts"
+        ],
+        "scope": "OpenStax functional ability excerpt supports accessible call bell and essential items; FDA bed-rail safety page supports individualized assessment and monitoring, not universal use."
+      }
     },
     {
       "lesson": "anxiety",
@@ -2038,10 +2112,28 @@
     {
       "lesson": "nutrients",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/nutrition.html",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-4-requirements-for-human-life",
+      "change": "OpenStax energy-yielding nutrient and amino acid passage plus MedlinePlus dietary fats explanation support basic functions including fat-soluble vitamin absorption.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/nutrition.html",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://medlineplus.gov/ency/patientinstructions/000104.htm"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-4-requirements-for-human-life",
+        "additional": [
+          "https://medlineplus.gov/ency/patientinstructions/000104.htm"
+        ],
+        "scope": "OpenStax energy-yielding nutrient and amino acid passage plus MedlinePlus dietary fats explanation support basic functions including fat-soluble vitamin absorption."
+      }
     },
     {
       "lesson": "nutritionrisk",
@@ -2055,9 +2147,27 @@
       "lesson": "swallow",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-      "change": "Clarified signs and safe response; further dysphagia-specific source verification needed.",
-      "educatorApproval": "pending"
+      "source": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+      "change": "ASHA adult dysphagia excerpts confirm wet voice, coughing, silent aspiration and individual evaluation before texture changes. The immediate response to unsafe feeding and local emergency/escalation pathway need independent protocol verification.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+        "change": "Clarified signs and safe response; further dysphagia-specific source verification needed.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.asha.org/Practice-Portal/Clinical-Topics/Adult-Dysphagia/"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+        "additional": [
+          "https://www.asha.org/Practice-Portal/Clinical-Topics/Adult-Dysphagia/"
+        ],
+        "scope": "ASHA adult dysphagia excerpts confirm wet voice, coughing, silent aspiration and individual evaluation before texture changes. The immediate response to unsafe feeding and local emergency/escalation pathway need independent protocol verification."
+      }
     },
     {
       "lesson": "dietorders",
@@ -2138,10 +2248,28 @@
     {
       "lesson": "examrevision",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.nmc.org.uk/standards/guidance/supporting-information-for-our-education-and-training-standards/simulated-practice-learning/",
+      "change": "NMC simulated practice learning excerpt supports supervised repetition, evaluation, feedback and reflection. Educational guidance only; local assessment and authorization remain institution-specific.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nmc.org.uk/standards/guidance/supporting-information-on-indirect-supervision/"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/guidance/supporting-information-for-our-education-and-training-standards/simulated-practice-learning/",
+        "additional": [
+          "https://www.nmc.org.uk/standards/guidance/supporting-information-on-indirect-supervision/"
+        ],
+        "scope": "NMC simulated practice learning excerpt supports supervised repetition, evaluation, feedback and reflection. Educational guidance only; local assessment and authorization remain institution-specific."
+      }
     },
     {
       "lesson": "orientation",
@@ -2206,10 +2334,30 @@
     {
       "lesson": "wellbeing",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod5/10.html",
+      "change": "NIOSH nurse fatigue material supports rest breaks and fatigue-related error risks; broader support-seeking and hydration advice remains general wellness guidance rather than a verified occupational protocol.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html",
+        "https://www.cdc.gov/niosh/fatigue/about/"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod5/10.html",
+        "additional": [
+          "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html",
+          "https://www.cdc.gov/niosh/fatigue/about/"
+        ],
+        "scope": "NIOSH nurse fatigue material supports rest breaks and fatigue-related error risks; broader support-seeking and hydration advice remains general wellness guidance rather than a verified occupational protocol."
+      }
     },
     {
       "lesson": "blood",
@@ -2284,10 +2432,32 @@
     {
       "lesson": "microbes",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/microbiology/pages/1-summary",
+      "change": "OpenStax microbiology chapter summary and introductions support diverse microbes, beneficial and harmful roles, acellular viruses; CDC antibiotic stewardship confirms antibiotics treat selected bacterial infections, not viruses. Infection-prevention procedures remain local.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/microbiology/pages/1-introduction",
+        "https://openstax.org/books/microbiology/pages/4-introduction",
+        "https://www.cdc.gov/antibiotic-use/about/"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/microbiology/pages/1-summary",
+        "additional": [
+          "https://openstax.org/books/microbiology/pages/1-introduction",
+          "https://openstax.org/books/microbiology/pages/4-introduction",
+          "https://www.cdc.gov/antibiotic-use/about/"
+        ],
+        "scope": "OpenStax microbiology chapter summary and introductions support diverse microbes, beneficial and harmful roles, acellular viruses; CDC antibiotic stewardship confirms antibiotics treat selected bacterial infections, not viruses. Infection-prevention procedures remain local."
+      }
     },
     {
       "lesson": "bedmaking",
@@ -2366,10 +2536,28 @@
     {
       "lesson": "examquestions",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://nclex.com/prepare",
+      "change": "NCLEX official preparation page confirms sample questions and exam tutorial resources; NCSBN 2026 test plan identifies content categories and clinical judgment. The lesson's question-reading strategy is general study advice, not a clinical recommendation or a validated test-taking method. No affiliation or equivalence to NCLEX claimed.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.ncsbn.org/publications/2026-nclex-rn-test-plan"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "date": "2026-12-01",
+        "primary": "https://nclex.com/prepare",
+        "additional": [
+          "https://www.ncsbn.org/publications/2026-nclex-rn-test-plan"
+        ],
+        "scope": "NCLEX official preparation page confirms sample questions and exam tutorial resources; NCSBN 2026 test plan identifies content categories and clinical judgment. The lesson's question-reading strategy is general study advice, not a clinical recommendation or a validated test-taking method. No affiliation or equivalence to NCLEX claimed."
+      }
     },
     {
       "lesson": "askhelp",

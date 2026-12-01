@@ -25,3 +25,7 @@ Run 46600153766: all Node content and DOM navigation tests passed. Browser tests
 ## Verified browser test results — December 1, 2026
 
 GitHub Actions run [46601203837](https://github.com/awzy5381/nursing-foundation/actions/runs/46601203837) on commit `70920df79b12f28a45a9733f5e0f185f93628141` completed successfully. All Node content and DOM tests passed. Playwright passed 456 browser assertions across all 12 combinations: Chromium and WebKit at 320×640, 360×800, 390×844, 768×1024, 1280×800 and 844×390. This verifies the automated smoke-test paths, not every screen or accessibility criterion. Physical-device, manual screen-reader, educator review, complete source verification, image review, and human learner pilot remain outstanding. No deployment.
+
+## Subsequent browser run
+
+GitHub Actions run [46603033350](https://github.com/awzy5381/nursing-foundation/actions/runs/46603033350) on commit `a70dde24a8feb637905db46ec499371645491b31` completed successfully. This predates the final initial reference pass; new content changes require their own CI run. All 201 lessons have recorded targeted or partial source-check status after the final initial pass, not clinical approval. No deployment.

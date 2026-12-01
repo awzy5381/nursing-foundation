@@ -91,3 +91,5 @@ Medication/laboratory reference recheck: 11 lessons checked, 10 records updated;
 Anatomy and nursing fundamentals source pass: 21 lesson references checked in scoped public HTML/indexed passages; 13 targeted checks and 8 partial checks. 16 records updated, including five wording refinements. All previous practice items retained. Clinical educator and local procedure review pending.
 
 Specialty and professional practice reference pass: 29 lessons checked against indexed HTML excerpts, 23 lesson records updated. 11 targeted and 18 partial checks; remaining editorial-only records: 8. Not a full-text clinical validation or local-policy approval.
+
+Final initial source pass: all 201 lessons now have recorded targeted or partial reference-check status. Ten records rechecked using public HTML search excerpts, including the final eight editorial-only records and two partial safety lessons. All 306 practice items retained. Historical checks are not independently reproduced; full validation and local procedures remain pending.
