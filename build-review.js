@@ -2,9 +2,12 @@
 // Create a local or protected review candidate; never deploy or expose it publicly.
 const fs=require('node:fs');
 const path=require('node:path');
+const crypto=require('node:crypto');
 const files=['index.html','style.css','content.js','app.js'];
 const root=__dirname;
 const dest=path.join(root,'review-dist');
+// Keep successful downloads in an already ignored directory so interrupted builds can resume.
+const cache=path.join(root,'node_modules','.nursing-foundation-media-cache');
 const content=require('./content.js');
 const app=fs.readFileSync(path.join(root,'app.js'),'utf8');
 function readMap(name){const match=app.match(new RegExp('const '+name+'=(\\{[^\\n]*\\});'));if(!match)throw Error(name+' missing');return JSON.parse(match[1]);}
@@ -13,6 +16,7 @@ const media=readMap('educationalMedia');
 if(content.lessons.length!==201||content.lessons.filter(l=>l.group==='body'&&media[l.id]).length!==14)throw Error('Curriculum or anatomy image coverage changed; review first.');
 if(Object.values(drafts).some(item=>item.review!=='pending'))throw Error('Draft image status changed; review packaging rules.');
 if(new Set(Object.values(media).map(item=>item.src)).size!==Object.keys(media).length)throw Error('Duplicate source image');
+if(new Set(Object.values(media).map(item=>item.local)).size!==Object.keys(media).length)throw Error('Duplicate local image path');
 if(fs.existsSync(dest))throw Error('review-dist already exists. Move or remove it explicitly before rebuilding.');
 function isImage(bytes,name){return name.endsWith('.png')?bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])):name.endsWith('.jpg')&&bytes[0]===255&&bytes[1]===216&&bytes[2]===255;}
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
@@ -33,22 +37,48 @@ async function fetchImage(url){
  }
  throw Error('Image download retry exhausted');
 }
+function validImage(bytes,name){return bytes.length>8&&bytes.length<=10*1024*1024&&isImage(bytes,name);}
+async function getImage(item){
+ const key=crypto.createHash('sha256').update(item.src).digest('hex')+path.extname(item.local);
+ const file=path.join(cache,key);
+ if(fs.existsSync(file)){
+  const bytes=fs.readFileSync(file);
+  if(validImage(bytes,item.local))return {bytes,cached:true};
+  fs.unlinkSync(file);
+ }
+ const res=await fetchImage(item.src);
+ const bytes=Buffer.from(await res.arrayBuffer());
+ if(!validImage(bytes,item.local))throw Error('Unexpected image size or format');
+ const temp=file+'.'+process.pid+'.tmp';
+ try{fs.writeFileSync(temp,bytes,{flag:'wx'});fs.renameSync(temp,file);}
+ finally{if(fs.existsSync(temp))fs.unlinkSync(temp);}
+ return {bytes,cached:false};
+}
 async function run(){
- fs.mkdirSync(dest);for(const file of files)fs.copyFileSync(path.join(root,file),path.join(dest,file));
- fs.mkdirSync(path.join(dest,'assets/educational'),{recursive:true});
- let count=0;const failures=[];
+ // Validate every destination and source before starting downloads.
  for(const [id,item] of Object.entries(media)){
   if(!/^assets\/educational\/[a-z0-9-]+\.(png|jpg)$/.test(item.local)||!item.src.startsWith('https://upload.wikimedia.org/wikipedia/commons/'))throw Error('Invalid image mapping: '+id);
+ }
+ fs.mkdirSync(cache,{recursive:true});
+ let count=0;let reused=0;const failures=[];const packed=[];
+ for(const [id,item] of Object.entries(media)){
   try{
-   const res=await fetchImage(item.src);
-   const bytes=Buffer.from(await res.arrayBuffer());
-   if(bytes.length>10*1024*1024||!isImage(bytes,item.local))throw Error('Unexpected image size or format');
-   fs.writeFileSync(path.join(dest,item.local),bytes);count++;console.log('PACKED '+id+' '+bytes.length+' bytes');
+   const {bytes,cached}=await getImage(item);
+   packed.push({item,bytes});count++;if(cached)reused++;
+   console.log((cached?'CACHED ':'DOWNLOADED ')+id+' '+bytes.length+' bytes');
   }catch(err){failures.push(id);console.error('IMAGE NOT PACKED '+id+': '+err.message);}
  }
- console.log('EDUCATIONAL IMAGE PACKAGING: '+count+'/'+Object.keys(media).length+' original files.');
- // Do not silently claim a complete locally hosted image build.
- if(failures.length)throw Error('Missing image binaries: '+failures.join(', ')+'. Review build incomplete.');
+ console.log('EDUCATIONAL IMAGE PACKAGING: '+count+'/'+Object.keys(media).length+' original files available; '+reused+' reused from cache.');
+ if(failures.length)throw Error('Missing image binaries: '+failures.join(', ')+'. Successful files cached; rerun to resume. No review-dist created.');
+ // Publish the local candidate only after all image files have been collected.
+ const stage=fs.mkdtempSync(path.join(cache,'review-stage-'));
+ try{
+  for(const file of files)fs.copyFileSync(path.join(root,file),path.join(stage,file));
+  fs.mkdirSync(path.join(stage,'assets/educational'),{recursive:true});
+  for(const {item,bytes} of packed)fs.writeFileSync(path.join(stage,item.local),bytes);
+  if(fs.existsSync(dest))throw Error('review-dist already exists; refusing to replace it.');
+  fs.renameSync(stage,dest);
+ }finally{if(fs.existsSync(stage))fs.rmSync(stage,{recursive:true,force:true});}
  console.log('Protected review candidate ready. No unapproved generated pictures included.');
 }
 run().catch(err=>{console.error(err.message);process.exitCode=1;});
