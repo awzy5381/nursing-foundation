@@ -113,3 +113,7 @@ A manually uploaded four-file Vercel deployment was created from source revision
 Project dashboard: https://vercel.com/fawwaz5381-8944s-projects/nursing-foundation
 
 Review URL: https://nursing-foundation.vercel.app
+
+## Visual redesign — December 1, 2026
+
+Reworked the year selector, learning dashboard, subject cards, lesson reading, practice home, answer choices and progress screens into a cohesive responsive visual system. Custom decorative CSS/SVG interface icons, color-coded stages, clearer visual hierarchy, larger touch controls, numbered lesson takeaways and subject progress meters. No new clinical images, external fonts or dependencies; pending image assets remain excluded. All existing button labels, stage isolation and learning progress are retained. Adapted JavaScript regression suite: 1,908 content assertions and 366 navigation assertions passed. Real-browser matrix extended to cover the redesigned screens; actual fresh browser execution remains outstanding because repository cloning is blocked by DNS in the execution environment. This is a restricted review candidate, not clinical approval.
