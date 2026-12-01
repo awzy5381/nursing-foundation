@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons have editorial audit records; historical source-check statuses are prior records, not independently reproduced by this pass. Eleven medication/laboratory records have new claim-scoped evidence from inspected public HTML or indexed passages. Independent educator approval remains pending.",
+  "scope": "201 lesson editorial records. This batch adds claim-scoped evidence from retrieved public HTML and search excerpts for 21 anatomy/basic nursing lessons. Earlier audit statuses are historical and not independently reproduced by this pass. Independent educator and local protocol review pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -494,10 +494,24 @@
     {
       "lesson": "temp",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "partial-reference-check",
       "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "HTML temperature measurement section identified; comparison across measurement sites and clinical escalation require additional procedure-specific verification.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+        "additional": [],
+        "scope": "HTML temperature measurement section identified; comparison across measurement sites and clinical escalation require additional procedure-specific verification."
+      }
     },
     {
       "lesson": "pulse",
@@ -1123,10 +1137,24 @@
     {
       "lesson": "heart",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "HTML heart anatomy, ventricular outflow and pulmonary circulation; basic right/left circulation supported. Clinical assessment caveat is not a procedural protocol.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+        "additional": [],
+        "scope": "HTML heart anatomy, ventricular outflow and pulmonary circulation; basic right/left circulation supported. Clinical assessment caveat is not a procedural protocol."
+      }
     },
     {
       "lesson": "lungs",
@@ -1158,26 +1186,72 @@
     {
       "lesson": "vitals",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "HTML vital sign overview and measurement section supports terminology; no universal thresholds introduced.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+        "additional": [],
+        "scope": "HTML vital sign overview and measurement section supports terminology; no universal thresholds introduced."
+      }
     },
     {
       "lesson": "pain",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/30-summary",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/30-4-pain-assessment",
+      "change": "HTML subjective assessment and PQRSTU passage supports location, character, onset and pain severity; nonverbal assessment when required.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/30-summary",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/30-4-pain-assessment",
+        "additional": [],
+        "scope": "HTML subjective assessment and PQRSTU passage supports location, character, onset and pain severity; nonverbal assessment when required."
+      }
     },
     {
       "lesson": "mobility",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+      "change": "Indexed transfer preparation, additional personnel and equipment; mobility assessment and assistance passages corroborate the lesson.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility"
+      ],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "additional": [
+          "https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility"
+        ],
+        "scope": "Indexed transfer preparation, additional personnel and equipment; mobility assessment and assistance passages corroborate the lesson."
+      }
     },
     {
       "lesson": "communication",
@@ -1230,34 +1304,94 @@
     {
       "lesson": "cells",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
-      "change": "Improved tissue definition; source claim check remains pending.",
-      "educatorApproval": "pending"
+      "change": "Indexed structural organization chapter and chapter review; cell/tissue/organ hierarchy and tissue cooperation checked.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+        "change": "Improved tissue definition; source claim check remains pending.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+        "additional": [],
+        "scope": "Indexed structural organization chapter and chapter review; cell/tissue/organ hierarchy and tissue cooperation checked."
+      }
     },
     {
       "lesson": "brain",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "change": "HTML CNS overview; brain and spinal cord functions. Emergency safety caveat retained from existing curriculum, not independently assessed by this anatomy chapter.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+        "additional": [],
+        "scope": "HTML CNS overview; brain and spinal cord functions. Emergency safety caveat retained from existing curriculum, not independently assessed by this anatomy chapter."
+      }
     },
     {
       "lesson": "skin",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-chapter-review",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+      "change": "Indexed skin functions passage supports barrier and temperature regulation. Skin-tone-specific assessment remains outside the anatomy reference.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-chapter-review",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+        "additional": [],
+        "scope": "Indexed skin functions passage supports barrier and temperature regulation. Skin-tone-specific assessment remains outside the anatomy reference."
+      }
     },
     {
       "lesson": "muscles",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems",
+      "change": "Indexed skeletal muscle interactions and chapter introductions support movement and skeletal framework; movement restrictions remain patient-specific.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-introduction"
+      ],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems",
+        "additional": [
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-introduction"
+        ],
+        "scope": "Indexed skeletal muscle interactions and chapter introductions support movement and skeletal framework; movement restrictions remain patient-specific."
+      }
     },
     {
       "lesson": "assessment",
@@ -1270,10 +1404,24 @@
     {
       "lesson": "oralcare",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/clinical-nursing-skills",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+      "change": "HTML oral hygiene and independent participation passages; dysphagia-specific oral-care precautions need a separate clinical reference.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/clinical-nursing-skills",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+        "additional": [],
+        "scope": "HTML oral hygiene and independent participation passages; dysphagia-specific oral-care precautions need a separate clinical reference."
+      }
     },
     {
       "lesson": "fluidchart",
@@ -1342,10 +1490,30 @@
     {
       "lesson": "hygiene",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/clinical-nursing-skills",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
+      "change": "Indexed hygiene practice and personal preference material plus HTML assistance section. Local bathing and safety procedures still apply.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/clinical-nursing-skills",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/7-2-factors-influencing-personal-hygiene",
+        "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+      ],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
+        "additional": [
+          "https://openstax.org/books/clinical-nursing-skills/pages/7-2-factors-influencing-personal-hygiene",
+          "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+        ],
+        "scope": "Indexed hygiene practice and personal preference material plus HTML assistance section. Local bathing and safety procedures still apply."
+      }
     },
     {
       "lesson": "edema",
@@ -1366,18 +1534,46 @@
     {
       "lesson": "wound",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/clinical-nursing-skills",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/8-summary",
+      "change": "Indexed chapter summary supports assessment, documentation and wound care role. Detailed wound-infection signs and dressing procedure still need targeted verification.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/clinical-nursing-skills",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/8-summary",
+        "additional": [],
+        "scope": "Indexed chapter summary supports assessment, documentation and wound care role. Detailed wound-infection signs and dressing procedure still need targeted verification."
+      }
     },
     {
       "lesson": "specimen",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/clinical-nursing-skills",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen",
+      "change": "Indexed urine collection and container-labeling passage; other specimen types and identity discrepancy handling remain local and require specific guidance.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/clinical-nursing-skills",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen",
+        "additional": [],
+        "scope": "Indexed urine collection and container-labeling passage; other specimen types and identity discrepancy handling remain local and require specific guidance."
+      }
     },
     {
       "lesson": "bedspace",
@@ -1406,10 +1602,24 @@
     {
       "lesson": "oxygenintro",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/clinical-nursing-skills",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
+      "change": "Indexed oxygen administration passage supports monitoring before/during/after care. Oxygen target selection and fire safety need separate policy/guideline verification.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/clinical-nursing-skills",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
+        "additional": [],
+        "scope": "Indexed oxygen administration passage supports monitoring before/during/after care. Oxygen target selection and fire safety need separate policy/guideline verification."
+      }
     },
     {
       "lesson": "ivintro",
@@ -1422,10 +1632,24 @@
     {
       "lesson": "bedbath",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/clinical-nursing-skills",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+      "change": "HTML supervised hygiene assistance and stable-patient bed-bath example; consent, positioning and skin-assessment procedure not fully reproduced.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/clinical-nursing-skills",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+        "additional": [],
+        "scope": "HTML supervised hygiene assistance and stable-patient bed-bath example; consent, positioning and skin-assessment procedure not fully reproduced."
+      }
     },
     {
       "lesson": "bowelcare",
@@ -1438,18 +1662,50 @@
     {
       "lesson": "endocrine",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "Indexed chapter review and introduction describe hormones, glucose regulation and metabolism.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "additional": [],
+        "scope": "Indexed chapter review and introduction describe hormones, glucose regulation and metabolism."
+      }
     },
     {
       "lesson": "immunity",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
+      "change": "Indexed CDC vaccine mechanism and skin barrier source support the basic immune-defense concept. Full immune-system chapter and infection-specific precautions remain to be checked.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      ],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
+        "additional": [
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+        ],
+        "scope": "Indexed CDC vaccine mechanism and skin barrier source support the basic immune-defense concept. Full immune-system chapter and infection-specific precautions remain to be checked."
+      }
     },
     {
       "lesson": "liver",
@@ -1590,26 +1846,72 @@
     {
       "lesson": "blood",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
-      "change": "Added plasma to complete beginner overview; detailed source check remains pending.",
-      "educatorApproval": "pending"
+      "change": "HTML blood composition and chapter review; plasma and formed elements, oxygen transport and defense.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+        "change": "Added plasma to complete beginner overview; detailed source check remains pending.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+        "additional": [],
+        "scope": "HTML blood composition and chapter review; plasma and formed elements, oxygen transport and defense."
+      }
     },
     {
       "lesson": "joints",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+      "change": "HTML synovial joint types and ligament support, indexed classification chapter; joint movement differs by type.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints"
+      ],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+        "additional": [
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints"
+        ],
+        "scope": "HTML synovial joint types and ligament support, indexed classification chapter; joint movement differs by type."
+      }
     },
     {
       "lesson": "homeostasis",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+      "change": "HTML negative-feedback and temperature-regulation passages support the core concept; body fluid regulation is a related teaching example.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+        "additional": [],
+        "scope": "HTML negative-feedback and temperature-regulation passages support the core concept; body fluid regulation is a related teaching example."
+      }
     },
     {
       "lesson": "microbes",
@@ -1622,10 +1924,24 @@
     {
       "lesson": "bedmaking",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/clinical-nursing-skills",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
+      "change": "Indexed hygiene chapter identifies bed making as part of daily nursing care. Linen handling and call-bell procedure still need specific source check.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/clinical-nursing-skills",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
+        "additional": [],
+        "scope": "Indexed hygiene chapter identifies bed making as part of daily nursing care. Linen handling and call-bell procedure still need specific source check."
+      }
     },
     {
       "lesson": "respect",

@@ -87,3 +87,5 @@ December 1, 2026: [GitHub Actions run 46601203837](https://github.com/awzy5381/n
 Common-condition source recheck: nine references opened, three lessons revised, six targeted checks and three partial checks recorded. Full independent educator review remains pending.
 
 Medication/laboratory reference recheck: 11 lessons checked, 10 records updated; 10 targeted checks and one partial check. Evidence and limitations are documented in the clinical audit ledger. No added questions, lessons or deployment.
+
+Anatomy and nursing fundamentals source pass: 21 lesson references checked in scoped public HTML/indexed passages; 13 targeted checks and 8 partial checks. 16 records updated, including five wording refinements. All previous practice items retained. Clinical educator and local procedure review pending.
