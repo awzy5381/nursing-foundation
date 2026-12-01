@@ -21,3 +21,7 @@ Playwright browser checks prepared for Chromium and WebKit at six viewport sizes
 ## First CI attempt
 
 Run 46600153766: all Node content and DOM navigation tests passed. Browser tests were skipped because ubuntu-latest resolved to Ubuntu 26.04, unsupported by the pinned Playwright 1.58.2 browser installer. Pin the runner to Ubuntu 24.04; a successful browser run is still required. No deployment.
+
+## Verified browser test results — December 1, 2026
+
+GitHub Actions run [46601203837](https://github.com/awzy5381/nursing-foundation/actions/runs/46601203837) on commit `70920df79b12f28a45a9733f5e0f185f93628141` completed successfully. All Node content and DOM tests passed. Playwright passed 456 browser assertions across all 12 combinations: Chromium and WebKit at 320×640, 360×800, 390×844, 768×1024, 1280×800 and 844×390. This verifies the automated smoke-test paths, not every screen or accessibility criterion. Physical-device, manual screen-reader, educator review, complete source verification, image review, and human learner pilot remain outstanding. No deployment.

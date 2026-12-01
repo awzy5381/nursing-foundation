@@ -34,3 +34,7 @@ Record device/browser, tasks passed, problems and retest result. A qualified nur
 ## Automated browser checks
 
 Run `node test.js`, `node test-navigation.js` and `node test-browser.js` with Playwright installed. The browser script serves only the local HTML, CSS and JavaScript during testing. Verify its results before scheduling human testing. Include the dedicated BLS/ACLS/code-practice sections in the learner tasks. Draft images are intentionally hidden in normal mode; only test them in the authorized local visual-review workflow after the files are available.
+
+## Automated preflight result
+
+December 1, 2026: [run 46601203837](https://github.com/awzy5381/nursing-foundation/actions/runs/46601203837) passed 456 automated browser assertions across 12 configurations. The automated preflight is complete for the tested paths; the human usability tasks and actual-device checks above have not been performed.

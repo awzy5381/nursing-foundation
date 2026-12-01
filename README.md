@@ -79,3 +79,7 @@ Initial 180-lesson draft target reached. All five learning stages have received 
 ## Verify
 
 Run `node test.js`, `node test-navigation.js`, `node --check content.js` and `node --check app.js`. The navigation test uses a lightweight DOM harness, not a real browser; physical-device and accessibility testing are separate.
+
+## Verified browser results
+
+December 1, 2026: [GitHub Actions run 46601203837](https://github.com/awzy5381/nursing-foundation/actions/runs/46601203837) passed all existing Node tests and 456 actual-browser assertions across all 12 Chromium/WebKit viewport combinations. The previous installation failure was resolved by pinning Ubuntu 24.04. Manual device/accessibility checks and clinical approval remain outstanding. No website deployment.
