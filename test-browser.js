@@ -85,7 +85,7 @@ async function testView(browser,engine,viewport,base){
   await page.reload({waitUntil:'load'});
   await visible(heading(page,'Small lessons. Real confidence.'),'restore stage');
   eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).done.includes('cells')),true,'saved lesson survives reload');
-  await click(page,'Practice');await visible(page.locator('.practice-hero'),'quick quiz banner');await layout(page,tag+' practice home');await click(page,'Review anatomy');
+  await click(page,'Practice');await visible(page.locator('.practice-hero'),'quick quiz banner');await visible(page.locator('.practice-overview'),'practice summary');eq(await page.locator('.practice-activity').count(),2,'two practice activities');await layout(page,tag+' practice home');await click(page,'Review anatomy');
   const item=require('./content.js').anatomyReview[0];
   await click(page,item.question[1][item.question[2]]);
   await visible(page.getByText('Correct!',{exact:true}),'feedback');
@@ -112,7 +112,18 @@ async function testView(browser,engine,viewport,base){
    await layout(page,tag+' '+group);
    await click(page,'Exit practice');
    await click(page,'Start resuscitation scenarios · 2');
-   await visible(page.locator('main .eyebrow'),group+' scenario');
+   await visible(page.locator('.scenario-story'),group+' scenario');
+   await visible(page.locator('.quiz-tracker'),group+' progress tracker');
+   const cases=require('./content.js').scenariosForStage(id).filter(c=>lessons.find(l=>l.id===c.lesson).group===group);
+   await click(page,cases[0].question[1][(cases[0].question[2]+1)%3]);
+   await click(page,'Next question →');
+   await click(page,cases[1].question[1][cases[1].question[2]]);
+   await click(page,'Finish practice');
+   await visible(page.locator('.result-ring'),'score ring');
+   eq(await page.locator('.missed-topic').count(),1,'one missed scenario');
+   await layout(page,tag+' results');
+   await click(page,'Retry this session’s missed questions');
+   await visible(heading(page,cases[0].question[0]),'retry missed scenario');
    await click(page,'Exit practice');
   }
   await click(page,'Change year');await click(page,'Year 1 · Foundations');
