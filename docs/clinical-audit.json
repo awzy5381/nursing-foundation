@@ -1,5 +1,5 @@
 {
-  "scope": "201 editorial lesson records. Latest batch rechecked temperature, laboratory glucose and mental health communication using public indexed excerpts. Three moved to targeted status; 42 remain partial. Historical checks not independently reproduced. Educator approval and local procedural validation pending.",
+  "scope": "201 lesson records; latest batch checked IV safety, oxygen and wound observation using public indexed excerpts. 161 targeted and 40 partial. Historical checks not independently reproduced; educator approval and local procedure validation pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -1961,26 +1961,30 @@
       "lesson": "wound",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
-      "change": "Full HTML surgical incision guidance lines 102–113 supports increasing redness, pain, drainage and swelling; CDC SSI indexed excerpt supports fever. Applies to surgical incisions; detailed dressing procedure and non-surgical wound categories remain unverified.",
+      "source": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/surgical-wounds-and-preventing-infections/",
+      "change": "NHS indexed surgical wound guidance supports reporting pus and infection signs; prior MedlinePlus supports surgical incision observations. General non-surgical wound types and dressing procedures remain unverified; retain partial.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://openstax.org/books/clinical-nursing-skills/pages/8-summary",
-        "change": "Indexed chapter summary supports assessment, documentation and wound care role. Detailed wound-infection signs and dressing procedure still need targeted verification.",
+        "source": "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
+        "change": "Full HTML surgical incision guidance lines 102–113 supports increasing redness, pain, drainage and swelling; CDC SSI indexed excerpt supports fever. Applies to surgical incisions; detailed dressing procedure and non-surgical wound categories remain unverified.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://www.cdc.gov/surgical-site-infections/index.html"
+        "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
+        "https://www.cdc.gov/surgical-site-infections/index.html",
+        "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/preventing-surgical-wound-infections"
       ],
       "verificationEvidence": {
-        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "method": "Public indexed excerpts inspected on 2026-12-01; no exhaustive full-text validation claimed.",
         "date": "2026-12-01",
-        "primary": "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
+        "primary": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/surgical-wounds-and-preventing-infections/",
         "additional": [
-          "https://www.cdc.gov/surgical-site-infections/index.html"
+          "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
+          "https://www.cdc.gov/surgical-site-infections/index.html",
+          "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/preventing-surgical-wound-infections"
         ],
-        "scope": "Full HTML surgical incision guidance lines 102–113 supports increasing redness, pain, drainage and swelling; CDC SSI indexed excerpt supports fever. Applies to surgical incisions; detailed dressing procedure and non-surgical wound categories remain unverified."
+        "scope": "NHS indexed surgical wound guidance supports reporting pus and infection signs; prior MedlinePlus supports surgical incision observations. General non-surgical wound types and dressing procedures remain unverified; retain partial."
       }
     },
     {
@@ -2088,59 +2092,71 @@
     {
       "lesson": "oxygenintro",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.kentcht.nhs.uk/leaflet/home-oxygen-treatment-and-your-safety/",
-      "change": "Full NHS HTML last edited April 29, 2026, lines 94–119 supports oxygen-enhanced combustion and ignition precautions in home setting. BTS indexed excerpt supports target-directed oxygen but full article returned 403; ward-specific oxygen equipment and emergency policies still outstanding.",
+      "status": "targeted-source-check",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531304/",
+      "change": "BTS indexed recommendations support adult target-directed oxygen, monitoring and escalation; device and flow documentation supported by BTS guideline excerpts. Previous NHS home oxygen reference supports fire safety. Local emergency and equipment procedures remain outside verification.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
-        "change": "Indexed oxygen administration passage supports monitoring before/during/after care. Oxygen target selection and fire safety need separate policy/guideline verification.",
+        "source": "https://www.kentcht.nhs.uk/leaflet/home-oxygen-treatment-and-your-safety/",
+        "change": "Full NHS HTML last edited April 29, 2026, lines 94–119 supports oxygen-enhanced combustion and ignition precautions in home setting. BTS indexed excerpt supports target-directed oxygen but full article returned 403; ward-specific oxygen equipment and emergency policies still outstanding.",
         "date": "2026-12-01"
       },
       "additionalSources": [
+        "https://www.kentcht.nhs.uk/leaflet/home-oxygen-treatment-and-your-safety/",
         "https://thorax.bmj.com/content/72/Suppl_1/ii1",
-        "https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/"
+        "https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/",
+        "https://doi.org/10.1136/THORAXJNL-2016-209729",
+        "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/emergency-oxygen/"
       ],
       "verificationEvidence": {
-        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "method": "Public indexed excerpts inspected on 2026-12-01; no exhaustive full-text validation claimed.",
         "date": "2026-12-01",
-        "primary": "https://www.kentcht.nhs.uk/leaflet/home-oxygen-treatment-and-your-safety/",
+        "primary": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531304/",
         "additional": [
+          "https://www.kentcht.nhs.uk/leaflet/home-oxygen-treatment-and-your-safety/",
           "https://thorax.bmj.com/content/72/Suppl_1/ii1",
-          "https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/"
+          "https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/",
+          "https://doi.org/10.1136/THORAXJNL-2016-209729",
+          "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/emergency-oxygen/"
         ],
-        "scope": "Full NHS HTML last edited April 29, 2026, lines 94–119 supports oxygen-enhanced combustion and ignition precautions in home setting. BTS indexed excerpt supports target-directed oxygen but full article returned 403; ward-specific oxygen equipment and emergency policies still outstanding."
+        "scope": "BTS indexed recommendations support adult target-directed oxygen, monitoring and escalation; device and flow documentation supported by BTS guideline excerpts. Previous NHS home oxygen reference supports fire safety. Local emergency and equipment procedures remain outside verification."
       }
     },
     {
       "lesson": "ivintro",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
-      "change": "Full Sussex NHS extravasation leaflet lines 240–261 describes neonatal extravasation recognition and stopping infusion; adult NHS leaflet indexed excerpt also supports stopping infusion but full adult page returned 502. Adult peripheral noradrenaline guidance excerpt prohibits flushing suspected extravasation. Retain student-level escalation, no general advanced procedure instructions or automatic device removal.",
+      "status": "targeted-source-check",
+      "source": "https://www2.healthservice.hse.ie/organisation/nqpsd/pst/safety-supplements/preventing-extravasation-tissue-infiltration-injury/",
+      "change": "HSE indexed guidance supports recognition, prompt cessation and avoiding flushing or removing the cannula; student role and facility protocol remain explicit.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
         "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
-        "change": "Clarified signs of inflammation and device problems; infiltration and extravasation protocols require local guidance.",
+        "change": "Full Sussex NHS extravasation leaflet lines 240–261 describes neonatal extravasation recognition and stopping infusion; adult NHS leaflet indexed excerpt also supports stopping infusion but full adult page returned 502. Adult peripheral noradrenaline guidance excerpt prohibits flushing suspected extravasation. Retain student-level escalation, no general advanced procedure instructions or automatic device removal.",
         "date": "2026-12-01"
       },
       "additionalSources": [
+        "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
         "https://www.uhsussex.nhs.uk/resources/extravasation/",
         "https://www.asph.nhs.uk/leaflets/3736-intravenous-therapy-leaflet-adult-extravasation",
-        "https://guidelines.fhft.nhs.uk/Intensive_Care-Cardiovascular-Peripheral_Noradrenaline"
+        "https://guidelines.fhft.nhs.uk/Intensive_Care-Cardiovascular-Peripheral_Noradrenaline",
+        "https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/",
+        "https://www.nhsfife.org/services/all-services/patient-advice/infiltration-and-extravasation/"
       ],
       "verificationEvidence": {
-        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "method": "Public indexed excerpts inspected on 2026-12-01; no exhaustive full-text validation claimed.",
         "date": "2026-12-01",
-        "primary": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "primary": "https://www2.healthservice.hse.ie/organisation/nqpsd/pst/safety-supplements/preventing-extravasation-tissue-infiltration-injury/",
         "additional": [
+          "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
           "https://www.uhsussex.nhs.uk/resources/extravasation/",
           "https://www.asph.nhs.uk/leaflets/3736-intravenous-therapy-leaflet-adult-extravasation",
-          "https://guidelines.fhft.nhs.uk/Intensive_Care-Cardiovascular-Peripheral_Noradrenaline"
+          "https://guidelines.fhft.nhs.uk/Intensive_Care-Cardiovascular-Peripheral_Noradrenaline",
+          "https://www.rch.org.au/clinicalguide/guideline_index/Peripheral_Extravasation_Injuries/",
+          "https://www.nhsfife.org/services/all-services/patient-advice/infiltration-and-extravasation/"
         ],
-        "scope": "Full Sussex NHS extravasation leaflet lines 240–261 describes neonatal extravasation recognition and stopping infusion; adult NHS leaflet indexed excerpt also supports stopping infusion but full adult page returned 502. Adult peripheral noradrenaline guidance excerpt prohibits flushing suspected extravasation. Retain student-level escalation, no general advanced procedure instructions or automatic device removal."
+        "scope": "HSE indexed guidance supports recognition, prompt cessation and avoiding flushing or removing the cannula; student role and facility protocol remain explicit."
       }
     },
     {
