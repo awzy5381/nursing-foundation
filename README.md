@@ -12,7 +12,7 @@ Open index.html in a browser, or run python -m http.server 8000 in this director
 - Learn: 180 original three-minute lessons in eighteen modules (nursing basics, the body, basic skills, first shift, medication basics, comfort and daily care, common conditions, patient observations, basic laboratory tests, medical-surgical care, infection prevention, children's nursing, maternity and newborn care, mental health basics, community nursing, older adult care, nutrition basics, recognizing emergencies).
 - Practice: 180 single-best-answer questions with explanations and lesson links; quick ten-question practice, module quizzes and retry missed questions.
 - Plain-language definitions for selected unfamiliar terms, one-tap completion and next lesson in curriculum order.
-- Thirty-eight simplified teaching visuals (including three original anatomical schematics).
+- Thirty-eight simplified teaching visuals (including nine original labeled teaching schematics).
 - Fourteen additional Year 1 anatomy revision questions, twenty Year 2 revision questions, twenty Year 3 revision questions, fifteen Year 4 revision questions, and twelve new-nurse revision questions; these do not change the main question progress statistics.
 - Six fictional clinical scenarios in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
 - Progress: completed lessons, answered questions, accuracy on most recent answers; reset option.
@@ -21,6 +21,10 @@ Open index.html in a browser, or run python -m http.server 8000 in this director
 ## Clinical and content guardrails
 
 Draft teaching material; qualified nursing educator review is required before public release. References are further-reading links, not a claim of formal clinical validation. Do not copy licensed diagrams, questions or textbook passages. No procedural sign-off, patient-specific diagnosis, medication dose recommendations or advanced ICU management. Local policy, instructor guidance and professional scope supersede educational examples. No identifiable patient data should be entered or stored.
+
+## Reference and visual audit
+
+December 1, 2026: replaced fifteen broad references with specific MedlinePlus and OpenStax reading pages. Added six original labeled diagrams for digestion, blood, skin, blood pressure, glucose regulation and placental exchange. The visuals replace flow diagrams for those same lessons, so the number of illustrated lessons remains 38. This is a targeted reference and visual improvement, not a full clinical or source-link audit.
 
 ## Next steps
 
