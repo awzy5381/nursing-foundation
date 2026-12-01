@@ -148,3 +148,21 @@ check("changeStage('y4')");assert.equal(searchResults().hidden,true);search().va
 assert.ok(walk(searchResults()).some(n=>n.className==='finder-result'));
 assert.equal(walk(main).filter(n=>n.className==='summary-tile').length,3);
 console.log('PASS: scoped lesson search, clear and focus, reader context and next lesson, dashboard summary and year isolation');
+
+ // Subject covers and expanded overview preserve learning position.
+check("changeStage('y1')");
+assert.equal(walk(main).filter(n=>n.className==='subject-cover').length,5);
+assert.equal(check('new Set(Object.values(subjectMarks).map(x=>x[0])).size'),21);
+walk(main).find(n=>n.id==='module-body').click();
+assert.ok(walk(main).some(n=>n.className==='subject-overview'));
+assert.equal(walk(main).filter(n=>n.className==='subject-lesson-item').length,check("subjectsForStage('y1').find(g=>g.id==='body').lessons.length"));
+assert.ok(walk(main).some(n=>n.className==='lesson-number'&&n.textContent==='01'));
+assert.ok(walk(main).some(n=>n.className==='subject-lesson-item'&&n.dataset.complete==='true'));
+const nextBody=check("subjectsForStage('y1').find(g=>g.id==='body').lessons.find(l=>!state.done.includes(l.id))?.id||subjectsForStage('y1').find(g=>g.id==='body').lessons[0].id");
+click('Continue subject');assert.equal(check('current'),nextBody);
+click('← Year lessons');assert.equal(focused.id,'lesson-row-'+nextBody);
+click('Practice this subject');assert.equal(check('view'),'practice');
+assert.ok(check("quizIds.every(id=>lessons.find(l=>l.id===id).group==='body')"));
+assert.equal(check('quizIds.length'),check("subjectsForStage('y1').find(g=>g.id==='body').lessons.length"));
+click('Exit practice');
+console.log('PASS: subject covers, unique symbols, numbered lesson rows, continue subject and scoped practice');
