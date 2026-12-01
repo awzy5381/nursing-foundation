@@ -79,15 +79,23 @@ for(const stage of ['y1','y2','y3','y4','grad']){
 console.log('PASS: scenario navigation for all five pathways');
 console.log('PASS: year selection, lesson progression, all five revision pathways, year isolation, progress preservation, quiz scoring, missed-question retry and practice navigation');
 
-// Generated image pilot: linked lesson IDs, accessible labels, and graceful missing-file fallback.
-assert.equal(check('Object.keys(generatedVisuals).length'),10);
+// No unreviewed images in normal student mode. Preview only on the local machine.
+assert.equal(check('Object.keys(generatedVisuals).length'),21);
+assert.equal(check('new Set(Object.values(generatedVisuals).map(x=>x.src)).size'),21);
+assert.equal(check("shouldShowGenerated('blood')"),false);
+check("window.location={hostname:'example.org',protocol:'https:',search:'?visualPreview=1'}");
+assert.equal(check("shouldShowGenerated('blood')"),false);
+check("window.location={hostname:'localhost',protocol:'http:',search:'?visualPreview=1'}");
 for(const id of check('Object.keys(generatedVisuals)')){
  assert.ok(check("lessons.some(l=>l.id==="+JSON.stringify(id)+")"));
+ assert.equal(check("shouldShowGenerated("+JSON.stringify(id)+")"),true);
  check("openLesson("+JSON.stringify(id)+")");
  const img=walk(main).find(n=>n.tagName==='img'&&n.src==='assets/generated/'+id+'.webp');
  assert.ok(img);assert.ok(img.alt);assert.equal(img.loading,'lazy');
- assert.ok(walk(main).some(n=>n.textContent.includes('AI-generated teaching visual')));
+ assert.ok(walk(main).some(n=>n.textContent.includes('AI-generated draft')));
  img.events.error();
- assert.ok(!walk(main).some(n=>n.tagName==='img'&&n.src==='assets/generated/'+id+'.webp'&&!n.hidden)||walk(main).some(n=>n.hidden&&n.children.includes(img)));
+ assert.ok(!walk(main).some(n=>n.tagName==='img'&&n.src==='assets/generated/'+id+'.webp'));
 }
-console.log('PASS: generated visual pilot mapping, alternative text and missing-file fallback');
+check("window.location={hostname:'localhost',protocol:'http:',search:''}");check("openLesson('heart')");
+assert.ok(!walk(main).some(n=>n.tagName==='img'));
+console.log('PASS: 21 unique generated visual slots, local-only draft preview, accessible labels and missing-file fallback');

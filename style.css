@@ -16,3 +16,6 @@
 .anatomy-image img{border-radius:8px;object-fit:contain}.anatomy-image figcaption{line-height:1.45}
 
 .generated-visual{padding:10px}.generated-visual img{width:100%;height:auto;max-width:680px;max-height:440px;object-fit:contain}.generated-visual figcaption{font-size:.8rem;color:var(--muted);line-height:1.5;margin-top:8px}
+
+/* Do not enlarge a small source crop beyond its native dimensions. */
+.generated-visual img{width:auto;max-width:100%;height:auto;max-height:440px}.generated-visual[hidden]{display:none}

@@ -3,60 +3,189 @@
     "src": "assets/generated/blood.webp",
     "alt": "Conceptual 3D view of red and white blood cells and platelets. Relative sizes are illustrative.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 750,
+    "height": 308,
+    "quality": "draft-candidate"
   },
   "skin": {
     "src": "assets/generated/skin.webp",
     "alt": "Conceptual skin cross-section showing the surface, deeper tissue and fat below the skin.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 488,
+    "height": 422,
+    "quality": "draft-candidate"
   },
   "bp": {
     "src": "assets/generated/bp.webp",
     "alt": "An upper-arm cuff and electronic blood pressure monitor. The displayed numbers are illustrative only.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 519,
+    "height": 353,
+    "quality": "draft-candidate"
   },
   "digestion": {
     "src": "assets/generated/digestion.webp",
     "alt": "Conceptual 3D view of the digestive organs.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 519,
+    "height": 416,
+    "quality": "draft-candidate"
   },
   "ivintro": {
     "src": "assets/generated/ivintro.webp",
     "alt": "Illustrative peripheral IV site with a dressing. Not a placement or maintenance guide.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 406,
+    "height": 440,
+    "quality": "draft-candidate"
   },
   "hand": {
     "src": "assets/generated/hand.webp",
     "alt": "Hands being washed under running water. Not a complete hand hygiene technique guide.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 372,
+    "height": 314,
+    "quality": "draft-candidate"
   },
   "pain": {
     "src": "assets/generated/pain.webp",
     "alt": "A nurse speaking with a patient about discomfort.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 341,
+    "height": 444,
+    "quality": "draft-candidate"
   },
   "vitals": {
     "src": "assets/generated/vitals.webp",
     "alt": "A nurse checking a patient at the bedside. Monitor readings are illustrative.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 416,
+    "height": 353,
+    "quality": "draft-candidate"
   },
   "oxygenintro": {
     "src": "assets/generated/oxygenintro.webp",
     "alt": "A patient wearing an oxygen face mask. No device settings or treatment guidance are implied.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 352,
+    "height": 425,
+    "quality": "draft-candidate"
   },
   "glucose": {
     "src": "assets/generated/glucose.webp",
     "alt": "An illustrative handheld glucose meter showing a sample reading, with a test strip. The reading is not a target or a testing guide.",
     "review": "pending",
-    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph."
+    "source": "AI-generated conceptual image; cropped from prior draft; not a clinical photograph.",
+    "width": 383,
+    "height": 286,
+    "quality": "draft-candidate"
+  },
+  "heart": {
+    "src": "assets/generated/heart.webp",
+    "alt": "External view of the heart and major blood vessels; labels require anatomical review.",
+    "width": 373,
+    "height": 289,
+    "review": "pending",
+    "quality": "draft-candidate",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "lungs": {
+    "src": "assets/generated/lungs.webp",
+    "alt": "Conceptual view of the lungs, trachea and diaphragm; not an examination guide.",
+    "width": 405,
+    "height": 412,
+    "review": "pending",
+    "quality": "draft-candidate",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "kidneys": {
+    "src": "assets/generated/kidneys.webp",
+    "alt": "Conceptual view of two kidneys and a kidney cross-section; simplified labels require review.",
+    "width": 368,
+    "height": 287,
+    "review": "pending",
+    "quality": "draft-candidate",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "brain": {
+    "src": "assets/generated/brain.webp",
+    "alt": "Conceptual view of brain regions; labels require anatomical review.",
+    "width": 366,
+    "height": 287,
+    "review": "pending",
+    "quality": "draft-candidate",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "muscles": {
+    "src": "assets/generated/muscles.webp",
+    "alt": "Illustration of bones in the chest and shoulder region.",
+    "width": 373,
+    "height": 283,
+    "review": "pending",
+    "quality": "draft-candidate",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "ppe": {
+    "src": "assets/generated/ppe.webp",
+    "alt": "A healthcare worker wearing protective equipment; selection depends on the task and local policy.",
+    "width": 191,
+    "height": 252,
+    "review": "pending",
+    "quality": "small-source-crop",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "childcommunication": {
+    "src": "assets/generated/childcommunication.webp",
+    "alt": "A nurse interacting with a child in a clinical setting.",
+    "width": 200,
+    "height": 280,
+    "review": "pending",
+    "quality": "small-source-crop",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "preop": {
+    "src": "assets/generated/preop.webp",
+    "alt": "A healthcare worker in a perioperative environment.",
+    "width": 183,
+    "height": 281,
+    "review": "pending",
+    "quality": "small-source-crop",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "specimen": {
+    "src": "assets/generated/specimen.webp",
+    "alt": "Specimen tubes in a rack; tube colours and additives vary by system.",
+    "width": 180,
+    "height": 268,
+    "review": "pending",
+    "quality": "small-source-crop",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "handover": {
+    "src": "assets/generated/handover.webp",
+    "alt": "Two healthcare workers discussing care during a handover.",
+    "width": 189,
+    "height": 268,
+    "review": "pending",
+    "quality": "small-source-crop",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
+  },
+  "discharge": {
+    "src": "assets/generated/discharge.webp",
+    "alt": "An illustrative discharge checklist on a clipboard.",
+    "width": 191,
+    "height": 261,
+    "review": "pending",
+    "quality": "small-source-crop",
+    "source": "AI-generated image cropped from an existing concept sheet; not a clinical photograph."
   }
 }

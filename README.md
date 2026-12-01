@@ -32,9 +32,9 @@ December 1, 2026 (second pass): reassigned 33 lessons to more relevant reading p
 
 Revised 39 existing lesson questions with clearer stems and more relevant alternatives. Added twelve short fictional cases, including Year 1 and new-nurse cases. No new menu or advanced clinical management. The changes are educational drafts, not externally validated exam items.
 
-## Generated visual pilot
+## Generated visual review
 
-Ten lesson image slots are ready for high-quality generated WebP assets. Binary files are prepared separately and have not been committed; missing assets fall back safely to the existing lesson visuals or text. All generated images are draft educational material, labeled as AI-generated, and require qualified educator review. See `assets/generated/README.md`.
+21 unique lesson-linked generated image candidates have been curated from existing concept sheets. No new image generation was needed. Six small source crops require quality review or replacement. All are pending educator review; generated images are only visible in local review mode until individually approved. Old hand-drawn SVGs are retained in source for history but not rendered in the student lesson view. The optimized binary files remain separate from the repository due to network limitations. See `assets/generated/README.md`.
 
 ## Next steps
 
