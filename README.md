@@ -105,3 +105,11 @@ The latest content.js and app.js were fetched from the repository and exercised 
 ## Private review candidate — December 1, 2026
 
 Run `node test.js`, `node test-navigation.js` and the Playwright browser matrix before release. Run `node build-review.js` to create `review-dist/` with only index.html, style.css, content.js and app.js. It refuses to overwrite an existing output directory or silently omit newly approved visual assets. Use the output only for authorized local/private review until clinical approval. No deployment is performed by the script. Latest adapted JavaScript regression: 1,908 content and 366 navigation assertions passed; build allowlist and existing-directory protection checked in a simulated filesystem using the actual repository files. Native build and fresh real-browser execution remain outstanding. Current clinical audit register: 196 targeted and five partial out of 201 records. All 21 recovered generated images remain pending approval and are excluded. No production release authorization implied.
+
+## Hosted review status — December 1, 2026
+
+A manually uploaded four-file Vercel deployment was created from source revision `c8206d9d8d07e63813953734f5c6b7584a1f9c7d`. Vercel classified the first deployment as production; project authentication was subsequently configured for all deployment targets. Dashboard reports READY and all-target Vercel Authentication enabled. This is intended for restricted review only; anonymous access was not independently verified because DNS resolution in the execution environment failed. Do not assume access protection has been externally tested. Deployment source inventory lists exactly app.js, content.js, index.html and style.css, no generated visuals or internal documents. Deployed index.html matched the repository byte for byte; the connector truncates the other three files after 2,000 base64 characters, and their available prefixes matched. Full integrity and actual hosted browser tests are still outstanding. No automatic Git deployment was connected. Independent educator review is pending; do not remove protection or promote a public release until the release requirements are met.
+
+Project dashboard: https://vercel.com/fawwaz5381-8944s-projects/nursing-foundation
+
+Review URL: https://nursing-foundation.vercel.app
