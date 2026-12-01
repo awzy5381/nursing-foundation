@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 165 distinct source mappings. 147/147 confirmed packaged with 147 distinct SHA-256 hashes in protected preview dpl_Catvp7y1TrR7D99utPaYMaZUHLmd; 157-image preview was building at initial check. Eight new original Commons file pages checked for attribution, copyright, description and dimensions; source paths computed with MD5. Four existing text-only lessons now have source images. Source pages for other candidates inaccessible. Child exam photo explicitly warns of personality rights; patient-image permissions, visual and clinical review, privacy and browser checks remain pending. New files pending packaging and duplicate check. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 173 distinct source mappings. 147/147 confirmed packaged with distinct SHA-256 hashes; 157- and 165-image builds processing at initial check. Eight additional Commons original file pages inspected for subjects, attribution, dimensions and copyright license. Exact original paths computed by filename MD5. Two previous text-only lessons upgraded. Infant manikin candidate skipped because already used in bls-infant. Several file pages inaccessible and excluded. Contextual photos are not current procedure guides. New files pending packaging, duplicate check, visual and clinical review, patient/personality rights clearance where applicable and browser checks. Generated drafts excluded.",
   "counts": {
-    "no-image": 31,
-    "sourced-image": 165,
-    "text-diagram-only": 5
+    "no-image": 25,
+    "sourced-image": 173,
+    "text-diagram-only": 3
   },
   "lessons": [
     {
@@ -261,8 +261,10 @@
       "id": "handover",
       "group": "shift",
       "title": "Giving a clear handover",
-      "status": "text-diagram-only",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurses_at_Work.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "falls",
@@ -574,8 +576,10 @@
       "id": "anxiety",
       "group": "comfort",
       "title": "Supporting an anxious patient",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:MPOTY_2014_Helping_someone_get_treatment_for_mental_health_issues.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "cbc",
@@ -750,8 +754,10 @@
       "id": "exposure",
       "group": "infection",
       "title": "Reporting an occupational exposure",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Syringes_injectienaalden.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "oxygenintro",
@@ -784,8 +790,10 @@
       "id": "bedbath",
       "group": "comfort",
       "title": "Helping with a bed bath",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Terrycloth_washcloths.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "bowelcare",
@@ -809,8 +817,10 @@
       "id": "childcommunication",
       "group": "pediatric",
       "title": "Talking with children",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nursing_a_sick_child.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "childvitals",
@@ -934,8 +944,10 @@
       "id": "mentalintro",
       "group": "mental",
       "title": "Mental health in nursing",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Counseling.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "therapeutic",
@@ -1190,8 +1202,10 @@
       "id": "emerghelp",
       "group": "emergency",
       "title": "Recognizing an emergency",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Paramedics_in_Training.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "chestpain",
@@ -1553,8 +1567,10 @@
       "id": "endshift",
       "group": "shift",
       "title": "Ending your shift",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Staff_Nurse_Andrea_writing_up_her_notes.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "feedbacknew",
