@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Last nine Commons source descriptions, dimensions, authors and licenses checked. Local packaging, browser rendering and independent educator review pending for these nine. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means a source is mapped, not confirmed browser rendering. This batch added 20 distinct source descriptions with dimensions, authors and licenses checked on Wikimedia Commons. Image binary acquisition, visual inspection, browser rendering and independent educator review remain pending. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 120,
-    "sourced-image": 64,
+    "no-image": 100,
+    "sourced-image": 84,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -36,8 +36,10 @@
       "id": "identity",
       "group": "basics",
       "title": "Patient identification",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Patient_Identification.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "heart",
@@ -79,8 +81,10 @@
       "id": "vitals",
       "group": "skills",
       "title": "Vital signs",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Vital_signs_monitor_display.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "pain",
@@ -102,15 +106,19 @@
       "id": "meds",
       "group": "skills",
       "title": "Medication safety",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:MMI_medication_cart.JPG",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "communication",
       "group": "shift",
       "title": "Talking with patients",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Health_professional_consults_with_patient.jpg",
+      "license": "Public domain (author dedication)"
     },
     {
       "id": "documentation",
@@ -295,15 +303,19 @@
       "id": "nutrition",
       "group": "comfort",
       "title": "Helping with meals",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Seoul_National_University_Hospital_Evening_Patient_Meal.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "hydration",
       "group": "comfort",
       "title": "Understanding hydration",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Water_jug.JPG",
+      "license": "Public domain (author dedication)"
     },
     {
       "id": "sleep",
@@ -377,15 +389,19 @@
       "id": "dehydration",
       "group": "conditions",
       "title": "Dehydration",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Oral_rehydration_salts_(ORS)_-_Packet.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "constipation",
       "group": "conditions",
       "title": "Constipation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0603_LargeIntestine_Anatomy.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "temp",
@@ -400,8 +416,10 @@
       "id": "pulse",
       "group": "assessment2",
       "title": "Pulse rate",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Radial_pulse.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "rr",
@@ -457,15 +475,19 @@
       "id": "antibiotic",
       "group": "medication",
       "title": "Antibiotics",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Amoxicillin.JPG",
+      "license": "CC BY 3.0"
     },
     {
       "id": "analgesic",
       "group": "medication",
       "title": "Pain-relieving medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Panadol_pill_package_closeup.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "diuretic",
@@ -485,15 +507,19 @@
       "id": "wound",
       "group": "skills",
       "title": "Observing wounds",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Abrasion_wound_on_arm_after_2_days.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "specimen",
       "group": "skills",
       "title": "Collecting specimens",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Microbiological_specimen_containers.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bedspace",
@@ -570,8 +596,10 @@
       "id": "labprep",
       "group": "labs",
       "title": "Preparing for a lab test",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Vacutainer_with_blood_collection_tube.jpg",
+      "license": "CC BY 3.0 US"
     },
     {
       "id": "preop",
@@ -616,8 +644,10 @@
       "id": "discharge",
       "group": "surgical",
       "title": "Preparing for discharge",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_with_patient.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "chain",
@@ -719,8 +749,10 @@
       "id": "childcommunication",
       "group": "pediatric",
       "title": "Talking with children",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_checks_on_young_boy_while_sitting.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "childvitals",
@@ -910,8 +942,10 @@
       "id": "anticoag",
       "group": "medication",
       "title": "Anticoagulants",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Marcoumar_tablets.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "medrecon",
@@ -975,8 +1009,10 @@
       "id": "dementia",
       "group": "older",
       "title": "Understanding dementia",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0017_AlzheimersDisease.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "olderfalls",
@@ -996,8 +1032,10 @@
       "id": "sensory",
       "group": "older",
       "title": "Supporting hearing and vision",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Oticon_hearing_aids.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "independence",
@@ -1040,8 +1078,10 @@
       "id": "weight",
       "group": "nutrition2",
       "title": "Measuring weight",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:HCA_checking_the_patients_weight.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "foodrecord",
