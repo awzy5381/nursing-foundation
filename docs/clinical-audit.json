@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons; latest batch reviewed four professional practice records using indexed excerpts. 185 targeted and 16 partial. Historical checks not independently reproduced. Independent educator approval and local procedure validation pending.",
+  "scope": "201 lessons; six remaining partial records received scoped evidence checks in latest batch. 191 targeted and 10 partial. Independent educator approval, local policy and historical verification remain pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -1958,51 +1958,59 @@
     {
       "lesson": "reflection",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-      "change": "Student standards excerpt supports reflective learning and constructive feedback; confidentiality in personal notes remains subject to local requirements.",
+      "status": "targeted-source-check",
+      "source": "https://www.nmc.org.uk/revalidation/requirements/written-reflective-accounts/",
+      "change": "NMC reflective accounts full HTML lines 265–278 supports learning from feedback and omitting identifiable information. Student guidance indexed excerpt supports critical reflection. UK revalidation requirements are not presented as student or international requirements.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "change": "Student standards excerpt supports reflective learning and constructive feedback; confidentiality in personal notes remains subject to local requirements.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/learning-environments-and-experiences/safe-and-effective-learning/"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public HTML passages and indexed search excerpts retrieved on 2026-12-01; scoped review, with access limitations recorded above.",
         "date": "2026-12-01",
-        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-        "additional": [],
-        "scope": "Student standards excerpt supports reflective learning and constructive feedback; confidentiality in personal notes remains subject to local requirements."
+        "primary": "https://www.nmc.org.uk/revalidation/requirements/written-reflective-accounts/",
+        "additional": [
+          "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+          "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/learning-environments-and-experiences/safe-and-effective-learning/"
+        ],
+        "scope": "NMC reflective accounts full HTML lines 265–278 supports learning from feedback and omitting identifiable information. Student guidance indexed excerpt supports critical reflection. UK revalidation requirements are not presented as student or international requirements."
       }
     },
     {
       "lesson": "nutrition",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
-      "change": "Open RN full HTML section 5.22 lines 1836–1902 supports identity, diet consistency, upright positioning and observed intake. Previous dysphagia source supports swallowing precautions. Fasting orders and escalation remain local; retain partial pending direct fasting-source verification.",
+      "change": "Previous Open RN meal assistance check plus retrieved 2026 adult perioperative fasting consensus full HTML lines 218–234 and 378 supports minimizing unnecessary fasting within institutional protocols. No numerical fasting intervals or pediatric recommendations added. Follow authorized individual swallowing and fasting plans.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
-        "change": "Full HTML leaflet lines 753–779 supports confirming swallowing advice and alert/upright positioning before oral intake, with cessation and reporting if coughing occurs. General meal identity checks, fasting status and broader nutritional care need separate policy/source confirmation.",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
+        "change": "Open RN full HTML section 5.22 lines 1836–1902 supports identity, diet consistency, upright positioning and observed intake. Previous dysphagia source supports swallowing precautions. Fasting orders and escalation remain local; retain partial pending direct fasting-source verification.",
         "date": "2026-12-01"
       },
       "additionalSources": [
         "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
-        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161736/"
       ],
       "verificationEvidence": {
-        "method": "Public HTML passages and indexed excerpts retrieved on 2026-12-01; scoped rather than exhaustive verification.",
+        "method": "Public HTML passages and indexed search excerpts retrieved on 2026-12-01; scoped review, with access limitations recorded above.",
         "date": "2026-12-01",
         "primary": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
         "additional": [
           "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
-          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161736/"
         ],
-        "scope": "Open RN full HTML section 5.22 lines 1836–1902 supports identity, diet consistency, upright positioning and observed intake. Previous dysphagia source supports swallowing precautions. Fasting orders and escalation remain local; retain partial pending direct fasting-source verification."
+        "scope": "Previous Open RN meal assistance check plus retrieved 2026 adult perioperative fasting consensus full HTML lines 218–234 and 378 supports minimizing unnecessary fasting within institutional protocols. No numerical fasting intervals or pediatric recommendations added. Follow authorized individual swallowing and fasting plans."
       }
     },
     {
@@ -2598,29 +2606,31 @@
     {
       "lesson": "foodrecord",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
-      "change": "Open RN full HTML lines 1889–1902 supports documenting observed food/fluid intake and reporting feeding issues. Explicit unknown-intake chart handling not directly established in retrieved passage; retain partial.",
+      "change": "Previous meal skills full HTML check plus Open RN communication indexed excerpt supports factual accurate documentation. NCBI full page returned a browser verification challenge during this batch. Specific unobserved-intake chart codes remain local; lesson explicitly avoids inventing observations.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
-        "change": "NICE indexed guidance supports inclusion of oral supplements in total intake; facility chart methodology and unknown-intake documentation not independently verified; retain partial.",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
+        "change": "Open RN full HTML lines 1889–1902 supports documenting observed food/fluid intake and reporting feeding issues. Explicit unknown-intake chart handling not directly established in retrieved passage; retain partial.",
         "date": "2026-12-01"
       },
       "additionalSources": [
         "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
-        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+        "https://www.ncbi.nlm.nih.gov/books/NBK610828/"
       ],
       "verificationEvidence": {
-        "method": "Public HTML passages and indexed excerpts retrieved on 2026-12-01; scoped rather than exhaustive verification.",
+        "method": "Public HTML passages and indexed search excerpts retrieved on 2026-12-01; scoped review, with access limitations recorded above.",
         "date": "2026-12-01",
         "primary": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
         "additional": [
           "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
-          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+          "https://www.ncbi.nlm.nih.gov/books/NBK610828/"
         ],
-        "scope": "Open RN full HTML lines 1889–1902 supports documenting observed food/fluid intake and reporting feeding issues. Explicit unknown-intake chart handling not directly established in retrieved passage; retain partial."
+        "scope": "Previous meal skills full HTML check plus Open RN communication indexed excerpt supports factual accurate documentation. NCBI full page returned a browser verification challenge during this batch. Specific unobserved-intake chart codes remain local; lesson explicitly avoids inventing observations."
       }
     },
     {
@@ -2734,23 +2744,29 @@
     {
       "lesson": "workload",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "NMC indexed sections 16.1 and 16.3 support raising concerns and promptly notifying authority of barriers to safe practice. Local missed-care reporting process remains pending.",
+      "change": "NMC indexed sections 10.3 and 16.3 support accurate non-falsified records and escalation of unsafe conditions; Open RN indexed excerpt supports documentation after actual care. Local missed-care reporting mechanism not verified; general lesson now explicitly requires local process.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
         "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-        "change": "NMC Code excerpt and joint communication support timely concerns about workload and ability to practise safely; local escalation and missed-care reporting not verified.",
+        "change": "NMC indexed sections 16.1 and 16.3 support raising concerns and promptly notifying authority of barriers to safe practice. Local missed-care reporting process remains pending.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK610828/",
+        "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html"
+      ],
       "verificationEvidence": {
-        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "method": "Public HTML passages and indexed search excerpts retrieved on 2026-12-01; scoped review, with access limitations recorded above.",
         "date": "2026-12-01",
         "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-        "additional": [],
-        "scope": "NMC indexed sections 16.1 and 16.3 support raising concerns and promptly notifying authority of barriers to safe practice. Local missed-care reporting process remains pending."
+        "additional": [
+          "https://www.ncbi.nlm.nih.gov/books/NBK610828/",
+          "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html"
+        ],
+        "scope": "NMC indexed sections 10.3 and 16.3 support accurate non-falsified records and escalation of unsafe conditions; Open RN indexed excerpt supports documentation after actual care. Local missed-care reporting mechanism not verified; general lesson now explicitly requires local process."
       }
     },
     {
@@ -2778,37 +2794,59 @@
     {
       "lesson": "incident",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "Distinguished clinical record from incident reporting; local reporting and disclosure rules require validation.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/checklist4.html",
+      "change": "AHRQ CANDOR full HTML lines 59–62, 81 and 104–109 supports patient stability, reporting, clinical documentation and event learning. Open RN and NMC indexed excerpts support separate reporting and accurate records; local disclosure and correction procedures not independently validated.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "Distinguished clinical record from incident reporting; local reporting and disclosure rules require validation.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "https://psnet.ahrq.gov/primer/reporting-patient-safety-events",
+        "https://www.ncbi.nlm.nih.gov/books/NBK610828/"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML passages and indexed search excerpts retrieved on 2026-12-01; scoped review, with access limitations recorded above.",
+        "date": "2026-12-01",
+        "primary": "https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/checklist4.html",
+        "additional": [
+          "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+          "https://psnet.ahrq.gov/primer/reporting-patient-safety-events",
+          "https://www.ncbi.nlm.nih.gov/books/NBK610828/"
+        ],
+        "scope": "AHRQ CANDOR full HTML lines 59–62, 81 and 104–109 supports patient stability, reporting, clinical documentation and event learning. Open RN and NMC indexed excerpts support separate reporting and accurate records; local disclosure and correction procedures not independently validated."
+      }
     },
     {
       "lesson": "wellbeing",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod5/10.html",
-      "change": "NIOSH nurse fatigue material supports rest breaks and fatigue-related error risks; broader support-seeking and hydration advice remains general wellness guidance rather than a verified occupational protocol.",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html",
+      "change": "CDC NIOSH full HTML lines 33–61 supports sleep, recovery, fatigue reporting and rest breaks as shared employer-worker responsibilities. Rest-break source indexed excerpt supports duty coverage. No fixed break or working-hour requirements imposed.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod5/10.html",
+        "change": "NIOSH nurse fatigue material supports rest breaks and fatigue-related error risks; broader support-seeking and hydration advice remains general wellness guidance rather than a verified occupational protocol.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html",
+        "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod5/10.html",
         "https://www.cdc.gov/niosh/fatigue/about/"
       ],
       "verificationEvidence": {
-        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "method": "Public HTML passages and indexed search excerpts retrieved on 2026-12-01; scoped review, with access limitations recorded above.",
         "date": "2026-12-01",
-        "primary": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod5/10.html",
+        "primary": "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html",
         "additional": [
-          "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html",
+          "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod5/10.html",
           "https://www.cdc.gov/niosh/fatigue/about/"
         ],
-        "scope": "NIOSH nurse fatigue material supports rest breaks and fatigue-related error risks; broader support-seeking and hydration advice remains general wellness guidance rather than a verified occupational protocol."
+        "scope": "CDC NIOSH full HTML lines 33–61 supports sleep, recovery, fatigue reporting and rest breaks as shared employer-worker responsibilities. Rest-break source indexed excerpt supports duty coverage. No fixed break or working-hour requirements imposed."
       }
     },
     {
