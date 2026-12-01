@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means a source is mapped, not confirmed browser rendering. This batch added 20 distinct source descriptions with dimensions, authors and licenses checked on Wikimedia Commons. Image binary acquisition, visual inspection, browser rendering and independent educator review remain pending. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against the active renderer. Sourced-image means source mapping, not confirmed rendering. Latest batch: 20 additional Commons file pages checked for description, author, license, original dimensions and size; originals under 10 MB, URLs constructed from Wikimedia filename hashes. No pixel-level review, binary acquisition, hosted rendering or independent educator approval claimed. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 100,
-    "sourced-image": 84,
+    "no-image": 80,
+    "sourced-image": 104,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -147,8 +147,10 @@
       "id": "consent",
       "group": "basics",
       "title": "Consent and dignity",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Curtain_privacy.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "sharps",
@@ -261,8 +263,10 @@
       "id": "team",
       "group": "shift",
       "title": "Working with the care team",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Enfermeras_en_hospital.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "reflection",
@@ -296,8 +300,10 @@
       "id": "labels",
       "group": "medication",
       "title": "Reading medication labels",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Auxiliary_Labels.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "nutrition",
@@ -550,22 +556,28 @@
       "id": "electrolytes",
       "group": "labs",
       "title": "Electrolytes",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Electrolyte_analyzer.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "creatinine",
       "group": "labs",
       "title": "Creatinine",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Cobas_machine.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "labglucose",
       "group": "labs",
       "title": "Laboratory glucose",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Selectra_Pro_S.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "urinalysis",
@@ -809,8 +821,10 @@
       "id": "antenatal",
       "group": "maternity",
       "title": "Antenatal appointments",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medical_examination%2C_pregnant_women.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "labor",
@@ -951,8 +965,10 @@
       "id": "medrecon",
       "group": "medication",
       "title": "Medication reconciliation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Pill_box_with_pills.JPG",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "prevention",
@@ -965,8 +981,10 @@
       "id": "screening",
       "group": "community",
       "title": "Understanding screening",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:NeonatalHearingScreening.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "vaccines",
@@ -995,8 +1013,10 @@
       "id": "access",
       "group": "community",
       "title": "Barriers to healthcare",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Mong-Em_Hospital_-_Wheelchair_Ramp.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "aging",
@@ -1025,8 +1045,10 @@
       "id": "polypharmacy",
       "group": "older",
       "title": "Understanding multiple medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Kasetka_z_lekami.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "sensory",
@@ -1041,8 +1063,10 @@
       "id": "independence",
       "group": "older",
       "title": "Supporting independence",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Community_Rehabilitation.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "nutrients",
@@ -1094,8 +1118,10 @@
       "id": "emerghelp",
       "group": "emergency",
       "title": "Recognizing an emergency",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:EMS_Emergency_Simulation.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "chestpain",
@@ -1119,8 +1145,10 @@
       "id": "hypoglycemia",
       "group": "emergency",
       "title": "Recognizing possible low blood glucose",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Device_to_check_for_diabetes.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "allergicemergency",
@@ -1177,8 +1205,10 @@
       "id": "examrevision",
       "group": "shift",
       "title": "Preparing for a practical assessment",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:SimLabRoom-1.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "escalationpractice",
@@ -1322,8 +1352,10 @@
       "id": "potassiumbasic",
       "group": "labs",
       "title": "Understanding potassium",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Ripe_latundan_bananas.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "surgerycomfort",
@@ -1336,15 +1368,19 @@
       "id": "play",
       "group": "pediatric",
       "title": "Play and comfort in hospital",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Health_worker_shows_a_jar_of_jam_to_a_child.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "newbornchecks",
       "group": "maternity",
       "title": "Understanding newborn observations",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Examination_of_a_newborn.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "stress",
@@ -1378,8 +1414,10 @@
       "id": "skillcheck",
       "group": "shift",
       "title": "Practicing a skill safely",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nursing_Simulation_at_Lawrence_Tech_University.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "emergencycall",
@@ -1572,8 +1610,10 @@
       "id": "code-quality",
       "group": "codepractice",
       "title": "Helping maintain CPR quality",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Basic-life-support-lifeline-foundation.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "code-documentation",
