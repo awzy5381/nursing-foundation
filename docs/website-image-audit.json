@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Six additional Commons source descriptions, dimensions, authors and licenses checked; local packaging, browser rendering and independent educator review pending. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Last nine Commons source descriptions, dimensions, authors and licenses checked. Local packaging, browser rendering and independent educator review pending for these nine. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 123,
-    "sourced-image": 61,
+    "no-image": 120,
+    "sourced-image": 64,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -499,8 +499,10 @@
       "id": "bedspace",
       "group": "comfort",
       "title": "A safe bedside",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hospital_bed.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "anxiety",
@@ -1059,8 +1061,10 @@
       "id": "chestpain",
       "group": "emergency",
       "title": "Recognizing concerning chest pain",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0463_HeartAttack.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "stroke",
@@ -1209,8 +1213,10 @@
       "id": "microbes",
       "group": "infection",
       "title": "What are microorganisms?",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus_01.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "bedmaking",
