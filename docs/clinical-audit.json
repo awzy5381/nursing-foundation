@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons; six remaining partial records received scoped evidence checks in latest batch. 191 targeted and 10 partial. Independent educator approval, local policy and historical verification remain pending.",
+  "scope": "201 lessons; all ten remaining partial records reassessed in latest batch. 196 targeted and 5 partial. Remaining gaps include local jurisdiction, device-specific procedures, induction arrangements and general examination advice. Independent educator approval and prior audit evidence validation remain pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -818,27 +818,27 @@
     {
       "lesson": "childfamily",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.ncbi.nlm.nih.gov/books/NBK574946/",
-      "change": "NICE indexed recommendations support caregiver participation and individual privacy; safeguarding and confidentiality law remains jurisdiction-specific.",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+      "change": "Retrieved NG204 indexed recommendations explicitly cover individualized care, communication, consent/privacy and adherence to local safeguarding policies; revised wording points to local confidentiality and safeguarding processes. Local law not validated.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
-        "change": "NG204 recommendations and rationale support child individuality, caregiver involvement and preferences; safeguarding procedure and privacy law require local review.",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK574946/",
+        "change": "NICE indexed recommendations support caregiver participation and individual privacy; safeguarding and confidentiality law remains jurisdiction-specific.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations"
+        "https://www.ncbi.nlm.nih.gov/books/NBK574946/"
       ],
       "verificationEvidence": {
-        "method": "Public HTML passages and indexed excerpts retrieved on 2026-12-01; scoped rather than exhaustive verification.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
-        "primary": "https://www.ncbi.nlm.nih.gov/books/NBK574946/",
+        "primary": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
         "additional": [
-          "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations"
+          "https://www.ncbi.nlm.nih.gov/books/NBK574946/"
         ],
-        "scope": "NICE indexed recommendations support caregiver participation and individual privacy; safeguarding and confidentiality law remains jurisdiction-specific."
+        "scope": "Retrieved NG204 indexed recommendations explicitly cover individualized care, communication, consent/privacy and adherence to local safeguarding policies; revised wording points to local confidentiality and safeguarding processes. Local law not validated."
       }
     },
     {
@@ -1112,12 +1112,12 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.cuh.nhs.uk/patient-information/going-home-with-a-j-vac-wound-drain-after-surgery/",
-      "change": "CUH indexed patient guidance supports seeking advice for leakage or disconnection for two specific wound drain types. Student guidance remains general and directs escalation without device manipulation. Other drain types and inpatient protocols remain unverified.",
+      "change": "Retrieved CUH indexed patient guidance supports escalation for leakage in two wound drain types; general inpatient drain manipulation and disconnection pathways remain device- and facility-specific. Retain partial.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://medlineplus.gov/ency/patientinstructions/000039.htm",
-        "change": "Added drainage observations; reference describes one drain type, not every device.",
+        "source": "https://www.cuh.nhs.uk/patient-information/going-home-with-a-j-vac-wound-drain-after-surgery/",
+        "change": "CUH indexed patient guidance supports seeking advice for leakage or disconnection for two specific wound drain types. Student guidance remains general and directs escalation without device manipulation. Other drain types and inpatient protocols remain unverified.",
         "date": "2026-12-01"
       },
       "additionalSources": [
@@ -1125,14 +1125,14 @@
         "https://www.cuh.nhs.uk/patient-information/going-home-with-a-van-straten-wound-drain-after-surgery/"
       ],
       "verificationEvidence": {
-        "method": "Public indexed HTML excerpts actually retrieved and inspected on 2026-12-01; no full-text or exhaustive verification.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
         "primary": "https://www.cuh.nhs.uk/patient-information/going-home-with-a-j-vac-wound-drain-after-surgery/",
         "additional": [
           "https://medlineplus.gov/ency/patientinstructions/000039.htm",
           "https://www.cuh.nhs.uk/patient-information/going-home-with-a-van-straten-wound-drain-after-surgery/"
         ],
-        "scope": "CUH indexed patient guidance supports seeking advice for leakage or disconnection for two specific wound drain types. Student guidance remains general and directs escalation without device manipulation. Other drain types and inpatient protocols remain unverified."
+        "scope": "Retrieved CUH indexed patient guidance supports escalation for leakage in two wound drain types; general inpatient drain manipulation and disconnection pathways remain device- and facility-specific. Retain partial."
       }
     },
     {
@@ -1497,10 +1497,30 @@
     {
       "lesson": "role",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "Checked general safe practice principles; UK professional code is an educational reference, not local licensure guidance.",
-      "educatorApproval": "pending"
+      "change": "Retrieved NMC Code indexed excerpts on safe competence, communication and delegation. Lesson now distinguishes competence, authorization and supervision; UK regulatory code is a reference, not Saudi or universal licensure guidance.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "Checked general safe practice principles; UK professional code is an educational reference, not local licensure guidance.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nmc.org.uk/code/",
+        "https://www.nmc.org.uk/standards/code/read-the-code-online/?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "verificationEvidence": {
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "additional": [
+          "https://www.nmc.org.uk/code/",
+          "https://www.nmc.org.uk/standards/code/read-the-code-online/?trk=article-ssr-frontend-pulse_little-text-block"
+        ],
+        "scope": "Retrieved NMC Code indexed excerpts on safe competence, communication and delegation. Lesson now distinguishes competence, authorization and supervision; UK regulatory code is a reference, not Saudi or universal licensure guidance."
+      }
     },
     {
       "lesson": "identity",
@@ -1684,23 +1704,27 @@
     {
       "lesson": "placement",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-      "change": "NMC student standards excerpt supports nominated assessors, supervision and feedback; uniform, equipment and local placement instructions not verified.",
+      "change": "Retrieved NMC indexed guidance supports practice learning supervision, safe environments and designated assessors. Uniform/equipment are now explicitly local induction requirements, not standardized rules; privacy guidance retained.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "change": "NMC student standards excerpt supports nominated assessors, supervision and feedback; uniform, equipment and local placement instructions not verified.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/learning-environments-and-experiences/designing-reviewing-safe-effective-learning-experiences/what-must-be-in-place/"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
         "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-        "additional": [],
-        "scope": "NMC student standards excerpt supports nominated assessors, supervision and feedback; uniform, equipment and local placement instructions not verified."
+        "additional": [
+          "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/learning-environments-and-experiences/designing-reviewing-safe-effective-learning-experiences/what-must-be-in-place/"
+        ],
+        "scope": "Retrieved NMC indexed guidance supports practice learning supervision, safe environments and designated assessors. Uniform/equipment are now explicitly local induction requirements, not standardized rules; privacy guidance retained."
       }
     },
     {
@@ -1708,21 +1732,21 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "NMC indexed section 4.2 supports informed consent and documentation; refusal, capacity and local legal processes remain jurisdiction dependent.",
+      "change": "Retrieved NMC indexed Code section 4.2 supports informed consent and documentation. Capacity, refusal, emergencies and applicable local law not independently validated; retain partial.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
         "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-        "change": "Clarified consent and refusal; legal requirements depend on jurisdiction.",
+        "change": "NMC indexed section 4.2 supports informed consent and documentation; refusal, capacity and local legal processes remain jurisdiction dependent.",
         "date": "2026-12-01"
       },
       "additionalSources": [],
       "verificationEvidence": {
-        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
         "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
         "additional": [],
-        "scope": "NMC indexed section 4.2 supports informed consent and documentation; refusal, capacity and local legal processes remain jurisdiction dependent."
+        "scope": "Retrieved NMC indexed Code section 4.2 supports informed consent and documentation. Capacity, refusal, emergencies and applicable local law not independently validated; retain partial."
       }
     },
     {
@@ -1730,25 +1754,25 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "NMC indexed confidentiality section supports protecting patient information; additional GMC anonymisation guidance inspected as a general educational reference. Local law and institutional policy remain pending.",
+      "change": "Retrieved NMC indexed Code passages confirm confidentiality obligations. Specific authorized access, disclosure exceptions and jurisdictional privacy rules still require local verification; retain partial.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
         "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-        "change": "Checked confidentiality principles; applicable local law and institutional policy still need review.",
+        "change": "NMC indexed confidentiality section supports protecting patient information; additional GMC anonymisation guidance inspected as a general educational reference. Local law and institutional policy remain pending.",
         "date": "2026-12-01"
       },
       "additionalSources": [
         "https://www.gmc-uk.org/education/standards-guidance-and-curricula/guidance/reflective-practice/the-reflective-practitioner---supplementary-guidance-for-medical-students/anonymising-reflective-notes"
       ],
       "verificationEvidence": {
-        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
         "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
         "additional": [
           "https://www.gmc-uk.org/education/standards-guidance-and-curricula/guidance/reflective-practice/the-reflective-practitioner---supplementary-guidance-for-medical-students/anonymising-reflective-notes"
         ],
-        "scope": "NMC indexed confidentiality section supports protecting patient information; additional GMC anonymisation guidance inspected as a general educational reference. Local law and institutional policy remain pending."
+        "scope": "Retrieved NMC indexed Code passages confirm confidentiality obligations. Specific authorized access, disclosure exceptions and jurisdictional privacy rules still require local verification; retain partial."
       }
     },
     {
@@ -2719,26 +2743,30 @@
       "lesson": "orientation",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.nmc.org.uk/standards/guidance/preceptorship/",
-      "change": "NMC public excerpt supports transition into new workplace with structured support, distinct from mandatory induction. Emergency contacts/equipment checklist remains local.",
+      "source": "https://www.england.nhs.uk/long-read/national-preceptorship-framework-for-nursing/",
+      "change": "Retrieved NHS England indexed passages distinguish induction and mandatory training from preceptorship, and identify access to support. Facility emergency equipment and emergency call arrangements remain unverified; retain partial.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-        "change": "NMC Code excerpt supports competence and raising concerns; ward orientation contacts/equipment require local checklist.",
+        "source": "https://www.nmc.org.uk/standards/guidance/preceptorship/",
+        "change": "NMC public excerpt supports transition into new workplace with structured support, distinct from mandatory induction. Emergency contacts/equipment checklist remains local.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://www.nmc.org.uk/standards/code/read-the-code-online/"
+        "https://www.nmc.org.uk/standards/guidance/preceptorship/",
+        "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "https://www.england.nhs.uk/looking-after-our-people/supporting-people-in-early-and-late-career/"
       ],
       "verificationEvidence": {
-        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; targeted checks only.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
-        "primary": "https://www.nmc.org.uk/standards/guidance/preceptorship/",
+        "primary": "https://www.england.nhs.uk/long-read/national-preceptorship-framework-for-nursing/",
         "additional": [
-          "https://www.nmc.org.uk/standards/code/read-the-code-online/"
+          "https://www.nmc.org.uk/standards/guidance/preceptorship/",
+          "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+          "https://www.england.nhs.uk/looking-after-our-people/supporting-people-in-early-and-late-career/"
         ],
-        "scope": "NMC public excerpt supports transition into new workplace with structured support, distinct from mandatory induction. Emergency contacts/equipment checklist remains local."
+        "scope": "Retrieved NHS England indexed passages distinguish induction and mandatory training from preceptorship, and identify access to support. Facility emergency equipment and emergency call arrangements remain unverified; retain partial."
       }
     },
     {
@@ -3004,45 +3032,61 @@
     {
       "lesson": "clinicalnotes",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
-      "change": "Planning excerpt supports individualized goals and prioritized care interventions; local student authorization requires independent review.",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation",
+      "change": "Retrieved OpenStax indexed passages support implementing care plans and reassessing and revising plans as patient needs change. Student wording directs clarification and reporting, not independent revision; local authorization remains applicable.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+        "change": "Planning excerpt supports individualized goals and prioritized care interventions; local student authorization requires independent review.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+        "https://openstax.org/books/fundamentals-nursing/pages/14-1-the-nurses-role-in-implementation"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
-        "additional": [],
-        "scope": "Planning excerpt supports individualized goals and prioritized care interventions; local student authorization requires independent review."
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation",
+        "additional": [
+          "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+          "https://openstax.org/books/fundamentals-nursing/pages/14-1-the-nurses-role-in-implementation"
+        ],
+        "scope": "Retrieved OpenStax indexed passages support implementing care plans and reassessing and revising plans as patient needs change. Student wording directs clarification and reporting, not independent revision; local authorization remains applicable."
       }
     },
     {
       "lesson": "skillcheck",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-      "change": "NMC education excerpt supports supervision and proficiency assessment; specific skill checklist, identity, consent and infection-prevention steps need local procedures.",
+      "change": "Retrieved indexed sources support supervised competency assessment, patient identification, infection precautions and informed consent. Local skills checklists and competency sign-off procedures not independently validated.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/details/books/clinical-nursing-skills",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "change": "NMC education excerpt supports supervision and proficiency assessment; specific skill checklist, identity, consent and infection-prevention steps need local procedures.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/practice-and-academic-assessment/assessment/evidenced-based-assessment-of-practice-learning/",
+        "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463",
+        "https://www.cdc.gov/infection-control/hcp/core-practices/",
+        "https://www.nmc.org.uk/standards/code/read-the-code-online/"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
         "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-        "additional": [],
-        "scope": "NMC education excerpt supports supervision and proficiency assessment; specific skill checklist, identity, consent and infection-prevention steps need local procedures."
+        "additional": [
+          "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/practice-and-academic-assessment/assessment/evidenced-based-assessment-of-practice-learning/",
+          "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463",
+          "https://www.cdc.gov/infection-control/hcp/core-practices/",
+          "https://www.nmc.org.uk/standards/code/read-the-code-online/"
+        ],
+        "scope": "Retrieved indexed sources support supervised competency assessment, patient identification, infection precautions and informed consent. Local skills checklists and competency sign-off procedures not independently validated."
       }
     },
     {
@@ -3050,25 +3094,25 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://nclex.com/prepare",
-      "change": "NCLEX official preparation page confirms sample questions and exam tutorial resources; NCSBN 2026 test plan identifies content categories and clinical judgment. The lesson's question-reading strategy is general study advice, not a clinical recommendation or a validated test-taking method. No affiliation or equivalence to NCLEX claimed.",
+      "change": "Retrieved official NCLEX preparation page indexed excerpt confirms sample questions and exam previews. The lesson is general study advice, not a validated exam-taking method or clinical claim; retain partial for transparency.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://nclex.com/prepare",
+        "change": "NCLEX official preparation page confirms sample questions and exam tutorial resources; NCSBN 2026 test plan identifies content categories and clinical judgment. The lesson's question-reading strategy is general study advice, not a clinical recommendation or a validated test-taking method. No affiliation or equivalence to NCLEX claimed.",
         "date": "2026-12-01"
       },
       "additionalSources": [
         "https://www.ncsbn.org/publications/2026-nclex-rn-test-plan"
       ],
       "verificationEvidence": {
-        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01. No full-text validation or independent clinical sign-off claimed.",
         "date": "2026-12-01",
         "primary": "https://nclex.com/prepare",
         "additional": [
           "https://www.ncsbn.org/publications/2026-nclex-rn-test-plan"
         ],
-        "scope": "NCLEX official preparation page confirms sample questions and exam tutorial resources; NCSBN 2026 test plan identifies content categories and clinical judgment. The lesson's question-reading strategy is general study advice, not a clinical recommendation or a validated test-taking method. No affiliation or equivalence to NCLEX claimed."
+        "scope": "Retrieved official NCLEX preparation page indexed excerpt confirms sample questions and exam previews. The lesson is general study advice, not a validated exam-taking method or clinical claim; retain partial for transparency."
       }
     },
     {
