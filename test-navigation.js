@@ -35,6 +35,6 @@ click('Review lesson');assert.equal(check('current'),'cells');
 nav[0].click();click('Change year');click('Year 2 · Clinical foundations');
 assert.equal(check('state.stage'),'y2');assert.ok(check("state.done.includes('cells')"));
 nav[1].click();assert.ok(!walk(main).some(n=>n.textContent==='Review anatomy'));
-click('Quick quiz · 10 questions');assert.ok(check("quizIds.every(id=>lessonsForStage('y2').some(l=>l.id===id))"));
+click('Review Year 2');assert.equal(check('quizMode'),'clinical-review');click(check('clinicalReview[0].question[1][clinicalReview[0].question[2]]'));assert.ok(walk(main).some(n=>n.textContent==='Correct!'));click('Review lesson');assert.equal(check('current'),'diabetes');nav[1].click();click('Quick quiz · 10 questions');assert.ok(check("quizIds.every(id=>lessonsForStage('y2').some(l=>l.id===id))"));
 nav[2].click();click('Reset this year');assert.ok(check("state.done.includes('cells')"));
 console.log('PASS: year selection, lesson progression, revision quiz, year isolation, progress preservation');
