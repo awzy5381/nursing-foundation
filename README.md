@@ -36,6 +36,10 @@ Revised 39 existing lesson questions with clearer stems and more relevant altern
 
 21 unique lesson-linked generated image candidates have been curated from existing concept sheets. No new image generation was needed. Six small source crops require quality review or replacement. All are pending educator review; generated images are only visible in local review mode until individually approved. Old hand-drawn SVGs are retained in source for history but not rendered in the student lesson view. The optimized binary files remain separate from the repository due to network limitations. See `assets/generated/README.md`.
 
+## Targeted clinical safety audit
+
+December 1, 2026: checked twelve selected safety-related lessons and updated relevant statements and references. See `docs/clinical-audit.md` and `docs/clinical-audit.json`. This is a partial editorial audit, not clinical sign-off. All lessons and generated images remain draft until qualified educator review.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.

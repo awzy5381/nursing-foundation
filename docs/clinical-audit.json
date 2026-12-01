@@ -1,0 +1,101 @@
+{
+  "scope": "Targeted educational safety review; not clinical sign-off. Does not cover every lesson or source.",
+  "reviewed": [
+    {
+      "lesson": "hand",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/",
+      "change": "Clarified the usual preferred method and the importance of glove removal.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "ppe",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "change": "Removed wording that could be interpreted as permission to reuse disposable gloves.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "sharps",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html",
+      "change": "Clarified immediate disposal and sharps exposure reporting.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "isolation",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+      "change": "Linked the lesson to the specific additional-precautions guidance.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "pressure",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations",
+      "change": "Clarified individualized repositioning, skin-tone awareness and no preventive massage.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "spo2",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics",
+      "change": "Added important measurement limitations, especially skin pigmentation.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "chain",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/core-practices/",
+      "change": "Checked standard and additional precautions against CDC core practices.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "gloves",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/",
+      "change": "Replaced a yes/no question with a practical situation.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "equipment",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/core-practices/",
+      "change": "Clarified cleaning shared equipment and following product instructions.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "linen",
+      "date": "2026-12-01",
+      "status": "partial-reference-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "change": "Retained the existing basic linen-handling precautions; broader linen source remains to be checked.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "exposure",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html",
+      "change": "Added basic first aid and urgent assessment after exposure.",
+      "educatorApproval": "pending"
+    },
+    {
+      "lesson": "catheterintro",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+      "change": "Added basic closed-system and drainage-bag safety.",
+      "educatorApproval": "pending"
+    }
+  ]
+}
