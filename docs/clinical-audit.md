@@ -220,3 +220,17 @@ Next: verify each source and outstanding claims, validate all lesson and revisio
 ## Resuscitation targeted review — December 1, 2026
 
 Checked 21 introductory resuscitation lessons against AHA public HTML chapters and available guideline algorithm descriptions; 10 records revised. See JSON ledger for per-lesson notes. No claim of formal certification or independent educator approval.
+
+## Common-condition reference recheck — December 1, 2026
+
+Nine existing references reopened and relevant passages inspected. Three lesson texts revised. Six targeted checks, three partial checks. Existing older ledger statuses are historical records and were not independently reproduced in this batch. No clinical approval.
+
+- **hypertension** (targeted-source-check): MedlinePlus summary: symptomless hypertension, repeated readings for diagnosis and long-term complications; no numeric thresholds added. [Primary reference](https://medlineplus.gov/highbloodpressure.html)
+- **asthma** (targeted-source-check): MedlinePlus summary: airway inflammation/narrowing, variable symptoms and potentially life-threatening exacerbations. No medicine escalation instructions. [Primary reference](https://medlineplus.gov/asthma.html)
+- **pneumonia** (targeted-source-check): MedlinePlus symptoms section: added breathlessness and atypical presentation in older adults, including confusion. [Primary reference](https://medlineplus.gov/pneumonia.html)
+- **uti** (partial-reference-check): MedlinePlus UTI summary and NIDDK kidney infection symptoms: urinary symptoms, fever and flank pain. Clinical assessment and local testing pathway still required; cloudy urine alone is not a diagnosis. [Primary reference](https://medlineplus.gov/urinarytractinfections.html) [Additional reference](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes)
+- **anemia** (targeted-source-check): MedlinePlus anemia summary and NHLBI overview: oxygen transport, multiple causes, fatigue and breathlessness. No hemoglobin cutoff added. [Primary reference](https://medlineplus.gov/anemia.html) [Additional reference](https://www.nhlbi.nih.gov/health/anemia)
+- **dehydration** (targeted-source-check): MedlinePlus causes, symptoms and assessment: added urgent signs; maintained local fluid and swallowing precautions. [Primary reference](https://medlineplus.gov/dehydration.html)
+- **constipation** (partial-reference-check): MedlinePlus summary: bowel pattern, diet/activity and medicine factors; existing safety advice retained pending detailed red-flag source check. [Primary reference](https://medlineplus.gov/constipation.html)
+- **copdbasic** (partial-reference-check): MedlinePlus COPD summary: chronic airflow limitation, cough, dyspnea and inhaled treatment. Local oxygen-target instructions are outside this source check. [Primary reference](https://medlineplus.gov/copd.html)
+- **vomiting** (targeted-source-check): MedlinePlus causes and urgent symptoms: clarified blood in vomit, severe abdominal pain and signs of dehydration. [Primary reference](https://medlineplus.gov/nauseaandvomiting.html)

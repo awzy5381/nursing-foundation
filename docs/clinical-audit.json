@@ -215,58 +215,99 @@
     {
       "lesson": "hypertension",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/highbloodpressure.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus summary: symptomless hypertension, repeated readings for diagnosis and long-term complications; no numeric thresholds added.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "scope": "MedlinePlus summary: symptomless hypertension, repeated readings for diagnosis and long-term complications; no numeric thresholds added."
+      }
     },
     {
       "lesson": "asthma",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/asthma.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus summary: airway inflammation/narrowing, variable symptoms and potentially life-threatening exacerbations. No medicine escalation instructions.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/asthma.html",
+        "scope": "MedlinePlus summary: airway inflammation/narrowing, variable symptoms and potentially life-threatening exacerbations. No medicine escalation instructions."
+      }
     },
     {
       "lesson": "pneumonia",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/pneumonia.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus symptoms section: added breathlessness and atypical presentation in older adults, including confusion.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/pneumonia.html",
+        "scope": "MedlinePlus symptoms section: added breathlessness and atypical presentation in older adults, including confusion."
+      }
     },
     {
       "lesson": "uti",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "partial-reference-check",
       "source": "https://medlineplus.gov/urinarytractinfections.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus UTI summary and NIDDK kidney infection symptoms: urinary symptoms, fever and flank pain. Clinical assessment and local testing pathway still required; cloudy urine alone is not a diagnosis.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/urinarytractinfections.html",
+        "scope": "MedlinePlus UTI summary and NIDDK kidney infection symptoms: urinary symptoms, fever and flank pain. Clinical assessment and local testing pathway still required; cloudy urine alone is not a diagnosis."
+      },
+      "additionalSources": [
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes"
+      ]
     },
     {
       "lesson": "anemia",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/anemia.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus anemia summary and NHLBI overview: oxygen transport, multiple causes, fatigue and breathlessness. No hemoglobin cutoff added.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/anemia.html",
+        "scope": "MedlinePlus anemia summary and NHLBI overview: oxygen transport, multiple causes, fatigue and breathlessness. No hemoglobin cutoff added."
+      },
+      "additionalSources": [
+        "https://www.nhlbi.nih.gov/health/anemia"
+      ]
     },
     {
       "lesson": "dehydration",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/dehydration.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus causes, symptoms and assessment: added urgent signs; maintained local fluid and swallowing precautions.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/dehydration.html",
+        "scope": "MedlinePlus causes, symptoms and assessment: added urgent signs; maintained local fluid and swallowing precautions."
+      }
     },
     {
       "lesson": "constipation",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "partial-reference-check",
       "source": "https://medlineplus.gov/constipation.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus summary: bowel pattern, diet/activity and medicine factors; existing safety advice retained pending detailed red-flag source check.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/constipation.html",
+        "scope": "MedlinePlus summary: bowel pattern, diet/activity and medicine factors; existing safety advice retained pending detailed red-flag source check."
+      }
     },
     {
       "lesson": "heartfailure",
@@ -279,18 +320,28 @@
     {
       "lesson": "copdbasic",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "partial-reference-check",
       "source": "https://medlineplus.gov/copd.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus COPD summary: chronic airflow limitation, cough, dyspnea and inhaled treatment. Local oxygen-target instructions are outside this source check.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/copd.html",
+        "scope": "MedlinePlus COPD summary: chronic airflow limitation, cough, dyspnea and inhaled treatment. Local oxygen-target instructions are outside this source check."
+      }
     },
     {
       "lesson": "vomiting",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/nauseaandvomiting.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus causes and urgent symptoms: clarified blood in vomit, severe abdominal pain and signs of dehydration.",
+      "educatorApproval": "pending",
+      "verificationEvidence": {
+        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "scope": "MedlinePlus causes and urgent symptoms: clarified blood in vomit, severe abdominal pain and signs of dehydration."
+      }
     },
     {
       "lesson": "glucose",
