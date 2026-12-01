@@ -1,5 +1,5 @@
 {
-  "scope": "Original 180 editorially reviewed; 21 resuscitation lessons received a targeted AHA 2025 guideline check. Not exhaustive independent validation; educator and local protocol review pending.",
+  "scope": "201 lessons have editorial audit records; historical source-check statuses are prior records, not independently reproduced by this pass. Eleven medication/laboratory records have new claim-scoped evidence from inspected public HTML or indexed passages. Independent educator approval remains pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -108,42 +108,124 @@
     {
       "lesson": "drugnames",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+      "change": "OpenStax Clinical Nursing Skills §11.1, drug nomenclature and medication checks; FDA generic-drug facts, strength/form/route. Clarified that a shared generic name does not establish interchangeability.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.fda.gov/drugs/generic-drugs/generic-drug-facts"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "additional": [
+          "https://www.fda.gov/drugs/generic-drugs/generic-drug-facts"
+        ],
+        "scope": "OpenStax Clinical Nursing Skills §11.1, drug nomenclature and medication checks; FDA generic-drug facts, strength/form/route. Clarified that a shared generic name does not establish interchangeability."
+      }
     },
     {
       "lesson": "routes",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+      "change": "OpenStax Pharmacology §2.3, enteral, parenteral and topical routes; route verification. Not a procedure competency check.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+        "additional": [],
+        "scope": "OpenStax Pharmacology §2.3, enteral, parenteral and topical routes; route verification. Not a procedure competency check."
+      }
     },
     {
       "lesson": "allergy",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/ency/article/000819.htm",
-      "change": "Distinguished allergy history from a suspected emergency.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus Drug allergies, causes, symptoms and emergency advice: immune response versus other side effects and severe reaction recognition.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/ency/article/000819.htm",
+        "change": "Distinguished allergy history from a suspected emergency.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://medlineplus.gov/ency/article/000819.htm",
+        "additional": [
+          "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration"
+        ],
+        "scope": "MedlinePlus Drug allergies, causes, symptoms and emergency advice: immune response versus other side effects and severe reaction recognition."
+      }
     },
     {
       "lesson": "labels",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+      "change": "OpenStax Clinical Nursing Skills §11.1, medication checks including expiry; FDA expired medicine advice. Local storage and verification policies still apply.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.fda.gov/drugs/special-features/dont-be-tempted-use-expired-medicines"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "additional": [
+          "https://www.fda.gov/drugs/special-features/dont-be-tempted-use-expired-medicines"
+        ],
+        "scope": "OpenStax Clinical Nursing Skills §11.1, medication checks including expiry; FDA expired medicine advice. Local storage and verification policies still apply."
+      }
     },
     {
       "lesson": "antibiotic",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/antibiotics.html",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/antibiotic-use/about/",
+      "change": "CDC Healthy Habits, antibiotic indications and use as prescribed; do not save or share antibiotics.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/antibiotics.html",
+        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://www.cdc.gov/antibiotic-use/about/",
+        "additional": [],
+        "scope": "CDC Healthy Habits, antibiotic indications and use as prescribed; do not save or share antibiotics."
+      }
     },
     {
       "lesson": "analgesic",
@@ -156,10 +238,28 @@
     {
       "lesson": "diuretic",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/ency/article/007484.htm",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://medlineplus.gov/ency/patientinstructions/000112.htm",
+      "change": "MedlinePlus heart failure fluids and diuretics: urine output, potassium and kidney-function checks; high blood pressure medications: sodium and blood pressure effects. Not a class-specific dosing or monitoring schedule.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/ency/article/007484.htm",
+        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://medlineplus.gov/ency/article/007484.htm"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://medlineplus.gov/ency/patientinstructions/000112.htm",
+        "additional": [
+          "https://medlineplus.gov/ency/article/007484.htm"
+        ],
+        "scope": "MedlinePlus heart failure fluids and diuretics: urine output, potassium and kidney-function checks; high blood pressure medications: sodium and blood pressure effects. Not a class-specific dosing or monitoring schedule."
+      }
     },
     {
       "lesson": "prn",
@@ -191,18 +291,50 @@
     {
       "lesson": "medforms",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://sps.nhs.uk/articles/checking-if-tablets-can-be-crushed-or-capsules-opened/",
+      "change": "NHS SPS Checking if tablets can be crushed or capsules opened, modified-release and coating sections; product-specific instructions and pharmacy confirmation required.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://sps.nhs.uk/articles/choosing-medicines-formulations-in-swallowing-difficulties/"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://sps.nhs.uk/articles/checking-if-tablets-can-be-crushed-or-capsules-opened/",
+        "additional": [
+          "https://sps.nhs.uk/articles/choosing-medicines-formulations-in-swallowing-difficulties/"
+        ],
+        "scope": "NHS SPS Checking if tablets can be crushed or capsules opened, modified-release and coating sections; product-specific instructions and pharmacy confirmation required."
+      }
     },
     {
       "lesson": "medunits",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
-      "change": "Introduced concentration concept without dose calculation.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+      "change": "OpenStax Clinical Nursing Skills §11.2, metric measurements and concentration examples. No actual patient dosing exercises added.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "change": "Introduced concentration concept without dose calculation.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "additional": [],
+        "scope": "OpenStax Clinical Nursing Skills §11.2, metric measurements and concentration examples. No actual patient dosing exercises added."
+      }
     },
     {
       "lesson": "diabetes",
@@ -388,8 +520,28 @@
       "date": "2026-12-01",
       "status": "targeted-source-check",
       "source": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
-      "change": "Clarified CBC components.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus CBC and platelet count test descriptions; corrected misleading wording that classified platelets as cells, without changing question answers.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "targeted-source-check",
+        "source": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+        "change": "Clarified CBC components.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://medlineplus.gov/ency/article/003647.htm",
+        "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+        "additional": [
+          "https://medlineplus.gov/ency/article/003647.htm",
+          "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+        ],
+        "scope": "MedlinePlus CBC and platelet count test descriptions; corrected misleading wording that classified platelets as cells, without changing question answers."
+      }
     },
     {
       "lesson": "electrolytes",
@@ -410,10 +562,28 @@
     {
       "lesson": "labglucose",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "partial-reference-check",
       "source": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
-      "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus Blood Glucose Test, test types and fasting preparation; home glucose testing, meal/illness context. Bedside versus laboratory comparison in existing revision question needs device-specific reference; retained as partial.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://medlineplus.gov/ency/patientinstructions/000324.htm"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+        "additional": [
+          "https://medlineplus.gov/ency/patientinstructions/000324.htm"
+        ],
+        "scope": "MedlinePlus Blood Glucose Test, test types and fasting preparation; home glucose testing, meal/illness context. Bedside versus laboratory comparison in existing revision question needs device-specific reference; retained as partial."
+      }
     },
     {
       "lesson": "urinalysis",
@@ -426,10 +596,30 @@
     {
       "lesson": "culture",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/lab-tests/bacteria-culture-test/",
-      "change": "Clarified the basic purpose of culture.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus Bacteria Culture Test, sample types, growth time and interpretation; CDC collection/contamination excerpts and SSC 2026 early culture and treatment recommendations. No culture collection quantities or timing prescriptions added.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/lab-tests/bacteria-culture-test/",
+        "change": "Clarified the basic purpose of culture.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html",
+        "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML page passages and relevant indexed source excerpts inspected in this review; targeted rather than exhaustive claim check.",
+        "date": "2026-12-01",
+        "primary": "https://medlineplus.gov/lab-tests/bacteria-culture-test/",
+        "additional": [
+          "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html",
+          "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+        ],
+        "scope": "MedlinePlus Bacteria Culture Test, sample types, growth time and interpretation; CDC collection/contamination excerpts and SSC 2026 early culture and treatment recommendations. No culture collection quantities or timing prescriptions added."
+      }
     },
     {
       "lesson": "labflags",
