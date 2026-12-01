@@ -98,7 +98,8 @@ for(const id of check('Object.keys(generatedVisuals)')){
  assert.ok(!walk(main).some(n=>n.tagName==='img'&&n.src==='assets/generated/'+id+'.webp'));
 }
 check("window.location={hostname:'localhost',protocol:'http:',search:''}");check("openLesson('heart')");
-assert.ok(!walk(main).some(n=>n.tagName==='img'));
+assert.ok(!walk(main).some(n=>n.tagName==='img'&&n.src.startsWith('assets/generated/')));
+assert.ok(walk(main).some(n=>n.tagName==='img'&&n.src==='assets/educational/heart.png'));
 console.log('PASS: 21 unique generated visual slots, local-only draft preview, accessible labels and missing-file fallback');
 
 // Release preparation: return to the answered question, preserving score and position.
@@ -194,3 +195,20 @@ for(const [mode,source] of [['revision','anatomyReview'],['scenario','scenariosF
  click('Back to practice');
 }
 console.log('PASS: redesigned practice home, scenario panels, result breakdown, missed-session retry and quiz mode preservation');
+
+ // Real pictures must be mapped to every anatomy lesson; verify attribution and fallback paths.
+assert.equal(check("lessons.filter(l=>l.group==='body'&&educationalMedia[l.id]).length"),14);
+assert.equal(check("Object.keys(educationalMedia).length"),19);
+assert.equal(check("new Set(Object.values(educationalMedia).map(x=>x.src)).size"),19);
+for(const id of check("Object.keys(educationalMedia)")){
+ check("openLesson("+JSON.stringify(id)+")");
+ const item=check("educationalMedia["+JSON.stringify(id)+"]");
+ const img=walk(main).find(n=>n.tagName==='img'&&n.src===item.local);
+ assert.ok(img);assert.equal(img.alt,item.alt);
+ assert.ok(walk(main).some(n=>n.tagName==='a'&&n.href===item.source));
+ assert.ok(walk(main).some(n=>n.tagName==='a'&&n.href===item.licenseUrl));
+ img.events.error();assert.equal(img.src,item.src);
+ img.events.error();assert.equal(img.hidden,true);
+ assert.ok(walk(main).some(n=>n.className==='image-load-warning'&&n.hidden===false));
+}
+console.log('PASS: sourced pictures in all anatomy lessons, unique image URLs, credits and visible fallback');
