@@ -1,18 +1,20 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Last nine Commons source descriptions, dimensions, authors and licenses checked. Local packaging, browser rendering and independent educator review pending for these nine. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 173 distinct source mappings. 147/147 confirmed packaged with distinct SHA-256 hashes; 157- and 165-image builds processing at initial check. Eight additional Commons original file pages inspected for subjects, attribution, dimensions and copyright license. Exact original paths computed by filename MD5. Two previous text-only lessons upgraded. Infant manikin candidate skipped because already used in bls-infant. Several file pages inaccessible and excluded. Contextual photos are not current procedure guides. New files pending packaging, duplicate check, visual and clinical review, patient/personality rights clearance where applicable and browser checks. Generated drafts excluded.",
   "counts": {
-    "no-image": 120,
-    "sourced-image": 64,
-    "text-diagram-only": 17
+    "no-image": 25,
+    "sourced-image": 173,
+    "text-diagram-only": 3
   },
   "lessons": [
     {
       "id": "role",
       "group": "basics",
       "title": "What does a nurse do?",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_with_neonate.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "hand",
@@ -36,8 +38,10 @@
       "id": "identity",
       "group": "basics",
       "title": "Patient identification",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Patient_Identification.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "heart",
@@ -79,15 +83,19 @@
       "id": "vitals",
       "group": "skills",
       "title": "Vital signs",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Vital_signs_monitor_display.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "pain",
       "group": "skills",
       "title": "Pain assessment",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Numerische_Rating-Skala.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "mobility",
@@ -102,22 +110,28 @@
       "id": "meds",
       "group": "skills",
       "title": "Medication safety",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Empty_5ml_plastic_syringe.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "communication",
       "group": "shift",
       "title": "Talking with patients",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_with_patient.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "documentation",
       "group": "shift",
       "title": "Nursing documentation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Princess_Alexandra_Hospital_nurse_with_mobile_computer_work_station.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "priorities",
@@ -139,8 +153,10 @@
       "id": "consent",
       "group": "basics",
       "title": "Consent and dignity",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Curtain_privacy.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "sharps",
@@ -155,15 +171,19 @@
       "id": "isolation",
       "group": "basics",
       "title": "Understanding isolation signs",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hinweisschild_Isolierzimmer.JPG",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "privacy",
       "group": "basics",
       "title": "Keeping patient information private",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Private_patient_room.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "cells",
@@ -232,92 +252,118 @@
       "id": "fluidchart",
       "group": "skills",
       "title": "Recording intake and output",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Urine_container.JPG",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "handover",
       "group": "shift",
       "title": "Giving a clear handover",
-      "status": "text-diagram-only",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurses_at_Work.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "falls",
       "group": "shift",
       "title": "When a patient falls",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Anti-slip_socks.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "team",
       "group": "shift",
       "title": "Working with the care team",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:EMS_Emergency_Simulation.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "reflection",
       "group": "shift",
       "title": "Learning from feedback",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Ruth_and_Conrad_Morris_Medical_Simulation_Center,_Ariel_University,_Israel.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "drugnames",
       "group": "medication",
       "title": "Medicine names",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Risperdal_tablets.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "routes",
       "group": "medication",
       "title": "How medicines enter the body",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Administering_medication_into_a_gastric_tube.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "allergy",
       "group": "medication",
       "title": "Allergies and side effects",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:SOS-bracelet.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "labels",
       "group": "medication",
       "title": "Reading medication labels",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Tercian_en_solution_buvable.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "nutrition",
       "group": "comfort",
       "title": "Helping with meals",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Byoin-shoku_001.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "hydration",
       "group": "comfort",
       "title": "Understanding hydration",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Water_at_glass.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "sleep",
       "group": "comfort",
       "title": "Supporting rest and sleep",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hospital_bed_for_patients.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "hygiene",
       "group": "comfort",
       "title": "Personal hygiene and comfort",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Whasing_basin_in_stainless_steel_for_hospital_-_Lavat%C3%B3rio.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "diabetes",
@@ -377,15 +423,19 @@
       "id": "dehydration",
       "group": "conditions",
       "title": "Dehydration",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Oral_Rehydration_Salts_BP-UNICEF.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "constipation",
       "group": "conditions",
       "title": "Constipation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0603_LargeIntestine_Anatomy.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "temp",
@@ -400,15 +450,19 @@
       "id": "pulse",
       "group": "assessment2",
       "title": "Pulse rate",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Measurement_of_radial_pulse.jpg",
+      "license": "CC BY 3.0"
     },
     {
       "id": "rr",
       "group": "assessment2",
       "title": "Respiratory rate",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Clock_in_hospital.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bp",
@@ -450,50 +504,64 @@
       "id": "conscious",
       "group": "assessment2",
       "title": "Alertness and responsiveness",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Gnu_health_gsc.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "antibiotic",
       "group": "medication",
       "title": "Antibiotics",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Antibiotic_pills.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "analgesic",
       "group": "medication",
       "title": "Pain-relieving medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Panadol_pill_package_closeup.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "diuretic",
       "group": "medication",
       "title": "Diuretics",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Furorese_40_mg_tbl.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "prn",
       "group": "medication",
       "title": "As-needed medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Adminstering_oral_medication.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "wound",
       "group": "skills",
       "title": "Observing wounds",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Venous_Ulcer.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "specimen",
       "group": "skills",
       "title": "Collecting specimens",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medical_sampling_equipment.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bedspace",
@@ -508,8 +576,10 @@
       "id": "anxiety",
       "group": "comfort",
       "title": "Supporting an anxious patient",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:MPOTY_2014_Helping_someone_get_treatment_for_mental_health_issues.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "cbc",
@@ -524,22 +594,28 @@
       "id": "electrolytes",
       "group": "labs",
       "title": "Electrolytes",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Electrolyte_diagram.png",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "creatinine",
       "group": "labs",
       "title": "Creatinine",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Creatinine-amino-tautomer-3D-balls.png",
+      "license": "Public domain (author dedication)"
     },
     {
       "id": "labglucose",
       "group": "labs",
       "title": "Laboratory glucose",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Cobas_machine.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "urinalysis",
@@ -563,29 +639,37 @@
       "id": "labflags",
       "group": "labs",
       "title": "Reading a laboratory report",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:GNU_Health_lab_report_sample.png",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "labprep",
       "group": "labs",
       "title": "Preparing for a lab test",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Vacutainer_tubes.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "preop",
       "group": "surgical",
       "title": "Before surgery",
-      "status": "text-diagram-only",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_with_baby.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "postop",
       "group": "surgical",
       "title": "After surgery",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Anesthesia_recovery_modified.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "dressings",
@@ -609,8 +693,10 @@
       "id": "postmobility",
       "group": "surgical",
       "title": "Moving after surgery",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medical_Walker.JPG",
+      "license": "CC0 1.0"
     },
     {
       "id": "discharge",
@@ -623,8 +709,10 @@
       "id": "chain",
       "group": "infection",
       "title": "How infections spread",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Transmission_of_infection.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "gloves",
@@ -648,22 +736,28 @@
       "id": "equipment",
       "group": "infection",
       "title": "Cleaning shared equipment",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Disinfectant_wipes.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "linen",
       "group": "infection",
       "title": "Handling used linen",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Laundry_2084.jpg",
+      "license": "CC BY 3.0"
     },
     {
       "id": "exposure",
       "group": "infection",
       "title": "Reporting an occupational exposure",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Syringes_injectienaalden.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "oxygenintro",
@@ -696,15 +790,19 @@
       "id": "bedbath",
       "group": "comfort",
       "title": "Helping with a bed bath",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Terrycloth_washcloths.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "bowelcare",
       "group": "comfort",
       "title": "Supporting bowel care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Bed_pans_(49374347486).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "childgrowth",
@@ -719,15 +817,19 @@
       "id": "childcommunication",
       "group": "pediatric",
       "title": "Talking with children",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nursing_a_sick_child.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "childvitals",
       "group": "pediatric",
       "title": "Children's vital signs",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Martha_Schwebach_with_Girl.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "childpain",
@@ -740,8 +842,10 @@
       "id": "childfluid",
       "group": "pediatric",
       "title": "Fluid balance in children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Assess_capillary_refill.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "childmed",
@@ -754,8 +858,10 @@
       "id": "childfamily",
       "group": "pediatric",
       "title": "Family-centered care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_talks_with_mother.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "childbreath",
@@ -777,8 +883,10 @@
       "id": "antenatal",
       "group": "maternity",
       "title": "Antenatal appointments",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Pregnancy_Check_Up.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "labor",
@@ -793,8 +901,10 @@
       "id": "postpartum",
       "group": "maternity",
       "title": "Care after birth",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:After_deliverying.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "newbornwarm",
@@ -818,8 +928,10 @@
       "id": "newbornsafety",
       "group": "maternity",
       "title": "Safe newborn handling",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Safe_Infant_Sleep_Tip_Firm_Flat_Surface_(44707786394).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "maternalmental",
@@ -832,15 +944,19 @@
       "id": "mentalintro",
       "group": "mental",
       "title": "Mental health in nursing",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Counseling.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "therapeutic",
       "group": "mental",
       "title": "Therapeutic communication",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Soft_Skill_Training_for_nursing_students.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "depression",
@@ -910,29 +1026,37 @@
       "id": "anticoag",
       "group": "medication",
       "title": "Anticoagulants",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Warfarintablets5-3-1.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "medrecon",
       "group": "medication",
       "title": "Medication reconciliation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medication_cart.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "prevention",
       "group": "community",
       "title": "Health promotion",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Promoting_better_hygiene_in_Solomon_Islands_(10715348584).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "screening",
       "group": "community",
       "title": "Understanding screening",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:US_Navy_090514-N-9318F-010_A_registered_nurse_from_the_Antigua_and_Barbuda_Nurses_Association_checks_the_blood_sugar_level_of_a_patient_at_a_free_health_screening_during_a_Continuing_Promise_2009_medical_community_service_proje.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "vaccines",
@@ -954,15 +1078,19 @@
       "id": "homecare",
       "group": "community",
       "title": "Safety during home care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Geriatrics_home_health_care.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "access",
       "group": "community",
       "title": "Barriers to healthcare",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Access_Ramp_1.JPG",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "aging",
@@ -975,36 +1103,46 @@
       "id": "dementia",
       "group": "older",
       "title": "Understanding dementia",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Alzheimers_Disease.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "olderfalls",
       "group": "older",
       "title": "Falls prevention in older adults",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Staff_for_old_age-walking_aid2.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "polypharmacy",
       "group": "older",
       "title": "Understanding multiple medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Kasetka_z_lekami.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "sensory",
       "group": "older",
       "title": "Supporting hearing and vision",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Digital_Behind-the-ear_Hearing_Aids.jpg",
+      "license": "Public domain (author dedication)"
     },
     {
       "id": "independence",
       "group": "older",
       "title": "Supporting independence",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Self-service_wheelchairs_in_a_hospital.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "nutrients",
@@ -1019,43 +1157,55 @@
       "id": "nutritionrisk",
       "group": "nutrition2",
       "title": "Recognizing nutrition risk",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Mid-Upper-Arm_Circumference_Band.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "swallow",
       "group": "nutrition2",
       "title": "Swallowing safety",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Swallow_food.png",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "dietorders",
       "group": "nutrition2",
       "title": "Understanding prescribed diets",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken,_penne,_greens_hospital_food.JPG",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "weight",
       "group": "nutrition2",
       "title": "Measuring weight",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Digital_Body_Scale.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "foodrecord",
       "group": "nutrition2",
       "title": "Recording food intake",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hospital_Lunch.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "emerghelp",
       "group": "emergency",
       "title": "Recognizing an emergency",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Paramedics_in_Training.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "chestpain",
@@ -1079,8 +1229,10 @@
       "id": "hypoglycemia",
       "group": "emergency",
       "title": "Recognizing possible low blood glucose",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hypobox.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "allergicemergency",
@@ -1095,15 +1247,19 @@
       "id": "seizure",
       "group": "emergency",
       "title": "Recognizing a seizure",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Recovery_position.jpg",
+      "license": "CC BY-SA 3.0 France"
     },
     {
       "id": "bleeding",
       "group": "emergency",
       "title": "Recognizing significant bleeding",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:USMC-100908-M-3740P-022.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "deterioration",
@@ -1116,8 +1272,10 @@
       "id": "studyplan",
       "group": "shift",
       "title": "Planning your final clinical placement",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nursing_students.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "prioritization",
@@ -1137,29 +1295,37 @@
       "id": "examrevision",
       "group": "shift",
       "title": "Preparing for a practical assessment",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nursing_simulation_lab_at_Hudson_Valley_Community_College.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "escalationpractice",
       "group": "emergency",
       "title": "Practicing escalation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:UFV_Nursing_Simulation_(23)_(8241938541).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "orientation",
       "group": "shift",
       "title": "Your first day on a new ward",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_Call_Button_at_Hospital_(17238701230).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "workload",
       "group": "shift",
       "title": "Managing a busy shift",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:ER_-_Nurse_Station_-_RSU_MMC.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "speakingup",
@@ -1222,8 +1388,10 @@
       "id": "bedmaking",
       "group": "comfort",
       "title": "Preparing a clean bed",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Bed_Making_Ergonomics.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "respect",
@@ -1236,8 +1404,10 @@
       "id": "heartfailure",
       "group": "conditions",
       "title": "Heart failure",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Heartfailure.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "copdbasic",
@@ -1252,8 +1422,10 @@
       "id": "vomiting",
       "group": "conditions",
       "title": "Nausea and vomiting",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Kidney_Dish_Instrument_Medical.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "medforms",
@@ -1275,36 +1447,46 @@
       "id": "sodiumbasic",
       "group": "labs",
       "title": "Understanding sodium",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Table_Salt.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "potassiumbasic",
       "group": "labs",
       "title": "Understanding potassium",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Banana_Bunch.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "surgerycomfort",
       "group": "surgical",
       "title": "Comfort after surgery",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Incentive_spirometer.jpg",
+      "license": "CC BY-SA 2.5"
     },
     {
       "id": "play",
       "group": "pediatric",
       "title": "Play and comfort in hospital",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:New_childrens_hospital_helsinki_playroom_in_cafeteria_01.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "newbornchecks",
       "group": "maternity",
       "title": "Understanding newborn observations",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Newborn_checkup.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "stress",
@@ -1317,8 +1499,10 @@
       "id": "familyeducation",
       "group": "community",
       "title": "Involving families in care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_educating_patient.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "olderhydration",
@@ -1331,29 +1515,37 @@
       "id": "clinicalnotes",
       "group": "shift",
       "title": "Reading the nursing care plan",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Figure_2-1._A_sample_nursing_assessment_form_for_an_Australian_residential_aged_care_home..png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "skillcheck",
       "group": "shift",
       "title": "Practicing a skill safely",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Human_Patient_Simulation.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "emergencycall",
       "group": "emergency",
       "title": "Making an emergency call",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:U.S._Navy_hospitalman_on_phone.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "examquestions",
       "group": "shift",
       "title": "Reading nursing exam questions",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Students_in_class.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "askhelp",
@@ -1366,29 +1558,37 @@
       "id": "startshift",
       "group": "shift",
       "title": "Starting your shift",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:A_nurse_uses_a_smart_hand_washing_device.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "endshift",
       "group": "shift",
       "title": "Ending your shift",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Staff_Nurse_Andrea_writing_up_her_notes.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "feedbacknew",
       "group": "shift",
       "title": "Growing through feedback",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Training_side_by_side_150530-A-UA479-904.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "bls-recognition",
       "group": "bls",
       "title": "Recognizing cardiac arrest",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Resusci_Anne_-_First_aid_training_dummies.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "bls-adult-cpr",
@@ -1421,8 +1621,10 @@
       "id": "bls-child",
       "group": "bls",
       "title": "Child CPR",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:CPR_Child_Chest_Compression.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bls-infant",
@@ -1437,15 +1639,19 @@
       "id": "bls-pediatric-breathing",
       "group": "bls",
       "title": "Pediatric breathing support and AEDs",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:US_Navy_071219-N-4649C-057_Hospitalman_Nicholas_Ullrich_performs_artificial_ventilation_on_a_baby_mannequin_during_a_training_evolution_at_the_U.S._Naval_Hospital_Yokosuka,_Japan.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "bls-choking-adult",
       "group": "bls",
       "title": "Choking in adults and children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Act+Fast_anti_choking_trainer_training.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "bls-choking-infant",
@@ -1458,8 +1664,10 @@
       "id": "acls-overview",
       "group": "acls",
       "title": "ACLS: how the team responds",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_medical_training.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "acls-shockable",
@@ -1483,15 +1691,19 @@
       "id": "acls-cycle",
       "group": "acls",
       "title": "Adult cardiac arrest: understanding the cycle",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:MTACS-28_Marines_learn_life-saving_techniques_140219-M-GY210-795.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "acls-medicines",
       "group": "acls",
       "title": "Emergency medicines: recognition only",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Crash_cart_001.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "acls-causes",
@@ -1504,8 +1716,10 @@
       "id": "acls-periarrest",
       "group": "acls",
       "title": "Slow and fast rhythms with a pulse",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Sinus_Tachycardia_Unlabeled.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "acls-rosc",
@@ -1518,8 +1732,10 @@
       "id": "code-role",
       "group": "codepractice",
       "title": "Your role during a code",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:USNS_Mercy_medical_personnel_check_equipment_150609-F-YW474-080.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "code-communication",
@@ -1532,8 +1748,10 @@
       "id": "code-quality",
       "group": "codepractice",
       "title": "Helping maintain CPR quality",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:CPR_Training_sessions_in_CERT_Academy.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "code-documentation",
