@@ -125,3 +125,7 @@ Added compact year-level learning metrics, an accessible search field restricted
 ## Subject visual redesign — third pass
 
 All 21 subjects now use distinct decorative interface glyphs and color covers. Expanded subjects show lesson counts, continuation and practice actions, and numbered lesson rows with completion and reading-time labels. The adapted content/navigation harness passed 1,908 content and 401 navigation assertions (2,309 total). Browser checks added but not executed. No generated clinical imagery added or approved. The design remains a restricted review candidate.
+
+## Practice experience redesign — fourth pass
+
+Practice now has distinct clinical scenario and revision activity cards, year-specific attempt metrics, subject practice progress, a dedicated quiz tracker, fictional patient scenario panels and session results. Missed questions can be retried in the original quiz mode, including revision and scenarios, without changing the existing progress-storage schema. Adapted JS tests passed 1,908 content and 450 navigation assertions. New browser matrix cases are written but not executed. No content, clinical images or public release changes.
