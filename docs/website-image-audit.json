@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 71 source mappings; 67/67 packaged in protected Vercel preview dpl_29H7tE2YZT1KxHbEKpgY3fxU39Vx. Four additional Commons descriptions, authors, dimensions and licenses checked; packaging, image-level visual inspection and browser rendering of new batch pending. Independent educator review pending; generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 76 source mappings; 71/71 packaged in protected Vercel preview dpl_6Rxryb5jdnQoV5b2PxTnmyF2ra53. Five additional Commons source descriptions, authors, dimensions and licenses verified from file pages; binary packaging, visual inspection and browser rendering of new batch pending. Independent educator review pending; generated drafts excluded.",
   "counts": {
-    "no-image": 113,
-    "sourced-image": 71,
+    "no-image": 108,
+    "sourced-image": 76,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -81,8 +81,10 @@
       "id": "vitals",
       "group": "skills",
       "title": "Vital signs",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Vital_signs_monitor_display.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "pain",
@@ -381,8 +383,10 @@
       "id": "dehydration",
       "group": "conditions",
       "title": "Dehydration",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Oral_rehydration_salts_-_Packet.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "constipation",
@@ -493,8 +497,10 @@
       "id": "wound",
       "group": "skills",
       "title": "Observing wounds",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Venous_Ulcer.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "specimen",
@@ -1001,8 +1007,10 @@
       "id": "polypharmacy",
       "group": "older",
       "title": "Understanding multiple medicines",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Kasetka_z_lekami.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "sensory",
@@ -1054,8 +1062,10 @@
       "id": "weight",
       "group": "nutrition2",
       "title": "Measuring weight",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Digital_Body_Scale.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "foodrecord",
