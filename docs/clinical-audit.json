@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons; latest batch reviewed five bedside nursing records using public indexed excerpts. 176 targeted and 25 partial. Historical checks not independently reproduced. Independent educator approval and local procedural validation pending.",
+  "scope": "201 lessons; latest batch reviewed three records using public indexed excerpts. 179 targeted and 22 partial. Historical checks not independently reproduced. Independent educator approval and local procedural validation pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -1307,10 +1307,28 @@
     {
       "lesson": "homecare",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
-      "change": "Checked environmental fall-prevention examples; wider home-care procedures remain local.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/niosh/bulletin/2020/home-healthcare-workers.html",
+      "change": "NIOSH indexed article identifies occupational and environmental hazards in home care, including falls and violence; prior NICE falls guidance supports environmental risk awareness. Local service safety plans, lone-worker procedures and authorized role remain applicable.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+        "change": "Checked environmental fall-prevention examples; wider home-care procedures remain local.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+      ],
+      "verificationEvidence": {
+        "method": "Public indexed web excerpts inspected on 2026-12-01; targeted, not exhaustive or full-text verification.",
+        "date": "2026-12-01",
+        "primary": "https://www.cdc.gov/niosh/bulletin/2020/home-healthcare-workers.html",
+        "additional": [
+          "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+        ],
+        "scope": "NIOSH indexed article identifies occupational and environmental hazards in home care, including falls and violence; prior NICE falls guidance supports environmental risk awareness. Local service safety plans, lone-worker procedures and authorized role remain applicable."
+      }
     },
     {
       "lesson": "access",
@@ -1988,23 +2006,27 @@
     {
       "lesson": "sleep",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
-      "change": "Chapter excerpt supports role of light/dark in sleep; full nursing interventions not independently read.",
+      "status": "targeted-source-check",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK591812/",
+      "change": "Open RN indexed chapter explicitly supports environmental adjustment (light and noise) and coordinating care to reduce awakenings; required observations remain governed by authorized care plans.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
+        "status": "partial-reference-check",
         "source": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "change": "Chapter excerpt supports role of light/dark in sleep; full nursing interventions not independently read.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01; targeted, not exhaustive or full-text verification.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
-        "additional": [],
-        "scope": "Chapter excerpt supports role of light/dark in sleep; full nursing interventions not independently read."
+        "primary": "https://www.ncbi.nlm.nih.gov/books/NBK591812/",
+        "additional": [
+          "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest"
+        ],
+        "scope": "Open RN indexed chapter explicitly supports environmental adjustment (light and noise) and coordinating care to reduce awakenings; required observations remain governed by authorized care plans."
       }
     },
     {
@@ -2072,31 +2094,37 @@
     {
       "lesson": "wound",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/surgical-wounds-and-preventing-infections/",
-      "change": "NHS indexed surgical wound guidance supports reporting pus and infection signs; prior MedlinePlus supports surgical incision observations. General non-surgical wound types and dressing procedures remain unverified; retain partial.",
+      "status": "targeted-source-check",
+      "source": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/firstaid/pages/017.aspx",
+      "change": "Saudi MOH and NHS indexed guidance support general wound warning signs, including redness, swelling, increasing pain, purulent drainage and fever; Bradford guidance supports escalation of spreading redness. Lesson limited to observations and reporting, not dressing technique.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
-        "change": "Full HTML surgical incision guidance lines 102–113 supports increasing redness, pain, drainage and swelling; CDC SSI indexed excerpt supports fever. Applies to surgical incisions; detailed dressing procedure and non-surgical wound categories remain unverified.",
+        "source": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/surgical-wounds-and-preventing-infections/",
+        "change": "NHS indexed surgical wound guidance supports reporting pus and infection signs; prior MedlinePlus supports surgical incision observations. General non-surgical wound types and dressing procedures remain unverified; retain partial.",
         "date": "2026-12-01"
       },
       "additionalSources": [
+        "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/surgical-wounds-and-preventing-infections/",
         "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
         "https://www.cdc.gov/surgical-site-infections/index.html",
-        "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/preventing-surgical-wound-infections"
+        "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/preventing-surgical-wound-infections",
+        "https://www.bdct.nhs.uk/looking-after-your-wound/",
+        "https://www.nhs.uk/conditions/Cuts-and-grazes/"
       ],
       "verificationEvidence": {
-        "method": "Public indexed excerpts inspected on 2026-12-01; no exhaustive full-text validation claimed.",
+        "method": "Public indexed web excerpts inspected on 2026-12-01; targeted, not exhaustive or full-text verification.",
         "date": "2026-12-01",
-        "primary": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/surgical-wounds-and-preventing-infections/",
+        "primary": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/firstaid/pages/017.aspx",
         "additional": [
+          "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/surgical-wounds-and-preventing-infections/",
           "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
           "https://www.cdc.gov/surgical-site-infections/index.html",
-          "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/preventing-surgical-wound-infections"
+          "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/preventing-surgical-wound-infections",
+          "https://www.bdct.nhs.uk/looking-after-your-wound/",
+          "https://www.nhs.uk/conditions/Cuts-and-grazes/"
         ],
-        "scope": "NHS indexed surgical wound guidance supports reporting pus and infection signs; prior MedlinePlus supports surgical incision observations. General non-surgical wound types and dressing procedures remain unverified; retain partial."
+        "scope": "Saudi MOH and NHS indexed guidance support general wound warning signs, including redness, swelling, increasing pain, purulent drainage and fever; Bradford guidance supports escalation of spreading redness. Lesson limited to observations and reporting, not dressing technique."
       }
     },
     {
