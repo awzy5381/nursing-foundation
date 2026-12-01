@@ -48,6 +48,10 @@ Fourth clinical audit batch: 28 surgical, mental health, community and older-adu
 
 Fifth clinical audit batch: all remaining 73 lessons received an editorial review. 33 lesson records received text or reference improvements. Editorial coverage is now 180/180; targeted and partial source checks are separately recorded, and full clinical validation remains outstanding. No new lessons, images or advanced procedures.
 
+## Practice bank editorial audit
+
+50 primary lesson questions revised against their current lesson text. More realistic situations and plausible alternatives, with explanations and stable lesson IDs. The total is unchanged (180 primary, 81 revision, 18 cases). This is a documented editorial alignment pass, not independent clinical validation. See `docs/question-audit.md` and `docs/question-audit.json`.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
