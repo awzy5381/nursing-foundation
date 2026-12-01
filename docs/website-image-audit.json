@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. 116 source mappings. 106/106 confirmed packaged in protected preview dpl_CeRzddmNN9VqWMH3V5DXhK3ox7R1; 113-image build processing at start of pass. Three additional original file descriptions, dimensions, authors and copyright licenses checked on Commons. Original paths computed by filename MD5. Prescription bottle has limited original resolution and source reports patient details obscured; pixel-level inspection, rights/privacy review, packaging and browser checks pending. Historical simulation photo is not current technique instruction. Independent educator review pending. Generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. 119 source mappings. 113/113 confirmed packaged in protected preview dpl_Ffzhr6c9SNJSXiSLUwManSzxEH1S; 116-image preview processing at start of pass. Three new Commons file pages checked for subjects, authors, dimensions and licenses. Original paths computed using MD5 of exact filenames. New binaries, visual inspection, privacy review where relevant, browser rendering and independent educator review pending. Low-resolution prescription bottle replacement unresolved; generated drafts excluded.",
   "counts": {
-    "no-image": 68,
-    "sourced-image": 116,
+    "no-image": 65,
+    "sourced-image": 119,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -260,8 +260,10 @@
       "id": "falls",
       "group": "shift",
       "title": "When a patient falls",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Anti-slip_socks.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "team",
@@ -755,8 +757,10 @@
       "id": "bowelcare",
       "group": "comfort",
       "title": "Supporting bowel care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Bed_pans_(49374347486).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "childgrowth",
@@ -1167,8 +1171,10 @@
       "id": "seizure",
       "group": "emergency",
       "title": "Recognizing a seizure",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Recovery_position.jpg",
+      "license": "CC BY-SA 3.0 France"
     },
     {
       "id": "bleeding",
