@@ -1,26 +1,37 @@
 'use strict';
-// Create a local private-review candidate, never a deployment.
-// Copy only the runtime allowlist; exclude source documents and pending visuals.
-const fs = require('node:fs');
-const path = require('node:path');
-const files = ['index.html', 'style.css', 'content.js', 'app.js'];
-const root = __dirname;
-const dest = path.join(root, 'review-dist');
-if (fs.existsSync(dest)) {
-  throw new Error('review-dist already exists. Move or remove it explicitly before rebuilding.');
+// Create a local or protected review candidate; never deploy or expose it publicly.
+const fs=require('node:fs');
+const path=require('node:path');
+const files=['index.html','style.css','content.js','app.js'];
+const root=__dirname;
+const dest=path.join(root,'review-dist');
+const content=require('./content.js');
+const app=fs.readFileSync(path.join(root,'app.js'),'utf8');
+function readMap(name){const match=app.match(new RegExp('const '+name+'=(\\{[^\\n]*\\});'));if(!match)throw Error(name+' missing');return JSON.parse(match[1]);}
+const drafts=readMap('generatedVisuals');
+const media=readMap('educationalMedia');
+if(content.lessons.length!==201||content.lessons.filter(l=>l.group==='body'&&media[l.id]).length!==14)throw Error('Curriculum or anatomy image coverage changed; review first.');
+if(Object.values(drafts).some(item=>item.review!=='pending'))throw Error('Draft image status changed; review packaging rules.');
+if(new Set(Object.values(media).map(item=>item.src)).size!==Object.keys(media).length)throw Error('Duplicate source image');
+if(fs.existsSync(dest))throw Error('review-dist already exists. Move or remove it explicitly before rebuilding.');
+function isImage(bytes,name){return name.endsWith('.png')?bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])):name.endsWith('.jpg')&&bytes[0]===255&&bytes[1]===216&&bytes[2]===255;}
+async function run(){
+ fs.mkdirSync(dest);for(const file of files)fs.copyFileSync(path.join(root,file),path.join(dest,file));
+ fs.mkdirSync(path.join(dest,'assets/educational'),{recursive:true});
+ let count=0;const failures=[];
+ for(const [id,item] of Object.entries(media)){
+  if(!/^assets\/educational\/[a-z0-9-]+\.(png|jpg)$/.test(item.local)||!item.src.startsWith('https://upload.wikimedia.org/wikipedia/commons/'))throw Error('Invalid image mapping: '+id);
+  try{
+   const res=await fetch(item.src,{headers:{'User-Agent':'NursingFoundationReview/1.0 (educational image packaging; https://github.com/awzy5381/nursing-foundation)'},signal:AbortSignal.timeout(20000)});
+   if(!res.ok)throw Error('HTTP '+res.status);
+   const bytes=Buffer.from(await res.arrayBuffer());
+   if(bytes.length>10*1024*1024||!isImage(bytes,item.local))throw Error('Unexpected image size or format');
+   fs.writeFileSync(path.join(dest,item.local),bytes);count++;console.log('PACKED '+id+' '+bytes.length+' bytes');
+  }catch(err){failures.push(id);console.error('IMAGE NOT PACKED '+id+': '+err.message);}
+ }
+ console.log('EDUCATIONAL IMAGE PACKAGING: '+count+'/'+Object.keys(media).length+' original files.');
+ // Do not silently claim a complete locally hosted image build.
+ if(failures.length)throw Error('Missing image binaries: '+failures.join(', ')+'. Review build incomplete.');
+ console.log('Protected review candidate ready. No unapproved generated pictures included.');
 }
-const content = require('./content.js');
-if (content.lessons.length !== 201) throw new Error('Unexpected lesson count; review before packaging.');
-const app = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
-const match = app.match(/const generatedVisuals=(\{[^\n]*\});/);
-if (!match) throw new Error('Visual manifest missing; review packaging rules.');
-if (Object.values(JSON.parse(match[1])).some(item => item.review !== 'pending')) {
-  throw new Error('Visual status changed. Review asset inclusion rules before packaging.');
-}
-for (const file of files) {
-  if (!fs.statSync(path.join(root, file)).isFile()) throw new Error('Missing runtime file: ' + file);
-}
-fs.mkdirSync(dest);
-for (const file of files) fs.copyFileSync(path.join(root, file), path.join(dest, file));
-console.log('Private review candidate created: review-dist (4 runtime files; no pending images).');
-console.log('Not a clinical approval or a deployment. Use an authorized local or private review environment.');
+run().catch(err=>{console.error(err.message);process.exitCode=1;});
