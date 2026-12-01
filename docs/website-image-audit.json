@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against the active renderer. Sourced-image means a source mapping, not confirmed rendering. Latest batch: 13 additional Wikimedia Commons original file description pages checked for authors, licensing, dimensions, original file sizes under the 10 MB limit and relevance. Filename MD5 URL prefixes computed locally. Image binary acquisition, pixel-level review (including review of historic training illustrations against current guidance), actual browser rendering and independent educator approval remain pending. No new AI-generated images; earlier mappings were not independently reverified in this batch.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image denotes a mapping, not confirmed browser rendering. This batch added 11 Wikimedia Commons file-page-verified mappings (descriptions, original dimensions, file size and attribution/license). Original URL prefixes computed from filenames. Actual image bytes, pixel-level suitability and hosted rendering remain unverified; independent educator review pending. Earlier mappings not independently rechecked in this pass. Unvalidated pain scales and older technique demonstrations excluded.",
   "counts": {
-    "no-image": 41,
-    "sourced-image": 143,
+    "no-image": 30,
+    "sourced-image": 154,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -180,8 +180,10 @@
       "id": "privacy",
       "group": "basics",
       "title": "Keeping patient information private",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Acute_Room.JPG",
+      "license": "Public domain (author dedication)"
     },
     {
       "id": "cells",
@@ -726,8 +728,10 @@
       "id": "exposure",
       "group": "infection",
       "title": "Reporting an occupational exposure",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:2015-02-23_spritze_gross.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "oxygenintro",
@@ -767,8 +771,10 @@
       "id": "bowelcare",
       "group": "comfort",
       "title": "Supporting bowel care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Image-Oval-steel.jpg",
+      "license": "Public domain (author dedication)"
     },
     {
       "id": "childgrowth",
@@ -910,8 +916,10 @@
       "id": "mentalintro",
       "group": "mental",
       "title": "Mental health in nursing",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Staying_Mentally_Fit-_Resources_to_help_improve_mental_health_(9409387).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "therapeutic",
@@ -1060,8 +1068,10 @@
       "id": "aging",
       "group": "older",
       "title": "Understanding normal aging",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Resting_at_bus_stop_outside_JABA_(4904754555).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "dementia",
@@ -1271,8 +1281,10 @@
       "id": "orientation",
       "group": "shift",
       "title": "Your first day on a new ward",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:ROK_flight_nurses_tour_51st_MDG_140711-F-FM358-004.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "workload",
@@ -1351,8 +1363,10 @@
       "id": "respect",
       "group": "basics",
       "title": "Respecting culture and preferences",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_helps_patient_with_admission._jpg_(SEC%3DUNCLASSIFIED)_(10711229516).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "heartfailure",
@@ -1376,8 +1390,10 @@
       "id": "vomiting",
       "group": "conditions",
       "title": "Nausea and vomiting",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Kidney_Basin_01.jpg",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "medforms",
@@ -1417,8 +1433,10 @@
       "id": "surgerycomfort",
       "group": "surgical",
       "title": "Comfort after surgery",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Checking_the_pulse_rate_of_a_patient_in_the_ward_who_just_had_surgery.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "play",
@@ -1520,8 +1538,10 @@
       "id": "feedbacknew",
       "group": "shift",
       "title": "Growing through feedback",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Ruth_and_Conrad_Morris_Medical_Simulation_Center%2C_Ariel_University%2C_Israel.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "bls-recognition",
@@ -1597,8 +1617,10 @@
       "id": "bls-choking-infant",
       "group": "bls",
       "title": "Choking in an infant",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Pediatric_CPR_training_mannequin_(infant)-bs.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "acls-overview",
