@@ -121,3 +121,7 @@ Reworked the year selector, learning dashboard, subject cards, lesson reading, p
 ## Learning experience redesign — second pass
 
 Added compact year-level learning metrics, an accessible search field restricted to the selected year's lesson titles and subject names (up to 12 results at once), subject completion percentages, reading context, and next-lesson preview. Existing progress and quiz state behavior retained. No new clinical visuals or content. Adapted JavaScript harness passed 1,908 content and 386 navigation assertions, including new search, focus and reader tests. Real-browser checks were expanded but not executed in this pass.
+
+## Subject visual redesign — third pass
+
+All 21 subjects now use distinct decorative interface glyphs and color covers. Expanded subjects show lesson counts, continuation and practice actions, and numbered lesson rows with completion and reading-time labels. The adapted content/navigation harness passed 1,908 content and 401 navigation assertions (2,309 total). Browser checks added but not executed. No generated clinical imagery added or approved. The design remains a restricted review candidate.
