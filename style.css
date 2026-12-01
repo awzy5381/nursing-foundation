@@ -25,3 +25,11 @@
 @media(max-width:560px){:root{scroll-padding-top:8rem}nav button{min-width:0;overflow-wrap:anywhere}.stage-bar{flex-wrap:wrap}.stage-bar>div{flex:1 1 160px}.stage-bar button{flex:0 0 auto}.brand>div{min-width:0;overflow-wrap:anywhere}}
 @media(max-width:350px){header{padding:10px 12px}.brand small{font-size:.7rem}nav button{font-size:.84rem;padding:8px 4px}main{padding-inline:10px}.hero,.card{padding:12px}.stage-bar{gap:6px}.stage-bar button{width:100%}}
 @media(max-height:420px) and (orientation:landscape){header{position:static}:root{scroll-padding-top:1rem}}
+
+/* Keep frequently used controls separated and reachable on small touch screens. */
+.lesson>.card>button+button{margin-top:8px}
+.card button,.actions button{white-space:normal;overflow-wrap:anywhere}
+main>.card+.card{margin-top:12px}
+.lesson-row{scroll-margin-block:12px}
+@media(max-width:560px){.lesson>.card>button,.lesson>.primary,.exit-practice{min-height:48px}.lesson .back,.exit-practice{width:100%;text-align:left}.lesson>.card>button+button{margin-top:10px}.lesson .note{padding:12px 14px}}
+@media(max-height:500px) and (orientation:landscape){header{position:static}:root{scroll-padding-top:1rem}}
