@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons; latest batch reviewed three records using public indexed excerpts. 172 targeted and 29 partial. Historical checks not independently reproduced. Independent educator approval and local procedural validation pending.",
+  "scope": "201 lessons; latest batch reviewed five bedside nursing records using public indexed excerpts. 176 targeted and 25 partial. Historical checks not independently reproduced. Independent educator approval and local procedural validation pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -1103,9 +1103,29 @@
       "lesson": "drains",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://medlineplus.gov/ency/patientinstructions/000039.htm",
-      "change": "Added drainage observations; reference describes one drain type, not every device.",
-      "educatorApproval": "pending"
+      "source": "https://www.cuh.nhs.uk/patient-information/going-home-with-a-j-vac-wound-drain-after-surgery/",
+      "change": "CUH indexed patient guidance supports seeking advice for leakage or disconnection for two specific wound drain types. Student guidance remains general and directs escalation without device manipulation. Other drain types and inpatient protocols remain unverified.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://medlineplus.gov/ency/patientinstructions/000039.htm",
+        "change": "Added drainage observations; reference describes one drain type, not every device.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://medlineplus.gov/ency/patientinstructions/000039.htm",
+        "https://www.cuh.nhs.uk/patient-information/going-home-with-a-van-straten-wound-drain-after-surgery/"
+      ],
+      "verificationEvidence": {
+        "method": "Public indexed HTML excerpts actually retrieved and inspected on 2026-12-01; no full-text or exhaustive verification.",
+        "date": "2026-12-01",
+        "primary": "https://www.cuh.nhs.uk/patient-information/going-home-with-a-j-vac-wound-drain-after-surgery/",
+        "additional": [
+          "https://medlineplus.gov/ency/patientinstructions/000039.htm",
+          "https://www.cuh.nhs.uk/patient-information/going-home-with-a-van-straten-wound-drain-after-surgery/"
+        ],
+        "scope": "CUH indexed patient guidance supports seeking advice for leakage or disconnection for two specific wound drain types. Student guidance remains general and directs escalation without device manipulation. Other drain types and inpatient protocols remain unverified."
+      }
     },
     {
       "lesson": "postmobility",
@@ -2260,45 +2280,57 @@
     {
       "lesson": "bedbath",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
-      "change": "HTML supervised hygiene assistance and stable-patient bed-bath example; consent, positioning and skin-assessment procedure not fully reproduced.",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/25-3-the-nurses-role-in-hygiene",
+      "change": "Retrieved indexed OpenStax excerpts support privacy, patient ability and observation of skin. Student reports observations rather than independently assessing or delegating care. Exact movement and bathing procedures remain local.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/details/books/clinical-nursing-skills",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+        "change": "HTML supervised hygiene assistance and stable-patient bed-bath example; consent, positioning and skin-assessment procedure not fully reproduced.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+      ],
       "verificationEvidence": {
-        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "method": "Public indexed HTML excerpts actually retrieved and inspected on 2026-12-01; no full-text or exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
-        "additional": [],
-        "scope": "HTML supervised hygiene assistance and stable-patient bed-bath example; consent, positioning and skin-assessment procedure not fully reproduced."
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/25-3-the-nurses-role-in-hygiene",
+        "additional": [
+          "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+        ],
+        "scope": "Retrieved indexed OpenStax excerpts support privacy, patient ability and observation of skin. Student reports observations rather than independently assessing or delegating care. Exact movement and bathing procedures remain local."
       }
     },
     {
       "lesson": "bowelcare",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
-      "change": "Bowel conditions excerpt supports individualized management and trained-only disimpaction; usual pattern, safe toileting and local documentation require further detail.",
+      "status": "targeted-source-check",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK610825/",
+      "change": "Open RN excerpts support usual bowel pattern, last bowel movement and changes; mobility chapter supports assisted ambulation. Local toileting and documentation procedures apply.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
+        "change": "Bowel conditions excerpt supports individualized management and trained-only disimpaction; usual pattern, safe toileting and local documentation require further detail.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK596722/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK591828/"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed HTML excerpts actually retrieved and inspected on 2026-12-01; no full-text or exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
-        "additional": [],
-        "scope": "Bowel conditions excerpt supports individualized management and trained-only disimpaction; usual pattern, safe toileting and local documentation require further detail."
+        "primary": "https://www.ncbi.nlm.nih.gov/sites/books/NBK610825/",
+        "additional": [
+          "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK596722/",
+          "https://www.ncbi.nlm.nih.gov/books/NBK591828/"
+        ],
+        "scope": "Open RN excerpts support usual bowel pattern, last bowel movement and changes; mobility chapter supports assisted ambulation. Local toileting and documentation procedures apply."
       }
     },
     {
@@ -2490,10 +2522,32 @@
     {
       "lesson": "weight",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
-      "change": "Improved consistent weight documentation; exact weighing procedure remains local.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK599391/",
+      "change": "Open RN documentation chapter excerpts support weighing with assistance, wheelchair scales and consistent conditions; AHA heart failure guidance supports consistent time and scale in that population; ICU survey identifies integrated bed scales. Device instructions and transfer policies apply.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "change": "Improved consistent weight documentation; exact weighing procedure remains local.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "https://www.heart.org/en/health-topics/heart-failure/treatment-options-for-heart-failure/lifestyle-changes-for-heart-failure/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13463203/"
+      ],
+      "verificationEvidence": {
+        "method": "Public indexed HTML excerpts actually retrieved and inspected on 2026-12-01; no full-text or exhaustive verification.",
+        "date": "2026-12-01",
+        "primary": "https://www.ncbi.nlm.nih.gov/books/NBK599391/",
+        "additional": [
+          "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+          "https://www.heart.org/en/health-topics/heart-failure/treatment-options-for-heart-failure/lifestyle-changes-for-heart-failure/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13463203/"
+        ],
+        "scope": "Open RN documentation chapter excerpts support weighing with assistance, wheelchair scales and consistent conditions; AHA heart failure guidance supports consistent time and scale in that population; ICU survey identifies integrated bed scales. Device instructions and transfer policies apply."
+      }
     },
     {
       "lesson": "foodrecord",
@@ -2808,23 +2862,31 @@
     {
       "lesson": "bedmaking",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
-      "change": "Indexed hygiene chapter identifies bed making as part of daily nursing care. Linen handling and call-bell procedure still need specific source check.",
+      "status": "targeted-source-check",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK599385/?report=printable",
+      "change": "Open RN excerpts support accessible call light and patient instruction; CDC excerpts support minimizing agitation of used linen. Local linen containers and repositioning protocols apply.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/details/books/clinical-nursing-skills",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
+        "change": "Indexed hygiene chapter identifies bed making as part of daily nursing care. Linen handling and call-bell procedure still need specific source check.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
+        "https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK593193/"
+      ],
       "verificationEvidence": {
-        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "method": "Public indexed HTML excerpts actually retrieved and inspected on 2026-12-01; no full-text or exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
-        "additional": [],
-        "scope": "Indexed hygiene chapter identifies bed making as part of daily nursing care. Linen handling and call-bell procedure still need specific source check."
+        "primary": "https://www.ncbi.nlm.nih.gov/books/NBK599385/?report=printable",
+        "additional": [
+          "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
+          "https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK593193/"
+        ],
+        "scope": "Open RN excerpts support accessible call light and patient instruction; CDC excerpts support minimizing agitation of used linen. Local linen containers and repositioning protocols apply."
       }
     },
     {
