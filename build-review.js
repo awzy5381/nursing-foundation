@@ -2,6 +2,7 @@
 // Create a local or protected review candidate; never deploy or expose it publicly.
 const fs=require('node:fs');
 const path=require('node:path');
+const {createHash}=require('node:crypto');
 const files=['index.html','style.css','content.js','app.js'];
 const root=__dirname;
 const dest=path.join(root,'review-dist');
@@ -36,19 +37,23 @@ async function fetchImage(url){
 async function run(){
  fs.mkdirSync(dest);for(const file of files)fs.copyFileSync(path.join(root,file),path.join(dest,file));
  fs.mkdirSync(path.join(dest,'assets/educational'),{recursive:true});
- let count=0;const failures=[];
+ let count=0;const failures=[];const hashes=new Map();
  for(const [id,item] of Object.entries(media)){
   if(!/^assets\/educational\/[a-z0-9-]+\.(png|jpg)$/.test(item.local)||!item.src.startsWith('https://upload.wikimedia.org/wikipedia/commons/'))throw Error('Invalid image mapping: '+id);
   try{
    const res=await fetchImage(item.src);
    const bytes=Buffer.from(await res.arrayBuffer());
    if(bytes.length>10*1024*1024||!isImage(bytes,item.local))throw Error('Unexpected image size or format');
+   const digest=createHash('sha256').update(bytes).digest('hex');
+   if(hashes.has(digest))throw Error('Exact duplicate of '+hashes.get(digest));
+   hashes.set(digest,id);
    fs.writeFileSync(path.join(dest,item.local),bytes);count++;console.log('PACKED '+id+' '+bytes.length+' bytes');
   }catch(err){failures.push(id);console.error('IMAGE NOT PACKED '+id+': '+err.message);}
  }
  console.log('EDUCATIONAL IMAGE PACKAGING: '+count+'/'+Object.keys(media).length+' original files.');
  // Do not silently claim a complete locally hosted image build.
  if(failures.length)throw Error('Missing image binaries: '+failures.join(', ')+'. Review build incomplete.');
+ console.log('EXACT IMAGE DUPLICATE CHECK: '+hashes.size+' unique SHA-256 hashes.');
  console.log('Protected review candidate ready. No unapproved generated pictures included.');
 }
 run().catch(err=>{console.error(err.message);process.exitCode=1;});
