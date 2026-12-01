@@ -48,6 +48,14 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Continue: Cells and tissues');
   await visible(heading(page,'Cells and tissues'),'first lesson');
   await layout(page,tag+' lesson');
+  // Returning to the year should preserve the subject and focus the originating lesson.
+  await click(page,'← Year lessons');
+  await visible(page.locator('#lesson-row-cells'),'originating lesson remains visible');
+  eq(await page.evaluate(()=>document.activeElement?.id),'lesson-row-cells','return restores lesson focus');
+  eq(await page.locator('#module-body').getAttribute('aria-expanded'),'true','originating subject remains expanded');
+  await layout(page,tag+' returned subject');
+  await page.locator('#lesson-row-cells').click();
+  await visible(heading(page,'Cells and tissues'),'reopen originating lesson');
   await click(page,'Done · continue');
   await visible(heading(page,"Skin and its protective role"),'next lesson');
   await page.reload({waitUntil:'load'});
