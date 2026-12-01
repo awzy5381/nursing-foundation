@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against the active renderer. Sourced-image means source mapping, not confirmed rendering. Latest batch: 20 additional Commons file pages checked for description, author, license, original dimensions and size; originals under 10 MB, URLs constructed from Wikimedia filename hashes. No pixel-level review, binary acquisition, hosted rendering or independent educator approval claimed. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against the active renderer. Sourced-image means source mapping, not confirmed rendering. Latest batch: 16 additional Commons file pages retrieved for descriptions, authors, licenses, dimensions and original file sizes. Original paths constructed from filename MD5 prefixes. Excluded unsuitable or oversized candidates. Pixel-level inspection, binary acquisition, browser rendering and independent educator review remain pending. Earlier source mappings have not been independently reverified in this batch. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 80,
-    "sourced-image": 104,
+    "no-image": 64,
+    "sourced-image": 120,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -11,8 +11,10 @@
       "id": "role",
       "group": "basics",
       "title": "What does a nurse do?",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:A_nurse_attending_to_a_patient.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "hand",
@@ -90,8 +92,10 @@
       "id": "pain",
       "group": "skills",
       "title": "Pain assessment",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Numerische_Rating-Skala.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "mobility",
@@ -124,8 +128,10 @@
       "id": "documentation",
       "group": "shift",
       "title": "Nursing documentation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Princess_Alexandra_Hospital_nurse_with_mobile_computer_work_station.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "priorities",
@@ -165,8 +171,10 @@
       "id": "isolation",
       "group": "basics",
       "title": "Understanding isolation signs",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hinweisschild_Isolierzimmer.JPG",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "privacy",
@@ -649,8 +657,10 @@
       "id": "postmobility",
       "group": "surgical",
       "title": "Moving after surgery",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Patient_et_infirmi%C3%A8re_chaise_roulante.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "discharge",
@@ -839,8 +849,10 @@
       "id": "postpartum",
       "group": "maternity",
       "title": "Care after birth",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:MotherKMC.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "newbornwarm",
@@ -864,8 +876,10 @@
       "id": "newbornsafety",
       "group": "maternity",
       "title": "Safe newborn handling",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Care_taking_the_baby.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "maternalmental",
@@ -974,8 +988,10 @@
       "id": "prevention",
       "group": "community",
       "title": "Health promotion",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Wall-mounted_hand_sanitizer_dispenser.JPG",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "screening",
@@ -1170,8 +1186,10 @@
       "id": "bleeding",
       "group": "emergency",
       "title": "Recognizing significant bleeding",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medics_master_Monster_Mash_150929-F-ES117-054.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "deterioration",
@@ -1292,8 +1310,10 @@
       "id": "bedmaking",
       "group": "comfort",
       "title": "Preparing a clean bed",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Nurse_2.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "respect",
@@ -1345,8 +1365,10 @@
       "id": "sodiumbasic",
       "group": "labs",
       "title": "Understanding sodium",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Salt_Crystals.JPG",
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": "potassiumbasic",
@@ -1515,15 +1537,19 @@
       "id": "bls-pediatric-breathing",
       "group": "bls",
       "title": "Pediatric breathing support and AEDs",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Bagging.JPG",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "bls-choking-adult",
       "group": "bls",
       "title": "Choking in adults and children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Act%2BFast_anti_choking_trainer_training.jpg",
+      "license": "CC BY 4.0"
     },
     {
       "id": "bls-choking-infant",
@@ -1536,8 +1562,10 @@
       "id": "acls-overview",
       "group": "acls",
       "title": "ACLS: how the team responds",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:USNS_Mercy_medical_personnel_check_equipment_150609-F-YW474-078.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "acls-shockable",
@@ -1568,8 +1596,10 @@
       "id": "acls-medicines",
       "group": "acls",
       "title": "Emergency medicines: recognition only",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Crash_cart_001.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "acls-causes",
@@ -1596,8 +1626,10 @@
       "id": "code-role",
       "group": "codepractice",
       "title": "Your role during a code",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Paramedics_in_Training.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "code-communication",
