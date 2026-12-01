@@ -95,3 +95,5 @@ Specialty and professional practice reference pass: 29 lessons checked against i
 Final initial source pass: all 201 lessons now have recorded targeted or partial reference-check status. Ten records rechecked using public HTML search excerpts, including the final eight editorial-only records and two partial safety lessons. All 306 practice items retained. Historical checks are not independently reproduced; full validation and local procedures remain pending.
 
 Safety-focused follow-up: 11 partial-reference lessons updated using retrieved HTML and indexed source excerpts; six moved to targeted status and five remain partial. Access errors and clinical scope limitations documented. All 306 practice items preserved; independent educator review pending.
+
+Pediatric and bedside safety follow-up: six lessons revised; four upgraded to targeted checks, two remain partial. Sources and access limitations recorded in the audit ledger. All 201 lessons and 306 practice items preserved; no clinical approval or deployment.

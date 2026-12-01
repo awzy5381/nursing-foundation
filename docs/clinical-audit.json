@@ -1,5 +1,5 @@
 {
-  "scope": "201 editorial lesson records; this batch retrieved full HTML and indexed source excerpts for 11 previously partial records. Six targeted checks completed; five remain partial. Historical statuses not independently reproduced. Targeted review refers only to listed claims, not clinical approval. Independent educator and local protocol review pending.",
+  "scope": "201 editorial lesson records. This batch reviewed 6 prior partial records using retrieved public HTML and indexed excerpts. Four moved to targeted status; two remain partial. Historical audit statuses have not been independently reproduced in this batch. No independent educator approval or local procedural validation.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -549,22 +549,26 @@
       "lesson": "temp",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
-      "change": "HTML temperature measurement section identified; comparison across measurement sites and clinical escalation require additional procedure-specific verification.",
+      "source": "https://www.medlineplus.gov/ency/article/003400.htm",
+      "change": "Full MedlinePlus HTML lines 67–87 and 109 supports site and time variability, no exact relationship across methods, documenting the measurement method and escalation of extreme temperatures. Clinical deterioration despite normal temperature not specifically supported by this reference; retain partial pending additional evidence. No site conversion or universal cutoffs added.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
+        "status": "partial-reference-check",
         "source": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
-        "change": "Reviewed existing introductory content and question for clarity and safe scope; no change required in this pass.",
+        "change": "HTML temperature measurement section identified; comparison across measurement sites and clinical escalation require additional procedure-specific verification.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs"
+      ],
       "verificationEvidence": {
-        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "method": "Public HTML passages or indexed excerpts retrieved 2026-12-01; access limits noted in scope.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
-        "additional": [],
-        "scope": "HTML temperature measurement section identified; comparison across measurement sites and clinical escalation require additional procedure-specific verification."
+        "primary": "https://www.medlineplus.gov/ency/article/003400.htm",
+        "additional": [
+          "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs"
+        ],
+        "scope": "Full MedlinePlus HTML lines 67–87 and 109 supports site and time variability, no exact relationship across methods, documenting the measurement method and escalation of extreme temperatures. Clinical deterioration despite normal temperature not specifically supported by this reference; retain partial pending additional evidence. No site conversion or universal cutoffs added."
       }
     },
     {
@@ -779,26 +783,28 @@
       "lesson": "childmed",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
-      "change": "Medication order and rights excerpts support weight and units and correct patient; double-checks, supervision and current weight verification need pediatric facility policy.",
+      "source": "https://publications.aap.org/pediatrics/article/157/2/e2025075319/206123/Pediatric-Readiness-in-the-Emergency-Department",
+      "change": "2026 AAP pediatric readiness technical report indexed excerpt supports weighing in kilograms and documenting weight. Full text redirects to login and cannot be retrieved. 2018 AAP indexed excerpt identifies pound/kilogram and weight-based calculation errors. Local double-check requirements, emergency weight estimation and pediatric dose verification not validated. No dose or calculation added.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
-        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
+        "change": "Medication order and rights excerpts support weight and units and correct patient; double-checks, supervision and current weight verification need pediatric facility policy.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration"
+        "https://publications.aap.org/pediatrics/article/141/3/e20174066/37609/Pediatric-Medication-Safety-in-the-Emergency",
+        "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders"
       ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public HTML passages or indexed excerpts retrieved 2026-12-01; access limits noted in scope.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
+        "primary": "https://publications.aap.org/pediatrics/article/157/2/e2025075319/206123/Pediatric-Readiness-in-the-Emergency-Department",
         "additional": [
-          "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration"
+          "https://publications.aap.org/pediatrics/article/141/3/e20174066/37609/Pediatric-Medication-Safety-in-the-Emergency",
+          "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders"
         ],
-        "scope": "Medication order and rights excerpts support weight and units and correct patient; double-checks, supervision and current weight verification need pediatric facility policy."
+        "scope": "2026 AAP pediatric readiness technical report indexed excerpt supports weighing in kilograms and documenting weight. Full text redirects to login and cannot be retrieved. 2018 AAP indexed excerpt identifies pound/kilogram and weight-based calculation errors. Local double-check requirements, emergency weight estimation and pediatric dose verification not validated. No dose or calculation added."
       }
     },
     {
@@ -892,29 +898,27 @@
     {
       "lesson": "feeding",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
-      "change": "CDC hunger/fullness and bottle-feeding excerpts support responsive feeding and avoiding forcing feeds; poor feeding escalation and prescribed feeding plan need clinical review.",
+      "change": "CDC HTML updated March 11 2026, lines 32–54, 83–84: hunger/fullness cues and avoiding forced completion. NHS HTML reviewed August 6 2026, lines 16–29, 143–152: absent feeding, reduced urine, difficulty waking and respiratory problems as warning signs. Local feeding plan and neonatal escalation requirements remain clinician-dependent.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://medlineplus.gov/infantandnewborncare.html",
-        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+        "change": "CDC hunger/fullness and bottle-feeding excerpts support responsive feeding and avoiding forcing feeds; poor feeding escalation and prescribed feeding plan need clinical review.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
-        "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html"
+        "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
       ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public HTML passages or indexed excerpts retrieved 2026-12-01; access limits noted in scope.",
         "date": "2026-12-01",
         "primary": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
         "additional": [
-          "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
-          "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html"
+          "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
         ],
-        "scope": "CDC hunger/fullness and bottle-feeding excerpts support responsive feeding and avoiding forcing feeds; poor feeding escalation and prescribed feeding plan need clinical review."
+        "scope": "CDC HTML updated March 11 2026, lines 32–54, 83–84: hunger/fullness cues and avoiding forced completion. NHS HTML reviewed August 6 2026, lines 16–29, 143–152: absent feeding, reduced urine, difficulty waking and respiratory problems as warning signs. Local feeding plan and neonatal escalation requirements remain clinician-dependent."
       }
     },
     {
@@ -1736,23 +1740,27 @@
     {
       "lesson": "oralcare",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
-      "change": "HTML oral hygiene and independent participation passages; dysphagia-specific oral-care precautions need a separate clinical reference.",
+      "status": "targeted-source-check",
+      "source": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/adults-speech-and-language-therapy-2/i-work-in-a-care-home/e-learning-toolkit-and-resources-for-swallowing-difficulties/supporting-oral-care-advice-for-health-and-care-professionals/",
+      "change": "Full Leeds NHS HTML lines 154–182: individualized care for dysphagia and nil-by-mouth patients, regular mouth/denture care, consent and reporting oral abnormalities. No specific suction, toothpaste quantity or fluid instructions inferred. Scope limited to foundational recognition and asking for an individualized care plan.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/details/books/clinical-nursing-skills",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+        "change": "HTML oral hygiene and independent participation passages; dysphagia-specific oral-care precautions need a separate clinical reference.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+      ],
       "verificationEvidence": {
-        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "method": "Public HTML passages or indexed excerpts retrieved 2026-12-01; access limits noted in scope.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
-        "additional": [],
-        "scope": "HTML oral hygiene and independent participation passages; dysphagia-specific oral-care precautions need a separate clinical reference."
+        "primary": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/adults-speech-and-language-therapy-2/i-work-in-a-care-home/e-learning-toolkit-and-resources-for-swallowing-difficulties/supporting-oral-care-advice-for-health-and-care-professionals/",
+        "additional": [
+          "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+        ],
+        "scope": "Full Leeds NHS HTML lines 154–182: individualized care for dysphagia and nil-by-mouth patients, regular mouth/denture care, consent and reporting oral abnormalities. No specific suction, toothpaste quantity or fluid instructions inferred. Scope limited to foundational recognition and asking for an individualized care plan."
       }
     },
     {
@@ -1970,23 +1978,29 @@
     {
       "lesson": "specimen",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen",
-      "change": "Indexed urine collection and container-labeling passage; other specimen types and identity discrepancy handling remain local and require specific guidance.",
+      "status": "targeted-source-check",
+      "source": "https://www.southtees.nhs.uk/services/pathology/form-and-specimen-labelling/",
+      "change": "South Tees HTML updated March 23 2026, lines 257–261 and 291–308 supports positive patient ID, specimen/request matching, rejection or authorized exceptions and no unauthorized amendment. Joint Commission indexed FAQ supports two identifiers and labeling in patient's presence. Local required additional identifiers, containers and transport remain specimen-specific.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/details/books/clinical-nursing-skills",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen",
+        "change": "Indexed urine collection and container-labeling passage; other specimen types and identity discrepancy handling remain local and require specific guidance.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463?p=1",
+        "https://www.hslpathology.com/tests/guidance-on-specimen-collection/"
+      ],
       "verificationEvidence": {
-        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "method": "Public HTML passages or indexed excerpts retrieved 2026-12-01; access limits noted in scope.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen",
-        "additional": [],
-        "scope": "Indexed urine collection and container-labeling passage; other specimen types and identity discrepancy handling remain local and require specific guidance."
+        "primary": "https://www.southtees.nhs.uk/services/pathology/form-and-specimen-labelling/",
+        "additional": [
+          "https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463?p=1",
+          "https://www.hslpathology.com/tests/guidance-on-specimen-collection/"
+        ],
+        "scope": "South Tees HTML updated March 23 2026, lines 257–261 and 291–308 supports positive patient ID, specimen/request matching, rejection or authorized exceptions and no unauthorized amendment. Joint Commission indexed FAQ supports two identifiers and labeling in patient's presence. Local required additional identifiers, containers and transport remain specimen-specific."
       }
     },
     {
@@ -2040,10 +2054,28 @@
     {
       "lesson": "cleanaseptic",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
-      "change": "Checked aseptic principles for vascular catheter care only; other procedures require specific sources.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.nottinghamshirehealthcare.nhs.uk/ipc-42-aseptic-non-touch-technique",
+      "change": "Full NHS policy HTML lines 76–103, 137–138: risk-based technique, protection of susceptible sites and critical equipment parts, examples including wound care, catheterization and vascular access. General principles only; do not reproduce institutional glove or field procedures as universal rules.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "change": "Checked aseptic principles for vascular catheter care only; other procedures require specific sources.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+      ],
+      "verificationEvidence": {
+        "method": "Public HTML passages or indexed excerpts retrieved 2026-12-01; access limits noted in scope.",
+        "date": "2026-12-01",
+        "primary": "https://www.nottinghamshirehealthcare.nhs.uk/ipc-42-aseptic-non-touch-technique",
+        "additional": [
+          "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+        ],
+        "scope": "Full NHS policy HTML lines 76–103, 137–138: risk-based technique, protection of susceptible sites and critical equipment parts, examples including wound care, catheterization and vascular access. General principles only; do not reproduce institutional glove or field procedures as universal rules."
+      }
     },
     {
       "lesson": "oxygenintro",
