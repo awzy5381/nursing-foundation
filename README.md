@@ -12,8 +12,8 @@ Open index.html in a browser, or run python -m http.server 8000 in this director
 - Learn: 180 original three-minute lessons in eighteen modules (nursing basics, the body, basic skills, first shift, medication basics, comfort and daily care, common conditions, patient observations, basic laboratory tests, medical-surgical care, infection prevention, children's nursing, maternity and newborn care, mental health basics, community nursing, older adult care, nutrition basics, recognizing emergencies).
 - Practice: 180 single-best-answer questions with explanations and lesson links; quick ten-question practice, module quizzes and retry missed questions.
 - Plain-language definitions for selected unfamiliar terms, one-tap completion and next lesson in curriculum order.
-- Twenty-six simplified teaching visuals (including three original anatomical schematics).
-- Fourteen additional Year 1 anatomy revision questions and twenty Year 2 revision questions; these do not change the main question progress statistics.
+- Thirty-two simplified teaching visuals (including three original anatomical schematics).
+- Fourteen additional Year 1 anatomy revision questions twenty Year 2 revision questions, and twenty Year 3 revision questions; these do not change the main question progress statistics.
 - Six fictional clinical scenarios in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
 - Progress: completed lessons, answered questions, accuracy on most recent answers; reset option.
 - Responsive layout, keyboard navigation, accessible text controls, no patient data collection.
@@ -24,7 +24,7 @@ Draft teaching material; qualified nursing educator review is required before pu
 
 ## Next steps
 
-Initial 180-lesson draft target reached. Year 1 and Year 2 plain-language edits completed across 99 lessons. Prioritize plain-language editing for the remaining stages, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
+Initial 180-lesson draft target reached. Years 1–3 plain-language edits completed across 145 lessons. Prioritize plain-language editing for the remaining stages, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
 
 ## Verify
 
