@@ -17,3 +17,7 @@ December 1, 2026. No public deployment in this pass.
 ## Browser test runner
 
 Playwright browser checks prepared for Chromium and WebKit at six viewport sizes, using an ephemeral loopback server. Test script checks real UI navigation, visible feedback, persistence, keyboard skip link, resuscitation pathways, image hiding, overflow and JavaScript errors. The local environment cannot fetch the current repository over HTTPS; actual browser execution remains pending until CI or an authorized local checkout can run it. This is not a physical-device, screen-reader or clinical review.
+
+## First CI attempt
+
+Run 46600153766: all Node content and DOM navigation tests passed. Browser tests were skipped because ubuntu-latest resolved to Ubuntu 26.04, unsupported by the pinned Playwright 1.58.2 browser installer. Pin the runner to Ubuntu 24.04; a successful browser run is still required. No deployment.
