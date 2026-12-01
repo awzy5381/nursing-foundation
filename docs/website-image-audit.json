@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image denotes a mapping, not confirmed browser rendering. This batch added 11 Wikimedia Commons file-page-verified mappings (descriptions, original dimensions, file size and attribution/license). Original URL prefixes computed from filenames. Actual image bytes, pixel-level suitability and hosted rendering remain unverified; independent educator review pending. Earlier mappings not independently rechecked in this pass. Unvalidated pain scales and older technique demonstrations excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image denotes a mapping, not confirmed website rendering. This batch added 12 Wikimedia Commons mappings with retrieved descriptions, dimensions, size and license/author metadata. Actual original remote images successfully opened through web retrieval for rr (Human Patient Simulation), cells and heart; other mapped originals have not been comprehensively checked. No local binary packaging, hosted rendering or independent educator review claimed. Historic or oversized candidates excluded; clinical photos are contextual, not procedure guides.",
   "counts": {
-    "no-image": 30,
-    "sourced-image": 154,
+    "no-image": 18,
+    "sourced-image": 166,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -137,8 +137,10 @@
       "id": "priorities",
       "group": "shift",
       "title": "What to do first",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Capt._Jill_Lemieux%2C_center%2C_a_triage_nurse%2C_explains_a_simulated_patient's_injury_to_Staff_Sgt._Grace_Smith%2C_left%2C_a_patient_tracking_technician%2C_as_part_of_a_scenario_June_5%2C_2012%2C_during_120605-F-JZ627-053.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "placement",
@@ -266,8 +268,10 @@
       "id": "falls",
       "group": "shift",
       "title": "When a patient falls",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Anti-slip_socks.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "team",
@@ -447,8 +451,10 @@
       "id": "rr",
       "group": "assessment2",
       "title": "Respiratory rate",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Human_Patient_Simulation.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "bp",
@@ -805,8 +811,10 @@
       "id": "childpain",
       "group": "pediatric",
       "title": "Pain in children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nursing_a_sick_child.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "childfluid",
@@ -839,8 +847,10 @@
       "id": "childbreath",
       "group": "pediatric",
       "title": "Recognizing breathing difficulty in children",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Sternal_retractions.JPG",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "pregnancy",
@@ -909,8 +919,10 @@
       "id": "maternalmental",
       "group": "maternity",
       "title": "Emotional wellbeing after birth",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_Sarah_Regenvanu_takes_information_from_a_mother_who_recently_gave_birth_at_Norsup_Hospital_and_has_returned_for_a_check_up._AusAID_support_health_projects_at_the_hospital._(10711155545).jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "mentalintro",
@@ -1129,8 +1141,10 @@
       "id": "nutritionrisk",
       "group": "nutrition2",
       "title": "Recognizing nutrition risk",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Medical_staff_examine_a_child_for_signs_of_malnourishment_in_DRC_(7610291856).jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "swallow",
@@ -1311,8 +1325,10 @@
       "id": "wellbeing",
       "group": "shift",
       "title": "Building healthy working habits",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nurse_relaxes_on_couch_with_coffee_and_phone%2C_enjoying_a_brief_break_during_a_busy_shift_in_a_healthcare_facility.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "blood",
@@ -1460,8 +1476,10 @@
       "id": "stress",
       "group": "mental",
       "title": "Understanding stress",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Healthcare_professional_experiences_stress_during_a_break_in_a_quiet_clinic_environment.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "familyeducation",
@@ -1517,8 +1535,10 @@
       "id": "askhelp",
       "group": "shift",
       "title": "Asking for help as a new nurse",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Progressive_Skills_Training_at_LRMC_(9659119).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "startshift",
@@ -1547,8 +1567,10 @@
       "id": "bls-recognition",
       "group": "bls",
       "title": "Recognizing cardiac arrest",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:US_Navy_101013-N-7214P-026_Nurse_Elizabeth_Stewart%2C_left%2C_and_Health_Technician_Jennifer_Barreiro_perform_cardiopulmonary_resuscitation_on_a_manneq.jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "bls-adult-cpr",
@@ -1703,8 +1725,10 @@
       "id": "code-communication",
       "group": "codepractice",
       "title": "Communication during resuscitation",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:NMRTC_Naples_Performs_Emergency_Exercise_(6276878).jpg",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "code-quality",
