@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons; latest batch reviewed three records using public indexed excerpts. 179 targeted and 22 partial. Historical checks not independently reproduced. Independent educator approval and local procedural validation pending.",
+  "scope": "201 lessons; latest batch reviewed five pediatric and nutrition records. 181 targeted and 20 partial. Historical checks not independently reproduced. Independent educator approval and local procedure validation pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -786,51 +786,59 @@
     {
       "lesson": "childmed",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://publications.aap.org/pediatrics/article/157/2/e2025075319/206123/Pediatric-Readiness-in-the-Emergency-Department",
-      "change": "2026 AAP pediatric readiness technical report indexed excerpt supports weighing in kilograms and documenting weight. Full text redirects to login and cannot be retrieved. 2018 AAP indexed excerpt identifies pound/kilogram and weight-based calculation errors. Local double-check requirements, emergency weight estimation and pediatric dose verification not validated. No dose or calculation added.",
+      "status": "targeted-source-check",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6027974/",
+      "change": "ASHP-PPAG indexed guideline supports kilogram weight and weight-based order verification; Open RN full HTML lines 43–51 supports checks and pharmacist verification. AAP indexed text supports independent checks for high-alert drugs. Local requirements remain applicable; no dose calculations added.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
-        "change": "Medication order and rights excerpts support weight and units and correct patient; double-checks, supervision and current weight verification need pediatric facility policy.",
+        "source": "https://publications.aap.org/pediatrics/article/157/2/e2025075319/206123/Pediatric-Readiness-in-the-Emergency-Department",
+        "change": "2026 AAP pediatric readiness technical report indexed excerpt supports weighing in kilograms and documenting weight. Full text redirects to login and cannot be retrieved. 2018 AAP indexed excerpt identifies pound/kilogram and weight-based calculation errors. Local double-check requirements, emergency weight estimation and pediatric dose verification not validated. No dose or calculation added.",
         "date": "2026-12-01"
       },
       "additionalSources": [
+        "https://publications.aap.org/pediatrics/article/157/2/e2025075319/206123/Pediatric-Readiness-in-the-Emergency-Department",
         "https://publications.aap.org/pediatrics/article/141/3/e20174066/37609/Pediatric-Medication-Safety-in-the-Emergency",
-        "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders"
+        "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK615330/?report=printable"
       ],
       "verificationEvidence": {
-        "method": "Public HTML passages or indexed excerpts retrieved 2026-12-01; access limits noted in scope.",
+        "method": "Public HTML passages and indexed excerpts retrieved on 2026-12-01; scoped rather than exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://publications.aap.org/pediatrics/article/157/2/e2025075319/206123/Pediatric-Readiness-in-the-Emergency-Department",
+        "primary": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6027974/",
         "additional": [
+          "https://publications.aap.org/pediatrics/article/157/2/e2025075319/206123/Pediatric-Readiness-in-the-Emergency-Department",
           "https://publications.aap.org/pediatrics/article/141/3/e20174066/37609/Pediatric-Medication-Safety-in-the-Emergency",
-          "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders"
+          "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK615330/?report=printable"
         ],
-        "scope": "2026 AAP pediatric readiness technical report indexed excerpt supports weighing in kilograms and documenting weight. Full text redirects to login and cannot be retrieved. 2018 AAP indexed excerpt identifies pound/kilogram and weight-based calculation errors. Local double-check requirements, emergency weight estimation and pediatric dose verification not validated. No dose or calculation added."
+        "scope": "ASHP-PPAG indexed guideline supports kilogram weight and weight-based order verification; Open RN full HTML lines 43–51 supports checks and pharmacist verification. AAP indexed text supports independent checks for high-alert drugs. Local requirements remain applicable; no dose calculations added."
       }
     },
     {
       "lesson": "childfamily",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
-      "change": "NG204 recommendations and rationale support child individuality, caregiver involvement and preferences; safeguarding procedure and privacy law require local review.",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK574946/",
+      "change": "NICE indexed recommendations support caregiver participation and individual privacy; safeguarding and confidentiality law remains jurisdiction-specific.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://medlineplus.gov/childrenshealth.html",
-        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+        "change": "NG204 recommendations and rationale support child individuality, caregiver involvement and preferences; safeguarding procedure and privacy law require local review.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public HTML passages and indexed excerpts retrieved on 2026-12-01; scoped rather than exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
-        "additional": [],
-        "scope": "NG204 recommendations and rationale support child individuality, caregiver involvement and preferences; safeguarding procedure and privacy law require local review."
+        "primary": "https://www.ncbi.nlm.nih.gov/books/NBK574946/",
+        "additional": [
+          "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations"
+        ],
+        "scope": "NICE indexed recommendations support caregiver participation and individual privacy; safeguarding and confidentiality law remains jurisdiction-specific."
       }
     },
     {
@@ -1973,26 +1981,28 @@
       "lesson": "nutrition",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
-      "change": "Full HTML leaflet lines 753–779 supports confirming swallowing advice and alert/upright positioning before oral intake, with cessation and reporting if coughing occurs. General meal identity checks, fasting status and broader nutritional care need separate policy/source confirmation.",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
+      "change": "Open RN full HTML section 5.22 lines 1836–1902 supports identity, diet consistency, upright positioning and observed intake. Previous dysphagia source supports swallowing precautions. Fasting orders and escalation remain local; retain partial pending direct fasting-source verification.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-        "change": "Checked nutrition/swallowing principles from indexed NICE excerpts; full page access blocked.",
+        "source": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
+        "change": "Full HTML leaflet lines 753–779 supports confirming swallowing advice and alert/upright positioning before oral intake, with cessation and reporting if coughing occurs. General meal identity checks, fasting status and broader nutritional care need separate policy/source confirmation.",
         "date": "2026-12-01"
       },
       "additionalSources": [
+        "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
         "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
       ],
       "verificationEvidence": {
-        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "method": "Public HTML passages and indexed excerpts retrieved on 2026-12-01; scoped rather than exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
+        "primary": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
         "additional": [
+          "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
           "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
         ],
-        "scope": "Full HTML leaflet lines 753–779 supports confirming swallowing advice and alert/upright positioning before oral intake, with cessation and reporting if coughing occurs. General meal identity checks, fasting status and broader nutritional care need separate policy/source confirmation."
+        "scope": "Open RN full HTML section 5.22 lines 1836–1902 supports identity, diet consistency, upright positioning and observed intake. Previous dysphagia source supports swallowing precautions. Fasting orders and escalation remain local; retain partial pending direct fasting-source verification."
       }
     },
     {
@@ -2528,23 +2538,31 @@
     {
       "lesson": "dietorders",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-      "change": "Added explicit identity and prescribed texture/fluid checks. NICE indexed nutrition guidance provides general support but tray verification and specific restrictions require local policy; retain partial.",
+      "status": "targeted-source-check",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
+      "change": "Open RN full HTML lines 1844–1856 supports matching identity and diet texture/liquid consistency. OpenStax indexed section supports prescribed fluid limits. Local tray-verification procedures apply.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
         "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-        "change": "Retrieved NICE nutrition guidance but full page blocked; local diet orders and meal-check procedure require further review.",
+        "change": "Added explicit identity and prescribed texture/fluid checks. NICE indexed nutrition guidance provides general support but tray verification and specific restrictions require local policy; retain partial.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+        "https://openstax.org/books/clinical-nursing-skills/pages/19-3-considerations-for-fluid-and-electrolyte-imbalances",
+        "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets"
+      ],
       "verificationEvidence": {
-        "method": "Public indexed source excerpts retrieved and inspected on 2026-12-01; no full-text or exhaustive claim validation.",
+        "method": "Public HTML passages and indexed excerpts retrieved on 2026-12-01; scoped rather than exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-        "additional": [],
-        "scope": "Added explicit identity and prescribed texture/fluid checks. NICE indexed nutrition guidance provides general support but tray verification and specific restrictions require local policy; retain partial."
+        "primary": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
+        "additional": [
+          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+          "https://openstax.org/books/clinical-nursing-skills/pages/19-3-considerations-for-fluid-and-electrolyte-imbalances",
+          "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets"
+        ],
+        "scope": "Open RN full HTML lines 1844–1856 supports matching identity and diet texture/liquid consistency. OpenStax indexed section supports prescribed fluid limits. Local tray-verification procedures apply."
       }
     },
     {
@@ -2581,26 +2599,28 @@
       "lesson": "foodrecord",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
-      "change": "NICE indexed guidance supports inclusion of oral supplements in total intake; facility chart methodology and unknown-intake documentation not independently verified; retain partial.",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
+      "change": "Open RN full HTML lines 1889–1902 supports documenting observed food/fluid intake and reporting feeding issues. Explicit unknown-intake chart handling not directly established in retrieved passage; retain partial.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-        "change": "Improved food chart wording; NICE full page was inaccessible, detailed check pending.",
+        "source": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
+        "change": "NICE indexed guidance supports inclusion of oral supplements in total intake; facility chart methodology and unknown-intake documentation not independently verified; retain partial.",
         "date": "2026-12-01"
       },
       "additionalSources": [
+        "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
         "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
       ],
       "verificationEvidence": {
-        "method": "Public indexed source excerpts retrieved and inspected on 2026-12-01; no full-text or exhaustive claim validation.",
+        "method": "Public HTML passages and indexed excerpts retrieved on 2026-12-01; scoped rather than exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
+        "primary": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
         "additional": [
+          "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
           "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
         ],
-        "scope": "NICE indexed guidance supports inclusion of oral supplements in total intake; facility chart methodology and unknown-intake documentation not independently verified; retain partial."
+        "scope": "Open RN full HTML lines 1889–1902 supports documenting observed food/fluid intake and reporting feeding issues. Explicit unknown-intake chart handling not directly established in retrieved passage; retain partial."
       }
     },
     {
