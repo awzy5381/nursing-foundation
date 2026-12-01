@@ -58,6 +58,10 @@ Third practice audit batch: reviewed the remaining 79 primary lesson questions; 
 
 Final practice editorial audit: 279/279 items reviewed against linked lessons. 62 of the final 99 revision/scenario items were updated; 37 retained. Stable IDs and correct answer positions retained. Clinical validation and learner piloting are not complete.
 
+## Release preparation — usability
+
+Quiz feedback opens the linked lesson with an explicit return to the same answered question, preserving question order, selected answer and score. Main navigation still opens the selected tab normally. Correct and incorrect answers have distinct styling and accessible labels. Storage write failures display a warning. Narrow-screen layouts were improved. DOM-harness tests pass; real-browser and device verification remains outstanding.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.

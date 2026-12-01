@@ -99,3 +99,19 @@ for(const id of check('Object.keys(generatedVisuals)')){
 check("window.location={hostname:'localhost',protocol:'http:',search:''}");check("openLesson('heart')");
 assert.ok(!walk(main).some(n=>n.tagName==='img'));
 console.log('PASS: 21 unique generated visual slots, local-only draft preview, accessible labels and missing-file fallback');
+
+// Release preparation: return to the answered question, preserving score and position.
+check("changeStage('y2')");check("startQuiz(['diabetes','glucose'])");
+const correctText=check("lessons.find(l=>l.id==='diabetes').question[1][lessons.find(l=>l.id==='diabetes').question[2]]");
+click(correctText);assert.equal(check('sessionCorrect'),1);assert.ok(walk(main).some(n=>n.className?.includes('answer-correct')));
+click('Review lesson');assert.equal(check('current'),'diabetes');assert.ok(check('quizReturn!==null'));click('Return to practice question');
+assert.equal(check('quizIndex'),0);assert.equal(check('sessionCorrect'),1);assert.ok(walk(main).some(n=>n.textContent==='Correct!'));
+click(correctText);assert.equal(check('sessionCorrect'),1);click('Next question →');assert.equal(check('quizIndex'),1);
+const wrongText=check("lessons.find(l=>l.id==='glucose').question[1][(lessons.find(l=>l.id==='glucose').question[2]+1)%3]");
+click(wrongText);assert.ok(walk(main).some(n=>n.className?.includes('answer-incorrect')));click('Review lesson');click('Return to practice question');assert.equal(check('quizIndex'),1);assert.equal(check('sessionCorrect'),1);assert.ok(walk(main).some(n=>n.textContent==='Not quite.'));click('Finish practice');assert.ok(walk(main).some(n=>n.textContent==='1 / 2'));
+check("changeStage('y1')");check("startQuiz(anatomyReview.slice(0,2).map(r=>r.id),'revision')");click(check('anatomyReview[0].question[1][anatomyReview[0].question[2]]'));click('Review lesson');click('← Back to practice question');assert.equal(check('quizMode'),'revision');assert.equal(check('quizIds[0]'),'rev-cells');assert.equal(check('sessionCorrect'),1);
+check("startQuiz(scenariosForStage(state.stage).map(s=>s.id),'scenario')");const caseId=check('quizIds[0]');click(check("scenarios.find(s=>s.id===quizIds[0]).question[1][scenarios.find(s=>s.id===quizIds[0]).question[2]]"));click('Review lesson');click('Return to practice question');assert.equal(check('quizMode'),'scenario');assert.equal(check('quizIds[0]'),caseId);assert.equal(check('sessionCorrect'),1);
+click('Review lesson');nav[1].click();assert.equal(check('quizIds.length'),0);assert.equal(check('quizReturn'),null);
+check("localStorage.setItem=()=>{throw Error('storage blocked')}");check('save();render()');assert.equal(check('storageAvailable'),false);assert.ok(walk(main).some(n=>n.className==='storage-warning'));
+check("localStorage.setItem=()=>{};save();render()");assert.equal(check('storageAvailable'),true);assert.ok(!walk(main).some(n=>n.className==='storage-warning'));
+console.log('PASS: quiz return in three modes, tab navigation, feedback, duplicate-answer protection and storage-error messaging');

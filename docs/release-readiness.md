@@ -1,0 +1,15 @@
+# Release readiness
+
+December 1, 2026. No public deployment in this pass.
+
+## Completed
+- Return from a quiz-linked lesson with question position, answer and score preserved in all three tested modes (primary, revision, scenario).
+- Correct/incorrect answer styling and accessible labels; normal tab navigation preserved.
+- Storage write failure notice and duplicate completion ID cleanup.
+- CSS changes for narrow screens, sticky-header scroll offset and short landscape viewports.
+
+## Outstanding
+- Real browser checks at 320, 360, 390 and 768 CSS pixels, landscape, zoom, keyboard and screen readers. No actual device test performed.
+- Full medical source and claim verification, qualified educator review and local scope checks.
+- Existing image binaries must be uploaded to a private review environment and clinically reviewed; pending images are hidden in normal mode.
+- Student pilot, deployment decision, native apps.

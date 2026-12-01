@@ -19,3 +19,9 @@
 
 /* Do not enlarge a small source crop beyond its native dimensions. */
 .generated-visual img{width:auto;max-width:100%;height:auto;max-height:440px}.generated-visual[hidden]{display:none}
+
+/* Release preparation: narrow layouts and distinguishable feedback. */
+:root{scroll-padding-top:1rem}.card,.lesson,.stage-bar,.grid>*,.year-grid>*{min-width:0;overflow-wrap:anywhere}.answer-correct:disabled{background:#e4f1e9;border:2px solid #17594e;color:#17594e}.answer-incorrect:disabled{background:#fff2df;border:2px solid #a15c13;color:#65410f}.storage-warning{padding:12px 14px;border:1px solid #d69b38;border-radius:10px;background:#fff8e9;color:#65410f;font-size:.9rem;margin-bottom:14px}.feedback:focus-visible{outline:3px solid #c27b18;outline-offset:3px}.lesson a{overflow-wrap:anywhere}
+@media(max-width:560px){:root{scroll-padding-top:8rem}nav button{min-width:0;overflow-wrap:anywhere}.stage-bar{flex-wrap:wrap}.stage-bar>div{flex:1 1 160px}.stage-bar button{flex:0 0 auto}.brand>div{min-width:0;overflow-wrap:anywhere}}
+@media(max-width:350px){header{padding:10px 12px}.brand small{font-size:.7rem}nav button{font-size:.84rem;padding:8px 4px}main{padding-inline:10px}.hero,.card{padding:12px}.stage-bar{gap:6px}.stage-bar button{width:100%}}
+@media(max-height:420px) and (orientation:landscape){header{position:static}:root{scroll-padding-top:1rem}}
