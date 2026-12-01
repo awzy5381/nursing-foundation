@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. New seven Commons file descriptions, dimensions, authors and licenses checked. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Six additional Commons source descriptions, dimensions, authors and licenses checked; local packaging, browser rendering and independent educator review pending. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 129,
-    "sourced-image": 55,
+    "no-image": 123,
+    "sourced-image": 61,
     "text-diagram-only": 17
   },
   "lessons": [
@@ -27,8 +27,10 @@
       "id": "ppe",
       "group": "basics",
       "title": "Standard precautions",
-      "status": "no-image",
-      "draft": true
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Primary_care_nurse_in_PPE.jpg",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "identity",
@@ -128,8 +130,10 @@
       "id": "placement",
       "group": "shift",
       "title": "Preparing for clinical placement",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Enrolled_nursing_student.jpg",
+      "license": "CC BY 3.0"
     },
     {
       "id": "consent",
@@ -201,15 +205,19 @@
       "id": "assessment",
       "group": "skills",
       "title": "A simple patient assessment",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Indonesian_nurse_examines_patient.JPG",
+      "license": "Public domain (US federal government)"
     },
     {
       "id": "oralcare",
       "group": "skills",
       "title": "Mouth care",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Toothbrush,_Toothpaste,_Dental_Care_(571741).jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "pressure",
@@ -581,8 +589,10 @@
       "id": "dressings",
       "group": "surgical",
       "title": "Surgical dressings",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Wundauflagen.JPG",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "drains",
@@ -1412,8 +1422,10 @@
       "id": "bls-infant",
       "group": "bls",
       "title": "Infant CPR",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:BabyMannequinDCSUQROO.jpg",
+      "license": "CC0 1.0"
     },
     {
       "id": "bls-pediatric-breathing",
