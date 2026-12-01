@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. Nine newly added Commons file pages checked for source descriptions, dimensions, author and licenses. AI-generated drafts excluded.",
+  "scope": "All 201 lessons inventoried against active renderer. Sourced-image means source mapped, not confirmed browser rendering. New seven Commons file descriptions, dimensions, authors and licenses checked. AI-generated drafts excluded.",
   "counts": {
-    "no-image": 135,
-    "sourced-image": 48,
-    "text-diagram-only": 18
+    "no-image": 129,
+    "sourced-image": 55,
+    "text-diagram-only": 17
   },
   "lessons": [
     {
@@ -797,8 +797,10 @@
       "id": "feeding",
       "group": "maternity",
       "title": "Supporting infant feeding",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Infant_Feeding_Bottle.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "newbornsafety",
@@ -924,8 +926,10 @@
       "id": "vaccines",
       "group": "community",
       "title": "Vaccination basics",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Child_vaccine.jpg",
+      "license": "CC BY-SA 2.0"
     },
     {
       "id": "teachback",
@@ -994,8 +998,10 @@
       "id": "nutrients",
       "group": "nutrition2",
       "title": "Carbohydrates, proteins and fats",
-      "status": "text-diagram-only",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Food-with-physiological-energy-value-example.jpg",
+      "license": "CC BY 2.0"
     },
     {
       "id": "nutritionrisk",
@@ -1066,8 +1072,10 @@
       "id": "allergicemergency",
       "group": "emergency",
       "title": "Recognizing a serious allergic reaction",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0018_Anaphylaxis.png",
+      "license": "CC BY 3.0"
     },
     {
       "id": "seizure",
@@ -1379,8 +1387,10 @@
       "id": "bls-breaths",
       "group": "bls",
       "title": "Rescue breaths and CPR cycles",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Bag_valve_mask_with_BV_filter.png",
+      "license": "CC BY 4.0"
     },
     {
       "id": "bls-aed",
@@ -1437,15 +1447,19 @@
       "id": "acls-shockable",
       "group": "acls",
       "title": "Shockable rhythms: VF and pulseless VT",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:V_f.png",
+      "license": "Public domain (author dedication)"
     },
     {
       "id": "acls-nonshockable",
       "group": "acls",
       "title": "Nonshockable rhythms: asystole and PEA",
-      "status": "no-image",
-      "draft": false
+      "status": "sourced-image",
+      "draft": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Asystole.png",
+      "license": "CC BY-SA 4.0"
     },
     {
       "id": "acls-cycle",
