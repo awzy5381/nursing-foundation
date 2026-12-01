@@ -1,5 +1,5 @@
 {
-  "scope": "201 lesson editorial records. This batch adds claim-scoped evidence from retrieved public HTML and search excerpts for 21 anatomy/basic nursing lessons. Earlier audit statuses are historical and not independently reproduced by this pass. Independent educator and local protocol review pending.",
+  "scope": "201 lesson editorial records; this batch checked 29 lessons against retrieved indexed public HTML excerpts, not full guideline text. Historical audit statuses are not independently reproduced in this batch. All educator approvals and local protocol reviews pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -678,10 +678,24 @@
     {
       "lesson": "childcommunication",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/childrenshealth.html",
-      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+      "change": "NG204 retrieved recommendations/rationale support developmentally appropriate communication, recognition of children's pain and caregiver involvement; no local consent rules implied.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/childrenshealth.html",
+        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+        "additional": [],
+        "scope": "NG204 retrieved recommendations/rationale support developmentally appropriate communication, recognition of children's pain and caregiver involvement; no local consent rules implied."
+      }
     },
     {
       "lesson": "childvitals",
@@ -710,18 +724,50 @@
     {
       "lesson": "childmed",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
-      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
+      "change": "Medication order and rights excerpts support weight and units and correct patient; double-checks, supervision and current weight verification need pediatric facility policy.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration"
+      ],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
+        "additional": [
+          "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration"
+        ],
+        "scope": "Medication order and rights excerpts support weight and units and correct patient; double-checks, supervision and current weight verification need pediatric facility policy."
+      }
     },
     {
       "lesson": "childfamily",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/childrenshealth.html",
-      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+      "change": "NG204 recommendations and rationale support child individuality, caregiver involvement and preferences; safeguarding procedure and privacy law require local review.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/childrenshealth.html",
+        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+        "additional": [],
+        "scope": "NG204 recommendations and rationale support child individuality, caregiver involvement and preferences; safeguarding procedure and privacy law require local review."
+      }
     },
     {
       "lesson": "childbreath",
@@ -734,10 +780,28 @@
     {
       "lesson": "pregnancy",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/pregnancy.html",
-      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/maternal-newborn-nursing/pages/10-4-fetal-growth-and-development",
+      "change": "Placental exchange excerpt supports oxygen/nutrient and waste transfer without normal mixing of blood; antenatal quality statement supports ongoing risk assessment.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/pregnancy.html",
+        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/qs22/chapter/Quality-statement-2-Risk-assessment"
+      ],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/maternal-newborn-nursing/pages/10-4-fetal-growth-and-development",
+        "additional": [
+          "https://www.nice.org.uk/guidance/qs22/chapter/Quality-statement-2-Risk-assessment"
+        ],
+        "scope": "Placental exchange excerpt supports oxygen/nutrient and waste transfer without normal mixing of blood; antenatal quality statement supports ongoing risk assessment."
+      }
     },
     {
       "lesson": "antenatal",
@@ -774,10 +838,30 @@
     {
       "lesson": "feeding",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/infantandnewborncare.html",
-      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+      "change": "CDC hunger/fullness and bottle-feeding excerpts support responsive feeding and avoiding forcing feeds; poor feeding escalation and prescribed feeding plan need clinical review.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/infantandnewborncare.html",
+        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+        "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html"
+      ],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+        "additional": [
+          "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+          "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html"
+        ],
+        "scope": "CDC hunger/fullness and bottle-feeding excerpts support responsive feeding and avoiding forcing feeds; poor feeding escalation and prescribed feeding plan need clinical review."
+      }
     },
     {
       "lesson": "newbornsafety",
@@ -870,10 +954,24 @@
     {
       "lesson": "play",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/childrenshealth.html",
-      "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+      "change": "NG204 recommends developmentally appropriate interactive communication tools and play specialist support; toy cleaning and age-specific hazards need separate reference.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/childrenshealth.html",
+        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+        "additional": [],
+        "scope": "NG204 recommends developmentally appropriate interactive communication tools and play specialist support; toy cleaning and age-specific hazards need separate reference."
+      }
     },
     {
       "lesson": "newbornchecks",
@@ -926,10 +1024,28 @@
     {
       "lesson": "postmobility",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
-      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/clinical-nursing-skills/pages/25-2-physical-assessment",
+      "change": "Physical assessment excerpt explicitly supports reviewing weight-bearing/assistance orders before and during mobility; postoperative recovery chapter supports early mobility when appropriate.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
+        "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase"
+      ],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/25-2-physical-assessment",
+        "additional": [
+          "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase"
+        ],
+        "scope": "Physical assessment excerpt explicitly supports reviewing weight-bearing/assistance orders before and during mobility; postoperative recovery chapter supports early mobility when appropriate."
+      }
     },
     {
       "lesson": "discharge",
@@ -942,18 +1058,46 @@
     {
       "lesson": "mentalintro",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "partial-reference-check",
       "source": "https://medlineplus.gov/mentalhealth.html",
-      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus excerpts support physical/mental health connection; person-centered language and stigma guidance need separate source.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/mentalhealth.html",
+        "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://medlineplus.gov/mentalhealth.html",
+        "additional": [],
+        "scope": "MedlinePlus excerpts support physical/mental health connection; person-centered language and stigma guidance need separate source."
+      }
     },
     {
       "lesson": "therapeutic",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
-      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "OpenStax therapeutic communication chapter and summary excerpts support open-ended questions and respectful communication; boundaries and confidentiality subject to local code.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+        "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+        "additional": [],
+        "scope": "OpenStax therapeutic communication chapter and summary excerpts support open-ended questions and respectful communication; boundaries and confidentiality subject to local code."
+      }
     },
     {
       "lesson": "depression",
@@ -966,10 +1110,24 @@
     {
       "lesson": "anxietydisorder",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://medlineplus.gov/anxiety.html",
-      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "MedlinePlus anxiety excerpt supports interference with daily life and professional assessment; serious physical symptom escalation remains separate clinical safety guidance.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/anxiety.html",
+        "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://medlineplus.gov/anxiety.html",
+        "additional": [],
+        "scope": "MedlinePlus anxiety excerpt supports interference with daily life and professional assessment; serious physical symptom escalation remains separate clinical safety guidance."
+      }
     },
     {
       "lesson": "confusion",
@@ -982,10 +1140,24 @@
     {
       "lesson": "boundaries",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/medical-surgical-nursing/pages/6-2-effective-communication-in-the-nurse-patient-relationship",
+      "change": "Professional boundary excerpt explicitly supports separating professional and personal relationships and protecting trust; specific workplace rules remain local.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/medical-surgical-nursing/pages/6-2-effective-communication-in-the-nurse-patient-relationship",
+        "additional": [],
+        "scope": "Professional boundary excerpt explicitly supports separating professional and personal relationships and protecting trust; specific workplace rules remain local."
+      }
     },
     {
       "lesson": "prevention",
@@ -1041,10 +1213,24 @@
     {
       "lesson": "aging",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://medlineplus.gov/olderadulthealth.html",
-      "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.nia.nih.gov/health/healthy-aging/10-common-misconceptions-about-aging",
+      "change": "NIA excerpt supports age-related strength, hearing/vision changes, benefits of activity and dementia not being normal aging.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://medlineplus.gov/olderadulthealth.html",
+        "change": "Reviewed beginner scope, teaching points and question; detailed claim-level checking remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nia.nih.gov/health/healthy-aging/10-common-misconceptions-about-aging",
+        "additional": [],
+        "scope": "NIA excerpt supports age-related strength, hearing/vision changes, benefits of activity and dementia not being normal aging."
+      }
     },
     {
       "lesson": "dementia",
@@ -1129,10 +1315,24 @@
     {
       "lesson": "identity",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463",
+      "change": "Joint Commission FAQ excerpt confirms two person-specific identifiers and exclusion of room number; mismatch response remains facility policy.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463",
+        "additional": [],
+        "scope": "Joint Commission FAQ excerpt confirms two person-specific identifiers and exclusion of room number; mismatch response remains facility policy."
+      }
     },
     {
       "lesson": "heart",
@@ -1272,18 +1472,46 @@
     {
       "lesson": "priorities",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
-      "change": "Existing NICE deterioration reference identified; detailed claim check outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+      "change": "Planning chapter excerpt explicitly prioritizes airway, breathing and circulation; local escalation instructions remain facility-specific.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
+        "change": "Existing NICE deterioration reference identified; detailed claim check outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+        "additional": [],
+        "scope": "Planning chapter excerpt explicitly prioritizes airway, breathing and circulation; local escalation instructions remain facility-specific."
+      }
     },
     {
       "lesson": "placement",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+      "change": "NMC student standards excerpt supports nominated assessors, supervision and feedback; uniform, equipment and local placement instructions not verified.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "additional": [],
+        "scope": "NMC student standards excerpt supports nominated assessors, supervision and feedback; uniform, equipment and local placement instructions not verified."
+      }
     },
     {
       "lesson": "consent",
@@ -1396,10 +1624,24 @@
     {
       "lesson": "assessment",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "partial-reference-check",
       "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "Assessment chapter excerpt supports listening and observation; urgent escalation and baseline comparison need separate protocol review.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+        "additional": [],
+        "scope": "Assessment chapter excerpt supports listening and observation; urgent escalation and baseline comparison need separate protocol review."
+      }
     },
     {
       "lesson": "oralcare",
@@ -1442,10 +1684,24 @@
     {
       "lesson": "falls",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.nice.org.uk/guidance/QS86/chapter/Quality-statement-4-Checks-for-injury-after-an-inpatient-fall",
+      "change": "NICE quality statement excerpt supports checking for potential fracture/spinal injury before movement; emergency exception and reporting remain local.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nice.org.uk/guidance/QS86/chapter/Quality-statement-4-Checks-for-injury-after-an-inpatient-fall",
+        "additional": [],
+        "scope": "NICE quality statement excerpt supports checking for potential fracture/spinal injury before movement; emergency exception and reporting remain local."
+      }
     },
     {
       "lesson": "team",
@@ -1458,10 +1714,24 @@
     {
       "lesson": "reflection",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+      "change": "Student standards excerpt supports reflective learning and constructive feedback; confidentiality in personal notes remains subject to local requirements.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "additional": [],
+        "scope": "Student standards excerpt supports reflective learning and constructive feedback; confidentiality in personal notes remains subject to local requirements."
+      }
     },
     {
       "lesson": "nutrition",
@@ -1482,10 +1752,24 @@
     {
       "lesson": "sleep",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "partial-reference-check",
       "source": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "Chapter excerpt supports role of light/dark in sleep; full nursing interventions not independently read.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
+        "additional": [],
+        "scope": "Chapter excerpt supports role of light/dark in sleep; full nursing interventions not independently read."
+      }
     },
     {
       "lesson": "hygiene",
@@ -1586,10 +1870,24 @@
     {
       "lesson": "anxiety",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/8-1-patient-admission",
+      "change": "Admission chapter excerpt supports anxiety assessment and therapeutic communication; acute chest pain and dyspnea safety statement requires distinct clinical reference.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/8-1-patient-admission",
+        "additional": [],
+        "scope": "Admission chapter excerpt supports anxiety assessment and therapeutic communication; acute chest pain and dyspnea safety statement requires distinct clinical reference."
+      }
     },
     {
       "lesson": "cleanaseptic",
@@ -1654,10 +1952,24 @@
     {
       "lesson": "bowelcare",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
+      "change": "Bowel conditions excerpt supports individualized management and trained-only disimpaction; usual pattern, safe toileting and local documentation require further detail.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
+        "additional": [],
+        "scope": "Bowel conditions excerpt supports individualized management and trained-only disimpaction; usual pattern, safe toileting and local documentation require further detail."
+      }
     },
     {
       "lesson": "endocrine",
@@ -1774,18 +2086,46 @@
     {
       "lesson": "studyplan",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+      "change": "NMC student standards excerpts support learning-stage appropriate supervision and feedback; specific goal-setting process is suggested learning guidance.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "additional": [],
+        "scope": "NMC student standards excerpts support learning-stage appropriate supervision and feedback; specific goal-setting process is suggested learning guidance."
+      }
     },
     {
       "lesson": "prioritization",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
+      "status": "targeted-source-check",
       "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "change": "Interventions excerpt supports setting priorities based on urgent patient needs and ABCs; assigned responsibilities remain local.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
+        "additional": [],
+        "scope": "Interventions excerpt supports setting priorities based on urgent patient needs and ABCs; assigned responsibilities remain local."
+      }
     },
     {
       "lesson": "handoverpractice",
@@ -1806,18 +2146,46 @@
     {
       "lesson": "orientation",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "NMC Code excerpt supports competence and raising concerns; ward orientation contacts/equipment require local checklist.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "additional": [],
+        "scope": "NMC Code excerpt supports competence and raising concerns; ward orientation contacts/equipment require local checklist."
+      }
     },
     {
       "lesson": "workload",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+      "change": "NMC Code excerpt and joint communication support timely concerns about workload and ability to practise safely; local escalation and missed-care reporting not verified.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "additional": [],
+        "scope": "NMC Code excerpt and joint communication support timely concerns about workload and ability to practise safely; local escalation and missed-care reporting not verified."
+      }
     },
     {
       "lesson": "speakingup",
@@ -1954,18 +2322,46 @@
     {
       "lesson": "clinicalnotes",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+      "change": "Planning excerpt supports individualized goals and prioritized care interventions; local student authorization requires independent review.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+        "additional": [],
+        "scope": "Planning excerpt supports individualized goals and prioritized care interventions; local student authorization requires independent review."
+      }
     },
     {
       "lesson": "skillcheck",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/details/books/clinical-nursing-skills",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+      "change": "NMC education excerpt supports supervision and proficiency assessment; specific skill checklist, identity, consent and infection-prevention steps need local procedures.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/details/books/clinical-nursing-skills",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "additional": [],
+        "scope": "NMC education excerpt supports supervision and proficiency assessment; specific skill checklist, identity, consent and infection-prevention steps need local procedures."
+      }
     },
     {
       "lesson": "examquestions",
@@ -1986,10 +2382,24 @@
     {
       "lesson": "startshift",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+      "change": "TeamSTEPPS handoff excerpt supports transfer of information, responsibility and authority; shift organization and emergency priorities need local guidance.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+        "additional": [],
+        "scope": "TeamSTEPPS handoff excerpt supports transfer of information, responsibility and authority; shift organization and emergency priorities need local guidance."
+      }
     },
     {
       "lesson": "endshift",
@@ -2002,10 +2412,24 @@
     {
       "lesson": "feedbacknew",
       "date": "2026-12-01",
-      "status": "editorial-review-reference-located",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-      "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
-      "educatorApproval": "pending"
+      "status": "partial-reference-check",
+      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+      "change": "Student feedback standards support the underlying educational concept; newly qualified nurse mentoring and confidentiality need role-specific guidance.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "editorial-review-reference-located",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
+        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [],
+      "verificationEvidence": {
+        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "additional": [],
+        "scope": "Student feedback standards support the underlying educational concept; newly qualified nurse mentoring and confidentiality need role-specific guidance."
+      }
     },
     {
       "lesson": "bls-recognition",
