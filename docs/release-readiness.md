@@ -13,3 +13,7 @@ December 1, 2026. No public deployment in this pass.
 - Full medical source and claim verification, qualified educator review and local scope checks.
 - Existing image binaries must be uploaded to a private review environment and clinically reviewed; pending images are hidden in normal mode.
 - Student pilot, deployment decision, native apps.
+
+## Browser test runner
+
+Playwright browser checks prepared for Chromium and WebKit at six viewport sizes, using an ephemeral loopback server. Test script checks real UI navigation, visible feedback, persistence, keyboard skip link, resuscitation pathways, image hiding, overflow and JavaScript errors. The local environment cannot fetch the current repository over HTTPS; actual browser execution remains pending until CI or an authorized local checkout can run it. This is not a physical-device, screen-reader or clinical review.

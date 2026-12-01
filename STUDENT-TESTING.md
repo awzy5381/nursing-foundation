@@ -30,3 +30,7 @@ Use a local copy or authorized private preview. Try a narrow mobile viewport, a 
 ## Release gate
 
 Record device/browser, tasks passed, problems and retest result. A qualified nursing educator must review clinical content, illustrations and question answers before public release. Check every external reference and scope-of-practice statement. Do not label this checklist as completed until actual tests have been performed.
+
+## Automated browser checks
+
+Run `node test.js`, `node test-navigation.js` and `node test-browser.js` with Playwright installed. The browser script serves only the local HTML, CSS and JavaScript during testing. Verify its results before scheduling human testing. Include the dedicated BLS/ACLS/code-practice sections in the learner tasks. Draft images are intentionally hidden in normal mode; only test them in the authorized local visual-review workflow after the files are available.

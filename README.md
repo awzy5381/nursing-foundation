@@ -68,6 +68,10 @@ Quiz feedback opens the linked lesson with an explicit return to the same answer
 
 Resuscitation follow-up: targeted guideline checks on 21 new lessons, 10 corrected lesson records, 27 lesson-linked items editorially reviewed, and dedicated quiz and scenario shortcuts. All 306 practice items now have editorial alignment review, not independent clinical approval.
 
+## Browser test preparation
+
+Added `test-browser.js` using Playwright with a loopback-only test server. The browser matrix covers Chromium and WebKit at 320, 360, 390, 768 and 1280px widths plus landscape. Checks cover actual navigation, skip-link keyboard focus, quiz return, year isolation, reload persistence, BLS/ACLS practice, horizontal overflow and page errors. Install with `npm install --no-save --no-package-lock playwright@1.58.2`, then `npx playwright install chromium webkit` and `node test-browser.js`. The test is not a website deployment. Browser execution results must be recorded before claiming a pass.
+
 ## Next steps
 
 Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.

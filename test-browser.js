@@ -1,0 +1,107 @@
+'use strict';
+// Actual browser smoke test; no deployment, external API or patient information.
+const assert=require('node:assert/strict');
+const http=require('node:http');
+const fs=require('node:fs');
+const path=require('node:path');
+const {chromium,webkit}=require('playwright');
+const {lessons,stages,lessonsForStage}=require('./content.js');
+const root=__dirname;
+const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js']);
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8'};
+const server=http.createServer((req,res)=>{
+ const url=new URL(req.url,'http://localhost');
+ const p=url.pathname;
+ if(!allowed.has(p)){res.writeHead(404);res.end();return;}
+ const file=p==='/'?'index.html':p.slice(1);
+ res.writeHead(200,{'Content-Type':mime[path.extname(file)],'Cache-Control':'no-store'});
+ fs.createReadStream(path.join(root,file)).pipe(res);
+});
+const views=[{width:320,height:640},{width:360,height:800},{width:390,height:844},{width:768,height:1024},{width:1280,height:800},{width:844,height:390}];
+const out=path.join(root,'browser-test-results');
+fs.mkdirSync(out,{recursive:true});
+let checks=0;
+function eq(a,b,label){assert.equal(a,b,label);checks++;}
+async function visible(loc,label){await loc.waitFor({state:'visible'});eq(await loc.isVisible(),true,label);}
+async function layout(page,label){
+ const result=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:document.documentElement.clientWidth,images:[...document.querySelectorAll('main img')].filter(i=>i.complete&&i.naturalWidth===0).length}));
+ assert.ok(result.scroll<=result.width+1,label+' horizontal overflow '+JSON.stringify(result));checks++;
+ eq(result.images,0,label+' broken images');
+}
+const click=(page,name)=>page.getByRole('button',{name,exact:true}).click();
+const heading=(page,name)=>page.getByRole('heading',{name,exact:true});
+async function testView(browser,engine,viewport,base){
+ const ctx=await browser.newContext({viewport});
+ const page=await ctx.newPage();page.setDefaultTimeout(10000);
+ const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+ const tag=engine+'-'+viewport.width+'x'+viewport.height;
+ try{
+  await page.goto(base,{waitUntil:'load'});
+  await visible(heading(page,'Choose your nursing year'),'year picker');
+  await layout(page,tag+' picker');
+  eq(await page.locator('nav button').count(),3,'exactly three main tabs');
+  await page.keyboard.press('Tab');
+  eq(await page.evaluate(()=>document.activeElement?.textContent),'Skip to content','keyboard skip link');
+  await page.keyboard.press('Enter');
+  eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
+  await click(page,'Year 1 · Foundations');
+  await click(page,'Continue: Cells and tissues');
+  await visible(heading(page,'Cells and tissues'),'first lesson');
+  await layout(page,tag+' lesson');
+  await click(page,'Done · continue');
+  await visible(heading(page,"Skin and its protective role"),'next lesson');
+  await page.reload({waitUntil:'load'});
+  await visible(heading(page,'Small lessons. Real confidence.'),'restore stage');
+  eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).done.includes('cells')),true,'saved lesson survives reload');
+  await click(page,'Practice');await click(page,'Review anatomy');
+  const item=require('./content.js').anatomyReview[0];
+  await click(page,item.question[1][item.question[2]]);
+  await visible(page.getByText('Correct!',{exact:true}),'feedback');
+  await layout(page,tag+' quiz feedback');
+  await click(page,'Review lesson');await click(page,'Return to practice question');
+  await visible(page.getByText('Correct!',{exact:true}),'return to same question');
+  eq(await page.locator('.answer:disabled').count(),3,'answered choices disabled');
+  await click(page,'Exit practice');
+  await click(page,'Progress');
+  await visible(heading(page,'Your progress'),'progress');
+  await layout(page,tag+' progress');
+  // Every resuscitation pathway is reached by real visible navigation.
+  for(const [id,group,n] of [['y2','bls',9],['y4','acls',8],['grad','codepractice',4]]){
+   await click(page,'Change year');
+   const stage=stages.find(s=>s.id===id);await click(page,stage.name+' · '+stage.title);
+   await click(page,'Practice');
+   await click(page,'Start resuscitation quiz · '+n+' questions');
+   const first=lessonsForStage(id).find(l=>l.group===group);
+   await visible(heading(page,first.question[0]),group+' quiz');
+   await click(page,first.question[1][first.question[2]]);
+   await visible(page.getByText('Correct!',{exact:true}),group+' correct answer');
+   await layout(page,tag+' '+group);
+   await click(page,'Exit practice');
+   await click(page,'Start resuscitation scenarios · 2');
+   await visible(page.locator('main .eyebrow'),group+' scenario');
+   await click(page,'Exit practice');
+  }
+  await click(page,'Change year');await click(page,'Year 1 · Foundations');
+  eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).done.includes('cells')),true,'year switching preserves completion');
+  // Normal student mode must not load draft generated illustrations.
+  await click(page,"Continue: Skin and its protective role");
+  eq(await page.locator('main img.generated-visual, main .generated-visual img').count(),0,'draft visual hidden');
+  eq(errors.length,0,tag+' JavaScript errors: '+errors.join('; '));
+  console.log('PASS '+tag);
+ }catch(e){
+  await page.screenshot({path:path.join(out,tag+'.png'),fullPage:true}).catch(()=>{});
+  throw e;
+ }finally{await ctx.close();}
+}
+(async()=>{
+ await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve);});
+ const base='http://127.0.0.1:'+server.address().port+'/';
+ try{
+  for(const [name,engine] of [['chromium',chromium],['webkit',webkit]]){
+   const browser=await engine.launch();
+   try{for(const viewport of views)await testView(browser,name,viewport,base);}
+   finally{await browser.close();}
+  }
+  console.log('PASS '+checks+' actual-browser assertions across 12 engine/viewport combinations');
+ }finally{server.close();}
+})().catch(err=>{console.error(err);process.exitCode=1;});
