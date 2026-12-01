@@ -61,4 +61,20 @@ assert.equal(saved.stage,'grad');
 assert.ok(saved.done.includes('cells'));
 assert.equal(saved.answers.documentation,true);
 assert.equal(saved.answers.handover,false);
+
+// Check scenario availability in every stage and that answers do not overwrite lesson records.
+for(const stage of ['y1','y2','y3','y4','grad']){
+ check("changeStage("+JSON.stringify(stage)+")");
+ assert.ok(check("scenariosForStage(state.stage).length>0"));
+ const caseCount=check("scenariosForStage(state.stage).length");
+ nav[1].click();click('Start '+caseCount+' scenario'+(caseCount===1?'':'s'));
+ assert.equal(check('quizMode'),'scenario');
+ const before=check('JSON.stringify(state.answers)');
+ const first=check("scenarios.find(s=>s.id===quizIds[0])");
+ click(first.question[1][first.question[2]]);
+ assert.equal(check('sessionCorrect'),1);
+ assert.equal(check('JSON.stringify(state.answers)'),before);
+ click('Review lesson');assert.equal(check('current'),first.lesson);
+}
+console.log('PASS: scenario navigation for all five pathways');
 console.log('PASS: year selection, lesson progression, all five revision pathways, year isolation, progress preservation, quiz scoring, missed-question retry and practice navigation');

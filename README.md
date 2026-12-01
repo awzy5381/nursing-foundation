@@ -14,7 +14,7 @@ Open index.html in a browser, or run python -m http.server 8000 in this director
 - Plain-language definitions for selected unfamiliar terms, one-tap completion and next lesson in curriculum order.
 - Forty simplified teaching visuals (including thirteen original labeled teaching schematics).
 - Fourteen additional Year 1 anatomy revision questions, twenty Year 2 revision questions, twenty Year 3 revision questions, fifteen Year 4 revision questions, and twelve new-nurse revision questions; these do not change the main question progress statistics.
-- Six fictional clinical scenarios in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
+- Eighteen fictional clinical scenarios across all five learning pathways in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
 - Progress: completed lessons, answered questions, accuracy on most recent answers; reset option.
 - Responsive layout, keyboard navigation, accessible text controls, year and subject progress meters, practice session results, missed-question retry, and no patient data collection.
 
@@ -27,6 +27,10 @@ Draft teaching material; qualified nursing educator review is required before pu
 December 1, 2026: replaced fifteen broad references with specific MedlinePlus and OpenStax reading pages. Added six original labeled diagrams for digestion, blood, skin, blood pressure, glucose regulation and placental exchange. The visuals replace flow diagrams for those same lessons, so the number of illustrated lessons remains 38. This is a targeted reference and visual improvement, not a full clinical or source-link audit.
 
 December 1, 2026 (second pass): reassigned 33 lessons to more relevant reading pages discovered in OpenStax, MedlinePlus and AHRQ search results; four original schematics for the nervous system, joints, peripheral IV and urinary catheter. Added STUDENT-TESTING.md for usability and release checks. References were selected from retrieved search results, not an exhaustive clinical validation.
+
+## Question quality pass
+
+Revised 39 existing lesson questions with clearer stems and more relevant alternatives. Added twelve short fictional cases, including Year 1 and new-nurse cases. No new menu or advanced clinical management. The changes are educational drafts, not externally validated exam items.
 
 ## Next steps
 
