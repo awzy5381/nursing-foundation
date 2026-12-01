@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons; latest batch rechecked eight professional practice records against public indexed excerpts. 169 targeted and 32 partial. Historical checks not independently reproduced. No independent educator approval or local procedural validation.",
+  "scope": "201 lessons; latest batch reviewed three records using public indexed excerpts. 172 targeted and 29 partial. Historical checks not independently reproduced. Independent educator approval and local procedural validation pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -1016,23 +1016,29 @@
     {
       "lesson": "play",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
-      "change": "NG204 recommends developmentally appropriate interactive communication tools and play specialist support; toy cleaning and age-specific hazards need separate reference.",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html",
+      "change": "CDC indexed recommendations support segregating toys requiring cleaning; CPSC guidance supports small-part choking hazard in young children. Prior NICE reference supports age-appropriate play; local cleaning procedures apply.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://medlineplus.gov/childrenshealth.html",
-        "change": "Reviewed introductory teaching and question for beginner scope and clarity; detailed source verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+        "change": "NG204 recommends developmentally appropriate interactive communication tools and play specialist support; toy cleaning and age-specific hazards need separate reference.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+        "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-for-Toys-and-Childrens-Products"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; not full-text or exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
-        "additional": [],
-        "scope": "NG204 recommends developmentally appropriate interactive communication tools and play specialist support; toy cleaning and age-specific hazards need separate reference."
+        "primary": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html",
+        "additional": [
+          "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
+          "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-for-Toys-and-Childrens-Products"
+        ],
+        "scope": "CDC indexed recommendations support segregating toys requiring cleaning; CPSC guidance supports small-part choking hazard in young children. Prior NICE reference supports age-appropriate play; local cleaning procedures apply."
       }
     },
     {
@@ -2130,23 +2136,29 @@
     {
       "lesson": "anxiety",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://openstax.org/books/fundamentals-nursing/pages/8-1-patient-admission",
-      "change": "Admission chapter excerpt supports anxiety assessment and therapeutic communication; acute chest pain and dyspnea safety statement requires distinct clinical reference.",
+      "status": "targeted-source-check",
+      "source": "https://www.nhs.uk/symptoms/chest-pain/",
+      "change": "NHS indexed chest pain guidance supports urgent assessment for chest pain accompanied by breathlessness and recognizes anxiety as only one possible cause. Prior nursing admission reference retained for communication. Local escalation pathway applies.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/fundamentals-nursing/pages/8-1-patient-admission",
+        "change": "Admission chapter excerpt supports anxiety assessment and therapeutic communication; acute chest pain and dyspnea safety statement requires distinct clinical reference.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://openstax.org/books/fundamentals-nursing/pages/8-1-patient-admission",
+        "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; not full-text or exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/fundamentals-nursing/pages/8-1-patient-admission",
-        "additional": [],
-        "scope": "Admission chapter excerpt supports anxiety assessment and therapeutic communication; acute chest pain and dyspnea safety statement requires distinct clinical reference."
+        "primary": "https://www.nhs.uk/symptoms/chest-pain/",
+        "additional": [
+          "https://openstax.org/books/fundamentals-nursing/pages/8-1-patient-admission",
+          "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/"
+        ],
+        "scope": "NHS indexed chest pain guidance supports urgent assessment for chest pain accompanied by breathlessness and recognizes anxiety as only one possible cause. Prior nursing admission reference retained for communication. Local escalation pathway applies."
       }
     },
     {
@@ -2314,27 +2326,31 @@
     {
       "lesson": "immunity",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
-      "change": "Indexed CDC vaccine mechanism and skin barrier source support the basic immune-defense concept. Full immune-system chapter and infection-specific precautions remain to be checked.",
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "change": "OpenStax indexed excerpts support barrier defenses and immune cell roles; CDC excerpts support vaccine-induced immunity and standard precautions for every patient, with additional precautions when indicated.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/details/books/anatomy-and-physiology-2e",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
+        "change": "Indexed CDC vaccine mechanism and skin barrier source support the basic immune-defense concept. Full immune-system chapter and infection-specific precautions remain to be checked.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+        "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+        "https://www.cdc.gov/infection-control/hcp/core-practices/"
       ],
       "verificationEvidence": {
-        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "method": "Public indexed excerpts retrieved and inspected on 2026-12-01; not full-text or exhaustive verification.",
         "date": "2026-12-01",
-        "primary": "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
+        "primary": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
         "additional": [
-          "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+          "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+          "https://www.cdc.gov/infection-control/hcp/core-practices/"
         ],
-        "scope": "Indexed CDC vaccine mechanism and skin barrier source support the basic immune-defense concept. Full immune-system chapter and infection-specific precautions remain to be checked."
+        "scope": "OpenStax indexed excerpts support barrier defenses and immune cell roles; CDC excerpts support vaccine-induced immunity and standard precautions for every patient, with additional precautions when indicated."
       }
     },
     {
