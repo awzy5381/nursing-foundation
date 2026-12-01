@@ -1,5 +1,5 @@
 {
-  "scope": "201 lessons; latest batch reviewed five pediatric and nutrition records. 181 targeted and 20 partial. Historical checks not independently reproduced. Independent educator approval and local procedure validation pending.",
+  "scope": "201 lessons; latest batch reviewed four professional practice records using indexed excerpts. 185 targeted and 16 partial. Historical checks not independently reproduced. Independent educator approval and local procedure validation pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -2626,23 +2626,27 @@
     {
       "lesson": "studyplan",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-      "change": "NMC student standards excerpts support learning-stage appropriate supervision and feedback; specific goal-setting process is suggested learning guidance.",
+      "status": "targeted-source-check",
+      "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/a-safe-and-effective-learning-experience/",
+      "change": "Retrieved NMC indexed excerpts support tailoring practice learning to programme stage and learning outcomes, appropriate supervision and feedback. Goal setting is suggested learning advice, not a universal regulatory requirement.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/1-introduction",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
+        "change": "NMC student standards excerpts support learning-stage appropriate supervision and feedback; specific goal-setting process is suggested learning guidance.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/"
+      ],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public web search excerpts retrieved and inspected on 2026-12-01; targeted rather than exhaustive full-text review.",
         "date": "2026-12-01",
-        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
-        "additional": [],
-        "scope": "NMC student standards excerpts support learning-stage appropriate supervision and feedback; specific goal-setting process is suggested learning guidance."
+        "primary": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/a-safe-and-effective-learning-experience/",
+        "additional": [
+          "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/"
+        ],
+        "scope": "Retrieved NMC indexed excerpts support tailoring practice learning to programme stage and learning outcomes, appropriate supervision and feedback. Goal setting is suggested learning advice, not a universal regulatory requirement."
       }
     },
     {
@@ -3032,40 +3036,78 @@
     {
       "lesson": "askhelp",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
+      "status": "targeted-source-check",
       "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
-      "change": "Checked limits of competence and need for assistance; local scope applies.",
-      "educatorApproval": "pending"
-    },
-    {
-      "lesson": "startshift",
-      "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
-      "change": "TeamSTEPPS handoff excerpt supports transfer of information, responsibility and authority; shift organization and emergency priorities need local guidance.",
+      "change": "Retrieved NMC Code indexed excerpt section 13.3 supports obtaining help from suitably qualified and experienced professionals for actions beyond competence. Applicable local scope and licensure requirements remain separate.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
+        "change": "Checked limits of competence and need for assistance; local scope applies.",
         "date": "2026-12-01"
       },
       "additionalSources": [],
       "verificationEvidence": {
-        "method": "Indexed public HTML search excerpts inspected; not a full-text review.",
+        "method": "Public web search excerpts retrieved and inspected on 2026-12-01; targeted rather than exhaustive full-text review.",
         "date": "2026-12-01",
-        "primary": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+        "primary": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
         "additional": [],
-        "scope": "TeamSTEPPS handoff excerpt supports transfer of information, responsibility and authority; shift organization and emergency priorities need local guidance."
+        "scope": "Retrieved NMC Code indexed excerpt section 13.3 supports obtaining help from suitably qualified and experienced professionals for actions beyond competence. Applicable local scope and licensure requirements remain separate."
+      }
+    },
+    {
+      "lesson": "startshift",
+      "date": "2026-12-01",
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html",
+      "change": "Retrieved AHRQ I-PASS indexed excerpt supports timelines, ownership and action items. Resuscitation Council UK ABCDE excerpt supports calling for help early. Shift ordering and escalation procedure remain local.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+        "change": "TeamSTEPPS handoff excerpt supports transfer of information, responsibility and authority; shift organization and emergency priorities need local guidance.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+        "https://www.resus.org.uk/library/abcde-approach"
+      ],
+      "verificationEvidence": {
+        "method": "Public web search excerpts retrieved and inspected on 2026-12-01; targeted rather than exhaustive full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html",
+        "additional": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+          "https://www.resus.org.uk/library/abcde-approach"
+        ],
+        "scope": "Retrieved AHRQ I-PASS indexed excerpt supports timelines, ownership and action items. Resuscitation Council UK ABCDE excerpt supports calling for help early. Shift ordering and escalation procedure remain local."
       }
     },
     {
       "lesson": "endshift",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
-      "change": "Checked handoff responsibilities; documentation and transfer procedure remain local.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html",
+      "change": "Retrieved AHRQ I-PASS and communication overview indexed excerpts support action items, timelines, ownership and receiver acknowledgement. Pending results are an educational example. Local documentation and transfer procedures apply.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+        "change": "Checked handoff responsibilities; documentation and transfer procedure remain local.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+      ],
+      "verificationEvidence": {
+        "method": "Public web search excerpts retrieved and inspected on 2026-12-01; targeted rather than exhaustive full-text review.",
+        "date": "2026-12-01",
+        "primary": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html",
+        "additional": [
+          "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html"
+        ],
+        "scope": "Retrieved AHRQ I-PASS and communication overview indexed excerpts support action items, timelines, ownership and receiver acknowledgement. Pending results are an educational example. Local documentation and transfer procedures apply."
+      }
     },
     {
       "lesson": "feedbacknew",
