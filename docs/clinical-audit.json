@@ -1,5 +1,5 @@
 {
-  "scope": "All 201 lesson records have targeted or partial reference-check status. This batch genuinely inspected public HTML search excerpts for ten lessons, including the final eight previously editorial-only records. Other historical statuses are not independently reproduced by this pass. No independent clinical, procedural, or local-policy approval.",
+  "scope": "201 editorial lesson records; this batch retrieved full HTML and indexed source excerpts for 11 previously partial records. Six targeted checks completed; five remain partial. Historical statuses not independently reproduced. Targeted review refers only to listed claims, not clinical approval. Independent educator and local protocol review pending.",
   "reviewed": [
     {
       "lesson": "hand",
@@ -406,18 +406,30 @@
     {
       "lesson": "uti",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://medlineplus.gov/urinarytractinfections.html",
-      "change": "MedlinePlus UTI summary and NIDDK kidney infection symptoms: urinary symptoms, fever and flank pain. Clinical assessment and local testing pathway still required; cloudy urine alone is not a diagnosis.",
+      "status": "targeted-source-check",
+      "source": "https://www.cdc.gov/uti/hcp/clinical-guidance/culture-stewardship-without-catheter.html",
+      "change": "Full CDC HTML lines 33–58 explicitly distinguishes urinary symptoms from isolated cloudy/discolored urine in noncatheterized hospitalized patients. NIDDK symptom and diagnosis excerpts support fever/flank pain and assessment. Facility-specific test indications remain separate.",
       "educatorApproval": "pending",
       "verificationEvidence": {
-        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
-        "url": "https://medlineplus.gov/urinarytractinfections.html",
-        "scope": "MedlinePlus UTI summary and NIDDK kidney infection symptoms: urinary symptoms, fever and flank pain. Clinical assessment and local testing pathway still required; cloudy urine alone is not a diagnosis."
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "date": "2026-12-01",
+        "primary": "https://www.cdc.gov/uti/hcp/clinical-guidance/culture-stewardship-without-catheter.html",
+        "additional": [
+          "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes",
+          "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/diagnosis"
+        ],
+        "scope": "Full CDC HTML lines 33–58 explicitly distinguishes urinary symptoms from isolated cloudy/discolored urine in noncatheterized hospitalized patients. NIDDK symptom and diagnosis excerpts support fever/flank pain and assessment. Facility-specific test indications remain separate."
       },
       "additionalSources": [
-        "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes"
-      ]
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes",
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/diagnosis"
+      ],
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://medlineplus.gov/urinarytractinfections.html",
+        "change": "MedlinePlus UTI summary and NIDDK kidney infection symptoms: urinary symptoms, fever and flank pain. Clinical assessment and local testing pathway still required; cloudy urine alone is not a diagnosis.",
+        "date": "2026-12-01"
+      }
     },
     {
       "lesson": "anemia",
@@ -451,15 +463,24 @@
     {
       "lesson": "constipation",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://medlineplus.gov/constipation.html",
-      "change": "MedlinePlus summary: bowel pattern, diet/activity and medicine factors; existing safety advice retained pending detailed red-flag source check.",
+      "status": "targeted-source-check",
+      "source": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes",
+      "change": "Full HTML, symptoms, urgent assessment and causes sections (lines 118–160). Red flags clarified; no laxative treatment instructions added.",
       "educatorApproval": "pending",
       "verificationEvidence": {
-        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
-        "url": "https://medlineplus.gov/constipation.html",
-        "scope": "MedlinePlus summary: bowel pattern, diet/activity and medicine factors; existing safety advice retained pending detailed red-flag source check."
-      }
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "date": "2026-12-01",
+        "primary": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes",
+        "additional": [],
+        "scope": "Full HTML, symptoms, urgent assessment and causes sections (lines 118–160). Red flags clarified; no laxative treatment instructions added."
+      },
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://medlineplus.gov/constipation.html",
+        "change": "MedlinePlus summary: bowel pattern, diet/activity and medicine factors; existing safety advice retained pending detailed red-flag source check.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": []
     },
     {
       "lesson": "heartfailure",
@@ -472,15 +493,28 @@
     {
       "lesson": "copdbasic",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://medlineplus.gov/copd.html",
-      "change": "MedlinePlus COPD summary: chronic airflow limitation, cough, dyspnea and inhaled treatment. Local oxygen-target instructions are outside this source check.",
+      "status": "targeted-source-check",
+      "source": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
+      "change": "Full NHS HTML lines 35–113 supports disease description, worsening dyspnea, severe distress and inhaler therapy. BTS indexed excerpt supports individualized oxygen targets; full BTS page returned HTTP 403. No numerical oxygen target added.",
       "educatorApproval": "pending",
       "verificationEvidence": {
-        "method": "Opened live HTML and read the relevant summary/clinical symptom passages on 2026-12-01",
-        "url": "https://medlineplus.gov/copd.html",
-        "scope": "MedlinePlus COPD summary: chronic airflow limitation, cough, dyspnea and inhaled treatment. Local oxygen-target instructions are outside this source check."
-      }
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "date": "2026-12-01",
+        "primary": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
+        "additional": [
+          "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+        ],
+        "scope": "Full NHS HTML lines 35–113 supports disease description, worsening dyspnea, severe distress and inhaler therapy. BTS indexed excerpt supports individualized oxygen targets; full BTS page returned HTTP 403. No numerical oxygen target added."
+      },
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://medlineplus.gov/copd.html",
+        "change": "MedlinePlus COPD summary: chronic airflow limitation, cough, dyspnea and inhaled treatment. Local oxygen-target instructions are outside this source check.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      ]
     },
     {
       "lesson": "vomiting",
@@ -1020,10 +1054,28 @@
     {
       "lesson": "postop",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
-      "change": "Strengthened observation and escalation principles; perioperative-specific monitoring remains policy-dependent.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://openstax.org/books/medical-surgical-nursing/pages/27-4-postoperative-nursing-care-plan",
+      "change": "Full HTML, postoperative monitoring, hemodynamic instability and aspiration sections (lines 35–74). No universal observation interval inferred.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
+        "change": "Strengthened observation and escalation principles; perioperative-specific monitoring remains policy-dependent.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase"
+      ],
+      "verificationEvidence": {
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "date": "2026-12-01",
+        "primary": "https://openstax.org/books/medical-surgical-nursing/pages/27-4-postoperative-nursing-care-plan",
+        "additional": [
+          "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase"
+        ],
+        "scope": "Full HTML, postoperative monitoring, hemodynamic instability and aspiration sections (lines 35–74). No universal observation interval inferred."
+      }
     },
     {
       "lesson": "dressings",
@@ -1775,9 +1827,27 @@
       "lesson": "nutrition",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-      "change": "Checked nutrition/swallowing principles from indexed NICE excerpts; full page access blocked.",
-      "educatorApproval": "pending"
+      "source": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
+      "change": "Full HTML leaflet lines 753–779 supports confirming swallowing advice and alert/upright positioning before oral intake, with cessation and reporting if coughing occurs. General meal identity checks, fasting status and broader nutritional care need separate policy/source confirmation.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+        "change": "Checked nutrition/swallowing principles from indexed NICE excerpts; full page access blocked.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+      ],
+      "verificationEvidence": {
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "date": "2026-12-01",
+        "primary": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
+        "additional": [
+          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+        ],
+        "scope": "Full HTML leaflet lines 753–779 supports confirming swallowing advice and alert/upright positioning before oral intake, with cessation and reporting if coughing occurs. General meal identity checks, fasting status and broader nutritional care need separate policy/source confirmation."
+      }
     },
     {
       "lesson": "hydration",
@@ -1875,22 +1945,26 @@
       "lesson": "wound",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://openstax.org/books/clinical-nursing-skills/pages/8-summary",
-      "change": "Indexed chapter summary supports assessment, documentation and wound care role. Detailed wound-infection signs and dressing procedure still need targeted verification.",
+      "source": "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
+      "change": "Full HTML surgical incision guidance lines 102–113 supports increasing redness, pain, drainage and swelling; CDC SSI indexed excerpt supports fever. Applies to surgical incisions; detailed dressing procedure and non-surgical wound categories remain unverified.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/details/books/clinical-nursing-skills",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/clinical-nursing-skills/pages/8-summary",
+        "change": "Indexed chapter summary supports assessment, documentation and wound care role. Detailed wound-infection signs and dressing procedure still need targeted verification.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.cdc.gov/surgical-site-infections/index.html"
+      ],
       "verificationEvidence": {
-        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/8-summary",
-        "additional": [],
-        "scope": "Indexed chapter summary supports assessment, documentation and wound care role. Detailed wound-infection signs and dressing procedure still need targeted verification."
+        "primary": "https://www.medlineplus.gov/ency/patientinstructions/000738.htm",
+        "additional": [
+          "https://www.cdc.gov/surgical-site-infections/index.html"
+        ],
+        "scope": "Full HTML surgical incision guidance lines 102–113 supports increasing redness, pain, drainage and swelling; CDC SSI indexed excerpt supports fever. Applies to surgical incisions; detailed dressing procedure and non-surgical wound categories remain unverified."
       }
     },
     {
@@ -1975,22 +2049,28 @@
       "lesson": "oxygenintro",
       "date": "2026-12-01",
       "status": "partial-reference-check",
-      "source": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
-      "change": "Indexed oxygen administration passage supports monitoring before/during/after care. Oxygen target selection and fire safety need separate policy/guideline verification.",
+      "source": "https://www.kentcht.nhs.uk/leaflet/home-oxygen-treatment-and-your-safety/",
+      "change": "Full NHS HTML last edited April 29, 2026, lines 94–119 supports oxygen-enhanced combustion and ignition precautions in home setting. BTS indexed excerpt supports target-directed oxygen but full article returned 403; ward-specific oxygen equipment and emergency policies still outstanding.",
       "educatorApproval": "pending",
       "previousRecord": {
-        "status": "editorial-review-reference-located",
-        "source": "https://openstax.org/details/books/clinical-nursing-skills",
-        "change": "Reviewed existing lesson, safety advice and correct answer for introductory clarity and scope; no change required in this pass. Full claim-level verification remains outstanding.",
+        "status": "partial-reference-check",
+        "source": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
+        "change": "Indexed oxygen administration passage supports monitoring before/during/after care. Oxygen target selection and fire safety need separate policy/guideline verification.",
         "date": "2026-12-01"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        "https://thorax.bmj.com/content/72/Suppl_1/ii1",
+        "https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/"
+      ],
       "verificationEvidence": {
-        "method": "Retrieved public HTML passages or indexed excerpts; scope below. Not a full clinical protocol or independent educator review.",
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
         "date": "2026-12-01",
-        "primary": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
-        "additional": [],
-        "scope": "Indexed oxygen administration passage supports monitoring before/during/after care. Oxygen target selection and fire safety need separate policy/guideline verification."
+        "primary": "https://www.kentcht.nhs.uk/leaflet/home-oxygen-treatment-and-your-safety/",
+        "additional": [
+          "https://thorax.bmj.com/content/72/Suppl_1/ii1",
+          "https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/"
+        ],
+        "scope": "Full NHS HTML last edited April 29, 2026, lines 94–119 supports oxygen-enhanced combustion and ignition precautions in home setting. BTS indexed excerpt supports target-directed oxygen but full article returned 403; ward-specific oxygen equipment and emergency policies still outstanding."
       }
     },
     {
@@ -1998,8 +2078,30 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
-      "change": "Clarified signs of inflammation and device problems; infiltration and extravasation protocols require local guidance.",
-      "educatorApproval": "pending"
+      "change": "Full Sussex NHS extravasation leaflet lines 240–261 describes neonatal extravasation recognition and stopping infusion; adult NHS leaflet indexed excerpt also supports stopping infusion but full adult page returned 502. Adult peripheral noradrenaline guidance excerpt prohibits flushing suspected extravasation. Retain student-level escalation, no general advanced procedure instructions or automatic device removal.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "change": "Clarified signs of inflammation and device problems; infiltration and extravasation protocols require local guidance.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.uhsussex.nhs.uk/resources/extravasation/",
+        "https://www.asph.nhs.uk/leaflets/3736-intravenous-therapy-leaflet-adult-extravasation",
+        "https://guidelines.fhft.nhs.uk/Intensive_Care-Cardiovascular-Peripheral_Noradrenaline"
+      ],
+      "verificationEvidence": {
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "date": "2026-12-01",
+        "primary": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "additional": [
+          "https://www.uhsussex.nhs.uk/resources/extravasation/",
+          "https://www.asph.nhs.uk/leaflets/3736-intravenous-therapy-leaflet-adult-extravasation",
+          "https://guidelines.fhft.nhs.uk/Intensive_Care-Cardiovascular-Peripheral_Noradrenaline"
+        ],
+        "scope": "Full Sussex NHS extravasation leaflet lines 240–261 describes neonatal extravasation recognition and stopping infusion; adult NHS leaflet indexed excerpt also supports stopping infusion but full adult page returned 502. Adult peripheral noradrenaline guidance excerpt prohibits flushing suspected extravasation. Retain student-level escalation, no general advanced procedure instructions or automatic device removal."
+      }
     },
     {
       "lesson": "bedbath",
@@ -2096,10 +2198,28 @@
     {
       "lesson": "liver",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
-      "change": "Checked bile production and nutrient processing; clotting-protein statement requires additional anatomy source.",
-      "educatorApproval": "pending"
+      "status": "targeted-source-check",
+      "source": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/liver-anatomy-and-functions",
+      "change": "Full Hopkins HTML functions lines 60–77 and common liver tests line 53 support bile, nutrient and drug processing and clotting proteins. Single laboratory value cannot establish a cause; laboratory interpretation beyond introductory lesson not audited.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+        "change": "Checked bile production and nutrient processing; clotting-protein statement requires additional anatomy source.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/common-liver-tests"
+      ],
+      "verificationEvidence": {
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "date": "2026-12-01",
+        "primary": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/liver-anatomy-and-functions",
+        "additional": [
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/common-liver-tests"
+        ],
+        "scope": "Full Hopkins HTML functions lines 60–77 and common liver tests line 53 support bile, nutrient and drug processing and clotting proteins. Single laboratory value cannot establish a cause; laboratory interpretation beyond introductory lesson not audited."
+      }
     },
     {
       "lesson": "medrecon",
@@ -2140,33 +2260,51 @@
       "date": "2026-12-01",
       "status": "partial-reference-check",
       "source": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
-      "change": "Aligned with NICE nutrition screening principles; full guideline access returned 403, so only retrieved quality statement and search excerpts checked.",
-      "educatorApproval": "pending"
+      "change": "NICE indexed quality statement and CG32 excerpts support BMI, unintentional weight loss and duration of reduced intake. Full quality statement returned 403. No numeric thresholds introduced; screening tool choice and referral remain local.",
+      "educatorApproval": "pending",
+      "previousRecord": {
+        "status": "partial-reference-check",
+        "source": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
+        "change": "Aligned with NICE nutrition screening principles; full guideline access returned 403, so only retrieved quality statement and search excerpts checked.",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+      ],
+      "verificationEvidence": {
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
+        "date": "2026-12-01",
+        "primary": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
+        "additional": [
+          "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+        ],
+        "scope": "NICE indexed quality statement and CG32 excerpts support BMI, unintentional weight loss and duration of reduced intake. Full quality statement returned 403. No numeric thresholds introduced; screening tool choice and referral remain local."
+      }
     },
     {
       "lesson": "swallow",
       "date": "2026-12-01",
-      "status": "partial-reference-check",
-      "source": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
-      "change": "ASHA adult dysphagia excerpts confirm wet voice, coughing, silent aspiration and individual evaluation before texture changes. The immediate response to unsafe feeding and local emergency/escalation pathway need independent protocol verification.",
+      "status": "targeted-source-check",
+      "source": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
+      "change": "Full HTML NHS leaflet reviewed March 2026, lines 738–779: individualized swallowing recommendations, positioning, stopping intake when coughing and informing nursing staff. Prior ASHA reference retained for silent aspiration; that reference not independently reopened here.",
       "educatorApproval": "pending",
       "previousRecord": {
         "status": "partial-reference-check",
-        "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
-        "change": "Clarified signs and safe response; further dysphagia-specific source verification needed.",
+        "source": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+        "change": "ASHA adult dysphagia excerpts confirm wet voice, coughing, silent aspiration and individual evaluation before texture changes. The immediate response to unsafe feeding and local emergency/escalation pathway need independent protocol verification.",
         "date": "2026-12-01"
       },
       "additionalSources": [
-        "https://www.asha.org/Practice-Portal/Clinical-Topics/Adult-Dysphagia/"
+        "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/"
       ],
       "verificationEvidence": {
-        "method": "Public HTML search excerpts retrieved and inspected on 2026-12-01; no full-text verification claimed.",
+        "method": "Public web source HTML or indexed excerpts actually retrieved; access limitations recorded per lesson.",
         "date": "2026-12-01",
-        "primary": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+        "primary": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
         "additional": [
-          "https://www.asha.org/Practice-Portal/Clinical-Topics/Adult-Dysphagia/"
+          "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/"
         ],
-        "scope": "ASHA adult dysphagia excerpts confirm wet voice, coughing, silent aspiration and individual evaluation before texture changes. The immediate response to unsafe feeding and local emergency/escalation pathway need independent protocol verification."
+        "scope": "Full HTML NHS leaflet reviewed March 2026, lines 738–779: individualized swallowing recommendations, positioning, stopping intake when coughing and informing nursing staff. Prior ASHA reference retained for silent aspiration; that reference not independently reopened here."
       }
     },
     {
