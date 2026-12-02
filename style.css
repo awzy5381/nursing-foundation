@@ -179,3 +179,16 @@ footer{max-width:1120px;padding:22px 24px 36px;color:#58716c}
 .information-page {
   max-width: 760px;
 }
+
+/* Expanded question bank and learning controls */
+.expanded-bank{margin:1.25rem 0;padding:clamp(1rem,3vw,1.5rem)}
+.bank-actions,.question-tools,.bank-search{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.bank-actions{margin:1rem 0}.bank-search{margin:1rem 0}.bank-search-input{flex:1 1 12rem;min-width:0;border:1px solid #b8c9c3;border-radius:.65rem;padding:.75rem;font:inherit;color:inherit;background:transparent}
+.bank-search-results{display:grid;gap:.45rem}.bank-search-result,.similar-question{text-align:left;white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+.question-tools{margin:0 0 1rem}.question-tool{font-size:.87rem;padding:.55rem .8rem;border-radius:.55rem;min-height:44px}.question-tool[aria-pressed=true]{background:#e4f0ed;color:#17594e;border-color:#17594e}
+.question-clue{background:#fbe7a0;color:#422f00;border-radius:.18em;padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hint-note{font-size:.9rem;color:inherit;border-left:3px solid #c7941b;padding-left:.75rem}
+.question-report,.similar-questions,.question-sources{border:1px solid #c8d7d0;padding:1rem;border-radius:.8rem;margin:1rem 0;display:grid;gap:.55rem}
+.question-report h3,.similar-questions h3,.question-sources h3{margin:0}.report-option{display:block;padding:.45rem 0;overflow-wrap:anywhere}.similar-all{justify-self:start}
+.feedback ul{padding-left:1.2rem}.feedback li{margin:.65rem 0}.feedback li p{margin:.25rem 0}
+@media(max-width:480px){.bank-actions button{flex:1 1 100%}.question-tools button{flex:1 1 auto}.bank-search button{min-height:44px}.similar-question{width:100%}}

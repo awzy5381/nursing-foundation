@@ -51,3 +51,10 @@ console.log('PASS: 47 clinical foundation practice items have concept teaching a
 // Final website-wide coverage, not a substitute for independent clinical validation.
 for(const item of allPractice){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.trim().length>=25,item.id+' concept missing');assert.equal(item.rationales?.length,options.length,item.id+' rationale count');assert.ok(item.rationales.every(x=>typeof x==='string'&&x.trim().length>=15),item.id+' rationale missing');assert.equal(item.rationales[correct],explanation,item.id+' correct explanation mismatch');assert.equal(new Set(item.rationales).size,options.length,item.id+' repeated explanation');assert.ok(prompt.trim().endsWith('?'),item.id+' stem punctuation');}
 console.log('PASS: all 331 website practice items have concept teaching, correct-answer explanation, distinct distractor explanations and source links');
+
+const importedBank=Array.from({length:7},(_,i)=>require('./question-bank/part-'+(i+1)+'.js')).flat();
+assert.equal(importedBank.length,1366);
+assert.equal(new Set(importedBank.map(q=>q.id)).size,1366);
+for(const [i,q] of importedBank.entries()){const [stem,choices,correct,rationale]=q.question;assert.equal(q.id,'nf-'+(i+1));assert.equal(q.number,i+1);assert.ok(stem.endsWith('?'),q.id);assert.equal(choices.length,4);assert.equal(new Set(choices).size,4);assert.ok(correct>=0&&correct<4);assert.ok(q.keyIdea&&q.pdfSource,q.id);assert.equal(q.rationales.length,4);assert.equal(q.rationales[correct],rationale);assert.ok(q.rationales.every(x=>typeof x==='string'&&x.trim()),q.id);assert.ok(q.clinicalReferences.every(r=>r.url.startsWith('https://'))&&q.clinicalReferences.length,q.id);}
+assert.equal(new Set([...allPractice,...importedBank].map(q=>q.id)).size,1697);
+console.log('PASS: 1366 imported questions; all 1697 practice IDs are distinct; source, concept, answer and rationale structure preserved');
