@@ -42,3 +42,8 @@ const auditedPriority=[...lessons.filter(l=>['medication','emergency','bls','acl
 assert.equal(auditedPriority.length,51);
 for(const item of auditedPriority){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.length>=25,item.id);assert.equal(item.rationales.length,options.length,item.id);assert.ok(item.rationales.every(x=>typeof x==='string'&&x.length>=15),item.id);assert.equal(item.rationales[correct],explanation,item.id);assert.equal(new Set(item.rationales).size,options.length,item.id);assert.ok(prompt.endsWith('?'),item.id);}
 console.log('PASS: 51 priority practice items have distinct option rationales and concept teaching');
+
+const auditedClinicalFoundations=[...lessons.filter(l=>['assessment2','conditions','labs','skills'].includes(l.group)),...scenarios.filter(s=>['case-med','case-output','case-iv','case-lab','case-stroke'].includes(s.id))];
+assert.equal(auditedClinicalFoundations.length,47);
+for(const item of auditedClinicalFoundations){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.length>=25,item.id);assert.equal(item.rationales.length,options.length,item.id);assert.ok(item.rationales.every(x=>typeof x==='string'&&x.length>=15),item.id);assert.equal(item.rationales[correct],explanation,item.id);assert.equal(new Set(item.rationales).size,options.length,item.id);assert.ok(prompt.endsWith('?'),item.id);}
+console.log('PASS: 47 clinical foundation practice items have concept teaching and distinct option rationales');
