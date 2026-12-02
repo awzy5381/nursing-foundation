@@ -209,3 +209,14 @@ html[dir=rtl] .subject-lesson-copy,html[dir=rtl] .reader-context-copy{text-align
 .general-idea-ar{line-height:1.9;text-align:right;direction:rtl;unicode-bidi:isolate}
 .original-explanation{margin-block:.7rem}.original-explanation summary{cursor:pointer;font-weight:650;text-decoration:underline}
 .general-idea-en{line-height:1.65}
+
+/* Prominent independent SNLE exam-preparation entry, before year-specific activities. */
+.snle-feature,.snle-bank{border:2px solid #23796b;background:#f0faf6;box-shadow:0 5px 18px rgba(23,89,78,.09);scroll-margin-top:1rem}
+.snle-feature{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:clamp(1rem,3vw,1.6rem);margin:0 0 1.1rem}
+.snle-feature-copy{flex:1;min-width:0}
+.snle-feature h2,.snle-bank h2{margin:.35rem 0;color:#17594e;font-size:clamp(1.18rem,2.7vw,1.55rem);line-height:1.35;overflow-wrap:anywhere}
+.snle-count{font-weight:700;color:#285b4e;margin:.45rem 0;font-size:1rem}
+.snle-feature .snle-open{flex-shrink:0;min-height:48px}
+.snle-bank{margin:.75rem 0 1.4rem}
+.snle-bank:focus{outline:2px solid #23796b;outline-offset:3px}
+@media(max-width:640px){.snle-feature{flex-direction:column;align-items:stretch;gap:.7rem}.snle-feature .snle-open{width:100%;white-space:normal}}
