@@ -3,3 +3,21 @@ const assert=require('node:assert/strict');const {sources,groups,lessons,scenari
 assert.equal(lessons.length+scenarios.length+anatomyReview.length+clinicalReview.length+specialtyReview.length+readinessReview.length+newNurseReview.length,306);
 for(const [stage,id,count] of [['y2','bls',9],['y4','acls',8],['grad','codepractice',4]]){const subject=subjectsForStage(stage).find(g=>g.id===id);assert.equal(subject.lessons.length,count);assert.ok(subject.lessons.every(l=>l.source.startsWith('aha')));assert.equal(scenariosForStage(stage).filter(c=>subject.lessons.some(l=>l.id===c.lesson)).length,2);}
 console.log('PASS: new resuscitation modules and six cases');
+
+
+const {questionBank,questionBankForStage}=require('./content.js');
+assert.equal(questionBank.length,25);
+assert.equal(new Set(questionBank.map(item=>item.id)).size,25);
+for(const stage of stages){
+ const bank=questionBankForStage(stage.id);
+ assert.equal(bank.length,5);
+ for(const item of bank){
+  const [prompt,options,correct,explanation]=item.question;
+  assert.ok(prompt&&explanation);
+  assert.equal(new Set(options).size,3);
+  assert.ok(Number.isInteger(correct)&&correct>=0&&correct<options.length);
+  assert.ok(item.reference.startsWith('https://'));
+  if(item.adapted)assert.ok(item.reference.startsWith('https://wtcs.pressbooks.pub/nursingfundamentals/chapter/'));
+ }
+}
+console.log('PASS: 25 sourced nursing question bank items across five stages');

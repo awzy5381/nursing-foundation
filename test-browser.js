@@ -70,7 +70,8 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('.key-points li').count(),3,'three styled key points');
   await visible(page.locator('.reader-context'),'lesson context');
   await visible(page.locator('.next-lesson'),'next lesson preview');
-  await visible(page.locator('.lesson-example'),'lesson example');
+  await visible(page.locator('.lesson-example').filter({has:page.getByRole('heading',{name:'Example',exact:true})}),'lesson example');
+  await visible(page.locator('.lesson-example').filter({has:page.getByRole('heading',{name:'Apply it',exact:true})}),'lesson apply-it section');
   // Returning to the year should preserve the subject and focus the originating lesson.
   await click(page,'← Year lessons');
   await visible(page.locator('#lesson-row-cells'),'originating lesson remains visible');
@@ -88,7 +89,7 @@ async function testView(browser,engine,viewport,base){
   await page.reload({waitUntil:'load'});
   await visible(heading(page,'Small lessons. Real confidence.'),'restore stage');
   eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).done.includes('cells')),true,'saved lesson survives reload');
-  await click(page,'Practice');await visible(page.locator('.practice-hero'),'quick quiz banner');await visible(page.locator('.practice-overview'),'practice summary');eq(await page.locator('.practice-activity').count(),2,'two practice activities');await layout(page,tag+' practice home');await click(page,'Review anatomy');
+  await click(page,'Practice');await visible(page.locator('.practice-hero'),'quick quiz banner');await visible(page.locator('.practice-overview'),'practice summary');eq(await page.locator('.practice-activity').count(),3,'three practice activities');await layout(page,tag+' practice home');await click(page,'Review anatomy');
   const item=require('./content.js').anatomyReview[0];
   await click(page,item.question[1][item.question[2]]);
   await visible(page.getByText('Correct!',{exact:true}),'feedback');
