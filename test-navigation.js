@@ -21,7 +21,7 @@ const find=(label)=>{const n=walk(main).find(e=>e.tagName==='button'&&e.textCont
 const click=label=>find(label).click();
 const storage=new Map();
 const ctx=vm.createContext({document:{querySelector:()=>main,querySelectorAll:()=>nav,createElement:t=>new Element(t),getElementById:id=>walk(main).find(n=>n.id===id)},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},window:{confirm:()=>true}});
-for(const file of ['content.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),ctx,{filename:file});
+for(const file of ['content.js','curriculum.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),ctx,{filename:file});
 const check=expr=>vm.runInContext(expr,ctx);
 click('Year 1 · Foundations');
 click('Continue: Cells and tissues');
@@ -233,10 +233,10 @@ console.log('PASS: sourced pictures in all anatomy lessons, unique image URLs, c
 // Recreate a fresh VM so the application initializes against the imported bank.
 const fullMain=new Element('main');const fullNav=['learn','practice','progress'].map(v=>{const n=new Element('button');n.dataset.view=v;return n;});const fullStorage=new Map();
 const full=vm.createContext({document:{querySelector:()=>fullMain,querySelectorAll:()=>fullNav,createElement:t=>new Element(t),getElementById:id=>walk(fullMain).find(n=>n.id===id)},localStorage:{getItem:k=>fullStorage.get(k)||null,setItem:(k,v)=>fullStorage.set(k,v)},window:{confirm:()=>true}});
-for(const file of ['content.js',...Array.from({length:7},(_,i)=>'question-bank/part-'+(i+1)+'.js'),'app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),full,{filename:file});
+for(const file of ['content.js',...Array.from({length:7},(_,i)=>'question-bank/part-'+(i+1)+'.js'),'curriculum.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),full,{filename:file});
 const run=expr=>vm.runInContext(expr,full);
 const tap=label=>{const n=walk(fullMain).find(x=>x.tagName==='button'&&x.textContent===label);assert.ok(n,'Missing button '+label);n.click();};
-tap('Year 1 · Foundations');fullNav[1].click();assert.ok(walk(fullMain).some(n=>n.textContent==='Comprehensive nursing question bank'));
+tap('Year 1 · Foundations');fullNav[1].click();assert.ok(walk(fullMain).some(n=>n.textContent==='SNLE — Saudi Nursing License Exam'));
 run("startQuiz(['nf-1','nf-2'],'imported-bank')");assert.equal(run('importedBank.length'),1366);
 tap('Flag question');assert.ok(run("state.flagged.includes('nf-1')"));assert.ok(JSON.parse(fullStorage.get('nursing-foundation-v1')).flagged.includes('nf-1'));
 tap('Show hint');assert.ok(walk(fullMain).some(n=>n.tagName==='mark'));assert.equal(run('selected'),null);assert.ok(!walk(fullMain).some(n=>n.id==='feedback'));
@@ -244,5 +244,5 @@ tap('Hide hint');assert.ok(!walk(fullMain).some(n=>n.tagName==='mark'));
 tap('Report question');assert.ok(walk(fullMain).some(n=>n.tagName==='a'&&n.href?.startsWith('mailto:iculearningplatform@gmail.com?')));tap('Report question');
 tap(run("importedBank[0].question[1][importedBank[0].question[2]]"));assert.ok(walk(fullMain).some(n=>n.textContent==='Understand the question'));assert.ok(walk(fullMain).some(n=>n.textContent==='Sources'));
 assert.ok(run("state.practiceAnswers['nf-1']"));assert.ok(walk(fullMain).some(n=>n.textContent==='Similar questions'));tap('Practice all 3 similar questions');assert.equal(run('quizMode'),'all-practice');assert.ok(run('quizIds.every(id=>id!==\'nf-1\')'));tap('Return to original question');assert.equal(run('quizMode'),'imported-bank');assert.equal(run('quizIndex'),0);assert.ok(run('selected!==null'));tap('Next question →');assert.equal(run('quizIndex'),1);assert.equal(run('hintKey'),'');
-run('practiceHome()');tap('Review flagged questions (1)');assert.equal(run("quizIds[0]"),'nf-1');tap('Flagged ✓');assert.ok(!run("state.flagged.includes('nf-1')"));
+run('snleAcknowledged=true; practiceHome()');tap('Review flagged questions (1)');assert.equal(run("quizIds[0]"),'nf-1');tap('Flagged ✓');assert.ok(!run("state.flagged.includes('nf-1')"));
 console.log('PASS: expanded bank navigation, flag persistence, pre-answer clue highlighting, report email, concept explanation, related practice and return');

@@ -86,3 +86,19 @@ for(const lesson of lessons){
  assert.ok(/\p{Script=Arabic}/u.test(arabicLessonTitles[lesson.id]||''),lesson.id+' missing Arabic title');
 }
 console.log('PASS: all 201 lesson titles and bodies have Arabic translations');
+
+const curriculum = require('./curriculum.js');
+const curriculumInventory = require('./docs/curriculum-inventory.json');
+assert.deepEqual(curriculumInventory.map(row => row.id), lessons.map(lesson => lesson.id));
+for (const row of curriculumInventory) {
+  const expansion = curriculum[row.id];
+  assert.equal(row.arabicExpansion, Boolean(expansion));
+  assert.equal(row.englishWordsAdded, expansion?.en.join(' ').split(/\s+/).length ?? 0);
+  if (!expansion) continue;
+  for (const language of ['en', 'ar']) {
+    assert.equal(expansion[language].length, 4, row.id + ' ' + language + ' lesson sections');
+    assert.ok(expansion[language].every(section => section.trim().length > 0), row.id + ' empty section');
+  }
+  assert.match(expansion.ar.join(' '), /[\u0600-\u06ff]/u, row.id + ' Arabic content');
+}
+console.log('PASS: curriculum inventory matches lesson IDs and bilingual expansion coverage');
