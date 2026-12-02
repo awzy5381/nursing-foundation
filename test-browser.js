@@ -74,6 +74,28 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('html').getAttribute('dir'),'ltr','English direction');
   await visible(page.getByText('Correct!',{exact:true}),'answer preserved during language switch');
   await click(page,'Exit practice');
+  // Arabic question-bank regression: Arabic digits, untouched stem/options and translated general idea.
+  await page.locator('#language-switch').click();
+  const arabicImported=require('./question-bank/part-1.js')[0];
+  await page.getByRole('searchbox',{name:'البحث في بنك أسئلة التمريض'}).fill('١');
+  await click(page,'بحث');
+  await click(page,'Q1 · '+arabicImported.question[0]);
+  eq(await page.locator('.quiz-card h1').getAttribute('dir'),'ltr','Arabic bank English stem direction');
+  await click(page,'عرض التلميح');
+  assert.ok(await page.locator('mark.question-clue').count()>0,'Arabic mode hint highlights original English');checks++;
+  eq(await page.locator('.quiz-card h1').textContent(),arabicImported.question[0],'Arabic mode hint preserves stem');
+  eq(await page.locator('#feedback').count(),0,'Arabic hint does not reveal answer');
+  await click(page,'إخفاء التلميح');
+  const arabicChoices=await page.locator('.answer').allTextContents();
+  eq(JSON.stringify(arabicChoices.slice().sort()),JSON.stringify(arabicImported.question[1].slice().sort()),'Arabic mode answer choices unchanged');
+  await click(page,arabicImported.question[1][arabicImported.question[2]]);
+  await visible(page.getByText(require('./question-ideas-ar/part-01.js')['nf-1'],{exact:true}),'Arabic bank explanation');
+  await layout(page,tag+' Arabic bank feedback');
+  await click(page,'الخروج من التدريب');
+  await page.reload({waitUntil:'load'});
+  eq(await page.locator('html').getAttribute('dir'),'rtl','Arabic language survives reload');
+  await page.locator('#language-switch').click();
+  eq(await page.locator('html').getAttribute('dir'),'ltr','return to English after reload');
   await click(page,'Change year');
   await click(page,'Year 1 · Foundations');
   await visible(page.locator('.learning-hero'),'redesigned learning hero');
