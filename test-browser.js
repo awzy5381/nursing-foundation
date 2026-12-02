@@ -28,6 +28,16 @@ fs.mkdirSync(out,{recursive:true});
 let checks=0;
 function eq(a,b,label){assert.equal(a,b,label);checks++;}
 async function visible(loc,label){await loc.waitFor({state:'visible'});eq(await loc.isVisible(),true,label);}
+async function snleLayout(page,label){
+ const metrics=await page.locator('.snle-feature').evaluate(card=>{
+  const copy=card.querySelector('.snle-feature-copy'),title=copy.querySelector('h2'),button=card.querySelector('.snle-open');
+  const cr=card.getBoundingClientRect(),tr=title.getBoundingClientRect(),br=button.getBoundingClientRect();
+  return {cardWidth:cr.width,cardHeight:cr.height,copyWidth:copy.getBoundingClientRect().width,titleHeight:tr.height,titleBottom:tr.bottom,buttonTop:br.top,buttonWidth:br.width};
+ });
+ assert.ok(metrics.copyWidth>=metrics.cardWidth*.65,label+' collapsed SNLE copy '+JSON.stringify(metrics));checks++;
+ assert.ok(metrics.cardHeight<420&&metrics.titleHeight<160,label+' excessive SNLE wrapping '+JSON.stringify(metrics));checks++;
+ assert.ok(metrics.buttonTop>=metrics.titleBottom&&metrics.buttonWidth<=metrics.copyWidth+1,label+' overlapping SNLE action '+JSON.stringify(metrics));checks++;
+}
 async function layout(page,label){
  const result=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:document.documentElement.clientWidth,images:[...document.querySelectorAll('main img')].filter(i=>i.complete&&i.naturalWidth===0).length}));
  assert.ok(result.scroll<=result.width+1,label+' horizontal overflow '+JSON.stringify(result));checks++;
@@ -55,6 +65,7 @@ async function testView(browser,engine,viewport,base){
   eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
   // SNLE must be visible and usable even without choosing a nursing year.
   await visible(page.locator('.snle-feature'),'SNLE on year picker');
+  await snleLayout(page,tag+' English SNLE picker');
   await click(page,'Open SNLE question bank');
   await visible(heading(page,'SNLE — Saudi Nursing License Exam'),'standalone SNLE');
   eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')||'{}').stage||null),null,'SNLE does not select a nursing year');
@@ -75,6 +86,7 @@ async function testView(browser,engine,viewport,base){
   await visible(heading(page,'دروس قصيرة، وثقة حقيقية.'),'Arabic dashboard');
   await layout(page,tag+' Arabic dashboard');
   await visible(page.locator('.snle-feature').getByRole('heading',{name:'SNLE — اختبار الرخصة السعودية للتمريض'}),'Arabic SNLE feature');
+  await snleLayout(page,tag+' Arabic SNLE dashboard');
   await click(page,'متابعة: الخلايا والأنسجة');
   await visible(heading(page,'الخلايا والأنسجة'),'Arabic lesson title');
   await visible(page.getByText('الخلايا هي الوحدات الحية الصغيرة التي يتكوّن منها الجسم.',{exact:true}),'Arabic lesson body');
