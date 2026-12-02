@@ -59,10 +59,12 @@ for(const [i,q] of importedBank.entries()){const [stem,choices,correct,rationale
 assert.equal(new Set([...allPractice,...importedBank].map(q=>q.id)).size,1697);
 console.log('PASS: 1366 imported questions; all 1697 practice IDs are distinct; source, concept, answer and rationale structure preserved');
 
-const generalIdeasAr={...require('./question-ideas-ar/anatomy.js'),...require('./question-ideas-ar/part-01.js'),...require('./question-ideas-ar/part-02.js'),...require('./question-ideas-ar/part-03.js'),...require('./question-ideas-ar/part-04.js'),...require('./question-ideas-ar/part-05.js'),...require('./question-ideas-ar/part-06.js'),...require('./question-ideas-ar/part-07.js'),...require('./question-ideas-ar/part-08.js'),...require('./question-ideas-ar/part-09.js'),...require('./question-ideas-ar/part-10.js'),...require('./question-ideas-ar/part-11.js'),...require('./question-ideas-ar/part-12.js'),...require('./question-ideas-ar/part-13.js'),...require('./question-ideas-ar/part-14.js')};
-assert.equal(Object.keys(generalIdeasAr).length,1380);
+const generalIdeasAr={...require('./question-ideas-ar/anatomy.js'),...require('./question-ideas-ar/part-01.js'),...require('./question-ideas-ar/part-02.js'),...require('./question-ideas-ar/part-03.js'),...require('./question-ideas-ar/part-04.js'),...require('./question-ideas-ar/part-05.js'),...require('./question-ideas-ar/part-06.js'),...require('./question-ideas-ar/part-07.js'),...require('./question-ideas-ar/part-08.js'),...require('./question-ideas-ar/part-09.js'),...require('./question-ideas-ar/part-10.js'),...require('./question-ideas-ar/part-11.js'),...require('./question-ideas-ar/part-12.js'),...require('./question-ideas-ar/part-13.js'),...require('./question-ideas-ar/part-14.js'),...require('./question-ideas-ar/original-lessons-01.js'),...require('./question-ideas-ar/original-lessons-02.js')};
+assert.equal(Object.keys(generalIdeasAr).length,1567);
 const allIdeaItems=new Map([...allPractice,...importedBank].map(q=>[q.id,q]));
 for(const [id,idea] of Object.entries(generalIdeasAr)){assert.ok(allIdeaItems.get(id)?.keyIdea,id+' missing English original');assert.ok(/\p{Script=Arabic}/u.test(idea),id+' missing Arabic text');}
 console.log('PASS: Arabic general explanations have matching original English question IDs');
 
 for(const q of importedBank)assert.ok(generalIdeasAr[q.id],q.id+' missing Arabic explanation');
+
+for(const q of lessons)assert.ok(generalIdeasAr[q.id],q.id+' missing Arabic lesson-question explanation');
