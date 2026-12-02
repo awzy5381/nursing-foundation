@@ -1871,6 +1871,300 @@ const curriculum = {
       "ازداد جهد التنفس لدى حديث ولادة وفقد تناسق الرضاعة. أوقف الرضعة واطلب تقييمًا وليديًا عاجلًا وأبلغ عن التوقيت وعلامات التنفس والملاحظات الأخيرة.",
       "راقب الرضيع ككل. لا تكفي نتيجة التحري لتقييم الأعراض الجديدة."
     ]
+  },
+  mentalintro: {
+    en: [
+      "Mental health assessment considers mood, thinking, behavior, daily function, physical health and social context. Begin with privacy, consent and the patient’s own concerns. Use neutral questions about sleep, appetite, medicines, substance use, support and recent changes.",
+      "Assess immediate safety within your role and share concerning findings promptly. Consider physical explanations for abrupt behavioral change, including delirium and medication effects. Document observed behavior and the patient’s words, and agree on follow-up with the team.",
+      "A patient admitted for a physical illness becomes withdrawn and stops eating. Ask privately what has changed, review pain and medications and report the concerns for a fuller assessment.",
+      "Compare baseline and current function. Escalation depends on safety, physical signs and the speed of change."
+    ],
+    ar: [
+      "يراعي تقييم الصحة النفسية المزاج والتفكير والسلوك والوظيفة اليومية والصحة الجسدية والسياق الاجتماعي. ابدأ بالخصوصية والموافقة ومخاوف المريض. اسأل دون أحكام عن النوم والشهية والأدوية وتعاطي المواد والدعم والتغيرات الحديثة.",
+      "قيّم السلامة العاجلة ضمن دورك وانقل النتائج المقلقة سريعًا. تحرَّ أسباب التغير السلوكي المفاجئ الجسدية مثل الهذيان وآثار الأدوية. وثّق السلوك الملحوظ وكلمات المريض واتفق مع الفريق على المتابعة.",
+      "انسحب مريض من التفاعل وتوقف عن الأكل أثناء تنويمه لمرض جسدي. اسأل على انفراد عما تغيّر وراجع الألم والأدوية وأبلغ لإجراء تقييم أشمل.",
+      "قارن الوظيفة الحالية بالأساسية. يتوقف التصعيد على السلامة والعلامات الجسدية وسرعة التغير."
+    ]
+  },
+  therapeutic: {
+    en: [
+      "Use open questions, attentive silence and summaries to understand the patient’s priorities. Reflect the emotion you heard and verify your interpretation. Offer information in manageable parts and avoid false reassurance or promises outside your role.",
+      "If a patient describes a distressing perception, acknowledge the distress without confirming a belief you cannot verify. Check what they need to feel safe and arrange appropriate assessment. Ask permission before involving others except where safety policy requires action.",
+      "A frightened patient says they hear threatening voices. Respond calmly, ask about immediate safety and seek help from the responsible team. Record their words and your response objectively.",
+      "Use listening to gather information and build trust. Keep a clear plan for reporting risk and following up."
+    ],
+    ar: [
+      "استخدم الأسئلة المفتوحة والصمت المتنبه والتلخيص لفهم أولويات المريض. اعكس المشاعر التي سمعتها وتحقق من تفسيرك. قدّم المعلومات على دفعات وتجنّب الطمأنة الزائفة أو الوعود خارج دورك.",
+      "إذا وصف المريض إدراكًا مزعجًا فاعترف بضيقه دون تأكيد معتقد لا يمكنك التحقق منه. اسأل عما يحتاجه ليشعر بالأمان ورتّب التقييم المناسب. استأذن قبل إشراك الآخرين ما لم تقتضِ سياسة السلامة التدخل.",
+      "قال مريض خائف إنه يسمع أصواتًا تهدده. استجب بهدوء واسأل عن السلامة الفورية واطلب مساعدة الفريق المسؤول. وثّق كلماته واستجابتك بموضوعية.",
+      "يساعد الاستماع على فهم الحالة وبناء الثقة. حدّد خطة واضحة للإبلاغ عن المخاطر والمتابعة."
+    ]
+  },
+  depression: {
+    en: [
+      "Depression can involve persistent low mood, loss of interest and changes in energy, sleep, appetite and concentration. Ask about duration and everyday function. Consider bereavement, physical illness and medicines as part of assessment. Screening supports recognition and needs appropriate clinical follow-up.",
+      "Ask directly and sensitively about thoughts of self-harm or suicide when there is concern. Report immediate risk and follow local safety procedures. Support the agreed treatment, follow-up and practical steps toward daily activities without judgment.",
+      "A patient says they wish they would not wake up. Take the statement seriously, clarify immediate safety within your training, and seek prompt clinical help. Do not promise secrecy.",
+      "Look for persistence, functional impact and safety concerns. Document what the patient says and how you escalated."
+    ],
+    ar: [
+      "قد يتضمن الاكتئاب انخفاضًا مستمرًا في المزاج وفقد الاهتمام وتغير الطاقة والنوم والشهية والتركيز. اسأل عن المدة والأداء اليومي. راعِ الفقد والمرض الجسدي والأدوية أثناء التقييم. يساعد التحري على التعرف ويحتاج متابعة سريرية مناسبة.",
+      "اسأل مباشرة وبحساسية عن أفكار إيذاء النفس أو الانتحار عند وجود قلق. أبلغ عن الخطر الفوري واتبع إجراءات السلامة. ادعم العلاج والمتابعة المتفق عليهما والخطوات العملية للنشاط اليومي دون أحكام.",
+      "قال المريض إنه يتمنى ألا يستيقظ. خذ قوله بجدية واستوضح السلامة العاجلة ضمن تدريبك واطلب المساعدة السريرية سريعًا. لا تعد بالسرية المطلقة.",
+      "تحرَّ الاستمرار والأثر الوظيفي ومخاوف السلامة. وثّق ما ذكره المريض وكيف صعّدت."
+    ]
+  },
+  anxietydisorder: {
+    en: [
+      "Anxiety may include worry, tension, avoidance and physical symptoms. Ask about triggers, frequency and impact on daily life. During acute symptoms assess physical red flags and review recent illness, medicines and substances. Anxiety can coexist with medical problems.",
+      "In a stable situation speak slowly, reduce stimulation and ask which coping approaches help. Encourage follow-up if symptoms interfere with life. Avoid minimizing distress or labeling unexplained chest pain or breathlessness as panic before appropriate assessment.",
+      "A patient with a history of panic reports chest pressure unlike previous episodes. Arrange urgent clinical assessment and report how it differs. Continue calm communication while help arrives.",
+      "Interpret episodes using context, functional impact and safety. New or atypical symptoms need assessment."
+    ],
+    ar: [
+      "قد يتضمن القلق انشغالًا وتوترًا وتجنبًا وأعراضًا جسدية. اسأل عن المحفزات والتكرار والأثر اليومي. أثناء الأعراض الحادة قيّم العلامات الجسدية الخطرة وراجع المرض الحديث والأدوية والمواد. قد يتزامن القلق مع مشكلات طبية.",
+      "في الحالة المستقرة تحدث ببطء وقلّل المثيرات واسأل عن طرق التكيف المفيدة. شجّع المتابعة إذا أثرت الأعراض في الحياة. لا تقلل من الضيق ولا تعزُ ألم الصدر أو ضيق النفس غير المفسّر إلى الهلع قبل التقييم المناسب.",
+      "أبلغ شخص لديه نوبات هلع سابقة عن ضغط صدري مختلف. رتّب تقييمًا عاجلًا وانقل الاختلاف وواصل التواصل الهادئ أثناء انتظار المساعدة.",
+      "فسّر النوبة من خلال السياق والأثر الوظيفي والسلامة. تحتاج الأعراض الجديدة أو غير المعتادة إلى تقييم."
+    ]
+  },
+  confusion: {
+    en: [
+      "Delirium is an acute change in attention and awareness that often fluctuates. It can present as agitation or quiet withdrawal. Establish baseline from records or people who know the patient. Use the locally approved assessment and report sudden change.",
+      "Check for immediate threats and contributors such as infection, hypoxia, dehydration, pain, urinary retention or medicines. Provide orientation, familiar aids and a calm environment while the team assesses. Monitor fluctuation and avoid unnecessary disruption.",
+      "An older adult with dementia becomes unusually sleepy and inattentive since morning. Seek prompt assessment for superimposed delirium. Report the timeline, recent medicines and observations.",
+      "Acute onset, inattention and fluctuation favor delirium. Dementia does not exclude it."
+    ],
+    ar: [
+      "الهذيان تغير حاد في الانتباه والوعي غالبًا ما يتذبذب. قد يظهر بالهياج أو الانسحاب الهادئ. استوضح الحالة الأساسية من السجلات أو من يعرف المريض. استخدم التقييم المعتمد وأبلغ عن التغير المفاجئ.",
+      "تحرَّ الأخطار الفورية والمساهمات كالعدوى ونقص الأكسجة والتجفاف والألم واحتباس البول والأدوية. ساعد على التوجّه وقدّم الوسائل المألوفة وبيئة هادئة أثناء تقييم الفريق. راقب التذبذب وتجنّب الإزعاج غير اللازم.",
+      "أصبح مسن مصاب بالخرف منذ الصباح أكثر نعاسًا وضعف انتباهه. اطلب تقييمًا سريعًا لاحتمال هذيان متراكب وأبلغ عن التسلسل والأدوية والملاحظات.",
+      "ترجّح البداية الحادة وضعف الانتباه والتذبذب الهذيان. ولا يستبعده وجود الخرف."
+    ]
+  },
+  boundaries: {
+    en: [
+      "Professional boundaries protect the patient and keep the relationship focused on care. Use approved communication channels and respect privacy. Avoid favors, personal disclosures or outside contact that create dependency, conflicts or unfair treatment. Check local rules for gifts and social media.",
+      "Set limits respectfully and offer an appropriate alternative. Bring uncertain situations to a supervisor early. Report safeguarding or boundary concerns according to policy and document facts without judgment.",
+      "A patient asks to contact you after discharge through a private social account. Explain the approved clinic contact route and help them obtain discharge support. Discuss persistent requests with a supervisor.",
+      "A caring response can include a clear boundary and a reliable alternative contact."
+    ],
+    ar: [
+      "تحمي الحدود المهنية المريض وتُبقي العلاقة مركزة على الرعاية. استخدم قنوات التواصل المعتمدة واحترم الخصوصية. تجنّب الخدمات أو الإفصاحات الشخصية أو الاتصال الخارجي الذي يخلق اعتمادًا أو تضاربًا أو تمييزًا. راجع ضوابط الهدايا ووسائل التواصل.",
+      "ضع الحدود باحترام واعرض بديلًا مناسبًا. اعرض المواقف غير الواضحة مبكرًا على المشرف. أبلغ عن شواغل الحماية والحدود حسب السياسة ووثّق الوقائع دون أحكام.",
+      "طلب المريض التواصل بعد الخروج عبر حساب خاص. اشرح وسيلة الاتصال المعتمدة بالعيادة وساعده على الحصول على دعم الخروج. ناقش استمرار الطلب مع المشرف.",
+      "قد تشمل الاستجابة المتعاطفة حدًا واضحًا وطريقًا بديلًا موثوقًا للتواصل."
+    ]
+  },
+  stress: {
+    en: [
+      "Stress is a response to demands and can affect sleep, concentration, mood and physical comfort. Ask what is causing it, how long it has lasted and which supports or coping methods are available. Assess whether symptoms affect daily function or safety.",
+      "Help the patient choose an achievable action such as identifying one priority, scheduling rest or reaching out to a support person. Seek clinical input when symptoms are persistent, disabling or accompanied by concerning physical signs or safety issues.",
+      "A caregiver is exhausted and overwhelmed by several new tasks. Explore which task is most urgent, simplify teaching and connect them with available support. Arrange follow-up rather than assuming the issue is resolved.",
+      "Identify stressors, resources, functional impact and safety. Agree on one specific step and how to reassess it."
+    ],
+    ar: [
+      "التوتر استجابة للمطالب وقد يؤثر في النوم والتركيز والمزاج والراحة الجسدية. اسأل عن السبب والمدة والدعم وطرق التكيف. قيّم أثر الأعراض على الوظيفة اليومية أو السلامة.",
+      "ساعد المريض على اختيار خطوة ممكنة كتحديد أولوية واحدة أو تنظيم الراحة أو التواصل مع داعم. اطلب رأيًا سريريًا إذا استمرت الأعراض أو عطّلت الوظيفة أو رافقتها علامات جسدية مقلقة أو قضايا سلامة.",
+      "أُنهك مقدم رعاية بسبب مهام جديدة متعددة. استوضح أكثرها إلحاحًا وبسّط التعليم وصله بالدعم المتاح. رتّب متابعة بدل افتراض زوال المشكلة.",
+      "حدّد مسببات التوتر والموارد والأثر الوظيفي والسلامة. اتفق على خطوة محددة وطريقة إعادة تقييمها."
+    ]
+  },
+  prevention: {
+    en: [
+      "Primary prevention reduces the likelihood of disease before onset. Secondary prevention aims to detect disease early, and tertiary prevention limits complications of established illness. Health promotion also addresses the environment and resources that shape choices.",
+      "Ask which changes matter to the patient and what barriers they face. Use current local recommendations, agree on an achievable action and make a referral when appropriate. Reassess whether the person could act on the plan.",
+      "A patient wants to become more active but cannot access a gym. Explore safe and practical alternatives, including walking or a community program, and agree on a starting goal.",
+      "Match prevention to the stage of disease and identify how the proposed action reduces risk or complications."
+    ],
+    ar: [
+      "تقلّل الوقاية الأولية احتمال المرض قبل ظهوره. وتهدف الثانوية إلى الكشف المبكر، وتحدّ الثالثية من مضاعفات المرض القائم. ويهتم تعزيز الصحة أيضًا بالبيئة والموارد المؤثرة في الاختيارات.",
+      "اسأل عن التغيير المهم للمريض والعوائق. استخدم التوصيات المحلية الحالية واتفق على إجراء ممكن وأحِل عند الاقتضاء. أعد تقييم قدرة الشخص على تنفيذ الخطة.",
+      "يرغب المريض بزيادة نشاطه ولا يستطيع الوصول إلى نادٍ. ناقش بدائل آمنة وعملية كالمشي أو برنامج مجتمعي واتفقا على هدف أولي.",
+      "اربط الوقاية بمرحلة المرض وحدد كيف يقلل الإجراء الخطر أو المضاعفات."
+    ]
+  },
+  screening: {
+    en: [
+      "Screening identifies people who may have an increased chance of a condition before they report symptoms. Eligibility and timing depend on the local program and individual risk. A positive result commonly needs diagnostic follow-up. Negative results may miss disease and do not replace evaluation of symptoms.",
+      "Explain possible benefits, harms and next steps in accessible language. Confirm how results will be communicated and record arrangements for follow-up. Refer patients with symptoms for the appropriate clinical assessment.",
+      "A patient with a recent negative screening result reports new bleeding. Explain why the symptom still needs clinical assessment and direct them to the appropriate pathway.",
+      "Screening estimates risk. Follow-up determines what an abnormal finding means."
+    ],
+    ar: [
+      "يحدد التحري أشخاصًا قد يرتفع احتمال إصابتهم بحالة قبل الإبلاغ عن أعراض. تعتمد الأهلية والتوقيت على البرنامج المحلي والخطر الفردي. غالبًا ما تستلزم النتيجة الإيجابية متابعة تشخيصية. وقد تفوّت النتيجة السلبية المرض ولا تغني عن تقييم الأعراض.",
+      "اشرح المنافع والأضرار المحتملة والخطوات المقبلة بلغة ميسرة. أكّد طريقة إبلاغ النتائج ووثّق ترتيبات المتابعة. أحل من لديه أعراض للتقييم السريري المناسب.",
+      "أبلغ شخص بنتيجة تحرّ سلبية حديثة عن نزف جديد. اشرح لزوم تقييم العرض وأرشده للمسار المناسب.",
+      "يقدّر التحري الخطر، وتحدّد المتابعة معنى النتيجة غير الطبيعية."
+    ]
+  },
+  vaccines: {
+    en: [
+      "Vaccines help prepare the immune system to recognize targets. Check the current national schedule, vaccine records and authorized catch-up plan. Verify the exact product, patient, dose, route, storage integrity and eligibility before administration.",
+      "Use the product-specific contraindication and precaution guidance. Explain expected effects, serious symptoms that require urgent help and where the dose is recorded. Follow local observation and adverse event reporting requirements.",
+      "A patient cannot recall which doses they received. Seek an official record and ask the immunization team about the authorized catch-up plan. Avoid assuming the series must be restarted.",
+      "Consult current local guidance for schedules. Verify eligibility and the product separately before giving a dose."
+    ],
+    ar: [
+      "تساعد اللقاحات على تهيئة الجهاز المناعي للتعرّف على أهداف محددة. راجع الجدول الوطني الحالي وسجل التطعيم وخطة الاستدراك المعتمدة. تحقّق من المستحضر والهوية والجرعة والطريق وسلامة التخزين والأهلية قبل الإعطاء.",
+      "استخدم إرشادات موانع الاستعمال والاحتياطات الخاصة بالمستحضر. اشرح الآثار المتوقعة والأعراض الخطرة التي تستدعي المساعدة العاجلة وأين تسجّل الجرعة. اتبع متطلبات المراقبة والإبلاغ المحلية.",
+      "لا يتذكر المريض الجرعات التي تلقاها. ابحث عن سجل رسمي واسأل فريق التطعيم عن خطة الاستدراك المعتمدة. لا تفترض ضرورة بدء السلسلة من جديد.",
+      "استشر الإرشادات المحلية الحالية للمواعيد. تحقّق من الأهلية والمستحضر على حدة قبل الجرعة."
+    ]
+  },
+  teachback: {
+    en: [
+      "Explain one or two important actions in plain language, then ask the patient to describe or demonstrate how they will do them. Frame the request as a check of your explanation. Use an interpreter or accessible format when needed.",
+      "If the response reveals a gap, explain differently and repeat the check. Break complex skills into steps and perform return demonstration for practical tasks when appropriate. Record what the patient can do and what needs reinforcement.",
+      "A patient correctly repeats a medicine name but describes the wrong dosing time. Re-explain using their daily routine and ask them to show when they would take it.",
+      "Ask for a concrete action in the patient’s own words. Correct gaps before handing over responsibility."
+    ],
+    ar: [
+      "اشرح إجراءً أو اثنين مهمين بلغة واضحة ثم اطلب من المريض وصف أو إظهار طريقة تنفيذهما. قدّم الطلب باعتباره تحققًا من شرحك. استخدم مترجمًا أو صيغة ميسرة عند الحاجة.",
+      "إذا كشف الرد فجوة فأعد الشرح بطريقة مختلفة وكرّر التحقق. قسّم المهارات المعقدة واستخدم إعادة الأداء للمهام العملية عند الاقتضاء. سجّل ما يستطيع المريض عمله وما يحتاج تعزيزًا.",
+      "ذكر المريض اسم الدواء صحيحًا لكنه وصف توقيتًا خاطئًا. أعد الشرح باستخدام روتينه واطلب أن يبيّن متى سيتناوله.",
+      "اطلب وصف إجراء محدد بكلمات المريض. عالج الفجوات قبل تسليم المسؤولية."
+    ]
+  },
+  homecare: {
+    en: [
+      "Review the care plan, visit purpose and approved lone-worker procedures before arrival. With permission, assess mobility routes, lighting, medicine storage, equipment, hygiene and emergency contacts. Consider risks to both patient and visiting staff.",
+      "Raise concerns respectfully and agree on a feasible change. Check that the patient or caregiver can demonstrate essential tasks and knows whom to call. Report urgent hazards or safeguarding concerns under the applicable pathway.",
+      "A patient using a walker has trailing cords across their usual route. Discuss safe rearrangement with consent and verify access to help. Refer persistent hazards to the appropriate team.",
+      "Assess the actual home environment. Record the hazard, agreed action and who will follow up."
+    ],
+    ar: [
+      "راجع الخطة وهدف الزيارة وإجراءات العمل المنفرد المعتمدة قبل الوصول. قيّم بإذن مسارات الحركة والإضاءة وتخزين الأدوية والمعدات والنظافة واتصالات الطوارئ. راعِ مخاطر المريض والزائر.",
+      "اذكر المخاوف باحترام واتفق على تغيير قابل للتطبيق. تأكّد من قدرة المريض أو مقدم الرعاية على إظهار المهام الأساسية ومعرفة جهة الاتصال. أبلغ عن الأخطار العاجلة أو شواغل الحماية عبر المسار المناسب.",
+      "تمتد أسلاك في طريق مريض يستخدم المشّاية. ناقش إعادة الترتيب الآمن بموافقته وتأكد من قدرته على طلب المساعدة. أحل المخاطر المستمرة إلى الفريق المناسب.",
+      "قيّم البيئة المنزلية الفعلية وسجّل الخطر والإجراء المتفق عليه ومن سيتابع."
+    ]
+  },
+  access: {
+    en: [
+      "Barriers can include cost, transport, language, disability, health literacy, work schedules or limited digital access. Ask what made it hard to attend or follow the plan. Use the patient's own explanation instead of assuming they are unwilling.",
+      "Offer options within the service, such as interpreting, accessible materials, appointment changes or a referral. Verify whether the option is workable and document the agreed plan. Escalate unmet needs affecting safety.",
+      "A patient misses follow-up because it requires an online portal they cannot use. Arrange an accessible contact route with the team and verify the new appointment details.",
+      "Identify the specific barrier and confirm that the proposed solution changes what the patient can realistically do."
+    ],
+    ar: [
+      "قد تشمل العوائق التكلفة والنقل واللغة والإعاقة والثقافة الصحية والعمل وضعف الوصول الرقمي. اسأل عمّا صعّب الحضور أو تنفيذ الخطة. استند إلى تفسير المريض بدل افتراض عدم رغبته.",
+      "اعرض خيارات الخدمة كالترجمة والمواد الميسرة وتعديل الموعد أو الإحالة. تحقّق من واقعية الخيار ووثّق الخطة. صعّد الاحتياجات غير الملباة التي تؤثر على السلامة.",
+      "فاتت المتابعة على المريض لأنها تتطلب بوابة رقمية لا يستطيع استخدامها. رتّب مسار اتصال ميسرًا مع الفريق وأكّد تفاصيل الموعد الجديد.",
+      "حدّد العائق بعينه وتحقّق من أن الحل يغيّر ما يستطيع المريض تنفيذه فعلًا."
+    ]
+  },
+  familyeducation: {
+    en: [
+      "Ask the patient who they want involved and what information may be shared. Establish which tasks the family actually agrees and is able to perform. Explain the goal, demonstrate the steps and check understanding with teach-back and supervised practice where needed.",
+      "Provide a written plan, red flags and contact details. Check practical resources such as supplies, time, transport and backup support. Record who was trained and what education remains. Coordinate help when the plan is beyond caregiver capacity.",
+      "A family member understands a dressing change but cannot manage the sterile pack due to hand weakness. Refer to the team for another plan before discharge.",
+      "Education is complete when the task and escalation plan are understood and the caregiver can carry them out safely."
+    ],
+    ar: [
+      "اسأل المريض عمّن يرغب في إشراكه وما يمكن مشاركته من معلومات. حدّد المهام التي توافق الأسرة عليها وتستطيع تنفيذها. اشرح الهدف واعرض الخطوات وتحقّق من الفهم بطلب الشرح وإعادة الأداء تحت الإشراف عند الحاجة.",
+      "قدّم خطة مكتوبة وعلامات الخطر وبيانات الاتصال. راجع الموارد العملية كالمستلزمات والوقت والنقل والدعم البديل. وثّق من تدرّب وما تبقى. نسّق المساعدة إذا تجاوزت الخطة قدرة مقدم الرعاية.",
+      "فهم أحد أفراد الأسرة تغيير الضماد لكنه لا يستطيع التحكم بالعبوة المعقمة لضعف يده. أحل الأمر للفريق لخطة بديلة قبل الخروج.",
+      "يكتمل التعليم عندما تُفهم المهمة وخطة التصعيد ويستطيع مقدم الرعاية تنفيذهما بأمان."
+    ]
+  },
+  aging: {
+    en: [
+      "Aging can reduce reserve, muscle strength and recovery from illness. Older adults vary widely in health and function. Establish baseline mobility, cognition, sensory function, nutrition and daily activities from the patient and, with permission, someone who knows them well.",
+      "Look for reversible contributors to new limitations, including pain, medication effects, illness and equipment issues. Encourage meaningful activity and independence within the care plan. Report abrupt decline or new confusion promptly.",
+      "An older adult who usually walks independently suddenly needs help transferring. Check safety and observations and seek assessment rather than attributing the change to age.",
+      "Baseline function and time course guide interpretation. Sudden changes need a clinical explanation."
+    ],
+    ar: [
+      "قد يقل الاحتياطي الجسدي والقوة العضلية وسرعة التعافي مع التقدم بالعمر. يختلف المسنون كثيرًا في صحتهم ووظيفتهم. حدّد الحركة والإدراك والحواس والتغذية والأنشطة المعتادة من المريض ومن يعرفه جيدًا بعد إذنه.",
+      "تحرَّ أسباب التراجع القابلة للعلاج مثل الألم وآثار الأدوية والمرض ومشكلات المعدات. شجّع النشاط الهادف والاستقلال وفق الخطة. أبلغ سريعًا عن التراجع المفاجئ أو الارتباك الجديد.",
+      "احتاج مسن يمشي عادةً مستقلًا إلى مساعدة مفاجئة في الانتقال. افحص السلامة والملاحظات واطلب تقييمًا بدل عزو التغير إلى العمر.",
+      "توجّه الوظيفة الأساسية والتوقيت التفسير. تحتاج التغيرات المفاجئة إلى تفسير سريري."
+    ]
+  },
+  dementia: {
+    en: [
+      "Dementia causes acquired decline in cognition and daily function. Progression is generally gradual, and the pattern varies by type and person. Learn usual routines, communication style and abilities. Offer simple cues, a familiar setup and time to respond while preserving choice.",
+      "Distress can signal pain, hunger, constipation, fear or another unmet need. Consider the environment and assess physical contributors. A sudden change in attention, alertness or behavior requires assessment for delirium or another acute illness.",
+      "A patient with dementia resists care at an unfamiliar time. Pause, check comfort and preferences and retry with an agreed approach. If the change is sudden and accompanied by new lethargy, report it promptly.",
+      "Support autonomy at the person’s current ability. Identify abrupt changes rather than assuming every symptom is part of dementia."
+    ],
+    ar: [
+      "يسبب الخرف تراجعًا مكتسبًا في الإدراك والوظيفة اليومية. يتطور عادة تدريجيًا ويختلف نمطه حسب النوع والشخص. تعرّف على الروتين والتواصل والقدرات المعتادة. قدّم تلميحات بسيطة وبيئة مألوفة ووقتًا للاستجابة مع حفظ الاختيار.",
+      "قد يدل الضيق على ألم أو جوع أو إمساك أو خوف أو حاجة غير ملباة. راعِ البيئة وقيّم العوامل الجسدية. يستدعي التغير المفاجئ في الانتباه أو اليقظة أو السلوك تقييم الهذيان أو مرض حاد آخر.",
+      "رفض شخص مصاب بالخرف الرعاية في وقت غير مألوف. توقّف وافحص الراحة والتفضيلات وجرّب مجددًا بأسلوب متفق عليه. إذا كان التغير مفاجئًا مع خمول جديد فأبلغ سريعًا.",
+      "ادعم الاستقلال بما يلائم القدرة الحالية. انتبه للتغير المفاجئ ولا تفترض أن كل عرض من الخرف."
+    ]
+  },
+  olderfalls: {
+    en: [
+      "Ask about previous falls, dizziness, mobility, footwear, vision, continence and medicines. Assess the environment and assistance level. Plan individualized measures such as a clear route, accessible call bell and appropriate mobility aid. Arrange review of modifiable clinical risks.",
+      "After a fall, call for help and follow the assessment pathway before moving the patient when injury is possible, unless immediate danger requires relocation. Report head impact, anticoagulant use, pain, neurologic changes and the circumstances of the fall.",
+      "A patient taking an anticoagulant reports striking their head in a fall. Seek urgent clinical assessment and share the medicine, last dose if known and observations. Update the prevention plan after review.",
+      "Prevent falls with tailored care that preserves mobility. After a fall, assess injury risk and the reason for the event."
+    ],
+    ar: [
+      "اسأل عن السقوط السابق والدوار والحركة والحذاء والبصر والتحكم بالإخراج والأدوية. قيّم البيئة ومستوى المساعدة. خطط لتدابير فردية كمسار خالٍ وزر نداء قريب ووسيلة حركة مناسبة. رتّب مراجعة المخاطر السريرية القابلة للتعديل.",
+      "بعد السقوط اطلب المساعدة واتبع مسار التقييم قبل التحريك عند احتمال الإصابة ما لم يتطلب خطر فوري النقل. أبلغ عن ارتطام الرأس ومضادات التخثر والألم والتغيرات العصبية وظروف السقوط.",
+      "ارتطم رأس مريض يتناول مضاد تخثر عند السقوط. اطلب تقييمًا عاجلًا وانقل اسم الدواء وآخر جرعة إن عُرفت والملاحظات. حدّث خطة الوقاية بعد المراجعة.",
+      "امنع السقوط برعاية فردية تحافظ على الحركة. بعد السقوط قيّم خطر الإصابة وسبب الحدث."
+    ]
+  },
+  polypharmacy: {
+    en: [
+      "A long medicine list can be appropriate, but increases the need to check interactions, duplication and administration burden. Reconcile what the patient actually takes, including nonprescription products and supplements, with current orders and recent changes.",
+      "Look for new dizziness, falls, sedation, confusion or adherence difficulties. Ask about timing and access. Share concerns for a prescriber or pharmacist review and avoid independently discontinuing medicines. Document discrepancies and the agreed follow-up.",
+      "A patient brings two brands containing the same active ingredient and takes both. Record the details, flag possible duplication promptly and clarify the authorized regimen.",
+      "Reconciliation establishes the active list. Medication review evaluates the ongoing benefit, risk and burden of each item."
+    ],
+    ar: [
+      "قد تكون قائمة الأدوية الطويلة ملائمة لكنها تزيد الحاجة لفحص التداخلات والتكرار وعبء الإعطاء. طابق ما يتناوله المريض فعلًا، بما فيه المستحضرات دون وصفة والمكملات، مع الأوامر الحالية والتغييرات الحديثة.",
+      "تحرَّ الدوار أو السقوط أو التهدئة أو الارتباك الجديد وصعوبات الالتزام. اسأل عن التوقيت والوصول. أحل المخاوف للواصف أو الصيدلي وتجنّب الإيقاف دون صلاحية. وثّق التعارض والمتابعة المتفق عليها.",
+      "أحضر المريض علامتين تجاريتين بالمادة الفعالة نفسها ويتناولهما معًا. سجّل التفاصيل وأبلغ عن التكرار المحتمل سريعًا واستوضح النظام المعتمد.",
+      "تحدّد المطابقة القائمة الفعلية، وتقيّم مراجعة الأدوية المنفعة والخطر والعبء لكل عنصر."
+    ]
+  },
+  sensory: {
+    en: [
+      "Ask about usual hearing and vision and preferred communication. Ensure glasses or hearing aids are available, clean and functional. Reduce background noise, face the patient and use good lighting without glare. Provide large print or interpreter support where appropriate.",
+      "Check understanding and describe the environment and upcoming touch before assisting. Accommodate sensory needs in mobility and falls planning. Report sudden vision or hearing loss through the appropriate urgent pathway.",
+      "A patient appears confused during teaching because their hearing aid has no working battery. Address the communication barrier and reassess understanding. Escalate persistent new confusion for clinical assessment.",
+      "Check sensory access before inferring poor comprehension. A sudden sensory change needs assessment."
+    ],
+    ar: [
+      "اسأل عن السمع والبصر المعتادين وطريقة التواصل المفضّلة. تأكد من توفر النظارة أو المعين السمعي ونظافته وعمله. قلّل الضوضاء وواجه المريض واستخدم إضاءة جيدة بلا وهج. قدّم طباعة كبيرة أو ترجمة عند الاقتضاء.",
+      "تحقّق من الفهم وصف البيئة وأخبر المريض قبل لمسه للمساعدة. راعِ الحواس بخطة الحركة والسقوط. أبلغ عن فقد البصر أو السمع المفاجئ عبر المسار العاجل المناسب.",
+      "بدا المريض مرتبكًا أثناء التعليم لأن بطارية معين السمع لا تعمل. عالج عائق التواصل وأعد تقييم الفهم. صعّد الارتباك الجديد المستمر للتقييم السريري.",
+      "تحقّق من إمكانية السمع والرؤية قبل افتراض ضعف الفهم. يحتاج التغير الحسي المفاجئ إلى تقييم."
+    ]
+  },
+  independence: {
+    en: [
+      "Establish what the patient can usually do, what they want to do and where they need help. Assess tasks such as washing, dressing, eating and transfers with consent. Offer equipment, time and prompts to enable participation within the agreed safety plan.",
+      "Provide the minimum necessary assistance and reassess if the patient tires or becomes dizzy. Document the level of cueing or assistance and changes over time. Involve rehabilitation or other services for persistent new limitations.",
+      "A patient can dress independently once clothes are laid out but cannot stand safely to retrieve them. Set up the task at a safe height and reinforce use of the call bell for items out of reach.",
+      "Distinguish setup, supervision and hands-on assistance. Assess independence in the actual context."
+    ],
+    ar: [
+      "حدّد ما يفعله المريض عادةً وما يرغب فيه وأين يحتاج مساعدة. قيّم بموافقته الاغتسال واللباس والأكل والانتقال. قدّم المعدات والوقت والتوجيه لتمكين المشاركة ضمن خطة السلامة المتفق عليها.",
+      "قدّم أقل قدر لازم من المساعدة وأعد التقييم عند التعب أو الدوار. وثّق مستوى التوجيه أو المساعدة وتغيره مع الوقت. أشرك التأهيل أو خدمات أخرى عند استمرار قيود جديدة.",
+      "يستطيع المريض اللباس بمفرده عندما تُجهّز الملابس لكنه لا يستطيع الوقوف بأمان للحصول عليها. جهّز المهمة بارتفاع آمن وأكّد استخدام زر النداء لما هو خارج المتناول.",
+      "ميّز تجهيز المهمة والإشراف والمساعدة المباشرة. قيّم الاستقلال في السياق الفعلي."
+    ]
+  },
+  olderhydration: {
+    en: [
+      "An older adult may drink less because of reduced thirst, access problems, swallowing difficulty, fear of incontinence or dependency. Review the prescribed fluid plan and ask about usual intake and preferences. Check weight trends, urine, recent losses and changes in alertness.",
+      "Offer drinks regularly when allowed and assist with reaching, opening or holding cups. Apply the prescribed consistency and restrictions. Document actual intake and support safe toileting. Report persistent poor intake or acute changes such as faintness or confusion.",
+      "A resident leaves drinks untouched because the cup is out of reach. Provide accessible drinks that match the plan and monitor intake. If intake stays low or alertness declines, seek clinical assessment.",
+      "Identify why the patient is drinking less. Adapt access and monitoring to their individual plan."
+    ],
+    ar: [
+      "قد يقل شرب المسن بسبب ضعف العطش أو صعوبة الوصول أو عسر البلع أو الخوف من السلس أو الاعتماد على المساعدة. راجع خطة السوائل واسأل عن المدخول والتفضيلات المعتادة. راجع تغير الوزن والبول والفقد وتغير اليقظة.",
+      "قدّم الشراب بانتظام عند السماح وساعد في الوصول وفتح الكوب وإمساكه. التزم بالقوام والقيود الموصوفة. وثّق المدخول الفعلي وادعم استخدام المرحاض بأمان. أبلغ عن استمرار ضعف المدخول أو تغيرات حادة مثل قرب الإغماء أو الارتباك.",
+      "ترك مقيم المشروبات لأن الكوب بعيد. أتح شرابًا مناسبًا للخطة وراقب المدخول. إذا ظل منخفضًا أو تراجعت اليقظة فاطلب تقييمًا سريريًا.",
+      "حدّد سبب نقص الشرب وعدّل الوصول والمراقبة وفق الخطة الفردية."
+    ]
   }
 };
 

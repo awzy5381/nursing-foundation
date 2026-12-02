@@ -1476,12 +1476,12 @@
     "subject": "mental",
     "baselineWords": 86,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 118,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/niosh/healthcare/communication-resources/stigma-free.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "therapeutic",
@@ -1490,12 +1490,12 @@
     "subject": "mental",
     "baselineWords": 96,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 120,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "depression",
@@ -1504,12 +1504,12 @@
     "subject": "mental",
     "baselineWords": 110,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 122,
+    "arabicExpansion": true,
     "reference": "https://www.nimh.nih.gov/health/publications/depression",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "anxietydisorder",
@@ -1518,12 +1518,12 @@
     "subject": "mental",
     "baselineWords": 91,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 116,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/anxiety.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "confusion",
@@ -1532,12 +1532,12 @@
     "subject": "mental",
     "baselineWords": 118,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 110,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "boundaries",
@@ -1546,12 +1546,12 @@
     "subject": "mental",
     "baselineWords": 96,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 113,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/medical-surgical-nursing/pages/6-2-effective-communication-in-the-nurse-patient-relationship",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "endocrine",
@@ -1644,12 +1644,12 @@
     "subject": "community",
     "baselineWords": 102,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 117,
+    "arabicExpansion": true,
     "reference": "https://www.who.int/health-topics/health-promotion",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "screening",
@@ -1658,12 +1658,12 @@
     "subject": "community",
     "baselineWords": 109,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 112,
+    "arabicExpansion": true,
     "reference": "https://www.who.int/publications/i/item/9789289054782",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "vaccines",
@@ -1672,12 +1672,12 @@
     "subject": "community",
     "baselineWords": 101,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 108,
+    "arabicExpansion": true,
     "reference": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "teachback",
@@ -1686,12 +1686,12 @@
     "subject": "community",
     "baselineWords": 110,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 119,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "homecare",
@@ -1700,12 +1700,12 @@
     "subject": "community",
     "baselineWords": 119,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 111,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/niosh/bulletin/2020/home-healthcare-workers.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "access",
@@ -1714,12 +1714,12 @@
     "subject": "community",
     "baselineWords": 97,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 112,
+    "arabicExpansion": true,
     "reference": "https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "aging",
@@ -1728,12 +1728,12 @@
     "subject": "older",
     "baselineWords": 88,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 108,
+    "arabicExpansion": true,
     "reference": "https://www.nia.nih.gov/health/healthy-aging/10-common-misconceptions-about-aging",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "dementia",
@@ -1742,12 +1742,12 @@
     "subject": "older",
     "baselineWords": 101,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 128,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "olderfalls",
@@ -1756,12 +1756,12 @@
     "subject": "older",
     "baselineWords": 106,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 128,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "polypharmacy",
@@ -1770,12 +1770,12 @@
     "subject": "older",
     "baselineWords": 92,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 111,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/ng5/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "sensory",
@@ -1784,12 +1784,12 @@
     "subject": "older",
     "baselineWords": 107,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 110,
+    "arabicExpansion": true,
     "reference": "https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "independence",
@@ -1798,12 +1798,12 @@
     "subject": "older",
     "baselineWords": 115,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 124,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/9-1-assessing-functional-ability",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "nutrients",
@@ -2372,12 +2372,12 @@
     "subject": "mental",
     "baselineWords": 98,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 129,
+    "arabicExpansion": true,
     "reference": "https://www.nimh.nih.gov/health/publications/my-mental-health-do-i-need-help",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "familyeducation",
@@ -2386,12 +2386,12 @@
     "subject": "community",
     "baselineWords": 109,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 123,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/patient-safety/patients-families/engagingfamilies/strategy4/index.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "olderhydration",
@@ -2400,12 +2400,12 @@
     "subject": "older",
     "baselineWords": 86,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "mental health, community and older adult nursing expansion drafted"
   },
   {
     "id": "clinicalnotes",
