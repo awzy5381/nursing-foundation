@@ -1619,6 +1619,132 @@ const curriculum = {
       "أبلغ مريض عن تزايد الألم رغم المسكن وشعر بالدوار. راجع العلامات وموضع الجراحة ضمن دورك واطلب مراجعة سريعة بدل تكرار جرعة غير مصرح بها.",
       "قيّم الراحة بالوظيفة إلى جانب درجة العرض. وثّق ما تحسّن وما يتطلب التصعيد."
     ]
+  },
+  childgrowth: {
+    en: [
+      "Growth describes physical change over time. Development describes progression in movement, communication, thinking and social skills. Interpret measurements on the appropriate chart using accurate age and measurement technique. Consider corrected age for prematurity as directed.",
+      "Ask caregivers what skills the child uses at home and compare with prior observations. A developmental checklist supports discussion and does not replace formal evaluation. Report loss of previously acquired skills or persistent concerns through the appropriate pathway.",
+      "A toddler who previously used several words stops using them. Clarify when the change began and ask about hearing and recent illness. Document examples and refer the concern to the supervising team.",
+      "Trends in growth and development are more informative than a single weight or one unobserved milestone."
+    ],
+    ar: [
+      "يصف النمو التغير الجسدي بمرور الوقت. ويصف التطور التقدم في الحركة والتواصل والتفكير والمهارات الاجتماعية. فسّر القياسات على المخطط المناسب بعمر وتقنية دقيقين وراعِ العمر المصحح للخداج حسب التوجيه.",
+      "اسأل مقدم الرعاية عن مهارات الطفل في المنزل وقارن بالملاحظات السابقة. تدعم قائمة التطور النقاش ولا تغني عن التقييم الرسمي. أبلغ عن فقد مهارات مكتسبة أو المخاوف المستمرة عبر المسار المناسب.",
+      "توقف طفل صغير كان يستخدم عدة كلمات عن استخدامها. استوضح بدء التغير والسمع والمرض الحديث. وثّق أمثلة وأحل القلق إلى الفريق المشرف.",
+      "تقدم اتجاهات النمو والتطور معلومات أكثر من وزن واحد أو مهارة لم تُلاحظ في زيارة واحدة."
+    ]
+  },
+  childcommunication: {
+    en: [
+      "Speak directly to the child in words appropriate for their developmental and communication needs. Explain what the child will see, feel or hear before a procedure. Offer small choices that are genuinely available. Check understanding with a demonstration, picture or the child’s own words.",
+      "Involve a trusted caregiver with permission and ask how the child typically signals fear or pain. Respect privacy for adolescents and explain limits of confidentiality under policy. Use an approved interpreter when needed.",
+      "A child worries that a blood test will take all their blood. Acknowledge the concern, explain the small sample using simple language and offer a realistic choice about positioning or distraction.",
+      "Be honest, concrete and specific. Choose methods that help the child participate safely."
+    ],
+    ar: [
+      "تحدث مباشرة إلى الطفل بكلمات تناسب تطوره واحتياجاته. اشرح ما سيراه أو يشعر به أو يسمعه قبل الإجراء. اعرض خيارات بسيطة متاحة بالفعل. تحقّق من الفهم بإظهار أو صورة أو بكلمات الطفل.",
+      "أشرك مقدم رعاية موثوقًا بإذن واسأل كيف يعبّر الطفل عادةً عن الخوف أو الألم. احترم خصوصية المراهق واشرح حدود السرية حسب السياسة. استخدم مترجمًا معتمدًا عند الحاجة.",
+      "خشي طفل أن يأخذ الفحص كل دمه. اعترف بمخاوفه واشرح صغر العينة بلغة واضحة واعرض خيارًا واقعيًا بشأن الوضعية أو التشتيت.",
+      "كن صريحًا ومحددًا واختر وسائل تمكّن الطفل من المشاركة بأمان."
+    ]
+  },
+  childvitals: {
+    en: [
+      "Choose age-appropriate equipment and interpret values with the local age-specific chart. Observe breathing and appearance early. Record whether the child was sleeping, crying, febrile or active. Use a correctly sized cuff and ensure the oxygen probe is appropriate.",
+      "A trend interpreted with effort, alertness, perfusion and intake is more informative than one value. Repeat an unexpected measurement if safe and validate the method. Use the pediatric early warning pathway and listen when caregivers describe a change from baseline.",
+      "An infant has increased breathing effort, reduced feeding and an abnormal respiratory rate even after settling. Seek prompt assessment and report the trend and observed effort. Escalate urgently if the infant becomes lethargic or has pauses in breathing.",
+      "Age, context, measurement technique and the child’s appearance guide interpretation and escalation."
+    ],
+    ar: [
+      "اختر معدات تناسب العمر وفسّر القيم وفق المخطط المحلي للفئة العمرية. راقب التنفس والمظهر مبكرًا. سجّل هل كان الطفل نائمًا أو يبكي أو محمومًا أو نشطًا. استخدم كُمًّا ومجس أكسجة مناسبين.",
+      "يوفّر الاتجاه مع الجهد واليقظة والتروية والمدخول معلومات أكثر من قيمة واحدة. أعد القياس غير المتوقع إن كان آمنًا وتحقّق من الطريقة. استخدم مسار الإنذار المبكر للأطفال واستمع لوصف مقدم الرعاية للتغير عن المعتاد.",
+      "زاد جهد التنفس لدى رضيع وقلّت رضاعته وبقي معدل التنفس غير طبيعي بعد أن هدأ. اطلب التقييم سريعًا وأبلغ عن الاتجاه والجهد. صعّد عاجلًا إذا خمل أو ظهرت توقفات تنفسية.",
+      "يوجه العمر والسياق والتقنية ومظهر الطفل تفسير القياس والتصعيد."
+    ]
+  },
+  childpain: {
+    en: [
+      "Invite self-report when the child can use an age-appropriate pain scale. For a child who cannot self-report, use the approved observational tool and ask caregivers about usual behavior. Assess location, timing, triggers and impact on movement, feeding or sleep.",
+      "Combine prescribed pain relief with suitable measures such as caregiver presence, positioning or distraction. Reassess using the same scale when possible and document comfort, function and adverse effects. New severe or escalating pain needs evaluation for a cause.",
+      "A nonverbal child guards one leg and avoids standing after a fall. Assess using the approved tool, report the injury history and behavior, and seek review before encouraging weight bearing.",
+      "Quiet behavior does not exclude pain. Combine the child’s communication, observation and caregiver knowledge."
+    ],
+    ar: [
+      "اطلب وصف الطفل للألم إن استطاع استخدام مقياس مناسب لعمره. لمن يعجز عن الوصف استخدم أداة الملاحظة المعتمدة واسأل مقدم الرعاية عن السلوك المعتاد. قيّم الموضع والتوقيت والمحفزات والأثر على الحركة أو التغذية أو النوم.",
+      "اجمع التسكين الموصوف مع تدابير مناسبة مثل حضور مقدم الرعاية أو تعديل الوضعية أو التشتيت. أعد التقييم بالمقياس ذاته إن أمكن ووثّق الراحة والوظيفة والآثار الضارة. يستدعي الألم الشديد الجديد أو المتزايد تقييم السبب.",
+      "يحمي طفل غير ناطق ساقه ويتجنب الوقوف بعد سقوط. قيّم بالأداة المعتمدة وأبلغ عن قصة الإصابة والسلوك واطلب المراجعة قبل تشجيع تحميل الوزن.",
+      "لا يستبعد الهدوء الألم. ادمج تواصل الطفل والملاحظة ومعرفة مقدم الرعاية."
+    ]
+  },
+  childfluid: {
+    en: [
+      "Infants and children can lose fluid through fever, vomiting and diarrhea. Ask about usual intake, recent losses, wet nappies or urine, and alertness. Compare current and recent weight if reliable. Use findings together with perfusion and age-appropriate observations.",
+      "Record actual intake and losses and follow the prescribed oral or IV plan. Verify weight in kilograms for fluid orders. Watch whether intake is tolerated and reassess urine output and behavior. Poor perfusion, marked lethargy or inability to drink safely requires urgent review.",
+      "A child with vomiting has fewer wet nappies, little intake and is difficult to wake. Call for urgent help and report the history and observed changes. Avoid forcing oral fluid while alertness is impaired.",
+      "Trends in weight, urine and clinical state guide assessment. One sign is insufficient to grade severity."
+    ],
+    ar: [
+      "قد يفقد الرضع والأطفال السوائل مع الحمى والقيء والإسهال. اسأل عن المدخول المعتاد والفقد وعدد الحفاضات المبتلة أو البول واليقظة. قارن الوزن الحالي والحديث إن كان موثوقًا. اجمع النتائج مع التروية والملاحظات الملائمة للعمر.",
+      "سجّل المدخول والفقد الفعليين واتبع خطة السوائل الفموية أو الوريدية الموصوفة. تحقّق من الوزن بالكيلوغرام عند أوامر السوائل. راقب تحمل المدخول وأعد تقييم البول والسلوك. تستدعي التروية الضعيفة أو الخمول الواضح أو عجز الشرب الآمن مراجعة عاجلة.",
+      "تقيأ طفل وقلّت حفاضاته المبتلة ومدخوله وصعب إيقاظه. اطلب المساعدة العاجلة وأبلغ عن القصة والتغيرات. تجنّب إجباره على الشرب مع ضعف اليقظة.",
+      "توجّه اتجاهات الوزن والبول والحالة التقييم. لا تكفي علامة واحدة لتحديد الشدة."
+    ]
+  },
+  childmed: {
+    en: [
+      "Verify a current measured weight in kilograms and check which weight basis the order uses. Distinguish mg/kg per dose from mg/kg per day. Confirm indication, dosing interval, maximum where applicable, product concentration and route. Follow the pediatric reference and independent-check policy.",
+      "In a classroom simulation, 2 mg/kg per dose for a 15 kg child equals 30 mg per dose. A hypothetical 10 mg/mL solution would give 3 mL. Recheck by multiplying 3 mL by 10 mg/mL. In practice, check the dose against an approved reference and the patient context before giving it.",
+      "A chart shows two recent weights and the liquid concentration differs from the original plan. Stop and reconcile the weight and order with the supervising nurse and pharmacist before preparation.",
+      "Confirm whether the calculated number is a daily dose, a single dose or a volume. Stop if any required input is uncertain."
+    ],
+    ar: [
+      "تحقّق من وزن حديث مقاس بالكيلوغرام ومن أساس الوزن في الأمر. ميّز بين mg/kg لكل جرعة وmg/kg يوميًا. راجع الداعي والفاصل والحد الأقصى عند الاقتضاء والتركيز والطريق. التزم بمرجع الأطفال وسياسة التحقق المستقل.",
+      "في تمرين، 2 mg/kg لكل جرعة لطفل وزنه 15 kg تساوي 30 mg للجرعة. ويعطي محلول افتراضي بتركيز 10 mg/mL حجمًا قدره 3 mL. تحقّق بضرب الحجم بالتركيز. في الواقع قارن الجرعة بمرجع معتمد وسياق المريض قبل الإعطاء.",
+      "ورد وزنان حديثان وظهر اختلاف تركيز السائل عن الخطة الأصلية. توقّف وطابق الوزن والأمر مع المشرف والصيدلي قبل التحضير.",
+      "تأكّد هل الناتج جرعة يومية أو جرعة واحدة أو حجم. توقّف إذا كان أي معطى لازم غير مؤكّد."
+    ]
+  },
+  childfamily: {
+    en: [
+      "Ask the child and family who is involved in everyday care, what works at home and how they prefer to participate. Treat their knowledge as part of assessment. Offer clear explanations and share decisions according to the child’s developmental level and local consent policy.",
+      "Negotiate practical roles rather than assuming the family can perform care. Teach the agreed tasks and observe return demonstration where appropriate. Record preferences, communication needs and who has received training. Keep escalation and clinical responsibilities clear.",
+      "A parent says the child’s quieter behavior is unusual despite acceptable observations. Ask for examples, reassess and share the concern with the team.",
+      "Partnership combines family expertise with clinical assessment and supports the child’s participation."
+    ],
+    ar: [
+      "اسأل الطفل والأسرة عمن يشارك في الرعاية اليومية وما ينجح في المنزل وكيف يفضلون المشاركة. اجعل معرفتهم جزءًا من التقييم. اشرح بوضوح وأشركهم في القرارات وفق تطور الطفل وسياسة الموافقة المحلية.",
+      "اتفق على الأدوار العملية بدل افتراض قدرة الأسرة على تقديم الرعاية. علّم المهام المتفق عليها وشاهد إعادة تطبيقها عند الاقتضاء. وثّق التفضيلات واحتياجات التواصل ومن تلقى التدريب. أوضح مسؤوليات الرعاية والتصعيد.",
+      "ذكر الوالد أن هدوء الطفل المعتاد مختلف اليوم رغم قياسات مقبولة. اطلب أمثلة وأعد التقييم وانقل القلق للفريق.",
+      "تجمع الشراكة خبرة الأسرة والتقييم السريري وتدعم مشاركة الطفل."
+    ]
+  },
+  childbreath: {
+    en: [
+      "Observe the child’s color, effort, breathing rate, noise, alertness and ability to feed or talk. Retractions, nasal flaring and grunting can indicate increased work. A slowing rate or quieter breathing with exhaustion can be a sign of worsening rather than recovery.",
+      "Handle a distressed child gently and allow a position of comfort when safe. Check oxygen saturation with a reliable signal, but escalate based on the whole assessment. Follow the local pediatric emergency pathway for cyanosis, apnea, severe effort or reduced responsiveness.",
+      "An infant with fast breathing stops feeding, becomes sleepy and has pauses in breathing. Activate urgent help and report the signs, their sequence and any oxygen support.",
+      "Assess effort and alertness as well as rate. A child may deteriorate before a single measurement becomes abnormal."
+    ],
+    ar: [
+      "راقب اللون والجهد ومعدل التنفس والأصوات واليقظة والقدرة على الرضاعة أو الكلام. قد تدل الانكماشات واتساع المنخرين والأنين على زيادة الجهد. قد يشير بطء المعدل أو هدوء التنفس مع الإنهاك إلى التدهور.",
+      "تعامل برفق مع الطفل المتضايق واسمح بوضع مريح عندما يكون آمنًا. تحقّق من التشبع بإشارة موثوقة لكن صعّد وفق التقييم الكامل. اتبع مسار الطوارئ للأطفال عند الزرقة أو انقطاع النفس أو الجهد الشديد أو تراجع الاستجابة.",
+      "توقف رضيع يتنفس سريعًا عن الرضاعة وأصبح ناعسًا وظهرت فترات انقطاع تنفس. فعّل المساعدة العاجلة وأبلغ عن العلامات وتسلسلها وأي دعم بالأكسجين.",
+      "قيّم الجهد واليقظة مع المعدل. قد يتدهور الطفل قبل ظهور خلل في قياس منفرد."
+    ]
+  },
+  play: {
+    en: [
+      "Play can help a child express concerns, maintain development and cope with unfamiliar care. Choose activities appropriate to age, interests, mobility and infection precautions. Use familiar toys, stories or guided play as desired.",
+      "Explain the purpose of play and give the child permission to decline. Use pretend equipment to rehearse an unfamiliar procedure or distraction during a short procedure. Follow comfort and pain plans independently of the activity.",
+      "Before a dressing change, a child rehearses with a doll and chooses a story to listen to. Check what helped afterward and document preferences for future care.",
+      "Match play to a goal such as preparation, expression or distraction. Check that the activity is safe and acceptable to the child."
+    ],
+    ar: [
+      "قد يساعد اللعب الطفل على التعبير عن مخاوفه والحفاظ على تطوره والتأقلم مع الرعاية غير المألوفة. اختر أنشطة تلائم العمر والاهتمام والحركة واحتياطات العدوى. استخدم ألعابًا مألوفة أو قصصًا أو لعبًا موجّهًا حسب الرغبة.",
+      "اشرح الغرض واسمح بالرفض. استخدم أدوات تمثيلية للتمرّن على إجراء غير مألوف أو للتشتيت أثناء إجراء قصير. اتبع خطط الراحة والألم بغض النظر عن النشاط.",
+      "تمرّن طفل على تغيير الضماد باستخدام دمية واختار قصة أثناء الإجراء. تحقّق مما ساعده لاحقًا ووثّق التفضيلات للرعاية المقبلة.",
+      "اربط اللعب بهدف مثل التحضير أو التعبير أو التشتيت. تحقّق من سلامة النشاط وتقبّل الطفل له."
+    ]
   }
 };
 

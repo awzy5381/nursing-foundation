@@ -1252,12 +1252,12 @@
     "subject": "pediatric",
     "baselineWords": 103,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 121,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "childcommunication",
@@ -1266,12 +1266,12 @@
     "subject": "pediatric",
     "baselineWords": 118,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 121,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "childvitals",
@@ -1280,12 +1280,12 @@
     "subject": "pediatric",
     "baselineWords": 98,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 128,
+    "arabicExpansion": true,
     "reference": "https://www.rch.org.au/clinicalguide/guideline_index/Normal_Ranges_for_Physiological_Variables/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "childpain",
@@ -1294,12 +1294,12 @@
     "subject": "pediatric",
     "baselineWords": 92,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 121,
+    "arabicExpansion": true,
     "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Pain_assessment_and_measurement/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "childfluid",
@@ -1308,12 +1308,12 @@
     "subject": "pediatric",
     "baselineWords": 106,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 131,
+    "arabicExpansion": true,
     "reference": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "childmed",
@@ -1322,12 +1322,12 @@
     "subject": "pediatric",
     "baselineWords": 118,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 144,
+    "arabicExpansion": true,
     "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6027974/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "childfamily",
@@ -1336,12 +1336,12 @@
     "subject": "pediatric",
     "baselineWords": 109,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 115,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/ng204/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "childbreath",
@@ -1350,12 +1350,12 @@
     "subject": "pediatric",
     "baselineWords": 115,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 127,
+    "arabicExpansion": true,
     "reference": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "pregnancy",
@@ -2344,12 +2344,12 @@
     "subject": "pediatric",
     "baselineWords": 97,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 117,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "pediatric nursing expansion drafted"
   },
   {
     "id": "newbornchecks",
