@@ -1031,6 +1031,300 @@ const curriculum = {
       "أبلغ المختبر عن بوتاسيوم حرج مع احتمال انحلال الدم. تحقّق من الهوية وأبلغ سريعًا عن الأمرين. قيّم المريض ضمن دورك وأعد جمع العينة والمراقبة حسب التوجيه. لا تنتظر الأعراض قبل الإبلاغ.",
       "قد تؤثر تغيرات البوتاسيوم في نظم القلب. اتبع أوامر التعويض أو العلاج المعتمدة والمراقبة المطلوبة."
     ]
+  },
+  diabetes: {
+    en: [
+      "In type 1 diabetes, the body makes very little insulin after immune destruction of pancreatic beta cells. In type 2, tissues respond less well to insulin and insulin production can become insufficient. Chronic hyperglycemia can damage nerves, kidneys, eyes and blood vessels.",
+      "Review glucose trends with meals, activity, illness and treatment. Ask about thirst, frequent urination and unexplained weight loss. During illness, follow the prescribed monitoring and sick-day plan. Teach the patient how to check their feet and when to seek help for a new wound.",
+      "A patient with type 1 diabetes develops vomiting, deep breathing and increasing drowsiness. Escalate urgently for possible ketoacidosis. Report recent insulin, glucose and ketone results if available, without delaying help.",
+      "Hypoglycemia and hyperglycemia may both change alertness. Check glucose when authorized and interpret the finding with symptoms and medication timing."
+    ],
+    ar: [
+      "في السكري من النوع الأول ينتج الجسم مقدارًا ضئيلًا جدًا من الإنسولين بعد تدمير مناعي لخلايا بيتا البنكرياسية. وفي النوع الثاني تقل استجابة الأنسجة للإنسولين وقد يصبح إفرازه غير كافٍ. قد يضر فرط السكر المزمن بالأعصاب والكليتين والعينين والأوعية.",
+      "راجع اتجاه الغلوكوز مع الطعام والنشاط والمرض والعلاج. اسأل عن العطش والتبوّل المتكرر ونقص الوزن غير المفسَّر. اتبع خطة المراقبة وأيام المرض الموصوفة. علّم المريض فحص قدميه ومتى يطلب المساعدة لجرح جديد.",
+      "ظهر قيء وتنفس عميق ونعاس متزايد لدى مريض بالنوع الأول. صعّد عاجلًا لاحتمال الحماض الكيتوني. أبلغ عن آخر جرعات الإنسولين ونتائج الغلوكوز والكيتونات إن توفرت دون تأخير طلب المساعدة.",
+      "قد يؤثر نقص السكر وفرطه في اليقظة. افحص الغلوكوز عند السماح وفسّر النتيجة مع الأعراض وتوقيت الدواء."
+    ]
+  },
+  hypertension: {
+    en: [
+      "Blood pressure is the force of blood against artery walls. Persistent elevation can damage the heart, kidneys, brain and blood vessels even without symptoms. Diagnosis generally depends on appropriately measured and confirmed readings.",
+      "Use an appropriate cuff and standardized technique. Compare repeated results with previous readings and ask about symptoms, medication adherence and adverse effects. Support the prescribed home monitoring plan and make sure the patient can explain when to seek help.",
+      "A patient with markedly raised blood pressure develops new speech difficulty. Activate the emergency pathway, record symptom onset or last known well time if available, and report the reading without delaying help for repeat measurements.",
+      "A high reading requires interpretation. Acute neurologic symptoms, chest pain or breathing difficulty change the urgency."
+    ],
+    ar: [
+      "ضغط الدم هو قوة دفع الدم على جدران الشرايين. قد يؤذي ارتفاعه المستمر القلب والكلى والدماغ والأوعية حتى دون أعراض. يعتمد التشخيص عادةً على قياسات سليمة ومؤكَّدة.",
+      "استخدم كُمًّا مناسبًا وطريقة معيارية. قارن القياسات المتكررة بالقيم السابقة واسأل عن الأعراض والالتزام بالأدوية وآثارها الضارة. ادعم خطة المراقبة المنزلية الموصوفة وتحقّق من معرفة المريض متى يطلب المساعدة.",
+      "ظهرت صعوبة كلام جديدة لدى مريض ضغطه مرتفع جدًا. فعّل مسار الطوارئ وسجّل بدء الأعراض أو آخر وقت معروف بحالته المعتادة إن توفر، وأبلغ عن القراءة دون تأخير المساعدة لإعادة القياس.",
+      "تحتاج القراءة المرتفعة إلى تفسير. تغيّر الأعراض العصبية الحادة أو ألم الصدر أو صعوبة التنفس درجة الاستعجال."
+    ]
+  },
+  asthma: {
+    en: [
+      "Asthma involves variable narrowing of the airways and inflammation. Patients may experience wheeze, cough, chest tightness or breathlessness. Symptoms can vary over time and with triggers such as viral illnesses, allergens or exercise.",
+      "Ask about symptom frequency, nighttime waking, reliever use and recent exacerbations. During an episode observe ability to speak, breathing effort and alertness. Check the inhaler technique and spacer use where appropriate. Explain the roles of prescribed medicines using the patient’s written asthma plan.",
+      "A breathless patient can only speak a few words and is becoming exhausted. Call for emergency help. Report symptoms, recent inhaler use and response. Follow the acute asthma pathway within your training.",
+      "Wheeze can lessen when airflow is severely reduced. Assess effort, alertness and ability to speak instead of judging severity by wheeze alone."
+    ],
+    ar: [
+      "يتضمن الربو تضيقًا متغيرًا والتهابًا في الممرات الهوائية. قد يعاني المريض الأزيز أو السعال أو ضيق الصدر أو ضيق النفس. تتغير الأعراض مع الوقت ومع محفزات مثل العدوى الفيروسية والمحسسات والجهد.",
+      "اسأل عن تكرار الأعراض والاستيقاظ ليلًا واستخدام دواء التخفيف والنوبات الأخيرة. راقب القدرة على الكلام وجهد التنفس واليقظة أثناء النوبة. افحص طريقة استخدام البخاخ والحجرة المساعدة عند الاقتضاء. اشرح أدوار الأدوية الموصوفة باستخدام خطة الربو المكتوبة.",
+      "لا يستطيع مريض ضيق النفس إلا نطق بضع كلمات ويزداد إنهاكًا. اطلب المساعدة الطارئة وأبلغ عن الأعراض والبخاخات المستعملة حديثًا والاستجابة. اتبع مسار الربو الحاد ضمن تدريبك.",
+      "قد يخف الأزيز عندما ينخفض تدفق الهواء بشدة. قيّم الجهد واليقظة والقدرة على الكلام بدل الحكم على الشدة من الأزيز وحده."
+    ]
+  },
+  pneumonia: {
+    en: [
+      "Pneumonia is infection of lung tissue. Inflammation and fluid in the air sacs can impair oxygen transfer. Cough, fever, breathlessness and pain with deep breathing may occur. Older patients may present with new confusion or functional decline.",
+      "Monitor breathing rate, effort, saturation in context of oxygen delivery, temperature, alertness and intake. Review the treatment plan and response. Use the applicable infection precautions and support authorized positioning, mobility and hydration. Report clinical decline promptly.",
+      "A patient treated for pneumonia develops increasing breathing effort and needs more oxygen to stay within the prescribed range. Seek urgent review and report the change, device, settings and other vital sign trends.",
+      "Assess the trajectory and the patient’s work of breathing. A single saturation or temperature cannot show whether the illness is improving."
+    ],
+    ar: [
+      "الالتهاب الرئوي عدوى في نسيج الرئة. قد يضعف الالتهاب والسائل في الحويصلات انتقال الأكسجين. قد يظهر سعال وحمى وضيق نفس وألم مع التنفس العميق. وقد يظهر لدى المسن ارتباك جديد أو تراجع وظيفي.",
+      "راقب معدل التنفس وجهده والتشبع في سياق الأكسجين والحرارة واليقظة والمدخول. راجع خطة العلاج والاستجابة. استخدم احتياطات العدوى المناسبة وادعم الوضعية والحركة والإماهة المصرح بها. أبلغ سريعًا عن التدهور.",
+      "ازداد جهد التنفس لدى مريض يُعالج من الالتهاب الرئوي واحتاج أكسجينًا أكثر للبقاء ضمن النطاق الموصوف. اطلب مراجعة عاجلة وأبلغ عن التغير والجهاز والإعدادات واتجاه العلامات الحيوية.",
+      "قيّم مسار الحالة وجهد التنفس. لا تكفي قراءة واحدة للتشبع أو الحرارة لمعرفة التحسن."
+    ]
+  },
+  uti: {
+    en: [
+      "Lower urinary tract infection may cause burning, urgency, frequency or suprapubic discomfort. Fever, flank pain or systemic illness can indicate more extensive infection. A urine result needs clinical interpretation because bacteria may be present without symptoms.",
+      "Ask about symptoms and onset, recent procedures, catheter use and prior treatment. Collect a sample when ordered using the specified method. For an indwelling catheter, use the designated sampling port according to policy. Do not obtain a culture from the drainage bag.",
+      "A patient with dysuria develops fever and flank pain. Report the symptoms and observations promptly and follow the local escalation pathway if they appear unwell. Record specimen timing and any antibiotics already received.",
+      "Cloudy urine or a positive culture alone does not establish symptomatic UTI. Interpret with symptoms and specimen quality."
+    ],
+    ar: [
+      "قد تسبب عدوى المسالك البولية السفلية حرقة وإلحاحًا وتكرار التبوّل أو انزعاجًا فوق العانة. قد تشير الحمى أو ألم الخاصرة أو الاعتلال العام إلى عدوى أوسع. تحتاج نتيجة البول إلى تفسير سريري لأن البكتيريا قد توجد دون أعراض.",
+      "اسأل عن الأعراض وبدايتها والإجراءات الحديثة والقسطرة والعلاج السابق. اجمع العينة عند طلبها بالطريقة المحددة. عند وجود قسطرة دائمة استخدم منفذ أخذ العينات المخصص حسب السياسة. لا تأخذ زرعًا من كيس التصريف.",
+      "ظهرت حمى وألم خاصرة لدى مريض يشكو حرقة البول. أبلغ سريعًا عن الأعراض والقياسات واتبع مسار التصعيد المحلي إذا بدا متوعكًا. سجّل توقيت العينة وأي مضادات تلقّاها.",
+      "لا يثبت البول العكر أو الزرع الإيجابي وحده عدوى عرضية. فسّر النتيجة مع الأعراض وجودة العينة."
+    ]
+  },
+  anemia: {
+    en: [
+      "Anemia is a reduction in hemoglobin below an appropriate reference threshold. It lowers oxygen-carrying capacity and can result from blood loss, reduced production or increased red cell destruction. Fatigue, dyspnea on exertion and dizziness are possible.",
+      "Compare hemoglobin with baseline and note the red cell indices. Ask about bleeding, diet, chronic illness and relevant medicines. Look for rapid changes and signs of poor perfusion. The underlying cause guides treatment, so a low value does not by itself justify iron.",
+      "A patient with falling hemoglobin reports black stools and becomes faint when sitting. Keep them safe, call for urgent help and report bleeding clues and observations. Follow the local emergency pathway if unstable.",
+      "Pulse oximetry measures saturation of available hemoglobin. A normal reading can coexist with reduced oxygen-carrying capacity in anemia."
+    ],
+    ar: [
+      "فقر الدم انخفاض الهيموغلوبين عن الحد المرجعي المناسب. يقلل قدرة حمل الأكسجين وقد ينتج عن فقد الدم أو نقص الإنتاج أو زيادة تكسّر الكريات الحمراء. ومن أعراضه المحتملة التعب وضيق النفس مع الجهد والدوار.",
+      "قارن الهيموغلوبين بالقيمة الأساسية وراجع مؤشرات الكريات الحمراء. اسأل عن النزف والغذاء والأمراض المزمنة والأدوية ذات الصلة. تحرّ التغير السريع وعلامات ضعف التروية. يحدد السبب العلاج ولا تكفي قيمة منخفضة لبدء الحديد.",
+      "أبلغ مريض ينخفض هيموغلوبينه عن براز أسود وكاد يُغمى عليه عند الجلوس. أمّن سلامته واطلب مساعدة عاجلة وأبلغ عن دلائل النزف والملاحظات. اتبع مسار الطوارئ المحلي عند عدم الاستقرار.",
+      "يقيس مقياس التأكسج تشبع الهيموغلوبين المتاح. قد تترافق قراءة طبيعية مع ضعف قدرة حمل الأكسجين في فقر الدم."
+    ]
+  },
+  dehydration: {
+    en: [
+      "Dehydration occurs when water losses exceed intake. Fever, vomiting, diarrhea and difficulty obtaining drinks can contribute. Isolated dry mouth or dark urine is nonspecific. Assess recent intake and losses, urine output, dizziness, alertness and changes in weight and vital signs.",
+      "Offer oral fluids only when consistent with swallowing and fluid plans. Review prescribed rehydration, record actual intake and losses and reassess response. Persistent losses may require clinical assessment of electrolytes and kidney function.",
+      "A patient with diarrhea is faint, confused and passing little urine. Call for urgent help, prevent a fall and report the trend. Avoid forcing oral intake in someone who cannot swallow safely.",
+      "Use trends and symptoms to judge urgency. The safest route and amount of replacement depend on the patient and authorized plan."
+    ],
+    ar: [
+      "يحدث التجفاف عندما يتجاوز فقد الماء مدخوله. قد تسهم الحمى والقيء والإسهال وصعوبة الحصول على الشراب. لا يدل جفاف الفم أو البول الداكن وحده على السبب. قيّم المدخول والفقد الحديثين وكمية البول والدوار واليقظة وتغير الوزن والعلامات الحيوية.",
+      "قدّم السوائل الفموية فقط إن وافقت خطتي البلع والسوائل. راجع الإماهة الموصوفة وسجّل المدخول والفقد الفعليين وأعد تقييم الاستجابة. قد يستدعي استمرار الفقد تقييم الشوارد ووظيفة الكلى.",
+      "أصبح مريض مصاب بالإسهال مشوشًا وقارب الإغماء وقلّ بوله. اطلب مساعدة عاجلة وامنع السقوط وأبلغ عن اتجاه التغير. تجنّب إجبار من لا يستطيع البلع بأمان على الشرب.",
+      "استند إلى الأعراض والاتجاهات لتحديد الاستعجال. يعتمد طريق التعويض وكميته على حالة المريض والخطة المعتمدة."
+    ]
+  },
+  constipation: {
+    en: [
+      "Constipation can involve hard stools, difficult passage, infrequent stools or a feeling of incomplete emptying. Ask what is usual for this patient. Look for contributing medicines, reduced mobility, low intake and lack of privacy or toilet access.",
+      "Review the stool record, fluid and food plan, activity and abdominal symptoms. Support safe toileting and options specified in the care plan. Discuss prescribed laxatives and their effect with your supervisor. Document stool consistency and ease of passage as well as frequency.",
+      "A patient with several days without stool now has vomiting, progressive distension and severe pain. Seek urgent assessment before giving routine constipation treatment. Report recent stool and flatus if known.",
+      "Change from baseline matters. Severe pain, vomiting, bleeding or failure to pass gas with distension warrants assessment."
+    ],
+    ar: [
+      "قد يتضمن الإمساك برازًا صلبًا أو صعوبة في إخراجه أو قلة التبرز أو شعورًا بعدم الإفراغ. اسأل عمّا هو معتاد للمريض. تحرَّ الأدوية وقلة الحركة وضعف المدخول وغياب الخصوصية أو صعوبة الوصول للمرحاض.",
+      "راجع سجل البراز وخطتي السوائل والغذاء والنشاط والأعراض البطنية. ادعم استخدام المرحاض بأمان والخيارات المحددة في الخطة. ناقش الملينات الموصوفة وأثرها مع المشرف. وثّق القوام وسهولة الإخراج إلى جانب التكرار.",
+      "لم يتبرز مريض منذ أيام وظهر قيء وتمدد بطني متزايد وألم شديد. اطلب تقييمًا عاجلًا قبل إعطاء علاج الإمساك المعتاد. أبلغ عن آخر براز وغازات إن عُرفا.",
+      "يهم التغير عن المعتاد. يستدعي الألم الشديد أو القيء أو النزف أو انقطاع الغازات مع التمدد تقييمًا."
+    ]
+  },
+  edema: {
+    en: [
+      "Edema is excess fluid in tissues. It may result from raised vascular pressure, impaired lymph drainage, inflammation or lower plasma protein. Look at location, symmetry, onset and whether pressure leaves a temporary indentation. Some edema does not pit.",
+      "Observe skin condition, discomfort, mobility and relevant symptoms. Compare with the other limb and earlier measurements where appropriate. Check weight, breathing and fluid trends when systemic retention is suspected. Protect vulnerable skin and follow the authorized plan for positioning or compression.",
+      "A patient develops new swelling and pain in one calf. Promptly report it for assessment and avoid massaging the limb. If chest pain or breathlessness develops, activate emergency help.",
+      "Differentiate new unilateral swelling from bilateral or generalized swelling. Report the pattern and associated symptoms without assigning a cause on appearance alone."
+    ],
+    ar: [
+      "الوذمة زيادة السوائل في الأنسجة. قد تنتج عن ارتفاع الضغط الوعائي أو ضعف التصريف اللمفي أو الالتهاب أو نقص بروتينات البلازما. لاحظ الموضع والتماثل والبداية وما إذا ترك الضغط انطباعًا مؤقتًا. بعض الوذمات لا تترك انطباعًا.",
+      "راقب الجلد والانزعاج والحركة والأعراض المرتبطة. قارن بالطرف الآخر والقياسات السابقة عند الاقتضاء. راجع الوزن والتنفس واتجاه السوائل عند الاشتباه بالاحتباس العام. احمِ الجلد الضعيف واتبع الخطة المعتمدة للوضعية أو الضغط العلاجي.",
+      "ظهر تورم وألم جديدان في ربلة واحدة. أبلغ سريعًا للتقييم وتجنّب تدليك الطرف. فعّل الطوارئ عند ظهور ألم الصدر أو ضيق النفس.",
+      "ميّز التورم الجديد أحادي الجانب من التورم الثنائي أو العام. أبلغ عن النمط والأعراض المصاحبة دون تحديد السبب من المظهر وحده."
+    ]
+  },
+  heartfailure: {
+    en: [
+      "In heart failure, impaired filling or pumping limits the heart’s ability to meet the body’s needs. Congestion can cause breathlessness, difficulty lying flat or swelling. Low output may cause fatigue, cool extremities or reduced urine output.",
+      "Compare breathing, edema, activity tolerance and weight with baseline. Use consistent conditions for ordered daily weights. Review fluid balance, relevant medicines and their effects. Teach the patient which changes to report and check that they understand the follow-up plan.",
+      "A patient with heart failure develops sudden breathlessness at rest and increasing work of breathing. Activate urgent help according to local policy and report the symptoms, saturation and oxygen support, blood pressure and recent fluid trends.",
+      "Look for both congestion and poor perfusion. A change from baseline can be more informative than one isolated observation."
+    ],
+    ar: [
+      "في قصور القلب يحد اضطراب الامتلاء أو الضخ من قدرة القلب على تلبية احتياجات الجسم. قد يسبب الاحتقان ضيق النفس أو صعوبة الاستلقاء أو التورم. وقد يسبب انخفاض النتاج التعب وبرودة الأطراف أو قلة البول.",
+      "قارن التنفس والوذمة وتحمل النشاط والوزن بالحالة الأساسية. استخدم ظروفًا متسقة عند الوزن اليومي المطلوب. راجع توازن السوائل والأدوية ذات الصلة وأثرها. علّم المريض التغيرات التي يجب الإبلاغ عنها وتحقق من فهم خطة المتابعة.",
+      "ظهر ضيق نفس مفاجئ في الراحة وزيادة في جهد التنفس لدى مريض بقصور القلب. فعّل المساعدة العاجلة حسب السياسة وأبلغ عن الأعراض والتشبع ودعم الأكسجين والضغط واتجاهات السوائل الأخيرة.",
+      "تحرَّ الاحتقان وضعف التروية معًا. قد يكون التغير عن الحالة الأساسية أغنى بالمعلومات من ملاحظة منفردة."
+    ]
+  },
+  copdbasic: {
+    en: [
+      "Chronic obstructive pulmonary disease causes persistent airflow limitation. Chronic bronchitis and emphysema can contribute. Breathlessness, cough and sputum are common. An exacerbation is worsening beyond the person’s usual variation and can follow infection or another trigger.",
+      "Ask about baseline activity and symptoms, inhaler use and prescribed oxygen. Monitor breathing effort, alertness and saturation against the prescribed target. Check inhaler technique and support smoking cessation and pulmonary rehabilitation referrals where appropriate.",
+      "A patient develops increased sputum and breathlessness and is becoming drowsy. Seek urgent help. Report baseline, oxygen device and current symptoms. Follow the acute pathway and the ordered oxygen target.",
+      "A saturation reading does not measure carbon dioxide. Review alertness and ventilation alongside oxygenation."
+    ],
+    ar: [
+      "يؤدي مرض الانسداد الرئوي المزمن إلى محدودية مستمرة في تدفق الهواء. قد يسهم التهاب القصبات المزمن والنفاخ الرئوي. يشيع ضيق النفس والسعال والبلغم. التفاقم زيادة تتجاوز التغير المعتاد للمريض وقد يتبع عدوى أو محفزًا آخر.",
+      "اسأل عن النشاط والأعراض المعتادة واستخدام البخاخ والأكسجين الموصوف. راقب الجهد واليقظة والتشبع مقارنة بالهدف الموصوف. تحقّق من تقنية البخاخ وادعم الإقلاع عن التدخين والإحالة للتأهيل الرئوي عند الاقتضاء.",
+      "ازداد البلغم وضيق النفس لدى مريض وأخذ يشعر بالنعاس. اطلب مساعدة عاجلة وأبلغ عن حالته المعتادة وجهاز الأكسجين والأعراض الحالية. اتبع مسار التفاقم والهدف الموصوف للأكسجين.",
+      "لا يقيس التشبع ثاني أكسيد الكربون. راجع اليقظة والتهوية مع الأكسجة."
+    ]
+  },
+  vomiting: {
+    en: [
+      "Nausea is the sensation of needing to vomit. Vomiting can arise from infection, medicines, pregnancy, surgery or gastrointestinal and neurologic conditions. Ask about onset, frequency, triggers, contents, pain and whether the patient can keep down fluids and prescribed medicines.",
+      "Assess alertness, aspiration risk, fluid balance and vital signs. Record the amount and appearance when possible. Give supportive and prescribed care within your role and reassess. Blood or coffee-ground material, severe pain, progressive distension or signs of poor perfusion require prompt assessment.",
+      "A postoperative patient has repeated vomiting, abdominal swelling and worsening pain. Protect the airway, call for review and report the timing, output and recent medicines. Check the oral intake and treatment orders before proceeding.",
+      "Identify the risk from vomiting and what may be driving it. Document response to antiemetics and ongoing losses."
+    ],
+    ar: [
+      "الغثيان شعور بالرغبة في القيء. وقد ينشأ القيء عن العدوى أو الأدوية أو الحمل أو الجراحة أو اضطرابات الجهاز الهضمي والجهاز العصبي. اسأل عن البداية والتكرار والمحفزات والمحتوى والألم وقدرة المريض على الاحتفاظ بالسوائل والأدوية الموصوفة.",
+      "قيّم اليقظة وخطر الاستنشاق الرئوي وتوازن السوائل والعلامات الحيوية. سجّل الكمية والمظهر إن أمكن. قدم الرعاية الداعمة والموصوفة ضمن دورك وأعد التقييم. يستلزم الدم أو مظهر تفل القهوة أو الألم الشديد أو التمدد المتزايد أو علامات ضعف التروية تقييمًا سريعًا.",
+      "لدى مريض بعد الجراحة قيء متكرر وانتفاخ بطني وألم متزايد. احمِ مجرى الهواء واطلب المراجعة وأبلغ عن التوقيت والمطروح والأدوية الأخيرة. راجع أوامر التناول الفموي والعلاج قبل الاستمرار.",
+      "حدّد خطر القيء وسببه المحتمل. وثّق الاستجابة لمضادات القيء والفقد المستمر."
+    ]
+  },
+  "bls-recognition": {
+    en: [
+      "Check scene safety, then assess responsiveness. In an adult who is unresponsive and has absent or abnormal breathing, including gasping, suspect cardiac arrest. A health professional trained to check a pulse should assess breathing and pulse together and take no more than 10 seconds to decide.",
+      "Call for emergency help and send someone for the AED. Begin CPR when there is no definite pulse, following the applicable age-specific algorithm. Assign clear tasks so the team can activate help, start compressions and bring the AED in parallel.",
+      "A patient collapses and makes occasional gasping sounds. Recognize the gasps as abnormal breathing. Activate the response and begin compressions if there is no definite pulse. Do not wait for the monitor to confirm arrest.",
+      "The recognition checks should lead directly to action. Gasping can occur during cardiac arrest."
+    ],
+    ar: [
+      "تحقّق من سلامة المكان ثم افحص الاستجابة. اشتبه بتوقف القلب عند بالغ غير مستجيب وتنفسه غائب أو غير طبيعي، بما فيه الشهقات الاحتضارية. يقيّم الممارس المدرّب التنفس والنبض معًا ويستغرق في القرار مدة لا تتجاوز عشر ثوانٍ.",
+      "فعّل الطوارئ واطلب من شخص إحضار مزيل الرجفان الآلي. ابدأ الإنعاش إذا لم تجد نبضًا مؤكدًا واتبع خوارزمية الفئة العمرية. حدّد المهام بوضوح لتنفيذ طلب المساعدة والضغطات وإحضار الجهاز بالتوازي.",
+      "انهار مريض وأصدر شهقات متقطعة. تعرّف عليها بوصفها تنفسًا غير طبيعي. فعّل الاستجابة وابدأ الضغطات إذا لم تجد نبضًا مؤكدًا. لا تنتظر تأكيد التوقف من الشاشة.",
+      "ينبغي أن يقود التقييم مباشرة إلى العمل. قد تحدث الشهقات الاحتضارية أثناء توقف القلب."
+    ]
+  },
+  "bls-adult-cpr": {
+    en: [
+      "Place the heel of one hand on the lower half of the adult sternum and the other hand on top. With straight arms and shoulders over the hands, compress at 100–120 per minute and to a depth of at least 5 cm while avoiding more than 6 cm.",
+      "Allow full recoil after each compression and minimize pauses. If two rescuers are available, plan to change compressors about every two minutes or sooner if fatigued. Coordinate the change with an existing brief pause. Start CPR promptly and use a firm surface where feasible.",
+      "During practice a rescuer leans on the chest between compressions and slows as they tire. Give specific feedback about recoil and rate and organize a change of compressor without adding an avoidable interruption.",
+      "Good compressions require the correct position, rate and depth, full recoil and minimal interruptions."
+    ],
+    ar: [
+      "ضع كعب يدك على النصف السفلي من قص البالغ وضع الأخرى فوقها. مع استقامة الذراعين ووجود الكتفين فوق اليدين، اضغط بمعدل 100–120 في الدقيقة وبعمق لا يقل عن 5 cm مع تجنّب تجاوز 6 cm.",
+      "اسمح بارتداد الصدر كاملًا بعد كل ضغطة وقلّل التوقف. عند توفر منقذين، اتفقا على تبديل من يقوم بالضغط كل دقيقتين تقريبًا أو أبكر عند التعب. نسّقا التبديل مع توقف قصير مطلوب أصلًا. ابدأ الإنعاش سريعًا واستخدم سطحًا ثابتًا إن أمكن.",
+      "أثناء التدريب اتكأ المنقذ على الصدر بين الضغطات وتباطأ مع التعب. أعطِ ملاحظات محددة عن الارتداد والمعدل ونسّق تبديل المنقذ دون إضافة توقف غير لازم.",
+      "تتطلب الضغطات الجيدة موضعًا ومعدلًا وعمقًا صحيحين وارتدادًا كاملًا وأقل قدر من الانقطاع."
+    ]
+  },
+  "bls-breaths": {
+    en: [
+      "For trained providers performing adult CPR without an advanced airway, give 30 compressions followed by two breaths. Open the airway using a method appropriate to the situation and use an approved barrier or bag-mask device as trained. Give each breath over about one second, just until the chest visibly rises.",
+      "Avoid forceful or excessive breaths and keep the interruption brief. If the chest does not rise, reposition the airway and check the seal before attempting the next breath. Resume compressions promptly. Pediatric ratios and advanced-airway ventilation follow their own algorithms.",
+      "During a simulation the first breath produces no visible rise. Correct head position and mask seal, attempt the next breath and resume compressions. Arrange additional trained help rather than allowing repeated attempts to prolong the pause.",
+      "For adult CPR without an advanced airway, remember 30 to 2 and visible chest rise with minimal interruption."
+    ],
+    ar: [
+      "لدى البالغ دون مجرى هوائي متقدم، يعطي الممارس المدرب 30 ضغطة ثم نفسين. افتح مجرى الهواء بالطريقة المناسبة للحالة واستخدم حاجزًا معتمدًا أو كيسًا وقناعًا حسب التدريب. أعطِ كل نفس خلال ثانية تقريبًا حتى ترى ارتفاع الصدر.",
+      "تجنّب الأنفاس القوية أو المفرطة وأبقِ التوقف قصيرًا. إذا لم يرتفع الصدر فأعد ضبط فتح مجرى الهواء وإحكام القناع قبل النفس التالي. استأنف الضغطات سريعًا. للأطفال والمجرى الهوائي المتقدم خوارزميات خاصة.",
+      "في المحاكاة لم يرفع النفس الأول الصدر بوضوح. صحّح وضع الرأس وإحكام القناع وحاول النفس التالي ثم استأنف الضغطات. نسّق مساعدة مدربة إضافية كي لا تطيل المحاولات المتكررة التوقف.",
+      "تذكّر 30 إلى 2 للبالغ دون مجرى متقدم وارتفاع الصدر المرئي مع أقل قدر من الانقطاع."
+    ]
+  },
+  "bls-aed": {
+    en: [
+      "Turn on the AED as soon as it arrives and follow its prompts. Expose the chest, dry pad sites if needed and attach pads as shown on the device. If another rescuer is present, continue compressions during preparation when safe.",
+      "Clear the patient during rhythm analysis and shock delivery. Confirm nobody is touching them. After a shock or a no-shock prompt, resume CPR promptly unless the patient shows clear signs of life. Follow the next prompts and clinical team instructions.",
+      "One rescuer attaches pads while another compresses. As the AED announces analysis, call “clear” and verify everyone has stopped touching the patient. Restart compressions promptly after the device directs you to do so.",
+      "Apply the AED early. Limit pauses to those needed for analysis and shock delivery and keep everyone clear at those times."
+    ],
+    ar: [
+      "شغّل مزيل الرجفان الخارجي الآلي عند وصوله واتبع توجيهاته. اكشف الصدر وجفف مواضع اللصقات عند الحاجة وضعها حسب الرسم. مع وجود منقذ آخر، استمر بالضغطات أثناء التجهيز متى كان آمنًا.",
+      "أبعد الجميع عن المريض أثناء تحليل النظم وتوصيل الصدمة. تأكّد من عدم ملامسته. استأنف الإنعاش سريعًا بعد الصدمة أو رسالة عدم التوصية بها ما لم تظهر علامات حياة واضحة. اتبع التعليمات التالية وتوجيهات الفريق.",
+      "يضع منقذ اللصقات بينما يجري آخر الضغطات. مع إعلان الجهاز بدء التحليل اطلب الابتعاد وتأكد من توقف الجميع عن اللمس. عاود الضغطات بسرعة عندما يوجّهك الجهاز.",
+      "استخدم الجهاز مبكرًا. احصر التوقف فيما يلزم للتحليل والصدمة وأبعد الجميع خلالهما."
+    ]
+  },
+  "bls-child": {
+    en: [
+      "For child CPR, compress the lower half of the sternum with one or two hands as needed for the child’s size. Aim for 100–120 compressions per minute and approximately one-third of the chest depth, about 5 cm in a child. Allow full chest recoil.",
+      "Provide effective breaths as trained. Without an advanced airway, use 30 compressions to two breaths for a single rescuer and 15 to two for two trained rescuers. Call for help and use an AED as soon as possible according to the pediatric algorithm.",
+      "Two providers are performing CPR on a child. Agree who compresses, who ventilates and who will obtain the AED. Time pauses for ventilation and coordinate changes so compressions resume promptly.",
+      "Remember the child’s depth, full recoil and the change in compression-to-breath ratio when a second trained rescuer joins."
+    ],
+    ar: [
+      "في إنعاش الطفل اضغط على النصف السفلي من القص بيد أو يدين حسب حجمه. استهدف 100–120 ضغطة في الدقيقة وبعمق نحو ثلث الصدر، أي قرابة 5 cm لدى الطفل. اسمح بالارتداد الكامل.",
+      "قدّم أنفاسًا فعالة حسب التدريب. دون مجرى متقدم، تكون النسبة 30 ضغطة إلى نفسين لمنقذ واحد و15 إلى نفسين لمنقذين مدرّبين. اطلب المساعدة واستخدم مزيل الرجفان بأسرع ما يمكن حسب خوارزمية الأطفال.",
+      "ينعش ممارسان طفلًا. اتفقا على من يضغط ومن يهوّي ومن سيحضر الجهاز. نسّقا توقفات التهوية والتبديل لاستئناف الضغطات سريعًا.",
+      "تذكّر عمق ضغطات الطفل والارتداد الكامل وتغيّر نسبة الضغطات للأنفاس عند انضمام منقذ مدرّب ثانٍ."
+    ]
+  },
+  "bls-infant": {
+    en: [
+      "For infant CPR outside the delivery-room newborn algorithm, compress the sternum at 100–120 per minute to about one-third of chest depth, approximately 4 cm. The current AHA guideline uses the heel of one hand or the two-thumb encircling-hands technique. Permit full recoil.",
+      "Provide breaths sufficient for visible chest rise and minimize pauses. Without an advanced airway, use 30 to two for one rescuer and 15 to two for two trained rescuers. Obtain help and an AED promptly and follow the infant algorithm.",
+      "In practice the compressions are shallow and recoil is incomplete. Adjust the technique and use feedback if available. Coordinate changes in roles and resume compressions promptly after breaths.",
+      "Infant depth is about 4 cm. Use the recommended compression technique and distinguish infant BLS from resuscitation immediately after birth."
+    ],
+    ar: [
+      "في إنعاش الرضيع خارج خوارزمية حديث الولادة في غرفة الولادة، اضغط القص بمعدل 100–120 في الدقيقة إلى نحو ثلث عمق الصدر، أي قرابة 4 cm. تستخدم إرشادات جمعية القلب الأمريكية الحالية كعب يد واحدة أو تقنية الإبهامين مع إحاطة الصدر باليدين. اسمح بالارتداد الكامل.",
+      "أعطِ أنفاسًا تكفي لارتفاع الصدر وقلّل التوقف. دون مجرى متقدم، استخدم 30 إلى نفسين لمنقذ واحد و15 إلى نفسين لمنقذين مدرّبين. اطلب المساعدة والجهاز سريعًا واتبع خوارزمية الرضيع.",
+      "في التدريب كانت الضغطات سطحية والارتداد ناقصًا. عدّل التقنية واستخدم التغذية الراجعة إذا توفرت. نسّق تبادل الأدوار واستأنف الضغطات سريعًا بعد الأنفاس.",
+      "عمق الرضيع نحو 4 cm. استخدم التقنية الموصى بها وميّز إنعاش الرضيع الأساسي عن الإنعاش مباشرة بعد الولادة."
+    ]
+  },
+  "bls-pediatric-breathing": {
+    en: [
+      "A child or infant with a definite pulse and inadequate breathing needs assisted ventilation. For trained providers, give one breath every two to three seconds and check for chest rise. Reassess pulse according to the pediatric pathway. Start CPR if the pulse is lost or if the algorithm’s low-heart-rate criteria are met despite adequate oxygenation and ventilation.",
+      "For pediatric cardiac arrest, apply an AED promptly. Use pediatric attenuation if available and appropriate for the child and device. If unavailable, follow the guideline and device instructions. Place pads so that they do not touch each other.",
+      "A small child’s pads would overlap in the usual position. Follow the device’s alternate placement instructions and confirm they do not touch. Keep everyone clear for analysis and shocks and resume CPR promptly afterward.",
+      "Confirm the pulse and breathing status to select rescue breathing or CPR. Use an AED promptly when cardiac arrest is identified."
+    ],
+    ar: [
+      "يحتاج الطفل أو الرضيع ذو النبض المؤكد والتنفس غير الكافي إلى تهوية مساعدة. يعطي الممارس المدرّب نفسًا كل ثانيتين إلى ثلاث ويتحقق من ارتفاع الصدر. أعد تقييم النبض وفق مسار الأطفال. ابدأ الإنعاش عند زوال النبض أو تحقق معايير بطء القلب في الخوارزمية رغم كفاية الأكسجة والتهوية.",
+      "في توقف قلب الطفل استخدم مزيل الرجفان سريعًا. استخدم مخفّض طاقة الأطفال إذا توفر وناسب الطفل والجهاز. إن لم يتوفر فاتبع الإرشادات وتعليمات الجهاز. ضع اللصقات دون أن تتلامس.",
+      "قد تتداخل لصقات طفل صغير في الوضع المعتاد. اتبع تعليمات الوضع البديل للجهاز وتأكد من عدم التلامس. أبعد الجميع أثناء التحليل والصدمات واستأنف الإنعاش سريعًا بعد ذلك.",
+      "تحقق من النبض والتنفس لاختيار التنفس الإنقاذي أو الإنعاش. استخدم الجهاز فور التعرف على التوقف القلبي."
+    ]
+  },
+  "bls-choking-adult": {
+    en: [
+      "Assess whether the person can cough effectively, speak or breathe. Encourage effective coughing and watch for deterioration. With severe obstruction, activate help and use cycles of five back blows followed by five abdominal thrusts for a responsive adult or child. Use chest thrusts instead of abdominal thrusts when indicated, such as in late pregnancy.",
+      "If the person becomes unresponsive, lower them safely and begin CPR starting with compressions. Look for an object when opening the airway for breaths and remove it only if visible and accessible. Avoid blind finger sweeps.",
+      "A diner stops speaking and can no longer cough effectively. Ask someone to call emergency services and begin the severe choking sequence. If the person becomes unresponsive, transition to CPR.",
+      "Effective coughing, severe obstruction and unresponsiveness each require a different response."
+    ],
+    ar: [
+      "قيّم قدرة المصاب على السعال بفعالية أو الكلام أو التنفس. شجّع السعال الفعال وراقب التدهور. عند الانسداد الشديد فعّل المساعدة وبدّل بين خمس ضربات ظهر وخمس دفعات بطنية لدى البالغ أو الطفل المستجيب. استخدم دفعات صدرية بدل البطنية عند الحاجة مثل أواخر الحمل.",
+      "إذا فقد المصاب الاستجابة فأنزله بأمان وابدأ الإنعاش بالضغطات. تحرَّ جسمًا غريبًا عند فتح مجرى الهواء للأنفاس وأزله فقط إذا كان مرئيًا ويمكن الوصول إليه. تجنّب المسح الأعمى بالإصبع.",
+      "توقف شخص أثناء تناول الطعام عن الكلام وعجز عن السعال بفعالية. اطلب من شخص الاتصال بالطوارئ وابدأ تسلسل الاختناق الشديد. انتقل إلى الإنعاش عند فقد الاستجابة.",
+      "يتطلب السعال الفعال والانسداد الشديد وفقد الاستجابة إجراءات مختلفة."
+    ]
+  },
+  "bls-choking-infant": {
+    en: [
+      "In an infant who cannot cry or cough effectively because of severe obstruction, call for help. With the infant supported and the head lower than the chest, give five back blows followed by five chest thrusts. Repeat while responsive until the obstruction clears or the infant becomes unresponsive.",
+      "Support the head and neck during position changes. Do not use abdominal thrusts in infants. If the infant becomes unresponsive, begin CPR starting with compressions. Look for and remove a visible, accessible object when opening the airway for breaths.",
+      "During feeding an infant becomes silent and cannot breathe effectively. Activate help and use the infant choking sequence. If responsiveness is lost, switch to infant CPR rather than continuing the responsive-infant sequence.",
+      "For severe obstruction with responsiveness, remember five back blows and five chest thrusts. Reassess responsiveness continuously."
+    ],
+    ar: [
+      "عند انسداد شديد يمنع الرضيع من البكاء أو السعال بفعالية، اطلب المساعدة. اسند الرضيع وأبقِ رأسه أخفض من صدره وأعطه خمس ضربات ظهر تتبعها خمس دفعات صدرية. كرّر ما دام مستجيبًا حتى زوال الانسداد أو فقد الاستجابة.",
+      "اسند الرأس والعنق عند تغيير الوضعية. لا تستخدم دفعات بطنية للرضيع. عند فقد الاستجابة ابدأ الإنعاش بالضغطات. تحرَّ جسمًا مرئيًا يمكن الوصول إليه وأزله عند فتح مجرى الهواء للأنفاس.",
+      "أثناء الرضاعة صمت الرضيع وعجز عن التنفس بفعالية. فعّل المساعدة واتبع تسلسل اختناق الرضيع. إذا فقد الاستجابة فانتقل إلى إنعاش الرضيع بدل متابعة تسلسل المستجيب.",
+      "عند الانسداد الشديد مع الاستجابة، تذكّر خمس ضربات ظهر وخمس دفعات صدرية. أعد تقييم الاستجابة باستمرار."
+    ]
   }
 };
 

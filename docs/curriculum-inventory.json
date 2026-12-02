@@ -566,12 +566,12 @@
     "subject": "conditions",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 136,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/diabetes.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "hypertension",
@@ -580,12 +580,12 @@
     "subject": "conditions",
     "baselineWords": 81,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 123,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/highbloodpressure.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "asthma",
@@ -594,12 +594,12 @@
     "subject": "conditions",
     "baselineWords": 82,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 130,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/asthma.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "pneumonia",
@@ -608,12 +608,12 @@
     "subject": "conditions",
     "baselineWords": 92,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 127,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/pneumonia.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "uti",
@@ -622,12 +622,12 @@
     "subject": "conditions",
     "baselineWords": 110,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 129,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/uti/hcp/clinical-guidance/culture-stewardship-without-catheter.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "anemia",
@@ -636,12 +636,12 @@
     "subject": "conditions",
     "baselineWords": 81,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 130,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/anemia.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "dehydration",
@@ -650,12 +650,12 @@
     "subject": "conditions",
     "baselineWords": 98,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/dehydration.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "constipation",
@@ -664,12 +664,12 @@
     "subject": "conditions",
     "baselineWords": 101,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "temp",
@@ -762,12 +762,12 @@
     "subject": "assessment2",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 130,
+    "arabicExpansion": true,
     "reference": "https://www.nhs.uk/conditions/oedema/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "conscious",
@@ -2232,12 +2232,12 @@
     "subject": "conditions",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 130,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/heartfailure.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "copdbasic",
@@ -2246,12 +2246,12 @@
     "subject": "conditions",
     "baselineWords": 99,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 114,
+    "arabicExpansion": true,
     "reference": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "vomiting",
@@ -2260,12 +2260,12 @@
     "subject": "conditions",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 133,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/nauseaandvomiting.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "common conditions expansion drafted"
   },
   {
     "id": "medforms",
@@ -2526,12 +2526,12 @@
     "subject": "bls",
     "baselineWords": 132,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 135,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "bls-adult-cpr",
@@ -2540,12 +2540,12 @@
     "subject": "bls",
     "baselineWords": 127,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 139,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "bls-breaths",
@@ -2554,12 +2554,12 @@
     "subject": "bls",
     "baselineWords": 131,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 144,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "bls-aed",
@@ -2568,12 +2568,12 @@
     "subject": "bls",
     "baselineWords": 129,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 134,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "bls-child",
@@ -2582,12 +2582,12 @@
     "subject": "bls",
     "baselineWords": 119,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 135,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "bls-infant",
@@ -2596,12 +2596,12 @@
     "subject": "bls",
     "baselineWords": 131,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 130,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "bls-pediatric-breathing",
@@ -2610,12 +2610,12 @@
     "subject": "bls",
     "baselineWords": 148,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 150,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "bls-choking-adult",
@@ -2624,12 +2624,12 @@
     "subject": "bls",
     "baselineWords": 147,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 131,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "bls-choking-infant",
@@ -2638,12 +2638,12 @@
     "subject": "bls",
     "baselineWords": 134,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 135,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "resuscitation expansion drafted"
   },
   {
     "id": "acls-overview",
