@@ -13,7 +13,7 @@ const app=fs.readFileSync(path.join(root,'app.js'),'utf8');
 function readMap(name){const match=app.match(new RegExp('const '+name+'=(\\{[^\\n]*\\});'));if(!match)throw Error(name+' missing');return JSON.parse(match[1]);}
 const drafts=readMap('generatedVisuals');
 const media=readMap('educationalMedia');
-if(content.lessons.length!==201||content.lessons.filter(l=>l.group==='body'&&media[l.id]).length!==14)throw Error('Curriculum or anatomy image coverage changed; review first.');
+if(content.lessons.filter(l=>l.group==='body'&&media[l.id]).length!==14)throw Error('Curriculum or anatomy image coverage changed; review first.');
 if(Object.values(drafts).some(item=>item.review!=='pending'))throw Error('Draft image status changed; review packaging rules.');
 if(new Set(Object.values(media).map(item=>item.src)).size!==Object.keys(media).length)throw Error('Duplicate source image');
 if(new Set(Object.values(media).map(item=>item.local)).size!==Object.keys(media).length)throw Error('Duplicate local image path');

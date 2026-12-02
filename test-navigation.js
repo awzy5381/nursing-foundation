@@ -246,3 +246,20 @@ tap(run("importedBank[0].question[1][importedBank[0].question[2]]"));assert.ok(w
 assert.ok(run("state.practiceAnswers['nf-1']"));assert.ok(walk(fullMain).some(n=>n.textContent==='Similar questions'));tap('Practice all 3 similar questions');assert.equal(run('quizMode'),'all-practice');assert.ok(run('quizIds.every(id=>id!==\'nf-1\')'));tap('Return to original question');assert.equal(run('quizMode'),'imported-bank');assert.equal(run('quizIndex'),0);assert.ok(run('selected!==null'));tap('Next question →');assert.equal(run('quizIndex'),1);assert.equal(run('hintKey'),'');
 run('snleAcknowledged=true; practiceHome()');tap('Review flagged questions (1)');assert.equal(run("quizIds[0]"),'nf-1');tap('Flagged ✓');assert.ok(!run("state.flagged.includes('nf-1')"));
 console.log('PASS: expanded bank navigation, flag persistence, pre-answer clue highlighting, report email, concept explanation, related practice and return');
+
+check("changeStage('y1')");
+const fundamentals = walk(main).find(node => node.className?.includes('subject-card') &&
+  walk(node).some(child => child.textContent === 'Nursing fundamentals'));
+assert.ok(fundamentals, 'Year 1 nursing fundamentals subject');
+const openFundamentals = walk(fundamentals).find(node => node.tagName === 'button' &&
+  node.textContent === 'View lessons');
+assert.ok(openFundamentals, 'Year 1 nursing fundamentals lesson list');
+openFundamentals.click();
+click('The nursing process (ADPIE)');
+assert.equal(check('current'), 'adpie');
+assert.ok(walk(main).some(node => node.textContent === 'Full Lesson'));
+click('Try a question');
+assert.equal(check('quizIds[0]'), 'adpie');
+click('Compare the patient’s tolerance with the planned outcome');
+assert.ok(check('state.answers.adpie'));
+console.log('PASS: new Year 1 lesson opens through its subject and saves quiz progress');

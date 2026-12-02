@@ -2812,5 +2812,61 @@
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
     "expansionStatus": "new graduate transition and resuscitation expansion drafted"
+  },
+  {
+    "id": "adpie",
+    "title": "The nursing process (ADPIE)",
+    "year": "y1",
+    "subject": "basics",
+    "baselineWords": 0,
+    "baselineTeachingPoints": 0,
+    "englishWordsAdded": 185,
+    "arabicExpansion": true,
+    "reference": "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process",
+    "previousClinicalReview": null,
+    "previousImageStatus": null,
+    "expansionStatus": "new nursing fundamentals lesson drafted"
+  },
+  {
+    "id": "nursing-diagnosis",
+    "title": "Nursing diagnoses and clinical cues",
+    "year": "y1",
+    "subject": "basics",
+    "baselineWords": 0,
+    "baselineTeachingPoints": 0,
+    "englishWordsAdded": 178,
+    "arabicExpansion": true,
+    "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK610818/",
+    "previousClinicalReview": null,
+    "previousImageStatus": null,
+    "expansionStatus": "new nursing fundamentals lesson drafted"
+  },
+  {
+    "id": "care-planning",
+    "title": "Writing and evaluating a nursing care plan",
+    "year": "y1",
+    "subject": "basics",
+    "baselineWords": 0,
+    "baselineTeachingPoints": 0,
+    "englishWordsAdded": 176,
+    "arabicExpansion": true,
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+    "previousClinicalReview": null,
+    "previousImageStatus": null,
+    "expansionStatus": "new nursing fundamentals lesson drafted"
+  },
+  {
+    "id": "health-history",
+    "title": "Taking a focused health history",
+    "year": "y1",
+    "subject": "basics",
+    "baselineWords": 0,
+    "baselineTeachingPoints": 0,
+    "englishWordsAdded": 159,
+    "arabicExpansion": true,
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/12-3-collection-of-assessment-data",
+    "previousClinicalReview": null,
+    "previousImageStatus": null,
+    "expansionStatus": "new nursing fundamentals lesson drafted"
   }
 ]

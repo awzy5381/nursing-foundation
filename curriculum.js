@@ -2823,6 +2823,62 @@ const curriculum = {
       "اختلف الوقت بين الشاشة والسجل الورقي. طابقه بالمصادر الموثقة المتاحة حسب السياسة واذكر ما بقي غير مؤكد. لا تختلق وقتًا لاستكمال النموذج.",
       "يدعم السجل التسليم السريري، وتستخلص مراجعة الحدث تحسينات محددة."
     ]
+  },
+  "adpie": {
+    "en": [
+      "A complete nursing assessment combines subjective information, such as pain or dizziness, with objective information, such as observed gait or measured vital signs. Group related cues and clarify missing or conflicting data. A nursing diagnosis describes a response or vulnerability that nursing care can address. For example, impaired mobility describes a functional problem and can apply across several medical conditions.",
+      "Planning sets a patient-centered outcome and selects interventions with rationales. Implementation includes checking prerequisites, performing or coordinating the intervention within scope and documenting what happened. During evaluation, compare the patient’s actual response with the planned outcome and record whether it was met, partially met or unmet. Revise the assessment, goal or intervention when the findings warrant it.",
+      "A patient recovering from surgery hopes to transfer to a chair. They report dizziness at the bed edge. Help them into a safe position, notify your supervisor and document the findings. Reassess before mobilizing again, and change the level of assistance or timing with the team.",
+      "Evaluation answers whether the outcome was achieved. If it was not achieved, revisit the cues and contributing factors before repeating the intervention."
+    ],
+    "ar": [
+      "يجمع التقييم التمريضي معلومات ذاتية مثل الألم أو الدوار ومعلومات موضوعية مثل المشية الملحوظة أو العلامات الحيوية المقاسة. اجمع الدلائل المرتبطة واستوضح البيانات الناقصة أو المتعارضة. يصف التشخيص التمريضي استجابة أو قابلية لمشكلة يمكن للرعاية التمريضية التعامل معها. فمثلًا يصف ضعف الحركة مشكلة وظيفية قد ترافق حالات طبية متعددة.",
+      "يحدد التخطيط هدفًا يهم المريض ويختار التدخلات مع مبرراتها. يشمل التنفيذ التحقق من المتطلبات وأداء التدخل أو تنسيقه ضمن الصلاحية وتوثيق ما حدث. في التقويم قارن الاستجابة الفعلية بالنتيجة المخططة وسجّل هل تحققت كليًا أو جزئيًا أو لم تتحقق. راجع التقييم أو الهدف أو التدخل بحسب النتائج.",
+      "يأمل مريض بعد الجراحة الانتقال إلى الكرسي لكنه أبلغ عن دوار عند حافة السرير. ساعده في اتخاذ وضع آمن وأبلغ المشرف ووثّق النتائج. أعد التقييم قبل التحريك مجددًا وعدّل مستوى المساعدة أو التوقيت مع الفريق.",
+      "يجيب التقويم عمّا إذا تحقق الهدف. إذا لم يتحقق فراجع الدلائل والعوامل المساهمة قبل تكرار التدخل."
+    ]
+  },
+  "nursing-diagnosis": {
+    "en": [
+      "Start with the patient’s concerns and group relevant cues. If the clues conflict, check measurement technique, look at baseline and seek additional assessment. Distinguish the medical condition from the response you are caring for. A patient admitted for pneumonia might need help clearing secretions or may have reduced activity tolerance, depending on their findings.",
+      "For a current problem, connect the response with supported contributors and signs. For a risk diagnosis, list the relevant risk factors without claiming the complication has already happened. Follow the terminology and documentation convention taught by your program or used by the facility. Rank problems by urgency, consequence and the patient’s priorities.",
+      "A patient is unsteady and has received a sedating medicine. In the absence of an injury, address the risk of falling and identify support for mobility. If a fall has occurred and the patient reports severe pain, assess and escalate the possible injury according to the local pathway.",
+      "Choose the diagnosis that fits the cues. Distinguish an existing functional limitation from a potential complication, since each requires a different goal and reassessment."
+    ],
+    "ar": [
+      "ابدأ بمخاوف المريض واجمع الدلائل المرتبطة. إذا تعارضت، تحقّق من تقنية القياس وراجع الحالة الأساسية واطلب تقييمًا إضافيًا. ميّز الحالة الطبية من الاستجابة التي تعتني بها. قد يحتاج مريض منوَّم بسبب التهاب رئوي مساعدة في التخلص من الإفرازات أو يعاني ضعف تحمل النشاط بحسب النتائج.",
+      "في المشكلة الحالية اربط الاستجابة بالعوامل الداعمة والعلامات. وفي تشخيص الخطر اذكر عوامل الخطر دون الادعاء بحدوث المضاعفة. اتبع المصطلحات وطريقة التوثيق المعتمدة في برنامجك أو منشأتك. رتّب المشكلات وفق الاستعجال والعواقب وأولويات المريض.",
+      "مريض غير ثابت الحركة تلقى مهدئًا. عند غياب الإصابة عالج خطر السقوط وحدّد الدعم اللازم للحركة. إذا حدث سقوط وأبلغ المريض عن ألم شديد، قيّم الإصابة المحتملة وصعّد وفق المسار المحلي.",
+      "اختر التشخيص المطابق للدلائل. ميّز القيد الوظيفي الحالي من المضاعفة المحتملة لأن لكل منهما هدفًا وإعادة تقييم مختلفين."
+    ]
+  },
+  "care-planning": {
+    "en": [
+      "Agree on what matters to the patient, their starting ability and realistic support needs. A measurable outcome could be: by the end of the shift, the patient transfers to a chair with the documented level of assistance and without dizziness. The outcome describes an observable result. Preparing the environment and assisting with the transfer are interventions that support it.",
+      "For each intervention, record the action, timing or frequency, any restrictions and the reason for doing it. Consider who will carry it out and what would trigger reassessment. At review, compare actual performance with the target and ask what hindered or helped. Update the goal or intervention, and hand over the new plan to the next clinician.",
+      "A patient can sit independently but still needs help standing and declines transfer due to pain. Document what was achieved, review pain and mobility with the team and agree when to reassess. Preserve assistance and escalation instructions in the handover.",
+      "State the expected behavior, support level and timeframe. Document the actual outcome and what will change if it falls short."
+    ],
+    "ar": [
+      "اتفق على ما يهم المريض وقدرته الابتدائية ومستوى الدعم الواقعي. مثال لهدف قابل للقياس: ينتقل المريض إلى الكرسي بنهاية المناوبة بمستوى المساعدة الموثق ودون دوار. يصف الهدف نتيجة ملحوظة. أما تجهيز المكان والمساعدة على الانتقال فتدخلات تدعم الهدف.",
+      "لكل تدخل سجّل الإجراء والتوقيت أو التكرار والقيود وسبب تنفيذه. فكّر بمن سينفّذه ومتى تلزم إعادة التقييم. قارن الأداء الفعلي بالهدف واسأل عمّا أعاق أو ساعد. حدّث الهدف أو التدخل وسلّم الخطة الجديدة للممارس التالي.",
+      "يستطيع المريض الجلوس بمفرده لكنه يحتاج مساعدة للوقوف ورفض الانتقال بسبب الألم. وثّق ما تحقق وراجع الألم والحركة مع الفريق واتفق على إعادة التقييم. حافظ على تعليمات المساعدة والتصعيد في التسليم.",
+      "اذكر السلوك المتوقع والدعم والإطار الزمني. وثّق النتيجة الفعلية وما سيتغيّر إذا لم تتحقق."
+    ]
+  },
+  "health-history": {
+    "en": [
+      "Confirm identity and introduce the purpose of the interview. Arrange privacy and interpreting support as needed. Begin with an open question, then clarify onset, location, quality, severity, timing, triggers and accompanying symptoms as relevant. Check what the patient has already tried and whether the concern changes their usual activity or sleep.",
+      "Review pertinent diagnoses, previous episodes, recent procedures, medicines and reported allergies. Ask about relevant social or functional factors without assuming the answers. Document direct observations separately from what the patient or caregiver reports. If the patient cannot give a full history, identify the available source and label uncertainty rather than filling gaps.",
+      "During an interview about nausea, the patient suddenly reports new chest pressure and becomes sweaty. Stop the routine interview, summon appropriate help and report the symptoms and timing. Return to the remaining history when clinically safe.",
+      "Open questions help uncover the patient’s concern. Focused questions establish detail, but red flags determine when the interview should pause."
+    ],
+    "ar": [
+      "تحقّق من الهوية وعرّف بهدف المقابلة. رتّب الخصوصية والترجمة عند الحاجة. ابدأ بسؤال مفتوح ثم استوضح البداية والموضع والطبيعة والشدة والتوقيت والمحفزات والأعراض المصاحبة حسب الحاجة. اسأل عمّا جرّبه المريض وهل تغير نشاطه المعتاد أو نومه.",
+      "راجع التشخيصات ذات الصلة والنوبات السابقة والإجراءات الحديثة والأدوية والحساسيات المبلغ عنها. اسأل عن العوامل الاجتماعية أو الوظيفية ذات الصلة دون افتراض الإجابة. وثّق الملاحظات المباشرة منفصلة عن رواية المريض أو مقدم الرعاية. إذا لم يستطع المريض تقديم تاريخ كامل فاذكر المصدر المتاح وما بقي غير مؤكد.",
+      "خلال مقابلة عن الغثيان، أبلغ المريض فجأة عن ضغط صدري جديد وأصبح متعرقًا. أوقف المقابلة الروتينية واطلب المساعدة المناسبة وأبلغ عن الأعراض وتوقيتها. استكمل بقية التاريخ عندما تصبح الحالة آمنة.",
+      "تكشف الأسئلة المفتوحة قلق المريض وتحدّد الأسئلة المركزة التفاصيل، بينما تحدد علامات الخطر متى يجب إيقاف المقابلة."
+    ]
   }
 };
 
