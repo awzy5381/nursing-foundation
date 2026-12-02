@@ -70,7 +70,8 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('.key-points li').count(),3,'three styled key points');
   await visible(page.locator('.reader-context'),'lesson context');
   await visible(page.locator('.next-lesson'),'next lesson preview');
-  await visible(page.locator('.lesson-example'),'lesson example');
+  await visible(page.locator('.lesson-example').filter({has:page.getByRole('heading',{name:'Example',exact:true})}),'lesson example');
+  await visible(page.locator('.lesson-example').filter({has:page.getByRole('heading',{name:'Apply it',exact:true})}),'lesson apply-it section');
   // Returning to the year should preserve the subject and focus the originating lesson.
   await click(page,'← Year lessons');
   await visible(page.locator('#lesson-row-cells'),'originating lesson remains visible');
