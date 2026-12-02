@@ -21,7 +21,7 @@ const lessons=[
 ["priorities","shift","What to do first","Deal with urgent safety concerns before routine work.",["Notice sudden changes in breathing, alertness or circulation.","Call for help using the local procedure.","Routine tasks can wait if a patient's immediate safety is at risk. Once help is on the way, tell the coordinating nurse which routine care will need to be picked up."],"A patient develops sudden breathing difficulty while you are delivering linens: seek help immediately.","Do not try to manage an emergency beyond your training.","specialtyCheck2",["While completing routine observations, you notice another patient suddenly struggling to breathe. What should take priority?",["Finish the observation round before seeking help","Document the symptom and wait for the routine handover","Activate appropriate help for the breathing difficulty"],2,"Immediate breathing concerns take priority over scheduled tasks and paperwork."],"When two routine tasks are due while a patient is becoming unwell, call for help and tell the coordinator which tasks are still outstanding."],
 ["placement","shift","Preparing for clinical placement","A little preparation helps you learn more during your clinical placement.",["Know what you need to learn and who will supervise you. At the start of the shift, name one task you hope to observe or practice and ask when it might fit.","Confirm the placement's own induction requirements, including uniform and equipment.","Think about what you learned without recording patient details."],"At the end of a shift, ask for feedback on one skill you practiced.","Do not store patient names, photos or record numbers in personal study notes.","specialtyCheck3",["Which personal learning note is suitable after a placement?",["An anonymized note about what you learned","A patient chart photo with their name visible","A list of patient record numbers to review at home"],0,"Personal learning notes must protect patient confidentiality."],"Tell your supervisor which part of a skill you have practiced in simulation and which part you would like them to demonstrate first."],
 ["consent","basics","Consent and dignity","Patients have a right to understand and participate in their care.",["Explain the care in language the person understands. Include what the patient can expect to feel and give them time to ask questions.","Check that the person understands the proposed care, seek consent and respect refusal; document as required.","If capacity, consent or immediate safety is uncertain, seek guidance from the responsible clinician."],"Before a bed bath, explain what you will do and offer choices.","Tell the assigned nurse if the patient refuses care; do not pressure them.","nmcCode",["A patient declines a planned bed bath. What response respects their choice?",["Listen to their concern, discuss alternatives and inform the assigned nurse","Proceed because the bath is included in the care plan","Ask again repeatedly until they agree"],0,"A planned task is not a substitute for consent; respect refusal and seek guidance if needed."],"A patient agrees to a wash but asks you to wait until a visitor leaves. Acknowledge the request and agree when to return."],
-["sharps","basics","Sharps safety","Used needles and other sharp objects can cause injuries and transmit infection.",["Put used sharps in the approved puncture-resistant container as soon as possible. Plan where the used sharp will go before opening the sterile package, so disposal is straightforward once the task is done.","Use safety features as trained; do not bend or break used needles.","Immediately report any sharps or blood exposure and follow the workplace assessment procedure."],"Check that a suitable sharps container is available before a supervised procedure.","Avoid recapping used needles. Never reach into a sharps container.","cdcExposure",["After a supervised injection, where should the used sharp be placed?",["On the procedure tray until the next equipment-cleaning round","Directly into the approved puncture-resistant sharps container","In the clinical waste bag after replacing the needle cap"],1,"Prompt disposal in an approved sharps container reduces exposure risk; avoid recapping."],"In a skills lab, check where the sharps bin is and whether there is room to use it before setting out your equipment."],
+["sharps","basics","Sharps safety","Used needles and other sharp objects can cause injuries and transmit infection.",["Put used sharps in the approved puncture-resistant container as soon as possible. Plan where the used sharp will go before opening the sterile package, so disposal is straightforward once the task is done.","Use safety features as trained; do not bend or break used needles.","Immediately report any sharps or blood exposure and follow the workplace assessment procedure."],"Check that a suitable sharps container is available before a supervised procedure.","Avoid recapping used needles. Never reach into a sharps container.","cdcExposure",["After a supervised injection, where should the used sharp be placed?",["On the procedure tray until the next equipment-cleaning round","Directly into the approved puncture-resistant sharps container","In the clinical waste bag after replacing the needle cap"],1,"Place used sharps immediately into a suitable puncture-resistant sharps container at the point of use; do not routinely recap."],"In a skills lab, check where the sharps bin is and whether there is room to use it before setting out your equipment."],
 ["isolation","basics","Understanding isolation signs","Some infections require extra precautions in addition to routine infection prevention.",["Check the door sign and approved instructions before entering. The sign may also tell you what to do with shared equipment after care.","Use the required protection for contact, droplet or airborne precautions.","Ask the supervisor or infection prevention team if the instructions are unclear."],"Before entering a room marked for airborne precautions, check the required respiratory protection.","A surgical mask is not a substitute for a required respirator.","cdcTransmission",["A door sign requires additional respiratory precautions, but you are unsure which protection is needed. What should you do?",["Enter using your usual surgical mask and clarify afterward","Ask the patient whether the additional precautions are still necessary","Clarify the required precautions before entry"],2,"Required protection must be established before exposure; a surgical mask is not a substitute for a required respirator."],"A patient on transmission-based precautions is due to leave for a test. Check what the receiving team needs to know using the facility’s process."],
 ["privacy","basics","Keeping patient information private","Health information should be used only for authorized care and learning.",["Access information only for an authorized purpose and only as needed.","Share relevant information securely with the authorized care team according to policy.","Use fictional or appropriately anonymized learning examples; removing a name alone may not prevent identification. A rare diagnosis, an exact date and a ward name together may identify a person even when their name is omitted."],"Discuss an assigned patient's care with your supervisor in a suitable clinical area.","Never share identifiable patient information on social media.","nmcCode",["You want to discuss what you learned during placement with a classmate. Which approach protects confidentiality?",["Use a fictional or appropriately anonymized example without identifiers","Share a photograph of the record after covering only the name","Share the record number instead of the patient's name"],0,"Record numbers and clinical photographs may identify patients; personal learning examples must not contain identifiable information."],"A friend asks whether someone you know is on your ward. Direct them to the approved enquiry route and keep the patient’s information confidential."],
 ["cells","body","Cells and tissues","Cells are the small living units that make up the body.",["Cells perform the basic jobs that keep the body alive.","Tissues are groups of cells and surrounding material working together. For example, muscle tissue contracts and nervous tissue carries signals. Each type has a structure suited to its job.","Organs contain different tissues that perform particular functions."],"The heart contains muscle tissue that contracts to move blood.","Learning normal structure helps you understand disease later.","topic_cells",["How are cells, tissues and organs related?",["Organs combine to form individual cells","Cells form tissues, and tissues work together within organs","Tissues are groups of complete organ systems"],1,"Body organization proceeds from cells to tissues to organs, with tissues cooperating to perform functions."],"Compare a single heart muscle cell, cardiac muscle tissue and the whole heart. Each step adds another level of organization."],
@@ -100,14 +100,14 @@ const lessons=[
 ["childfluid","pediatric","Fluid balance in children","Babies and children can lose too much body water when they are ill.",["Notice reduced drinking and fewer wet diapers or less urine. If a caregiver reports fewer wet diapers, ask how many there have been and when the last one was.","Look for unusual sleepiness or other changes in behavior.","Record intake and losses when assigned; report concerning changes."],"A caregiver reports fewer wet diapers than usual.","Get urgent help if a baby is difficult to wake, has marked reduction in intake or appears seriously unwell.","childUrgent",["An infant who has been ill is drinking less and has fewer wet diapers than usual. What concern should you report?",["Adequate hydration because the infant is drinking some fluid","A confirmed diagnosis of kidney disease from diaper count alone","Possible dehydration and a change from usual intake and output"],2,"Reduced drinking and urine output can suggest dehydration and require appropriate assessment."],"In a handover drill, describe drinking, urine or wet diapers and any vomiting together, along with when each changed."],
 ["childmed","pediatric","Medication safety in children","Giving medicine to children requires extra safety checks.",["Confirm the child's identity and verify a current documented weight in kilograms for weight-based medication checks.","Check the medicine, formulation, concentration, dose units and route against the authorized order; ask the supervising nurse or pharmacist about discrepancies. Read both the dose unit and the concentration on the label. Liquid products can look similar while containing different amounts per millilitre.","Clarify missing or inconsistent information and follow required independent checks and supervision."],"Clarify an order if the recorded weight is uncertain.","Never calculate or administer an unfamiliar pediatric dose independently.","childPharmacy",["A child's prescribed medicine requires a weight-based check, but the recorded weight is missing. What should you do?",["Stop and clarify the current documented weight with the supervising team","Estimate weight from age without checking","Use the dose given to another child of similar age"],0,"Weight-dependent medication checks need reliable current information and required supervision."],"Check that the recorded weight includes its unit and date. Ask the supervising nurse to clarify any weight that is uncertain."],
 ["childfamily","pediatric","Family-centered care","Parents and caregivers often know what is normal for their child.",["Listen when caregivers describe changes. Ask what the child usually does when tired, uncomfortable or frightened. The answer gives you a baseline for comparison.","Involve the child in decisions in a way they can understand.","Respect cultural preferences and the child's privacy; involve caregivers as appropriate to the child's needs and applicable rules."],"Ask a caregiver what usually comforts the child.","Report safety concerns promptly through the designated safeguarding process; follow local rules on confidentiality and information sharing.","specialtyCheck10",["A caregiver says their child is much quieter than usual even though the child has not complained. How should you respond?",["Use the caregiver's report alone to confirm a diagnosis","Dismiss it because the child has not described a symptom","Take the concern seriously and include it in assessment"],2,"Caregivers may recognize meaningful changes from the child's usual behavior."],"Invite the caregiver to describe the child’s normal routine, then ask the child directly about preferences when they can answer."],
-["childbreath","pediatric","Recognizing breathing difficulty in children","A child with breathing difficulty may breathe harder or behave differently.",["Notice unusually fast or difficult breathing, grunting or pulling in of the chest under the ribs. When you call for help, describe whether the effort is visible at rest or mainly when the child is feeding or active.","Observe feeding, alertness and changes in skin or lip color.","Call for help promptly if the child shows signs of breathing difficulty."],"A child has visibly increased breathing effort and cannot feed normally.","Severe difficulty breathing, blue or grey lips or reduced responsiveness requires emergency help.","childUrgent",["A child develops grunting and pulling in of the chest under the ribs. What is appropriate?",["Wait for the child to describe being breathless","Assume the effort is normal if the child is still awake","Recognize breathing difficulty and seek help promptly"],2,"Grunting and increased chest effort can indicate respiratory distress."],"In a simulation, practice reporting breathing effort, alertness and the ability to feed or speak in a single brief update."],
+["childbreath","pediatric","Recognizing breathing difficulty in children","A child with breathing difficulty may breathe harder or behave differently.",["Notice unusually fast or difficult breathing, grunting or pulling in of the chest under the ribs. When you call for help, describe whether the effort is visible at rest or mainly when the child is feeding or active.","Observe feeding, alertness and changes in skin or lip color.","Call for help promptly if the child shows signs of breathing difficulty."],"A child has visibly increased breathing effort and cannot feed normally.","Severe difficulty breathing, blue or grey lips or reduced responsiveness requires emergency help.","childUrgent",["A child develops grunting and pulling in of the chest under the ribs. What is appropriate?",["Wait for the child to describe being breathless","Assume the effort is normal if the child is still awake","Recognize breathing difficulty and seek urgent assessment"],2,"Grunting and chest retractions suggest respiratory distress and require urgent assessment."],"In a simulation, practice reporting breathing effort, alertness and the ability to feed or speak in a single brief update."],
 ["pregnancy","maternity","Understanding pregnancy","During pregnancy the body changes to support the growing baby.",["The uterus (womb) grows as pregnancy progresses.","The placenta transfers oxygen and nutrients to the fetus and removes waste and carbon dioxide; the two blood supplies normally remain separate. The umbilical cord carries fetal blood between the baby and the placenta.","Pregnancy checkups monitor the health and wellbeing of the pregnant person and baby."],"A patient attends routine antenatal follow-up.","Report concerning symptoms to the maternity team rather than assuming they are normal pregnancy changes.","specialtyCheck12",["Which structure supports oxygen and nutrient exchange between the pregnant person and the fetus?",["Placenta","Cervix","Uterine muscle"],0,"The placenta supports exchange of oxygen, nutrients and waste between the circulations."],"Draw two separate loops for the pregnant person’s and fetus’s circulation, then mark the placenta between them where exchange takes place."],
 ["antenatal","maternity","Antenatal appointments","Antenatal care means healthcare during pregnancy.",["Follow the planned pregnancy checks.","Blood pressure and other tests may be checked.","Give the patient a chance to ask questions. A simple question to invite discussion is “What would you like to understand before your next visit?”"],"Help a patient understand the purpose of a scheduled appointment.","Urgently escalate severe headache, vision changes, significant bleeding, fluid leakage or reduced fetal movement when movements are established.","maternalWarning",["At an antenatal visit, a patient reports a new severe headache and visual disturbance. What should you do?",["Wait for the next routine antenatal visit","Urgently escalate the symptoms to the maternity team","Assume these symptoms are normal pregnancy changes"],1,"Severe headache and visual changes are maternal warning signs requiring urgent assessment."],"Explain what will happen at the appointment within your role and check whether the person needs support with communication or access."],
 ["labor","maternity","Understanding labor","Labor is the process that leads to birth.",["During labor, uterine contractions help the cervix open. The cervix is the opening at the lower end of the uterus. It opens gradually during the first stage of labor.","The baby is delivered during the second stage; the placenta follows in the third stage.","The maternity team monitors the parent and baby's wellbeing."],"Provide reassurance and help a patient contact the assigned midwife or nurse.","Do not perform vaginal examinations or make delivery decisions without authorization.","laborSpecific",["Which sequence describes the basic stages of labor taught in this lesson?",["Birth of the baby, cervical opening, delivery of the placenta","Delivery of the placenta, cervical opening, birth of the baby","Cervical opening, birth of the baby, delivery of the placenta"],2,"The cervix opens during the first stage, the baby is born during the second, and the placenta follows in the third."],"Practice explaining the three stages in everyday words, then identify which questions you would refer to the midwife."],
-["postpartum","maternity","Care after birth","Postpartum means the period after birth. Care supports recovery and adjustment.",["Observe the parent's health according to the care plan. Ask about symptoms such as a severe headache that persists or changes in vision. Both can be urgent warning signs after birth.","Offer appropriate comfort and feeding support.","Report unexpected symptoms or concerns."],"Ask the patient about pain and how they are feeling.","Urgently escalate heavy bleeding, fainting, severe headache, chest pain or difficulty breathing. Serious pregnancy-related problems may occur during the year after birth.","maternalWarning",["A patient develops heavy bleeding and feels faint after birth. What is appropriate?",["Obtain urgent clinical help","Wait for the next scheduled observations","Assume this is expected without further assessment"],0,"Heavy bleeding with faintness after birth is a warning sign that requires urgent assessment."],"If someone reports a new symptom after birth, pass on when it started, how it has changed and any associated symptoms. Follow the local urgent response pathway as indicated."],
+["postpartum","maternity","Care after birth","Postpartum means the period after birth. Care supports recovery and adjustment.",["Observe the parent's health according to the care plan. Ask about symptoms such as a severe headache that persists or changes in vision. Both can be urgent warning signs after birth.","Offer appropriate comfort and feeding support.","Report unexpected symptoms or concerns."],"Ask the patient about pain and how they are feeling.","Urgently escalate heavy bleeding, fainting, severe headache, chest pain or difficulty breathing. Serious pregnancy-related problems may occur during the year after birth.","maternalWarning",["A patient develops heavy bleeding and feels faint after birth. What is appropriate?",["Activate emergency maternity help immediately","Wait for the next scheduled observations","Assume this is expected without further assessment"],0,"Heavy bleeding with faintness after birth may indicate postpartum hemorrhage and shock; activate emergency help immediately."],"If someone reports a new symptom after birth, pass on when it started, how it has changed and any associated symptoms. Follow the local urgent response pathway as indicated."],
 ["newbornwarm","maternity","Keeping a newborn warm","Newborn babies can lose body heat easily.",["Dry and keep the baby warm after birth according to the maternity care plan. A wet baby loses heat as the moisture evaporates, which is why drying after birth matters.","Support supervised skin-to-skin care when appropriate, keeping the baby's airway visible and clear.","Monitor temperature and wellbeing as assigned; avoid overheating."],"Help the team prepare appropriate dry clothing and blankets.","Do not use unapproved heat sources or leave a newborn unattended in unsafe positions.","newbornThermal",["During approved supervised skin-to-skin care, what is an important safety check?",["Cover the baby's face to prevent heat loss","Keep the baby's airway visible and clear while maintaining warmth","Use an unapproved heat source if the baby feels cool"],1,"Newborn thermal care must preserve a clear airway and avoid unsafe heat sources."],"During newborn care practice, talk through how you will prepare warm dry materials and observe the baby during supervised skin-to-skin care."],
 ["feeding","maternity","Supporting infant feeding","Help families feed their babies safely and respectfully.",["Respect the family's feeding goals and follow the individualized feeding plan.","Notice hunger and fullness cues, such as turning toward or away from the breast or bottle; do not force feeding. Pause when the baby turns away or stops sucking, and use the feeding plan to guide what happens next.","Report poor feeding promptly. Difficulty waking, breathing problems or markedly reduced wet nappies require urgent assessment."],"Arrange help from a qualified feeding professional when needed.","Do not pressure families or independently change a prescribed feeding plan.","specialtyCheck13",["A family reports that their newborn is having feeding difficulties. What is appropriate?",["Listen, report the concern and arrange appropriate feeding support","Change the prescribed feeding plan independently","Recommend the same feeding approach to every family"],0,"Feeding assistance should follow the individual care plan and respect family preferences."],"When discussing feeding with the team, describe how the baby behaved during the feed and what the caregiver says is usual."],
-["newbornsafety","maternity","Safe newborn handling","Newborn babies need gentle handling and support.",["Support the baby's head and neck during handling and follow identity checks.","For routine sleep, place a well infant on their back on a firm, flat sleep surface, unless a clinician directs otherwise for a medical reason.","Keep loose bedding, pillows and soft objects out of the sleep space. Check the sleep space for items brought in for comfort, such as a blanket or soft toy, before placing the baby down."],"Check identity before returning a newborn to a caregiver.","Never shake a baby or leave one unattended on a raised surface.","newbornSleep",["Which arrangement is appropriate for routine sleep in a well infant without a different medical instruction?",["On their back, on a firm flat surface without loose bedding","On their side with pillows for support","On a soft surface surrounded by loose blankets"],0,"Routine safe sleep means a back position on a firm flat surface with no soft objects or loose bedding."],"In a simulated room check, identify the baby’s separate, flat sleep surface and remove loose items before putting the baby down to sleep."],
+["newbornsafety","maternity","Safe newborn handling","Newborn babies need gentle handling and support.",["Support the baby's head and neck during handling and follow identity checks.","For routine sleep, place a well infant on their back on a firm, flat sleep surface, unless a clinician directs otherwise for a medical reason.","Keep loose bedding, pillows and soft objects out of the sleep space. Check the sleep space for items brought in for comfort, such as a blanket or soft toy, before placing the baby down."],"Check identity before returning a newborn to a caregiver.","Never shake a baby or leave one unattended on a raised surface.","newbornSleep",["Which arrangement is appropriate for routine sleep in a well infant without a different medical instruction?",["On their back, on a firm, flat, noninclined sleep surface without loose bedding","On their side with pillows for support","On a soft surface surrounded by loose blankets"],0,"Routine safe sleep means a back position on a firm flat surface with no soft objects or loose bedding."],"In a simulated room check, identify the baby’s separate, flat sleep surface and remove loose items before putting the baby down to sleep."],
 ["maternalmental","maternity","Emotional wellbeing after birth","Feelings and mood can change during pregnancy and after birth.",["Listen without judging.","Encourage the person to talk about distress that continues. Ask how long the person has felt this way and how it is affecting sleep or everyday activities.","Report significant changes or safety concerns."],"A new parent describes ongoing low mood and difficulty coping.","Thoughts of harming oneself or the baby require urgent professional assessment and support.","maternalWarning",["A patient describes persistent emotional distress after childbirth. What is a supportive nursing response?",["Reassure them that persistent distress never needs assessment","Listen without judgment and help arrange appropriate assessment","Advise them to wait for symptoms to resolve without telling the team"],1,"Persistent distress deserves professional assessment; safety concerns require urgent support."],"Give the parent space to describe how they are coping. Ask who supports them and bring significant distress or safety concerns to the maternity team."],
 ["mentalintro","mental","Mental health in nursing","Mental health affects how a person feels, thinks and manages daily life.",["Physical and mental health can affect each other.","Use respectful words that describe the person, not just a diagnosis. Use the words the person prefers when discussing their experience and ask if you are unsure.","Listen without making assumptions."],"Ask a patient how they have been coping.","Do not label a person based on their diagnosis.","mentalLanguage",["During handover, which approach respects a patient living with mental illness?",["Use respectful person-centered language and describe relevant individual needs","Refer to the patient only by their psychiatric diagnosis","Assume their care needs from the diagnosis without listening"],0,"Person-centered language recognizes the person rather than reducing them to a diagnosis."],"Ask how the person’s current concerns affect ordinary activities such as sleeping, working or keeping up their routine."],
 ["therapeutic","mental","Therapeutic communication","Therapeutic communication means talking and listening in ways that support the patient.",["Ask questions that invite more than a yes or no answer.","Listen carefully. Reflect back what you heard, for example, “It sounds like you're worried about managing at home.” Give the patient time to respond.","Avoid judging the patient or making promises you cannot keep."],"Ask what has been most difficult for the patient today.","Maintain professional boundaries and confidentiality within safety requirements.","nursingTherapeutic",["A patient appears worried but has not explained why. Which question invites them to describe their experience?",["You are feeling better now, aren't you?","What has been worrying you most today?","Are you worried, yes or no?"],1,"Open questions give the patient room to explain concerns in their own words."],"During role-play, allow a pause after the patient finishes speaking, then summarize the concern and ask whether you understood it correctly."],
@@ -179,7 +179,7 @@ const lessons=[
 ["clinicalnotes","shift","Reading the nursing care plan","A care plan explains a patient's agreed needs, goals and nursing care.",["Read the current plan for your assigned patient. Look for the goal as well as the task, such as helping the patient move to a chair with the agreed level of support.","Check which care is due and who should provide it.","Clarify unclear or outdated instructions and report changes in the patient's condition before proceeding."],"Review mobility and diet instructions before helping a patient.","Do not change the care plan independently as a student.","specialtyCheck2",["A care-plan instruction is unclear before you begin an assigned task. What should you do?",["Follow the plan used for a previous patient instead","Clarify the instruction with the supervisor before proceeding","Change the instruction independently based on your preference"],1,"Use the current patient's care plan and clarify uncertain instructions within your role."],"After a change in the mobility plan, confirm that you know which help is required and where the current instruction is recorded."],
 ["skillcheck","shift","Practicing a skill safely","A skill checklist helps you remember important steps during practice.",["Review the approved checklist before starting.","Check the patient's identity using approved identifiers, obtain consent and follow infection precautions.","Ask for feedback after supervised practice. Ask which step was easiest to miss and repeat that step in supervised practice."],"Rehearse a basic observation using simulation equipment.","A completed checklist is not proof of independent competence.","specialtyCheck3",["You have completed a skill checklist in simulation. What is an appropriate next step?",["Assume the checklist authorizes independent clinical care","Skip the approved checks when performing the skill again","Seek feedback and follow clinical supervision requirements"],2,"A checklist supports learning but does not establish independent clinical competence."],"Rehearse with a partner who can mark the checklist while you explain each step. Review the missed steps together afterward."],
 ["emergencycall","emergency","Making an emergency call","An emergency call helps the right team find the patient and respond.",["Use the workplace emergency number or system.","Give the location and explain what is happening. In a drill, state the hospital area, ward and room or bed, then give a short description such as “adult collapsed and unresponsive.”","Follow instructions within your training."],"Practice stating the ward and simulated emergency location.","Do not delay activating help to gather nonessential details.","adultBls2025",["You are activating an emergency response. Which information should you give promptly?",["The patient's location and immediate clinical concern","A complete unrelated medical history before giving the location","Only the ward name without explaining what is happening"],0,"Clear location and immediate concern help the responding team reach the patient."],"Practice giving location, type of emergency and a callback route in the order required by your facility."],
-["examquestions","shift","Reading nursing exam questions","Reading a nursing exam question carefully helps you understand what it asks.",["Read the entire question. Notice details about timing or a change from baseline. They can affect which answer best fits the question.","Check whether it asks about knowledge, safety or what to do first.","Choose the answer that best addresses the question; review the explanation afterward."],"Notice the words 'first action' in a practice question.","Exam practice does not replace clinical judgment or local protocols.","finalInitialRef7",["What should you identify before choosing an answer?",["The longest answer automatically","What the question is asking","The position of the previous answer"],1,"Understanding the task helps you choose a relevant answer."],"Put the question into your own words before comparing the choices. For a “first action” question, look for the immediate concern in the scenario."],
+["examquestions","shift","Reading nursing exam questions","Reading a nursing exam question carefully helps you understand what it asks.",["Read the entire question. Notice details about timing or a change from baseline. They can affect which answer best fits the question.","Check whether it asks about knowledge, safety or what to do first.","Choose the answer that best addresses the question; review the explanation afterward."],"Notice the words 'first action' in a practice question.","Exam practice does not replace clinical judgment or local protocols.","finalInitialRef7",["When answering a nursing examination question, what should you identify before evaluating the options?",["The longest answer automatically","What the question is asking","The position of the previous answer"],1,"Understanding the task helps you choose a relevant answer."],"Put the question into your own words before comparing the choices. For a “first action” question, look for the immediate concern in the scenario."],
 ["askhelp","shift","Asking for help as a new nurse","Asking for help is an important part of safe nursing practice.",["Identify a suitably experienced and authorized colleague who can support your work.","Explain exactly what you are unsure about. A specific request helps, such as asking someone to check the equipment setup with you before the patient arrives.","Check that you understand the instructions before proceeding."],"Ask an experienced nurse to supervise an unfamiliar device check.","Do not perform care outside your competence just to appear confident.","nmcCode",["A new nurse is unsure about an unfamiliar procedure. Which response supports safe practice?",["Proceed using a similar procedure from memory","Wait until after completing the procedure to ask for feedback","Explain the uncertainty and seek appropriate guidance before proceeding"],2,"Seeking support protects patients and helps develop competence."],"State the specific decision you need help with, such as whether a device is the one named in the care plan."],
 ["startshift","shift","Starting your shift","A simple start-of-shift routine helps you understand the care assigned to you.",["Receive the approved handover.","Identify patients needing urgent attention and clarify the timing of outstanding tasks. A short list can help you keep track of which tasks are time-sensitive and which can wait.","Confirm your responsibilities and whom to ask for help."],"Check your assigned observations and relevant precautions.","Urgent patient needs may require immediate action before routine planning.","handoverActions",["After receiving handover, what should a nurse identify before organizing routine work?",["Current concerns, assigned responsibilities and time-sensitive care","Only the routine tasks in the previous shift's notes","Only the order in which patients appear on the ward list"],0,"Start-of-shift planning includes current risks, responsibilities and urgent needs."],"At the start of a shift, identify one patient who needs an early check and one task with a fixed deadline. Confirm both with the assigned nurse."],
 ["endshift","shift","Ending your shift","A safe end-of-shift routine helps the next nurse continue patient care.",["Complete required nursing records.","Explain unfinished care, pending results, deadlines and who will follow them up. For a pending test, say where the result will appear and who has agreed to follow it up.","Allow the receiving nurse to clarify concerns and confirm responsibility according to workplace rules."],"Inform the receiving nurse about a pending laboratory result.","Do not conceal incomplete care or leave urgent concerns unreported.","handoverActions",["An assigned care task remains incomplete at the end of the shift. What should you do?",["Mark the task complete because the next nurse can review it","Communicate the outstanding care and confirm transfer of responsibility","Leave the task for the next shift without mentioning it"],1,"Safe handover includes unfinished care and unresolved concerns with clear responsibility."],"Before you finish, review your outstanding tasks with the person taking over and check they know where key information is recorded."],
@@ -705,6 +705,585 @@ const clinicalFoundationQuestionReview={
  ]
 };
 for(const item of [...lessons,...scenarios]){const entry=clinicalFoundationQuestionReview[item.id];if(!entry)continue;const [idea,...wrong]=entry;const [,options,correct,explanation]=item.question;let index=0;item.keyIdea=idea;item.rationales=options.map((_,i)=>i===correct?explanation:wrong[index++]);}
+// Remaining lesson quiz editorial review, 2026-12-02.
+const remainingLessonQuestionReview={
+ "role": [
+  "A task assignment does not confer competence; establish appropriate supervision before beginning.",
+  "An online demonstration is not supervised competency assessment.",
+  "A colleague's reassurance does not establish authorization."
+ ],
+ "hand": [
+  "Hand hygiene interrupts transmission; use soap and water when visibly soiled and follow organism-specific precautions.",
+  "Invisible contamination is possible.",
+  "Fresh gloves do not replace hand hygiene."
+ ],
+ "ppe": [
+  "Standard precautions apply to all patients. Select gloves, clothing and face/eye protection according to expected exposure.",
+  "Known infection is not required for splash protection.",
+  "Protection must match the actual exposure."
+ ],
+ "identity": [
+  "Use at least two approved person-specific identifiers and resolve any mismatch before care.",
+  "A matching name alone is insufficient.",
+  "Location is not an acceptable patient identifier."
+ ],
+ "heart": [
+  "The right ventricle pumps blood through the pulmonary artery to the lungs for gas exchange.",
+  "The left heart supplies systemic tissues.",
+  "Blood normally crosses the pulmonary circulation before returning to the left heart."
+ ],
+ "lungs": [
+  "Oxygen diffuses from alveoli into pulmonary capillaries and carbon dioxide diffuses in the opposite direction along partial-pressure gradients.",
+  "The gas directions are reversed.",
+  "Oxygen enters the blood rather than leaving it under normal conditions."
+ ],
+ "kidneys": [
+  "Urine formed in the kidneys travels via ureters into the bladder and leaves through the urethra.",
+  "Urine does not normally flow from bladder to kidneys.",
+  "Ureters precede the bladder."
+ ],
+ "digestion": [
+  "Most nutrient absorption occurs across the small intestinal mucosa; the large intestine absorbs remaining water and electrolytes.",
+  "The stomach mainly stores and breaks down food.",
+  "The large intestine is not the main site of nutrient absorption."
+ ],
+ "communication": [
+  "Teach-back checks the clarity of the clinician's explanation; re-explain misunderstandings without blaming the patient.",
+  "Having a leaflet does not demonstrate understanding.",
+  "Repeating the same wording without checking cannot reveal misunderstandings."
+ ],
+ "documentation": [
+  "Correct records according to local policy with an auditable correction, date/time and author.",
+  "Erasing the original conceals the record history.",
+  "Leaving a known error uncorrected risks unsafe care."
+ ],
+ "priorities": [
+  "Potential airway or breathing threats take precedence over routine work; activate the appropriate urgent response.",
+  "Finishing rounds delays emergency care.",
+  "Routine handover is too late."
+ ],
+ "placement": [
+  "Use deidentified learning reflections and follow placement confidentiality policy; avoid copying clinical records to personal devices.",
+  "An identifiable chart photo breaches confidentiality.",
+  "Record numbers can identify patients."
+ ],
+ "consent": [
+  "Respect an informed refusal, explore concerns and communicate the refusal; capacity or emergency exceptions require applicable law and policy.",
+  "A care plan does not confer consent.",
+  "Repeated pressure may undermine voluntary choice."
+ ],
+ "sharps": [
+  "Dispose of used sharps immediately in the approved nearby puncture-resistant container, without routine recapping.",
+  "Leaving sharps on a tray risks injury.",
+  "Waste bags can be punctured; recapping adds exposure risk."
+ ],
+ "isolation": [
+  "Verify the type of transmission-based precautions and appropriate PPE before entry; respirators require applicable fit testing.",
+  "A surgical mask may not provide required respiratory protection.",
+  "The patient cannot substitute for the isolation policy."
+ ],
+ "privacy": [
+  "Use fictional or appropriately anonymized information only, following the educational organization's rules.",
+  "Covering a name does not remove all identifying details.",
+  "A record number is itself an identifier."
+ ],
+ "cells": [
+  "Cells are basic living units; similar or cooperating cells form tissues, and multiple tissues form organs.",
+  "Organs consist of tissues rather than forming individual cells.",
+  "Organ systems contain organs, not the reverse."
+ ],
+ "brain": [
+  "The spinal cord transmits sensory and motor signals and coordinates some reflexes.",
+  "Kidneys filter blood.",
+  "The brain has central processing functions not replaced by the cord."
+ ],
+ "skin": [
+  "Skin limits water loss, protects against injury and microbes, and contributes to heat regulation through sweating and blood flow.",
+  "Kidneys form urine.",
+  "The digestive tract absorbs nutrients."
+ ],
+ "muscles": [
+  "Skeletal muscle contraction creates tension transmitted through tendons to bones, moving joints.",
+  "Blood flow is not the mechanism of elbow movement.",
+  "Muscles move and stabilize bones rather than replacing their structural support."
+ ],
+ "handover": [
+  "Report relevant changes, assessment, actions, pending tasks and explicit follow-up responsibility.",
+  "Diagnosis alone does not communicate new concerns.",
+  "Omitting pending care risks missed follow-up."
+ ],
+ "falls": [
+  "Assess for injuries and call for appropriate help before moving a patient unless immediate danger requires movement; follow local post-fall policy.",
+  "Normal speech does not exclude injury.",
+  "Moving before assessment can worsen injury."
+ ],
+ "team": [
+  "Clarify the scope of delegated work, competence, supervision and responsibility.",
+  "Delegation does not create competence.",
+  "Clarification after the task cannot prevent harm."
+ ],
+ "reflection": [
+  "Specific measurable goals and feedback support supervised skill development.",
+  "Repetition alone may reinforce mistakes.",
+  "Unsupervised unfamiliar procedures risk harm."
+ ],
+ "nutrition": [
+  "Verify prescribed texture, liquid consistency, positioning and assistance before feeding when swallowing safety is uncertain.",
+  "A trial bite can cause aspiration.",
+  "A standard meal may violate swallowing restrictions."
+ ],
+ "hydration": [
+  "Check fluid allowance, oral intake authorization and swallowing precautions before offering fluids.",
+  "Another patient's allowance is irrelevant.",
+  "Generic hydration advice cannot override individual restrictions."
+ ],
+ "sleep": [
+  "Protect rest by reducing unnecessary interruptions while maintaining authorized safety checks; discuss alternatives with the team.",
+  "Students cannot independently cancel required observations.",
+  "Combining checks without authorization may miss deterioration."
+ ],
+ "hygiene": [
+  "Enable safe independence and obtain consent for assistance; assess fatigue, falls risk and preferences.",
+  "Doing everything unnecessarily reduces participation.",
+  "Leaving all care unsupported may be unsafe."
+ ],
+ "bedspace": [
+  "Keep the call bell accessible and follow the individual fall prevention plan, including assessment of bed-rail risks.",
+  "An unreachable bell cannot summon help.",
+  "Universal bed-rail use can introduce entrapment or injury risk."
+ ],
+ "anxiety": [
+  "Listen, identify specific concerns and explain care; new chest pain or dyspnea still requires appropriate assessment.",
+  "A schedule may not address the patient's concern.",
+  "Comparing with other patients dismisses their experience."
+ ],
+ "preop": [
+  "Resolve allergy discrepancies with the surgical and anesthesia team before proceeding with elective surgery.",
+  "An empty allergy field does not confirm absence of allergy.",
+  "Waiting until after surgery misses a preventable safety check."
+ ],
+ "postop": [
+  "New reduced responsiveness after surgery may reflect airway, breathing, circulatory or medication complications; activate urgent assessment.",
+  "Waiting may delay life-saving intervention.",
+  "Sleep cannot be assumed when responsiveness changes."
+ ],
+ "dressings": [
+  "Increasing bloody drainage may indicate bleeding; assess and escalate promptly, activating emergency help if unstable.",
+  "Covering without assessment may hide ongoing bleeding.",
+  "Independent removal may disturb the wound or hemostasis."
+ ],
+ "drains": [
+  "Device-specific management depends on drain type and reason for disconnection; obtain help promptly and assess the patient.",
+  "Unverified reconnection can contaminate or damage the system.",
+  "Clamping or removal may be unsafe and requires authorization."
+ ],
+ "postmobility": [
+  "Confirm current postoperative restrictions, orthostatic symptoms, pain control, equipment and required assistance.",
+  "Home walking ability may not reflect postoperative status.",
+  "Confidence alone does not establish safe independence."
+ ],
+ "discharge": [
+  "Re-explain in accessible language and repeat teach-back; resolve safety concerns with the discharge team.",
+  "Written information alone does not demonstrate comprehension.",
+  "Verbatim recall may conceal misunderstanding."
+ ],
+ "chain": [
+  "Shared equipment can transmit organisms; use approved cleaning or disinfection and hand hygiene between patients.",
+  "Gloves do not decontaminate equipment.",
+  "Visible soil is not the only contamination."
+ ],
+ "gloves": [
+  "Remove contaminated gloves, perform hand hygiene and put on fresh gloves if indicated before the clean task.",
+  "The same patient's clean sites can be contaminated by dirty tasks.",
+  "Wiping disposable gloves is not a substitute for changing them."
+ ],
+ "cleanaseptic": [
+  "Aseptic key parts and sites must remain protected; replace contaminated equipment before continuing.",
+  "Brief contact can transfer organisms.",
+  "Microbial contamination may be invisible."
+ ],
+ "equipment": [
+  "Follow product concentration, surface compatibility and required wet contact time.",
+  "Drying early may reduce disinfection effectiveness.",
+  "An unapproved stronger chemical may damage equipment or harm people."
+ ],
+ "linen": [
+  "Handle soiled linen with minimal agitation, contain it at the point of use and follow local PPE and laundry procedures.",
+  "Shaking can disperse contamination.",
+  "Used linen must be kept separate from clean supplies."
+ ],
+ "exposure": [
+  "After immediate washing or flushing, urgently report blood/body-fluid exposure and obtain time-sensitive assessment for prophylaxis and follow-up.",
+  "Pain is not a criterion for exposure risk.",
+  "Waiting for symptoms may miss prophylaxis windows."
+ ],
+ "bedbath": [
+  "Seek consent, cover areas not being washed and support safe participation while assessing skin and comfort.",
+  "Speed does not justify removing independence.",
+  "Unnecessary exposure undermines dignity."
+ ],
+ "bowelcare": [
+  "Provide safe, private toileting access; assess assistance needs, symptoms and prescribed bowel-care measures.",
+  "Independent walking may be unsafe.",
+  "Laxatives require authorized assessment and use."
+ ],
+ "childgrowth": [
+  "Loss of previously acquired abilities is a developmental red flag that needs assessment rather than checklist diagnosis.",
+  "Regression should not be dismissed as normal variation.",
+  "One milestone alone does not establish a diagnosis."
+ ],
+ "childcommunication": [
+  "Use developmentally appropriate honest explanations and discuss comfort measures; invite questions.",
+  "Promising no pain can undermine trust.",
+  "Withholding preparation can increase distress."
+ ],
+ "childvitals": [
+  "Use validated age-specific ranges and assess trends, behavior and clinical condition together; escalate concerning signs.",
+  "Adult ranges can misclassify children.",
+  "Age alone does not establish stability."
+ ],
+ "childpain": [
+  "Choose a validated tool matched to developmental and communication ability; prioritize self-report when possible and integrate behavior and caregiver input.",
+  "An adult numeric scale may not be understood.",
+  "Caregiver observations are valuable but not the sole assessment."
+ ],
+ "childfluid": [
+  "Reduced intake and urine output may indicate dehydration; assess alertness, perfusion and other symptoms, escalating severe signs.",
+  "Some fluid intake does not exclude dehydration.",
+  "Diaper count alone cannot diagnose kidney disease."
+ ],
+ "childmed": [
+  "Obtain a reliable current weight in kilograms and verify weight-based dosing, maximum dose and required independent checks.",
+  "Age-based guesses may lead to large dose errors.",
+  "Another child's dose is not patient-specific."
+ ],
+ "childfamily": [
+  "Caregiver observations can identify change from baseline; integrate them with age-appropriate assessment and escalate concerns.",
+  "A report alone is not a diagnosis.",
+  "Children may be unable to communicate symptoms."
+ ],
+ "childbreath": [
+  "Grunting and chest retractions suggest increased respiratory effort; seek urgent assessment, especially with severe signs.",
+  "Young children may not verbalize dyspnea.",
+  "Being awake does not exclude respiratory distress."
+ ],
+ "pregnancy": [
+  "The placenta exchanges oxygen, nutrients and waste across maternal and fetal circulations, which normally remain separate.",
+  "The cervix is the lower uterine opening.",
+  "Uterine muscle supports contractions rather than placental exchange."
+ ],
+ "antenatal": [
+  "Severe headache and visual disturbance in pregnancy may indicate preeclampsia or another serious condition; escalate urgently.",
+  "Routine follow-up may delay urgent treatment.",
+  "These symptoms should not be dismissed as normal pregnancy."
+ ],
+ "labor": [
+  "The first stage ends at full cervical dilation, the second at birth, and the third at placental delivery.",
+  "Cervical dilation normally precedes birth.",
+  "Placental delivery follows birth."
+ ],
+ "postpartum": [
+  "Heavy postpartum bleeding with faintness may indicate hemorrhage and shock; activate emergency maternity help immediately.",
+  "Scheduled observations cannot substitute for urgent response.",
+  "Heavy bleeding with systemic symptoms is not normal recovery."
+ ],
+ "newbornwarm": [
+  "During skin-to-skin care, maintain a visible unobstructed airway, safe positioning, warmth and appropriate supervision.",
+  "Covering the face can obstruct breathing.",
+  "Unapproved heat sources can cause burns or overheating."
+ ],
+ "feeding": [
+  "Assess feeding effectiveness, hydration and alertness; arrange individualized feeding support and escalate concerning signs.",
+  "Independent plan changes can be unsafe.",
+  "Feeding plans must reflect individual needs and circumstances."
+ ],
+ "newbornsafety": [
+  "Routine infant sleep is supine on a firm, flat, noninclined sleep surface with no pillows or loose bedding, unless a specific medical exception is directed.",
+  "Side sleeping is unstable and pillows create suffocation hazards.",
+  "Soft surfaces and loose blankets increase sleep-related risk."
+ ],
+ "maternalmental": [
+  "Persistent postpartum distress deserves assessment; thoughts of harming self or baby, severe confusion or psychotic symptoms require emergency support.",
+  "Persistent distress can represent a treatable condition.",
+  "Waiting without informing the team delays assessment."
+ ],
+ "newbornchecks": [
+  "Newborn poor feeding or unusual sleepiness may indicate illness; seek immediate help if difficult to wake or showing breathing difficulty.",
+  "Waiting a day may delay assessment of serious illness.",
+  "Change from baseline matters despite normal variability."
+ ],
+ "mentalintro": [
+  "Use respectful individualized language and describe relevant symptoms, preferences and care needs without stigma.",
+  "A diagnosis does not define a person.",
+  "Needs cannot be inferred solely from a diagnosis."
+ ],
+ "therapeutic": [
+  "Open-ended questions invite the patient's perspective and support active listening.",
+  "A leading question suggests the desired response.",
+  "A yes/no question limits exploration."
+ ],
+ "depression": [
+  "Persistent anhedonia or low energy may reflect depression or other illness; support assessment and escalate immediate self-harm concerns.",
+  "Symptoms are not evidence of laziness.",
+  "A diagnosis requires fuller clinical assessment."
+ ],
+ "anxietydisorder": [
+  "New serious physical symptoms require appropriate assessment even with a known anxiety disorder.",
+  "Diagnostic overshadowing can miss serious illness.",
+  "Waiting for calm may delay emergency care."
+ ],
+ "confusion": [
+  "Hypoactive delirium can present with new quietness, inattention or reduced alertness; report promptly and investigate acute causes.",
+  "Delirium can occur without agitation.",
+  "An acute change is not normal aging."
+ ],
+ "boundaries": [
+  "Maintain professional communication channels and seek guidance about boundary concerns under local policy.",
+  "Private contact may create conflicts or compromise confidentiality.",
+  "Avoiding guidance leaves uncertainty unresolved."
+ ],
+ "endocrine": [
+  "Insulin is a pancreatic hormone that helps regulate glucose uptake and metabolism; hormones signal target tissues.",
+  "Platelets participate in hemostasis and do not produce urine.",
+  "Gas exchange occurs primarily in the lungs."
+ ],
+ "immunity": [
+  "Intact skin is a first-line physical barrier of innate immunity.",
+  "Antibodies are immune proteins, not a physical barrier.",
+  "Immune cells are cellular defenses rather than a skin barrier."
+ ],
+ "liver": [
+  "The liver produces bile; bile salts aid fat emulsification and absorption, and the gallbladder stores and concentrates bile.",
+  "Salivary glands produce saliva.",
+  "Gastric parietal cells secrete hydrochloric acid."
+ ],
+ "prevention": [
+  "Health promotion should use shared goals and address practical social determinants, including affordability and access.",
+  "Uniform goals may be unrealistic.",
+  "Access barriers do not indicate lack of motivation."
+ ],
+ "screening": [
+  "Screening identifies elevated likelihood of a condition before symptoms or diagnosis; abnormal results may require confirmatory evaluation.",
+  "Screening is not automatically diagnostic.",
+  "An asymptomatic person may still have a significant abnormality."
+ ],
+ "vaccines": [
+  "Vaccines train adaptive immune defenses against specified pathogens; protection varies and other precautions may still be needed.",
+  "Routine vaccines are generally preventive, not treatment for every infection.",
+  "Vaccination does not eliminate all transmission risk."
+ ],
+ "teachback": [
+  "Re-explain using simpler words or demonstrations and ask the patient to describe the plan again.",
+  "Memorization is not equivalent to understanding.",
+  "Written materials alone do not establish comprehension."
+ ],
+ "homecare": [
+  "Collaboratively assess hazards and discuss acceptable modifications with the patient and care team.",
+  "Removing possessions without consent disrespects autonomy.",
+  "Familiar surroundings can still contain trip hazards."
+ ],
+ "access": [
+  "Explore transport barriers without judgment and identify realistic available support.",
+  "Missed visits may reflect barriers rather than motivation.",
+  "Promises should not be made before services are confirmed."
+ ],
+ "aging": [
+  "Assess baseline function, current ability, goals and needed support rather than assuming dependence by age.",
+  "Older adults vary widely in ability.",
+  "Chronological age alone does not determine assistance needs."
+ ],
+ "dementia": [
+  "Use short clear questions, allow response time and support participation and decision-making as appropriate.",
+  "Excluding the person undermines autonomy.",
+  "Rapid questions may increase confusion."
+ ],
+ "olderfalls": [
+  "Keep prescribed aids available and follow individualized assistance and fall prevention plans while promoting safe movement.",
+  "Removing an aid may increase falls risk.",
+  "Unsupported activity may exceed the person's safe ability."
+ ],
+ "polypharmacy": [
+  "New dizziness warrants assessment for medication effects, postural changes and other causes; share an accurate medicine list with the authorized clinician.",
+  "Abruptly stopping medicines can cause harm.",
+  "New dizziness is not an inevitable consequence of aging."
+ ],
+ "sensory": [
+  "Face the person, ensure adequate light, reduce noise and check their preferred hearing support.",
+  "Facing away removes visual cues.",
+  "Speaking from a corridor reduces audibility and clarity."
+ ],
+ "independence": [
+  "Offer sufficient time and only the assistance needed for safe dressing, respecting preferences.",
+  "Doing the whole task unnecessarily reduces participation.",
+  "Unsupported care may be unsafe."
+ ],
+ "nutrients": [
+  "Dietary protein is digested to amino acids used for tissue maintenance, enzymes and other proteins.",
+  "Carbohydrates mainly supply energy and do not supply amino acids.",
+  "Dietary fats provide energy and fatty acids rather than amino acids."
+ ],
+ "nutritionrisk": [
+  "Unintentional weight loss and low intake warrant validated nutrition screening and referral; assess possible swallowing or refeeding risks where relevant.",
+  "Appearance alone cannot establish malnutrition.",
+  "Malnutrition can occur without visible underweight."
+ ],
+ "swallow": [
+  "Stop oral feeding when swallowing appears unsafe; seek assessment and activate emergency help if severe airway obstruction or respiratory compromise occurs.",
+  "Changing texture without assessment may still be unsafe.",
+  "Slower feeding does not resolve an unsafe swallow."
+ ],
+ "dietorders": [
+  "Check patient identity and current diet order, allergies, texture and other restrictions before providing the correct meal.",
+  "Recognizing food does not establish its safety.",
+  "Students cannot independently amend prescribed diets."
+ ],
+ "weight": [
+  "Compare using the same calibrated scale when feasible, similar clothing and timing, and consistent units; interpret trends with clinical context.",
+  "Changing scales and conditions can introduce differences.",
+  "Unit mismatch may create a false trend."
+ ],
+ "foodrecord": [
+  "Document observed intake accurately, identify unknown intake and clarify if feasible.",
+  "Usual intake cannot substitute for observation.",
+  "A removed tray does not demonstrate the amount eaten."
+ ],
+ "studyplan": [
+  "Agree on achievable, supervised, relevant learning objectives and revisit progress.",
+  "Another placement's goals may not fit current learning needs.",
+  "Interest alone does not ensure competence or supervision."
+ ],
+ "prioritization": [
+  "Respond to the urgent clinical change, seek appropriate help and reorganize routine tasks after immediate safety needs are addressed.",
+  "Routine work must not delay escalation.",
+  "Handover may be too late."
+ ],
+ "handoverpractice": [
+  "Communicate patient identity, relevant background, current status, changes, pending tasks and clear responsibility using the approved structure.",
+  "Irrelevant personal details may breach confidentiality or distract.",
+  "An unprioritized list obscures urgent actions."
+ ],
+ "examrevision": [
+  "Practice approved procedures with feedback and understand the reasoning behind safety steps.",
+  "Skipping checks reinforces unsafe habits.",
+  "Memorization alone does not build practical competence."
+ ],
+ "orientation": [
+  "Establish emergency contacts, policies, supervision and responsibilities before undertaking care.",
+  "Policies and resources may differ across wards.",
+  "A timetable alone does not establish safety procedures."
+ ],
+ "workload": [
+  "Escalate workload and time-sensitive tasks early, agree on priorities and support, and document delays truthfully.",
+  "Silent delay prevents workload redistribution.",
+  "False completion creates a serious safety risk."
+ ],
+ "speakingup": [
+  "If the concern remains unresolved, use the escalation chain until appropriate review occurs, with emergency action when necessary.",
+  "One report may not resolve ongoing danger.",
+  "Waiting may prolong unsafe care."
+ ],
+ "incident": [
+  "Protect and assess the patient, obtain immediate help, then record and report facts using the approved incident process.",
+  "Paperwork must not delay treatment.",
+  "Establishing blame is not the first safety priority."
+ ],
+ "wellbeing": [
+  "Seek support for persistent overwhelm and discuss workload and safe practice with appropriate supervisors or health professionals.",
+  "Concealing distress may worsen risks.",
+  "Avoiding supervision removes useful support."
+ ],
+ "blood": [
+  "Plasma is the liquid component containing water, proteins, electrolytes and other dissolved substances that carries blood cells.",
+  "Platelets are cellular fragments involved in hemostasis.",
+  "Red cells are oxygen-carrying cells suspended in plasma."
+ ],
+ "joints": [
+  "A joint is an articulation between skeletal structures; mobility varies with the joint type.",
+  "Muscles are contractile tissues rather than articulations.",
+  "Digestive organ connections are not the definition of a skeletal joint."
+ ],
+ "homeostasis": [
+  "Sweating assists temperature regulation through evaporation; skin blood flow also helps regulate heat loss.",
+  "A meal-related glucose rise is not itself a temperature regulation response.",
+  "Muscle contraction during lifting is not the specific cooling response asked for."
+ ],
+ "microbes": [
+  "Many bacteria coexist harmlessly or beneficially with humans; disease and antibiotic indications depend on organism, site and context.",
+  "Not every bacterium causes disease.",
+  "Colonization does not automatically require antibiotics."
+ ],
+ "bedmaking": [
+  "After changing linen, assess safe positioning, comfort, call bell access and equipment according to the patient's care plan.",
+  "An inaccessible call bell prevents help-seeking.",
+  "Repositioning needs an individualized assistance assessment."
+ ],
+ "respect": [
+  "Ask about preferences without assumptions, protect privacy and accommodate choices when compatible with safe care.",
+  "Ward routines may not fit every person.",
+  "Patients need not disclose all beliefs to receive respectful care."
+ ],
+ "surgerycomfort": [
+  "Reassess pain, functional comfort and relevant adverse effects, including sedation or breathing when indicated, after analgesia.",
+  "Recording administration does not measure response.",
+  "The original score cannot show whether treatment worked."
+ ],
+ "play": [
+  "Developmentally appropriate play supports comfort and engagement; assess preferences, infection control and choking or other hazards.",
+  "Activities must suit different ages and abilities.",
+  "Convenience does not establish safety."
+ ],
+ "stress": [
+  "Persistent distress affecting sleep or daily function warrants supportive listening and access to assessment; urgent safety concerns need immediate help.",
+  "Common distress can still require treatment.",
+  "Concealment may delay appropriate support."
+ ],
+ "familyeducation": [
+  "Verify the patient's permission or applicable legal authority before sharing private information; share only what is appropriate.",
+  "A shared surname does not confer access.",
+  "Convenience does not establish lawful permission."
+ ],
+ "olderhydration": [
+  "Offer allowed fluids and prescribed consistency with safe positioning and assistance; monitor hydration and report concerns.",
+  "Unrestricted fluid may conflict with a prescribed restriction.",
+  "Changing consistency independently can increase aspiration risk."
+ ],
+ "clinicalnotes": [
+  "Verify the current patient's unclear plan with an authorized supervisor before care; document any clarification as required.",
+  "A different patient's plan is not transferable.",
+  "Independent changes may exceed authorization."
+ ],
+ "skillcheck": [
+  "Simulation supports learning but clinical practice requires authorized competency assessment and supervision.",
+  "A completed checklist alone does not authorize independent care.",
+  "Safety checks remain necessary during subsequent procedures."
+ ],
+ "examquestions": [
+  "Identify the clinical situation and what is being asked before evaluating each option based on evidence.",
+  "Length is not evidence of correctness.",
+  "Previous answer position has no bearing on clinical accuracy."
+ ],
+ "askhelp": [
+  "Recognize uncertainty and obtain appropriate guidance before an unfamiliar procedure; work within scope.",
+  "A similar remembered procedure may not apply.",
+  "Feedback afterward cannot prevent an unsafe action."
+ ],
+ "startshift": [
+  "Review current acuity, urgent risks, time-critical treatment, assignments and pending care before routine organization.",
+  "Previous routine tasks may omit new risks.",
+  "Ward-list order is not a clinical prioritization method."
+ ],
+ "endshift": [
+  "Communicate unfinished care, urgency and explicit transfer of responsibility, documenting accurately.",
+  "False completion can cause missed care.",
+  "Uncommunicated tasks may be overlooked."
+ ],
+ "feedbacknew": [
+  "Translate feedback into a specific achievable practice goal and seek follow-up feedback.",
+  "Repeating without reflection may perpetuate errors.",
+  "Delayed review loses an opportunity for timely learning."
+ ]
+};
+for(const item of lessons){const entry=remainingLessonQuestionReview[item.id];if(!entry)continue;const [idea,...wrong]=entry;const [,options,correct,explanation]=item.question;let index=0;item.keyIdea=idea;item.rationales=options.map((_,i)=>i===correct?explanation:wrong[index++]);}
 const stages=[{"id":"y1","name":"Year 1","title":"Foundations","desc":"Understand the body, basic care and infection prevention.","subjects":[["body","Anatomy and physiology"],["basics","Nursing fundamentals"],["infection","Infection prevention"],["comfort","Daily care"],["skills","Basic skills"]]},{"id":"y2","name":"Year 2","title":"Clinical foundations","desc":"Understand observations, common diseases, medicines and tests.","subjects":[["assessment2","Patient observations"],["conditions","Common conditions"],["medication","Medication basics"],["labs","Laboratory tests"],["skills","Clinical skills"],["nutrition2","Nutrition"],["bls","Basic life support (BLS)"]]},{"id":"y3","name":"Year 3","title":"Clinical nursing","desc":"Explore the main areas of nursing practice.","subjects":[["surgical","Medical-surgical nursing"],["pediatric","Children's nursing"],["maternity","Maternity and newborn care"],["mental","Mental health"],["community","Community nursing"],["older","Older adult care"]]},{"id":"y4","name":"Year 4","title":"Preparing for practice","desc":"Recognize emergencies and prepare for placements and exams.","subjects":[["emergency","Recognizing emergencies"],["shift","Preparing for practice"],["acls","ACLS introduction"]]},{"id":"grad","name":"New nurse","title":"Your first year","desc":"Build safe working habits and confidence on the ward.","subjects":[["shift","Your first shifts"],["medication","Medication reconciliation"],["codepractice","Resuscitation team practice"]]}];
 const groupStages={"body":"y1","basics":"y1","infection":"y1","comfort":"y1","skills":"y2","assessment2":"y2","conditions":"y2","medication":"y2","labs":"y2","nutrition2":"y2","surgical":"y3","pediatric":"y3","maternity":"y3","mental":"y3","community":"y3","older":"y3","emergency":"y4","shift":"grad","bls":"y2","acls":"y4","codepractice":"grad"};
 const stageOverrides={"vitals":"y1","pain":"y1","mobility":"y1","oralcare":"y1","pressure":"y1","communication":"y4","placement":"y4","priorities":"y4","reflection":"y4","studyplan":"y4","prioritization":"y4","handoverpractice":"y4","examrevision":"y4","medrecon":"grad","clinicalnotes":"y4","skillcheck":"y4","examquestions":"y4"};
