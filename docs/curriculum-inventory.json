@@ -1364,12 +1364,12 @@
     "subject": "maternity",
     "baselineWords": 106,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 112,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/10-4-fetal-growth-and-development",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "antenatal",
@@ -1378,12 +1378,12 @@
     "subject": "maternity",
     "baselineWords": 93,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 127,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "labor",
@@ -1392,12 +1392,12 @@
     "subject": "maternity",
     "baselineWords": 102,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/childbirth.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "postpartum",
@@ -1406,12 +1406,12 @@
     "subject": "maternity",
     "baselineWords": 114,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 114,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "newbornwarm",
@@ -1420,12 +1420,12 @@
     "subject": "maternity",
     "baselineWords": 102,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 121,
+    "arabicExpansion": true,
     "reference": "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens-straight-after/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "feeding",
@@ -1434,12 +1434,12 @@
     "subject": "maternity",
     "baselineWords": 115,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 120,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "newbornsafety",
@@ -1448,12 +1448,12 @@
     "subject": "maternity",
     "baselineWords": 122,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 128,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "maternalmental",
@@ -1462,12 +1462,12 @@
     "subject": "maternity",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 116,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "mentalintro",
@@ -2358,12 +2358,12 @@
     "subject": "maternity",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 114,
+    "arabicExpansion": true,
     "reference": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "maternity and newborn nursing expansion drafted"
   },
   {
     "id": "stress",

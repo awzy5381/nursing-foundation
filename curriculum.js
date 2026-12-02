@@ -1745,6 +1745,132 @@ const curriculum = {
       "تمرّن طفل على تغيير الضماد باستخدام دمية واختار قصة أثناء الإجراء. تحقّق مما ساعده لاحقًا ووثّق التفضيلات للرعاية المقبلة.",
       "اربط اللعب بهدف مثل التحضير أو التعبير أو التشتيت. تحقّق من سلامة النشاط وتقبّل الطفل له."
     ]
+  },
+  pregnancy: {
+    en: [
+      "Pregnancy changes circulatory, respiratory and metabolic demands. Blood volume increases and nausea, reflux or fatigue may occur. Assessment depends on gestational age and whether symptoms are new, severe or persistent. Use the documented estimated due date and relevant history.",
+      "Ask about pain, bleeding, fluid loss, headache and fetal movement when relevant. Review observations and known risks. Explain how to contact maternity services and when urgent assessment is needed.",
+      "A pregnant patient develops severe headache and visual changes. Seek urgent maternity assessment and report gestational age, symptoms and blood pressure if available without delaying help.",
+      "Distinguish common discomforts from symptoms that warrant review. Pregnancy-related bleeding, severe pain or reduced fetal movement requires assessment."
+    ],
+    ar: [
+      "يغيّر الحمل متطلبات الدوران والتنفس والاستقلاب. يزداد حجم الدم وقد يحدث الغثيان أو الارتجاع أو التعب. يعتمد التقييم على عمر الحمل وحداثة الأعراض وشدتها واستمرارها. استخدم تاريخ الولادة المتوقع والتاريخ المرضي الموثقين.",
+      "اسأل عن الألم والنزف وفقد السوائل والصداع وحركة الجنين عند الاقتضاء. راجع العلامات والمخاطر المعروفة. اشرح طريقة التواصل مع خدمات الأمومة ومتى يلزم تقييم عاجل.",
+      "ظهر صداع شديد وتغيّر في الرؤية لدى حامل. اطلب تقييمًا عاجلًا من فريق الأمومة وأبلغ عن عمر الحمل والأعراض والضغط إن توفر دون تأخير المساعدة.",
+      "ميّز الأعراض الشائعة مما يحتاج للمراجعة. يتطلب النزف أو الألم الشديد أو نقص حركة الجنين تقييمًا."
+    ]
+  },
+  antenatal: {
+    en: [
+      "Antenatal visits assess the pregnant patient and fetus, identify risks and plan care. Confirm gestational age and review medical, obstetric and medication history. Ask about symptoms and concerns, and check the tests, screening and observations due for that stage.",
+      "Explain that screening estimates risk and some results need confirmatory assessment. Record observations and advise patients how to obtain help between visits. Use the local maternity pathway for elevated blood pressure, concerning symptoms or reduced fetal movement.",
+      "A patient reports that fetal movements are less than usual. Arrange prompt contact with maternity assessment according to local policy. Avoid advising them to wait until the next scheduled appointment.",
+      "Match the assessment to gestation and individual risk. Confirm the next visit, pending results and contact route before the patient leaves."
+    ],
+    ar: [
+      "تقيّم زيارات الحمل الحامل والجنين وتحدد المخاطر وتخطط للرعاية. تحقّق من عمر الحمل وراجع التاريخ الطبي والتوليدي والأدوية. اسأل عن الأعراض والمخاوف وافحص الفحوص والتحرّي والقياسات المستحقة لهذه المرحلة.",
+      "اشرح أن التحري يقدّر الخطر وقد تتطلب النتائج تقييمًا تأكيديًا. وثّق الملاحظات وبيّن طريقة طلب المساعدة بين الزيارات. اتبع مسار الأمومة المحلي عند ارتفاع الضغط أو الأعراض المقلقة أو نقص حركة الجنين.",
+      "ذكرت الحامل أن حركة الجنين أقل من المعتاد. نسّق تواصلًا سريعًا مع تقييم الأمومة وفق السياسة ولا تنصح بالانتظار إلى الموعد المقبل.",
+      "طابق التقييم مع عمر الحمل والخطر الفردي. أكّد الموعد التالي والنتائج المعلقة وطريق الاتصال قبل المغادرة."
+    ]
+  },
+  labor: {
+    en: [
+      "The first stage of labor involves cervical change, the second extends from full dilation to birth and the third ends with delivery of the placenta. Observe the contraction pattern and the patient’s comfort and review fetal monitoring and maternal observations according to her risk and the local plan.",
+      "Ask about the timing and appearance of fluid loss, bleeding and fetal movements. Provide practical support with consent and report changes to the midwife promptly. Invasive assessments require authorization, competence and the correct indication.",
+      "During labor a patient reports new heavy bleeding or continuous severe abdominal pain. Seek emergency maternity help, keep the patient supported and report the timing and observations.",
+      "Support comfort while monitoring for changes. Atypical pain, significant bleeding or concerning fetal observations require prompt escalation."
+    ],
+    ar: [
+      "تتضمن المرحلة الأولى تغير عنق الرحم، وتمتد الثانية من الاتساع الكامل إلى الولادة، وتنتهي الثالثة بخروج المشيمة. راقب نمط التقلصات والراحة وراجع مراقبة الجنين وملاحظات الأم بحسب الخطر والخطة المحلية.",
+      "اسأل عن توقيت نزول السائل ومظهره والنزف وحركة الجنين. قدم دعمًا عمليًا بموافقة وأبلغ القابلة بالتغيرات سريعًا. تتطلب الفحوص الداخلية صلاحية وكفاءة وداعيًا مناسبًا.",
+      "أبلغت امرأة أثناء المخاض عن نزف غزير جديد أو ألم بطني شديد مستمر. اطلب مساعدة توليدية طارئة وادعم سلامتها وأبلغ عن التوقيت والملاحظات.",
+      "ادعم الراحة وراقب التغيرات. يتطلب الألم غير المعتاد أو النزف المهم أو مؤشرات الجنين المقلقة تصعيدًا سريعًا."
+    ]
+  },
+  postpartum: {
+    en: [
+      "After birth, review blood loss, vital signs, pain, uterine assessment as assigned, bladder function and recovery from vaginal or surgical birth. Assess mobility, emotional wellbeing and feeding support needs. Teach the patient what bleeding and discomfort to expect and how to seek help.",
+      "Heavy or increasing bleeding, faintness, fever, severe headache, chest pain and breathlessness need timely assessment. Follow the local maternity emergency procedure when symptoms suggest major bleeding or deterioration. Record trends and interventions.",
+      "A patient becomes pale and dizzy with rapidly increasing bleeding after birth. Activate emergency help, report timing and estimated blood loss, and assist the team within your training.",
+      "The immediate priorities are recognition of deterioration, escalation and frequent reassessment."
+    ],
+    ar: [
+      "بعد الولادة راجع فقد الدم والعلامات الحيوية والألم وتقييم الرحم المكلّف به ووظيفة المثانة والتعافي من الولادة المهبلية أو الجراحية. قيّم الحركة والصحة النفسية والحاجة لدعم التغذية. اشرح النزف والانزعاج المتوقعين وكيفية طلب المساعدة.",
+      "يتطلب النزف الغزير أو المتزايد وقرب الإغماء والحمى والصداع الشديد وألم الصدر وضيق النفس تقييمًا في الوقت المناسب. اتبع إجراءات طوارئ الأمومة عند الاشتباه بنزف كبير أو تدهور. وثّق الاتجاهات والتدخلات.",
+      "أصبحت المريضة شاحبة ومصابة بالدوار مع ازدياد سريع للنزف بعد الولادة. فعّل الطوارئ وأبلغ عن التوقيت وفقد الدم المقدّر وساعد الفريق ضمن تدريبك.",
+      "الأولويات المباشرة هي التعرف على التدهور والتصعيد وإعادة التقييم المتكرر."
+    ]
+  },
+  newbornwarm: {
+    en: [
+      "Newborns lose heat readily through evaporation, contact with cold surfaces, drafts and nearby cold objects. Dry promptly and remove wet material. For a stable infant, support supervised skin-to-skin care with appropriate covering and keep the airway visible. Use the approved warmer and monitoring when indicated.",
+      "Check temperature with the local method and assess breathing, color, activity and feeding. Preterm or unwell infants require particular attention and an individualized thermal plan. Avoid unregulated heat sources and overheating.",
+      "A newborn becomes cool and feeds poorly despite routine warming. Report promptly, reassess temperature and clinical findings and follow the neonatal pathway. Do not assume the environment is the only cause.",
+      "Prevent heat loss and verify response. Persistent abnormal temperature or poor feeding needs assessment."
+    ],
+    ar: [
+      "يفقد حديث الولادة الحرارة بسهولة بالتبخر وملامسة الأسطح الباردة والتيارات الهوائية والأجسام الباردة القريبة. جففه سريعًا وأزل ما ابتل. للرضيع المستقر ادعم التلامس الجلدي تحت الإشراف بغطاء مناسب مع إبقاء مجرى الهواء مرئيًا. استخدم المدفأة المعتمدة والمراقبة عند الحاجة.",
+      "قِس الحرارة بالطريقة المحلية وقيّم التنفس واللون والنشاط والرضاعة. يحتاج الخديج أو المريض عناية خاصة وخطة حرارية فردية. تجنّب مصادر الحرارة غير المضبوطة وفرط التسخين.",
+      "برد حديث الولادة وضعفت رضاعته رغم التدفئة المعتادة. أبلغ سريعًا وأعد تقييم الحرارة والعلامات واتبع مسار حديثي الولادة. لا تفترض أن البيئة هي السبب الوحيد.",
+      "امنع فقد الحرارة وتحقق من الاستجابة. تستدعي الحرارة غير الطبيعية المستمرة أو ضعف الرضاعة تقييمًا."
+    ]
+  },
+  feeding: {
+    en: [
+      "Ask about feeding goals and the infant’s feeding cues. Observe positioning, breathing and coordination. When supporting breastfeeding, assess attachment, comfort and signs of milk transfer. For bottle feeding, verify the authorized preparation and use responsive pacing. Follow the individual plan for preterm or unwell infants.",
+      "Track feeds, output and weight trends as required. Seek help for persistent pain, ineffective transfer or difficulty maintaining intake. New lethargy, breathing difficulty, poor feeding or fewer wet nappies can require prompt assessment.",
+      "An infant repeatedly falls asleep before effective feeding and has declining output. Document the pattern and request review. Help the family with the next feed under the established plan.",
+      "Assess effectiveness rather than feed duration alone. Use observation, output and weight together."
+    ],
+    ar: [
+      "اسأل عن أهداف التغذية وإشارات الجوع. راقب الوضعية والتنفس والتناسق. في دعم الرضاعة الطبيعية قيّم التقام الثدي والراحة وعلامات انتقال الحليب. في الرضاعة بالزجاجة تحقّق من التحضير المعتمد وراعِ إشارات الرضيع لضبط الوتيرة. اتبع الخطة الفردية للخديج أو المريض.",
+      "تابع الرضعات والمطروح واتجاه الوزن حسب الحاجة. اطلب المساعدة للألم المستمر أو ضعف انتقال الحليب أو صعوبة الحفاظ على المدخول. قد يتطلب الخمول أو صعوبة التنفس أو ضعف الرضاعة أو قلة الحفاضات المبتلة تقييمًا سريعًا.",
+      "ينام الرضيع مرارًا قبل الرضاعة الفعالة ويقل مطروحه. وثّق النمط واطلب المراجعة وساعد الأسرة في الرضعة التالية حسب الخطة.",
+      "قيّم الفعالية لا مدة الرضعة وحدها. اجمع الملاحظة والمطروح والوزن."
+    ]
+  },
+  newbornsafety: {
+    en: [
+      "Confirm identity before transfers and procedures. Support the newborn’s head and neck and keep the airway clear when holding or transferring. If an adult is sleepy, sedated or unable to hold the infant safely, help place the infant in the designated cot.",
+      "For routine sleep, place the infant on their back on a firm, flat sleep surface with no loose bedding or soft objects. Follow clinical orders for any supervised medical exceptions and reinforce the safe sleep arrangement planned for home.",
+      "A drowsy parent is holding an infant and beginning to fall asleep. Assist with a safe transfer to the cot and explain how to call for help with the next feed.",
+      "Safe handling and safe sleep are different tasks. Check adult alertness, infant position and the environment."
+    ],
+    ar: [
+      "تحقّق من الهوية قبل النقل والإجراءات. اسند الرأس والعنق وأبقِ مجرى الهواء مفتوحًا أثناء الحمل أو النقل. إذا كان البالغ ناعسًا أو تحت تأثير المهدئات أو عاجزًا عن الحمل الآمن فساعد على وضع الرضيع في مهده المخصص.",
+      "للنوم المعتاد ضع الرضيع على ظهره فوق سطح ثابت ومسطح دون أغطية سائبة أو أشياء رخوة. اتبع الأوامر لأي استثناء طبي تحت الإشراف وعزّز ترتيب النوم الآمن في المنزل.",
+      "بدأ والد ناعس يغفو وهو يحمل الرضيع. ساعد على نقله إلى المهد بأمان واشرح طريقة طلب المساعدة للرضعة التالية.",
+      "الحمل الآمن والنوم الآمن مهمتان مختلفتان. افحص يقظة البالغ ووضعية الرضيع والبيئة."
+    ]
+  },
+  maternalmental: {
+    en: [
+      "Brief mood changes can occur after birth. Persistent sadness, anxiety, loss of interest or difficulty functioning warrants assessment. Ask privately about sleep, support, coping and safety. Use the approved screening and referral process and document what the patient reports.",
+      "Take thoughts of self-harm or harm to the infant seriously. New confusion, hallucinations, unusual beliefs or severe agitation after birth can indicate a psychiatric emergency. Activate urgent help and coordinate safety for the patient and infant.",
+      "A postpartum patient reports hearing voices and has scarcely slept. Stay with them where safe, seek emergency clinician help and arrange support for the infant with the team.",
+      "Recognize the difference between transient distress, persistent symptoms and signs requiring emergency assessment."
+    ],
+    ar: [
+      "قد تحدث تغيرات مزاجية عابرة بعد الولادة. يستدعي الحزن أو القلق أو فقد الاهتمام أو ضعف الأداء المستمر تقييمًا. اسأل على انفراد عن النوم والدعم والتكيف والسلامة. استخدم التحري والإحالة المعتمدين ووثّق إفادتها.",
+      "خذ أفكار إيذاء النفس أو الرضيع بجدية. قد يشير الارتباك الجديد أو الهلاوس أو المعتقدات غير المعتادة أو الهياج الشديد بعد الولادة إلى طارئ نفسي. فعّل المساعدة العاجلة ونسّق سلامة الأم والرضيع.",
+      "ذكرت امرأة بعد الولادة أنها تسمع أصواتًا وكادت لا تنام. ابق معها إذا كان ذلك آمنًا واطلب مساعدة سريرية طارئة ونسّق دعم الرضيع مع الفريق.",
+      "ميّز الضيق العابر من الأعراض المستمرة والعلامات التي تستدعي تقييمًا طارئًا."
+    ]
+  },
+  newbornchecks: {
+    en: [
+      "Review birth history, gestational age and any neonatal risks. Observe breathing, color, temperature, tone, responsiveness and feeding. Check the ordered observations and screening schedule. Explain to families that bedside observations and formal screening have different purposes.",
+      "Record the method and timing of measurements and compare with prior findings. Escalate abnormal breathing, central cyanosis, persistent temperature instability or reduced responsiveness. Report poor feeding, changes in urine or stool and jaundice according to the neonatal pathway.",
+      "A newborn has increasing breathing effort and stops coordinating feeds. Pause the feed and seek urgent neonatal assessment. Report timing, respiratory signs and recent observations.",
+      "Observe the infant as a whole. A screening result cannot replace assessment of new symptoms."
+    ],
+    ar: [
+      "راجع قصة الولادة وعمر الحمل والمخاطر الوليدية. راقب التنفس واللون والحرارة والمقوية والاستجابة والرضاعة. تحقّق من جدول القياسات والتحري. اشرح للأسرة اختلاف غرض الملاحظات السريرية عن التحري الرسمي.",
+      "سجّل طريقة القياس وتوقيته وقارنه بالسابق. صعّد التنفس غير الطبيعي والزرقة المركزية وعدم استقرار الحرارة المستمر أو نقص الاستجابة. أبلغ عن ضعف الرضاعة وتغير البول أو البراز واليرقان وفق المسار الوليدي.",
+      "ازداد جهد التنفس لدى حديث ولادة وفقد تناسق الرضاعة. أوقف الرضعة واطلب تقييمًا وليديًا عاجلًا وأبلغ عن التوقيت وعلامات التنفس والملاحظات الأخيرة.",
+      "راقب الرضيع ككل. لا تكفي نتيجة التحري لتقييم الأعراض الجديدة."
+    ]
   }
 };
 
