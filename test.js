@@ -58,3 +58,9 @@ assert.equal(new Set(importedBank.map(q=>q.id)).size,1366);
 for(const [i,q] of importedBank.entries()){const [stem,choices,correct,rationale]=q.question;assert.equal(q.id,'nf-'+(i+1));assert.equal(q.number,i+1);assert.ok(stem.endsWith('?'),q.id);assert.equal(choices.length,4);assert.equal(new Set(choices).size,4);assert.ok(correct>=0&&correct<4);assert.ok(q.keyIdea&&q.pdfSource,q.id);assert.equal(q.rationales.length,4);assert.equal(q.rationales[correct],rationale);assert.ok(q.rationales.every(x=>typeof x==='string'&&x.trim()),q.id);assert.ok(q.clinicalReferences.every(r=>r.url.startsWith('https://'))&&q.clinicalReferences.length,q.id);}
 assert.equal(new Set([...allPractice,...importedBank].map(q=>q.id)).size,1697);
 console.log('PASS: 1366 imported questions; all 1697 practice IDs are distinct; source, concept, answer and rationale structure preserved');
+
+const generalIdeasAr={...require('./question-ideas-ar/anatomy.js'),...require('./question-ideas-ar/part-01.js')};
+assert.equal(Object.keys(generalIdeasAr).length,114);
+const allIdeaItems=new Map([...allPractice,...importedBank].map(q=>[q.id,q]));
+for(const [id,idea] of Object.entries(generalIdeasAr)){assert.ok(allIdeaItems.get(id)?.keyIdea,id+' missing English original');assert.ok(/\p{Script=Arabic}/u.test(idea),id+' missing Arabic text');}
+console.log('PASS: Arabic general explanations have matching original English question IDs');
