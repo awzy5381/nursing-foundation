@@ -68,6 +68,13 @@ async function testView(browser,engine,viewport,base){
   await snleLayout(page,tag+' English SNLE picker');
   await click(page,'Open SNLE question bank');
   await visible(heading(page,'SNLE — Saudi Nursing License Exam'),'standalone SNLE');
+  await visible(heading(page,'About these practice questions'),'source acknowledgement before entering SNLE');
+  eq(await page.locator('.snle-source-files li').count(),6,'six source filenames');
+  eq(await page.locator('.snle-source-files a').count(),0,'no links to source files');
+  eq(await page.locator('.bank-search-input').count(),0,'questions inaccessible before acknowledgement');
+  await visible(page.getByRole('link',{name:'iculearningplatform@gmail.com'}),'submission email');
+  await click(page,'I understand — continue to SNLE');
+
   eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')||'{}').stage||null),null,'SNLE does not select a nursing year');
   await page.getByRole('searchbox',{name:'Search nursing question bank'}).fill('1');
   await click(page,'Search');
