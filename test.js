@@ -21,3 +21,19 @@ for(const stage of stages){
  }
 }
 console.log('PASS: 25 sourced nursing question bank items across five stages');
+
+// All dedicated bank questions must teach the concept and explain each choice.
+for(const item of questionBank){
+ const [prompt,options,correct,explanation]=item.question;
+ assert.ok(typeof item.keyIdea==='string'&&item.keyIdea.trim().length>=25,item.id+' missing key idea');
+ assert.equal(item.rationales.length,options.length,item.id+' rationale count');
+ assert.ok(item.rationales.every(reason=>typeof reason==='string'&&reason.trim().length>=15),item.id+' empty rationale');
+ assert.equal(item.rationales[correct],explanation,item.id+' answer/rationale mismatch');
+ assert.equal(new Set(item.rationales).size,options.length,item.id+' repeated rationale');
+ assert.ok(prompt.endsWith('?'),item.id+' incomplete question');
+}
+const allPractice=[...lessons,...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview,...questionBank];
+assert.equal(allPractice.length,331);
+assert.equal(new Set(allPractice.map(q=>q.id)).size,331);
+for(const item of allPractice){const lesson=lessons.find(l=>l.id===(item.lesson||item.id));assert.ok(item.reference?.startsWith('https://')||sources[lesson?.source]?.startsWith('https://'),item.id+' missing reading link');}
+console.log('PASS: 331 practice items with reading links; 25 dedicated items with option-specific rationales');
