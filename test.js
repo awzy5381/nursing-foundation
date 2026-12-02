@@ -58,3 +58,31 @@ assert.equal(new Set(importedBank.map(q=>q.id)).size,1366);
 for(const [i,q] of importedBank.entries()){const [stem,choices,correct,rationale]=q.question;assert.equal(q.id,'nf-'+(i+1));assert.equal(q.number,i+1);assert.ok(stem.endsWith('?'),q.id);assert.equal(choices.length,4);assert.equal(new Set(choices).size,4);assert.ok(correct>=0&&correct<4);assert.ok(q.keyIdea&&q.pdfSource,q.id);assert.equal(q.rationales.length,4);assert.equal(q.rationales[correct],rationale);assert.ok(q.rationales.every(x=>typeof x==='string'&&x.trim()),q.id);assert.ok(q.clinicalReferences.every(r=>r.url.startsWith('https://'))&&q.clinicalReferences.length,q.id);}
 assert.equal(new Set([...allPractice,...importedBank].map(q=>q.id)).size,1697);
 console.log('PASS: 1366 imported questions; all 1697 practice IDs are distinct; source, concept, answer and rationale structure preserved');
+
+const generalIdeasAr={...require('./question-ideas-ar/anatomy.js'),...require('./question-ideas-ar/part-01.js'),...require('./question-ideas-ar/part-02.js'),...require('./question-ideas-ar/part-03.js'),...require('./question-ideas-ar/part-04.js'),...require('./question-ideas-ar/part-05.js'),...require('./question-ideas-ar/part-06.js'),...require('./question-ideas-ar/part-07.js'),...require('./question-ideas-ar/part-08.js'),...require('./question-ideas-ar/part-09.js'),...require('./question-ideas-ar/part-10.js'),...require('./question-ideas-ar/part-11.js'),...require('./question-ideas-ar/part-12.js'),...require('./question-ideas-ar/part-13.js'),...require('./question-ideas-ar/part-14.js'),...require('./question-ideas-ar/original-lessons-01.js'),...require('./question-ideas-ar/original-lessons-02.js'),...require('./question-ideas-ar/original-bank-cases.js'),...require('./question-ideas-ar/original-revisions.js')};
+assert.equal(Object.keys(generalIdeasAr).length,1697);
+const allIdeaItems=new Map([...allPractice,...importedBank].map(q=>[q.id,q]));
+for(const [id,idea] of Object.entries(generalIdeasAr)){assert.ok(allIdeaItems.get(id)?.keyIdea,id+' missing English original');assert.ok(/\p{Script=Arabic}/u.test(idea),id+' missing Arabic text');}
+console.log('PASS: Arabic general explanations have matching original English question IDs');
+
+for(const q of importedBank)assert.ok(generalIdeasAr[q.id],q.id+' missing Arabic explanation');
+
+for(const q of lessons)assert.ok(generalIdeasAr[q.id],q.id+' missing Arabic lesson-question explanation');
+
+for(const q of allIdeaItems.values())assert.ok(generalIdeasAr[q.id],q.id+' missing Arabic general explanation');
+
+// Every lesson has a complete Arabic body and title, while the English source remains canonical.
+require('./lessons-ar.js');
+const arabicLessonBodies=globalThis.NursingArabicLessons;
+const arabicLessonTitles=require('./i18n.js').titles;
+assert.equal(Object.keys(arabicLessonBodies).length,lessons.length);
+assert.equal(Object.keys(arabicLessonTitles).length,lessons.length);
+for(const lesson of lessons){
+ const body=arabicLessonBodies[lesson.id];
+ assert.ok(body,lesson.id+' missing Arabic lesson');
+ for(const field of ['intro','example','safety','application'])assert.ok(typeof body[field]==='string'&&/\p{Script=Arabic}/u.test(body[field]),lesson.id+' missing Arabic '+field);
+ assert.equal(body.points.length,lesson.points.length,lesson.id+' Arabic point count');
+ assert.ok(body.points.every(p=>typeof p==='string'&&/\p{Script=Arabic}/u.test(p)),lesson.id+' missing Arabic teaching point');
+ assert.ok(/\p{Script=Arabic}/u.test(arabicLessonTitles[lesson.id]||''),lesson.id+' missing Arabic title');
+}
+console.log('PASS: all 201 lesson titles and bodies have Arabic translations');

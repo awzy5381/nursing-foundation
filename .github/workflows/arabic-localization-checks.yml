@@ -1,0 +1,38 @@
+name: Arabic localization checks
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: ['feat/arabic-localization']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node test.js
+  browsers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node test-browser.js
+        env:
+          NURSING_ARABIC_ONLY: '1'
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: arabic-browser-failure-screenshots
+          path: browser-test-results/
+          if-no-files-found: ignore
