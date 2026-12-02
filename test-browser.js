@@ -9,7 +9,7 @@ const {lessons,stages,lessonsForStage}=require('./content.js');
 const root=__dirname;
 const reviewRoot=path.join(root,'review-dist');
 const media=JSON.parse(fs.readFileSync(path.join(root,'app.js'),'utf8').match(/const educationalMedia=(\{[^\n]*\});/)[1]);
-const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js','/question-ideas-ar/anatomy.js','/question-ideas-ar/part-01.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
+const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js','/question-ideas-ar/anatomy.js','/question-ideas-ar/part-01.js','/question-ideas-ar/part-02.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg'};
 for(const item of Object.values(media))assert.ok(fs.existsSync(path.join(reviewRoot,item.local)),'Run node build-review.js before browser testing: missing '+item.local);
 const server=http.createServer((req,res)=>{
