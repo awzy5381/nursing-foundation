@@ -2,6 +2,6 @@
 ## Arabic localization
 - English is the default; the Arabic/English switch persists independently of learning progress.
 - Arabic interface and all 201 lesson titles are available. The 14 anatomy and physiology lesson bodies are translated; the remaining 187 retain English with an explicit notice. Medical illustrations and linked resources may still be English.
-- **All 1,697 practice questions, choices, individual rationales, case stories, and references remain English. General concept explanations (keyIdea) have separate Arabic translations; the original is retained. Initial coverage: 1,000 imported questions and 14 anatomy lesson questions. Untranslated explanations explicitly fall back to English.** Hints highlight the unchanged English question. No edits to content.js or question-bank/part-*.js.
+- **All 1,697 practice questions, choices, individual rationales, case stories, and references remain English. General concept explanations (keyIdea) have separate Arabic translations; the original is retained. Initial coverage: 1,200 imported questions and 14 anatomy lesson questions. Untranslated explanations explicitly fall back to English.** Hints highlight the unchanged English question. No edits to content.js or question-bank/part-*.js.
 - Arabic translations are draft educational translations, not independent clinical approval.
 - No third-party translation requests or services.
