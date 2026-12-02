@@ -70,3 +70,19 @@ for(const q of importedBank)assert.ok(generalIdeasAr[q.id],q.id+' missing Arabic
 for(const q of lessons)assert.ok(generalIdeasAr[q.id],q.id+' missing Arabic lesson-question explanation');
 
 for(const q of allIdeaItems.values())assert.ok(generalIdeasAr[q.id],q.id+' missing Arabic general explanation');
+
+// Every lesson has a complete Arabic body and title, while the English source remains canonical.
+require('./lessons-ar.js');
+const arabicLessonBodies=globalThis.NursingArabicLessons;
+const arabicLessonTitles=require('./i18n.js').titles;
+assert.equal(Object.keys(arabicLessonBodies).length,lessons.length);
+assert.equal(Object.keys(arabicLessonTitles).length,lessons.length);
+for(const lesson of lessons){
+ const body=arabicLessonBodies[lesson.id];
+ assert.ok(body,lesson.id+' missing Arabic lesson');
+ for(const field of ['intro','example','safety','application'])assert.ok(typeof body[field]==='string'&&/\p{Script=Arabic}/u.test(body[field]),lesson.id+' missing Arabic '+field);
+ assert.equal(body.points.length,lesson.points.length,lesson.id+' Arabic point count');
+ assert.ok(body.points.every(p=>typeof p==='string'&&/\p{Script=Arabic}/u.test(p)),lesson.id+' missing Arabic teaching point');
+ assert.ok(/\p{Script=Arabic}/u.test(arabicLessonTitles[lesson.id]||''),lesson.id+' missing Arabic title');
+}
+console.log('PASS: all 201 lesson titles and bodies have Arabic translations');
