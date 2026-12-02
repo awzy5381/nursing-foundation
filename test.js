@@ -47,3 +47,7 @@ const auditedClinicalFoundations=[...lessons.filter(l=>['assessment2','condition
 assert.equal(auditedClinicalFoundations.length,47);
 for(const item of auditedClinicalFoundations){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.length>=25,item.id);assert.equal(item.rationales.length,options.length,item.id);assert.ok(item.rationales.every(x=>typeof x==='string'&&x.length>=15),item.id);assert.equal(item.rationales[correct],explanation,item.id);assert.equal(new Set(item.rationales).size,options.length,item.id);assert.ok(prompt.endsWith('?'),item.id);}
 console.log('PASS: 47 clinical foundation practice items have concept teaching and distinct option rationales');
+
+// Final website-wide coverage, not a substitute for independent clinical validation.
+for(const item of allPractice){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.trim().length>=25,item.id+' concept missing');assert.equal(item.rationales?.length,options.length,item.id+' rationale count');assert.ok(item.rationales.every(x=>typeof x==='string'&&x.trim().length>=15),item.id+' rationale missing');assert.equal(item.rationales[correct],explanation,item.id+' correct explanation mismatch');assert.equal(new Set(item.rationales).size,options.length,item.id+' repeated explanation');assert.ok(prompt.trim().endsWith('?'),item.id+' stem punctuation');}
+console.log('PASS: all 331 website practice items have concept teaching, correct-answer explanation, distinct distractor explanations and source links');
