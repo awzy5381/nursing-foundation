@@ -9,7 +9,7 @@ const {lessons,stages,lessonsForStage}=require('./content.js');
 const root=__dirname;
 const reviewRoot=path.join(root,'review-dist');
 const media=JSON.parse(fs.readFileSync(path.join(root,'app.js'),'utf8').match(/const educationalMedia=(\{[^\n]*\});/)[1]);
-const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
+const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js','/question-ideas-ar/anatomy.js','/question-ideas-ar/part-01.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg'};
 for(const item of Object.values(media))assert.ok(fs.existsSync(path.join(reviewRoot,item.local)),'Run node build-review.js before browser testing: missing '+item.local);
 const server=http.createServer((req,res)=>{
@@ -65,7 +65,11 @@ async function testView(browser,engine,viewport,base){
   await visible(heading(page,originalArabicCheck.question[0]),'unchanged English question');
   eq(await page.locator('.quiz-card h1').getAttribute('dir'),'ltr','English stem direction');
   await click(page,originalArabicCheck.question[1][originalArabicCheck.question[2]]);
-  await visible(page.getByText(originalArabicCheck.keyIdea,{exact:true}),'unchanged English teaching explanation');
+  await visible(page.getByText(require('./question-ideas-ar/anatomy.js').cells,{exact:true}),'Arabic general teaching explanation');
+  eq(await page.locator('.general-idea-ar').getAttribute('dir'),'rtl','Arabic explanation direction');
+  await page.getByText('عرض الشرح بالإنجليزية',{exact:true}).click();
+  await visible(page.getByText(originalArabicCheck.keyIdea,{exact:true}),'English original available');
+  eq(await page.locator('.feedback li p').first().getAttribute('lang'),'en','individual rationales remain English');
   await page.locator('#language-switch').click();
   eq(await page.locator('html').getAttribute('dir'),'ltr','English direction');
   await visible(page.getByText('Correct!',{exact:true}),'answer preserved during language switch');
