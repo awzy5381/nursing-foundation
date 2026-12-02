@@ -1325,6 +1325,202 @@ const curriculum = {
       "أثناء الرضاعة صمت الرضيع وعجز عن التنفس بفعالية. فعّل المساعدة واتبع تسلسل اختناق الرضيع. إذا فقد الاستجابة فانتقل إلى إنعاش الرضيع بدل متابعة تسلسل المستجيب.",
       "عند الانسداد الشديد مع الاستجابة، تذكّر خمس ضربات ظهر وخمس دفعات صدرية. أعد تقييم الاستجابة باستمرار."
     ]
+  },
+  analgesic: {
+    en: [
+      "Assess location, severity, function and possible cause before giving prescribed pain relief. Non-opioid options and opioids differ in benefits and risks. Check for duplicate ingredients, allergies and relevant kidney, liver, bleeding or respiratory risks according to the drug.",
+      "Reassess at the appropriate time for the route and document pain, function and adverse effects. With opioids, monitor sedation and breathing using the local protocol. Use ordered non-drug measures when helpful.",
+      "A patient becomes difficult to wake after an opioid and breathes shallowly. Call for emergency help and report the medicine, timing and observations. Follow the authorized response.",
+      "Document whether the patient can do the activity that pain was limiting. Increasing sedation or impaired breathing requires escalation."
+    ],
+    ar: [
+      "قيّم موضع الألم وشدته والوظيفة والسبب المحتمل قبل إعطاء التسكين الموصوف. تختلف منافع المسكنات الأفيونية وغير الأفيونية ومخاطرها. تحقّق من تكرار المواد الفعالة والحساسية ومخاطر الكلى أو الكبد أو النزف أو التنفس بحسب الدواء.",
+      "أعد التقييم في الوقت المناسب للطريق ووثّق الألم والوظيفة والآثار الضارة. راقب التهدئة والتنفس مع الأفيونات حسب البروتوكول. استخدم التدابير غير الدوائية المقررة عند فائدتها.",
+      "صعُب إيقاظ مريض بعد أفيون وأصبح تنفسه سطحيًا. اطلب مساعدة طارئة وأبلغ عن الدواء والتوقيت والملاحظات. اتبع الاستجابة المعتمدة.",
+      "وثّق قدرة المريض على النشاط الذي كان الألم يحدّه. تستدعي التهدئة المتزايدة أو ضعف التنفس التصعيد."
+    ]
+  },
+  diuretic: {
+    en: [
+      "Diuretics increase excretion of salt and water. They can be prescribed for fluid overload or blood pressure. Different classes have different effects on potassium. Check the indication, blood pressure, fluid plan and lab monitoring before administering an authorized dose.",
+      "Track weight, urine output, swelling and breathlessness as ordered. Watch for dizziness, dehydration and electrolyte changes. Teach safe position changes and discuss timing of doses according to the prescription and patient routine.",
+      "A patient has dizziness and a new drop in blood pressure after diuresis. Prevent a fall and report observations, fluid balance and timing to the supervising nurse. Review the next dose with the team.",
+      "Use symptoms, weight, output and laboratory trends to assess response. Follow the ordered electrolyte and renal monitoring plan."
+    ],
+    ar: [
+      "تزيد المدرات طرح الملح والماء. قد توصف لفرط السوائل أو ضغط الدم. تختلف الفئات في أثرها على البوتاسيوم. راجع الداعي والضغط وخطة السوائل والمراقبة المخبرية قبل الجرعة المعتمدة.",
+      "تابع الوزن وكمية البول والتورم وضيق النفس حسب الأوامر. راقب الدوار والتجفاف وتغير الشوارد. علّم تغيير الوضعية بأمان وناقش توقيت الجرعات وفق الوصفة وروتين المريض.",
+      "ظهر دوار وانخفاض جديد في الضغط بعد إدرار البول. امنع السقوط وأبلغ المشرف بالملاحظات وتوازن السوائل والتوقيت. راجع الجرعة التالية مع الفريق.",
+      "استخدم الأعراض والوزن والمطروح واتجاه التحاليل لتقييم الاستجابة. التزم بخطة مراقبة الشوارد والكلى."
+    ]
+  },
+  wound: {
+    en: [
+      "Check the wound type, location and care plan. With consent and appropriate protection, observe edges, surrounding skin, drainage and pain. If measuring is required, use the facility’s method and report length, width and depth only as authorized. Compare with prior documentation.",
+      "Record drainage amount, color and other relevant features and describe the skin objectively. Assess new warmth, spreading discoloration, swelling, increasing pain or systemic symptoms. Keep the dressing and assessment plan specific to the wound.",
+      "A previously dry wound starts draining and the pain increases. Report the change and associated findings, protect the area and follow the prescribed dressing plan. Seek urgent help for heavy bleeding or systemic deterioration.",
+      "Trend the wound and the patient together. Describe what you see and distinguish change in healing from a possible complication."
+    ],
+    ar: [
+      "راجع نوع الجرح وموضعه وخطة العناية. بعد الموافقة وارتداء الوقاية المناسبة، لاحظ الحواف والجلد المحيط والإفرازات والألم. إذا لزم القياس فاستخدم طريقة المنشأة وسجّل الطول والعرض والعمق ضمن صلاحيتك. قارن بالتوثيق السابق.",
+      "سجّل كمية الإفرازات ولونها وخصائصها المهمة وصف الجلد بموضوعية. قيّم السخونة الجديدة وانتشار تغير اللون والتورم وتزايد الألم أو الأعراض العامة. اجعل خطة الضماد والتقييم ملائمة للجرح.",
+      "بدأ جرح كان جافًا يفرز سوائل وازداد الألم. أبلغ عن التغير والنتائج المرتبطة واحمِ المنطقة واتبع خطة الضماد الموصوفة. اطلب مساعدة عاجلة للنزف الغزير أو التدهور العام.",
+      "تابع اتجاه الجرح وحالة المريض معًا. صف ما تراه وميّز تغير الالتئام عن علامات المضاعفات المحتملة."
+    ]
+  },
+  oxygenintro: {
+    en: [
+      "Oxygen supports oxygenation when clinically indicated. Confirm the authorized target, device and setting and record these with saturation and breathing observations. Establish whether the patient has risk of hypercapnic respiratory failure and use the prescribed target or emergency protocol.",
+      "Check device fit, connections, available supply and skin contact. Reassess saturation alongside breathing effort and responsiveness. Oxygen is a fire hazard near flames or smoking. Use appropriate precautions and follow the supervised local escalation plan.",
+      "A patient on oxygen becomes more drowsy while saturation remains near target. Call for urgent review and report the device, setting, rate, effort and alertness. Do not rely on saturation to judge ventilation.",
+      "Target, device and reassessment all matter. Oxygen delivery does not replace an assessment of breathing."
+    ],
+    ar: [
+      "يدعم الأكسجين الأكسجة عند وجود داعٍ سريري. تحقّق من الهدف والجهاز والإعداد المعتمد وسجّلها مع التشبع وملاحظات التنفس. تحرّ خطر الفشل التنفسي المصحوب بارتفاع ثاني أكسيد الكربون واتبع الهدف الموصوف أو بروتوكول الطوارئ.",
+      "افحص ملاءمة الجهاز والوصلات والإمداد ومواضع ملامسة الجلد. أعد تقييم التشبع مع جهد التنفس والاستجابة. يزيد الأكسجين خطر الحريق قرب اللهب أو التدخين. طبّق الاحتياطات واتبع خطة التصعيد المحلية تحت الإشراف.",
+      "ازداد نعاس مريض يتلقى أكسجينًا مع بقاء التشبع قريبًا من الهدف. اطلب مراجعة عاجلة وأبلغ عن الجهاز والإعداد والمعدل والجهد واليقظة. لا تعتمد على التشبع لتقييم التهوية.",
+      "يهم الهدف والجهاز وإعادة التقييم جميعًا. لا يغني إعطاء الأكسجين عن تقييم التنفس."
+    ]
+  },
+  ivintro: {
+    en: [
+      "Peripheral IV access delivers medication or fluids into a vein. Verify the order, site, dressing, securement and line label before use. Observe for pain, redness, warmth, swelling, coolness, leakage or an unexpected change in flow. Check compatibility and authorized use before accessing the line.",
+      "If infiltration or extravasation is suspected, stop the infusion and seek prompt help. Do not flush the affected line. Follow the agent-specific policy for management, including whether to leave the catheter temporarily for aspiration or treatment.",
+      "A patient reports burning and swelling during an infusion. Stop it, alert your supervisor and identify the infused product and time. Follow the protocol and document the site assessment and actions.",
+      "Check the site and symptoms even when the pump is still running. Initial management depends on the substance and tissue injury risk."
+    ],
+    ar: [
+      "يوصل المدخل الوريدي المحيطي السوائل أو الأدوية إلى الوريد. تحقّق من الأمر والموضع والضماد والتثبيت وبطاقة الخط قبل الاستعمال. راقب الألم أو الاحمرار أو السخونة أو التورم أو البرودة أو التسرب أو تغير التدفق. تحقّق من التوافق والصلاحية قبل استخدام الخط.",
+      "إذا اشتبهت بتسرّب السائل أو الدواء إلى الأنسجة فأوقف التسريب واطلب المساعدة سريعًا. لا تغسل الخط المتأثر. اتبع سياسة المستحضر بشأن التعامل، بما في ذلك إبقاء القسطرة مؤقتًا للشفط أو العلاج عند الحاجة.",
+      "أبلغ المريض عن حرقة وتورم أثناء التسريب. أوقف التسريب وأبلغ المشرف وحدد المستحضر والتوقيت. اتبع البروتوكول ووثّق تقييم الموضع والإجراءات.",
+      "افحص الموضع والأعراض حتى مع استمرار عمل المضخة. تعتمد المعالجة الأولى على المادة وخطر أذية الأنسجة."
+    ]
+  },
+  catheterintro: {
+    en: [
+      "An indwelling urinary catheter continuously drains urine. Review the reason it is needed and whether removal is appropriate under local policy. Use hand hygiene, secure the tubing and maintain a closed system. Keep the bag below bladder level and off the floor without obstructing flow.",
+      "Measure output from the designated outlet without contaminating it. Obtain a culture through the sampling port when ordered and under approved technique. Observe for pain, leakage, no drainage and signs of infection. Follow routine hygiene and avoid disconnecting the system unnecessarily.",
+      "A patient with a catheter reports lower abdominal discomfort and the bag has stopped filling. Look for external kinks or a full bag within scope and report promptly. Do not irrigate without authorization.",
+      "Prevent infection by avoiding unnecessary catheter days, maintaining a closed system and keeping drainage unobstructed."
+    ],
+    ar: [
+      "تصرّف القسطرة البولية الدائمة البول باستمرار. راجع سبب الحاجة إليها وإمكانية نزعها حسب السياسة المحلية. نظّف يديك وثبّت الأنبوب وحافظ على نظام مغلق. أبقِ الكيس أدنى من مستوى المثانة وبعيدًا عن الأرض دون عرقلة الجريان.",
+      "قِس المطروح من المخرج المخصص دون تلويثه. خذ عينة الزرع من منفذ العينات عند الطلب وبالتقنية المعتمدة. راقب الألم أو التسرب أو توقف التصريف أو علامات العدوى. اتبع النظافة الروتينية وتجنّب فصل النظام دون سبب.",
+      "أبلغ حامل قسطرة عن انزعاج أسفل البطن وتوقف امتلاء الكيس. افحص الانثناء الظاهر أو امتلاء الكيس ضمن صلاحيتك وأبلغ سريعًا. لا تغسل القسطرة دون إذن.",
+      "قلّل العدوى بتجنّب الأيام غير الضرورية للقسطرة والحفاظ على النظام المغلق وجريان البول دون عائق."
+    ]
+  },
+  insulinbasic: {
+    en: [
+      "Insulin lowers blood glucose and products differ in onset and duration. Review whether the order provides basal, meal-related or correction insulin. Confirm the exact product, concentration, device, dose in units, timing and available glucose before authorized administration.",
+      "Check the meal plan and actual food availability for meal-related doses. Follow the required independent verification. Rotate injection sites per teaching and never share an insulin pen. Monitor for hypoglycemia and follow the facility protocol. Basal insulin in type 1 diabetes requires special attention during fasting.",
+      "A patient has meal-related insulin due but lunch is delayed. Check glucose and clarify the timing with the supervising nurse according to the order and policy. Do not independently omit their basal treatment.",
+      "Read the exact insulin name and concentration. Match each dose to its indication, timing and monitoring before administration."
+    ],
+    ar: [
+      "يخفض الإنسولين غلوكوز الدم وتختلف مستحضراته في بدء المفعول ومدته. راجع هل الأمر لإنسولين قاعدي أو مرتبط بالوجبة أو للتصحيح. تحقّق من المستحضر والتركيز والجهاز والجرعة بالوحدات والتوقيت والغلوكوز المتاح قبل الإعطاء المصرح به.",
+      "افحص خطة الوجبة وتوفر الطعام للجرعات المرتبطة بها. اتبع التحقق المستقل المطلوب. بدّل مواضع الحقن حسب التعليمات ولا تشارك قلم الإنسولين. راقب نقص السكر واتبع بروتوكول المنشأة. يتطلب الإنسولين القاعدي في النوع الأول عناية خاصة أثناء الصيام.",
+      "حان موعد إنسولين الوجبة لكن الغداء تأخر. قِس الغلوكوز واستوضح التوقيت من المشرف حسب الأمر والسياسة. لا تحذف الجرعة القاعدية من تلقاء نفسك.",
+      "اقرأ اسم الإنسولين وتركيزه بدقة وطابق الجرعة مع داعيها وتوقيتها والمراقبة قبل الإعطاء."
+    ]
+  },
+  anticoag: {
+    en: [
+      "Anticoagulants reduce clot formation and can increase bleeding risk. Verify the exact agent, indication and schedule. Monitoring differs by medicine. For example, warfarin is monitored with INR, while other agents require different checks. Review relevant renal function, interacting medications and upcoming procedures.",
+      "Check for bleeding, unexplained bruising or a drop in hemoglobin. Teach patients to tell their care team about new medicines or supplements. Give advice about missed doses only from the product-specific plan. Confirm procedure and interruption instructions with the team.",
+      "A patient taking an anticoagulant falls and strikes their head. Seek urgent assessment even if external bleeding is absent. Report the drug, last dose, mechanism and symptoms.",
+      "An INR cannot guide every anticoagulant. Know which test and safety checks apply to the specific treatment."
+    ],
+    ar: [
+      "تقلل مضادات التخثر تكوّن الخثرات وقد تزيد خطر النزف. تحقّق من الدواء والداعي والجدول. تختلف المراقبة باختلاف الدواء. فمثلًا يُراقَب الوارفارين بنسبة INR بينما تتطلب الأدوية الأخرى فحوصًا مختلفة. راجع وظيفة الكلى والأدوية المتداخلة والإجراءات المرتقبة.",
+      "تحرَّ النزف والكدمات غير المفسرة وانخفاض الهيموغلوبين. علّم المريض إبلاغ فريقه عن الأدوية أو المكملات الجديدة. استند إلى خطة المستحضر بشأن الجرعات الفائتة. أكّد تعليمات الإجراء وإيقاف العلاج مع الفريق.",
+      "سقط مريض يتناول مضاد تخثر وارتطم رأسه. اطلب تقييمًا عاجلًا حتى دون نزف ظاهر. أبلغ عن الدواء وآخر جرعة وطبيعة السقوط والأعراض.",
+      "لا توجّه INR كل مضادات التخثر. اعرف الفحص وإجراءات السلامة المرتبطة بالعلاج المحدد."
+    ]
+  },
+  nutrients: {
+    en: [
+      "Carbohydrates supply glucose or can contribute fiber that supports bowel function. Proteins supply amino acids used in tissue maintenance and repair. Fats provide energy, essential fatty acids and support absorption of fat-soluble vitamins.",
+      "Assess the patient's meal pattern and prescribed diet. Distinguish calories from protein intake when evaluating recovery or wound healing. Ask about food access, preferences and symptoms limiting intake. Refer concerns to the dietitian.",
+      "A patient recovering from surgery eats fruit and drinks juice but leaves most protein-rich foods. Document what they consume and ask about barriers. Discuss appropriate alternatives with the patient and dietitian.",
+      "Each macronutrient has a role. Evaluate the whole diet and clinical context rather than focusing on a single food."
+    ],
+    ar: [
+      "تمد الكربوهيدرات الجسم بالغلوكوز أو بالألياف التي تدعم وظيفة الأمعاء. توفر البروتينات أحماضًا أمينية لصيانة الأنسجة وإصلاحها. توفر الدهون الطاقة والأحماض الدهنية الأساسية وتدعم امتصاص الفيتامينات الذائبة في الدهون.",
+      "قيّم نمط الطعام والحمية الموصوفة. ميّز السعرات عن مدخول البروتين عند تقييم التعافي أو الالتئام. اسأل عن توفر الغذاء والتفضيلات والأعراض التي تحدّ من المدخول. أحل المخاوف لاختصاصي التغذية.",
+      "يأكل مريض يتعافى من الجراحة الفاكهة ويشرب العصير لكنه يترك معظم الأغذية الغنية بالبروتين. وثّق ما تناوله واسأل عن العوائق وناقش البدائل المناسبة معه ومع اختصاصي التغذية.",
+      "لكل مغذٍ كبير وظيفة. قيّم الغذاء كله والسياق السريري بدل التركيز على طعام واحد."
+    ]
+  },
+  nutritionrisk: {
+    en: [
+      "Nutrition screening identifies patients needing further assessment. Use the locally approved tool and verify current and previous weight, unintended loss, recent intake and the effect of acute illness. Ask about swallowing, symptoms, food access and ability to feed independently.",
+      "Record missing data and repeat screening as required by the care setting. Report risk and refer through the nutrition pathway. Prolonged poor intake can require a specific plan for restarting nutrition because of refeeding risk.",
+      "A patient has eaten very little for several days and reports looser clothes. Record the history, check available weights and alert the team. Follow the nutrition plan rather than independently starting supplements.",
+      "Screening starts the assessment. Identify what changed, why intake is low and who will follow it up."
+    ],
+    ar: [
+      "يحدّد تحرّي خطر سوء التغذية من يحتاج إلى تقييم إضافي. استخدم الأداة المحلية وتحقق من الوزن الحالي والسابق ونقصه غير المقصود والمدخول الحديث وأثر المرض الحاد. اسأل عن البلع والأعراض وتوفر الطعام والقدرة على الأكل باستقلالية.",
+      "سجّل البيانات الناقصة وأعد التحري وفق متطلبات مكان الرعاية. أبلغ عن الخطر واتبع مسار الإحالة. قد يستلزم ضعف المدخول لفترة مطولة خطة خاصة لاستئناف التغذية بسبب خطر متلازمة إعادة التغذية.",
+      "أكل المريض قليلًا جدًا لعدة أيام وأفاد بأن ملابسه أصبحت فضفاضة. وثّق القصة وافحص الأوزان المتاحة وأبلغ الفريق. اتبع خطة التغذية بدل بدء المكملات دون تنسيق.",
+      "يبدأ التقييم بالتحري. حدّد ما تغيّر وسبب ضعف المدخول ومن سيتابع الحالة."
+    ]
+  },
+  swallow: {
+    en: [
+      "Dysphagia can affect the ability to move food, fluid or medication safely from the mouth to the stomach. Watch for coughing, repeated swallows, a wet voice or food retained in the mouth. Aspiration can also occur without a cough.",
+      "Verify the authorized texture, fluid consistency, posture, supervision and pacing. Check oral medicines with pharmacy and the swallowing team when adaptations are needed. Maintain mouth care and follow the scheduled reassessment.",
+      "A patient coughs repeatedly and develops a wet voice during a drink. Pause intake and report promptly before offering more. Activate emergency help if the patient cannot breathe, speak or cough effectively.",
+      "Follow the individualized plan. A new symptom or change in alertness can make a previously safe plan inappropriate until reassessed."
+    ],
+    ar: [
+      "قد يؤثر عسر البلع في انتقال الطعام أو السوائل أو الدواء بأمان من الفم إلى المعدة. راقب السعال وتكرار البلع والصوت الرطب وبقايا الطعام بالفم. وقد يحدث دخول مواد إلى مجرى التنفس دون سعال.",
+      "تحقّق من القوام المسموح واتساق السوائل والوضعية والإشراف والوتيرة. راجع الأدوية الفموية مع الصيدلية وفريق البلع إذا لزم تعديلها. واصل العناية بالفم وإعادة التقييم المقررة.",
+      "سعل المريض مرارًا وأصبح صوته رطبًا أثناء الشرب. أوقف التناول وأبلغ سريعًا قبل تقديم المزيد. فعّل الطوارئ إذا تعذر التنفس أو الكلام أو السعال بفعالية.",
+      "اتبع الخطة الفردية. قد يجعل عرض جديد أو تغير في اليقظة الخطة السابقة غير ملائمة حتى يُعاد التقييم."
+    ]
+  },
+  dietorders: {
+    en: [
+      "A diet order can address nutrient limits, texture, fluid consistency or temporary fasting. Check the active order, patient identity, allergies and current swallowing plan against the tray. Clarify inconsistencies with the care team and food service before serving.",
+      "Explain restrictions in plain language and ask about culturally suitable choices and preferences. Discuss fasting questions with the relevant team, including medication and hydration plans. Support appropriate alternatives when the prescribed meals are repeatedly declined.",
+      "A tray contains a drink that does not match the prescribed consistency. Set it aside and arrange the correct option. Check whether any was consumed and report symptoms or the discrepancy.",
+      "Diet safety depends on the details of the active order and the actual food or fluid supplied."
+    ],
+    ar: [
+      "قد يحدد أمر الحمية حدود المغذيات والقوام واتساق السوائل أو الصيام المؤقت. طابق الأمر الساري وهوية المريض والحساسيات وخطة البلع الحالية مع الصينية. استوضح التعارض مع فريق الرعاية وخدمة الطعام قبل التقديم.",
+      "اشرح القيود بلغة واضحة واسأل عن الخيارات الملائمة ثقافيًا والتفضيلات. ناقش الصيام مع الفريق المعني بما في ذلك خطة الأدوية والإماهة. ادعم البدائل المناسبة إذا تكرر رفض الوجبات المقررة.",
+      "تحتوي الصينية على شراب لا يوافق القوام الموصوف. اعزله ورتّب البديل الصحيح. تحقق هل شرب المريض منه وأبلغ عن الأعراض أو التعارض.",
+      "تعتمد سلامة الحمية على تفاصيل الأمر الساري والطعام أو السائل المقدّم فعلًا."
+    ]
+  },
+  weight: {
+    en: [
+      "Explain the measurement and select a scale appropriate to the patient's mobility and safety. Use the approved calibration and zeroing process. Remove extra items or tare them as instructed. For serial weights use consistent conditions when feasible and record the scale, time and units where relevant.",
+      "Interpret trends with clothing, equipment, intake and output and other observations. Rapid change over a short interval may reflect fluid or measurement differences. Never substitute an estimated weight for a measured weight without identifying the estimate and following policy.",
+      "A daily weight is higher after the patient was moved to a different scale. Verify the method and recheck if appropriate. Report a confirmed gain with edema, breathlessness or other symptoms.",
+      "Consistency matters for trends. For medication calculations verify the recorded value is in kilograms and suitable for the order."
+    ],
+    ar: [
+      "اشرح القياس واختر ميزانًا يلائم حركة المريض وسلامته. اتبع إجراء المعايرة والتصفير. أزل الأغراض الزائدة أو صفّر الوزن معها حسب التعليمات. استخدم ظروفًا متسقة للقياسات المتتابعة إن أمكن وسجّل الميزان والوقت والوحدة عند الحاجة.",
+      "فسّر الاتجاه مع الملابس والمعدات والمدخول والمطروح وسائر الملاحظات. قد يعكس التغير السريع السوائل أو اختلاف القياس. لا تستبدل الوزن المقاس بتقدير دون تحديد أنه تقديري واتباع السياسة.",
+      "ارتفع الوزن اليومي بعد نقل المريض إلى ميزان آخر. تحقّق من الطريقة وأعد القياس عند الاقتضاء. أبلغ عن زيادة مؤكدة تترافق مع الوذمة أو ضيق النفس أو أعراض أخرى.",
+      "يهم اتساق الظروف عند متابعة الاتجاهات. لحساب الأدوية تحقّق من أن الوزن مسجّل بالكيلوغرام ومناسب للأمر."
+    ]
+  },
+  foodrecord: {
+    en: [
+      "Record what the patient actually consumes, including portions, snacks and prescribed supplements as required. Use the facility’s units and distinguish measured amounts from estimates. Record meals skipped for procedures and include timing when it affects interpretation.",
+      "Ask about preferences, nausea, pain, fatigue, swallowing or practical barriers such as missing dentures. Compare patterns across meals and shifts. Report persistent poor intake and record what support was provided and whether it helped.",
+      "The intake chart shows breakfast delivered but the tray returns nearly untouched. Document the actual intake, ask about barriers and report recurring low intake. Coordinate appropriate assistance or reassessment.",
+      "A delivered tray does not measure intake. Record amounts and the reason for low intake when known."
+    ],
+    ar: [
+      "سجّل ما تناوله المريض فعلًا، بما في ذلك الحصص والوجبات الخفيفة والمكملات الموصوفة حسب المتطلبات. استخدم وحدات المنشأة وميّز القياس من التقدير. سجّل الوجبات الفائتة بسبب الإجراءات والتوقيت عندما يؤثر في التفسير.",
+      "اسأل عن التفضيلات والغثيان والألم والإرهاق والبلع والعوائق العملية مثل غياب طقم الأسنان. قارن الأنماط بين الوجبات والمناوبات. أبلغ عن استمرار ضعف المدخول ووثّق الدعم وأثره.",
+      "أظهر السجل تقديم الإفطار لكن الصينية عادت شبه كاملة. وثّق المدخول الفعلي واسأل عن العوائق وأبلغ عن تكرار الانخفاض. نسّق المساعدة المناسبة أو إعادة التقييم.",
+      "تقديم الصينية لا يقيس المدخول. سجّل الكميات وسبب ضعف المدخول عند معرفته."
+    ]
   }
 };
 

@@ -804,12 +804,12 @@
     "subject": "medication",
     "baselineWords": 82,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 115,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/11-3-the-medication-administration-process",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "diuretic",
@@ -818,12 +818,12 @@
     "subject": "medication",
     "baselineWords": 107,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 123,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/ency/patientinstructions/000112.htm",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "prn",
@@ -846,12 +846,12 @@
     "subject": "skills",
     "baselineWords": 115,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 129,
+    "arabicExpansion": true,
     "reference": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/firstaid/pages/017.aspx",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "specimen",
@@ -1182,12 +1182,12 @@
     "subject": "skills",
     "baselineWords": 132,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 122,
+    "arabicExpansion": true,
     "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531304/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "ivintro",
@@ -1196,12 +1196,12 @@
     "subject": "skills",
     "baselineWords": 134,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 133,
+    "arabicExpansion": true,
     "reference": "https://www2.healthservice.hse.ie/organisation/nqpsd/pst/safety-supplements/preventing-extravasation-tissue-infiltration-injury/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "catheterintro",
@@ -1210,12 +1210,12 @@
     "subject": "skills",
     "baselineWords": 118,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 134,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "bedbath",
@@ -1602,12 +1602,12 @@
     "subject": "medication",
     "baselineWords": 120,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 134,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/diabetesmedicines.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "anticoag",
@@ -1616,12 +1616,12 @@
     "subject": "medication",
     "baselineWords": 95,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/bloodthinners.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "medrecon",
@@ -1812,12 +1812,12 @@
     "subject": "nutrition2",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 116,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-4-requirements-for-human-life",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "nutritionrisk",
@@ -1826,12 +1826,12 @@
     "subject": "nutrition2",
     "baselineWords": 117,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 123,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "swallow",
@@ -1840,12 +1840,12 @@
     "subject": "nutrition2",
     "baselineWords": 135,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 122,
+    "arabicExpansion": true,
     "reference": "https://www.dgft.nhs.uk/pil/dysphagia-swallowing-problems/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "dietorders",
@@ -1854,12 +1854,12 @@
     "subject": "nutrition2",
     "baselineWords": 105,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 121,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "weight",
@@ -1868,12 +1868,12 @@
     "subject": "nutrition2",
     "baselineWords": 116,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 135,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/books/NBK599391/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "foodrecord",
@@ -1882,12 +1882,12 @@
     "subject": "nutrition2",
     "baselineWords": 131,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 116,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "bedside skills and nutrition expansion drafted"
   },
   {
     "id": "emerghelp",
