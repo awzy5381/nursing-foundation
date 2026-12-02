@@ -750,6 +750,118 @@ const curriculum = {
       "ظهرت نتيجة الزرع بعد بدء العلاج. تأكّد من اطلاع الفريق عليها وأبلغ عن تغير الحرارة أو الأعراض أو الملاحظات الأخرى. واصل وفق الخطة المعتمدة واستوضح أي تعديل مقترح.",
       "اعرف دواعي الاستعمال وخطة المراقبة. تحتاج النتيجة الإيجابية إلى تفسير سريري ويتطلب تعديل العلاج أمرًا معتمدًا."
     ]
+  },
+  assessment: {
+    en: [
+      "Begin by checking safety, introducing yourself and confirming identity when the situation allows. Look at the patient before focusing on the monitor. Note whether they can speak, how hard they are breathing, whether they appear pale or clammy and whether they respond normally. Compare with baseline and ask what has changed and when.",
+      "For acute deterioration use ABCDE under supervision. Assess airway patency, breathing and oxygenation, circulation and perfusion, disability including alertness and glucose where indicated, and exposure to look for other relevant signs while maintaining dignity and warmth. Call for help early, address immediate threats within your training, and reassess after interventions. An emergency response takes priority over collecting every observation.",
+      "A postoperative patient is newly drowsy with shallow breathing. Stay with the patient, call for urgent help and report the change, recent medicines, breathing pattern and oxygen support. Record times, observations, escalation and response. Repeat observations while awaiting help if safe and within your role.",
+      "OSCE check: identify immediate threats, call for help early, assess systematically and communicate the trend and the review needed."
+    ],
+    ar: [
+      "ابدأ بالتحقق من السلامة والتعريف بنفسك وتأكيد الهوية عندما تسمح الحالة. انظر إلى المريض قبل التركيز على الشاشة. لاحظ قدرته على الكلام وجهد التنفس والشحوب أو التعرّق واستجابته المعتادة. قارن بالحالة الأساسية واسأل عمّا تغيّر ومتى.",
+      "عند التدهور الحاد، استخدم نهج ABCDE تحت الإشراف. افحص سالكية مجرى الهواء والتنفس والأكسجة والدوران والتروية، ثم قيّم الوظيفة العصبية بما فيها اليقظة وسكر الدم عند الحاجة، واكشف ما يلزم للبحث عن علامات أخرى مع حفظ الكرامة والدفء. اطلب المساعدة مبكرًا وتعامل مع الأخطار الفورية ضمن تدريبك وأعد التقييم بعد التدخلات. الاستجابة الطارئة مقدّمة على استكمال جميع القياسات.",
+      "ظهر نعاس جديد وتنفس سطحي لدى مريض بعد الجراحة. ابق معه واطلب مساعدة عاجلة وأبلغ عن التغير والأدوية الأخيرة ونمط التنفس ودعم الأكسجين. وثّق الأوقات والملاحظات والتصعيد والاستجابة. كرّر القياسات حتى تصل المساعدة إذا كان ذلك آمنًا وضمن دورك.",
+      "في الاختبار العملي، حدّد الأخطار الفورية واطلب المساعدة مبكرًا وقيّم بصورة منهجية وأبلغ عن اتجاه التغير والمراجعة المطلوبة."
+    ]
+  },
+  temp: {
+    en: [
+      "Temperature depends partly on the measurement site, device and circumstances. Use an approved method appropriate to the patient’s age, condition and ability to cooperate. Follow the device instructions and infection prevention measures. Record the site and method because a change in technique can affect comparisons.",
+      "Interpret temperature alongside symptoms, other observations and recent treatment. Chills, worsening alertness, fast breathing or reduced perfusion increase concern in a patient with a possible infection. A normal temperature does not exclude serious infection. Low temperature can also be concerning when accompanied by deterioration.",
+      "A patient with a suspected infection becomes confused and breathes faster, although their latest temperature is normal. Escalate promptly under the local deterioration pathway and report the full trend. Check whether antipyretics were recently given and document the measurement method.",
+      "Practical check: choose the site and device, obtain a valid reading, document its context and escalate when the whole clinical picture is concerning."
+    ],
+    ar: [
+      "تتأثر الحرارة جزئيًا بموضع القياس والجهاز والظروف. استخدم طريقة معتمدة تناسب عمر المريض وحالته وقدرته على التعاون. اتبع تعليمات الجهاز والوقاية من العدوى. وثّق الموضع والطريقة لأن تغير التقنية قد يؤثر في المقارنة.",
+      "فسّر الحرارة مع الأعراض والقياسات الأخرى والعلاج الأخير. تزيد القشعريرة وتراجع اليقظة وتسارع التنفس أو ضعف التروية من القلق عند احتمال وجود عدوى. لا تستبعد حرارة طبيعية عدوى خطيرة. وقد يثير انخفاض الحرارة القلق إذا ترافق مع تدهور الحالة.",
+      "أصبح مريض يُشتبه بعدواه مرتبكًا ويتنفس بسرعة أكبر رغم أن آخر حرارة طبيعية. صعّد سريعًا وفق المسار المحلي للتدهور وأبلغ عن اتجاه القياسات كاملًا. تحقّق من استخدام خافض للحرارة مؤخرًا ووثّق طريقة القياس.",
+      "في التقييم العملي، اختر الموضع والجهاز واحصل على قراءة سليمة ووثّق سياقها وصعّد عندما يكون المشهد السريري مقلقًا."
+    ]
+  },
+  pulse: {
+    en: [
+      "Assess pulse rate, rhythm and strength. For a stable patient, locate the radial pulse with your fingertips while the arm is supported. Count according to the local procedure. If it is irregular, count for a full minute and report the finding. A weak peripheral pulse may be difficult to feel and may require another approved assessment method.",
+      "Compare with baseline, activity, pain, temperature, medicines and other observations. An automated device can miscount when the patient moves or the rhythm is irregular. Recheck a surprising reading if safe. Document the site, rate, regularity and symptoms. An irregular pulse suggests a need for further assessment, commonly including ECG when ordered.",
+      "A patient develops a new irregular pulse and dizziness. Prevent a fall, seek prompt help and report onset, the measured pulse, blood pressure and associated symptoms if available. Follow the emergency response pathway if there are signs of instability.",
+      "Exam point: rate answers how fast. Rhythm answers how regular. Strength and associated symptoms help interpret perfusion and urgency."
+    ],
+    ar: [
+      "قيّم معدل النبض وانتظامه وقوته. لدى المريض المستقر تحسّس النبض الكعبري بأطراف أصابعك مع إسناد الذراع. عدّ وفق الإجراء المحلي. إذا كان غير منتظم فعدّه دقيقة كاملة وأبلغ عن النتيجة. قد يصعب تحسس النبض الطرفي الضعيف وقد يلزم استخدام طريقة تقييم أخرى معتمدة.",
+      "قارن بالحالة الأساسية والنشاط والألم والحرارة والأدوية والقياسات الأخرى. قد يخطئ الجهاز الآلي عند الحركة أو عدم انتظام النبض. أعد التحقق من القراءة غير المتوقعة إن كان ذلك آمنًا. وثّق الموضع والمعدل والانتظام والأعراض. يستدعي عدم الانتظام تقييمًا إضافيًا قد يتضمن تخطيط القلب حسب الأمر.",
+      "ظهر لدى المريض نبض غير منتظم حديثًا مع دوار. امنع السقوط واطلب المساعدة سريعًا وأبلغ عن البداية والنبض المقاس والضغط والأعراض المصاحبة إن توفرت. اتبع مسار الطوارئ إذا ظهرت علامات عدم الاستقرار.",
+      "نقطة اختبارية: المعدل يصف السرعة والإيقاع يصف الانتظام. تساعد القوة والأعراض المصاحبة في تفسير التروية ودرجة الاستعجال."
+    ]
+  },
+  rr: {
+    en: [
+      "Count one rise and fall of the chest or abdomen as one breath. When possible observe breathing at rest without encouraging the patient to change their pattern. Use the local counting method and a full minute when the pattern is irregular. Observe depth, effort, symmetry, ability to speak and any unusual sounds.",
+      "Record the actual count alongside position and oxygen delivery when relevant. Pain, fever, activity and distress can alter the rate. Medicines that depress breathing can reduce both rate and depth. Pulse oximetry estimates oxygen saturation and does not measure ventilation. Interpret the respiratory assessment as a whole.",
+      "A patient recently given an opioid becomes difficult to wake and has shallow breaths. Call for urgent help and follow the local response pathway. Share the medicine and timing, breathing rate and pattern, oxygen device and level of alertness.",
+      "OSCE check: count accurately, describe effort and depth, and state the escalation action for new distress or reduced responsiveness."
+    ],
+    ar: [
+      "احسب ارتفاع الصدر أو البطن وانخفاضه نفسًا واحدًا. راقب التنفس في الراحة إن أمكن دون دفع المريض إلى تغيير نمطه. استخدم طريقة العد المعتمدة وعدّ دقيقة كاملة إذا كان النمط غير منتظم. راقب العمق والجهد والتماثل والقدرة على الكلام والأصوات غير المعتادة.",
+      "سجّل العدد الفعلي إلى جانب الوضعية وطريقة إعطاء الأكسجين عند الاقتضاء. قد يغيّر الألم والحمى والنشاط والضيق المعدل. وقد تقلل الأدوية المثبطة للتنفس معدله وعمقه. يقدّر مقياس التأكسج تشبع الأكسجين ولا يقيس التهوية. فسّر تقييم التنفس بصورة متكاملة.",
+      "صعُب إيقاظ مريض تلقى دواءً أفيونيًا مؤخرًا وأصبح تنفسه سطحيًا. اطلب مساعدة عاجلة واتبع مسار الاستجابة المحلي. اذكر اسم الدواء وتوقيته ومعدل التنفس ونمطه وجهاز الأكسجين ومستوى اليقظة.",
+      "في الاختبار العملي، عدّ الأنفاس بدقة وصف الجهد والعمق وحدد إجراء التصعيد عند ظهور ضائقة جديدة أو نقص الاستجابة."
+    ]
+  },
+  bp: {
+    en: [
+      "Systolic pressure reflects arterial pressure during ventricular contraction. Diastolic pressure is the lower pressure between beats. For a routine reading in a stable patient, allow rest as appropriate, support the arm at heart level and use a cuff that fits. Follow device instructions and local guidance on arm selection and positioning.",
+      "Record the reading, arm, position and method when relevant. A poorly sized cuff, talking, movement or unsupported arm can affect the result. If a reading is unexpected and the patient is stable, check technique and repeat as appropriate. Review trends and symptoms including dizziness, chest discomfort and new weakness. A diagnosis needs clinical assessment.",
+      "After sitting upright, a postoperative patient develops dizziness and cool skin with a new fall in measured pressure. Make the patient safe, get help and report symptoms and trends. Avoid making the patient stand solely to complete additional measurements during deterioration.",
+      "OSCE check: choose the correct cuff, support the arm, document the context and respond to a concerning change without delaying help for repeated readings."
+    ],
+    ar: [
+      "يعكس الضغط الانقباضي ضغط الشرايين أثناء انقباض البطين. والضغط الانبساطي هو الضغط الأدنى بين الضربات. للقياس الروتيني لدى المريض المستقر، أتح الراحة عند الاقتضاء واسند الذراع عند مستوى القلب واختر كُمًّا مناسبًا. اتبع تعليمات الجهاز والإرشادات المحلية لاختيار الذراع والوضعية.",
+      "وثّق القراءة والذراع والوضعية والطريقة عند الحاجة. قد يؤثر مقاس الكُمّ غير المناسب أو الكلام أو الحركة أو عدم إسناد الذراع في النتيجة. إذا كانت القراءة غير متوقعة والمريض مستقرًا، فتحقّق من التقنية وكرّر القياس عند الاقتضاء. راجع اتجاه القياسات والأعراض مثل الدوار والانزعاج الصدري والضعف الجديد. يتطلب التشخيص تقييمًا سريريًا.",
+      "أصيب مريض بعد العملية بدوار وبرودة الجلد مع انخفاض جديد في الضغط بعد الجلوس. أمّن سلامته واطلب المساعدة وأبلغ عن الأعراض واتجاه القياسات. تجنّب إجباره على الوقوف لمجرد إكمال قياسات إضافية أثناء التدهور.",
+      "في الاختبار العملي، اختر الكُمّ الصحيح واسند الذراع ووثّق السياق واستجب للتغير المقلق دون تأخير طلب المساعدة لإعادة القياس."
+    ]
+  },
+  spo2: {
+    en: [
+      "A pulse oximeter uses light to estimate the percentage of hemoglobin carrying oxygen. Choose a suitable probe and site, keep the limb still and wait for a stable measurement with an adequate signal. Compare the displayed pulse with the patient’s pulse when checking plausibility. Record the reading and whether it was obtained on room air or oxygen.",
+      "Motion, poor perfusion, cold skin and nail products can affect accuracy. Performance may also vary with skin pigmentation. Review the prescribed target and local oxygen policy. Oxygen saturation does not measure carbon dioxide, ventilation or the total amount of hemoglobin available to carry oxygen.",
+      "A patient receiving oxygen has an apparently acceptable saturation but becomes breathless or drowsy. Assess breathing effort and alertness and get prompt help. Report the oxygen device and setting, observed symptoms and saturation trend. Do not wait for the display to fall before escalating.",
+      "Check signal quality, the patient’s clinical state and oxygen delivery. Escalate a concerning change even when the reading appears reassuring."
+    ],
+    ar: [
+      "يستخدم مقياس التأكسج النبضي الضوء لتقدير نسبة الهيموغلوبين الحامل للأكسجين. اختر مجسًا وموضعًا مناسبين وثبّت الطرف وانتظر قراءة مستقرة بإشارة كافية. قارن النبض على الشاشة بنبض المريض عند التحقق من معقولية القراءة. وثّق القراءة وهل كانت على هواء الغرفة أم مع أكسجين.",
+      "قد تؤثر الحركة وضعف التروية وبرودة الجلد ومستحضرات الأظافر في الدقة. وقد يختلف الأداء باختلاف تصبّغ الجلد. راجع النطاق المستهدف الموصوف وسياسة الأكسجين المحلية. لا يقيس التشبع ثاني أكسيد الكربون أو التهوية أو كمية الهيموغلوبين المتاح لحمل الأكسجين.",
+      "يتلقى مريض أكسجينًا وتبدو قراءة تشبعه مقبولة لكنه يصبح ضيق النفس أو ناعسًا. قيّم جهد التنفس واليقظة واطلب مساعدة سريعة. أبلغ عن جهاز الأكسجين وإعداده والأعراض واتجاه التشبع. لا تنتظر انخفاض القراءة قبل التصعيد.",
+      "تحقّق من جودة الإشارة وحالة المريض وطريقة إعطاء الأكسجين. صعّد عند تغير مقلق حتى لو بدت القراءة مطمئنة."
+    ]
+  },
+  conscious: {
+    en: [
+      "Compare responsiveness with the patient’s usual level and recent assessments. Note whether the patient opens their eyes, follows a simple request, speaks coherently and moves as expected. Check that hearing, language and other communication needs have been considered. Within an acute ABCDE assessment, use the facility’s approved alertness scale and record the observed response.",
+      "Changes in alertness may accompany impaired oxygenation, circulatory problems, low glucose, infection or medicines. Assess immediate threats and call for help promptly. Report the time first noticed and associated findings such as new weakness, speech change, abnormal breathing or recent sedating medicines. Check bedside glucose when authorized and appropriate.",
+      "A previously alert patient becomes difficult to wake. Activate the local emergency response, assess and support airway and breathing within training and document the response to voice and other findings. Avoid oral food, drinks or medicines while swallowing safety is uncertain.",
+      "Document the behavior you observed and how it differed from baseline. A sudden decline in responsiveness calls for urgent review."
+    ],
+    ar: [
+      "قارن الاستجابة بالمستوى المعتاد للمريض والتقييمات الأخيرة. لاحظ هل يفتح عينيه ويتبع طلبًا بسيطًا ويتكلم بوضوح ويتحرك كما هو متوقع. راعِ السمع واللغة واحتياجات التواصل الأخرى. في تقييم ABCDE الحاد، استخدم مقياس اليقظة المعتمد بالمنشأة وسجّل الاستجابة الملحوظة.",
+      "قد ترافق تغيرات اليقظة ضعف الأكسجة أو مشكلات الدوران أو انخفاض الغلوكوز أو العدوى أو الأدوية. قيّم الأخطار الفورية واطلب المساعدة سريعًا. أبلغ عن وقت الملاحظة الأولى والعلامات المصاحبة مثل ضعف جديد أو تغير الكلام أو تنفس غير طبيعي أو أدوية مهدّئة حديثة. قِس الغلوكوز بجانب السرير عندما تكون مخولًا وعند الاقتضاء.",
+      "صعُب إيقاظ مريض كان يقظًا من قبل. فعّل الاستجابة الطارئة المحلية وقيّم مجرى الهواء والتنفس وادعمهما ضمن تدريبك ووثّق الاستجابة للصوت والنتائج الأخرى. تجنّب الطعام والشراب والأدوية الفموية ما دامت سلامة البلع غير مؤكدة.",
+      "وثّق السلوك الملحوظ وكيف اختلف عن الحالة الأساسية. يستدعي التراجع المفاجئ في الاستجابة تقييمًا عاجلًا."
+    ]
+  },
+  fluidchart: {
+    en: [
+      "Define the charting period and use consistent units. Include measured drinks, enteral feeds and flushes, and IV fluids according to local policy. Measure urine, vomit and drain output when ordered. Use a graduated container and label quantities that are estimated. Record time and source so the next nurse can reconcile the totals.",
+      "Recorded net balance equals recorded intake minus recorded output. For example, 850 mL intake minus 600 mL output gives a recorded balance of positive 250 mL. The chart may omit unmeasured losses and cannot establish hydration by itself. Compare totals with urine trends, weight, symptoms and observations.",
+      "You find a drink documented as offered but the cup is still half full. Measure or estimate what was actually consumed using the approved method and correct the record transparently. Report unexpectedly low urine or signs of fluid accumulation promptly.",
+      "Check the time window, measure actual volumes, avoid double counting and communicate any incomplete data before interpreting net balance."
+    ],
+    ar: [
+      "حدّد فترة التسجيل واستخدم وحدات ثابتة. أدرج المشروبات المقاسة والتغذية الأنبوبية والغسل والسوائل الوريدية وفق السياسة المحلية. قِس البول والقيء ومخرجات المصارف عند الطلب. استخدم وعاءً مدرّجًا وبيّن الكميات التقديرية. سجّل الوقت والمصدر ليتمكن الممرض التالي من مطابقة المجاميع.",
+      "يساوي رصيد السوائل المسجّل المدخول المسجّل مطروحًا منه المطروح المسجّل. مثلًا، 850 mL مدخولًا ناقص 600 mL مطروحًا يعطي رصيدًا موجبًا قدره 250 mL. قد لا يشمل السجل الفقد غير المقاس ولا يحدد حالة الإماهة بمفرده. قارن المجاميع باتجاه البول والوزن والأعراض والملاحظات.",
+      "وجدت مشروبًا سُجّل على أنه قُدّم، لكن نصفه لا يزال في الكوب. قِس أو قدّر الكمية المتناولة فعلًا بالطريقة المعتمدة وصحّح السجل بشفافية. أبلغ سريعًا عن انخفاض غير متوقع في البول أو علامات تراكم السوائل.",
+      "راجع الفترة الزمنية وقِس الأحجام الفعلية وتجنّب العد المزدوج وبلّغ عن البيانات الناقصة قبل تفسير الرصيد."
+    ]
   }
 };
 

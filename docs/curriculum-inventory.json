@@ -342,12 +342,12 @@
     "subject": "skills",
     "baselineWords": 117,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 176,
+    "arabicExpansion": true,
     "reference": "https://www.resus.org.uk/library/abcde-approach",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "patient assessment expansion drafted"
   },
   {
     "id": "oralcare",
@@ -384,12 +384,12 @@
     "subject": "skills",
     "baselineWords": 117,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 158,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "patient assessment expansion drafted"
   },
   {
     "id": "handover",
@@ -678,12 +678,12 @@
     "subject": "assessment2",
     "baselineWords": 109,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 152,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/NG253/chapter/could-this-be-sepsis",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "patient assessment expansion drafted"
   },
   {
     "id": "pulse",
@@ -692,12 +692,12 @@
     "subject": "assessment2",
     "baselineWords": 96,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 166,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "patient assessment expansion drafted"
   },
   {
     "id": "rr",
@@ -706,12 +706,12 @@
     "subject": "assessment2",
     "baselineWords": 91,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 157,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "patient assessment expansion drafted"
   },
   {
     "id": "bp",
@@ -720,12 +720,12 @@
     "subject": "assessment2",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 170,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "patient assessment expansion drafted"
   },
   {
     "id": "spo2",
@@ -734,12 +734,12 @@
     "subject": "assessment2",
     "baselineWords": 106,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 165,
+    "arabicExpansion": true,
     "reference": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "patient assessment expansion drafted"
   },
   {
     "id": "glucose",
@@ -776,12 +776,12 @@
     "subject": "assessment2",
     "baselineWords": 116,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 164,
+    "arabicExpansion": true,
     "reference": "https://www.resus.org.uk/library/abcde-approach",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "patient assessment expansion drafted"
   },
   {
     "id": "antibiotic",
