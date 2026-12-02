@@ -3,16 +3,17 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['index.html', 'content.js', 'app.js', 'style.css', 'test*.js', '.github/workflows/browser-checks.yml']
+    paths: ['index.html', 'content.js', 'app.js', 'style.css', 'test*.js', 'build-review.js', '.github/workflows/browser-checks.yml']
   pull_request:
-    paths: ['index.html', 'content.js', 'app.js', 'style.css', 'test*.js', '.github/workflows/browser-checks.yml']
+    paths: ['index.html', 'content.js', 'app.js', 'style.css', 'test*.js', 'build-review.js', '.github/workflows/browser-checks.yml']
 permissions:
   contents: read
 jobs:
   checks:
     # Pin the runner to a supported OS for Playwright 1.58.2.
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # First run downloads 201 Wikimedia images politely (about 2 s apart); later runs reuse the cache.
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -28,6 +29,20 @@ jobs:
         run: |
           npm install --no-save --no-package-lock playwright@1.58.2
           npx playwright install --with-deps chromium webkit
+      - name: Restore image download cache
+        uses: actions/cache/restore@v4
+        with:
+          path: node_modules/.nursing-foundation-media-cache
+          key: nf-media-${{ github.run_id }}
+          restore-keys: nf-media-
+      - name: Package review build (downloads and verifies the original images)
+        run: node build-review.js
+      - name: Save image download cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: node_modules/.nursing-foundation-media-cache
+          key: nf-media-${{ github.run_id }}
       - name: Browser tests (loopback only)
         run: node test-browser.js
       - name: Failure screenshots
