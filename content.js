@@ -1294,9 +1294,9 @@ function orderedSubjectLessons(id,group){const ls=lessonsForStage(id).filter(l=>
 function subjectsForStage(id){return (stages.find(s=>s.id===id)?.subjects||[]).map(([group,name])=>({id:group,name,lessons:orderedSubjectLessons(id,group)})).filter(s=>s.lessons.length);}
 function scenariosForStage(id){return scenarios.filter(s=>lessonsForStage(id).some(l=>l.id===s.lesson));}
 const anatomyReview=[{"id":"rev-cells","lesson":"cells","title":"Anatomy review","question":["Which structure contains different tissues working together?",["An organ","A single cell","A single molecule"],0,"Organs contain tissues that work together."]},{"id":"rev-skin","lesson":"skin","title":"Anatomy review","question":["Besides protecting underlying tissues, what does skin help regulate?",["Urine storage","Body temperature","Blood glucose through insulin release"],1,"Skin provides a protective barrier and helps regulate body temperature."]},{"id":"rev-blood","lesson":"blood","title":"Anatomy review","question":["Which blood cells help fight infection?",["Red blood cells","Platelets","White blood cells"],2,"White blood cells are part of the immune system."]},{"id":"rev-heart","lesson":"heart","title":"Anatomy review","question":["Where does the left side of the heart send blood?",["Around the body","Only to the lungs","Into the stomach"],0,"The left side pumps blood into the body's circulation."]},{"id":"rev-lungs","lesson":"lungs","title":"Anatomy review","question":["Where does carbon dioxide move during gas exchange?",["From the air sacs into blood as the main process","From blood into the air sacs","From kidneys into urine only"],1,"Carbon dioxide moves into the air sacs to be breathed out."]},{"id":"rev-kidneys","lesson":"kidneys","title":"Anatomy review","question":["What stores urine before it leaves the body?",["Kidneys","Lungs","Bladder"],2,"The bladder stores urine made by the kidneys."]},{"id":"rev-digestion","lesson":"digestion","title":"Anatomy review","question":["What is a main function of the large intestine?",["Absorbing water and helping form stool","Absorbing most nutrients from food","Pumping blood toward the digestive organs"],0,"The large intestine absorbs water and helps form stool; most nutrient absorption occurs in the small intestine."]},{"id":"rev-liver","lesson":"liver","title":"Anatomy review","question":["Apart from producing bile, which function does the liver perform?",["Storing urine before it is passed","Helping process nutrients and many medicines","Exchanging gases between air and blood"],1,"The liver performs several functions, including processing nutrients and many medicines."]},{"id":"rev-brain","lesson":"brain","title":"Anatomy review","question":["Which structure processes information as part of the nervous system?",["Spinal cord as the only processing organ","Peripheral nerves as the only processing structures","Brain"],2,"The brain processes information, while the spinal cord and nerves carry signals between different parts of the nervous system."]},{"id":"rev-muscles","lesson":"muscles","title":"Anatomy review","question":["Which function of bones complements the work of skeletal muscles?",["Supporting the body and protecting organs","Contracting to pump blood","Exchanging oxygen and carbon dioxide"],0,"Bones provide support and protection; skeletal muscles pull on bones to produce movement."]},{"id":"rev-joints","lesson":"joints","title":"Anatomy review","question":["What is the role of cartilage in many joints?",["It contracts to move the joint like a muscle","It helps cushion the surfaces where bones meet","It carries oxygen to the joint like red blood cells"],1,"Cartilage is firm, smooth tissue that helps cushion many joints."]},{"id":"rev-endocrine","lesson":"endocrine","title":"Anatomy review","question":["Which hormones help control how the body uses energy?",["Bile acids","Hemoglobin","Thyroid hormones"],2,"Thyroid hormones help regulate how the body uses energy."]},{"id":"rev-immunity","lesson":"immunity","title":"Anatomy review","question":["What helps train immune defenses against specific infections?",["Vaccines","Urine output","Joint movement"],0,"Vaccines help the immune system prepare for specific infections."]},{"id":"rev-homeostasis","lesson":"homeostasis","title":"Anatomy review","question":["Which example shows the body maintaining internal balance?",["Learning a new movement skill","Adjusting water and salt balance","Increasing body size during growth"],1,"Homeostasis includes regulation of water, salts and temperature."]}];
-const clinicalReview=[{"id":"rev2-diabetes","lesson":"diabetes","title":"Year 2 review","question":["Why is glucose monitoring useful in diabetes care?",["It identifies the exact diabetes type by itself","It helps assess glucose control alongside prescribed treatment","It replaces all prescribed treatment"],1,"Glucose monitoring supports diabetes management but does not independently establish the type or replace treatment."]},{"id":"rev2-hypertension","lesson":"hypertension","title":"Year 2 review","question":["A single routine blood pressure reading is higher than expected. What is an appropriate interpretation?",["Diagnose long-term hypertension from that reading alone","Dismiss the reading if the patient feels well","Use correct measurement and further assessment; one routine reading does not establish hypertension"],2,"Hypertension can be symptomless and describes persistently raised blood pressure; appropriate assessment matters."]},{"id":"rev2-asthma","lesson":"asthma","title":"Year 2 review","question":["Which symptoms can occur when asthma affects the airways?",["Wheezing and cough","Painful urination and frequent urination","New swelling limited to a surgical wound"],0,"Wheezing and cough may occur with airway narrowing in asthma. Significant breathing difficulty needs prompt help."]},{"id":"rev2-anemia","lesson":"anemia","title":"Year 2 review","question":["A patient has low hemoglobin. Which statement is correct?",["Every case is caused by iron deficiency","Anemia has multiple possible causes","The result identifies the exact cause without assessment"],1,"Low hemoglobin can indicate anemia, but its cause must be assessed rather than assumed."]},{"id":"rev2-heartfailure","lesson":"heartfailure","title":"Year 2 review","question":["Which pair of symptoms can occur in heart failure?",["Painful urination and urinary frequency","Itchy eyes and nasal irritation","Breathlessness and swelling"],2,"Breathlessness and swelling can occur when the heart has difficulty filling or pumping. New or worsening breathlessness needs prompt attention."]},{"id":"rev2-routes","lesson":"routes","title":"Year 2 review","question":["A medicine is prescribed for topical use. What does this mean?",["Apply it to the specified body surface as directed","Take it by mouth instead","Inject it into a vein"],0,"Topical medicines are applied to a body surface as directed; do not independently change the prescribed route."]},{"id":"rev2-labels","lesson":"labels","title":"Year 2 review","question":["The medicine name matches the order, but the strength is unreadable. What should you do?",["Assume the strength matches the previous package","Do not use it; clarify and obtain an approved replacement","Use it if the manufacturer is familiar"],1,"An unreadable label prevents reliable medication verification."]},{"id":"rev2-allergy","lesson":"allergy","title":"Year 2 review","question":["New swelling and breathing difficulty occur after a medicine. What should you do?",["Wait for routine rounds","Offer another dose","Seek urgent help"],2,"A serious reaction may affect breathing and requires urgent help."]},{"id":"rev2-antibiotic","lesson":"antibiotic","title":"Year 2 review","question":["What should guide the choice and use of an antibiotic?",["Clinical assessment and the authorized prescription","A previous prescription for a similar symptom","Whether the patient has leftover tablets"],0,"Antibiotics treat susceptible bacteria; the care team selects the treatment based on assessment."]},{"id":"rev2-diuretic","lesson":"diuretic","title":"Year 2 review","question":["What do diuretics usually help remove in urine?",["Hemoglobin","Salt and water","Platelets"],1,"Diuretics generally increase salt and water excretion."]},{"id":"rev2-prn","lesson":"prn","title":"Year 2 review","question":["The reason for a prescribed as-needed medicine applies now. What else must be checked?",["Only the patient's current request","Only whether the medicine is available on the ward","The previous dose, permitted interval and maximum amount"],2,"A PRN medicine must be given within the written timing and dose limits."]},{"id":"rev2-anticoag","lesson":"anticoag","title":"Year 2 review","question":["Which statement describes an anticoagulant's action?",["It reduces clot formation rather than directly dissolving existing clots","It directly dissolves every existing clot","It increases the blood's tendency to clot"],0,"Anticoagulants reduce clot formation and may increase bleeding risk."]},{"id":"rev2-medunits","lesson":"medunits","title":"Year 2 review","question":["Which unit measures volume?",["Milligrams","Millilitres","Micrograms"],1,"Millilitres measure volume; the others measure mass."]},{"id":"rev2-cbc","lesson":"cbc","title":"Year 2 review","question":["Which CBC component provides information about immune cells?",["Platelet count","Hemoglobin concentration","White blood cell count"],2,"White blood cell measurements help assess immune cells."]},{"id":"rev2-creatinine","lesson":"creatinine","title":"Year 2 review","question":["Why might two people with similar kidney function have different creatinine results?",["Factors such as muscle mass can influence creatinine","Creatinine is determined only by kidney function","Creatinine is a direct measurement of urine volume"],0,"Creatinine is influenced by muscle mass and other factors; interpret results in clinical context."]},{"id":"rev2-labglucose","lesson":"labglucose","title":"Year 2 review","question":["A bedside glucose reading and laboratory glucose result differ. What is appropriate?",["Assume the bedside value is always correct","Consider the test method, timing and clinical context and follow the reporting plan","Assume any difference establishes a new diagnosis"],1,"The lesson notes that laboratory and bedside results may differ. Follow authorized assessment and escalation."]},{"id":"rev2-culture","lesson":"culture","title":"Year 2 review","question":["Why is correct specimen collection important for a culture?",["It guarantees that no microorganisms will grow","It replaces the need to interpret the result","It helps reduce unwanted contamination of the sample"],2,"Correct collection helps avoid introducing unwanted germs; culture results still require interpretation."]},{"id":"rev2-labflags","lesson":"labflags","title":"Year 2 review","question":["A patient has symptoms even though a laboratory result is within its reference interval. Which statement is appropriate?",["A normal result does not exclude all illness","A normal result confirms there is no illness","Symptoms can be ignored when any result is normal"],0,"Interpret laboratory results alongside the patient's condition and other findings."]},{"id":"rev2-sodiumbasic","lesson":"sodiumbasic","title":"Year 2 review","question":["Which normal body function is sodium particularly important for?",["Oxygen transport by hemoglobin","Water balance and nerve function","Clot formation by platelets"],1,"Sodium is an electrolyte involved in fluid balance and nerve function."]},{"id":"rev2-potassiumbasic","lesson":"potassiumbasic","title":"Year 2 review","question":["Which organ's normal function depends on potassium as well as other muscles?",["Bladder as the only organ affected","Skin as the only organ affected","Heart"],2,"Potassium supports muscle and nerve function, including normal heart function."]}];
-const specialtyReview=[{"id":"rev3-preop","lesson":"preop","title":"Year 3 review","question":["A planned surgery and the recorded surgical site do not match. What should a student do?",["Choose the site that appears more likely","Mark the checklist complete because the patient is prepared","Report the discrepancy and seek clarification before proceeding"],2,"Preoperative checks include the intended operation and site; discrepancies must reach the responsible team."]},{"id":"rev3-postop","lesson":"postop","title":"Year 3 review","question":["A patient has unexpected bleeding after surgery. What should you do?",["Report it promptly","Wait for the next routine round","Ignore it if the dressing is clean"],0,"Unexpected bleeding needs prompt escalation."]},{"id":"rev3-drains","lesson":"drains","title":"Year 3 review","question":["Which observation is useful during assigned surgical drain care?",["Only whether the dressing has a familiar color","The amount and appearance of drainage","Only the time the drain was originally inserted"],1,"Drain care includes observing drainage and reporting unexpected changes according to the device's care plan."]},{"id":"rev3-childgrowth","lesson":"childgrowth","title":"Year 3 review","question":["Which example represents development rather than growth in body size?",["Increasing body weight","Increasing height","Learning a new communication skill"],2,"Development includes emerging communication, movement, thinking and social skills."]},{"id":"rev3-childvitals","lesson":"childvitals","title":"Year 3 review","question":["A child is upset during an observation. What should you consider when interpreting the result?",["Age-specific ranges, distress, trends and overall condition","The adult reference range alone","The child's age without considering their current condition"],0,"Pediatric observations depend on age and clinical circumstances."]},{"id":"rev3-childfluid","lesson":"childfluid","title":"Year 3 review","question":["Which information helps monitor hydration in an ill child?",["Height alone","Changes in drinking, urine output and alertness","The previous day's temperature alone"],1,"Fluid intake, urine output and changes in alertness are useful observations during illness."]},{"id":"rev3-childbreath","lesson":"childbreath","title":"Year 3 review","question":["A child is working very hard to breathe. What is your priority?",["Finish a routine task first","Wait for the next shift","Seek urgent help"],2,"Significant breathing difficulty requires urgent help."]},{"id":"rev3-pregnancy","lesson":"pregnancy","title":"Year 3 review","question":["Why are pregnancy checkups important?",["They help monitor the health of the pregnant person and growing baby","They replace urgent assessment of concerning symptoms","They establish that every symptom is a normal pregnancy change"],0,"Pregnancy checkups support monitoring; concerning symptoms still need assessment."]},{"id":"rev3-antenatal","lesson":"antenatal","title":"Year 3 review","question":["Which symptom during pregnancy needs urgent maternity assessment?",["A routine question about the next appointment","New severe headache with vision changes","A request for more information about the care plan"],1,"Severe headache and visual disturbance are warning signs requiring urgent assessment."]},{"id":"rev3-newbornsafety","lesson":"newbornsafety","title":"Year 3 review","question":["What should you support when lifting a newborn?",["Only the feet","Only one arm","Head and neck"],2,"Newborns need appropriate head and neck support."]},{"id":"rev3-postpartum","lesson":"postpartum","title":"Year 3 review","question":["A patient develops new chest pain after birth. What is appropriate?",["Obtain urgent clinical assessment","Wait until the next planned postpartum check","Assume chest pain is part of routine recovery"],0,"Chest pain after birth is a maternal warning sign requiring urgent assessment."]},{"id":"rev3-therapeutic","lesson":"therapeutic","title":"Year 3 review","question":["Which question invites a patient to explain their feelings?",["You are fine, right?","How have you been feeling?","You are not worried, are you?"],1,"Open questions encourage the patient to describe their experience."]},{"id":"rev3-confusion","lesson":"confusion","title":"Year 3 review","question":["What should you do about sudden new confusion?",["Assume it is normal aging","Ignore it if the patient is older","Report it promptly"],2,"Sudden confusion needs assessment and may be delirium."]},{"id":"rev3-depression","lesson":"depression","title":"Year 3 review","question":["Which statement about the experience of depression is correct?",["Symptoms may differ between people and affect daily activities","Everyone has exactly the same symptoms","A person can overcome every episode simply by trying harder"],0,"Depression can affect mood, interest, sleep, energy and daily activities in different ways."]},{"id":"rev3-screening","lesson":"screening","title":"Year 3 review","question":["A symptomatic patient had a negative screening result previously. What is appropriate?",["Reassure them solely because screening was negative","Support assessment of the current symptoms","Delay assessment until the next scheduled screen"],1,"Screening can miss disease and does not replace assessment of symptoms."]},{"id":"rev3-teachback","lesson":"teachback","title":"Year 3 review","question":["Which request is an example of teach-back after explaining care?",["Did you receive the information leaflet?","Do you agree that my explanation was clear?","Please tell me how you will follow the instructions at home."],2,"Teach-back asks the person to describe what they will do in their own words."]},{"id":"rev3-dementia","lesson":"dementia","title":"Year 3 review","question":["Which care approach can support a person living with dementia?",["Maintain helpful familiar routines and support safe independence","Complete every activity for them without assessing ability","Change routines frequently without considering preferences"],0,"Person-centered dementia care supports meaningful routines and independence where safe."]},{"id":"rev3-olderfalls","lesson":"olderfalls","title":"Year 3 review","question":["An older person reports dizziness while mobilizing. What is an appropriate nursing response?",["Remove all mobility aids to prevent activity","Report the change and follow the individualized mobility plan","Encourage unsupported walking to build confidence"],1,"Dizziness can contribute to falls; individual assessment and safe mobility support matter."]},{"id":"rev3-polypharmacy","lesson":"polypharmacy","title":"Year 3 review","question":["Which medicines should be included when preparing an accurate list for review?",["Only medicines taken in the hospital","Only the medicine most recently prescribed","Prescribed and relevant nonprescribed medicines"],2,"A complete medicine list helps the team identify interactions and unwanted effects."]},{"id":"rev3-olderhydration","lesson":"olderhydration","title":"Year 3 review","question":["An older adult cannot reach their permitted drinks without assistance. Which action is helpful?",["Offer permitted fluids regularly with appropriate assistance","Leave drinks out of reach and rely on the patient to ask","Offer any drink consistency without checking the plan"],0,"Support access to permitted fluids while following restrictions and swallowing instructions."]}];
-const readinessReview=[{"id":"rev-y4-communication","lesson":"communication","title":"Year 4 review","question":["A patient has difficulty understanding your language during a care explanation. What is appropriate?",["Use approved interpreter or communication support","Continue using unfamiliar words more loudly","Proceed without checking whether the patient understands"],0,"Communication must support understanding; use approved interpreter services when needed."]},{"id":"rev-y4-priorities","lesson":"priorities","title":"Year 4 review","question":["A patient suddenly struggles to breathe during routine care. What should you do first?",["Finish the routine care first","Call for urgent help","Wait for the next shift"],1,"Sudden breathing difficulty is an urgent concern."]},{"id":"rev-y4-placement","lesson":"placement","title":"Year 4 review","question":["What is appropriate in personal placement notes?",["Patient names and record numbers","Photos of patient charts","Anonymized learning points"],2,"Keep personal learning notes free of identifiable patient information."]},{"id":"rev-y4-reflection","lesson":"reflection","title":"Year 4 review","question":["After receiving feedback on a supervised skill, how can you use reflection effectively?",["Identify a specific improvement and discuss how to practice it safely","Repeat the skill without reviewing feedback","Record patient identifiers to remember the encounter"],0,"Reflection helps identify achievable improvements without including identifiable patient details."]},{"id":"rev-y4-stroke","lesson":"stroke","title":"Year 4 review","question":["After activating help for possible stroke, which time information is useful if available?",["When the patient last ate their usual meal, instead of symptom onset","When the symptoms began or the patient was last known to be well","The time of the next routine observation"],1,"Note onset or last known well without delaying activation of the stroke pathway."]},{"id":"rev-y4-hypoglycemia","lesson":"hypoglycemia","title":"Year 4 review","question":["Which symptoms may prompt assessment for possible hypoglycemia?",["A stable old scar without new symptoms","An unchanged usual level of alertness","New sweating, shakiness or confusion"],2,"Sweating, shaking and confusion can accompany low glucose; follow the approved glucose-check and response procedure."]},{"id":"rev-y4-allergicemergency","lesson":"allergicemergency","title":"Year 4 review","question":["Which medicine is identified in the lesson as first-line treatment for anaphylaxis under an authorized emergency protocol?",["Adrenaline (epinephrine)","A routine oral antibiotic","A routine oral pain medicine"],0,"Adrenaline is first-line for anaphylaxis; activate emergency help and support authorized administration."]},{"id":"rev-y4-seizure","lesson":"seizure","title":"Year 4 review","question":["What should you avoid during a seizure?",["Calling for help","Putting objects in the mouth","Protecting the person from nearby hazards"],1,"Never put objects in the person's mouth."]},{"id":"rev-y4-deterioration","lesson":"deterioration","title":"Year 4 review","question":["A family member reports a major change from the patient's usual condition. What should you do?",["Ignore it if the last recorded observation was normal","Wait until a scheduled review regardless of the concern","Take the concern seriously and escalate concerning changes"],2,"Concerns from patients and families can help identify deterioration."]},{"id":"rev-y4-studyplan","lesson":"studyplan","title":"Year 4 review","question":["How should a student choose placement goals?",["Agree on realistic goals with the supervisor","Choose unfamiliar tasks to do alone","Avoid setting goals"],0,"Supervised goals help guide safe learning."]},{"id":"rev-y4-escalationpractice","lesson":"escalationpractice","title":"Year 4 review","question":["When raising an urgent concern, what matters most?",["Wait to prepare a perfect report","Clearly explain the concern and get help","Keep the concern to yourself"],1,"Do not delay urgent help while preparing a report."]},{"id":"rev-y4-skillcheck","lesson":"skillcheck","title":"Year 4 review","question":["Which checks should be included when practicing a bedside skill safely?",["Only the technical steps of the procedure","Only completion of the checklist without supervision","Patient identity, permission and infection prevention"],2,"Skill practice includes safety and communication checks as well as technical steps."]},{"id":"rev-y4-emergencycall","lesson":"emergencycall","title":"Year 4 review","question":["A patient has collapsed and you need emergency help. What should not delay the call?",["Gathering nonessential details before giving the location and concern","Communicating where the patient is","Explaining the immediate problem"],0,"Give the essential location and concern promptly; do not delay emergency activation for nonessential details."]},{"id":"rev-y4-examquestions","lesson":"examquestions","title":"Year 4 review","question":["What should you do before choosing an exam answer?",["Choose the longest answer automatically","Read the whole question and identify what it asks","Skip the question stem"],1,"The question stem identifies the task."]},{"id":"rev-y4-clinicalnotes","lesson":"clinicalnotes","title":"Year 4 review","question":["Before starting assigned care, what does the current care plan help establish?",["Permission to change the treatment independently","The care routine for every patient on the ward","The patient's agreed care needs, goals and tasks due"],2,"A care plan guides individualized assigned care; clarify unclear instructions with the supervisor."]}];
+const clinicalReview=[{"id":"rev2-diabetes","lesson":"diabetes","title":"Year 2 review","question":["Why is glucose monitoring useful in diabetes care?",["It identifies the exact diabetes type by itself","It helps assess glucose control alongside prescribed treatment","It replaces all prescribed treatment"],1,"Glucose monitoring supports diabetes management but does not independently establish the type or replace treatment."]},{"id":"rev2-hypertension","lesson":"hypertension","title":"Year 2 review","question":["A single non-emergency routine blood pressure reading is higher than expected. What is an appropriate interpretation?",["Diagnose long-term hypertension from that reading alone","Dismiss the reading if the patient feels well","Use correct measurement and further assessment; one routine reading does not establish hypertension"],2,"Hypertension can be symptomless and describes persistently raised blood pressure; appropriate assessment matters."]},{"id":"rev2-asthma","lesson":"asthma","title":"Year 2 review","question":["Which symptoms can occur when asthma affects the airways?",["Wheezing and cough","Painful urination and frequent urination","New swelling limited to a surgical wound"],0,"Wheezing and cough may occur with airway narrowing in asthma. Significant breathing difficulty needs prompt help."]},{"id":"rev2-anemia","lesson":"anemia","title":"Year 2 review","question":["A patient has low hemoglobin. Which statement is correct?",["Every case is caused by iron deficiency","Anemia has multiple possible causes","The result identifies the exact cause without assessment"],1,"Low hemoglobin can indicate anemia, but its cause must be assessed rather than assumed."]},{"id":"rev2-heartfailure","lesson":"heartfailure","title":"Year 2 review","question":["Which pair of symptoms can occur in heart failure?",["Painful urination and urinary frequency","Itchy eyes and nasal irritation","Breathlessness and swelling"],2,"Breathlessness and swelling can occur when the heart has difficulty filling or pumping. New or worsening breathlessness needs prompt attention."]},{"id":"rev2-routes","lesson":"routes","title":"Year 2 review","question":["A medicine is prescribed for topical use. What does this mean?",["Apply it to the specified body surface as directed","Take it by mouth instead","Inject it into a vein"],0,"Topical medicines are applied to a body surface as directed; do not independently change the prescribed route."]},{"id":"rev2-labels","lesson":"labels","title":"Year 2 review","question":["The medicine name matches the order, but the strength is unreadable. What should you do?",["Assume the strength matches the previous package","Do not use it; clarify and obtain an approved replacement","Use it if the manufacturer is familiar"],1,"An unreadable label prevents reliable medication verification."]},{"id":"rev2-allergy","lesson":"allergy","title":"Year 2 review","question":["New swelling and breathing difficulty occur after a medicine. What should you do?",["Wait for routine rounds","Offer another dose","Activate emergency help immediately"],2,"Breathing difficulty with swelling after medicine exposure may indicate anaphylaxis; activate emergency help immediately."]},{"id":"rev2-antibiotic","lesson":"antibiotic","title":"Year 2 review","question":["What should guide the choice and use of an antibiotic?",["Clinical assessment and the authorized prescription","A previous prescription for a similar symptom","Whether the patient has leftover tablets"],0,"Antibiotics treat susceptible bacteria; the care team selects the treatment based on assessment."]},{"id":"rev2-diuretic","lesson":"diuretic","title":"Year 2 review","question":["What do diuretics usually help remove in urine?",["Hemoglobin","Salt and water","Platelets"],1,"Diuretics generally increase salt and water excretion."]},{"id":"rev2-prn","lesson":"prn","title":"Year 2 review","question":["The reason for a prescribed as-needed medicine applies now. What else must be checked?",["Only the patient's current request","Only whether the medicine is available on the ward","The previous dose, permitted interval and maximum amount"],2,"A PRN medicine must be given within the written timing and dose limits."]},{"id":"rev2-anticoag","lesson":"anticoag","title":"Year 2 review","question":["Which statement describes an anticoagulant's action?",["It reduces clot formation rather than directly dissolving existing clots","It directly dissolves every existing clot","It increases the blood's tendency to clot"],0,"Anticoagulants reduce clot formation and may increase bleeding risk."]},{"id":"rev2-medunits","lesson":"medunits","title":"Year 2 review","question":["Which unit measures volume?",["Milligrams","Millilitres","Micrograms"],1,"Millilitres measure volume; the others measure mass."]},{"id":"rev2-cbc","lesson":"cbc","title":"Year 2 review","question":["Which CBC component provides information about immune cells?",["Platelet count","Hemoglobin concentration","White blood cell count"],2,"White blood cell measurements help assess immune cells."]},{"id":"rev2-creatinine","lesson":"creatinine","title":"Year 2 review","question":["Why might two people with similar kidney function have different creatinine results?",["Factors such as muscle mass can influence creatinine","Creatinine is determined only by kidney function","Creatinine is a direct measurement of urine volume"],0,"Creatinine is influenced by muscle mass and other factors; interpret results in clinical context."]},{"id":"rev2-labglucose","lesson":"labglucose","title":"Year 2 review","question":["A bedside glucose reading and laboratory glucose result differ. What is appropriate?",["Assume the bedside value is always correct","Consider the test method, timing and clinical context and follow the reporting plan","Assume any difference establishes a new diagnosis"],1,"The lesson notes that laboratory and bedside results may differ. Follow authorized assessment and escalation."]},{"id":"rev2-culture","lesson":"culture","title":"Year 2 review","question":["Why is correct specimen collection important for a culture?",["It guarantees that no microorganisms will grow","It replaces the need to interpret the result","It helps reduce unwanted contamination of the sample"],2,"Correct collection helps avoid introducing unwanted germs; culture results still require interpretation."]},{"id":"rev2-labflags","lesson":"labflags","title":"Year 2 review","question":["A patient has symptoms even though a laboratory result is within its reference interval. Which statement is appropriate?",["A normal result does not exclude all illness","A normal result confirms there is no illness","Symptoms can be ignored when any result is normal"],0,"Interpret laboratory results alongside the patient's condition and other findings."]},{"id":"rev2-sodiumbasic","lesson":"sodiumbasic","title":"Year 2 review","question":["Which normal body function is sodium particularly important for?",["Oxygen transport by hemoglobin","Water balance and nerve function","Clot formation by platelets"],1,"Sodium is an electrolyte involved in fluid balance and nerve function."]},{"id":"rev2-potassiumbasic","lesson":"potassiumbasic","title":"Year 2 review","question":["Which organ's normal function depends on potassium as well as other muscles?",["Bladder as the only organ affected","Skin as the only organ affected","Heart"],2,"Potassium supports muscle and nerve function, including normal heart function."]}];
+const specialtyReview=[{"id":"rev3-preop","lesson":"preop","title":"Year 3 review","question":["A planned surgery and the recorded surgical site do not match. What should a student do?",["Choose the site that appears more likely","Mark the checklist complete because the patient is prepared","Report the discrepancy and seek clarification before proceeding"],2,"Preoperative checks include the intended operation and site; discrepancies must reach the responsible team."]},{"id":"rev3-postop","lesson":"postop","title":"Year 3 review","question":["A postoperative patient develops unexpected bleeding. What is appropriate?",["Assess and escalate promptly, activating emergency help if severe or unstable","Wait for the next routine round","Ignore it if the dressing is clean"],0,"Unexpected bleeding needs prompt escalation."]},{"id":"rev3-drains","lesson":"drains","title":"Year 3 review","question":["Which observation is useful during assigned surgical drain care?",["Only whether the dressing has a familiar color","The amount and appearance of drainage","Only the time the drain was originally inserted"],1,"Drain care includes observing drainage and reporting unexpected changes according to the device's care plan."]},{"id":"rev3-childgrowth","lesson":"childgrowth","title":"Year 3 review","question":["Which example represents development rather than growth in body size?",["Increasing body weight","Increasing height","Learning a new communication skill"],2,"Development includes emerging communication, movement, thinking and social skills."]},{"id":"rev3-childvitals","lesson":"childvitals","title":"Year 3 review","question":["A child is upset during an observation. What should you consider when interpreting the result?",["Age-specific ranges, distress, trends and overall condition","The adult reference range alone","The child's age without considering their current condition"],0,"Pediatric observations depend on age and clinical circumstances."]},{"id":"rev3-childfluid","lesson":"childfluid","title":"Year 3 review","question":["Which information helps monitor hydration in an ill child?",["Height alone","Changes in drinking, urine output and alertness","The previous day's temperature alone"],1,"Fluid intake, urine output and changes in alertness are useful observations during illness."]},{"id":"rev3-childbreath","lesson":"childbreath","title":"Year 3 review","question":["A child is working very hard to breathe. What is your priority?",["Finish a routine task first","Wait for the next shift","Seek urgent help"],2,"Significant breathing difficulty requires urgent help."]},{"id":"rev3-pregnancy","lesson":"pregnancy","title":"Year 3 review","question":["Why are pregnancy checkups important?",["They help monitor the health of the pregnant person and growing baby","They replace urgent assessment of concerning symptoms","They establish that every symptom is a normal pregnancy change"],0,"Pregnancy checkups support monitoring; concerning symptoms still need assessment."]},{"id":"rev3-antenatal","lesson":"antenatal","title":"Year 3 review","question":["Which symptom during pregnancy needs urgent maternity assessment?",["A routine question about the next appointment","New severe headache with vision changes","A request for more information about the care plan"],1,"Severe headache and visual disturbance are warning signs requiring urgent assessment."]},{"id":"rev3-newbornsafety","lesson":"newbornsafety","title":"Year 3 review","question":["What should you support when lifting a newborn?",["Only the feet","Only one arm","Head and neck"],2,"Newborns need appropriate head and neck support."]},{"id":"rev3-postpartum","lesson":"postpartum","title":"Year 3 review","question":["A patient develops new chest pain after birth. What is appropriate?",["Activate immediate emergency clinical assessment","Wait until the next planned postpartum check","Assume chest pain is part of routine recovery"],0,"New chest pain after birth may represent a life-threatening complication and requires immediate assessment."]},{"id":"rev3-therapeutic","lesson":"therapeutic","title":"Year 3 review","question":["Which question invites a patient to explain their feelings?",["You are fine, right?","How have you been feeling?","You are not worried, are you?"],1,"Open questions encourage the patient to describe their experience."]},{"id":"rev3-confusion","lesson":"confusion","title":"Year 3 review","question":["What should you do about sudden new confusion?",["Assume it is normal aging","Ignore it if the patient is older","Report it promptly"],2,"Sudden confusion needs assessment and may be delirium."]},{"id":"rev3-depression","lesson":"depression","title":"Year 3 review","question":["Which statement about the experience of depression is correct?",["Symptoms may differ between people and affect daily activities","Everyone has exactly the same symptoms","A person can overcome every episode simply by trying harder"],0,"Depression can affect mood, interest, sleep, energy and daily activities in different ways."]},{"id":"rev3-screening","lesson":"screening","title":"Year 3 review","question":["A symptomatic patient had a negative screening result previously. What is appropriate?",["Reassure them solely because screening was negative","Support assessment of the current symptoms","Delay assessment until the next scheduled screen"],1,"Screening can miss disease and does not replace assessment of symptoms."]},{"id":"rev3-teachback","lesson":"teachback","title":"Year 3 review","question":["Which request is an example of teach-back after explaining care?",["Did you receive the information leaflet?","Do you agree that my explanation was clear?","Please tell me how you will follow the instructions at home."],2,"Teach-back asks the person to describe what they will do in their own words."]},{"id":"rev3-dementia","lesson":"dementia","title":"Year 3 review","question":["Which care approach can support a person living with dementia?",["Maintain helpful familiar routines and support safe independence","Complete every activity for them without assessing ability","Change routines frequently without considering preferences"],0,"Person-centered dementia care supports meaningful routines and independence where safe."]},{"id":"rev3-olderfalls","lesson":"olderfalls","title":"Year 3 review","question":["An older person reports dizziness while mobilizing. What is an appropriate nursing response?",["Remove all mobility aids to prevent activity","Report the change and follow the individualized mobility plan","Encourage unsupported walking to build confidence"],1,"Dizziness can contribute to falls; individual assessment and safe mobility support matter."]},{"id":"rev3-polypharmacy","lesson":"polypharmacy","title":"Year 3 review","question":["Which medicines should be included when preparing an accurate list for review?",["Only medicines taken in the hospital","Only the medicine most recently prescribed","Prescribed and relevant nonprescribed medicines"],2,"A complete medicine list helps the team identify interactions and unwanted effects."]},{"id":"rev3-olderhydration","lesson":"olderhydration","title":"Year 3 review","question":["An older adult cannot reach their permitted drinks without assistance. Which action is helpful?",["Offer permitted fluids regularly with appropriate assistance","Leave drinks out of reach and rely on the patient to ask","Offer any drink consistency without checking the plan"],0,"Support access to permitted fluids while following restrictions and swallowing instructions."]}];
+const readinessReview=[{"id":"rev-y4-communication","lesson":"communication","title":"Year 4 review","question":["A patient has difficulty understanding your language during a care explanation. What is appropriate?",["Use approved interpreter or communication support","Continue using unfamiliar words more loudly","Proceed without checking whether the patient understands"],0,"Communication must support understanding; use approved interpreter services when needed."]},{"id":"rev-y4-priorities","lesson":"priorities","title":"Year 4 review","question":["A patient suddenly struggles to breathe during routine care. What should you do first?",["Finish the routine care first","Call for urgent help","Wait for the next shift"],1,"Sudden breathing difficulty is an urgent concern."]},{"id":"rev-y4-placement","lesson":"placement","title":"Year 4 review","question":["What is appropriate in personal placement notes?",["Patient names and record numbers","Photos of patient charts","Anonymized learning points"],2,"Keep personal learning notes free of identifiable patient information."]},{"id":"rev-y4-reflection","lesson":"reflection","title":"Year 4 review","question":["After receiving feedback on a supervised skill, how can you use reflection effectively?",["Identify a specific improvement and discuss how to practice it safely","Repeat the skill without reviewing feedback","Record patient identifiers to remember the encounter"],0,"Reflection helps identify achievable improvements without including identifiable patient details."]},{"id":"rev-y4-stroke","lesson":"stroke","title":"Year 4 review","question":["After activating help for possible stroke, which time information is useful if available?",["When the patient last ate their usual meal, instead of symptom onset","When the symptoms began or the patient was last known to be well","The time of the next routine observation"],1,"Note onset or last known well without delaying activation of the stroke pathway."]},{"id":"rev-y4-hypoglycemia","lesson":"hypoglycemia","title":"Year 4 review","question":["Which symptoms may prompt assessment for possible hypoglycemia?",["A stable old scar without new symptoms","An unchanged usual level of alertness","New sweating, shakiness or confusion"],2,"Sweating, shaking and confusion can accompany low glucose; follow the approved glucose-check and response procedure."]},{"id":"rev-y4-allergicemergency","lesson":"allergicemergency","title":"Year 4 review","question":["Which medicine is identified in the lesson as first-line treatment for anaphylaxis under an authorized emergency protocol?",["Intramuscular adrenaline (epinephrine)","A routine oral antibiotic","A routine oral pain medicine"],0,"Adrenaline is first-line for anaphylaxis; activate emergency help and support authorized administration."]},{"id":"rev-y4-seizure","lesson":"seizure","title":"Year 4 review","question":["What should you avoid during a seizure?",["Calling for help","Putting objects in the mouth","Protecting the person from nearby hazards"],1,"Never put objects in the person's mouth."]},{"id":"rev-y4-deterioration","lesson":"deterioration","title":"Year 4 review","question":["A family member reports a major change from the patient's usual condition. What should you do?",["Ignore it if the last recorded observation was normal","Wait until a scheduled review regardless of the concern","Take the concern seriously and escalate concerning changes"],2,"Concerns from patients and families can help identify deterioration."]},{"id":"rev-y4-studyplan","lesson":"studyplan","title":"Year 4 review","question":["How should a student choose placement goals?",["Agree on realistic goals with the supervisor","Choose unfamiliar tasks to do alone","Avoid setting goals"],0,"Supervised goals help guide safe learning."]},{"id":"rev-y4-escalationpractice","lesson":"escalationpractice","title":"Year 4 review","question":["When raising an urgent concern, what matters most?",["Wait to prepare a perfect report","Clearly explain the concern and get help","Keep the concern to yourself"],1,"Do not delay urgent help while preparing a report."]},{"id":"rev-y4-skillcheck","lesson":"skillcheck","title":"Year 4 review","question":["Which checks should be included when practicing a bedside skill safely?",["Only the technical steps of the procedure","Only completion of the checklist without supervision","Patient identity, permission and infection prevention"],2,"Skill practice includes safety and communication checks as well as technical steps."]},{"id":"rev-y4-emergencycall","lesson":"emergencycall","title":"Year 4 review","question":["A patient has collapsed and you need emergency help. What should not delay the call?",["Gathering nonessential details before giving the location and concern","Communicating where the patient is","Explaining the immediate problem"],0,"Give the essential location and concern promptly; do not delay emergency activation for nonessential details."]},{"id":"rev-y4-examquestions","lesson":"examquestions","title":"Year 4 review","question":["What should you do before choosing an exam answer?",["Choose the longest answer automatically","Read the whole question and identify what it asks","Skip the question stem"],1,"The question stem identifies the task."]},{"id":"rev-y4-clinicalnotes","lesson":"clinicalnotes","title":"Year 4 review","question":["Before starting assigned care, what does the current care plan help establish?",["Permission to change the treatment independently","The care routine for every patient on the ward","The patient's agreed care needs, goals and tasks due"],2,"A care plan guides individualized assigned care; clarify unclear instructions with the supervisor."]}];
 const newNurseReview=[{"id":"rev-grad-documentation","lesson":"documentation","title":"New nurse review","question":["Which entry best documents what was actually observed or reported?",["Patient reported pain of 6/10","Patient probably has little pain","Patient appears to be exaggerating"],0,"Document the patient's actual report and relevant observations rather than personal judgments."]},{"id":"rev-grad-handover","lesson":"handover","title":"New nurse review","question":["A time-sensitive task remains unfinished during handover. What should the outgoing nurse establish?",["Only that the previous shift was busy","The task, its urgency and who will take responsibility","That the task is complete because the next nurse is present"],1,"Handover must communicate pending care and clear responsibility."]},{"id":"rev-grad-falls","lesson":"falls","title":"New nurse review","question":["A patient is found on the floor after a fall and says they feel fine. What is appropriate?",["Lift the patient immediately because they report no pain","Wait until the patient requests help again","Obtain help and follow the fall-response procedure rather than assume there is no injury"],2,"A fall requires prompt attention even if the patient appears well; avoid unnecessary movement when injury is possible."]},{"id":"rev-grad-team","lesson":"team","title":"New nurse review","question":["What should you do if a delegated task is beyond your training?",["Ask the appropriate team member for help","Do it alone regardless","Pretend it was completed"],0,"Delegation does not extend competence or authorization."]},{"id":"rev-grad-medrecon","lesson":"medrecon","title":"New nurse review","question":["Which step follows identifying a difference between home medicines and new orders?",["Independently restart every home medicine","Bring the discrepancy to an authorized clinician for clarification","Remove all discrepant medicines without review"],1,"Medication reconciliation identifies discrepancies for authorized resolution and documentation."]},{"id":"rev-grad-orientation","lesson":"orientation","title":"New nurse review","question":["What should a new nurse clarify about an unfamiliar ward's emergency response?",["Whether the previous ward's emergency procedure must be identical","Only the names of staff who worked yesterday","How to call for help and locate emergency equipment"],2,"Orientation includes local emergency contacts and equipment."]},{"id":"rev-grad-workload","lesson":"workload","title":"New nurse review","question":["What should you do if your workload becomes unsafe?",["Tell the team and seek support","Hide missed care","Continue silently"],0,"Communication helps the team manage safety concerns."]},{"id":"rev-grad-speakingup","lesson":"speakingup","title":"New nurse review","question":["What should you do if an important safety concern remains unresolved?",["Ignore it because a senior person disagrees","Seek further help through the approved pathway","Discuss it only outside work"],1,"Unresolved safety concerns need appropriate escalation."]},{"id":"rev-grad-incident","lesson":"incident","title":"New nurse review","question":["After immediate patient safety has been addressed, how should an incident be documented?",["Delete earlier records that may be relevant","Record only who is believed to be at fault","Record relevant clinical facts and use the approved incident-reporting process"],2,"Accurate clinical documentation and the approved incident-reporting process support learning and patient safety."]},{"id":"rev-grad-startshift","lesson":"startshift","title":"New nurse review","question":["A patient has urgent new symptoms while you are organizing the start of your shift. What is appropriate?",["Address and escalate the urgent concern before routine planning","Finish the entire routine task list first","Wait until all handover paperwork is complete"],0,"Urgent patient needs take priority over routine start-of-shift planning."]},{"id":"rev-grad-endshift","lesson":"endshift","title":"New nurse review","question":["What must you communicate at the end of your shift?",["Only tasks already completed","Unfinished care and unresolved concerns","Nothing if you are tired"],1,"The next nurse needs information to continue care safely."]},{"id":"rev-grad-feedbacknew","lesson":"feedbacknew","title":"New nurse review","question":["How can feedback support your growth?",["Avoid further supervision","Ignore specific advice","Choose one realistic improvement goal"],2,"Specific goals make feedback useful."]}];
 // Adapted activities use only the publisher's CC BY 4.0 chapter text.
 // Separately licensed interactive assignments and images are excluded.
@@ -1482,5 +1482,474 @@ const questionBank=[
  const rationales=options.map((_,index)=>index===correct?explanation:wrongReasons[wrongIndex++]);
  return {id:'bank-'+lesson,lesson,title:original.title,reference:bankClinicalReferences[lesson]||reference,adapted:activity!==null,question:[prompt,options,correct,explanation],keyIdea,rationales};
 });
+// Final website review: revision questions and remaining scenarios, 2026-12-02.
+const revisionAndCaseReview={
+ "case-fall": [
+  "Check the current mobility plan and obtain the prescribed assistance; toileting urgency does not remove the need for safety.",
+  "Independent walking may exceed the patient's ability.",
+  "A short distance does not eliminate the required assistance."
+ ],
+ "case-child": [
+  "Poor intake and unusual sleepiness may signal dehydration or other illness; seek urgent help for altered responsiveness or severe illness.",
+  "New sleepiness is not necessarily normal.",
+  "An incomplete chart must not delay assessment."
+ ],
+ "case-diet": [
+  "Verify the prescribed diet texture and swallowing plan before any oral intake.",
+  "A trial bite may cause aspiration.",
+  "Available meals may not meet the prescribed restrictions."
+ ],
+ "case-confusion": [
+  "Sudden change from usual cognition suggests possible delirium or acute illness and needs prompt assessment.",
+  "Acute confusion is not normal aging.",
+  "Delayed reporting may miss a treatable acute cause."
+ ],
+ "case-id": [
+  "Confirm at least two approved person-specific identifiers and resolve discrepancies before care.",
+  "Room number is a location rather than a patient identifier.",
+  "Familiarity is not reliable identification."
+ ],
+ "case-consent": [
+  "Respect refusal, explore the reason and alternatives, and inform the assigned nurse; document care accurately.",
+  "A planned bath does not confer consent.",
+  "False documentation conceals missed care."
+ ],
+ "case-gloves": [
+  "Change gloves between contaminated and clean tasks and perform hand hygiene; wear new gloves when indicated.",
+  "Visible cleanliness does not exclude contamination.",
+  "Glove changes do not replace hand hygiene."
+ ],
+ "case-newborn": [
+  "Poor feeding and unusual sleepiness are neonatal warning signs; urgent help is needed for difficulty waking or severe breathing difficulty.",
+  "Feeding changes should not be assumed normal.",
+  "Waiting until another day can delay assessment."
+ ],
+ "case-postop": [
+  "New difficulty waking after surgery may reflect airway compromise, medication effects or other deterioration; call for immediate assessment.",
+  "Routine paperwork must not delay help.",
+  "A change in responsiveness cannot be presumed normal."
+ ],
+ "case-careplan": [
+  "Clarify ambiguous instructions with an authorized supervisor before beginning care.",
+  "Guessing can cause errors.",
+  "Another patient's plan does not apply."
+ ],
+ "case-fall-new": [
+  "Activate the post-fall response and assess for injuries before movement unless immediate danger requires otherwise.",
+  "Lifting alone may injure the patient or nurse.",
+  "Standing can worsen an unrecognized injury."
+ ],
+ "case-workload": [
+  "Communicate unsafe workload early, agree on priorities and allocate support; document actual care and delays.",
+  "Silent postponement prevents effective prioritization.",
+  "Recording unperformed care is unsafe and inaccurate."
+ ],
+ "rev-cells": [
+  "Organs contain multiple tissues cooperating to perform specific functions.",
+  "A single cell is a basic living unit, not an organ.",
+  "A molecule is a chemical structure, not a collection of tissues."
+ ],
+ "rev-skin": [
+  "Skin helps regulate temperature through sweating and changes in cutaneous blood flow.",
+  "The bladder stores urine.",
+  "Pancreatic beta cells release insulin."
+ ],
+ "rev-blood": [
+  "White blood cells include immune cells that recognize and respond to infection.",
+  "Red blood cells primarily carry oxygen.",
+  "Platelets primarily contribute to hemostasis."
+ ],
+ "rev-heart": [
+  "The left ventricle pumps oxygenated blood into the aorta and systemic circulation.",
+  "The right ventricle supplies the lungs.",
+  "The stomach receives blood through systemic arteries, not directly from a heart chamber."
+ ],
+ "rev-lungs": [
+  "Carbon dioxide normally diffuses from pulmonary capillary blood into alveolar air and is exhaled.",
+  "This reverses normal pulmonary carbon dioxide exchange.",
+  "Kidneys regulate acid-base balance but do not replace pulmonary gas exchange."
+ ],
+ "rev-kidneys": [
+  "Urine formed in the kidneys travels through ureters to the bladder, which stores it until voiding.",
+  "The kidneys produce urine rather than serving as its primary storage reservoir.",
+  "Lungs exchange respiratory gases."
+ ],
+ "rev-digestion": [
+  "The colon absorbs remaining water and electrolytes and helps form feces.",
+  "Most nutrient absorption occurs in the small intestine.",
+  "The heart pumps blood; the intestine receives its arterial supply."
+ ],
+ "rev-liver": [
+  "The liver processes absorbed nutrients, synthesizes many proteins and metabolizes many medications.",
+  "The bladder stores urine.",
+  "Pulmonary alveoli perform respiratory gas exchange."
+ ],
+ "rev-brain": [
+  "The brain integrates sensory information, cognition and many motor and autonomic functions; other neural structures also process signals.",
+  "The spinal cord processes reflexes but is not the only processing organ.",
+  "Peripheral nerves transmit signals but are not the only processing structures."
+ ],
+ "rev-muscles": [
+  "Bones support the body, protect organs and provide attachment points for muscles that move joints.",
+  "Cardiac muscle pumps blood; bones do not contract.",
+  "Respiratory gas exchange occurs mainly in the lungs."
+ ],
+ "rev-joints": [
+  "Articular cartilage reduces friction and distributes loads across many joint surfaces.",
+  "Cartilage does not actively contract to move joints.",
+  "Red blood cells transport oxygen; cartilage has a structural function."
+ ],
+ "rev-endocrine": [
+  "Thyroid hormones influence metabolic rate and energy use across many tissues.",
+  "Bile acids assist fat digestion and absorption.",
+  "Hemoglobin is an oxygen-carrying protein, not a thyroid hormone."
+ ],
+ "rev-immunity": [
+  "Vaccination stimulates specific adaptive immune responses and immune memory.",
+  "Urine output reflects renal and fluid status, not vaccine-like immune training.",
+  "Joint movement is a musculoskeletal function."
+ ],
+ "rev-homeostasis": [
+  "Homeostasis uses regulated physiological processes to maintain internal conditions within appropriate ranges, including fluid and electrolyte balance.",
+  "Learning a movement is motor learning, not the example of physiological regulation asked for.",
+  "Increasing body size represents growth rather than maintaining a regulated internal variable."
+ ],
+ "rev2-diabetes": [
+  "Glucose monitoring provides information about glycemic patterns, treatment response and risks of low or high glucose.",
+  "Glucose readings alone do not classify diabetes type.",
+  "Monitoring informs management but does not replace treatment."
+ ],
+ "rev2-hypertension": [
+  "Use correct technique and appropriate repeat or out-of-office assessment for diagnosis; severely elevated readings with concerning symptoms may require urgent evaluation.",
+  "One routine reading alone generally does not establish chronic hypertension.",
+  "Hypertension may be asymptomatic."
+ ],
+ "rev2-asthma": [
+  "Variable airway obstruction can produce wheeze, cough, chest tightness and breathlessness.",
+  "Urinary symptoms suggest a different system.",
+  "Localized wound swelling is not a typical manifestation of asthma."
+ ],
+ "rev2-anemia": [
+  "Low hemoglobin has multiple causes, including blood loss, impaired production and increased destruction; the cause requires evaluation.",
+  "Iron deficiency is only one possible cause.",
+  "A hemoglobin value alone cannot establish etiology."
+ ],
+ "rev2-heartfailure": [
+  "Heart failure may cause dyspnea and edema through congestion and impaired cardiac function; findings vary with the individual.",
+  "Urinary symptoms are not the characteristic pair requested.",
+  "Itchy eyes and nasal irritation suggest other conditions."
+ ],
+ "rev2-routes": [
+  "Topical administration applies a medicine to a specified body surface according to its directions.",
+  "Oral administration is a different route.",
+  "Intravenous injection is a different route."
+ ],
+ "rev2-labels": [
+  "An unreadable strength prevents verification of the medication; obtain a correctly labeled product and authorized clarification.",
+  "Previous packaging cannot verify this product's strength.",
+  "Manufacturer familiarity does not verify dose or concentration."
+ ],
+ "rev2-allergy": [
+  "Acute swelling with breathing difficulty after medicine exposure can indicate anaphylaxis; activate emergency help immediately and follow the epinephrine protocol.",
+  "Routine rounds delay emergency treatment.",
+  "Another dose may worsen the reaction."
+ ],
+ "rev2-antibiotic": [
+  "Use antibiotics only for an appropriate clinical indication according to the current authorized prescription.",
+  "Similar symptoms may have a different cause or susceptibility.",
+  "Leftovers are not evidence of an appropriate treatment."
+ ],
+ "rev2-diuretic": [
+  "Most commonly used diuretics increase renal excretion of sodium and water; monitoring depends on the specific agent.",
+  "Hemoglobin is not the intended substance removed by diuretics.",
+  "Platelets are not the target of diuretic action."
+ ],
+ "rev2-prn": [
+  "Check indication, dose, route, timing of previous doses, interval, cumulative limit, contraindications and the current order.",
+  "A request alone does not establish safe dosing.",
+  "Stock availability does not establish whether a dose is due."
+ ],
+ "rev2-anticoag": [
+  "Anticoagulants inhibit clot formation or extension; they do not directly lyse existing thrombi as thrombolytics do.",
+  "Direct clot dissolution is not the usual mechanism of anticoagulants.",
+  "Anticoagulants reduce rather than increase clotting tendency."
+ ],
+ "rev2-medunits": [
+  "Millilitres measure volume; dose mass and liquid concentration determine the required volume.",
+  "Milligrams measure mass.",
+  "Micrograms measure mass."
+ ],
+ "rev2-cbc": [
+  "The white cell count and differential provide information about leukocytes, interpreted in clinical context.",
+  "Platelets are mainly involved in hemostasis.",
+  "Hemoglobin primarily reflects oxygen-carrying capacity."
+ ],
+ "rev2-creatinine": [
+  "Creatinine concentration depends on production, including muscle mass, and renal clearance; interpret alongside trends and other findings.",
+  "Production varies even at similar renal filtration.",
+  "Creatinine concentration is not urine volume."
+ ],
+ "rev2-labglucose": [
+  "Point-of-care and laboratory measurements can differ because of timing, sample type, perfusion and method; follow the confirmation and escalation protocol.",
+  "Point-of-care meters have limitations.",
+  "A difference by itself does not establish a diagnosis."
+ ],
+ "rev2-culture": [
+  "Appropriate collection, labeling and transport reduce contamination and support interpretation of potential pathogens.",
+  "Proper collection does not prevent genuine pathogens from growing.",
+  "The culture still needs interpretation in clinical context."
+ ],
+ "rev2-labflags": [
+  "Reference intervals are statistical ranges, not guarantees of health; investigate symptoms and relevant trends.",
+  "A single normal result cannot exclude all disease.",
+  "Symptoms may indicate illness despite normal results."
+ ],
+ "rev2-sodiumbasic": [
+  "Sodium is a major extracellular ion involved in osmotic fluid balance and electrical signaling.",
+  "Hemoglobin carries oxygen.",
+  "Platelets are central to primary hemostasis."
+ ],
+ "rev2-potassiumbasic": [
+  "Potassium supports cardiac electrical conduction and skeletal and smooth muscle function; abnormalities can cause arrhythmias.",
+  "Effects are not limited to the bladder.",
+  "Effects are not limited to skin."
+ ],
+ "rev3-preop": [
+  "Resolve any discrepancy in planned operation or site through the surgical safety process before proceeding.",
+  "Guessing may lead to wrong-site surgery.",
+  "Preparation does not establish that the recorded site is correct."
+ ],
+ "rev3-postop": [
+  "Unexpected postoperative bleeding requires prompt assessment; heavy bleeding or hemodynamic instability requires emergency escalation.",
+  "Waiting may allow ongoing blood loss.",
+  "A clean dressing does not exclude internal or other bleeding."
+ ],
+ "rev3-drains": [
+  "Track drain volume, character, patency and changes according to the prescribed device-specific plan; report concerning findings.",
+  "Dressing color alone does not quantify drainage.",
+  "Insertion time alone does not indicate current drain function."
+ ],
+ "rev3-childgrowth": [
+  "Development refers to acquisition of functional skills; growth describes changes in physical size.",
+  "Weight gain measures physical growth.",
+  "Height increase measures physical growth."
+ ],
+ "rev3-childvitals": [
+  "Interpret pediatric observations using age-specific thresholds, distress, baseline and trends; do not dismiss concerning signs as distress alone.",
+  "Adult ranges may misclassify pediatric values.",
+  "Clinical context remains essential even with age-specific thresholds."
+ ],
+ "rev3-childfluid": [
+  "Assess fluid intake, urine output, alertness and perfusion; seek urgent help for severe signs.",
+  "Height alone does not measure current hydration.",
+  "A previous temperature cannot establish current hydration."
+ ],
+ "rev3-childbreath": [
+  "Severe work of breathing requires urgent assessment and help; monitor the child and follow the emergency protocol.",
+  "Routine tasks must not delay respiratory assessment.",
+  "Waiting until the next shift is unsafe."
+ ],
+ "rev3-pregnancy": [
+  "Antenatal care monitors maternal and fetal wellbeing, screens for problems and supports individualized advice; urgent symptoms need separate assessment.",
+  "Scheduled visits do not replace urgent evaluation.",
+  "Pregnancy can involve serious complications."
+ ],
+ "rev3-antenatal": [
+  "Severe headache with visual symptoms may signal preeclampsia or another serious condition and requires urgent maternity assessment.",
+  "An appointment question alone is not an emergency symptom.",
+  "Requesting information alone is not a maternal warning sign."
+ ],
+ "rev3-newbornsafety": [
+  "Support the newborn's head and neck while lifting and carrying, because independent head control is limited.",
+  "Foot support alone leaves the head unsupported.",
+  "Supporting one arm alone does not safely support the infant."
+ ],
+ "rev3-postpartum": [
+  "New chest pain after childbirth may indicate serious cardiopulmonary complications, including pulmonary embolism; seek immediate emergency assessment.",
+  "Waiting for a routine check may delay urgent treatment.",
+  "Chest pain should not be assumed to be normal recovery."
+ ],
+ "rev3-therapeutic": [
+  "Open questions allow the patient to describe feelings in their own words.",
+  "A leading question implies an expected answer.",
+  "This negatively framed question discourages disclosure."
+ ],
+ "rev3-confusion": [
+  "Acute new confusion may indicate delirium or other illness and requires prompt assessment.",
+  "Acute confusion is not normal aging.",
+  "Age does not justify ignoring a change from baseline."
+ ],
+ "rev3-depression": [
+  "Depression presentations vary and can impair sleep, energy, concentration and daily function; assessment and support are appropriate.",
+  "Symptoms are not identical in everyone.",
+  "Depression is not simply a failure of effort."
+ ],
+ "rev3-screening": [
+  "Negative screening does not exclude all disease; investigate new symptoms through the appropriate clinical pathway.",
+  "Past screening cannot establish the cause of new symptoms.",
+  "Waiting for routine screening may delay diagnosis."
+ ],
+ "rev3-teachback": [
+  "Ask the person to describe how they will perform the care; use the response to improve teaching and recheck understanding.",
+  "Receiving written information does not demonstrate comprehension.",
+  "Agreement that an explanation was clear may conceal gaps."
+ ],
+ "rev3-dementia": [
+  "Individualized familiar routines and supported independence can reduce distress and maintain participation.",
+  "Doing everything without assessing ability may remove independence.",
+  "Frequent unplanned changes may increase confusion."
+ ],
+ "rev3-olderfalls": [
+  "Stop unsafe mobilization, assist the person into a safe position, report new dizziness and follow the current mobility plan.",
+  "Removing all aids may increase risk and unnecessarily restrict activity.",
+  "Unsupported walking during dizziness can cause a fall."
+ ],
+ "rev3-polypharmacy": [
+  "Reconcile all prescribed, nonprescribed, herbal and supplement products where relevant to interactions and adverse effects.",
+  "Hospital medicines alone omit home exposures.",
+  "The most recent prescription is only part of the medication history."
+ ],
+ "rev3-olderhydration": [
+  "Assist with regular access to permitted fluids, observing fluid restrictions, prescribed consistency and swallowing precautions.",
+  "Inaccessible drinks may lead to inadequate intake.",
+  "Unverified consistency may increase aspiration risk."
+ ],
+ "rev-y4-communication": [
+  "Use qualified or approved interpreter support and accessible communication; verify understanding before consent or care explanations.",
+  "Speaking louder does not overcome a language barrier.",
+  "Proceeding without understanding compromises informed participation."
+ ],
+ "rev-y4-priorities": [
+  "Recognize acute breathing difficulty as potentially life-threatening and activate urgent help while assessing within competence.",
+  "Routine tasks must not delay emergency response.",
+  "Waiting until another shift risks deterioration."
+ ],
+ "rev-y4-placement": [
+  "Keep personal educational notes anonymized and avoid identifiable clinical records or images.",
+  "Names and record numbers identify patients.",
+  "Chart photographs may reveal sensitive information."
+ ],
+ "rev-y4-reflection": [
+  "Use feedback to identify a specific improvement, plan supervised practice and request further feedback.",
+  "Repeating without reviewing feedback may reinforce mistakes.",
+  "Patient identifiers are unnecessary and compromise privacy."
+ ],
+ "rev-y4-stroke": [
+  "Symptom onset or last known well helps the stroke team assess time-sensitive treatment options; obtain it without delaying help.",
+  "Meal time is not a substitute for symptom onset.",
+  "Routine observation timing does not establish the onset."
+ ],
+ "rev-y4-hypoglycemia": [
+  "Sweating, tremor and confusion can reflect hypoglycemia; check glucose and follow the appropriate urgency and swallowing-safety protocol.",
+  "A stable scar does not suggest acute low glucose.",
+  "An unchanged alertness level is not the new warning sign requested."
+ ],
+ "rev-y4-allergicemergency": [
+  "Intramuscular epinephrine is first-line treatment for anaphylaxis under an appropriate authorized emergency protocol.",
+  "An oral antibiotic does not reverse anaphylaxis.",
+  "Routine pain medicine does not treat airway or circulatory compromise."
+ ],
+ "rev-y4-seizure": [
+  "Protect the person from injury, time the seizure, monitor breathing and obtain help when indicated; never put objects into the mouth.",
+  "Calling for help may be necessary, especially for prolonged or first seizures.",
+  "Moving nearby hazards helps prevent injury."
+ ],
+ "rev-y4-deterioration": [
+  "Family observations may reveal deterioration before abnormal measurements; assess the current condition and escalate concerns.",
+  "A previous normal observation cannot rule out new deterioration.",
+  "Scheduled review may be too late for a significant change."
+ ],
+ "rev-y4-studyplan": [
+  "Agree on realistic goals that match competence, learning needs and available supervision.",
+  "Unfamiliar tasks should not be attempted alone.",
+  "Goals guide and evaluate learning."
+ ],
+ "rev-y4-escalationpractice": [
+  "Provide clear location, urgent concern, findings and requested response through the escalation pathway.",
+  "A perfect report is not required before seeking urgent help.",
+  "Keeping concerns private prevents the team from responding."
+ ],
+ "rev-y4-skillcheck": [
+  "Safe skill practice integrates identification, consent, infection prevention, competence and the relevant procedure checks.",
+  "Technical steps alone do not address patient safety.",
+  "Checklist completion does not replace required supervision."
+ ],
+ "rev-y4-emergencycall": [
+  "Give the exact location and immediate concern first; additional details follow without delaying the emergency response.",
+  "Location helps responders reach the patient and should be communicated promptly.",
+  "The immediate problem guides the response and is essential."
+ ],
+ "rev-y4-examquestions": [
+  "Read the full stem and identify the specific task before comparing options against clinical evidence.",
+  "Answer length does not establish accuracy.",
+  "Skipping the stem loses necessary context."
+ ],
+ "rev-y4-clinicalnotes": [
+  "The individualized current care plan specifies needs, goals, interventions and tasks; clarify ambiguity before acting.",
+  "The plan does not authorize independent treatment changes.",
+  "Care plans differ between patients."
+ ],
+ "rev-grad-documentation": [
+  "Document the patient's own report with time and relevant observations, assessment and actions; distinguish facts from interpretations.",
+  "A subjective estimate does not accurately represent the patient's report.",
+  "An accusation is judgmental and unsupported."
+ ],
+ "rev-grad-handover": [
+  "Identify the pending task, urgency, required action and named receiving clinician; confirm ownership.",
+  "A statement about workload does not transfer responsibility.",
+  "A task is not complete simply because the next nurse arrives."
+ ],
+ "rev-grad-falls": [
+  "Obtain help and assess for injury under the post-fall protocol before unnecessary movement unless immediate danger requires it.",
+  "Absence of reported pain does not exclude injury.",
+  "Waiting without assessment can miss harm."
+ ],
+ "rev-grad-team": [
+  "Seek authorized support or reassignment before working beyond competence.",
+  "Attempting the task alone risks harm.",
+  "Pretending completion creates missed care and false documentation."
+ ],
+ "rev-grad-medrecon": [
+  "Discrepancies require authorized review to determine whether a medication change was intentional and safe.",
+  "Restarting everything may duplicate treatment or cause adverse effects.",
+  "Removing all discrepancies may interrupt essential medicines."
+ ],
+ "rev-grad-orientation": [
+  "Locate emergency equipment and establish how to summon help, use local procedures and obtain support.",
+  "Emergency arrangements can differ between wards.",
+  "Previous staff names do not identify current response procedures."
+ ],
+ "rev-grad-workload": [
+  "Escalate unsafe workload, agree priorities and obtain assistance; document actual care and delays.",
+  "Hiding missed care prevents corrective action.",
+  "Silence allows safety risks to continue."
+ ],
+ "rev-grad-speakingup": [
+  "Continue escalation through authorized channels when a significant risk remains; use urgent help when immediate danger exists.",
+  "Seniority does not remove the need to address unresolved safety risks.",
+  "Outside discussion does not activate the clinical safety process."
+ ],
+ "rev-grad-incident": [
+  "After ensuring immediate safety, document clinical facts and follow the incident reporting policy; preserve relevant records.",
+  "Deleting records compromises integrity and investigation.",
+  "Blame is not a substitute for factual reporting."
+ ],
+ "rev-grad-startshift": [
+  "Address urgent symptoms using the appropriate assessment and escalation process before nonurgent organization.",
+  "Completing routine tasks may delay treatment.",
+  "Paperwork must not delay emergency assessment."
+ ],
+ "rev-grad-endshift": [
+  "Transfer unfinished care, unresolved concerns and time-sensitive actions explicitly to the receiving team.",
+  "Completed tasks alone omit outstanding risks.",
+  "Fatigue does not remove the duty to hand over care safely."
+ ],
+ "rev-grad-feedbacknew": [
+  "Choose a specific achievable improvement, practice safely and seek follow-up feedback.",
+  "Supervision supports competence development.",
+  "Ignoring specific feedback misses an opportunity to improve."
+ ]
+};
+for(const item of [...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview]){const entry=revisionAndCaseReview[item.id];if(!entry)continue;const [idea,...wrong]=entry;const [,options,correct,explanation]=item.question;let index=0;item.keyIdea=idea;item.rationales=options.map((_,i)=>i===correct?explanation:wrong[index++]);}
 function questionBankForStage(id){return questionBank.filter(q=>lessonsForStage(id).some(l=>l.id===q.lesson));}
 if(typeof module!=='undefined') module.exports={sources,groups,lessons,scenarios,stages,stageFor,lessonsForStage,subjectsForStage,scenariosForStage,anatomyReview,clinicalReview,specialtyReview,readinessReview,newNurseReview,questionBank,questionBankForStage};
