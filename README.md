@@ -9,12 +9,12 @@ Open index.html in a browser, or run python -m http.server 8000 in this director
 ## First version
 
 - Year pathway: select Year 1, Year 2, Year 3, Year 4 or New nurse. Learn, Practice and Progress show only the selected stage; change year anytime without losing progress. Suggested structure, not an official university curriculum.
-- Learn: 180 original three-minute lessons in eighteen modules (nursing basics, the body, basic skills, first shift, medication basics, comfort and daily care, common conditions, patient observations, basic laboratory tests, medical-surgical care, infection prevention, children's nursing, maternity and newborn care, mental health basics, community nursing, older adult care, nutrition basics, recognizing emergencies).
-- Practice: 180 single-best-answer questions with explanations and lesson links; quick ten-question practice, module quizzes and retry missed questions.
+- Learn: 201 original three-minute lessons in twenty-one modules (nursing basics, the body, basic skills, first shift, medication basics, comfort and daily care, common conditions, patient observations, basic laboratory tests, medical-surgical care, infection prevention, children's nursing, maternity and newborn care, mental health basics, community nursing, older adult care, nutrition basics, recognizing emergencies, basic life support, introductory advanced life support, and new-nurse code practice).
+- Practice: 201 single-best-answer lesson questions plus 24 scenarios and 81 revision questions (306 items) with explanations and lesson links; answer choices are shuffled on every question and every attempt; quick ten-question practice, module quizzes and retry missed questions.
 - Plain-language definitions for selected unfamiliar terms, one-tap completion and next lesson in curriculum order.
 - Forty simplified teaching visuals (including thirteen original labeled teaching schematics).
 - Fourteen additional Year 1 anatomy revision questions, twenty Year 2 revision questions, twenty Year 3 revision questions, fifteen Year 4 revision questions, and twelve new-nurse revision questions; these do not change the main question progress statistics.
-- Eighteen fictional clinical scenarios across all five learning pathways in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
+- Twenty-four fictional clinical scenarios across all five learning pathways in Practice with linked lesson review; scenario answers are not included in the lesson progress statistics.
 - Progress: completed lessons, answered questions, accuracy on most recent answers; reset option.
 - Responsive layout, keyboard navigation, accessible text controls, year and subject progress meters, practice session results, missed-question retry, and no patient data collection.
 
@@ -74,7 +74,7 @@ Added `test-browser.js` using Playwright with a loopback-only test server. The b
 
 ## Next steps
 
-Initial 180-lesson draft target reached. All five learning stages have received a plain-language edit across 180 lessons. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
+Initial draft target reached (201 lessons, 306 practice items). All five learning stages have received a plain-language edit. Prioritize runtime tests, mobile usability and clinical review, better questions, source validation, mobile browser tests and qualified nursing educator review before expanding. Preserve the simple year-based pathway and allow switching freely because curricula vary. Add original simple visual diagrams only when helpful. Validate content and accessibility. A native iOS/Android build, account sync, hosting and deployment are separate future work.
 
 ## Verify
 
