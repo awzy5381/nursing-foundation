@@ -860,12 +860,12 @@
     "subject": "skills",
     "baselineWords": 119,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 141,
+    "arabicExpansion": true,
     "reference": "https://www.southtees.nhs.uk/services/pathology/form-and-specimen-labelling/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory foundations expansion drafted"
   },
   {
     "id": "bedspace",
@@ -902,12 +902,12 @@
     "subject": "labs",
     "baselineWords": 99,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 147,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory foundations expansion drafted"
   },
   {
     "id": "electrolytes",
@@ -916,12 +916,12 @@
     "subject": "labs",
     "baselineWords": 78,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 144,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/lab-tests/electrolyte-panel/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory foundations expansion drafted"
   },
   {
     "id": "creatinine",
@@ -930,12 +930,12 @@
     "subject": "labs",
     "baselineWords": 110,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 146,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/lab-tests/creatinine-test/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory foundations expansion drafted"
   },
   {
     "id": "labglucose",
@@ -972,12 +972,12 @@
     "subject": "labs",
     "baselineWords": 103,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 141,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/lab-tests/bacteria-culture-test/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory foundations expansion drafted"
   },
   {
     "id": "labflags",
@@ -986,12 +986,12 @@
     "subject": "labs",
     "baselineWords": 105,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 145,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory foundations expansion drafted"
   },
   {
     "id": "labprep",

@@ -862,6 +862,90 @@ const curriculum = {
       "وجدت مشروبًا سُجّل على أنه قُدّم، لكن نصفه لا يزال في الكوب. قِس أو قدّر الكمية المتناولة فعلًا بالطريقة المعتمدة وصحّح السجل بشفافية. أبلغ سريعًا عن انخفاض غير متوقع في البول أو علامات تراكم السوائل.",
       "راجع الفترة الزمنية وقِس الأحجام الفعلية وتجنّب العد المزدوج وبلّغ عن البيانات الناقصة قبل تفسير الرصيد."
     ]
+  },
+  specimen: {
+    en: [
+      "Before collecting a specimen, match the request to two approved patient identifiers. Confirm the sample type, source, container, timing and any preparation. Explain the collection and use appropriate hand hygiene and protection. Check with the laboratory if the requested requirements are unclear.",
+      "Label the specimen at the point of collection according to policy. Where required, include the collection time and source. Package and transport it under the specified conditions. An incorrect container, an unlabeled sample or a transport delay may make a result unreliable or require recollection.",
+      "A tube label and the request show different identifiers. Set the sample aside and notify the supervising nurse and laboratory. Follow their rejection and recollection procedure. Never guess whose blood is in the tube.",
+      "OSCE check: verify identity, select the correct container, collect and label safely, and explain how you would handle a discrepancy."
+    ],
+    ar: [
+      "قبل جمع العينة، طابق الطلب مع معرّفين معتمدين للمريض. تحقّق من نوع العينة ومصدرها والوعاء والتوقيت وأي تحضير. اشرح الإجراء ونظّف يديك واستخدم الوقاية المناسبة. استوضح من المختبر متطلبات الطلب عند غموضها.",
+      "ضع بطاقة العينة في مكان الجمع حسب السياسة. أدرج وقت الجمع والمصدر عند الطلب. غلّف العينة وانقلها وفق الشروط المحددة. قد يجعل الوعاء الخاطئ أو غياب البطاقة أو تأخر النقل النتيجة غير موثوقة أو يتطلب إعادة الجمع.",
+      "تحمل بطاقة الأنبوب والطلب معرّفات مختلفة. اعزل العينة وأبلغ المشرف والمختبر. اتبع إجراءات الرفض وإعادة الجمع. لا تخمّن لمن يعود الدم في الأنبوب.",
+      "في الاختبار العملي، تحقّق من الهوية واختر الوعاء الصحيح واجمع العينة وضع بطاقتها بأمان واشرح كيفية التعامل مع التعارض."
+    ]
+  },
+  cbc: {
+    en: [
+      "A complete blood count reports red cells and related measures, white cells and platelets. Hemoglobin helps assess oxygen-carrying capacity, and mean corpuscular volume describes average red cell size. A differential shows the distribution of white cell types. Platelets help form the initial plug during clotting.",
+      "Read the result with the lab’s reference interval and the patient’s prior results. Low hemoglobin can reflect several causes. White cell changes can occur with infection, inflammation or medicines. Platelet findings matter particularly when the patient is bleeding, bruising or due for a procedure.",
+      "A patient with a falling hemoglobin becomes dizzy and pale after surgery. Assess within your role and report symptoms, observations and the trend promptly. Check for visible bleeding as appropriate and escalate any deterioration rather than waiting for another blood draw.",
+      "Identify the affected component, compare with baseline and connect the result to symptoms before considering likely causes."
+    ],
+    ar: [
+      "يعرض تعداد الدم الكامل الكريات الحمراء ومقاييسها والكريات البيضاء والصفائح. يساعد الهيموغلوبين على تقييم قدرة حمل الأكسجين، ويصف متوسط حجم الكرية حجم الكريات الحمراء في المتوسط. يبيّن العدّ التفريقي توزيع أنواع الكريات البيضاء. تساعد الصفائح على تكوين السدادة الأولية أثناء التخثر.",
+      "اقرأ النتيجة مع المجال المرجعي للمختبر ونتائج المريض السابقة. ينخفض الهيموغلوبين لأسباب متعددة. قد تتغير الكريات البيضاء مع العدوى أو الالتهاب أو الأدوية. تكتسب نتائج الصفائح أهمية خاصة عند النزف أو التكدم أو اقتراب إجراء طبي.",
+      "أصبح مريض بعد الجراحة شاحبًا وشعر بالدوار مع انخفاض الهيموغلوبين. قيّم ضمن دورك وأبلغ سريعًا عن الأعراض والملاحظات واتجاه التحاليل. تحرَّ النزف الظاهر عند الاقتضاء وصعّد التدهور دون انتظار عينة أخرى.",
+      "حدّد المكوّن المتأثر وقارنه بالقيم السابقة واربط النتيجة بالأعراض قبل التفكير في الأسباب المحتملة."
+    ]
+  },
+  electrolytes: {
+    en: [
+      "An electrolyte panel commonly includes sodium, potassium, chloride and bicarbonate reported as total carbon dioxide on many chemistry panels. These measurements help assess fluid regulation, neuromuscular function and acid–base balance. Read the exact panel, units and local reference intervals before interpreting a result.",
+      "Review vomiting, diarrhea, kidney function, recent fluids and medicines such as diuretics. Compare the result with prior values. Sample hemolysis can raise measured potassium. Follow the laboratory and clinical escalation pathway for a critical or unexpected result even when a sampling problem is possible.",
+      "A patient taking a diuretic develops weakness and an abnormal potassium result. Report the value, units, symptoms and recent therapy promptly. Observe and obtain further measurements as directed. Electrolyte replacement requires an authorized order and monitoring plan.",
+      "Use the panel and clinical context together. A flagged result, a critical result and a confirmed diagnosis carry different meanings."
+    ],
+    ar: [
+      "تتضمن لوحة الشوارد غالبًا الصوديوم والبوتاسيوم والكلوريد والبيكربونات التي تُعرض كإجمالي ثاني أكسيد الكربون في كثير من تحاليل الكيمياء. تساعد القياسات على تقييم تنظيم السوائل ووظيفة الأعصاب والعضلات والتوازن الحمضي القاعدي. اقرأ الفحوص الفعلية والوحدات والمجالات المرجعية المحلية قبل التفسير.",
+      "راجع القيء والإسهال ووظيفة الكلى والسوائل الحديثة والأدوية مثل المدرّات. قارن بالقيم السابقة. قد يرفع انحلال كريات الدم في العينة قيمة البوتاسيوم المقاسة. اتبع مسار التصعيد المخبري والسريري للنتائج الحرجة أو غير المتوقعة حتى عند احتمال وجود مشكلة بالعينة.",
+      "ظهر ضعف لدى مريض يتناول مدرًّا وخرجت نتيجة بوتاسيوم غير طبيعية. أبلغ سريعًا بالقيمة والوحدة والأعراض والعلاج الحديث. راقب وأجرِ القياسات الإضافية حسب التوجيه. يتطلب تعويض الشوارد أمرًا معتمدًا وخطة مراقبة.",
+      "فسّر اللوحة مع السياق السريري. تختلف دلالة الإشارة إلى قيمة خارج المجال عن القيمة الحرجة وعن التشخيص المؤكد."
+    ]
+  },
+  creatinine: {
+    en: [
+      "Creatinine comes from normal muscle metabolism and is cleared mainly by the kidneys. Rising levels can suggest reduced filtration. Muscle mass and other factors affect the concentration. The estimated glomerular filtration rate uses creatinine and other variables to estimate filtration and is harder to interpret when creatinine is changing rapidly.",
+      "Find a prior result and compare it with recent values and urine output. Review fluid losses, illness and medication exposure. A single creatinine value can miss a meaningful rise from a low baseline. Conversely, a stable higher result can reflect an established baseline.",
+      "Following vomiting and poor intake, a patient’s creatinine rises and their urine output drops. Report the trend, time course and accompanying symptoms. Confirm what was actually measured and review the treatment and monitoring plan with your supervisor.",
+      "Baseline and change over time matter. A patient can have impaired filtration while still passing urine."
+    ],
+    ar: [
+      "ينتج الكرياتينين عن الاستقلاب العضلي المعتاد وتتخلص منه الكليتان أساسًا. قد يشير ارتفاعه إلى انخفاض الترشيح، ويتأثر تركيزه بكتلة العضلات وعوامل أخرى. يستخدم معدل الترشيح الكبيبي المقدّر الكرياتينين ومتغيرات أخرى ويصعب تفسيره عندما يتغير الكرياتينين بسرعة.",
+      "ابحث عن قيمة سابقة وقارنها بالقيم الحديثة وبكمية البول. راجع فقد السوائل والمرض والتعرض للأدوية. قد تخفي قراءة واحدة زيادة مهمة عن قيمة أساسية منخفضة. وقد تعبّر نتيجة أعلى لكنها ثابتة عن القيمة المعتادة.",
+      "ارتفع الكرياتينين لدى مريض بعد القيء وقلة المدخول وانخفضت كمية البول. أبلغ عن اتجاه القيم وتوقيت التغير والأعراض المصاحبة. تأكد مما قيس بالفعل وراجع خطة العلاج والمراقبة مع المشرف.",
+      "تؤثر القيمة الأساسية والتغير مع الزمن في التفسير. قد يضعف الترشيح مع استمرار إنتاج البول."
+    ]
+  },
+  labflags: {
+    en: [
+      "Laboratories use reference intervals that depend on the test, method and population. Confirm the units, collection time and applicable interval. A value can fall outside the range without indicating an urgent problem. A critical value requires immediate communication under the local policy. Symptoms can also warrant escalation when a result is within range.",
+      "Compare current and prior measurements in matching units. Check possible specimen problems and relevant context such as fasting, medication timing or recent treatment. Report important findings using the exact result, the collection time and the patient’s current condition. Document the recipient and action as required.",
+      "The laboratory phones a critical result while the patient appears well. Verify the patient and result, use read-back if required, and notify the responsible clinician promptly. Seek supervised assessment and record the handoff.",
+      "Distinguish a reference flag from a critical notification. Neither substitutes for assessing the patient."
+    ],
+    ar: [
+      "تستخدم المختبرات مجالات مرجعية تختلف حسب الاختبار والطريقة والفئة السكانية. تحقّق من الوحدة ووقت الجمع والمجال المناسب. قد تقع قيمة خارج المجال دون أن تمثل مشكلة عاجلة. تتطلب القيمة الحرجة إبلاغًا فوريًا وفق السياسة المحلية. وقد تستدعي الأعراض التصعيد حتى عندما تكون النتيجة ضمن المجال.",
+      "قارن القياسات الحالية والسابقة بوحدات متماثلة. تحرّ مشكلات العينة المحتملة والسياق مثل الصيام أو توقيت الدواء أو العلاج الأخير. أبلغ عن النتائج المهمة بذكر القيمة الدقيقة ووقت الجمع وحالة المريض الحالية. وثّق متلقي البلاغ والإجراء حسب المتطلبات.",
+      "أبلغ المختبر هاتفيًا عن نتيجة حرجة والمريض يبدو بحالة جيدة. تحقّق من الهوية والنتيجة وأعد قراءتها عند اشتراط ذلك وأبلغ المسؤول السريري فورًا. اطلب التقييم تحت الإشراف ووثّق نقل البلاغ.",
+      "ميّز الإشارة إلى خروج قيمة عن المجال من البلاغ عن قيمة حرجة. ولا يغني أي منهما عن تقييم المريض."
+    ]
+  },
+  culture: {
+    en: [
+      "A culture checks whether microorganisms grow from a specimen. The report may identify an organism and describe susceptibility to selected medicines. The quality and source of the sample affect interpretation. Growth can represent infection, colonization or contamination, depending on the specimen and symptoms.",
+      "Use the correct site, timing, technique and container. Collect before antimicrobial treatment when ordered and feasible without delaying urgent care. Label the source precisely and transport promptly under the laboratory’s instructions. Preliminary and final results can differ, so check which is being reported.",
+      "A preliminary report identifies growth after treatment has started. Inform the team according to policy and report any clinical changes. Check the authorized plan for monitoring and follow-up results. Treatment decisions depend on the full clinical picture.",
+      "A positive culture does not establish infection by itself. Collection quality, specimen source and patient symptoms guide interpretation."
+    ],
+    ar: [
+      "يتحقق الزرع من نمو الكائنات الدقيقة من العينة. قد يحدد التقرير الكائن ويصف حساسيته لأدوية مختارة. تؤثر جودة العينة ومصدرها في التفسير. قد يمثل النمو عدوى أو استعمارًا أو تلوثًا بحسب العينة والأعراض.",
+      "التزم بالموضع والتوقيت والتقنية والوعاء الصحيح. اجمع العينة قبل العلاج المضاد للميكروبات عند طلب ذلك وإمكانه دون تأخير رعاية عاجلة. حدّد المصدر بدقة على البطاقة وانقل العينة سريعًا حسب تعليمات المختبر. قد تختلف النتيجة الأولية عن النهائية، لذا تحقّق مما أُبلغ عنه.",
+      "أظهر تقرير أولي نموًا بعد بدء العلاج. أبلغ الفريق حسب السياسة واذكر أي تغيرات سريرية. راجع الخطة المعتمدة للمراقبة ومتابعة النتائج. تعتمد قرارات العلاج على الصورة السريرية المتكاملة.",
+      "لا يثبت الزرع الإيجابي العدوى وحده. تسترشد قراءة النتيجة بجودة الجمع والمصدر وأعراض المريض."
+    ]
   }
 };
 
