@@ -53,7 +53,20 @@ async function testView(browser,engine,viewport,base){
   eq(await page.evaluate(()=>document.activeElement?.textContent),'Skip to content','keyboard skip link');
   await page.keyboard.press('Enter');
   eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
-  // Switching the interface must never change clinical question content.
+  // SNLE must be visible and usable even without choosing a nursing year.
+  await visible(page.locator('.snle-feature'),'SNLE on year picker');
+  await click(page,'Open SNLE question bank');
+  await visible(heading(page,'SNLE — Saudi Nursing License Exam'),'standalone SNLE');
+  eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')||'{}').stage||null),null,'SNLE does not select a nursing year');
+  await page.getByRole('searchbox',{name:'Search nursing question bank'}).fill('1');
+  await click(page,'Search');
+  const standaloneQuestion=require('./question-bank/part-1.js')[0];
+  await click(page,'Q1 · '+standaloneQuestion.question[0]);
+  await visible(heading(page,standaloneQuestion.question[0]),'SNLE question before year selection');
+  await click(page,'Exit practice');
+  await click(page,'Choose your nursing year');
+  await visible(heading(page,'Choose your nursing year'),'return to year picker');
+    // Switching the interface must never change clinical question content.
   await page.locator('#language-switch').click();
   eq(await page.locator('html').getAttribute('lang'),'ar','Arabic language');
   eq(await page.locator('html').getAttribute('dir'),'rtl','right-to-left interface');
@@ -61,6 +74,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,'السنة الأولى · الأساسيات');
   await visible(heading(page,'دروس قصيرة، وثقة حقيقية.'),'Arabic dashboard');
   await layout(page,tag+' Arabic dashboard');
+  await visible(page.locator('.snle-feature').getByRole('heading',{name:'SNLE — اختبار الرخصة السعودية للتمريض'}),'Arabic SNLE feature');
   await click(page,'متابعة: الخلايا والأنسجة');
   await visible(heading(page,'الخلايا والأنسجة'),'Arabic lesson title');
   await visible(page.getByText('الخلايا هي الوحدات الحية الصغيرة التي يتكوّن منها الجسم.',{exact:true}),'Arabic lesson body');
@@ -152,7 +166,8 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('.answer:disabled').count(),3,'answered choices disabled');
   await click(page,'Exit practice');
   // Full-bank student experience in both browser engines and every viewport.
-  await visible(heading(page,'Comprehensive nursing question bank'),'full bank entry');
+  await visible(heading(page,'SNLE — Saudi Nursing License Exam'),'full bank entry');
+  eq(await page.locator('#snle-bank').evaluate(el=>!!(el.compareDocumentPosition(document.querySelector('.practice-hero'))&Node.DOCUMENT_POSITION_FOLLOWING)),true,'SNLE appears above year-specific practice');
   const firstImported=require('./question-bank/part-1.js')[0];
   await page.getByRole('searchbox',{name:'Search nursing question bank'}).fill('1');
   await click(page,'Search');
