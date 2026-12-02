@@ -174,12 +174,12 @@
     "subject": "shift",
     "baselineWords": 109,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 144,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "documentation",
@@ -202,12 +202,12 @@
     "subject": "shift",
     "baselineWords": 102,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 139,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "placement",
@@ -216,12 +216,12 @@
     "subject": "shift",
     "baselineWords": 112,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 133,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "consent",
@@ -440,12 +440,12 @@
     "subject": "shift",
     "baselineWords": 91,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/revalidation/requirements/written-reflective-accounts/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "drugnames",
@@ -2008,12 +2008,12 @@
     "subject": "shift",
     "baselineWords": 100,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 125,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/a-safe-and-effective-learning-experience/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "prioritization",
@@ -2022,12 +2022,12 @@
     "subject": "shift",
     "baselineWords": 93,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 129,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/14-2-types-of-interventions",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "handoverpractice",
@@ -2036,12 +2036,12 @@
     "subject": "shift",
     "baselineWords": 93,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 122,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "examrevision",
@@ -2050,12 +2050,12 @@
     "subject": "shift",
     "baselineWords": 99,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 125,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/guidance/supporting-information-for-our-education-and-training-standards/simulated-practice-learning/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "escalationpractice",
@@ -2064,12 +2064,12 @@
     "subject": "emergency",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "orientation",
@@ -2414,12 +2414,12 @@
     "subject": "shift",
     "baselineWords": 109,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 120,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "skillcheck",
@@ -2428,12 +2428,12 @@
     "subject": "shift",
     "baselineWords": 85,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/supporting-information-on-standards-for-student-supervision-and-assessment/student-empowerment/what-to-expect/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "emergencycall",
@@ -2442,12 +2442,12 @@
     "subject": "emergency",
     "baselineWords": 89,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 131,
+    "arabicExpansion": true,
     "reference": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "examquestions",
@@ -2456,12 +2456,12 @@
     "subject": "shift",
     "baselineWords": 101,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 130,
+    "arabicExpansion": true,
     "reference": "https://nclex.com/prepare",
     "previousClinicalReview": "partial-reference-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "professional practice and clinical readiness expansion drafted"
   },
   {
     "id": "askhelp",

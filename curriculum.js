@@ -2165,6 +2165,188 @@ const curriculum = {
       "ترك مقيم المشروبات لأن الكوب بعيد. أتح شرابًا مناسبًا للخطة وراقب المدخول. إذا ظل منخفضًا أو تراجعت اليقظة فاطلب تقييمًا سريريًا.",
       "حدّد سبب نقص الشرب وعدّل الوصول والمراقبة وفق الخطة الفردية."
     ]
+  },
+  communication: {
+    en: [
+      "Before a conversation, introduce yourself, confirm identity when appropriate and check privacy, language and communication needs. Ask an open question about what matters to the patient. Listen without interrupting, acknowledge the concern and check your summary with them before moving to advice.",
+      "Explain the proposed care in plain language and describe what the patient might notice. Invite questions and ask them to explain the next step in their own words. Use an approved interpreter where needed and speak directly to the patient. Record preferences that affect ongoing care.",
+      "A patient nods during an explanation but describes a different procedure when asked to explain it back. Pause preparation, clarify the misunderstanding and check again. Seek the responsible clinician if questions fall outside your role.",
+      "Use open questions to gather information, focused questions to clarify it and teach-back to check how well you explained the plan."
+    ],
+    ar: [
+      "قبل الحوار، عرّف بنفسك وتحقّق من الهوية عند الاقتضاء ومن الخصوصية واللغة واحتياجات التواصل. اطرح سؤالًا مفتوحًا عمّا يهم المريض. استمع دون مقاطعة واعترف بمخاوفه وتحقّق من دقة ملخصك معه قبل تقديم المشورة.",
+      "اشرح الرعاية المقترحة بلغة واضحة وصِف ما قد يلاحظه المريض. ادعه لطرح الأسئلة واطلب منه شرح الخطوة التالية بكلماته. استخدم مترجمًا معتمدًا عند الحاجة وتحدث مباشرة مع المريض. سجّل التفضيلات التي تؤثر في الرعاية المستمرة.",
+      "أومأ المريض أثناء الشرح لكنه وصف إجراءً مختلفًا عندما طُلب منه شرحه. أوقف التحضير ووضّح سوء الفهم وتحقّق مرة أخرى. أحِل الأسئلة التي تتجاوز دورك للممارس المسؤول.",
+      "استخدم الأسئلة المفتوحة لجمع المعلومات والمركّزة لاستيضاحها واطلب إعادة الشرح للتحقق من وضوح الخطة."
+    ]
+  },
+  priorities: {
+    en: [
+      "Prioritization starts with immediate threats to airway, breathing, circulation and consciousness. When a patient may be unstable, assess and summon help within your scope. Consider time-sensitive treatment, safety risks, recent changes and who can assist. Reorder tasks as new information arrives.",
+      "For stable patients, compare the consequences of delaying each task. Review scheduled treatment, mobility assistance and patient preferences. Agree with the supervising nurse which tasks can be delegated, who will complete them and when to check back.",
+      "One patient needs routine hygiene, another has medication due soon and a third develops new breathing difficulty. Attend promptly to the breathing concern and activate help as indicated. Ask the supervisor to cover the other patient’s time-sensitive treatment.",
+      "Prioritization is dynamic. State which patient you would see first, what risk drives the decision and how you will cover the remaining care."
+    ],
+    ar: [
+      "يبدأ ترتيب الأولويات بالأخطار المباشرة على مجرى الهواء والتنفس والدوران والوعي. عند احتمال عدم الاستقرار، قيّم واطلب المساعدة ضمن صلاحيتك. راعِ العلاج المرتبط بالوقت ومخاطر السلامة والتغيرات الأخيرة ومن يستطيع المساعدة. أعد ترتيب المهام عند ورود معلومات جديدة.",
+      "للمرضى المستقرين، قارن عواقب تأخير كل مهمة. راجع العلاج المجدول ومساعدة الحركة وتفضيلات المريض. اتفق مع المشرف على ما يمكن تفويضه ومن سينجزه ومتى تراجعه.",
+      "يحتاج مريض إلى العناية بالنظافة واقترب موعد دواء آخر وظهرت صعوبة تنفس لدى ثالث. اذهب سريعًا إلى من يعاني صعوبة التنفس وفعّل المساعدة عند الحاجة. اطلب من المشرف تغطية العلاج المرتبط بالوقت للمريض الآخر.",
+      "تتغير الأولويات حسب الحالة. حدّد من ستراه أولًا والخطر وراء قرارك وكيف ستغطي الرعاية الباقية."
+    ]
+  },
+  placement: {
+    en: [
+      "Before placement, confirm orientation, reporting times, supervisor, learning outcomes and policies for confidentiality, infection prevention and clinical skills. Identify skills requiring direct supervision and agree how to obtain help, including during handover and emergencies.",
+      "Set one or two observable goals for the shift, such as documenting an assessment or safely preparing equipment. Ask for supervision before attempting unfamiliar care. Request specific feedback and keep learning notes free of identifying information. Report a safety concern through the approved pathway.",
+      "A student is asked to administer a medicine they have never prepared. Explain the limits of your experience, ask for direct supervision and clarify who will verify the steps. Arrange another learning opportunity if appropriate support is unavailable.",
+      "A placement goal does not confer authorization. Identify the supervision required and how progress will be assessed."
+    ],
+    ar: [
+      "قبل التدريب السريري، أكّد التهيئة وأوقات الحضور والمشرف ومخرجات التعلم وسياسات السرية والوقاية والمهارات السريرية. حدّد المهارات التي تتطلب إشرافًا مباشرًا واتفق على كيفية طلب المساعدة أثناء التسليم والطوارئ.",
+      "ضع هدفًا أو هدفين قابلين للملاحظة للمناوبة مثل توثيق تقييم أو تجهيز المعدات بأمان. اطلب الإشراف قبل الرعاية غير المألوفة. اطلب تغذية راجعة محددة واحفظ ملاحظات التعلم دون معلومات مُعرّفة. أبلغ عن مخاوف السلامة عبر المسار المعتمد.",
+      "طُلب من طالب إعطاء دواء لم يسبق له تحضيره. وضّح حدود خبرتك واطلب الإشراف المباشر وحدّد من يراجع الخطوات. رتّب فرصة تعلم أخرى إذا تعذّر الدعم المناسب.",
+      "لا يمنح هدف التدريب صلاحية العمل. حدّد الإشراف اللازم وطريقة تقييم التقدم."
+    ]
+  },
+  reflection: {
+    en: [
+      "Choose a specific event and describe what happened, what you observed and what you did. Identify what influenced the outcome and compare the approach with relevant guidance or feedback. Protect confidentiality in learning records.",
+      "Turn feedback into an action you can observe on the next shift. Agree on a practice opportunity, who will observe and what would count as improvement. Reflection supports learning alongside timely reporting when an event affects patient safety.",
+      "Your supervisor notes that your report lacked a clear request. Review the conversation and practise ending the next report with the action needed and expected timing. Ask the supervisor whether the next handover made the action clear.",
+      "Good reflection links a specific event to an explanation, a change and a way to check improvement."
+    ],
+    ar: [
+      "اختر حدثًا محددًا وصِف ما وقع وما لاحظته وما فعلته. حدّد العوامل المؤثرة وقارن النهج بالإرشادات أو التغذية الراجعة. احمِ السرية في سجلات التعلم.",
+      "حوّل التغذية الراجعة إلى إجراء يمكن ملاحظته في المناوبة المقبلة. اتفق على فرصة التدريب ومن سيراقب وما يدل على التحسن. يدعم التأمل التعلم إلى جانب الإبلاغ في الوقت المناسب عندما يمس الحدث سلامة المريض.",
+      "أشار المشرف إلى أن بلاغك لم يتضمن طلبًا واضحًا. راجع الحوار وتدرّب على إنهاء البلاغ التالي بالإجراء المطلوب وتوقيته. اطلب رأي المشرف في وضوح الإجراء في التسليم التالي.",
+      "يربط التأمل الجيد حدثًا محددًا بتفسير وتغيير وطريقة للتحقق من التحسن."
+    ]
+  },
+  studyplan: {
+    en: [
+      "Review clinical placement outcomes and compare them with your existing evidence. Identify skills that need more supervised practice and areas where you need stronger clinical reasoning. Arrange opportunities with the supervisor early and define what successful performance will look like.",
+      "Schedule short reviews during placement to check progress and agree the next step. Record de-identified evidence with feedback and date. Identify a realistic alternative or simulation opportunity if patient availability or supervision limits access to a skill.",
+      "You have observed wound care but have limited supervised practice. Agree on preparation you can do now and when a supervisor can observe your technique. Record what needs further practice after the session.",
+      "Translate a broad goal into an observable task, appropriate supervision, evidence and a review date."
+    ],
+    ar: [
+      "راجع مخرجات التدريب السريري وقارنها بأدلتك الحالية. حدّد المهارات التي تحتاج إلى ممارسة إضافية تحت الإشراف ومجالات الاستدلال السريري التي تحتاج تقوية. رتّب الفرص مبكرًا مع المشرف وحدّد شكل الأداء الناجح.",
+      "حدّد مراجعات قصيرة أثناء التدريب للتحقق من التقدم والاتفاق على الخطوة التالية. احفظ الأدلة بعد إزالة المعرّفات مع التاريخ والتغذية الراجعة. حدّد بديلًا عمليًا أو فرصة محاكاة إذا حدَّ توفر المرضى أو الإشراف من ممارسة المهارة.",
+      "شاهدت العناية بالجروح لكن ممارستك تحت الإشراف محدودة. اتفق على ما يمكنك تحضيره الآن ومتى يشاهد المشرف أداءك. سجّل ما يحتاج إلى تدريب إضافي بعد الجلسة.",
+      "حوّل الهدف العام إلى مهمة ملحوظة وإشراف مناسب ودليل وموعد مراجعة."
+    ]
+  },
+  prioritization: {
+    en: [
+      "At the beginning of a shift, check the assigned care plans, scheduled medicines, observations and activities. Identify which tasks depend on another team member, test result, meal or transport. Allow time for reassessment after care and update the plan when priorities change.",
+      "Group compatible tasks when it helps the patient and preserves ordered timing. Make clear which delegated tasks require follow-up. Protect time-sensitive care during interruptions and use the team to cover tasks you cannot complete safely.",
+      "A test is delayed and a patient has a meal-related medicine due. Clarify the revised fasting and medicine instructions and tell the team which tasks need rescheduling. Record the change where others can see it.",
+      "Routine organization anticipates dependencies and reassessment. A written schedule needs updating when timing or clinical status changes."
+    ],
+    ar: [
+      "في بداية المناوبة، راجع خطط الرعاية المكلّف بها والأدوية والقياسات والأنشطة المجدولة. حدّد المهام المرتبطة بعضو آخر أو نتيجة فحص أو وجبة أو نقل. أتح وقتًا لإعادة التقييم وحدّث الخطة عند تغير الأولويات.",
+      "اجمع المهام المتوافقة عندما يفيد ذلك المريض ويحافظ على التوقيت المطلوب. أوضح المهام المفوّضة التي تستلزم متابعة. احمِ الرعاية المرتبطة بالوقت عند المقاطعات واطلب تغطية ما يتعذر إنجازه بأمان.",
+      "تأخر فحص وحان موعد دواء مرتبط بالوجبة. استوضح تعليمات الصيام والدواء المعدلة وأبلغ الفريق بالمهام التي تحتاج إلى إعادة جدولة. وثّق التغيير في موضع يراه المعنيون.",
+      "يتوقع التنظيم الروتيني الاعتماد بين المهام وإعادة التقييم. حدّث الجدول عند تغير التوقيت أو الحالة."
+    ]
+  },
+  handoverpractice: {
+    en: [
+      "Use the facility’s structured format. Start with patient identification, location and the current concern. Include only background that affects the next action. State key observations with times, recent trends and treatment or assessment already performed.",
+      "Finish with the action you need, the urgency and any pending result. Confirm who will act and by when. Invite clarification and use read-back where policy requires it. Use an authorized channel and protect confidentiality.",
+      "A patient has rising breathing effort after surgery. State the change first, give the procedure and relevant medicines, report current observations and ask for a prompt bedside review. Confirm who is coming and what to monitor meanwhile.",
+      "A useful handover identifies the problem, the evidence and the action expected of the receiver."
+    ],
+    ar: [
+      "استخدم نموذج المنشأة المنظّم. ابدأ بهوية المريض ومكانه والمشكلة الحالية. اذكر الخلفية المؤثرة في الخطوة التالية فقط. اذكر القياسات المهمة وأوقاتها واتجاهها الحديث والعلاج أو التقييم المنفّذ.",
+      "اختتم بالإجراء المطلوب ومدى استعجاله وأي نتيجة معلقة. أكّد المسؤول عن التنفيذ والموعد. أتح الاستيضاح وأعد قراءة المعلومات عند اشتراط السياسة. استخدم قناة معتمدة واحمِ السرية.",
+      "ازداد جهد التنفس بعد الجراحة. ابدأ بالتغير واذكر العملية والأدوية ذات الصلة والملاحظات الحالية واطلب مراجعة سريعة بجانب السرير. أكّد من سيأتي وما يجب مراقبته في الأثناء.",
+      "يحدد التسليم المفيد المشكلة وأدلتها والإجراء المنتظر من المستلِم."
+    ]
+  },
+  examrevision: {
+    en: [
+      "Practise with a timed scenario and an agreed marking guide. Identify the task, patient context and available equipment before acting. Demonstrate consent, identity checks, hand hygiene and safety checks as relevant. Verbalize what would change your plan and when you would call for help.",
+      "After a station, compare performance with the guide. Separate missed safety steps from minor sequencing issues. Repeat the task with targeted feedback. Practise documenting findings and reporting the next action as well as performing the skill.",
+      "During a mock station you obtain a concerning oxygen reading but continue the routine checklist. Practise pausing, assessing breathing, requesting help and reporting the abnormal finding before resuming routine tasks.",
+      "Use the station’s actual instructions and marking scheme. Show your assessment, safety actions and reassessment."
+    ],
+    ar: [
+      "تدرّب باستخدام سيناريو محدد الوقت ودليل تقييم متفق عليه. حدّد المهمة وحالة المريض والمعدات المتاحة قبل العمل. أظهر الموافقة والتحقق من الهوية ونظافة اليدين وفحوص السلامة عند الاقتضاء. اذكر ما قد يغيّر خطتك ومتى تطلب المساعدة.",
+      "بعد المحطة، قارن أداءك بالدليل وميّز خطوات السلامة الفائتة من مشكلات الترتيب البسيطة. أعد المهمة مع تغذية راجعة محددة. تدرّب على توثيق النتائج والإبلاغ عن الخطوة التالية إلى جانب تنفيذ المهارة.",
+      "في محطة تجريبية حصلت على قراءة أكسجة مقلقة لكنك واصلت القائمة الروتينية. تدرّب على التوقف وتقييم التنفس وطلب المساعدة والإبلاغ عن الخلل قبل استئناف المهام الروتينية.",
+      "اتبع تعليمات المحطة ودليلها الفعليين. أظهر التقييم وإجراءات السلامة وإعادة التقييم."
+    ]
+  },
+  escalationpractice: {
+    en: [
+      "Escalate when observations cross local thresholds, important trends worsen or clinical concern persists. State what changed, how quickly and what support the patient is receiving. Give the location and relevant observations. Request a concrete action with a timeframe.",
+      "While waiting, continue assessment within your role and document the call and response. Use the next level of the escalation pathway if the patient worsens, the response is delayed or the concern remains unresolved. Confirm that the receiver understood the urgency.",
+      "A patient becomes newly confused and tachypneic after an earlier request for review. Recontact the team or activate the appropriate response, report the new changes and ask for immediate bedside assessment.",
+      "An escalation is complete when the concern is received, a response is agreed and reassessment continues."
+    ],
+    ar: [
+      "صعّد عندما تتجاوز العلامات الحدود المحلية أو تتدهور الاتجاهات المهمة أو يستمر القلق السريري. اذكر ما تغيّر وسرعته والدعم الحالي. حدّد الموقع والملاحظات ذات الصلة واطلب إجراءً محددًا في وقت واضح.",
+      "أثناء الانتظار واصل التقييم ضمن دورك ووثّق الاتصال والاستجابة. استخدم المستوى التالي من مسار التصعيد إذا تدهورت الحالة أو تأخر الرد أو بقي القلق دون حل. تأكّد من فهم المتلقي درجة الاستعجال.",
+      "ظهر ارتباك جديد وتسارع التنفس بعد طلب مراجعة سابق. أعد الاتصال بالفريق أو فعّل الاستجابة المناسبة وأبلغ عن التغير واطلب تقييمًا فوريًا بجانب السرير.",
+      "يكتمل التصعيد بوصول القلق والاتفاق على الاستجابة واستمرار إعادة التقييم."
+    ]
+  },
+  clinicalnotes: {
+    en: [
+      "Read the care plan alongside current orders and recent observations. Identify priority problems, measurable goals, interventions, timing and reassessment criteria. Check restrictions such as mobility, oral intake and observation frequency before providing care.",
+      "Compare the plan with the patient’s current needs and report discrepancies. Document objective findings with time, action, response and whom you notified. Follow the approved amendment process for corrections. Record uncertainty explicitly where needed.",
+      "The plan lists independent mobility but the patient now needs assistance and reports dizziness. Make the patient safe, notify the supervising nurse and document your assessment. Ask the team to update the plan.",
+      "Read the goal and reassessment criteria as well as the intervention. A plan needs review when the patient’s condition changes."
+    ],
+    ar: [
+      "اقرأ خطة الرعاية مع الأوامر الحالية والملاحظات الأخيرة. حدّد المشكلات ذات الأولوية والأهداف القابلة للقياس والتدخلات والتوقيت ومعايير إعادة التقييم. افحص قيود الحركة والتناول الفموي وتكرار المراقبة قبل تقديم الرعاية.",
+      "قارن الخطة باحتياجات المريض الحالية وأبلغ عن التعارض. وثّق النتائج الموضوعية ووقتها والإجراء والاستجابة ومن أُبلغ. اتبع طريقة التصحيح المعتمدة واذكر عدم اليقين صراحة عند الحاجة.",
+      "تذكر الخطة الحركة المستقلة لكن المريض يحتاج الآن لمساعدة ويشكو الدوار. أمّن سلامته وأبلغ المشرف ووثّق تقييمك واطلب من الفريق تحديث الخطة.",
+      "اقرأ الهدف ومعايير إعادة التقييم مع التدخل. تحتاج الخطة إلى مراجعة عند تغير حالة المريض."
+    ]
+  },
+  skillcheck: {
+    en: [
+      "Review the indication, contraindications, equipment and local procedure with the supervisor. Check your authorization and arrange the required supervision. Explain the procedure to the patient and confirm identity, agreement and readiness. Prepare for foreseeable complications and know where to get help.",
+      "Practise first in simulation when appropriate. During patient care, stop if the condition, order or equipment differs from what you expected. Reassess effect and tolerance after completion and document what was done. Seek feedback tied to specific steps.",
+      "You are about to use familiar equipment but the model and controls differ. Pause, ask the supervisor to demonstrate or verify the device and reconsider whether you can proceed safely.",
+      "Safe practice includes knowing when to stop. Competence is specific to the task, equipment and clinical context."
+    ],
+    ar: [
+      "راجع الداعي والموانع والمعدات والإجراء المحلي مع المشرف. تحقّق من صلاحيتك ورتّب الإشراف المطلوب. اشرح الإجراء للمريض وأكّد الهوية والموافقة والجاهزية. استعد للمضاعفات المتوقعة واعرف جهة طلب المساعدة.",
+      "ابدأ بالمحاكاة عند الاقتضاء. أثناء الرعاية توقّف إذا اختلفت الحالة أو الأمر أو المعدات عما توقعت. أعد تقييم الأثر والتحمل بعد الإتمام ووثّق ما فعلت. اطلب تغذية راجعة عن خطوات محددة.",
+      "أوشكت على استخدام جهاز مألوف لكن طرازه وضوابطه تختلف. توقّف واطلب من المشرف إظهار طريقة الاستخدام أو التحقق منه وأعد النظر في إمكان الاستمرار بأمان.",
+      "تشمل الممارسة الآمنة معرفة متى تتوقف. تتعلق الكفاءة بالمهمة والمعدات والسياق السريري."
+    ]
+  },
+  emergencycall: {
+    en: [
+      "Know how to activate the facility’s emergency response and where equipment is stored before the shift. In an emergency, give the precise location first, then the type of response needed and the immediate threat. Ask someone by name to bring equipment or direct the team.",
+      "If several people are present, assign assessment, calling and equipment in parallel. Confirm the message was received. Continue appropriate immediate care within training and prepare a short handover when responders arrive. Document times and actions afterward.",
+      "A patient collapses in a treatment room away from the ward. Tell the caller the building, floor and room and request the emergency team and AED. Begin the appropriate response with help already present.",
+      "A useful call identifies exactly where to go, what is happening and what response is needed."
+    ],
+    ar: [
+      "اعرف قبل المناوبة كيفية تفعيل طوارئ المنشأة ومكان المعدات. في الطوارئ اذكر الموقع الدقيق أولًا ثم نوع الاستجابة والخطر المباشر. اطلب من شخص بعينه إحضار المعدات أو إرشاد الفريق.",
+      "عند وجود عدة أشخاص، وزّع التقييم والاتصال وإحضار المعدات بالتوازي. أكّد وصول البلاغ. واصل الرعاية الفورية ضمن التدريب وجهّز تسليمًا مختصرًا عند وصول المستجيبين. وثّق الأوقات والإجراءات لاحقًا.",
+      "انهار مريض في غرفة علاج بعيدة عن القسم. أعطِ المتصل اسم المبنى والطابق والغرفة واطلب فريق الطوارئ ومزيل الرجفان. ابدأ الاستجابة المناسبة بمساعدة الحاضرين.",
+      "يحدد البلاغ المفيد الموقع بدقة وما يحدث والاستجابة المطلوبة."
+    ]
+  },
+  examquestions: {
+    en: [
+      "Read the final question to identify the decision required, then return to the scenario for supporting cues. Separate baseline findings from new changes and distinguish immediate priorities from later interventions. Check qualifiers such as first, most urgent or requires follow-up.",
+      "Compare each option with the patient’s condition, scope of practice and the question’s timeframe. After answering, explain the likely harm prevented or outcome supported by the best choice. Keep an error log organized by missed cue, knowledge gap or misread question.",
+      "You select care that is appropriate later but the scenario describes a new breathing problem. Review which details signaled urgency and write why early assessment and escalation take priority in that question.",
+      "Use practice to improve clinical reasoning. Check current SCFHS materials separately for official SNLE format and requirements."
+    ],
+    ar: [
+      "اقرأ السؤال الأخير لتحديد القرار المطلوب ثم ارجع إلى الحالة لالتقاط الدلائل. ميّز المعطيات المعتادة من التغيرات الجديدة والأولويات الفورية من التدخلات اللاحقة. انتبه إلى كلمات مثل أولًا أو الأكثر إلحاحًا أو يحتاج متابعة.",
+      "قارن كل خيار بحالة المريض ونطاق الممارسة والإطار الزمني للسؤال. بعد الإجابة اشرح الضرر الذي يمنعه أفضل خيار أو النتيجة التي يدعمها. سجّل أخطاءك بحسب الدليل الفائت أو الفجوة المعرفية أو سوء القراءة.",
+      "اخترت رعاية تلائم مرحلة لاحقة بينما تصف الحالة مشكلة تنفسية جديدة. راجع التفاصيل الدالة على الاستعجال واكتب لماذا يتقدم التقييم المبكر والتصعيد في هذا السؤال.",
+      "استخدم التدريب لتحسين الاستدلال السريري. راجع مواد الهيئة السعودية للتخصصات الصحية الحالية لصيغة اختبار الرخصة ومتطلباته الرسمية."
+    ]
   }
 };
 
