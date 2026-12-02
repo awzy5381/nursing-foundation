@@ -165,3 +165,17 @@ footer{max-width:1120px;padding:22px 24px 36px;color:#58716c}
 .educational-media .image-credit a{color:#185e50;text-underline-offset:2px}
 .image-load-warning{padding:16px;border-radius:12px;background:#fff3df;color:#714b20;margin:0;font-size:.88rem}
 @media(max-width:560px){.educational-media{padding:11px;margin:16px 0;border-radius:14px}.educational-media img{max-height:510px}.educational-media figcaption{padding-top:11px}.educational-media .image-credit{font-size:.73rem}}
+
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 0.5rem;
+}
+.site-footer-links a,
+.information-page a {
+  color: var(--green);
+}
+.information-page {
+  max-width: 760px;
+}
