@@ -5,11 +5,11 @@ Base commit `294a3c2`. The [baseline inventory](curriculum-inventory.json) recor
 | Pathway | Existing | Bilingual expansion drafted | Awaiting expansion |
 | --- | ---: | ---: | ---: |
 | Year 1 | 44 | 44 | 0 |
-| Year 2 | 64 | 23 | 41 |
+| Year 2 | 64 | 29 | 35 |
 | Year 3 | 46 | 0 | 46 |
 | Year 4 | 29 | 0 | 29 |
 | New graduate | 18 | 0 | 18 |
-| Total | 201 | 67 | 134 |
+| Total | 201 | 73 | 128 |
 
 The original median is 104 words across the introduction, teaching points, example, application and safety text. The first batch covers all 14 existing anatomy and physiology lessons. Their combined baseline and expanded English text is 252–320 words per lesson. Each receives bilingual structure, physiology, supervised clinical application and exam review. Existing figures and lesson questions remain in place.
 
@@ -25,10 +25,12 @@ The second Year 2 batch adds eight bilingual assessment lessons. Topics include 
 
 The third Year 2 batch adds six bilingual laboratory lessons covering specimen collection, complete blood count, electrolytes, creatinine, reporting critical results and interpreting cultures. Cases reinforce verifying identity, checking specimen quality, comparing trends and escalating critical findings.
 
+The fourth Year 2 batch expands test preparation, laboratory glucose, urinalysis, bedside glucose, sodium and potassium. Cases cover fasting deviations, specimen contamination, meter infection prevention and critical electrolyte reporting.
+
 ## Remaining work
 
 - Audit depth and evidence for each unexpanded lesson and identify gaps across the four years and graduate pathway.
-- Expand 134 existing lessons and add approximately 149–199 new lessons to reach 350–400. Ship corresponding Arabic text with each lesson.
+- Expand 128 existing lessons and add approximately 149–199 new lessons to reach 350–400. Ship corresponding Arabic text with each lesson.
 - Verify medication, dosing, emergency, transfusion, resuscitation, pediatric and maternity teaching against current sources and local policy boundaries.
 - Verify current images and add missing visual explanations where justified.
 - Complete packaged-media browser checks and the end-to-end SNLE regression suite before preparing a release candidate.

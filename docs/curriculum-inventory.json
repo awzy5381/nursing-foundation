@@ -748,12 +748,12 @@
     "subject": "assessment2",
     "baselineWords": 130,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 159,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/injection-safety/hcp/infection-control/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory and bedside testing expansion drafted"
   },
   {
     "id": "edema",
@@ -944,12 +944,12 @@
     "subject": "labs",
     "baselineWords": 103,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 152,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/books/NBK555976/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory and bedside testing expansion drafted"
   },
   {
     "id": "urinalysis",
@@ -958,12 +958,12 @@
     "subject": "labs",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 144,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/ency/article/003579.htm",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory and bedside testing expansion drafted"
   },
   {
     "id": "culture",
@@ -1000,12 +1000,12 @@
     "subject": "labs",
     "baselineWords": 89,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 146,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/lab-tests/how-to-prepare-for-a-lab-test/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory and bedside testing expansion drafted"
   },
   {
     "id": "preop",
@@ -2302,12 +2302,12 @@
     "subject": "labs",
     "baselineWords": 101,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 150,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/lab-tests/electrolyte-panel/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory and bedside testing expansion drafted"
   },
   {
     "id": "potassiumbasic",
@@ -2316,12 +2316,12 @@
     "subject": "labs",
     "baselineWords": 95,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 139,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/lab-tests/electrolyte-panel/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "laboratory and bedside testing expansion drafted"
   },
   {
     "id": "surgerycomfort",

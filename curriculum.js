@@ -946,6 +946,91 @@ const curriculum = {
       "أظهر تقرير أولي نموًا بعد بدء العلاج. أبلغ الفريق حسب السياسة واذكر أي تغيرات سريرية. راجع الخطة المعتمدة للمراقبة ومتابعة النتائج. تعتمد قرارات العلاج على الصورة السريرية المتكاملة.",
       "لا يثبت الزرع الإيجابي العدوى وحده. تسترشد قراءة النتيجة بجودة الجمع والمصدر وأعراض المريض."
     ]
+  },
+  labprep: {
+    en: [
+      "Start with the exact test and laboratory instructions. Some tests require fasting, timed collection, or a sample before or after treatment. Ask when the patient last ate or drank and when they took relevant medicines or supplements. Use written instructions and teach-back to confirm that the patient understands the preparation.",
+      "Check whether plain water is allowed and whether the patient needs a fasting or medication plan from the care team. Avoid independently omitting treatment. Patients using glucose-lowering medicines may need specific instructions when fasting. Record deviations and timing so the team can decide whether to collect or reschedule.",
+      "A patient arrives for a fasting test after breakfast. Record what they consumed and when, then contact the laboratory or supervising nurse. If the test is urgent, clarify the collection plan promptly.",
+      "Exam point: preparation is test-specific. Accurate communication about what happened protects the interpretation of the result."
+    ],
+    ar: [
+      "ابدأ بالفحص المحدد وتعليمات المختبر. قد يتطلب الفحص صيامًا أو جمعًا في وقت معين أو عينة قبل العلاج أو بعده. اسأل عن آخر طعام أو شراب وتوقيت الأدوية والمكمّلات ذات الصلة. استخدم التعليمات المكتوبة واطلب من المريض شرحها بكلماته للتحقق من فهمها.",
+      "تحقّق من السماح بالماء العادي ومن حاجة المريض إلى خطة للصيام أو الأدوية من الفريق. تجنّب إيقاف العلاج من تلقاء نفسك. قد يحتاج من يستخدم أدوية خافضة للسكر إلى تعليمات خاصة عند الصيام. وثّق أي اختلاف وتوقيته ليقرر الفريق الجمع أو إعادة الموعد.",
+      "حضر مريض لفحص صائم بعد الإفطار. سجّل ما تناوله ووقته ثم تواصل مع المختبر أو الممرض المشرف. إذا كان الفحص عاجلًا فاستوضح خطة الجمع بسرعة.",
+      "نقطة اختبارية: يختلف التحضير حسب الفحص. يساعد البلاغ الدقيق عمّا حدث على تفسير النتيجة."
+    ]
+  },
+  labglucose: {
+    references: [["NIDDK · Diabetes tests and diagnosis", "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"]],
+    en: [
+      "A laboratory plasma glucose result measures glucose at the time of collection. A fasting sample follows prescribed preparation, whereas a random sample can be taken regardless of the last meal. An oral glucose tolerance test uses timed samples after a standardized glucose drink. HbA1c answers a different question by reflecting glucose exposure over the preceding months.",
+      "Record collection time, fasting status and recent treatment when relevant. Compare values only after checking units and context. A bedside meter helps guide immediate monitoring, while laboratory tests and accepted criteria are used for diagnosis. In the absence of unequivocal hyperglycemia, an abnormal diagnostic result generally requires confirmation.",
+      "A sample labeled fasting was taken after breakfast. Report the timing to the supervising nurse and laboratory and follow instructions about correcting the record or repeating the sample. Symptomatic patients still need prompt assessment.",
+      "Identify which test was collected and under what conditions before applying a diagnostic threshold."
+    ],
+    ar: [
+      "تقيس نتيجة غلوكوز البلازما في المختبر مستوى الغلوكوز عند جمع العينة. تُجمع عينة الصيام بعد التحضير المحدد، بينما يمكن جمع العينة العشوائية بغض النظر عن آخر وجبة. يستخدم اختبار تحمّل الغلوكوز الفموي عينات موقّتة بعد شراب غلوكوز معياري. ويعكس الهيموغلوبين السكري (HbA1c) التعرض للغلوكوز خلال الأشهر السابقة.",
+      "سجّل وقت الجمع وحالة الصيام والعلاج الحديث عند الاقتضاء. راجع الوحدات والسياق قبل مقارنة القيم. يفيد الجهاز بجانب السرير للمراقبة الفورية، بينما تُستخدم الفحوص المخبرية والمعايير المعتمدة للتشخيص. عند غياب فرط سكر واضح، تحتاج النتيجة التشخيصية غير الطبيعية عادةً إلى تأكيد.",
+      "جُمعت بعد الإفطار عينة موسومة بأنها صيامية. أبلغ المشرف والمختبر بالتوقيت واتبع التعليمات لتصحيح السجل أو إعادة العينة. ويظل المريض الذي تظهر عليه أعراض بحاجة إلى تقييم سريع.",
+      "حدّد الفحص وظروف جمعه قبل تطبيق حد تشخيصي."
+    ]
+  },
+  urinalysis: {
+    en: [
+      "Urinalysis can include appearance, dipstick chemistry and microscopy. Specific gravity describes how concentrated the urine is. Protein, blood, glucose or ketones can have several explanations. Leukocyte esterase and nitrite can support evaluation for urinary infection in the right setting, interpreted alongside symptoms and other findings.",
+      "Check whether the request calls for a clean-catch midstream sample or another method. Explain local collection instructions, use the specified container and avoid touching its inside. Label and send the specimen promptly as directed. Report possible contamination, including menstrual blood, so the result can be interpreted appropriately.",
+      "A patient with burning urination reports that they touched the inside of the container. Ask the supervising nurse or laboratory whether recollection is required. Report fever, flank pain or worsening observations promptly and include when symptoms began.",
+      "Urinalysis and urine culture answer different questions. Read each result alongside symptoms and sample quality."
+    ],
+    ar: [
+      "قد يشمل تحليل البول المظهر والكيمياء بشريط الفحص والفحص المجهري. تصف الكثافة النوعية مدى تركّز البول. وقد يكون للبروتين أو الدم أو الغلوكوز أو الكيتونات عدة تفسيرات. يدعم إستراز الكريات البيضاء والنتريت تقييم عدوى المسالك في السياق المناسب مع الأعراض وسائر النتائج.",
+      "تحقّق هل يتطلب الطلب عينة نظيفة من منتصف مجرى البول أو طريقة أخرى. اشرح تعليمات الجمع المحلية واستخدم الوعاء المحدد وتجنّب لمس داخله. ضع بطاقة العينة وأرسلها سريعًا حسب التوجيه. أبلغ عن احتمال التلوث، بما في ذلك دم الحيض، لتفسير النتيجة على نحو ملائم.",
+      "أخبر مريض يشكو حرقة التبوّل أنه لمس داخل الوعاء. اسأل المشرف أو المختبر هل يلزم إعادة الجمع. أبلغ بسرعة عن الحمى أو ألم الخاصرة أو تدهور العلامات واذكر متى بدأت الأعراض.",
+      "يجيب تحليل البول وزرع البول عن أسئلة مختلفة. اقرأ كل نتيجة مع الأعراض وجودة العينة."
+    ]
+  },
+  glucose: {
+    en: [
+      "Bedside blood glucose testing helps monitor treatment and assess symptoms such as sweating, shaking or new confusion. Verify identity, timing and units. Use the approved meter and matching strips. Perform quality checks according to the device and facility policy. Explain the procedure and select a sampling site as instructed.",
+      "Use hand hygiene, gloves and a single-use, auto-disabling fingerstick device for assisted monitoring. Dispose of the lancet promptly and clean and disinfect shared meters as directed by their manufacturer. Use a clean, dry sampling site and record the result, time, meal or medicine context and actions taken.",
+      "A patient becomes shaky and confused. Get prompt help, check glucose if authorized and follow the local hypoglycemia pathway. Do not give anything orally if swallowing is unsafe. If the reading conflicts with the clinical picture, report it and request confirmation according to policy while responding to deterioration.",
+      "OSCE check: confirm timing and identity, prevent cross-contamination, recognize an unexpected result and document follow-up."
+    ],
+    ar: [
+      "يساعد قياس غلوكوز الدم بجانب السرير على متابعة العلاج وتقييم أعراض مثل التعرق والرجفة والارتباك الجديد. تحقّق من الهوية والتوقيت والوحدات. استخدم الجهاز المعتمد والشرائط المتوافقة ونفّذ فحوص الجودة وفق تعليمات الجهاز والمنشأة. اشرح الإجراء واختر موضع العينة حسب التوجيه.",
+      "نظّف يديك وارتدِ القفازات واستخدم أداة وخز للإصبع أحادية الاستخدام تتعطل تلقائيًا عند مساعدة المريض في القياس. تخلّص من أداة الوخز سريعًا ونظّف الأجهزة المشتركة وطهّرها وفق توجيهات الشركة. استخدم موضعًا نظيفًا وجافًا وسجّل النتيجة وتوقيتها وسياق الوجبة أو الدواء والإجراءات المتخذة.",
+      "ظهرت رجفة وارتباك لدى مريض. اطلب المساعدة سريعًا وقِس الغلوكوز إذا كنت مخولًا واتبع مسار نقص السكر المحلي. تجنّب إعطاء أي شيء فمويًا عند غياب سلامة البلع. إذا خالفت القراءة الصورة السريرية فأبلغ عنها واطلب تأكيدها وفق السياسة مع الاستجابة للتدهور.",
+      "في الاختبار العملي، تحقّق من التوقيت والهوية وامنع انتقال التلوث وتعرّف على النتيجة غير المتوقعة ووثّق المتابعة."
+    ]
+  },
+  sodiumbasic: {
+    en: [
+      "Sodium is the main positively charged ion outside cells and contributes to the balance of water between compartments. Serum sodium is a concentration. It reflects the relationship between water and dissolved sodium and cannot establish whether total body sodium or overall fluid volume is low or high by itself.",
+      "Review recent fluid intake and losses, medications, IV fluids, weight and other observations. Both low and high sodium can affect the nervous system. Urgency depends on the change, symptoms and clinical context. Follow the reporting pathway for a critical value and avoid independently changing fluids or attempting correction.",
+      "A patient with an abnormal sodium result becomes newly confused. Escalate promptly and report the current and previous result, timing, fluid record and neurologic changes. Seek emergency help for a seizure or markedly reduced responsiveness.",
+      "Read the sodium result alongside the fluid assessment and trend. Correction requires an authorized plan and repeat monitoring."
+    ],
+    ar: [
+      "الصوديوم هو الأيون الموجب الرئيس خارج الخلايا ويسهم في توازن الماء بين الحيّزات. صوديوم المصل تركيز يعبّر عن العلاقة بين الماء والصوديوم المذاب ولا يحدد بمفرده انخفاض أو ارتفاع كمية الصوديوم الكلية أو حجم السوائل.",
+      "راجع مدخول السوائل وفقدانها مؤخرًا والأدوية والسوائل الوريدية والوزن وسائر الملاحظات. قد يؤثر انخفاض الصوديوم وارتفاعه في الجهاز العصبي. تتوقف درجة الاستعجال على التغير والأعراض والسياق السريري. اتبع مسار الإبلاغ عن القيمة الحرجة وتجنّب تعديل السوائل أو محاولة التصحيح بقرار منفرد.",
+      "أصيب مريض بنتيجة صوديوم غير طبيعية بارتباك جديد. صعّد سريعًا وأبلغ عن النتيجة الحالية والسابقة والتوقيت وسجل السوائل والتغير العصبي. اطلب مساعدة طارئة عند الاختلاج أو التراجع الشديد في الاستجابة.",
+      "اقرأ قيمة الصوديوم مع تقييم السوائل والاتجاه. يتطلب التصحيح خطة معتمدة ومراقبة متكررة."
+    ]
+  },
+  potassiumbasic: {
+    en: [
+      "Most potassium is inside cells. The smaller circulating fraction is important for electrical activity in muscles, nerves and the heart. Kidney function, medicines, gastrointestinal losses and movement of potassium between cells and blood can affect the measured concentration.",
+      "Compare the result with the previous value, kidney function and clinical findings. Sample hemolysis can falsely raise potassium. Clinical urgency still depends on the value, the patient and local policy. Use the critical-result pathway and follow instructions for repeat collection and ECG assessment when indicated.",
+      "A laboratory reports a critical potassium value and flags possible hemolysis. Verify identity and report both details promptly. Assess the patient within your role and obtain the repeat sample and monitoring as directed. Do not wait for symptoms before reporting.",
+      "Potassium changes can affect cardiac rhythm. Follow authorized replacement or treatment orders and the required monitoring."
+    ],
+    ar: [
+      "يوجد معظم البوتاسيوم داخل الخلايا. ويسهم الجزء الأصغر في الدم في النشاط الكهربائي للعضلات والأعصاب والقلب. قد تؤثر وظيفة الكلى والأدوية والفقد الهضمي وانتقال البوتاسيوم بين الخلايا والدم في التركيز المقاس.",
+      "قارن النتيجة بالقيمة السابقة ووظيفة الكلى والملاحظات السريرية. قد يرفع انحلال الدم بالعينة البوتاسيوم بشكل كاذب. وتظل درجة الاستعجال مرتبطة بالقيمة والمريض والسياسة المحلية. اتبع مسار القيم الحرجة وتعليمات إعادة الجمع وتخطيط القلب عند الحاجة.",
+      "أبلغ المختبر عن بوتاسيوم حرج مع احتمال انحلال الدم. تحقّق من الهوية وأبلغ سريعًا عن الأمرين. قيّم المريض ضمن دورك وأعد جمع العينة والمراقبة حسب التوجيه. لا تنتظر الأعراض قبل الإبلاغ.",
+      "قد تؤثر تغيرات البوتاسيوم في نظم القلب. اتبع أوامر التعويض أو العلاج المعتمدة والمراقبة المطلوبة."
+    ]
   }
 };
 
