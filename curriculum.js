@@ -2347,6 +2347,230 @@ const curriculum = {
       "اخترت رعاية تلائم مرحلة لاحقة بينما تصف الحالة مشكلة تنفسية جديدة. راجع التفاصيل الدالة على الاستعجال واكتب لماذا يتقدم التقييم المبكر والتصعيد في هذا السؤال.",
       "استخدم التدريب لتحسين الاستدلال السريري. راجع مواد الهيئة السعودية للتخصصات الصحية الحالية لصيغة اختبار الرخصة ومتطلباته الرسمية."
     ]
+  },
+  emerghelp: {
+    en: [
+      "Check scene safety and look immediately at responsiveness and breathing. A person who is unresponsive and not breathing normally may be in cardiac arrest. Occasional gasps are abnormal breathing. Activate emergency help, ask for an AED and follow the applicable BLS algorithm without delay.",
+      "If the patient is breathing but appears critically ill, start a structured assessment within your role and address immediate threats as trained. Use the emergency pathway for severe breathing difficulty, major bleeding or sudden loss of responsiveness. Continue reassessment and communicate what changed and when.",
+      "A patient collapses at the bedside and gasps intermittently. Ask a named colleague to call the emergency team and another to bring the AED. Follow the trained arrest assessment and begin CPR when indicated.",
+      "Recognize a time-critical threat, summon the right help and start the appropriate first actions in parallel."
+    ],
+    ar: [
+      "تحقّق من سلامة المكان وافحص فورًا الاستجابة والتنفس. قد يكون غير المستجيب الذي لا يتنفس طبيعيًا في توقف قلبي. الشهقات المتقطعة تنفس غير طبيعي. فعّل الطوارئ واطلب مزيل الرجفان الآلي واتبع خوارزمية دعم الحياة الأساسي دون تأخير.",
+      "إذا كان المريض يتنفس لكنه يبدو في حالة حرجة، فابدأ تقييمًا منظمًا ضمن دورك وتعامل مع الأخطار المباشرة حسب تدريبك. استخدم مسار الطوارئ عند صعوبة التنفس الشديدة أو النزف الكبير أو فقد الاستجابة المفاجئ. واصل إعادة التقييم وأبلغ عمّا تغيّر ومتى.",
+      "انهار مريض بجانب السرير وأصدر شهقات متقطعة. اطلب من زميل محدد استدعاء فريق الطوارئ ومن آخر إحضار الجهاز. اتبع تقييم التوقف حسب التدريب وابدأ الإنعاش عند الحاجة.",
+      "تعرّف على الخطر المرتبط بالوقت واطلب المساعدة المناسبة وابدأ الخطوات الأولى بالتوازي."
+    ]
+  },
+  chestpain: {
+    en: [
+      "New chest pressure, tightness or discomfort can indicate an acute emergency, particularly with sweating, breathlessness, nausea, faintness or pain spreading to the arm, jaw or back. Symptoms vary across patients. Ask about onset, duration and associated symptoms while looking for instability.",
+      "Stop exertion, help the patient into a safe position and activate the local urgent or emergency pathway. Obtain observations and support ECG collection if authorized without delaying help. Report relevant history and medicines. Follow local protocols and orders for treatment.",
+      "A patient develops chest pressure and sweating during mobilization. Stop activity, stay with them, call for urgent help and report the onset, symptoms and available observations. Reassess responsiveness and breathing while waiting.",
+      "A normal initial observation or less typical pain does not rule out a serious cause. Escalate a concerning presentation early."
+    ],
+    ar: [
+      "قد يشير ضغط أو ضيق أو انزعاج صدري جديد إلى طارئ، خصوصًا مع التعرق أو ضيق النفس أو الغثيان أو قرب الإغماء أو امتداد الألم إلى الذراع أو الفك أو الظهر. تختلف الأعراض بين المرضى. اسأل عن البداية والمدة والأعراض المصاحبة مع تحرّي عدم الاستقرار.",
+      "أوقف المجهود وساعد المريض على وضعية آمنة وفعّل المسار العاجل أو الطارئ المحلي. قِس العلامات وساعد في إجراء تخطيط القلب إذا كنت مخولًا دون تأخير المساعدة. أبلغ عن التاريخ والأدوية ذات الصلة واتبع البروتوكولات والأوامر للعلاج.",
+      "شعر مريض بضغط صدري وتعرق أثناء الحركة. أوقف النشاط وابق معه واطلب مساعدة عاجلة وأبلغ عن البداية والأعراض والقياسات المتاحة. أعد تقييم الاستجابة والتنفس في الانتظار.",
+      "لا تستبعد قراءة أولية طبيعية أو صورة ألم غير نمطية سببًا خطيرًا. صعّد مبكرًا عند وجود ما يثير القلق."
+    ]
+  },
+  stroke: {
+    en: [
+      "Suspect stroke with sudden facial droop, arm weakness or speech difficulty. Sudden visual changes, loss of balance or severe unexplained headache can also occur. Activate the local stroke or emergency response immediately, even if symptoms improve. Record when symptoms began or the last time the patient was known to be at baseline.",
+      "Assess airway, breathing and circulation and check glucose if authorized without delaying activation. Keep the patient safe and follow the swallowing pathway before oral food, drinks or medicines. Report baseline function, key observations and relevant medicines such as anticoagulants.",
+      "During a routine check, a patient suddenly has slurred speech and one arm drifts down. Activate the stroke response and report the change and last known well time. Keep them under observation and prepare a short handover.",
+      "Recognize sudden focal changes, act immediately and give the team a reliable timeline."
+    ],
+    ar: [
+      "اشتبه بالسكتة عند تدلّي الوجه أو ضعف الذراع أو اضطراب الكلام المفاجئ. قد تحدث أيضًا تغيرات بصرية مفاجئة أو فقد التوازن أو صداع شديد غير مفسر. فعّل فورًا مسار السكتة أو الطوارئ المحلي حتى لو تحسنت الأعراض. سجّل وقت البداية أو آخر وقت معروف كان فيه المريض على حالته المعتادة.",
+      "قيّم مجرى الهواء والتنفس والدوران وافحص الغلوكوز إذا كنت مخولًا دون تأخير التفعيل. حافظ على سلامة المريض واتبع مسار البلع قبل الطعام أو الشراب أو الأدوية الفموية. أبلغ عن الوظيفة الأساسية والقياسات المهمة والأدوية ذات الصلة كمضادات التخثر.",
+      "أثناء فحص روتيني ظهر تلعثم مفاجئ وهبطت إحدى الذراعين. فعّل استجابة السكتة وأبلغ عن التغير وآخر وقت معروف للحالة المعتادة. واصل المراقبة وجهّز تسليمًا مختصرًا.",
+      "تعرّف على التغيرات البؤرية المفاجئة وتصرّف فورًا وقدّم للفريق تسلسلًا زمنيًا موثوقًا."
+    ]
+  },
+  hypoglycemia: {
+    en: [
+      "Low blood glucose may cause sweating, tremor, hunger, palpitations, confusion or reduced responsiveness. Review recent insulin or other glucose-lowering medicines, missed meals, exertion and illness. Check bedside glucose when available and authorized while assessing safety.",
+      "Follow the local hypoglycemia pathway. Give oral fast-acting carbohydrate only if the patient is sufficiently alert and can swallow safely. If swallowing is unsafe or responsiveness is reduced, activate urgent help, give nothing orally and follow the authorized emergency treatment plan. Recheck glucose and symptoms at the interval specified by the pathway.",
+      "An inpatient who received insulin misses lunch and becomes confused and sweaty. Get help, check glucose if authorized and assess swallowing safety before any oral treatment. Report the reading, timing, treatment and response.",
+      "Prompt recognition, safe treatment route and repeat assessment all matter. Consider recurrence after initial correction."
+    ],
+    ar: [
+      "قد يسبب نقص غلوكوز الدم التعرق أو الرجفة أو الجوع أو الخفقان أو الارتباك أو نقص الاستجابة. راجع الإنسولين أو الأدوية الخافضة للسكر حديثًا والوجبات الفائتة والجهد والمرض. افحص الغلوكوز بجانب السرير عند توفره والسماح به مع تقييم السلامة.",
+      "اتبع مسار نقص السكر المحلي. أعطِ كربوهيدرات سريعة المفعول فمويًا فقط إذا كان المريض يقظًا بما يكفي ويبلع بأمان. إذا لم يكن البلع آمنًا أو نقصت الاستجابة ففعّل المساعدة العاجلة ولا تعطِ شيئًا فمويًا واتبع خطة الطوارئ المعتمدة. أعد فحص الغلوكوز والأعراض في الوقت المحدد بالمسار.",
+      "فات الغداء على مريض تلقى الإنسولين فأصبح مشوشًا ومتعرقًا. اطلب المساعدة وافحص الغلوكوز إذا كنت مخولًا وقيّم سلامة البلع قبل أي علاج فموي. أبلغ عن القراءة والتوقيت والعلاج والاستجابة.",
+      "يهم التعرف السريع والطريق الآمن وإعادة التقييم. راعِ احتمال تكرار النقص بعد التصحيح الأولي."
+    ]
+  },
+  allergicemergency: {
+    en: [
+      "Suspect anaphylaxis after a possible trigger when airway, breathing or circulation problems develop rapidly. Hoarseness, stridor, wheeze, collapse or hypotension are concerning. Skin changes can support recognition and can be absent. Ask about likely exposure without delaying emergency activation.",
+      "Activate the local emergency response. Intramuscular adrenaline is the first-line treatment and should be given promptly by an authorized responder according to the protocol, using age-appropriate instructions. Position the patient according to symptoms and protocol and avoid sudden standing. Monitor and prepare for further care as directed.",
+      "A patient develops lip swelling, wheeze and faintness shortly after a medicine. Call for emergency help immediately, alert the team to the likely trigger and report onset and symptoms. Follow the anaphylaxis pathway within your training.",
+      "Recognize airway, breathing and circulation involvement. Do not wait for a rash before acting."
+    ],
+    ar: [
+      "اشتبه بالتأق إذا ظهرت بسرعة بعد تعرض محتمل مشكلات في مجرى الهواء أو التنفس أو الدوران. تثير بحة الصوت أو الصرير أو الأزيز أو الانهيار أو انخفاض الضغط القلق. وقد تساعد علامات الجلد على التعرف وقد تغيب. اسأل عن التعرض المحتمل دون تأخير تفعيل الطوارئ.",
+      "فعّل الاستجابة الطارئة المحلية. الأدرينالين العضلي علاج الخط الأول ويعطيه المستجيب المخوّل سريعًا حسب البروتوكول وتعليمات الفئة العمرية. ضع المريض حسب الأعراض والبروتوكول وتجنّب الوقوف المفاجئ. راقب واستعد لمواصلة الرعاية حسب التوجيه.",
+      "ظهر تورم الشفاه والأزيز وقرب الإغماء بعد دواء بقليل. اطلب الطوارئ فورًا ونبّه الفريق للمحفز المحتمل وأبلغ عن البداية والأعراض. اتبع مسار التأق ضمن تدريبك.",
+      "تعرّف على تأثر مجرى الهواء والتنفس والدوران. لا تنتظر ظهور طفح قبل التصرف."
+    ]
+  },
+  seizure: {
+    en: [
+      "During a convulsive seizure, note the start time, clear nearby hazards and protect the person’s head if safe. Do not restrain movements or put anything in their mouth. Observe initial movements, breathing and responsiveness. Call for assistance using the local pathway.",
+      "When movements stop, check breathing and follow the appropriate response. Use a side-lying position when the person is breathing and it is safe to do so. Seek emergency help for prolonged or repeated seizures without recovery, breathing difficulty, serious injury or a first known seizure. Follow any authorized rescue plan.",
+      "A patient has repeated convulsions and does not regain awareness between them. Call for emergency help and report the start time, sequence and recovery status. Continue safety and airway observations within your role.",
+      "Time the event and evaluate recovery. Protect from injury and avoid restraint or oral objects."
+    ],
+    ar: [
+      "أثناء الاختلاج سجّل وقت البداية وأبعد الأخطار القريبة واحمِ الرأس إن أمكن بأمان. لا تقيّد الحركات ولا تضع شيئًا في الفم. راقب الحركات الأولى والتنفس والاستجابة. اطلب المساعدة عبر المسار المحلي.",
+      "عند توقف الحركات افحص التنفس واتبع الاستجابة المناسبة. استخدم وضعية جانبية إذا كان المريض يتنفس وكان ذلك آمنًا. اطلب الطوارئ عند نوبة مطوّلة أو متكررة دون تعافٍ أو صعوبة تنفس أو إصابة خطيرة أو أول نوبة معروفة. اتبع خطة الإنقاذ المعتمدة إن وجدت.",
+      "تكررت الاختلاجات دون استعادة الوعي بينها. اطلب المساعدة الطارئة وأبلغ عن وقت البداية والتسلسل وحالة التعافي. واصل مراقبة السلامة ومجرى الهواء ضمن دورك.",
+      "احسب مدة الحدث وقيّم التعافي. احمِ من الأذية وتجنّب التقييد أو وضع أشياء في الفم."
+    ]
+  },
+  bleeding: {
+    en: [
+      "External bleeding can become life-threatening when it flows rapidly, pools or soaks through materials. Internal bleeding may be suspected from symptoms such as pallor, sweating, faintness, worsening pain or deterioration, even without visible blood. Be alert after injury or procedures and when the patient takes anticoagulants.",
+      "Activate appropriate help. Use protection and apply firm direct pressure to accessible external bleeding when appropriate. Follow the local major bleeding procedure for escalation and trained use of additional equipment. Monitor breathing, circulation and alertness and report site, timing, estimated loss and relevant medicines.",
+      "A postoperative dressing rapidly becomes saturated and the patient is pale and dizzy. Call for urgent help, stay with the patient and follow the local surgical bleeding response. Report the trend rather than waiting for an exact volume.",
+      "Early deterioration can precede a marked pressure drop. Report clinical signs and rate of change as well as estimated loss."
+    ],
+    ar: [
+      "قد يهدد النزف الخارجي الحياة عندما يتدفق سريعًا أو يتجمع أو يشبع المواد. قد يُشتبه بنزف داخلي عند الشحوب والتعرّق وقرب الإغماء والألم المتزايد أو التدهور حتى دون دم ظاهر. انتبه بعد الإصابة أو الإجراءات وعند استعمال مضادات التخثر.",
+      "فعّل المساعدة المناسبة. استخدم الوقاية وطبّق ضغطًا مباشرًا محكمًا على النزف الخارجي الممكن الوصول إليه عند الاقتضاء. اتبع إجراءات النزف الكبير للتصعيد واستخدام المعدات الإضافية حسب التدريب. راقب التنفس والدوران واليقظة وأبلغ عن الموضع والتوقيت والفقد المقدّر والأدوية.",
+      "تشبّع ضماد بعد الجراحة سريعًا وأصبح المريض شاحبًا ومصابًا بالدوار. اطلب مساعدة عاجلة وابق معه واتبع الاستجابة المحلية للنزف الجراحي. أبلغ عن الاتجاه دون انتظار حساب حجم دقيق.",
+      "قد يسبق التدهور المبكر الانخفاض الواضح في الضغط. أبلغ عن العلامات وسرعة التغير إضافة إلى الفقد المقدّر."
+    ]
+  },
+  deterioration: {
+    en: [
+      "Compare observations with baseline and look for change in breathing, pulse, pressure, temperature, alertness, urine output and oxygen requirement. Use the local early warning system and scheduled monitoring. Clinical concern can justify escalation even when the score is below a numeric trigger.",
+      "For acute change, ask for assistance and assess with ABCDE within your role. Treat immediate threats as trained and reassess after interventions. Document trends, support already given and the agreed response. If concern persists or the patient worsens, use the next level of escalation.",
+      "A patient’s respiratory rate and oxygen requirement rise over several checks and they become less interactive. Seek urgent review and report the trend, device settings and new behavior. Continue observation and reassessment while waiting.",
+      "A warning score supports escalation. The trend and the patient’s clinical appearance can change the urgency even when a single result seems acceptable."
+    ],
+    ar: [
+      "قارن القياسات بالحالة الأساسية وابحث عن تغير التنفس والنبض والضغط والحرارة واليقظة والبول والحاجة إلى الأكسجين. استخدم نظام الإنذار المبكر المحلي والمراقبة المقررة. قد يستدعي القلق السريري التصعيد ولو بقيت الدرجة أقل من الحد الرقمي.",
+      "عند التغير الحاد اطلب المساعدة وقيّم وفق ABCDE ضمن دورك. تعامل مع الأخطار الفورية حسب التدريب وأعد التقييم بعد التدخلات. وثّق الاتجاهات والدعم المقدم والاستجابة المتفق عليها. إذا استمر القلق أو تدهورت الحالة فاستخدم المستوى التالي للتصعيد.",
+      "ارتفع معدل التنفس والحاجة للأكسجين خلال عدة قياسات وأصبح المريض أقل تفاعلًا. اطلب مراجعة عاجلة وأبلغ عن الاتجاه وإعدادات الجهاز والسلوك الجديد. واصل المراقبة وإعادة التقييم أثناء الانتظار.",
+      "تدعم درجة الإنذار التصعيد. قد يغيّر الاتجاه ومظهر المريض السريري درجة الاستعجال حتى عندما تبدو قراءة منفردة مقبولة."
+    ]
+  },
+  "acls-overview": {
+    en: [
+      "Adult advanced life support builds on high-quality CPR and early defibrillation. The team works in parallel to deliver compressions, manage ventilation, identify rhythm, obtain access, give authorized medicines and investigate reversible causes. The team leader assigns roles and coordinates rhythm checks.",
+      "Students work within assigned roles and supervision. Repeat instructions back, announce completion and report problems with equipment or patient response. Prepare a clear timeline of rhythm changes, shocks and treatments to support decisions and handover.",
+      "On arrival, you are assigned documentation. Record the actual times of rhythm checks, shocks and medicine administration, and speak up if a time or event is unclear. Confirm each event with the team.",
+      "Clear roles and closed-loop communication support CPR quality and a reliable record."
+    ],
+    ar: [
+      "يبني دعم الحياة القلبي المتقدم للبالغين على الإنعاش الجيد وإزالة الرجفان المبكرة. يعمل الفريق بالتوازي لأداء الضغطات والتهوية وتحديد النظم وتأمين المدخل وإعطاء الأدوية المصرح بها وتحري الأسباب القابلة للعكس. يوزع القائد الأدوار وينسق فحوص النظم.",
+      "يعمل الطلاب ضمن أدوارهم وتحت الإشراف. أعد التعليمات بصوت واضح وأعلن إتمامها وأبلغ عن مشكلات المعدات أو الاستجابة. جهّز تسلسلًا زمنيًا لتغيرات النظم والصدمات والعلاجات لدعم القرار والتسليم.",
+      "عند وصولك كُلّفت بالتوثيق. سجّل الأوقات الفعلية لفحوص النظم والصدمات وإعطاء الأدوية واذكر أي غموض. أكّد كل حدث مع الفريق.",
+      "تدعم الأدوار الواضحة والتواصل مغلق الحلقة جودة الإنعاش وموثوقية السجل."
+    ]
+  },
+  "acls-shockable": {
+    en: [
+      "Ventricular fibrillation and pulseless ventricular tachycardia are shockable arrest rhythms. Identify the rhythm during a planned brief pause and interpret it with the patient’s clinical status. Defibrillation is performed promptly by the authorized team using the device and current algorithm.",
+      "Continue compressions during preparation when safe. Clear all contact before delivering the shock. Resume compressions immediately after shock delivery, then reassess at the next scheduled check unless clinical signs indicate earlier evaluation. Record rhythm, shock and response.",
+      "The rhythm check shows ventricular fibrillation during a simulation. Prepare for the assigned shock role, confirm that everyone is clear and be ready to resume compressions without an avoidable pause.",
+      "Shockable arrest rhythms require early defibrillation and high-quality CPR with minimal interruptions."
+    ],
+    ar: [
+      "الرجفان البطيني وتسرّع البطين عديم النبض نظمان قابلان للصدم. حدّد النظم أثناء توقف قصير مخطط وفسّره مع الحالة السريرية. يزيل الفريق المخول الرجفان سريعًا حسب الجهاز والخوارزمية الحالية.",
+      "واصل الضغطات أثناء التجهيز متى كان آمنًا. أوقف كل ملامسة قبل توصيل الصدمة. استأنف الضغطات فور الصدمة ثم أعد التقييم في الفحص المقرر التالي ما لم تستدعِ العلامات تقييمًا أبكر. وثّق النظم والصدمة والاستجابة.",
+      "أظهر فحص النظم رجفانًا بطينيًا في المحاكاة. جهّز دورك المكلف به وتأكد من ابتعاد الجميع واستعد لاستئناف الضغطات دون توقف يمكن تجنبه.",
+      "تتطلب النظم القابلة للصدم إزالة رجفان مبكرة وإنعاشًا جيدًا قليل الانقطاع."
+    ]
+  },
+  "acls-nonshockable": {
+    en: [
+      "Asystole is the absence of discernible ventricular activity. Pulseless electrical activity is organized electrical activity without a detectable pulse. The team confirms the rhythm and clinical status, including checking leads or gain when a flat tracing may reflect equipment issues.",
+      "Both rhythms call for high-quality CPR, prompt epinephrine according to the adult algorithm and evaluation for reversible causes. Defibrillation is reserved for a shockable rhythm if one develops. Continue timed reassessment and document changes.",
+      "The monitor shows an organized rhythm during a brief check but there is no definite pulse. Announce the finding, resume CPR promptly and follow the team’s nonshockable pathway.",
+      "Organized electrical activity does not prove circulation. The rhythm and the clinical pulse assessment inform the next action."
+    ],
+    ar: [
+      "توقف الانقباض غياب النشاط البطيني القابل للرصد. النشاط الكهربائي عديم النبض نشاط منظم دون نبض محسوس. يؤكد الفريق النظم والحالة السريرية ويتحقق من الأقطاب أو تضخيم الإشارة عند احتمال خلل في التخطيط المسطح.",
+      "يتطلب النَّظمان إنعاشًا عالي الجودة وإبينفرين مبكرًا وفق خوارزمية البالغين وتقييم الأسباب القابلة للعكس. يُخصص الصدم لنظم قابل للصدم إن ظهر. واصل التقييم الموقّت ووثّق التغيرات.",
+      "أظهرت الشاشة نظمًا منظمًا في فحص مختصر دون نبض مؤكد. أعلن النتيجة واستأنف الإنعاش سريعًا واتبع مسار الفريق لغير القابل للصدم.",
+      "لا يثبت النشاط الكهربائي المنظم وجود دوران. يحدد النظم وفحص النبض السريري الخطوة التالية."
+    ]
+  },
+  "acls-cycle": {
+    en: [
+      "During adult arrest, the team normally works through approximately two-minute CPR periods between rhythm checks. Plan role changes, check readiness for defibrillation when appropriate and coordinate treatment without interrupting compressions unnecessarily.",
+      "At a brief check, determine whether the rhythm is shockable or whether an organized rhythm warrants a pulse check. Resume CPR promptly if circulation is not established. Use intervals to review CPR quality, record interventions and consider reversible causes.",
+      "Near the end of a CPR period, the current compressor tires. Arrange the next compressor and equipment before the brief check so the team can resume promptly.",
+      "Know what happens during CPR and what requires a brief pause. Keep timing visible to the team."
+    ],
+    ar: [
+      "أثناء توقف القلب لدى البالغ يعمل الفريق عادةً في دورات إنعاش مدتها نحو دقيقتين بين فحوص النظم. خطّط لتبديل الأدوار وتحقق من جاهزية إزالة الرجفان عند الاقتضاء ونسّق العلاج دون قطع الضغطات دون داعٍ.",
+      "أثناء الفحص القصير حدّد قابلية النظم للصدم أو حاجة النظم المنظم لفحص النبض. استأنف الإنعاش سريعًا إذا لم يثبت عودة الدوران. راجع الجودة ووثّق التدخلات وفكّر في الأسباب القابلة للعكس بين الفحوص.",
+      "تعب المنقذ قرب نهاية الدورة. جهّز المنقذ التالي والمعدات قبل الفحص القصير كي يستأنف الفريق سريعًا.",
+      "اعرف ما يحدث أثناء الإنعاش وما يتطلب توقفًا وجيزًا. اجعل التوقيت واضحًا للفريق."
+    ]
+  },
+  "acls-medicines": {
+    en: [
+      "Epinephrine appears in the adult arrest algorithm for both rhythm branches, with timing that depends on the branch. Amiodarone or lidocaine may be considered for VF or pulseless VT that persists despite defibrillation. Use the current algorithm and local medication policy.",
+      "Support authorized medication checks and closed-loop communication. Confirm the requested product, concentration, route and documented time. Never supply a dose from memory when the team needs verification. Keep medication preparation from delaying compressions or shock delivery.",
+      "A team member requests a medicine and two products with different concentrations are present. Read the label back and seek immediate verification before preparation. Record when the verified dose is actually given.",
+      "Recognize medicines by their role in the algorithm and verify product and administration details under protocol."
+    ],
+    ar: [
+      "يظهر الإبينفرين في فرعي خوارزمية توقف قلب البالغ ويختلف توقيته باختلاف الفرع. يمكن النظر في الأميودارون أو الليدوكائين للرجفان البطيني أو تسرع البطين عديم النبض المستمر رغم إزالة الرجفان. استخدم الخوارزمية الحالية وسياسة الأدوية المحلية.",
+      "ادعم فحوص الأدوية المصرح بها والتواصل مغلق الحلقة. أكّد المستحضر المطلوب والتركيز والطريق والوقت الموثَّق. لا تعتمد على الذاكرة وحدها للتحقق من الجرعة. تجنّب تأخير الضغطات أو الصدمة بسبب التحضير.",
+      "طلب أحد أفراد الفريق دواء ووُجد مستحضران بتركيزين مختلفين. أعد قراءة البطاقة واطلب تحققًا فوريًا قبل التحضير. وثّق وقت إعطاء الجرعة المتحقق منها بالفعل.",
+      "تعرّف على الأدوية بحسب دورها في الخوارزمية وتحقق من المستحضر وتفاصيل الإعطاء وفق البروتوكول."
+    ]
+  },
+  "acls-causes": {
+    en: [
+      "The team searches for reversible contributors while CPR continues. The common Hs are hypovolemia, hypoxia, hydrogen ion excess, hypo- or hyperkalemia and hypothermia. The Ts include tension pneumothorax, cardiac tamponade, toxins and pulmonary or coronary thrombosis.",
+      "Use the history, preceding observations and response to care to identify plausible causes. Gather results and equipment as assigned. Testing and treatment are directed by the arrest team and should avoid unnecessary interruptions in CPR.",
+      "A patient arrests shortly after major bleeding. Report the timing, estimated loss and available access to the leader while the team continues resuscitation. The history informs which reversible cause to assess first.",
+      "Use the list as a prompt. Prioritize causes supported by the patient’s circumstances."
+    ],
+    ar: [
+      "يبحث الفريق عن العوامل القابلة للعكس مع استمرار الإنعاش. تشمل أسباب H الشائعة نقص الحجم ونقص الأكسجة وفرط أيونات الهيدروجين ونقص أو فرط البوتاسيوم وانخفاض الحرارة. وتشمل أسباب T استرواح الصدر الضاغط والاندحاس القلبي والسموم والخثار الرئوي أو التاجي.",
+      "استخدم التاريخ والقياسات السابقة والاستجابة لتحديد الأسباب المحتملة. اجمع النتائج والمعدات حسب التكليف. يدير فريق الإنعاش الفحوص والعلاج مع تجنّب انقطاع الضغطات دون ضرورة.",
+      "توقف قلب مريض بعد نزف كبير بقليل. أبلغ القائد عن التوقيت والفقد المقدّر والمدخل المتاح مع استمرار الإنعاش. يساعد التاريخ على ترتيب الأسباب المحتملة.",
+      "استخدم القائمة للتذكير وقدّم الأسباب التي تدعمها ظروف المريض."
+    ]
+  },
+  "acls-periarrest": {
+    en: [
+      "With a pulse present, determine whether the slow or fast rhythm is associated with poor perfusion. Concerning findings include hypotension, acute change in mental status, signs of shock, ischemic chest discomfort and acute heart failure. Obtain observations and rhythm information promptly when authorized.",
+      "Activate urgent help for instability. Prepare equipment, access and monitoring as directed. Management differs for bradycardia and tachycardia and depends on the rhythm and clinical findings. If the patient loses their pulse, promptly follow the arrest algorithm.",
+      "A patient with a fast rhythm becomes pale, confused and hypotensive. Call for emergency review and report the rhythm, pulse and signs of instability. Be ready to support the authorized team’s next action.",
+      "Assess symptoms and perfusion along with rate. A pulse changes the treatment pathway."
+    ],
+    ar: [
+      "عند وجود نبض، حدّد ما إذا ترافق النظم البطيء أو السريع مع ضعف التروية. تشمل العلامات المقلقة انخفاض الضغط والتغير الحاد في الوعي وعلامات الصدمة والانزعاج الصدري الإقفاري وقصور القلب الحاد. احصل على القياسات ومعلومات النظم بسرعة ضمن صلاحيتك.",
+      "فعّل المساعدة العاجلة عند عدم الاستقرار. جهّز المعدات والمدخل والمراقبة حسب التوجيه. يختلف التعامل مع بطء القلب وتسرّعه بحسب النظم والحالة. إذا زال النبض، فاتبع خوارزمية التوقف سريعًا.",
+      "أصبح مريض ذو نظم سريع شاحبًا ومشوشًا مع انخفاض الضغط. اطلب مراجعة طارئة وأبلغ عن النظم والنبض وعلامات عدم الاستقرار. استعد لدعم الخطوة التالية للفريق المخول.",
+      "قيّم الأعراض والتروية إلى جانب المعدل. يغير وجود النبض مسار العلاج."
+    ]
+  },
+  "acls-rosc": {
+    en: [
+      "Return of spontaneous circulation begins a new critical phase. Confirm signs of circulation with the team, then reassess airway, ventilation, oxygenation and blood pressure. Follow ordered targets and watch for recurrent instability or arrest. Record the relevant times and changes.",
+      "Support the handover for definitive care, including the suspected cause, initial rhythm, treatments, time of circulation returning and current neurologic and cardiorespiratory status. Follow the post-arrest pathway for investigations, temperature management and monitoring as directed.",
+      "A pulse returns after resuscitation but blood pressure remains low. Report the finding promptly, support reassessment and prepare the team’s ordered circulatory support. Keep equipment available for recurrence.",
+      "Circulation returning is a transition to ongoing critical care. Reassess continuously and provide a precise timeline."
+    ],
+    ar: [
+      "تبدأ بعودة الدوران التلقائي مرحلة حرجة جديدة. أكّد علامات الدوران مع الفريق ثم أعد تقييم المجرى الهوائي والتهوية والأكسجة والضغط. اتبع الأهداف الموصوفة وراقب تكرر عدم الاستقرار أو التوقف. سجّل الأوقات والتغيرات ذات الصلة.",
+      "ادعم التسليم للرعاية النهائية مع السبب المحتمل والنظم الأولي والعلاجات ووقت عودة الدوران والحالة العصبية والقلبية التنفسية الحالية. اتبع مسار ما بعد التوقف للفحوص وإدارة الحرارة والمراقبة حسب التوجيه.",
+      "عاد النبض بعد الإنعاش لكن الضغط ظل منخفضًا. أبلغ سريعًا وادعم إعادة التقييم وجهّز الدعم الدوراني الموصوف. أبقِ المعدات جاهزة إذا تكرر التوقف.",
+      "تمثل عودة الدوران انتقالًا إلى رعاية حرجة مستمرة. أعد التقييم وقدم تسلسلًا زمنيًا دقيقًا."
+    ]
   }
 };
 

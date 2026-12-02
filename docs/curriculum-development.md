@@ -7,9 +7,9 @@ Base commit `294a3c2`. The [baseline inventory](curriculum-inventory.json) recor
 | Year 1 | 44 | 44 | 0 |
 | Year 2 | 64 | 64 | 0 |
 | Year 3 | 46 | 46 | 0 |
-| Year 4 | 29 | 13 | 16 |
+| Year 4 | 29 | 29 | 0 |
 | New graduate | 18 | 0 | 18 |
-| Total | 201 | 167 | 34 |
+| Total | 201 | 183 | 18 |
 
 The original median is 104 words across the introduction, teaching points, example, application and safety text. The first batch covers all 14 existing anatomy and physiology lessons. Their combined baseline and expanded English text is 252–320 words per lesson. Each receives bilingual structure, physiology, supervised clinical application and exam review. Existing figures and lesson questions remain in place.
 
@@ -43,10 +43,14 @@ The final Year 3 drafting batch expands 21 lessons in mental health, community n
 
 The first Year 4 batch expands thirteen lessons on patient communication, clinical placement, reflection, prioritization, handover, documentation, practical assessments and emergency escalation.
 
+The second Year 4 batch adds eight bilingual emergency recognition drafts covering collapse, chest pain, stroke, hypoglycemia, anaphylaxis, seizures, significant bleeding and clinical deterioration.
+
+The final Year 4 batch expands all eight existing adult advanced life support lessons using the current AHA algorithms. All 29 existing Year 4 lessons now have English and Arabic expanded drafts.
+
 ## Remaining work
 
 - Audit depth and evidence for each unexpanded lesson and identify gaps across the four years and graduate pathway.
-- Expand 34 existing lessons and add approximately 149–199 new lessons to reach 350–400. Ship corresponding Arabic text with each lesson.
+- Expand 18 existing lessons and add approximately 149–199 new lessons to reach 350–400. Ship corresponding Arabic text with each lesson.
 - Verify medication, dosing, emergency, transfusion, resuscitation, pediatric and maternity teaching against current sources and local policy boundaries.
 - Verify current images and add missing visual explanations where justified.
 - Complete packaged-media browser checks and the end-to-end SNLE regression suite before preparing a release candidate.

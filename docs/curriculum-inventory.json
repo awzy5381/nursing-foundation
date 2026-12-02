@@ -1896,12 +1896,12 @@
     "subject": "emergency",
     "baselineWords": 111,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 139,
+    "arabicExpansion": true,
     "reference": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "emergency recognition expansion drafted"
   },
   {
     "id": "chestpain",
@@ -1910,12 +1910,12 @@
     "subject": "emergency",
     "baselineWords": 116,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 133,
+    "arabicExpansion": true,
     "reference": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "emergency recognition expansion drafted"
   },
   {
     "id": "stroke",
@@ -1924,12 +1924,12 @@
     "subject": "emergency",
     "baselineWords": 143,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 141,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/stroke/signs-symptoms/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "emergency recognition expansion drafted"
   },
   {
     "id": "hypoglycemia",
@@ -1938,12 +1938,12 @@
     "subject": "emergency",
     "baselineWords": 113,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 135,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "emergency recognition expansion drafted"
   },
   {
     "id": "allergicemergency",
@@ -1952,12 +1952,12 @@
     "subject": "emergency",
     "baselineWords": 113,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 136,
+    "arabicExpansion": true,
     "reference": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "emergency recognition expansion drafted"
   },
   {
     "id": "seizure",
@@ -1966,12 +1966,12 @@
     "subject": "emergency",
     "baselineWords": 119,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 139,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "emergency recognition expansion drafted"
   },
   {
     "id": "bleeding",
@@ -1980,12 +1980,12 @@
     "subject": "emergency",
     "baselineWords": 102,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 148,
+    "arabicExpansion": true,
     "reference": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "emergency recognition expansion drafted"
   },
   {
     "id": "deterioration",
@@ -1994,12 +1994,12 @@
     "subject": "emergency",
     "baselineWords": 100,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 143,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/cg50/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "emergency recognition expansion drafted"
   },
   {
     "id": "studyplan",
@@ -2652,12 +2652,12 @@
     "subject": "acls",
     "baselineWords": 102,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 121,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "adult advanced life support expansion drafted"
   },
   {
     "id": "acls-shockable",
@@ -2666,12 +2666,12 @@
     "subject": "acls",
     "baselineWords": 123,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 119,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "adult advanced life support expansion drafted"
   },
   {
     "id": "acls-nonshockable",
@@ -2680,12 +2680,12 @@
     "subject": "acls",
     "baselineWords": 118,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 120,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "adult advanced life support expansion drafted"
   },
   {
     "id": "acls-cycle",
@@ -2694,12 +2694,12 @@
     "subject": "acls",
     "baselineWords": 126,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 114,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "adult advanced life support expansion drafted"
   },
   {
     "id": "acls-medicines",
@@ -2708,12 +2708,12 @@
     "subject": "acls",
     "baselineWords": 131,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 125,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "adult advanced life support expansion drafted"
   },
   {
     "id": "acls-causes",
@@ -2722,12 +2722,12 @@
     "subject": "acls",
     "baselineWords": 123,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 116,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "adult advanced life support expansion drafted"
   },
   {
     "id": "acls-periarrest",
@@ -2736,12 +2736,12 @@
     "subject": "acls",
     "baselineWords": 119,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "adult advanced life support expansion drafted"
   },
   {
     "id": "acls-rosc",
@@ -2750,12 +2750,12 @@
     "subject": "acls",
     "baselineWords": 102,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 119,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "adult advanced life support expansion drafted"
   },
   {
     "id": "code-role",
