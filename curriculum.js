@@ -414,6 +414,216 @@ const curriculum = {
       "احتاج مريض يمشي عادة بمفرده إلى مساعدة وبدا أقل يقظة. امنع السقوط وابق معه حسب الحاجة وأبلغ الممرض المشرف بما تغيّر ووقت تغيّره. نسّق التقييم السريع عبر مسار التصعيد المحلي ووثّق الوقائع والإجراءات ضمن دورك.",
       "التكليف والكفاءة والصلاحية أمور منفصلة. عند تغيّر حالة المريض، قيّم ما تستطيع ملاحظته بأمان وصعّد دون تأخير وتأكّد من الإجراء التالي."
     ]
+  },
+  oralcare: {
+    en: [
+      "Assess the mouth for discomfort, dryness, bleeding, broken teeth, sores and denture fit. Check the oral care and swallowing plans before gathering a soft toothbrush, toothpaste, a towel and any other approved equipment. Explain the care, obtain agreement and encourage the patient to brush independently when safe.",
+      "Position the patient according to the care plan to reduce aspiration risk. Brush tooth surfaces and the gumline gently. Clean dentures separately and store them in a labeled container when removed. For patients unable to spit or manage secretions, use only the prescribed method and get trained assistance with suction if indicated. An order restricting oral intake does not remove the need for mouth care.",
+      "A patient with dysphagia starts coughing during mouth care. Pause, help them remain in the recommended safe position and alert your supervisor. Document what happened, the method used and any findings that need follow-up.",
+      "OSCE check: verify swallowing precautions, gather the correct equipment, protect the airway, clean teeth and dentures appropriately, and report new bleeding, pain or coughing."
+    ],
+    ar: [
+      "افحص الفم بحثًا عن الألم والجفاف والنزف والأسنان المكسورة والقروح، وتحقق من ملاءمة طقم الأسنان. راجع خطتي العناية بالفم والبلع قبل جمع فرشاة ناعمة ومعجون ومنشفة وأي معدات معتمدة أخرى. اشرح الرعاية واطلب الموافقة وشجّع المريض على تنظيف أسنانه بنفسه متى كان ذلك آمنًا.",
+      "ضع المريض وفق الخطة لتقليل خطر الاستنشاق الرئوي. نظّف أسطح الأسنان وخط اللثة برفق. نظّف طقم الأسنان منفصلًا واحفظه في وعاء يحمل بياناته عند نزعه. لمن لا يستطيع البصق أو التعامل مع الإفرازات، التزم بالطريقة المحددة واطلب مساعدة مدرّبة للشفط عند الحاجة. يستمر الاعتناء بالفم حتى عند تقييد التناول الفموي.",
+      "بدأ مريض يعاني عسر البلع بالسعال أثناء تنظيف فمه. توقّف وساعده على البقاء في الوضعية الآمنة الموصى بها وأبلغ المشرف. وثّق ما حدث والطريقة المستخدمة والنتائج التي تتطلب المتابعة.",
+      "في الاختبار العملي، تحقّق من احتياطات البلع وجهّز المعدات المناسبة واحمِ مجرى الهواء ونظّف الأسنان والطقم بالطريقة الملائمة وأبلغ عن النزف أو الألم أو السعال الجديد."
+    ]
+  },
+  nutrition: {
+    en: [
+      "Before assisting with meals, match the tray to the patient and confirm diet, allergies, fluid consistency, swallowing instructions and any fasting order. Assess alertness and whether the patient can sit as recommended. Make food accessible and offer adaptive utensils or help opening packages so the patient can do what they are able to do.",
+      "Follow the swallowing plan for posture, amount per mouthful, pace and supervision. Allow sufficient time to swallow. Check for food remaining in the mouth when indicated. Avoid changing textures or adding a straw unless consistent with the plan. Record the actual intake, assistance provided and any barriers such as pain, nausea, fatigue or difficulty handling utensils.",
+      "A patient develops repeated coughing and a wet voice at lunch. Pause feeding, notify the supervising nurse promptly and follow the swallowing pathway before resuming. If the patient cannot breathe, speak or cough effectively, activate emergency help and follow the choking protocol within your training.",
+      "Correct tray, prescribed texture, safe posture and a plan for emerging symptoms are essential checks before feeding."
+    ],
+    ar: [
+      "قبل مساعدة المريض في الوجبة، طابق الصينية مع هويته وتحقق من الحمية والحساسيات وقوام السوائل وتعليمات البلع وأي أمر بالصيام. قيّم اليقظة والقدرة على الجلوس وفق الوضعية الموصى بها. قرّب الطعام وقدّم أدوات مساعدة أو افتح العبوات كي يشارك المريض بحسب قدرته.",
+      "اتبع خطة البلع بشأن الوضعية وحجم اللقمة والوتيرة والإشراف. أتح وقتًا كافيًا للبلع. تحقق من بقايا الطعام داخل الفم عند الحاجة. تجنّب تغيير القوام أو إضافة مصاصة ما لم تتوافق مع الخطة. سجّل الكمية المتناولة بالفعل والمساعدة والعوائق مثل الألم والغثيان والإرهاق وصعوبة استخدام أدوات الطعام.",
+      "بدأ المريض يسعل مرارًا وتغيّر صوته إلى صوت رطب أثناء الغداء. أوقف الإطعام وأبلغ المشرف بسرعة واتبع مسار تقييم البلع قبل الاستئناف. إذا عجز عن التنفس أو الكلام أو السعال بفعالية فاطلب المساعدة العاجلة واتبع بروتوكول الاختناق ضمن تدريبك.",
+      "تحقّق قبل الإطعام من الصينية الصحيحة والقوام المحدد والوضعية الآمنة وكيفية التعامل مع أي أعراض جديدة."
+    ]
+  },
+  hydration: {
+    en: [
+      "Review typical fluid intake and recent vomiting, diarrhea, fever or reduced access to drinks. Check the care plan for swallowing restrictions, fluid allowance and monitoring orders. Gather observations such as thirst, mouth dryness, dizziness, urine pattern, pulse and recent weight. Consider these findings together because each has other possible causes.",
+      "Measure intake and output in consistent units and over a defined interval. Include infusions, tube feeds and other sources as required locally. Distinguish measured from estimated amounts. Daily weight trends can help assess fluid change when measured consistently. New edema, breathlessness or rapid weight gain can indicate fluid accumulation and needs review.",
+      "A patient reports poor intake and dizziness on standing after repeated diarrhea. Support safe positioning, check permitted observations and report the loss history and urine trend. Check the fluid plan with the supervising nurse before offering extra drinks, especially when swallowing or fluid restrictions apply.",
+      "Compare intake, output, weight and clinical observations. Escalate acute change promptly and follow the prescribed plan rather than inferring fluid needs from a single finding."
+    ],
+    ar: [
+      "راجع مدخول السوائل المعتاد والقيء أو الإسهال أو الحمى أو صعوبة الوصول إلى المشروبات مؤخرًا. راجع قيود البلع وكمية السوائل المسموح بها وتعليمات المراقبة. اجمع ملاحظات عن العطش وجفاف الفم والدوار ونمط التبوّل والنبض والوزن الأخير. فسّرها مجتمعة لأن لكل منها أسبابًا أخرى محتملة.",
+      "قِس المدخول والمطروح بوحدات ثابتة وخلال فترة محددة. أدرج التسريب والتغذية الأنبوبية وغيرها حسب المتطلبات المحلية. ميّز القياس الفعلي عن التقدير. يساعد اتجاه الوزن اليومي على تقييم تغير السوائل عند قياسه بطريقة ثابتة. وقد تدل الوذمة الجديدة أو ضيق النفس أو زيادة الوزن السريعة على تراكم السوائل وتحتاج إلى المراجعة.",
+      "أفاد المريض بقلة الشرب والدوار عند الوقوف بعد إسهال متكرر. ساعده على اتخاذ وضعية آمنة وقِس الملاحظات المسموح بها وأبلغ عن مرات الفقد واتجاه كمية البول. راجع الخطة مع المشرف قبل تقديم سوائل إضافية خصوصًا عند وجود قيود على البلع أو السوائل.",
+      "قارن المدخول والمطروح والوزن والملاحظات السريرية. صعّد التغير الحاد سريعًا واتبع الخطة الموصوفة عوضًا عن تحديد احتياج السوائل من نتيجة منفردة."
+    ]
+  },
+  sleep: {
+    en: [
+      "Ask about usual sleep timing, naps, nighttime awakenings and what has changed since admission. Check for pain, breathlessness, toileting needs, worry, medication effects and environmental interruptions. Daytime fatigue, poor concentration and unusual sleepiness provide context and may call for broader assessment.",
+      "Where clinically appropriate, cluster routine care and reduce light, noise and avoidable interruptions. Maintain ordered observations. Support familiar routines such as a bedtime wash, comfortable positioning or quiet reading. Make the call bell accessible and keep a safe route to the toilet. Reassess whether measures helped.",
+      "A patient reports being awakened repeatedly by hallway light and needing to urinate. Adjust the environment within policy, help plan safe toileting and review the timing of care with your supervisor. New confusion or difficulty waking requires prompt assessment before attributing it to poor sleep.",
+      "In an exam, identify the specific sleep barrier, choose an appropriate non-drug action and explain how to assess its effect."
+    ],
+    ar: [
+      "اسأل عن أوقات النوم المعتادة والقيلولة والاستيقاظ ليلًا وما تغيّر منذ الدخول. تحرَّ الألم وضيق النفس والحاجة إلى التبول والقلق وتأثير الأدوية والمقاطعات البيئية. يوفر التعب نهارًا وضعف التركيز والنعاس غير المعتاد سياقًا وقد يستدعي تقييمًا أوسع.",
+      "اجمع أعمال الرعاية الروتينية في أوقات متقاربة عندما تسمح الحالة، وقلّل الضوء والضوضاء والمقاطعات الممكن تجنبها. واصل المراقبة المطلوبة. ادعم الروتين المألوف مثل غسل الوجه قبل النوم والوضعية المريحة والقراءة الهادئة. ضع زر النداء في المتناول وأبقِ الطريق إلى المرحاض آمنًا. أعد تقييم أثر التدخل.",
+      "أخبر المريض أن ضوء الممر والحاجة إلى التبوّل يوقظانه مرارًا. عدّل البيئة ضمن السياسة وخطّط لاستخدام المرحاض بأمان وراجع توقيت الرعاية مع المشرف. يتطلب الارتباك الجديد أو صعوبة الإيقاظ تقييمًا سريعًا قبل عزوهما إلى قلة النوم.",
+      "في الاختبار، حدّد عائق النوم واختر تدخلًا مناسبًا غير دوائي واشرح كيف ستقيّم أثره."
+    ]
+  },
+  hygiene: {
+    en: [
+      "Assess the patient’s preferences and ability to wash, groom and dress. Ask which tasks they wish to do independently. Review fatigue, pain, skin condition, falls risk, support needs and device restrictions. Gather supplies first and protect privacy, warmth and access to the call bell.",
+      "During care work from cleaner to more soiled areas and change supplies as needed. Use hand hygiene and task-appropriate protection. Dry skin folds carefully and check for moisture damage, discoloration or pain. Respect the patient’s preferences for hair, shaving and washing, adapting the plan with them when clinical restrictions apply.",
+      "A patient can wash their upper body but becomes fatigued standing at the sink. Offer a seated setup, allow rest and offer help with remaining areas after asking permission. Note skin findings, what the patient did independently and which support helped.",
+      "Hygiene is an opportunity to assess skin and function while preserving independence and dignity. Match assistance to the patient’s current ability."
+    ],
+    ar: [
+      "قيّم تفضيلات المريض وقدرته على الاغتسال والعناية بمظهره وارتداء الملابس. اسأله عن المهام التي يرغب في أدائها بنفسه. راجع الإرهاق والألم وحالة الجلد وخطر السقوط والحاجة للمساعدة وقيود الأجهزة. جهّز المستلزمات مسبقًا واحمِ الخصوصية والدفء وأتح زر النداء.",
+      "انتقل من المناطق الأنظف إلى الأكثر اتساخًا وبدّل المستلزمات حسب الحاجة. نظّف اليدين واستخدم الوقاية الملائمة للمهمة. جفف ثنيات الجلد جيدًا وراقب علامات ضرر الرطوبة وتغيّر اللون أو الألم. احترم تفضيلات المريض للشعر والحلاقة والغسل وعدّل الخطة بمشاركته عند وجود قيود سريرية.",
+      "يستطيع المريض غسل الجزء العلوي من جسمه لكنه يتعب عند الوقوف أمام المغسلة. وفّر مكانًا للجلوس وأتح الراحة واعرض المساعدة في المناطق المتبقية بعد الاستئذان. سجّل نتائج فحص الجلد وما استطاع إنجازه بنفسه والدعم الذي أفاده.",
+      "تمثل العناية بالنظافة فرصة لتقييم الجلد والوظيفة مع حفظ الاستقلالية والكرامة. اجعل المساعدة ملائمة لقدرة المريض الحالية."
+    ]
+  },
+  bedspace: {
+    en: [
+      "Check lighting, walking routes, equipment, bed height, brakes and call-bell access at the start of care and after rearranging the space. Keep personal items and prescribed mobility aids within easy reach. Manage cables and tubing so they do not pull on the patient or create trip hazards. Keep emergency access and exit routes clear.",
+      "Base safety measures on the mobility and falls plan. Explain when and how to call for help, verify the patient can use the bell and account for hearing, vision or cognitive needs. Follow policy on rails and use the individualized plan because rails can create entrapment or climbing risks.",
+      "After moving a patient into a chair, the call bell is behind the bed and IV tubing crosses their walking route. Arrange the tubing safely, move the call bell within reach and confirm an agreed plan for asking for help to stand.",
+      "Before leaving, check safe position, brakes as applicable, a clear route, reachable essentials, and a working call bell."
+    ],
+    ar: [
+      "افحص الإضاءة ومسار المشي والمعدات وارتفاع السرير والمكابح وإمكانية الوصول إلى زر النداء مع بدء الرعاية وبعد إعادة ترتيب المكان. ضع الأغراض الشخصية ووسائل الحركة الموصوفة في المتناول. رتّب الأسلاك والأنابيب لتجنّب شدّها على المريض أو التعثر بها. أبقِ طريق الطوارئ والمخرج خاليين.",
+      "استند إلى خطة الحركة والوقاية من السقوط. اشرح متى وكيف يطلب المريض المساعدة وتأكد من قدرته على استخدام زر النداء وراعِ السمع والبصر والإدراك. اتبع سياسة حواجز السرير والخطة الفردية إذ قد تنطوي الحواجز على خطر الانحشار أو محاولة التسلق.",
+      "بعد إجلاس المريض على كرسي، لاحظت أن زر النداء خلف السرير وأن أنبوب التسريب يقطع مسار المشي. رتّب الأنبوب بأمان وضع زر النداء في المتناول وأكّد طريقة طلب المساعدة على الوقوف.",
+      "قبل المغادرة، تحقّق من الوضعية الآمنة والمكابح عند الاقتضاء وخلو المسار وإمكانية الوصول إلى الضروريات وعمل زر النداء."
+    ]
+  },
+  anxiety: {
+    en: [
+      "Ask what the patient is experiencing and what they are worried about. Use a calm voice, short sentences and enough time to respond. Check for new pain, breathing difficulty, dizziness, confusion or an abrupt change in behavior. A patient can be anxious and have a concurrent physical problem.",
+      "When observations suggest clinical deterioration, seek urgent assessment under the local pathway. With a stable patient, explain what happens next, offer simple choices, reduce environmental stimulation and ask whether they want a support person. If language is a barrier, arrange an approved interpreter. Reassess whether distress has decreased.",
+      "A patient awaiting a procedure suddenly reports chest pressure and breathlessness. Stay with them, activate the local emergency response and report symptom onset and observations. Continue calm communication while help arrives.",
+      "Acknowledge distress and assess for its cause. Sudden chest symptoms or breathing difficulty require prompt clinical escalation even if anxiety is present."
+    ],
+    ar: [
+      "اسأل المريض عمّا يشعر به وما يقلقه. استخدم صوتًا هادئًا وجملًا قصيرة وأتح وقتًا للرد. تحرَّ الألم الجديد وصعوبة التنفس والدوار والارتباك أو التغير المفاجئ في السلوك. قد يصاب المريض بالقلق وتزامنه مشكلة جسدية.",
+      "عندما تشير الملاحظات إلى تدهور سريري فاطلب التقييم العاجل وفق المسار المحلي. مع المريض المستقر اشرح الخطوة التالية واعرض خيارات بسيطة وقلّل المثيرات واسأل إن كان يرغب بحضور شخص داعم. رتّب مترجمًا معتمدًا عند وجود حاجز لغوي. أعد تقييم مستوى الضيق.",
+      "شعر مريض ينتظر إجراءً بضغط مفاجئ في الصدر وضيق في التنفس. ابقَ معه وفعّل الاستجابة الطارئة المحلية وأبلغ عن بدء الأعراض وملاحظاتك. استمر بالتواصل الهادئ حتى وصول المساعدة.",
+      "اعترف بضيق المريض وقيّم أسبابه. تستدعي أعراض الصدر المفاجئة أو صعوبة التنفس تصعيدًا سريريًا سريعًا حتى مع وجود القلق."
+    ]
+  },
+  chain: {
+    en: [
+      "Infection transmission involves an organism, a reservoir, a route out, a mode of transmission, a route in and a susceptible host. A reservoir can be a person or contaminated equipment. Organisms may leave in respiratory secretions or other body fluids and enter through mucous membranes, breaks in the skin or invasive devices.",
+      "Match each preventive action to the part it interrupts. Hand hygiene limits transfer, respiratory hygiene helps contain secretions and appropriate device care protects a potential entry point. Routine environmental cleaning reduces opportunities for indirect contact. Standard precautions apply even when the infection status is unknown.",
+      "A shared blood pressure cuff is taken from one bed to another without reprocessing. Identify the shared item as a potential link in indirect contact and stop its reuse until it is cleaned and disinfected according to instructions.",
+      "In an exam, follow the organism from source to host, identify the most likely route and name the intervention that interrupts that route."
+    ],
+    ar: [
+      "تشمل سلسلة انتقال العدوى عاملًا ممرضًا ومستودعًا ومنفذ خروج وطريقة انتقال ومنفذ دخول ومضيفًا قابلًا للإصابة. قد يكون المستودع شخصًا أو معدات ملوثة. قد تخرج الكائنات مع الإفرازات التنفسية أو سوائل أخرى وتدخل عبر الأغشية المخاطية أو الجلد المتضرر أو الأجهزة الغازية.",
+      "اربط كل إجراء وقائي بالحلقة التي يقطعها. تقلل نظافة اليدين انتقال التلوث وتساعد آداب التنفس على احتواء الإفرازات وتحمي العناية الملائمة بالأجهزة منفذًا محتملًا للدخول. يقلل التنظيف البيئي المنتظم فرص التلامس غير المباشر. تطبّق الاحتياطات القياسية حتى عند جهل حالة العدوى.",
+      "انتقل كُمّ مشترك لقياس الضغط بين سريرين دون إعادة معالجة. اعتبر الجهاز المشترك حلقة محتملة للانتقال بالتلامس غير المباشر وأوقف استخدامه حتى يُنظّف ويُطهّر حسب التعليمات.",
+      "في الاختبار، تتبّع العامل الممرض من المصدر إلى المضيف وحدد الطريق الأرجح واذكر التدخل الذي يقطع هذا الطريق."
+    ]
+  },
+  cleanaseptic: {
+    en: [
+      "Clean technique reduces contamination during routine care. Aseptic technique protects vulnerable sites and the parts of equipment that will contact them. A key site might be an insertion site or open wound. A key part might be the tip of a syringe or the contact surface of a sterile dressing. Use the technique and protective equipment specified for the procedure.",
+      "Check the supplies and package integrity, perform hand hygiene, and prepare the appropriate field before exposing critical items. Keep key parts and sites untouched or protect them using the approved sterile method. If a key part touches an unclean surface, pause and replace or reprepare it according to the procedure before continuing.",
+      "The inside of a sterile dressing contacts the bedside table. Keep it away from the wound, discard it and acquire a replacement. Tell the supervisor, and re-establish the field if other items may have been affected.",
+      "OSCE check: identify key parts and sites, prepare a field, protect them during use and respond immediately to a breach."
+    ],
+    ar: [
+      "تقلل التقنية النظيفة التلوث في الرعاية الروتينية. وتحمي تقنية منع التلوث المواضع المعرضة للخطر والأجزاء التي ستلامسها. قد يكون الموضع الحرج مكان إدخال جهاز أو جرحًا مفتوحًا. وقد يكون الجزء الحرج طرف محقنة أو سطح ضماد معقم ملامسًا للجرح. استخدم التقنية والوقاية المحددتين للإجراء.",
+      "افحص المستلزمات وسلامة العبوات ونظّف اليدين وجهّز الحقل المناسب قبل كشف الأجزاء الحرجة. تجنّب لمس الأجزاء والمواضع الحرجة أو احمها بالطريقة المعقمة المعتمدة. إذا لامس جزء حرج سطحًا غير نظيف فتوقّف واستبدله أو أعد تحضيره وفق الإجراء قبل الاستمرار.",
+      "لامس الوجه الداخلي لضماد معقم طاولة بجانب السرير. أبعده عن الجرح وتخلّص منه وأحضر بديلًا. أبلغ المشرف وأعد تجهيز الحقل إذا كان من المحتمل تلوث عناصر أخرى.",
+      "في الاختبار العملي، حدّد الأجزاء والمواضع الحرجة وجهّز الحقل واحمها أثناء العمل واستجب فورًا عند حدوث خرق للتقنية."
+    ]
+  },
+  linen: {
+    en: [
+      "Follow local instructions for used linen and choose protection based on likely exposure. Handle linen gently and roll soiled surfaces inward when practical. Do not shake or sort it in the patient room. Bag it at the point of use in the designated container and follow local instructions for wet items and leak prevention.",
+      "Keep used linen from touching your uniform or clean supplies. Avoid putting it on the floor or another patient’s furniture. Store clean stock in the designated protected area. Perform hand hygiene after handling used linen and removing protection.",
+      "While changing sheets, a wet section is saturated with body fluid. Use the appropriate protection and designated leak-resistant containment. Ask for assistance if moving the patient or linen cannot be done safely. If you see a sharp, stop and follow the sharps procedure.",
+      "Practical check: prepare the bag, minimize agitation, avoid contaminating nearby surfaces, separate clean stock and finish with hand hygiene."
+    ],
+    ar: [
+      "اتبع التعليمات المحلية للبياضات المستخدمة واختر الوقاية وفق التعرض المتوقع. تعامل معها برفق ولف الأجزاء المتسخة للداخل إن أمكن. لا تهزّها أو تفرزها داخل غرفة المريض. ضعها في الحاوية المخصصة عند مكان الاستخدام واتبع تعليمات المواد المبتلة ومنع التسرب.",
+      "أبعد البياضات المستخدمة عن الزي والمستلزمات النظيفة. لا تضعها على الأرض أو أثاث مريض آخر. خزّن البياضات النظيفة في المكان المحمي المخصص. نظّف يديك بعد التعامل مع البياضات المستخدمة وخلع الوقاية.",
+      "لاحظت أثناء تبديل الملاءة أن جزءًا مبتلًا مشبع بسوائل الجسم. استخدم الوقاية المناسبة والحاوية المخصصة المقاومة للتسرب. اطلب المساعدة إذا تعذر تحريك المريض أو البياضات بأمان. إذا رأيت أداة حادة، فتوقّف واتبع إجراءاتها.",
+      "في التقييم العملي، جهّز الكيس وقلّل التحريك وتجنّب تلويث الأسطح القريبة وافصل البياضات النظيفة واختم بنظافة اليدين."
+    ]
+  },
+  bedbath: {
+    en: [
+      "Check care needs, consent, privacy, pain and mobility before a bed bath. Review dressings and lines, decide what the patient can do, and gather wash supplies, towels and clean clothing. Check water comfort and temperature using the approved approach, especially if sensation is impaired. Arrange help for turning when needed.",
+      "Keep the patient warm and uncover one area at a time. Work from cleaner to more soiled areas with fresh supplies as needed and provide perineal care separately according to the approved procedure. Observe the skin as you wash and dry. Handle lines with care and stop if the patient becomes distressed or unstable.",
+      "While turning a patient with assistance, you notice new persistent discoloration over the sacrum. Reduce pressure according to the plan and report the finding promptly. Document the appearance, pain, intervention and tolerance of the bath.",
+      "OSCE check: obtain consent, set up equipment, maintain warmth and dignity, demonstrate safe turning, and leave the patient comfortable with help accessible."
+    ],
+    ar: [
+      "تحقّق من احتياجات الرعاية والموافقة والخصوصية والألم والقدرة على الحركة قبل حمام السرير. راجع الضمادات والأنابيب وحدد ما يستطيع المريض فعله وجهّز أدوات الغسل والمناشف والملابس النظيفة. تحقّق من راحة حرارة الماء بالطريقة المعتمدة، خاصة عند ضعف الإحساس. نسّق المساعدة في التقليب عند الحاجة.",
+      "حافظ على دفء المريض واكشف منطقة واحدة في كل مرة. انتقل من الأنظف إلى الأشد اتساخًا وبدّل الأدوات عند الحاجة واعتنِ بمنطقة العجان على حدة وفق الإجراء المعتمد. راقب الجلد أثناء الغسل والتجفيف. احمِ الأنابيب وتوقّف إذا ظهر ضيق أو عدم استقرار.",
+      "أثناء تقليب المريض بالمساعدة لاحظت تغيّر لون جديدًا ومستمرًا فوق العجز. خفف الضغط وفق الخطة وأبلغ سريعًا. وثّق المظهر والألم والتدخل ومدى تحمّل المريض للاستحمام.",
+      "في الاختبار العملي، اطلب الموافقة وجهّز الأدوات وحافظ على الدفء والكرامة وأظهر التقليب الآمن واترك المريض مرتاحًا وقادرًا على طلب المساعدة."
+    ]
+  },
+  bowelcare: {
+    en: [
+      "Ask about the patient’s usual bowel pattern, last stool, consistency, straining and associated discomfort. Review mobility, intake, previous surgery and medicines that may affect bowel function. Compare the current pattern with baseline and ask whether the patient can access a toilet comfortably and privately.",
+      "Offer safe toileting and follow the plan for mobility, drinks and diet. Document stool features and interventions accurately. Observe for progressive distension, vomiting, blood in stool or new severe pain. These findings need clinical assessment before routine approaches to constipation proceed. Check orders and student authorization before giving laxatives or performing rectal care.",
+      "A patient taking analgesia has fewer bowel movements and increasing abdominal discomfort. Ask about stool and gas, review recent medicines and report findings to the supervisor. Escalate quickly if vomiting or worsening pain develops.",
+      "Bowel assessment considers change from baseline, symptoms and likely contributors. A stool chart can support trend monitoring and communication."
+    ],
+    ar: [
+      "اسأل عن نمط التبرّز المعتاد وآخر مرة وقوام البراز والإجهاد والألم المصاحب. راجع الحركة والمدخول والجراحات السابقة والأدوية التي قد تؤثر في وظيفة الأمعاء. قارن النمط بالحالة المعتادة واسأل عن إمكانية استخدام المرحاض بأمان وخصوصية.",
+      "وفّر استخدامًا آمنًا للمرحاض واتبع الخطة المتعلقة بالحركة والسوائل والغذاء. وثّق خصائص البراز والتدخلات بدقة. راقب تمدد البطن المتزايد أو القيء أو الدم في البراز أو الألم الشديد الجديد. تحتاج هذه العلامات إلى تقييم سريري قبل إجراءات الإمساك المعتادة. تحقّق من الأوامر الموصوفة وصلاحية الطالب قبل إعطاء الملينات أو تقديم الرعاية الشرجية.",
+      "قلّ عدد مرات التبرّز لدى مريض يتناول مسكنًا وازداد انزعاجه البطني. اسأل عن خروج البراز والغازات وراجع الأدوية الأخيرة وأبلغ المشرف بالنتائج. صعّد سريعًا عند ظهور القيء أو اشتداد الألم.",
+      "يراعي تقييم الأمعاء التغير عن الحالة المعتادة والأعراض والعوامل المحتملة. قد يساعد سجل البراز في تتبع التغيرات وإبلاغ الفريق."
+    ]
+  },
+  microbes: {
+    en: [
+      "Microorganisms include bacteria, microscopic fungi and protozoa. Viruses are infectious agents that replicate using host cells. Many bacteria and fungi live on or in people without causing disease. The chance of illness depends on factors such as exposure route, host defenses and whether organisms enter a normally protected site.",
+      "Colonization means an organism is present without corresponding signs of infection. Infection can produce tissue injury, symptoms or systemic changes. Contamination can occur when a specimen collects organisms from an unintended source. Interpreting a result requires knowing the specimen site, symptoms and collection method.",
+      "A specimen grows an organism but the patient has no related symptoms. Report the result and context through the usual process. Use the appropriate precautions and avoid assuming that every positive culture requires medication.",
+      "Distinguish colonization, contamination and infection. Antibiotics target susceptible bacteria and do not treat viral illness."
+    ],
+    ar: [
+      "تشمل الكائنات الدقيقة البكتيريا والفطريات المجهرية والأوليات. الفيروسات عوامل معدية تتكاثر باستعمال خلايا المضيف. تعيش أنواع كثيرة من البكتيريا والفطريات على الإنسان أو داخله دون إحداث مرض. تتأثر احتمالية المرض بطريق التعرض ودفاعات المضيف ودخول الكائنات إلى موضع محمي عادةً.",
+      "يعني الاستعمار وجود الكائن دون علامات عدوى مرتبطة به. وقد تُحدث العدوى أذية نسيجية أو أعراضًا أو تغيرات عامة. قد تتلوث العينة عند التقاط كائنات من مصدر غير مقصود. يتطلب تفسير النتيجة معرفة موضع العينة والأعراض وطريقة الجمع.",
+      "نما كائن في عينة دون أعراض مرتبطة به لدى المريض. أبلغ عن النتيجة وسياقها عبر الإجراء المعتاد. اتبع الاحتياطات المناسبة وتجنّب افتراض أن كل زرع إيجابي يحتاج إلى دواء.",
+      "ميّز الاستعمار والتلوث والعدوى. تستهدف المضادات الحيوية البكتيريا الحساسة لها ولا تعالج المرض الفيروسي."
+    ]
+  },
+  bedmaking: {
+    en: [
+      "Explain the plan and gather clean linen and a designated used-linen bag. Check brakes and set a working height appropriate for staff during care. Decide whether the patient can safely transfer or needs an occupied bed change with assistance. Check mobility restrictions and protect lines, drains and dressings.",
+      "Keep clean linen separate. With an occupied bed, use the approved turning method and assistance, roll used linen inward and place the clean linen without dragging it over contaminated material. Straighten the clean surface to avoid folds. Return the bed to the patient’s safe position and height, verify comfort and check that the call bell is reachable.",
+      "A patient cannot turn independently and has a drain. Get the necessary help and agree who will support the patient and who will manage the drain before moving. Pause if there is pain, tension on the tubing or a change in condition.",
+      "OSCE check: separate used and clean linen, maintain patient safety while turning, manage tubing, and restore bed position, comfort and call-bell access."
+    ],
+    ar: [
+      "اشرح الخطة وجهّز البياضات النظيفة وكيس البياضات المستخدمة. افحص المكابح واضبط ارتفاع العمل بما يلائم الطاقم أثناء الرعاية. قرّر ما إذا كان انتقال المريض آمنًا أو يلزم تبديل الفرش وهو على السرير مع المساعدة. راجع قيود الحركة واحمِ الأنابيب والمصارف والضمادات.",
+      "افصل البياضات النظيفة. عند بقاء المريض على السرير، استخدم طريقة التقليب المعتمدة والمساعدة، ولف البياضات المستخدمة إلى الداخل وضع النظيفة دون جرّها فوق مواد ملوثة. سوِّ السطح لتفادي الطيات. أعد السرير إلى الوضع والارتفاع الآمنين للمريض وتحقق من راحته ومن وصوله إلى زر النداء.",
+      "لا يستطيع المريض التقلب منفردًا ولديه مصرف. اطلب المساعدة اللازمة واتفقوا مسبقًا على من يسند المريض ومن يتولى المصرف. توقف عند الألم أو شد الأنبوب أو تغيّر الحالة.",
+      "في الاختبار العملي، افصل البياضات النظيفة عن المستخدمة وحافظ على السلامة أثناء التقليب وأمّن الأنابيب وأعد وضع السرير وراحة المريض وإمكانية وصوله لزر النداء."
+    ]
+  },
+  respect: {
+    en: [
+      "Ask the patient about preferred language, name, privacy, personal care, meals and spiritual practices as relevant. Individual preferences can differ within any community. Speak directly to the patient, arrange an approved interpreter when needed and use teach-back to check how clearly the plan was explained.",
+      "Discuss needs that intersect with care, such as fasting, same-gender assistance or time for prayer. Explain clinical constraints respectfully and work with the patient and team toward a safe feasible plan. Ask whom they want involved and obtain permission before discussing private information with family or companions.",
+      "A patient says they plan to fast while receiving medicines. Ask what the fast means for the patient and bring the question to the supervising nurse and the appropriate prescribing team. Avoid independently changing medication timing. Confirm and document the agreed plan.",
+      "Explore the individual preference, explain relevant clinical needs, agree on a plan with the patient and record it so the rest of the team can follow it."
+    ],
+    ar: [
+      "اسأل المريض عن اللغة والاسم المفضّلين والخصوصية والعناية الشخصية والوجبات والممارسات الروحية عند الاقتضاء. تختلف التفضيلات بين أفراد المجتمع الواحد. تحدث إلى المريض مباشرة ورتّب مترجمًا معتمدًا عند الحاجة واطلب من المريض شرح الخطة بكلماته للتحقق من وضوحها.",
+      "ناقش الاحتياجات المتداخلة مع الرعاية مثل الصيام أو المساعدة من شخص من الجنس نفسه أو وقت الصلاة. اشرح القيود السريرية باحترام واعمل مع المريض والفريق للوصول إلى خطة آمنة قابلة للتطبيق. اسأل عمن يريد إشراكه واستأذنه قبل مناقشة بياناته الخاصة مع العائلة أو المرافقين.",
+      "أخبر المريض أنه ينوي الصيام أثناء تلقي الأدوية. اسأله عن تفاصيل صيامه وأحل المسألة إلى الممرض المشرف والفريق المخوّل بالوصف. تجنّب تغيير مواعيد الدواء من تلقاء نفسك. أكّد الخطة المتفق عليها ووثّقها.",
+      "تعرّف على تفضيل الفرد واشرح الاحتياجات السريرية ذات الصلة واتفق معه على خطة ودوّنها كي يتمكن الفريق من اتباعها."
+    ]
   }
 };
 

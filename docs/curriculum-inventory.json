@@ -356,12 +356,12 @@
     "subject": "skills",
     "baselineWords": 134,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 170,
+    "arabicExpansion": true,
     "reference": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/adults-speech-and-language-therapy-2/i-work-in-a-care-home/e-learning-toolkit-and-resources-for-swallowing-difficulties/supporting-oral-care-advice-for-health-and-care-professionals/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "pressure",
@@ -510,12 +510,12 @@
     "subject": "comfort",
     "baselineWords": 133,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 172,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "hydration",
@@ -524,12 +524,12 @@
     "subject": "comfort",
     "baselineWords": 105,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 172,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "sleep",
@@ -538,12 +538,12 @@
     "subject": "comfort",
     "baselineWords": 93,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 152,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/books/NBK591812/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "hygiene",
@@ -552,12 +552,12 @@
     "subject": "comfort",
     "baselineWords": 99,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 156,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/7-1-hygiene-practices",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "diabetes",
@@ -874,12 +874,12 @@
     "subject": "comfort",
     "baselineWords": 107,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 163,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/9-1-assessing-functional-ability",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "anxiety",
@@ -888,12 +888,12 @@
     "subject": "comfort",
     "baselineWords": 88,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 149,
+    "arabicExpansion": true,
     "reference": "https://www.nhs.uk/symptoms/chest-pain/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "cbc",
@@ -1098,12 +1098,12 @@
     "subject": "infection",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 158,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/infection-control/hcp/core-practices/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "gloves",
@@ -1126,12 +1126,12 @@
     "subject": "infection",
     "baselineWords": 115,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 168,
+    "arabicExpansion": true,
     "reference": "https://www.nottinghamshirehealthcare.nhs.uk/ipc-42-aseptic-non-touch-technique",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "equipment",
@@ -1154,12 +1154,12 @@
     "subject": "infection",
     "baselineWords": 92,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 154,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "exposure",
@@ -1224,12 +1224,12 @@
     "subject": "comfort",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 161,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/25-3-the-nurses-role-in-hygiene",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "bowelcare",
@@ -1238,12 +1238,12 @@
     "subject": "comfort",
     "baselineWords": 88,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 150,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK610825/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "childgrowth",
@@ -2190,12 +2190,12 @@
     "subject": "infection",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 142,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/microbiology/pages/1-summary",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "bedmaking",
@@ -2204,12 +2204,12 @@
     "subject": "comfort",
     "baselineWords": 96,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 169,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/books/NBK599385/?report=printable",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "respect",
@@ -2218,12 +2218,12 @@
     "subject": "basics",
     "baselineWords": 85,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 161,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "heartfailure",

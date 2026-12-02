@@ -4,12 +4,12 @@ Base commit `294a3c2`. The [baseline inventory](curriculum-inventory.json) recor
 
 | Pathway | Existing | Bilingual expansion drafted | Awaiting expansion |
 | --- | ---: | ---: | ---: |
-| Year 1 | 44 | 29 | 15 |
+| Year 1 | 44 | 44 | 0 |
 | Year 2 | 64 | 0 | 64 |
 | Year 3 | 46 | 0 | 46 |
 | Year 4 | 29 | 0 | 29 |
 | New graduate | 18 | 0 | 18 |
-| Total | 201 | 29 | 172 |
+| Total | 201 | 44 | 157 |
 
 The original median is 104 words across the introduction, teaching points, example, application and safety text. The first batch covers all 14 existing anatomy and physiology lessons. Their combined baseline and expanded English text is 252–320 words per lesson. Each receives bilingual structure, physiology, supervised clinical application and exam review. Existing figures and lesson questions remain in place.
 
@@ -17,10 +17,12 @@ Additional sources were checked for cardiac cycle, breathing mechanics, cell mem
 
 The second batch adds 15 bilingual Year 1 expansions covering infection prevention, bedside assessment, transfers, pressure injury prevention, patient identification, consent, confidentiality and the student role. Practical sections describe preparation, reasons for key steps, escalation and documentation where relevant. Procedural lessons include exam or practical checks. The content, inventory and navigation suites pass. The Chromium and WebKit runtime blockers remain open.
 
+The third batch covers the final 15 existing Year 1 lessons, including hygiene, nutrition and hydration, bedside safety, infection prevention, and culturally responsive care. Year 1 now has bilingual expanded drafts for all 44 existing lessons. Source, clinical, translation and image reviews remain tracked separately.
+
 ## Remaining work
 
 - Audit depth and evidence for each unexpanded lesson and identify gaps across the four years and graduate pathway.
-- Expand 172 existing lessons and add approximately 149–199 new lessons to reach 350–400. Ship corresponding Arabic text with each lesson.
+- Expand 157 existing lessons and add approximately 149–199 new lessons to reach 350–400. Ship corresponding Arabic text with each lesson.
 - Verify medication, dosing, emergency, transfusion, resuscitation, pediatric and maternity teaching against current sources and local policy boundaries.
 - Verify current images and add missing visual explanations where justified.
 - Complete packaged-media browser checks and the end-to-end SNLE regression suite before preparing a release candidate.
