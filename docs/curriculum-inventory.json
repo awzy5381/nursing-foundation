@@ -6,12 +6,12 @@
     "subject": "basics",
     "baselineWords": 101,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 173,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "hand",
@@ -20,12 +20,12 @@
     "subject": "basics",
     "baselineWords": 106,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 209,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "ppe",
@@ -34,12 +34,12 @@
     "subject": "basics",
     "baselineWords": 100,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 176,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "identity",
@@ -48,12 +48,12 @@
     "subject": "basics",
     "baselineWords": 127,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 187,
+    "arabicExpansion": true,
     "reference": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "heart",
@@ -118,12 +118,12 @@
     "subject": "skills",
     "baselineWords": 126,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 187,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "pain",
@@ -132,12 +132,12 @@
     "subject": "skills",
     "baselineWords": 120,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 181,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/30-4-pain-assessment",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "mobility",
@@ -146,12 +146,12 @@
     "subject": "skills",
     "baselineWords": 125,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 186,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "meds",
@@ -230,12 +230,12 @@
     "subject": "basics",
     "baselineWords": 112,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 178,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "partial-reference-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "sharps",
@@ -244,12 +244,12 @@
     "subject": "basics",
     "baselineWords": 115,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 191,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "isolation",
@@ -258,12 +258,12 @@
     "subject": "basics",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 169,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "privacy",
@@ -272,12 +272,12 @@
     "subject": "basics",
     "baselineWords": 115,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 175,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "partial-reference-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "cells",
@@ -370,12 +370,12 @@
     "subject": "skills",
     "baselineWords": 120,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 167,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "fluidchart",
@@ -1112,12 +1112,12 @@
     "subject": "infection",
     "baselineWords": 95,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 161,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "cleanaseptic",
@@ -1140,12 +1140,12 @@
     "subject": "infection",
     "baselineWords": 103,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 179,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/infection-control/hcp/core-practices/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "linen",
@@ -1168,12 +1168,12 @@
     "subject": "infection",
     "baselineWords": 113,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 181,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "fundamentals expansion drafted"
   },
   {
     "id": "oxygenintro",
