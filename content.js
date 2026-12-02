@@ -229,6 +229,139 @@ const openRNActivities={
  mobility:'13-5-learning-activities',
  nutrition:'14-5-learning-activities',
 };
+// 2026-12-02 editorial audit: concept teaching and individual distractor rationales.
+const bankReview={
+ "privacy": [
+  "Confidentiality applies in staff-only spaces too. Report concerns privately through the authorized route.",
+  "The chart is for care information, not a transcript of a privacy incident.",
+  "A breach can occur without a visitor hearing it."
+ ],
+ "role": [
+  "Work within competence, authorization and supervision; arrange authorized help.",
+  "A second student cannot confer authorization.",
+  "A verbal instruction does not override practice restrictions."
+ ],
+ "hand": [
+  "Prevent transfer of organisms from surfaces to food; use soap and water when hands are visibly soiled.",
+  "Gloves do not replace hand hygiene.",
+  "Hands may carry microorganisms even when visibly clean."
+ ],
+ "pain": [
+  "Assess pain and its effect on function; assess and escalate concerning breathing difficulty.",
+  "A lower score alone misses persistent functional limitation.",
+  "The remaining limitation does not invalidate the pain score."
+ ],
+ "mobility": [
+  "Check the updated individualized transfer plan and current ability.",
+  "Locating the walker does not establish required assistance.",
+  "An old transfer record cannot replace the updated plan."
+ ],
+ "dietorders": [
+  "Verify the authorized oral intake plan, including swallowing or texture restrictions where relevant.",
+  "Thirst does not establish safe oral intake.",
+  "IV fluid status does not determine authorization to drink."
+ ],
+ "nutritionrisk": [
+  "Discharge nutrition depends on access to food, preparation and practical support; stroke may also affect swallowing.",
+  "Meal preferences do not establish access.",
+  "Weighing time does not address preparation difficulties."
+ ],
+ "fluidchart": [
+  "If intake cannot be established, document it as unknown and communicate the incomplete balance.",
+  "Zero falsely implies measured absence of intake.",
+  "Breakfast intake does not establish lunch intake."
+ ],
+ "oxygenintro": [
+  "Interpret SpO2 with the prescribed target, actual oxygen device and flow or setting, symptoms and trend; escalate concerning findings.",
+  "Packaging time does not describe delivered oxygen.",
+  "Tubing position does not establish the oxygen dose."
+ ],
+ "catheterintro": [
+  "Keep gravity drainage unobstructed and the closed system intact; avoid kinks.",
+  "Floor contact risks contamination.",
+  "Bladder-level placement can impair gravity drainage."
+ ],
+ "postmobility": [
+  "Explore pain, function and postoperative weight-bearing instructions; coordinate safe assistance.",
+  "Meal selections do not explain mobility barriers.",
+  "Admission duration does not establish readiness to walk."
+ ],
+ "surgerycomfort": [
+  "Agree a realistic goal with the patient, using appropriate equipment and assistance.",
+  "Independent walking may be unsafe and is unsupported by the stated plan.",
+  "Goals can be adapted rather than abandoned."
+ ],
+ "discharge": [
+  "Plan food access, prescribed diet or swallowing support, and follow-up before discharge.",
+  "Paperwork alone does not address nutrition.",
+  "The previous routine may not provide enough support."
+ ],
+ "confusion": [
+  "New inattention or withdrawal may indicate delirium or acute illness. Report promptly for assessment.",
+  "Visitor details do not describe the clinical change.",
+  "Usual bedtime alone misses onset and change from baseline."
+ ],
+ "teachback": [
+  "Teach-back checks the clarity of teaching; re-explain gaps and ask again without blame.",
+  "A yes/no response can conceal misunderstanding.",
+  "A leaflet alone does not demonstrate understanding."
+ ],
+ "communication": [
+  "Explore concerns with open questions. Assess and escalate new or worsening abdominal pain rather than assuming anxiety.",
+  "An unverified promise may mislead.",
+  "A sheet alone may not address fear or language needs."
+ ],
+ "clinicalnotes": [
+  "Separate the patient's report, observed facts and actions in a timed entry.",
+  "Anxiety is an inference not established by dry mouth.",
+  "Uncooperative is a judgment rather than a specific observation."
+ ],
+ "deterioration": [
+  "New or increasing work of breathing needs immediate assessment and escalation; obtain help and stay with the patient if safe.",
+  "Waiting can delay assessment.",
+  "An old observation must not be presented as current."
+ ],
+ "escalationpractice": [
+  "Communicate identity, location, urgency, relevant findings and a clear request; confirm understanding.",
+  "Inviting chart review fails to convey urgency.",
+  "A vague task list omits the urgent concern."
+ ],
+ "prioritization": [
+  "Possible airway or breathing threats take priority over routine work; activate appropriate help.",
+  "Restocking is not the priority.",
+  "Routine handover is too late for an urgent change."
+ ],
+ "documentation": [
+  "Record time, reported symptoms, observed findings, actions and response when available.",
+  "Impression alone obscures facts.",
+  "The test plan does not capture new symptoms."
+ ],
+ "handover": [
+  "Name the pending test, follow-up timing, responsible clinician and expected action where known.",
+  "Mentioning tests without specifics leaves follow-up unclear.",
+  "Optional review leaves responsibility uncertain."
+ ],
+ "falls": [
+  "Obtain help and check for injury under the post-fall protocol before moving the patient, unless immediate danger requires it. Document facts and reports separately.",
+  "The unwitnessed cause cannot be stated as fact.",
+  "Medication use alone does not establish dizziness or cause."
+ ],
+ "speakingup": [
+  "Pause, verify the correct equipment and escalate unresolved discrepancies before proceeding.",
+  "Proceeding may cause harm.",
+  "Changing documentation conceals the mismatch."
+ ],
+ "team": [
+  "Identify one responsible person, timing and reporting route; confirm agreement and escalate if the task cannot be completed.",
+  "Assuming delegation risks omission.",
+  "Documenting assignment without resolving ownership is inadequate."
+ ]
+};
+const bankClinicalReferences={
+ "catheterintro": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+ "confusion": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+ "falls": "https://www.nice.org.uk/guidance/qs86/chapter/Quality-statement-4-Checks-for-injury-after-an-inpatient-fall"
+};
 const questionBank=[
  // Year 1
  ['privacy','scope','During placement, a colleague discusses identifiable patient details in a shared break area. What is the best next step?', ['Document the exact conversation in the patient chart','Raise the concern discreetly and follow the placement reporting process','Wait to act unless a visitor was present'],1,'Unnecessary disclosure can occur even in a staff area. Raise the concern through the approved route.'],
@@ -240,34 +373,37 @@ const questionBank=[
  // Year 2
  ['dietorders','nutrition','A patient recovering from bowel surgery is still documented as fasting and asks for a drink. What should you confirm before offering one?', ['Whether the care team has changed the current diet order','Whether the patient feels hungry or thirsty','Whether the IV fluids have been stopped'],0,'Follow the active order. Time since surgery, thirst and IV status are insufficient to determine whether oral intake has been authorized.'],
  ['nutritionrisk','nutrition','An older adult recovering from a stroke has been eating well in rehabilitation but worries about having meals after returning home. Which question best explores their concern?', ['Which meals did you enjoy here?','Who will help you shop or prepare food at home?','Would you rather be weighed in the morning or evening?'],1,'Ability to shop, cook and obtain regular meals matters when planning safe nutrition support after discharge.'],
- ['fluidchart',null,'At the end of a shift, the lunch fluid entry is blank. You did not observe the meal. What should you do before totaling the chart?', ['Record zero because no intake was entered','Estimate the intake from the breakfast entry','Clarify what was taken and distinguish missing information from zero'],2,'A blank entry means the volume is unknown until clarified. Substituting zero or guessing distorts the balance.'],
- ['oxygenintro',null,'You are reporting a pulse oximeter reading while a patient uses a nasal cannula. What additional detail helps the next nurse interpret it?', ['The delivery device and oxygen flow shown at the time','The time the cannula box was opened','The side of the bed where the tubing runs'],0,'Saturation should be reported in the context of the oxygen delivery device and prescribed flow or setting.'],
+ ['fluidchart',null,'At the end of a shift, the lunch fluid entry is blank. You did not observe the meal. What should you do before totaling the chart?', ['Record zero because no intake was entered','Estimate the intake from the breakfast entry','Clarify what was taken and distinguish missing information from zero'],2,'A blank entry is unknown, not zero. If the volume cannot be confirmed, document it as unknown and communicate the incomplete balance.'],
+ ['oxygenintro',null,'You are reporting a pulse oximeter reading while a patient uses a nasal cannula. What additional detail helps the next nurse interpret it?', ['The delivery device and oxygen flow shown at the time','The time the cannula box was opened','The side of the bed where the tubing runs'],0,'Report measured saturation with the actual oxygen delivery device and flow or setting; compare with the prescribed target.'],
  ['catheterintro',null,'A patient is moved from the bed to a chair. Where should the urinary drainage bag sit during the transfer and afterward?', ['On the floor below the chair','Below bladder level and off the floor','At bladder level on the bed while seated'],1,'Keeping the bag below bladder level and off the floor supports drainage and helps reduce contamination.'],
 
  // Year 3
  ['postmobility','mobility','A patient recovering from knee replacement agrees to sit out of bed but has declined walking because of pain. Which information best helps plan the next session?', ['Whether the patient has filled in their meal choices','How long the patient has been on the ward','How pain limits movement and what assistance the plan requires'],2,'Assess the pain and its effect on function, then confirm mobility instructions with the team and plan with the patient.'],
  ['surgerycomfort','mobility','During recovery from knee replacement, a patient declines walking but wants to try sitting in a chair. Which goal best involves the patient?', ['Agree on an assisted chair transfer today if the current mobility plan allows it','Use an independent walk as today’s goal because walking was previously discussed','Leave mobility goals blank until the patient can walk without pain'],0,'Specific, achievable goals are agreed with the patient and fit the current mobility plan.'],
  ['discharge','nutrition','An older adult recovering from a stroke says they will miss the regular meals available in rehabilitation. What belongs in discharge planning?', ['A reminder to collect the discharge letter only','A plan for meal access and who will follow up if intake remains poor','An instruction to return to their previous routine without discussing support'],1,'Confirm access to food and a follow-up plan for nutrition concerns as part of coordinated discharge planning.'],
- ['confusion',null,'A family member says a patient who normally follows conversation has been unusually quiet and inattentive since this morning. What information is most useful to pass on?', ['The visitor’s name and how long they stayed','The patient’s usual bedtime without today’s observations','The usual level of attention, when the change began and what you saw today'],2,'Time of onset and change from baseline help the care team assess new confusion or inattention.'],
+ ['confusion',null,'A family member says a patient who normally follows conversation has been unusually quiet and inattentive since this morning. What information should you promptly report to the supervising nurse?', ['The visitor’s name and how long they stayed','The patient’s usual bedtime without today’s observations','The usual level of attention, when the change began and what you saw today'],2,'Promptly report the change, baseline and onset for assessment of possible delirium or other acute illness.'],
  ['teachback',null,'After teaching a caregiver how to follow a home-care plan, which question checks understanding most directly?', ['How will you follow the plan when you get home?','Are the instructions clear?','Would you prefer another copy of this leaflet?'],0,'Teach-back asks the person to explain the plan in their own words, which makes gaps easier to identify and correct.'],
 
  // Year 4
  ['communication','process','A patient with abdominal pain repeatedly asks how long tomorrow’s investigations will take. They look tense. Which reply best starts the conversation?', ['The tests should be finished quickly','What are you most worried will happen during the tests?','Everything you need to know is on the appointment sheet'],1,'An open question helps identify the patient’s concern before you provide information or arrange support.'],
  ['clinicalnotes','process','A patient awaiting tests reports a dry mouth, and you observe restless pacing. Which note separates reported symptoms from observations?', ['Patient is anxious because their mouth is dry','Patient is uncooperative and keeps pacing','Patient reports a dry mouth. Observed pacing beside the bed'],2,'Record what the patient reports and what you observe as distinct facts.'],
- ['deterioration',null,'During a shift, a patient looks increasingly breathless and their breathing effort is greater than on your last check. What is the most appropriate response?', ['Escalate the change using the local response process and report the trend','Wait for the routine check before mentioning the change','Report the earlier normal observation as the current one'],0,'Concerning clinical changes warrant timely escalation. A previously normal observation does not remove the need to act.'],
+ ['deterioration',null,'During a shift, a patient looks increasingly breathless and their breathing effort is greater than on your last check. What is the most appropriate response?', ['Escalate the change using the local response process and report the trend','Wait for the routine check before mentioning the change','Report the earlier normal observation as the current one'],0,'New or increasing work of breathing warrants immediate assessment and escalation according to local emergency procedures, even if earlier observations were normal.'],
  ['escalationpractice',null,'In a simulated urgent call, which request most clearly tells the receiver what to do?', ['A patient’s observations are on the chart if you want to look','Breathing has become more difficult over ten minutes. Please assess the patient at the bedside now','This patient has several things to review before the end of the shift'],1,'An actionable escalation describes the current concern, how it changed and the response needed.'],
  ['prioritization',null,'You are restocking supplies when a patient’s call for help is followed by a new concern about their breathing. What should take priority?', ['Finish restocking so the area is safe','Write down the concern for routine handover','Respond to the breathing concern and obtain help through the local process'],2,'A change that may threaten breathing takes priority over routine ward tasks.'],
 
  // New nurse
  ['documentation','process','Before scheduled tests, a patient says they expect trouble sleeping and you observe repeated pacing. Which documentation is most useful?', ['A timed entry with the patient’s report, the pacing you observed and any action taken','An entry giving your impression only','An entry recording the planned tests without the new observations'],0,'A timed record of the report, observed behavior and response supports continuity of care.'],
  ['handover',null,'An ordered result is still pending when your shift ends. Which handover makes follow-up clearest?', ['Mention that tests were sent during your shift','Name the pending test and confirm who will check it and when','Ask the next nurse to look at the chart if there is time'],1,'Naming the result, follow-up time and responsible person makes it easier for the next team to act.'],
- ['falls',null,'You find a patient on the floor. After seeking help and following the facility’s falls procedure, which account is clearest?', ['The patient fell while trying to stand, although you did not see it','The patient was probably dizzy because they take several medicines','The fall was unwitnessed. Record where and when you found the patient and what they reported'],2,'Separate witnessed facts from reported details and assumptions so the team can assess the event accurately.'],
+ ['falls',null,'You find a patient on the floor. After obtaining help and completing immediate post-fall safety assessment under local policy, which account is clearest?', ['The patient fell while trying to stand, although you did not see it','The patient was probably dizzy because they take several medicines','The fall was unwitnessed. Record where and when you found the patient and what they reported'],2,'Separate witnessed facts from reported details and assumptions so the team can assess the event accurately.'],
  ['speakingup',null,'The expected equipment and the equipment brought to the bedside differ. A colleague says to go ahead. What should you do?', ['State the mismatch clearly, pause the task and use the escalation route if unresolved','Proceed and mention the mismatch at the end of the shift','Change the documented equipment to match what arrived'],0,'Speaking up early allows verification before a mismatch becomes a safety incident.'],
  ['team',null,'Two staff members think the other person has agreed to repeat a patient observation. What is the best way to resolve the uncertainty?', ['Both assume the task was delegated to someone else','Name the person doing the check, when it is due and who should receive the result','Ask both staff members to document the check as assigned'],1,'A clear assignment and a check-back establish ownership and prevent missed or duplicated work.'],
 ].map(([lesson,activity,prompt,options,correct,explanation])=>{
  const original=lessons.find(l=>l.id===lesson);
  const reference=activity?'https://wtcs.pressbooks.pub/nursingfundamentals/chapter/'+openRNActivities[activity]+'/':sources[original.source];
- return {id:'bank-'+lesson,lesson,title:original.title,reference,adapted:activity!==null,question:[prompt,options,correct,explanation]};
+ const [keyIdea,...wrongReasons]=bankReview[lesson];
+ let wrongIndex=0;
+ const rationales=options.map((_,index)=>index===correct?explanation:wrongReasons[wrongIndex++]);
+ return {id:'bank-'+lesson,lesson,title:original.title,reference:bankClinicalReferences[lesson]||reference,adapted:activity!==null,question:[prompt,options,correct,explanation],keyIdea,rationales};
 });
 function questionBankForStage(id){return questionBank.filter(q=>lessonsForStage(id).some(l=>l.id===q.lesson));}
 if(typeof module!=='undefined') module.exports={sources,groups,lessons,scenarios,stages,stageFor,lessonsForStage,subjectsForStage,scenariosForStage,anatomyReview,clinicalReview,specialtyReview,readinessReview,newNurseReview,questionBank,questionBankForStage};
