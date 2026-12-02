@@ -7,16 +7,18 @@ const path=require('node:path');
 const {chromium,webkit}=require('playwright');
 const {lessons,stages,lessonsForStage}=require('./content.js');
 const root=__dirname;
-const reviewRoot=path.join(root,'review-dist');
+const arabicOnly=process.env.NURSING_ARABIC_ONLY==='1';
+const reviewRoot=arabicOnly?root:path.join(root,'review-dist');
 const media=JSON.parse(fs.readFileSync(path.join(root,'app.js'),'utf8').match(/const educationalMedia=(\{[^\n]*\});/)[1]);
 const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js','/question-ideas-ar/anatomy.js','/question-ideas-ar/part-01.js','/question-ideas-ar/part-02.js','/question-ideas-ar/part-03.js','/question-ideas-ar/part-04.js','/question-ideas-ar/part-05.js','/question-ideas-ar/part-06.js','/question-ideas-ar/part-07.js','/question-ideas-ar/part-08.js','/question-ideas-ar/part-09.js','/question-ideas-ar/part-10.js','/question-ideas-ar/part-11.js','/question-ideas-ar/part-12.js','/question-ideas-ar/part-13.js','/question-ideas-ar/part-14.js','/question-ideas-ar/original-lessons-01.js','/question-ideas-ar/original-lessons-02.js','/question-ideas-ar/original-bank-cases.js','/question-ideas-ar/original-revisions.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg'};
-for(const item of Object.values(media))assert.ok(fs.existsSync(path.join(reviewRoot,item.local)),'Run node build-review.js before browser testing: missing '+item.local);
+if(!arabicOnly)for(const item of Object.values(media))assert.ok(fs.existsSync(path.join(reviewRoot,item.local)),'Run node build-review.js before browser testing: missing '+item.local);
 const server=http.createServer((req,res)=>{
  const url=new URL(req.url,'http://localhost');
  const p=url.pathname;
  if(!allowed.has(p)){res.writeHead(404);res.end();return;}
  const file=p==='/'?'index.html':p.slice(1);
+ if(!fs.existsSync(path.join(reviewRoot,file))){res.writeHead(404);res.end();return;}
  res.writeHead(200,{'Content-Type':mime[path.extname(file)],'Cache-Control':'no-store'});
  fs.createReadStream(path.join(reviewRoot,file)).pipe(res);
 });
@@ -35,6 +37,8 @@ const click=(page,name)=>page.getByRole('button',{name,exact:true}).click();
 const heading=(page,name)=>page.getByRole('heading',{name,exact:true});
 async function testView(browser,engine,viewport,base){
  const ctx=await browser.newContext({viewport});
+ // The isolated localization check does not verify images and never downloads remote media.
+ if(arabicOnly)await ctx.route('**/*',route=>route.request().resourceType()==='image'||!route.request().url().startsWith(base)?route.abort():route.continue());
  const page=await ctx.newPage();page.setDefaultTimeout(10000);
  const errors=[];page.on('pageerror',e=>errors.push(String(e)));
  const tag=engine+'-'+viewport.width+'x'+viewport.height;
@@ -96,6 +100,7 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('html').getAttribute('dir'),'rtl','Arabic language survives reload');
   await page.locator('#language-switch').click();
   eq(await page.locator('html').getAttribute('dir'),'ltr','return to English after reload');
+  if(arabicOnly){eq(errors.length,0,tag+' JavaScript errors: '+errors.join('; '));console.log('PASS Arabic localization '+tag);return;}
   await click(page,'Change year');
   await click(page,'Year 1 · Foundations');
   await visible(page.locator('.learning-hero'),'redesigned learning hero');
@@ -243,6 +248,6 @@ async function testView(browser,engine,viewport,base){
    try{for(const viewport of views)await testView(browser,name,viewport,base);}
    finally{await browser.close();}
   }
-  console.log('PASS '+checks+' actual-browser assertions across 12 engine/viewport combinations');
+  console.log('PASS '+checks+' actual-browser assertions across 12 engine/viewport combinations'+(arabicOnly?' (Arabic localization only; images excluded)':''));
  }finally{server.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
