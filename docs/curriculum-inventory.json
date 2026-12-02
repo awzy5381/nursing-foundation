@@ -160,12 +160,12 @@
     "subject": "skills",
     "baselineWords": 106,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 184,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "communication",
@@ -454,12 +454,12 @@
     "subject": "medication",
     "baselineWords": 124,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 157,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "routes",
@@ -468,12 +468,12 @@
     "subject": "medication",
     "baselineWords": 98,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 187,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "allergy",
@@ -482,12 +482,12 @@
     "subject": "medication",
     "baselineWords": 113,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 170,
+    "arabicExpansion": true,
     "reference": "https://medlineplus.gov/ency/article/000819.htm",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "labels",
@@ -496,12 +496,12 @@
     "subject": "medication",
     "baselineWords": 100,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 176,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "nutrition",
@@ -790,12 +790,12 @@
     "subject": "medication",
     "baselineWords": 95,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 165,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/antibiotic-use/about/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "analgesic",
@@ -832,12 +832,12 @@
     "subject": "medication",
     "baselineWords": 102,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 163,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/fundamentals-nursing/pages/11-3-the-medication-administration-process",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "wound",
@@ -2274,12 +2274,12 @@
     "subject": "medication",
     "baselineWords": 113,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 162,
+    "arabicExpansion": true,
     "reference": "https://sps.nhs.uk/articles/checking-if-tablets-can-be-crushed-or-capsules-opened/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "medunits",
@@ -2288,12 +2288,12 @@
     "subject": "medication",
     "baselineWords": 107,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 186,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "medication foundations expansion drafted"
   },
   {
     "id": "sodiumbasic",

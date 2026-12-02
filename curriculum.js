@@ -624,6 +624,132 @@ const curriculum = {
       "أخبر المريض أنه ينوي الصيام أثناء تلقي الأدوية. اسأله عن تفاصيل صيامه وأحل المسألة إلى الممرض المشرف والفريق المخوّل بالوصف. تجنّب تغيير مواعيد الدواء من تلقاء نفسك. أكّد الخطة المتفق عليها ووثّقها.",
       "تعرّف على تفضيل الفرد واشرح الاحتياجات السريرية ذات الصلة واتفق معه على خطة ودوّنها كي يتمكن الفريق من اتباعها."
     ]
+  },
+  meds: {
+    en: [
+      "Start with the active order, the medication administration record and the original label. Verify two patient identifiers and check allergies and recorded reactions. Compare drug, dose, route, formulation and schedule. Review indication, last dose, relevant observations and any hold parameters. If the order is ambiguous or conflicts with the patient’s condition, pause and clarify before preparation.",
+      "Prepare for one patient at a time. Follow local rules for interruptions, labeling, barcode scanning and independent double checks. Check calculations and high-alert drugs as required. Explain what will be given and seek agreement. If the patient refuses, explore the reason, notify the supervising nurse and document the refusal. Record administration when it occurs and reassess effect and adverse reactions.",
+      "A barcode scans successfully but the patient reports a serious reaction to the same medicine. Stop and reconcile the reaction with the record, supervising nurse and pharmacist or prescriber. A successful scan confirms a technical match and cannot resolve a clinical concern.",
+      "OSCE check: identify the patient, reconcile the order and product, review allergies and observations, explain the medicine, document the actual outcome and specify what needs reassessment."
+    ],
+    ar: [
+      "ابدأ بالأمر العلاجي الساري وسجل إعطاء الأدوية والبطاقة الأصلية. تحقّق من معرّفين للمريض وراجع الحساسية والتفاعلات المسجلة. طابق الدواء والجرعة والطريق والشكل الصيدلاني والموعد. راجع دواعي الاستعمال وآخر جرعة والملاحظات ذات الصلة وشروط تعليق الجرعة. إذا غمض الأمر أو تعارض مع حالة المريض، فتوقّف واستوضح قبل التحضير.",
+      "حضّر الدواء لمريض واحد في كل مرة. اتبع الضوابط المحلية للمقاطعات ووضع البطاقات ومسح الرمز والتحقق المستقل المزدوج. راجع الحسابات والأدوية عالية الخطورة حسب المطلوب. اشرح للمريض ما سيُعطى واطلب موافقته. عند الرفض، اسأل عن السبب وأبلغ المشرف ووثّق الرفض. سجّل الإعطاء عند حدوثه وأعد تقييم الأثر والتفاعلات الضارة.",
+      "نجح مسح الرمز، لكن المريض ذكر تفاعلًا خطيرًا سابقًا مع الدواء نفسه. توقّف وراجع التفاعل مع السجل والمشرف والصيدلي أو الواصف. يؤكد المسح المطابقة التقنية ولا يحلّ المخاوف السريرية.",
+      "في الاختبار العملي، تحقّق من الهوية وطابق الأمر والمستحضر وراجع الحساسية والملاحظات واشرح الدواء ووثّق ما حدث بالفعل وحدّد ما يتطلب إعادة التقييم."
+    ]
+  },
+  drugnames: {
+    en: [
+      "The generic name identifies the active substance. One active substance can be sold under several brand names, and a combination product lists more than one active substance. Check each ingredient alongside the strength, route and release form. Familiar packaging and the initial letters of a name are unreliable identifiers.",
+      "Look-alike and sound-alike names can contribute to selection errors. Read the complete name against the current order and confirm clinical purpose. Compare the patient’s home medicines with inpatient orders to identify unintentional duplication. Reconcile discrepancies through the supervising nurse or pharmacist, using the approved reference and documentation system.",
+      "A patient brings a cold remedy and has an order for acetaminophen, also called paracetamol. Check whether the remedy already contains the same active ingredient and alert the supervising nurse before either product is given. Cumulative exposure can increase even when brand names differ.",
+      "When comparing products, check active ingredients, amount per unit, release form and route before inferring equivalence."
+    ],
+    ar: [
+      "يحدّد الاسم العلمي المادة الفعّالة. قد تباع المادة نفسها تحت أسماء تجارية متعددة، ويحتوي الدواء المركب على أكثر من مادة فعّالة. راجع كل مكوّن مع القوة والطريق وطريقة التحرر. لا تكفي العبوة المألوفة أو الأحرف الأولى للتعرّف على الدواء.",
+      "قد يؤدي تشابه الكتابة أو النطق إلى اختيار دواء خاطئ. اقرأ الاسم كاملًا وطابقه بالأمر الساري وتحقّق من الغرض السريري. قارن أدوية المنزل بأوامر التنويم لرصد التكرار غير المقصود. سوِّ التعارض مع المشرف أو الصيدلي باستخدام المرجع ونظام التوثيق المعتمدين.",
+      "أحضر المريض علاجًا للزكام ولديه أمر بالباراسيتامول المعروف أيضًا بالأسيتامينوفين. تحقّق هل يحتوي علاج الزكام على المادة نفسها وأبلغ المشرف قبل إعطاء أي منهما. قد يزيد التعرض الكلي رغم اختلاف الأسماء التجارية.",
+      "عند مقارنة مستحضرين، افحص المواد الفعالة والكمية لكل وحدة وطريقة التحرر والطريق قبل الحكم بتكافئهما."
+    ]
+  },
+  routes: {
+    en: [
+      "A route determines where a medicine is delivered and can change absorption and onset. Oral medicines usually travel through the gastrointestinal tract, whereas certain sublingual medicines are absorbed through the tissue under the tongue. Intravenous medicines enter the circulation directly. A topical preparation often acts at the application site, and a transdermal patch delivers drug through the skin over time.",
+      "Check the active order against the exact formulation, route and administration device. Review swallowing safety, fasting orders and device access. Never improvise an alternative route or use an oral syringe on IV access. Ask about approved enteral connectors and use local policies for line, port and tube checks. Verify authorization and supervision before administering by any route.",
+      "A patient with new swallowing difficulty has an oral tablet due. Pause and check the swallowing plan. Consult the supervising nurse and pharmacy for an authorized formulation or route. A liquid is suitable only if its properties match the swallowing plan and the product can deliver the prescribed dose.",
+      "Match the route to the exact product. Changes to route or formulation may require a new order and a revised dose."
+    ],
+    ar: [
+      "يحدّد طريق الإعطاء موضع وصول الدواء وقد يغيّر الامتصاص وبدء المفعول. تمر الأدوية الفموية عادةً عبر الجهاز الهضمي، بينما تُمتص بعض الأدوية تحت اللسان عبر نسيجه. تصل الأدوية الوريدية مباشرة إلى الدورة الدموية. ويعمل المستحضر الموضعي غالبًا في مكان وضعه، بينما توصل اللصقة عبر الجلد الدواء تدريجيًا.",
+      "طابق الأمر الساري مع الشكل الصيدلاني الدقيق والطريق وأداة الإعطاء. راجع سلامة البلع وأوامر الصيام وإمكانية استخدام الأجهزة. لا ترتجل طريقًا بديلًا ولا تستخدم محقنة فموية في منفذ وريدي. استفسر عن الوصلات المعوية المعتمدة واتبع الضوابط المحلية لفحص الخطوط والمنافذ والأنابيب. تحقّق من الصلاحية والإشراف قبل الإعطاء.",
+      "حلّ موعد قرص فموي لدى مريض ظهرت لديه صعوبة حديثة في البلع. توقّف وراجع خطة البلع. استشر الممرض المشرف والصيدلية لاختيار شكل أو طريق معتمد. يلائم السائل المريض فقط إذا وافقت خصائصه خطة البلع وأتاح المستحضر إعطاء الجرعة المطلوبة.",
+      "طابق الطريق مع المستحضر الدقيق. قد يتطلب تغيير الطريق أو الشكل أمرًا جديدًا وتعديل الجرعة."
+    ]
+  },
+  labels: {
+    en: [
+      "Read the medication name, strength, dosage form, route and storage instructions from the original packaging. Check expiration and any shorter beyond-use time after opening or mixing under local policy. The amount per tablet or per millilitre is different from total amount in a strip, bottle or vial.",
+      "Read units before calculating. A simulation label of 125 mg per 5 mL represents 25 mg per mL. A training order for 50 mg requires 2 mL. Verify in reverse by multiplying 2 mL by 25 mg/mL to recover 50 mg. Select an approved measuring device with suitable graduations. Real preparation also requires checking the order, product instructions and local rounding rules.",
+      "You find two bottles with the same name and different strengths. Separate them, compare both with the prescription and choose only the verified product. If a label is damaged or a prepared item cannot be identified, set it aside and obtain a verified replacement.",
+      "For label questions, distinguish strength, total quantity and prescribed dose. Include units in the calculation and check the answer against the original concentration."
+    ],
+    ar: [
+      "اقرأ اسم الدواء والقوة والشكل الصيدلاني وطريق الإعطاء وتعليمات التخزين من العبوة الأصلية. تحقّق من انتهاء الصلاحية وأي مدة أقصر للاستعمال بعد الفتح أو الخلط حسب السياسة. تختلف كمية الدواء في القرص أو الملليلتر عن الكمية الكلية في الشريط أو العبوة أو القارورة.",
+      "اقرأ الوحدات قبل الحساب. بطاقة محاكاة بقوة 125 mg لكل 5 mL تعادل 25 mg لكل 1 mL. يحتاج أمر تدريبي مقداره 50 mg إلى 2 mL. تحقّق عكسيًا بضرب 2 mL في 25 mg/mL لتحصل على 50 mg. اختر أداة قياس معتمدة بتدرّج مناسب. يتطلب التحضير الفعلي أيضًا مراجعة الأمر وتعليمات المنتج وقواعد التقريب المحلية.",
+      "وجدت عبوتين تحملان الاسم نفسه بقوتين مختلفتين. افصلهما وقارنهما بالوصفة ولا تستخدم سوى المستحضر المتحقق منه. عند تلف البطاقة أو تعذر تحديد مستحضر محضّر، اعزله وأحضر بديلًا موثوقًا.",
+      "في أسئلة البطاقات، ميّز القوة والكمية الكلية والجرعة الموصوفة. اكتب الوحدات في الحساب وطابق الإجابة مع التركيز الأصلي."
+    ]
+  },
+  medunits: {
+    en: [
+      "Mass and volume describe different quantities. Grams, milligrams and micrograms measure mass. Millilitres measure volume. Conversion between mass and volume requires a concentration. One gram equals 1,000 milligrams, and one milligram equals 1,000 micrograms. Units of biological activity are product-specific and cannot be converted into milligrams without product information.",
+      "Write units at each step and cancel matching units. In a simulation, the order is 0.25 g and the product contains 125 mg per tablet. Convert 0.25 g to 250 mg. Then 250 mg divided by 125 mg per tablet gives 2 tablets. Confirm by multiplying 2 tablets by 125 mg per tablet. Use a leading zero before decimal amounts below one and avoid trailing zeros.",
+      "In another simulation, a solution order specifies 12 mg and the label reads 4 mg/mL. The required volume is 3 mL. If a calculation gives 30 mL, stop, compare the magnitude with the label and repeat using a second method. Follow local requirements for independent checks before real administration.",
+      "Check the desired answer unit, the conversion factor, the concentration and the reverse calculation. Never guess at an ambiguous unit or decimal."
+    ],
+    ar: [
+      "تصف الكتلة والحجم كميتين مختلفتين. يقيس الغرام والملّيغرام والميكروغرام الكتلة، ويقيس الملليلتر الحجم. يتطلب التحويل بين الكتلة والحجم معرفة التركيز. الغرام الواحد يساوي 1,000 ملّيغرام والملّيغرام الواحد يساوي 1,000 ميكروغرام. تخص وحدات النشاط الحيوي كل مستحضر ولا يمكن تحويلها إلى ملّيغرام دون معلومات المنتج.",
+      "اكتب الوحدة في كل خطوة واختصر الوحدات المتطابقة. في محاكاة، الجرعة 0.25 g ويحتوي القرص على 125 mg. حوّل 0.25 g إلى 250 mg. ثم اقسم 250 mg على 125 mg لكل قرص لتحصل على قرصين. تحقّق بضرب قرصين في 125 mg للقرص. استخدم صفرًا قبل الفاصلة للقيم الأقل من واحد وتجنّب الأصفار الزائدة بعد الفاصلة.",
+      "في محاكاة أخرى، يحدّد الأمر 12 mg والعبوة بتركيز 4 mg/mL. الحجم المطلوب 3 mL. إذا أعطاك الحساب 30 mL، فتوقّف وقارن مقدار الناتج مع البطاقة وأعد الحساب بطريقة ثانية. اتبع متطلبات التحقق المستقل المحلية قبل الإعطاء الفعلي.",
+      "تحقّق من وحدة الناتج وعامل التحويل والتركيز والحساب العكسي. لا تخمّن وحدة أو فاصلة عشرية مبهمة."
+    ]
+  },
+  medforms: {
+    en: [
+      "Tablets, capsules, liquids, patches and other forms deliver medicine in different ways. Modified-release products release drug over time and gastro-resistant forms protect the drug or stomach during transit. Crushing or opening a product can change delivery, expose staff to drug powder or cause the dose to be lost.",
+      "Check the exact product and manufacturer instructions, with pharmacy input as needed. Some capsules may be opened under specific instructions even when their contents cannot be crushed. A scored tablet is not automatically suitable for every split dose. For oral liquids, use the required measuring device and shake a suspension only when its instructions specify it.",
+      "A patient with a feeding tube has a modified-release tablet due. Pause, confirm tube compatibility and consult the supervising nurse and pharmacy about a suitable prescription. Record the issue and the agreed action rather than changing the form yourself.",
+      "Identify the release properties and authorized administration method before splitting, crushing, opening or giving a medicine through a tube."
+    ],
+    ar: [
+      "توصّل الأقراص والكبسولات والسوائل واللصقات وغيرها الدواء بطرق مختلفة. تطلق المستحضرات معدّلة التحرر الدواء بمرور الوقت وتحمي الأشكال المقاومة لعصارة المعدة الدواء أو المعدة أثناء العبور. قد يغيّر السحق أو الفتح طريقة التحرر أو يعرّض العاملين لمسحوق الدواء أو يؤدي إلى فقد جزء من الجرعة.",
+      "راجع المستحضر الدقيق وتعليمات الشركة واستشر الصيدلية عند الحاجة. قد تُفتح بعض الكبسولات وفق تعليمات محددة حتى إذا تعذر سحق محتوياتها. لا يعني وجود خط على القرص أنه يصلح لكل جرعة مقسومة. استخدم أداة القياس المطلوبة للسوائل الفموية ورجّ المعلّق إذا نصت تعليماته على ذلك.",
+      "حلّ موعد قرص معدّل التحرر لمريض لديه أنبوب تغذية. توقّف وتحقّق من التوافق مع الأنبوب واستشر الممرض المشرف والصيدلية بشأن وصفة مناسبة. وثّق المشكلة والإجراء المتفق عليه دون تغيير الشكل من تلقاء نفسك.",
+      "حدّد خصائص التحرر وطريقة الإعطاء المعتمدة قبل التقسيم أو السحق أو الفتح أو الإعطاء عبر أنبوب."
+    ]
+  },
+  allergy: {
+    en: [
+      "A predictable adverse effect, such as nausea with some medicines, can occur without an allergic mechanism. A drug allergy involves an immune reaction and may present with hives, swelling, respiratory symptoms or other manifestations. The absence of rash does not rule out anaphylaxis. Document the reported reaction precisely and avoid deciding independently that the allergy label can be removed.",
+      "Ask for the suspected medicine, timing, symptoms, treatment received and whether the patient subsequently tolerated it. Compare the history with the chart and confirm discrepancies before giving a dose. Record the drug and what happened rather than a vague entry such as “unable to tolerate.” Communicate uncertainty to the team.",
+      "After a medicine, a patient develops wheezing and lip swelling. Activate emergency help and alert the supervising nurse immediately. Follow the local anaphylaxis pathway within your training. Report the product, route, time and symptoms so the team can assess and treat promptly.",
+      "Distinguish an expected effect from a suspected allergy using the history. Escalate breathing or circulatory symptoms after exposure immediately."
+    ],
+    ar: [
+      "قد يحدث أثر جانبي متوقّع مثل الغثيان مع بعض الأدوية دون آلية تحسسية. تنطوي حساسية الدواء على تفاعل مناعي وقد تظهر بشرى أو تورّم أو أعراض تنفسية أو مظاهر أخرى. لا يستبعد غياب الطفح التأق. وثّق التفاعل المبلغ عنه بدقة وتجنّب حذف تسجيل الحساسية بقرار منفرد.",
+      "اسأل عن الدواء المشتبه به والتوقيت والأعراض والعلاج وما إذا تحمّله المريض لاحقًا. قارن القصة بالسجل واستوضح التعارض قبل الجرعة. وثّق الدواء وما حدث بدلًا من إدخال مبهم مثل «لم يتحمّله». أبلغ الفريق عند عدم اليقين.",
+      "ظهر أزيز وتورّم في الشفة بعد إعطاء دواء. فعّل الاستجابة الطارئة وأبلغ المشرف فورًا. اتبع مسار التأق المحلي ضمن تدريبك. أبلغ باسم المستحضر وطريق الإعطاء وتوقيته والأعراض ليتمكن الفريق من التقييم والعلاج سريعًا.",
+      "ميّز الأثر المتوقع عن الحساسية المشتبه بها بمراجعة القصة. صعّد فورًا عند ظهور أعراض تنفسية أو دورانية بعد التعرض."
+    ]
+  },
+  prn: {
+    en: [
+      "An as-needed order specifies a medicine for a defined indication. Check the current symptom and severity, previous doses and response, minimum dosing interval and maximum permitted amount. Include other orders that contain the same active ingredient. Review contraindications, observation requirements and the patient’s preferences before deciding with the supervising nurse.",
+      "Document the indication and baseline assessment when giving an authorized PRN dose. Reassess after the interval appropriate to the route and medicine. Record the symptom response and adverse effects. Frequent requests, poor response or worsening symptoms can point to a need for reassessment of the underlying problem and care plan.",
+      "A patient requests another pain medicine before the next dose is eligible. Check when the dose was actually given and reassess the pain and associated symptoms. Report inadequate relief and discuss available options with the supervising nurse. Keep checking for signs of a new complication.",
+      "A request alone does not establish safety. Assess indication, timing, cumulative dose and response, and document what happened."
+    ],
+    ar: [
+      "يحدد أمر الدواء عند الحاجة دواءً لداعٍ معين. تحقّق من العرض الحالي وشدته والجرعات السابقة والاستجابة والفاصل الأدنى والكمية القصوى المسموحة. أدرج الأوامر الأخرى ذات المادة الفعالة نفسها. راجع موانع الاستعمال ومتطلبات المراقبة وتفضيلات المريض قبل اتخاذ القرار مع المشرف.",
+      "وثّق دواعي الإعطاء والتقييم الأساسي عند إعطاء جرعة مصرح بها عند الحاجة. أعد التقييم بعد المدة المناسبة للطريق والدواء. سجّل استجابة العرض والآثار الضارة. قد تشير الطلبات المتكررة أو ضعف الاستجابة أو تدهور الأعراض إلى الحاجة لإعادة تقييم السبب وخطة الرعاية.",
+      "طلب المريض مسكنًا آخر قبل حلول الوقت المسموح للجرعة التالية. راجع موعد الإعطاء الفعلي وأعد تقييم الألم والأعراض المصاحبة. أبلغ عن عدم كفاية التسكين وناقش الخيارات مع المشرف. واصل تقييم علامات المضاعفات الجديدة.",
+      "لا يكفي الطلب لإثبات السلامة. قيّم الداعي والفاصل والجرعة التراكمية والاستجابة ووثّق ما حدث."
+    ]
+  },
+  antibiotic: {
+    en: [
+      "Antibiotics treat susceptible bacteria. Choice depends on the suspected site and organism, illness severity, allergy history, local resistance and patient factors such as kidney function. Initial treatment may precede organism identification. Culture and susceptibility findings can help the prescriber adjust therapy. Collection timing should follow the order and local protocol, particularly when urgent treatment is due.",
+      "Before administration verify allergy history, exact product and route, scheduled time, and required monitoring. Observe for response, intolerance and new diarrhea or rash. Severe breathing difficulty or swelling after a dose requires emergency escalation. Explain prescribed use and why antibiotics should never be shared, saved for future illness or taken for viral colds.",
+      "A culture report appears after treatment starts. Confirm that the team has seen the result and communicate changes in temperature, symptoms or other observations. Continue according to the authorized plan while seeking clarification about any proposed change.",
+      "Know the indication and monitoring plan. A positive result needs clinical interpretation, and treatment changes require an authorized order."
+    ],
+    ar: [
+      "تعالج المضادات الحيوية البكتيريا الحساسة لها. يعتمد الاختيار على موضع العدوى والعامل المشتبه به والشدة والحساسية والمقاومة المحلية وعوامل مثل وظيفة الكلى. قد يبدأ العلاج قبل تحديد العامل. تساعد نتائج الزرع والحساسية الواصف على تعديل العلاج. اتبع الأمر والبروتوكول المحلي في توقيت أخذ العينات، وخصوصًا عندما يحين علاج عاجل.",
+      "قبل الإعطاء راجع تاريخ الحساسية والمستحضر والطريق والموعد والمراقبة المطلوبة. لاحظ الاستجابة وعدم التحمّل والإسهال أو الطفح الجديد. تتطلب صعوبة التنفس الشديدة أو التورم بعد الجرعة تصعيدًا طارئًا. اشرح الالتزام بالوصفة وتجنّب مشاركة المضاد أو تخزينه لمرض لاحق أو استخدامه للزكام الفيروسي.",
+      "ظهرت نتيجة الزرع بعد بدء العلاج. تأكّد من اطلاع الفريق عليها وأبلغ عن تغير الحرارة أو الأعراض أو الملاحظات الأخرى. واصل وفق الخطة المعتمدة واستوضح أي تعديل مقترح.",
+      "اعرف دواعي الاستعمال وخطة المراقبة. تحتاج النتيجة الإيجابية إلى تفسير سريري ويتطلب تعديل العلاج أمرًا معتمدًا."
+    ]
   }
 };
 
