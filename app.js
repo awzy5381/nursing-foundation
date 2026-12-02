@@ -128,7 +128,9 @@ function makeEducationalVisual(l){
  let attemptedRemote=false;
  img.addEventListener('error',()=>{if(!attemptedRemote){attemptedRemote=true;img.src=item.src;return;}img.hidden=true;failure.hidden=false;});
  img.addEventListener('load',()=>{failure.hidden=true;img.hidden=false;});
- fig.append(img,failure,caption);img.src=item.local;
+ const zoom=el('button',undefined,'image-zoom');zoom.type='button';zoom.setAttribute('aria-label','Enlarge picture');zoom.setAttribute('aria-expanded','false');zoom.append(img);
+ zoom.addEventListener('click',()=>{const open=fig.classList.toggle('image-expanded');zoom.setAttribute('aria-expanded',String(open));zoom.setAttribute('aria-label',open?'Shrink picture':'Enlarge picture');});
+ fig.append(zoom,failure,caption);img.src=item.local;
  return fig;
 }
 function makeGeneratedVisual(l){
