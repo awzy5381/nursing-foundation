@@ -1521,6 +1521,104 @@ const curriculum = {
       "أظهر السجل تقديم الإفطار لكن الصينية عادت شبه كاملة. وثّق المدخول الفعلي واسأل عن العوائق وأبلغ عن تكرار الانخفاض. نسّق المساعدة المناسبة أو إعادة التقييم.",
       "تقديم الصينية لا يقيس المدخول. سجّل الكميات وسبب ضعف المدخول عند معرفته."
     ]
+  },
+  preop: {
+    en: [
+      "Verify identity, planned operation and site against the schedule and chart, using the local checklist. Confirm that consent documentation is present and communicate unanswered questions to the responsible clinician. Check allergies, the actual last food and drink, and medication instructions. Report conflicting information before transfer.",
+      "Review baseline observations, required tests, skin preparation and assistive devices. The team verifies site marking and other checklist items under facility policy. Explain what happens next and document the checks already performed and those still outstanding.",
+      "The patient says they drank a milky beverage after the permitted time. Record what and when, notify the surgical or anesthesia team and await their decision. Avoid assuming the patient is ready because the list says fasting.",
+      "Preparation includes reconciliation of information, confirmation of readiness and escalation of discrepancies."
+    ],
+    ar: [
+      "تحقّق من الهوية والعملية والموضع بمطابقتها مع الجدول والسجل باستخدام القائمة المحلية. تأكّد من وجود توثيق الموافقة وأحل الأسئلة المعلقة إلى المسؤول. راجع الحساسية وآخر ما تناوله المريض فعلًا وتعليمات الدواء. أبلغ عن التعارض قبل النقل.",
+      "راجع العلامات الأساسية والفحوص المطلوبة وتحضير الجلد والوسائل المساعدة. يتحقق الفريق من علامة الموضع وبنود القائمة حسب السياسة. اشرح الخطوة التالية ووثّق الفحوص المنجزة والباقية.",
+      "قال المريض إنه شرب شرابًا بالحليب بعد الوقت المسموح. سجّل النوع والوقت وأبلغ فريق الجراحة أو التخدير وانتظر قراره. تجنّب افتراض الجاهزية لأن القائمة تذكر الصيام.",
+      "يشمل التحضير مطابقة المعلومات وتأكيد الجاهزية وتصعيد التعارض."
+    ]
+  },
+  postop: {
+    en: [
+      "Receive handover about the procedure and anesthesia, blood loss, analgesia, fluids, drains and specific orders. Establish postoperative baseline observations and compare with preoperative status. Assess airway, breathing, circulation, consciousness, pain, nausea and the operative site in order of urgency.",
+      "Follow the scheduled observation plan and track changes. Confirm oxygen and fluid orders, support safe positioning and review any mobility restrictions. Look for new breathing problems, heavy bleeding, persistent hypotension, falling alertness or unexpectedly low urine output and escalate as indicated.",
+      "Shortly after transfer, a patient becomes clammy and tachycardic and the dressing becomes increasingly stained. Call for urgent review, report the trend and estimated bleeding, and reassess vital signs without delaying help.",
+      "Postoperative assessment combines trends, treatment history and the expected recovery for the specific procedure."
+    ],
+    ar: [
+      "تسلّم المعلومات عن العملية والتخدير وفقد الدم والمسكنات والسوائل والمصارف والأوامر الخاصة. حدّد العلامات الأساسية بعد الجراحة وقارنها بما قبلها. قيّم المجرى الهوائي والتنفس والدوران والوعي والألم والغثيان وموضع الجراحة حسب الأولوية.",
+      "اتبع جدول المراقبة وتابع التغيّرات. أكّد أوامر الأكسجين والسوائل وادعم الوضعية الآمنة وراجع قيود الحركة. تحرَّ اضطراب التنفس والنزف الغزير واستمرار انخفاض الضغط وتراجع اليقظة أو قلة البول غير المتوقعة وصعّد حسب الحاجة.",
+      "بعد النقل بقليل أصبح المريض متعرّقًا وبارد الجلد وتسارع نبضه واتّسعت بقعة الضماد. اطلب مراجعة عاجلة وأبلغ عن الاتجاه والنزف المقدّر وأعد تقييم العلامات دون تأخير المساعدة.",
+      "يجمع تقييم ما بعد الجراحة بين الاتجاهات والعلاج السابق والتعافي المتوقع للإجراء المحدد."
+    ]
+  },
+  dressings: {
+    en: [
+      "Review the procedure, dressing type and order before removing a postoperative dressing. Check the time of the last change and whether the initial dressing should remain in place. Obtain consent, gather supplies and use the required aseptic technique.",
+      "Observe edges, surrounding skin, drainage and discomfort. Protect the wound and the key dressing surface from contamination. Document dressing type, appearance, patient tolerance and follow-up. Seek review for spreading redness, increasing drainage or pain, fever or unexpected separation.",
+      "A patient’s incision separates during care. Protect the site according to local procedure, call for urgent surgical review and monitor the patient. Do not attempt to push exposed tissue back into the wound.",
+      "Changing a surgical dressing starts with checking the order, assessing the wound and protecting the key site."
+    ],
+    ar: [
+      "راجع الإجراء ونوع الضماد والأمر قبل إزالته. تحقّق من وقت آخر تغيير وهل يجب إبقاء الضماد الأول. اطلب الموافقة وجهّز المستلزمات واستخدم تقنية منع التلوث المطلوبة.",
+      "لاحظ الحواف والجلد المحيط والإفرازات والألم. احمِ موضع الجرح والوجه الملامس له من التلوث. وثّق نوع الضماد والمظهر والتحمل والمتابعة. اطلب مراجعة لانتشار الاحمرار أو زيادة الإفرازات أو الألم أو الحمى أو الانفصال غير المتوقع.",
+      "انفصل شق المريض أثناء العناية. احمِ الموضع حسب الإجراء المحلي واطلب مراجعة جراحية عاجلة وراقب المريض. لا تحاول إعادة النسيج الظاهر إلى الجرح.",
+      "يبدأ تغيير الضماد الجراحي بمراجعة الأمر وتقييم الجرح وحماية الموضع الحرج."
+    ]
+  },
+  drains: {
+    en: [
+      "A drain helps remove fluid or air from a surgical site. Check the type and ordered handling, whether gravity or suction is required and any limits on manipulation. Observe securement, insertion site, tubing and collection chamber without opening the system unnecessarily.",
+      "Record amount, appearance and the time interval for each drain separately. Compare with earlier findings. Report new leakage, dislodgement, sudden cessation with symptoms or increasing fresh blood. Empty or reset a system only as trained and directed.",
+      "Drain output becomes bright red and increases while the patient feels faint. Seek urgent help, record the amount and time and relay the observations. Check the line without clamping unless directed by protocol or the team.",
+      "Trend drainage by device and time. Device-specific orders govern suction, emptying and removal."
+    ],
+    ar: [
+      "يساعد المصرف على إزالة السوائل أو الهواء من موضع الجراحة. راجع النوع والتعامل الموصوف وما إذا كان يحتاج للجاذبية أو الشفط وأي حدود للمناولة. افحص التثبيت والموضع والأنبوب ووعاء التجميع دون فتح النظام بلا حاجة.",
+      "سجّل الكمية والمظهر والفترة لكل مصرف على حدة. قارن بما سبق وأبلغ عن التسرب أو الانخلاع أو التوقف المفاجئ مع أعراض أو ازدياد الدم الطازج. أفرغ النظام أو اضبطه فقط حسب التدريب والتوجيه.",
+      "أصبح المطروح دمًا أحمر فاتحًا وازداد مع شعور المريض بقرب الإغماء. اطلب مساعدة عاجلة وسجّل الكمية والوقت وأبلغ بالملاحظات. افحص الخط دون إغلاقه بالمشبك ما لم يوجّه البروتوكول أو الفريق بذلك.",
+      "تابع التصريف بحسب الجهاز والوقت. تحدد أوامر الجهاز الشفط والتفريغ والنزع."
+    ]
+  },
+  postmobility: {
+    en: [
+      "Early mobilization, when appropriate, supports recovery and reduces complications of immobility. Review operative restrictions, weight bearing, staff assistance and equipment. Assess alertness, pain, balance and symptoms before standing. Secure drains and IV lines and clear the route.",
+      "Progress gradually according to the plan, often from sitting to standing and short walking as tolerated. Check vital signs when required and document distance, assistance and tolerance. Provide help promptly for dizziness, weakness or new breathlessness.",
+      "After surgery a patient becomes dizzy at the bed edge. Pause, prevent a fall and return to a safe position with trained assistance. Report symptoms, relevant values and when they occurred before trying again.",
+      "Mobilize when the patient and plan allow. Assess before and during activity, and document the assistance required."
+    ],
+    ar: [
+      "تدعم الحركة المبكرة التعافي عند ملاءمتها وتقلل مضاعفات عدم الحركة. راجع قيود الجراحة وتحميل الوزن ومساعدة الطاقم والمعدات. قيّم اليقظة والألم والتوازن والأعراض قبل الوقوف. أمّن المصارف والخطوط وأخلِ المسار.",
+      "تدرّج حسب الخطة، من الجلوس إلى الوقوف والمشي القصير بحسب التحمل. قِس العلامات عند الطلب ووثّق المسافة والمساعدة والتحمل. قدّم المساعدة سريعًا عند الدوار أو الضعف أو ضيق النفس الجديد.",
+      "شعر مريض بعد الجراحة بالدوار عند حافة السرير. توقّف وامنع السقوط وأعده إلى وضع آمن بمساعدة مدربة. أبلغ عن الأعراض والقيم ذات الصلة وتوقيتها قبل المحاولة التالية.",
+      "حرّك المريض عندما تسمح حالته وخطته. قيّم قبل النشاط وأثناءه ووثّق المساعدة اللازمة."
+    ]
+  },
+  discharge: {
+    en: [
+      "Begin discharge planning early. Review medicines, activity, wound care, follow-up and any equipment or home support. Check transport, access to medicines and the ability to perform required tasks or contact help. Include a caregiver with patient permission where appropriate.",
+      "Use clear written and spoken instructions. Ask the patient to explain the plan in their own words and demonstrate key skills when relevant. Give specific instructions about which symptoms need routine contact, urgent clinical review or emergency help. Record gaps and who will address them.",
+      "A patient can describe wound care but cannot obtain replacement supplies. Resolve the practical barrier with the team before finalizing the plan and verify how the patient will get follow-up support.",
+      "Readiness includes understanding, ability and access. Confirm what the patient will actually do at home and whom they can contact."
+    ],
+    ar: [
+      "ابدأ التخطيط للخروج مبكرًا. راجع الأدوية والنشاط والعناية بالجرح والمتابعة وأي معدات أو دعم منزلي. تحقّق من النقل والوصول للأدوية والقدرة على أداء المهام أو طلب المساعدة. أشرك مقدم الرعاية بإذن المريض عند الاقتضاء.",
+      "قدّم تعليمات مكتوبة وشفهية واضحة. اطلب من المريض شرح الخطة بكلماته وإظهار المهارات المهمة عند الحاجة. وضّح الأعراض التي تستدعي اتصالًا اعتياديًا أو تقييمًا عاجلًا أو طوارئ. سجّل الفجوات ومن سيعالجها.",
+      "يستطيع المريض شرح رعاية الجرح لكنه لا يستطيع الحصول على المستلزمات البديلة. عالج العائق مع الفريق قبل اعتماد الخطة وتحقق من طريق الحصول على دعم المتابعة.",
+      "تشمل الجاهزية الفهم والقدرة وتوفر الموارد. أكّد ما سيفعله المريض فعلًا في المنزل ومن يمكنه الاتصال به."
+    ]
+  },
+  surgerycomfort: {
+    en: [
+      "Assess pain, nausea, positioning, temperature and the effect of symptoms on breathing and movement. Compare with expected recovery and reassess after prescribed treatment. Offer approved repositioning, warmth or support during movement, and explain how to request help early.",
+      "Follow the medication and observation plan, checking sedation and breathing after opioids according to policy. New severe pain, pain out of proportion to expectations or pain with unstable observations requires assessment for complications.",
+      "A patient reports worsening pain despite analgesia and feels dizzy. Check observations and the surgical site within your role and seek prompt review rather than repeating an unapproved dose.",
+      "Evaluate comfort by function as well as symptom rating. Document what improved and what needs escalation."
+    ],
+    ar: [
+      "قيّم الألم والغثيان والوضعية والحرارة وأثر الأعراض على التنفس والحركة. قارن بالتعافي المتوقع وأعد التقييم بعد العلاج الموصوف. قدّم تغيير الوضعية أو الدفء أو دعم الحركة حسب المسموح واشرح كيفية طلب المساعدة مبكرًا.",
+      "اتبع خطة الدواء والمراقبة وافحص التهدئة والتنفس بعد الأفيونات حسب السياسة. يستدعي الألم الشديد الجديد أو غير المتناسب مع المتوقع أو المصحوب بعلامات غير مستقرة تقييم المضاعفات.",
+      "أبلغ مريض عن تزايد الألم رغم المسكن وشعر بالدوار. راجع العلامات وموضع الجراحة ضمن دورك واطلب مراجعة سريعة بدل تكرار جرعة غير مصرح بها.",
+      "قيّم الراحة بالوظيفة إلى جانب درجة العرض. وثّق ما تحسّن وما يتطلب التصعيد."
+    ]
   }
 };
 

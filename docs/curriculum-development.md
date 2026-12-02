@@ -6,10 +6,10 @@ Base commit `294a3c2`. The [baseline inventory](curriculum-inventory.json) recor
 | --- | ---: | ---: | ---: |
 | Year 1 | 44 | 44 | 0 |
 | Year 2 | 64 | 64 | 0 |
-| Year 3 | 46 | 0 | 46 |
+| Year 3 | 46 | 7 | 39 |
 | Year 4 | 29 | 0 | 29 |
 | New graduate | 18 | 0 | 18 |
-| Total | 201 | 108 | 93 |
+| Total | 201 | 115 | 86 |
 
 The original median is 104 words across the introduction, teaching points, example, application and safety text. The first batch covers all 14 existing anatomy and physiology lessons. Their combined baseline and expanded English text is 252–320 words per lesson. Each receives bilingual structure, physiology, supervised clinical application and exam review. Existing figures and lesson questions remain in place.
 
@@ -33,10 +33,12 @@ The Year 2 resuscitation batch expands all nine existing BLS lessons, including 
 
 The final Year 2 drafting batch covers medications, wounds, oxygen, vascular and urinary access, nutrition and feeding. All 64 existing Year 2 lessons now have expanded drafts in English and Arabic.
 
+The first Year 3 batch expands seven perioperative lessons, covering preparation, postoperative observations, dressing and drain care, early mobility, discharge and comfort.
+
 ## Remaining work
 
 - Audit depth and evidence for each unexpanded lesson and identify gaps across the four years and graduate pathway.
-- Expand 93 existing lessons and add approximately 149–199 new lessons to reach 350–400. Ship corresponding Arabic text with each lesson.
+- Expand 86 existing lessons and add approximately 149–199 new lessons to reach 350–400. Ship corresponding Arabic text with each lesson.
 - Verify medication, dosing, emergency, transfusion, resuscitation, pediatric and maternity teaching against current sources and local policy boundaries.
 - Verify current images and add missing visual explanations where justified.
 - Complete packaged-media browser checks and the end-to-end SNLE regression suite before preparing a release candidate.

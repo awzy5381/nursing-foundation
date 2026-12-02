@@ -1014,12 +1014,12 @@
     "subject": "surgical",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 130,
+    "arabicExpansion": true,
     "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK143244/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "perioperative nursing expansion drafted"
   },
   {
     "id": "postop",
@@ -1028,12 +1028,12 @@
     "subject": "surgical",
     "baselineWords": 116,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/medical-surgical-nursing/pages/27-4-postoperative-nursing-care-plan",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "perioperative nursing expansion drafted"
   },
   {
     "id": "dressings",
@@ -1042,12 +1042,12 @@
     "subject": "surgical",
     "baselineWords": 105,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "perioperative nursing expansion drafted"
   },
   {
     "id": "drains",
@@ -1056,12 +1056,12 @@
     "subject": "surgical",
     "baselineWords": 100,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 127,
+    "arabicExpansion": true,
     "reference": "https://www.cuh.nhs.uk/patient-information/going-home-with-a-j-vac-wound-drain-after-surgery/",
     "previousClinicalReview": "partial-reference-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "perioperative nursing expansion drafted"
   },
   {
     "id": "postmobility",
@@ -1070,12 +1070,12 @@
     "subject": "surgical",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 124,
+    "arabicExpansion": true,
     "reference": "https://openstax.org/books/clinical-nursing-skills/pages/25-2-physical-assessment",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "perioperative nursing expansion drafted"
   },
   {
     "id": "discharge",
@@ -1084,12 +1084,12 @@
     "subject": "surgical",
     "baselineWords": 121,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 135,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/patient-safety/patients-families/engagingfamilies/strategy4/index.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "perioperative nursing expansion drafted"
   },
   {
     "id": "chain",
@@ -2330,12 +2330,12 @@
     "subject": "surgical",
     "baselineWords": 98,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 116,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/ng180/chapter/Recommendations",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "perioperative nursing expansion drafted"
   },
   {
     "id": "play",
