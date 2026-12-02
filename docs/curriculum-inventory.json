@@ -188,12 +188,12 @@
     "subject": "shift",
     "baselineWords": 106,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 128,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "priorities",
@@ -398,12 +398,12 @@
     "subject": "shift",
     "baselineWords": 113,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 112,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "falls",
@@ -412,12 +412,12 @@
     "subject": "shift",
     "baselineWords": 114,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 127,
+    "arabicExpansion": true,
     "reference": "https://www.nice.org.uk/guidance/QS86/chapter/Quality-statement-4-Checks-for-injury-after-an-inpatient-fall",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "team",
@@ -426,12 +426,12 @@
     "subject": "shift",
     "baselineWords": 111,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 112,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "reflection",
@@ -1630,12 +1630,12 @@
     "subject": "medication",
     "baselineWords": 113,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 131,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/patient-safety/settings/hospital/match/chapter-3.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "prevention",
@@ -2078,12 +2078,12 @@
     "subject": "shift",
     "baselineWords": 98,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 118,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/guidance/preceptorship/",
     "previousClinicalReview": "partial-reference-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "workload",
@@ -2092,12 +2092,12 @@
     "subject": "shift",
     "baselineWords": 104,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 122,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "speakingup",
@@ -2106,12 +2106,12 @@
     "subject": "shift",
     "baselineWords": 95,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "incident",
@@ -2120,12 +2120,12 @@
     "subject": "shift",
     "baselineWords": 112,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 123,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/checklist4.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "wellbeing",
@@ -2134,12 +2134,12 @@
     "subject": "shift",
     "baselineWords": 96,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 119,
+    "arabicExpansion": true,
     "reference": "https://www.cdc.gov/niosh/bulletin/2020/fatigue-crisis.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "blood",
@@ -2470,12 +2470,12 @@
     "subject": "shift",
     "baselineWords": 99,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 125,
+    "arabicExpansion": true,
     "reference": "https://www.nmc.org.uk/standards/code/read-the-code-online/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "startshift",
@@ -2484,12 +2484,12 @@
     "subject": "shift",
     "baselineWords": 98,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 118,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "endshift",
@@ -2498,12 +2498,12 @@
     "subject": "shift",
     "baselineWords": 99,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 114,
+    "arabicExpansion": true,
     "reference": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "feedbacknew",
@@ -2512,12 +2512,12 @@
     "subject": "shift",
     "baselineWords": 92,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 113,
+    "arabicExpansion": true,
     "reference": "https://www.england.nhs.uk/long-read/national-preceptorship-framework-for-nursing/",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "bls-recognition",
@@ -2764,12 +2764,12 @@
     "subject": "codepractice",
     "baselineWords": 94,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 116,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "code-communication",
@@ -2778,12 +2778,12 @@
     "subject": "codepractice",
     "baselineWords": 96,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 126,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "code-quality",
@@ -2792,12 +2792,12 @@
     "subject": "codepractice",
     "baselineWords": 99,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 123,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   },
   {
     "id": "code-documentation",
@@ -2806,11 +2806,11 @@
     "subject": "codepractice",
     "baselineWords": 98,
     "baselineTeachingPoints": 3,
-    "englishWordsAdded": 0,
-    "arabicExpansion": false,
+    "englishWordsAdded": 118,
+    "arabicExpansion": true,
     "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care",
     "previousClinicalReview": "targeted-source-check",
     "previousImageStatus": "sourced-image",
-    "expansionStatus": "depth review pending"
+    "expansionStatus": "new graduate transition and resuscitation expansion drafted"
   }
 ]

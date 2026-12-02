@@ -2571,6 +2571,258 @@ const curriculum = {
       "عاد النبض بعد الإنعاش لكن الضغط ظل منخفضًا. أبلغ سريعًا وادعم إعادة التقييم وجهّز الدعم الدوراني الموصوف. أبقِ المعدات جاهزة إذا تكرر التوقف.",
       "تمثل عودة الدوران انتقالًا إلى رعاية حرجة مستمرة. أعد التقييم وقدم تسلسلًا زمنيًا دقيقًا."
     ]
+  },
+  "documentation": {
+    en: [
+      "Write a timely account that another clinician can use. Include the date and time, relevant assessment findings, care provided, patient response and next action. Attribute information to its source. For example, distinguish a patient’s report of dizziness from a measured blood pressure.",
+      "Use approved abbreviations and the authorized record. Record whom you notified and when. If entering information later, identify it as a late entry and include the actual event time if known. Correct errors through the approved process so the original record remains traceable.",
+      "A patient reports dizziness while standing. Record the position, reported symptoms, observations, assistance provided and who will reassess. Avoid copying yesterday’s mobility assessment as if it were current.",
+      "A useful entry answers what changed, what was done and who owns the next action."
+    ],
+    ar: [
+      "اكتب توثيقًا في الوقت المناسب يمكن لممارس آخر استخدامه. اذكر التاريخ والوقت والنتائج المهمة والرعاية المقدمة واستجابة المريض والإجراء التالي. انسب المعلومات لمصدرها، مثل التفريق بين دوار أبلغ عنه المريض وضغط مقاس.",
+      "استخدم الاختصارات المعتمدة والسجل المصرح به. سجّل من أبلغته ومتى. عند الإدخال المتأخر حدّده كذلك واذكر وقت الحدث الفعلي إن عُرف. صحّح الأخطاء بالإجراء المعتمد مع الحفاظ على إمكانية تتبع الأصل.",
+      "أبلغ مريض عن دوار عند الوقوف. سجّل الوضعية والأعراض المبلغ عنها والقياسات والمساعدة المقدمة ومن سيعيد التقييم. تجنّب نسخ تقييم حركة الأمس على أنه حالي.",
+      "يوضح التوثيق المفيد ما تغيّر وما تم ومن سيتولى الإجراء التالي."
+    ]
+  },
+  "handover": {
+    en: [
+      "Begin with identifiers, acuity and the immediate concern. Summarize the relevant diagnosis, baseline, current support and recent changes. Use the unit’s structured format and include the action list and contingencies for deterioration.",
+      "Specify who owns each pending result or treatment and when it is due. Allow questions and ask the receiver to summarize critical actions. Use an authorized channel and protect privacy. Update the receiving nurse promptly if the patient changes before transfer.",
+      "A patient has an urgent repeat blood test pending. Give the collection time, reason for repeating, expected reporting window and escalation criteria. Confirm who will check it after handover.",
+      "Handover transfers responsibility. Explicitly name the action, owner and timeframe."
+    ],
+    ar: [
+      "ابدأ بالمعرّفات وحدّة الحالة والقلق المباشر. لخّص التشخيص المهم والحالة الأساسية والدعم الحالي والتغيرات الأخيرة. استخدم النموذج المنظّم للوحدة وأدرج الإجراءات والخطة عند التدهور.",
+      "حدّد المسؤول عن كل نتيجة أو علاج معلّق والوقت المطلوب. أتح الأسئلة واطلب من المتلقي تلخيص الإجراءات الحرجة. استخدم قناة معتمدة واحمِ الخصوصية. حدّث الممرض المستلم سريعًا إذا تغيّرت الحالة قبل النقل.",
+      "لدى مريض فحص دم عاجل مكرر ونتيجته معلقة. اذكر وقت الجمع وسبب الإعادة والوقت المتوقع للنتيجة ومعايير التصعيد. أكّد من سيتحقق منها بعد التسليم.",
+      "ينقل التسليم المسؤولية. حدّد الإجراء والمسؤول والوقت بوضوح."
+    ]
+  },
+  "falls": {
+    en: [
+      "Call for assistance and assess responsiveness, airway, breathing, circulation and possible injury. Ask about head impact, pain and loss of consciousness if the patient can respond. Avoid moving a patient with a possible fracture or spinal injury before trained assessment unless immediate danger requires it.",
+      "Follow the local post-fall pathway for observations, head injury assessment and documentation. Identify relevant medicines such as anticoagulants and recent symptoms. Record the circumstances and update prevention measures after clinical review.",
+      "An anticoagulated patient is found on the floor and cannot recall whether they hit their head. Seek urgent clinical assessment, report the uncertainty and medicine details and monitor according to the pathway.",
+      "After a fall, assess injury and deterioration before routine prevention work. Communicate what is known and what remains uncertain."
+    ],
+    ar: [
+      "اطلب المساعدة وقيّم الاستجابة ومجرى الهواء والتنفس والدوران والإصابة المحتملة. اسأل عن ارتطام الرأس والألم وفقد الوعي إن أمكن. تجنّب تحريك من يُحتمل أن لديه كسرًا أو إصابة بالعمود الفقري قبل التقييم المدرّب ما لم يقتضِ خطر فوري ذلك.",
+      "اتبع مسار ما بعد السقوط المحلي للقياسات وتقييم إصابة الرأس والتوثيق. حدّد الأدوية المهمة كمضادات التخثر والأعراض الحديثة. سجّل الظروف وحدّث الوقاية بعد المراجعة السريرية.",
+      "وُجد مريض يتناول مضاد تخثر على الأرض ولا يتذكر ارتطام رأسه. اطلب تقييمًا عاجلًا وأبلغ عن عدم اليقين والدواء وراقب حسب المسار.",
+      "بعد السقوط قيّم الإصابة والتدهور قبل الوقاية الروتينية. انقل ما هو معلوم وما بقي غير مؤكد."
+    ]
+  },
+  "team": {
+    en: [
+      "Clarify each person’s role and the immediate patient goal. Share relevant observations with the appropriate clinician and confirm that urgent information was received. Use closed-loop communication for time-sensitive tasks. Ask for clarification when responsibility or instructions are unclear.",
+      "When requesting assistance, state the task, skills required, timeframe and when to report back. Check the outcome and retain accountability for work within your role. Involve the patient and relevant professionals when the plan crosses disciplines.",
+      "A mobility plan appears to conflict with a new postoperative restriction. Pause the transfer, verify the current order and coordinate clarification with the nurse and rehabilitation team before resuming.",
+      "Effective teamwork makes responsibilities, decision authority and follow-up clear."
+    ],
+    ar: [
+      "وضّح دور كل شخص والهدف المباشر للمريض. شارك الملاحظات المهمة مع الممارس المناسب وتأكد من وصول المعلومات العاجلة. استخدم التواصل مغلق الحلقة في المهام المرتبطة بالوقت. اطلب الاستيضاح عند غموض المسؤولية أو التعليمات.",
+      "عند طلب المساعدة حدّد المهمة والمهارة المطلوبة والإطار الزمني وموعد الرد. راجع النتيجة واحتفظ بالمسؤولية عما يقع ضمن دورك. أشرك المريض والتخصصات المعنية عندما تتقاطع أدوارها.",
+      "بدت خطة الحركة متعارضة مع قيد جديد بعد الجراحة. أوقف النقل وتحقق من الأمر الحالي ونسّق التوضيح مع الممرض وفريق التأهيل قبل الاستئناف.",
+      "يوضح العمل الجماعي المسؤوليات وصلاحية القرار والمتابعة."
+    ]
+  },
+  "medrecon": {
+    en: [
+      "Build the best available medication history using the patient’s account and other reliable sources, such as bottles, dispensing records or prior lists. Include prescribed and nonprescription products, strengths, routes, schedules and what the patient actually takes. Record the last dose when relevant.",
+      "Compare the history against active orders at transitions. Flag omissions, duplicates, unexplained changes and differences in strength or timing. Ask the responsible clinician or pharmacist to resolve them. Record what was confirmed, what remains uncertain and who will follow up.",
+      "A patient uses a different insulin concentration from the admission list. Pause preparation of the unclear dose, verify the actual product and schedule, and escalate the discrepancy promptly. Continue the authorized monitoring plan.",
+      "Reconciliation compares sources and resolves discrepancies. The verified list supports, but does not itself authorize, administration."
+    ],
+    ar: [
+      "اجمع أفضل تاريخ دوائي متاح من المريض ومصادر موثوقة أخرى كالعبوات وسجلات الصرف والقوائم السابقة. أدرج الأدوية الموصوفة وغير الموصوفة والقوة والطريق والجدول وما يتناوله فعليًا. سجّل آخر جرعة عند الحاجة.",
+      "قارن التاريخ بالأوامر السارية عند انتقال الرعاية. أبرز السهو والتكرار والتغير غير المفسر واختلاف القوة أو التوقيت. اطلب من الممارس المسؤول أو الصيدلي حلها. وثّق ما تأكّد وما بقي غير واضح ومن سيتابع.",
+      "يستخدم مريض تركيز إنسولين مختلفًا عن قائمة الدخول. أوقف تحضير الجرعة المبهمة وتحقق من المستحضر والجدول وصعّد التعارض سريعًا. واصل خطة المراقبة المعتمدة.",
+      "تقارن المطابقة المصادر وتحلّ التعارضات. تدعم القائمة المتحققة الإعطاء، ويبقى الأمر المعتمد لازمًا."
+    ]
+  },
+  "orientation": {
+    en: [
+      "Find the person supervising your first shifts and review how the unit allocates patients and escalates concerns. Locate emergency equipment, contacts, infection prevention supplies and medication policies. Confirm how to access records and which tasks require competency confirmation.",
+      "Set a manageable assignment with the preceptor. Ask how to cover breaks, access pharmacy and obtain support when staffing or workload changes. Confirm key instructions in your own words and identify one goal for the shift.",
+      "The ward uses a pump model you have never handled. Inform the preceptor and arrange supervised training before using it independently. Know whom to call if the pump alarms while you are providing care.",
+      "Local orientation includes systems, equipment, escalation and boundaries of practice."
+    ],
+    ar: [
+      "حدّد المشرف على المناوبات الأولى وراجع كيفية توزيع المرضى وتصعيد المخاوف. اعرف مواقع معدات الطوارئ وجهات الاتصال ومستلزمات الوقاية وسياسات الأدوية. تحقّق من الوصول للسجل والمهام التي تستلزم إثبات الكفاءة.",
+      "اتفق مع المرشد على تكليف يمكن إدارته. اسأل عن تغطية الاستراحات والوصول للصيدلية والحصول على الدعم إذا تغيّر الطاقم أو العبء. أعد التعليمات الأساسية بكلماتك وحدد هدفًا للمناوبة.",
+      "تستخدم الوحدة مضخة لم تستعمل طرازها من قبل. أبلغ المرشد ورتّب تدريبًا تحت الإشراف قبل الاستخدام المستقل. اعرف جهة الاتصال إذا أطلقت المضخة إنذارًا أثناء الرعاية.",
+      "تشمل التهيئة المحلية الأنظمة والمعدات والتصعيد وحدود الممارسة."
+    ]
+  },
+  "workload": {
+    en: [
+      "At the start of the shift, list unstable patients, time-critical activities and tasks needing follow-up. Agree on cover with the charge nurse and check which tasks can be assigned to appropriately trained staff. Set checkpoints for reassessment and protect time for medication verification.",
+      "Reprioritize when a patient deteriorates or resources change. Raise workload risks early using specific examples and the time each action is needed. Document delays as required and hand over unfinished work explicitly.",
+      "Two scheduled treatments are due while a patient deteriorates. Activate appropriate help and ask the charge nurse to arrange cover for the treatments. Confirm who accepted each task and reassess your remaining priorities.",
+      "Escalate capacity limits before essential care is missed. Verify delegated work and communicate delays."
+    ],
+    ar: [
+      "في البداية حدّد المرضى غير المستقرين والمهام الحرجة زمنيًا وما يحتاج متابعة. اتفق على التغطية مع المسؤول وحدد ما يمكن إسناده إلى طاقم مدرّب. ضع نقاطًا لإعادة التقييم واحمِ وقت التحقق الدوائي.",
+      "أعد ترتيب الأولويات عند تدهور المريض أو تغير الموارد. ارفع مخاطر العبء مبكرًا بأمثلة محددة وتوقيت كل إجراء. وثّق التأخير حسب السياسة وسلّم العمل غير المكتمل بوضوح.",
+      "حان موعد علاجين أثناء تدهور مريض. فعّل المساعدة واطلب من المسؤول تغطية العلاجين. أكّد من قبل كل مهمة وأعد ترتيب بقية الأولويات.",
+      "صعّد محدودية القدرة قبل فوات الرعاية الأساسية. تحقّق من العمل المسند وأبلغ عن التأخير."
+    ]
+  },
+  "speakingup": {
+    en: [
+      "Voice a safety concern promptly and describe the immediate risk and the action you need. Use respectful, specific language. State clearly when a task should pause while a concern is checked. For urgent danger, follow the emergency or escalation pathway.",
+      "If the initial response does not address the concern, repeat it and escalate to the next responsible person. Record patient assessments and actions in the clinical record as appropriate and follow a separate safety reporting process when required.",
+      "You notice that a specimen label does not match the patient. Ask the team to pause, state the mismatch, and verify identity under policy. Escalate if someone intends to proceed without resolving it.",
+      "Speak early, describe the specific risk, request action and verify that the concern was addressed."
+    ],
+    ar: [
+      "اذكر قلق السلامة سريعًا وحدّد الخطر الفوري والإجراء المطلوب. استخدم عبارات محترمة ومحددة وبيّن متى يجب إيقاف المهمة للتحقق. عند الخطر العاجل اتبع مسار الطوارئ أو التصعيد.",
+      "إذا لم يعالج الرد الأول المشكلة فأعد طرحها وصعّد للمسؤول التالي. سجّل تقييمات المريض وإجراءاته في السجل عند الاقتضاء واتبع مسار بلاغ السلامة المنفصل عند اشتراطه.",
+      "لاحظت أن بطاقة العينة لا تطابق المريض. اطلب التوقف واذكر التعارض وتحقق من الهوية حسب السياسة. صعّد إذا كان هناك توجه للاستمرار دون حله.",
+      "تكلّم مبكرًا وصِف الخطر المحدد واطلب إجراءً وتحقق من معالجة القلق."
+    ]
+  },
+  "incident": {
+    en: [
+      "When an incident occurs, first protect the patient, assess for harm and obtain help. Write factual clinical notes with observations and care provided. Use the separate reporting system for incidents and near misses, according to policy. Preserve relevant information through authorized channels.",
+      "Describe what happened, when and under what conditions. Avoid speculation or assigning blame. Participate in review and disclosure within your role. Identify process changes and how the team will check whether they help.",
+      "A mislabeled supply is noticed before it reaches the patient. Remove it from use according to policy and report the near miss, including where it was found and what prevented harm.",
+      "Immediate care, clinical documentation and reporting serve different purposes. A near miss can reveal a process risk."
+    ],
+    ar: [
+      "عند وقوع حادث احمِ المريض أولًا وقيّم الضرر واطلب المساعدة. اكتب ملاحظات سريرية واقعية عن القياسات والرعاية. استخدم نظام الإبلاغ المنفصل للحوادث وشبه الحوادث حسب السياسة. احفظ المعلومات ذات الصلة عبر القنوات المعتمدة.",
+      "صِف ما حدث ومتى وفي أي ظروف. تجنّب الافتراضات وإلقاء اللوم. شارك في المراجعة والإفصاح ضمن دورك. حدّد تغييرات العملية وطريقة تحقق الفريق من فائدتها.",
+      "اكتُشفت بطاقة خاطئة على مستلزم قبل وصوله للمريض. أخرجه من الاستخدام حسب السياسة وأبلغ عن شبه الحادث ومكان العثور عليه وما منع الأذى.",
+      "تختلف أغراض الرعاية الفورية والتوثيق والبلاغ. قد يكشف شبه الحادث خطرًا في طريقة العمل."
+    ]
+  },
+  "wellbeing": {
+    en: [
+      "Fatigue can impair attention, judgment and reaction time. Identify warning signs such as repeated rereading, near misses and difficulty staying awake. Plan adequate sleep around shifts and use breaks and cover arrangements. Discuss repeated fatigue with the charge nurse or occupational health.",
+      "Before a safety-critical task, ask for a second check or support if concentration is impaired. Report unsafe workload or staffing through the locally approved route. Consider a safe travel plan when too tired to drive.",
+      "After consecutive night shifts, a nurse notices repeated calculation mistakes during preparation. Pause, seek cover and a required independent check, and tell the charge nurse about the fatigue concern.",
+      "Personal habits, staffing, break coverage and reporting all contribute to fatigue risk management."
+    ],
+    ar: [
+      "قد يضعف الإرهاق الانتباه والحكم وسرعة الاستجابة. انتبه لكثرة إعادة القراءة وشبه الحوادث وصعوبة البقاء يقظًا. خطط لنوم كافٍ حول المناوبات واستخدم الاستراحات وتغطيتها. ناقش تكرر الإرهاق مع المسؤول أو الصحة المهنية.",
+      "قبل مهمة حرجة للسلامة، اطلب تحققًا إضافيًا أو دعمًا إذا ضعف التركيز. أبلغ عن عبء أو ملاك غير آمن عبر المسار المحلي. خطط لتنقل آمن عندما يمنعك التعب من القيادة بأمان.",
+      "بعد مناوبات ليلية متتالية لاحظ الممرض أخطاء حسابية متكررة أثناء التحضير. أوقف المهمة واطلب التغطية والتحقق المستقل المطلوب وأبلغ المسؤول عن الإرهاق.",
+      "تسهم العادات الفردية والملاك وتغطية الاستراحات والإبلاغ في ضبط خطر الإرهاق."
+    ]
+  },
+  "askhelp": {
+    en: [
+      "Ask for help when a task exceeds your competence, an order is unclear, a patient changes or your assignment creates competing safety risks. Identify the concern, what you have checked and when you need assistance. Use the appropriate escalation route for time-critical risks.",
+      "Confirm who will help, when and what you should do meanwhile. If the first person is unavailable and the issue remains urgent, contact the next responsible clinician. Document the clinical concern and response when relevant.",
+      "You have never used the device needed for an urgent medication. Ask a competent nurse to take over or directly supervise preparation and communicate the timing risk to the charge nurse.",
+      "A specific request makes help actionable. Describe the patient risk and agree on a next step."
+    ],
+    ar: [
+      "اطلب المساعدة عندما تتجاوز المهمة كفاءتك أو يغمض الأمر أو تتغير حالة المريض أو يخلق التكليف مخاطر متنافسة. اذكر القلق وما تحققت منه ومتى تحتاج الدعم. استخدم مسار التصعيد المناسب للمخاطر المرتبطة بالوقت.",
+      "أكّد من سيساعد ومتى وما ستفعله في الانتظار. إذا تعذر الوصول للأول وبقي الأمر عاجلًا فاتصل بالممارس المسؤول التالي. وثّق القلق السريري والاستجابة عند الاقتضاء.",
+      "لم تستخدم الجهاز اللازم لدواء عاجل من قبل. اطلب من ممرض كفء تولي المهمة أو الإشراف المباشر وأبلغ المسؤول عن خطر التأخير.",
+      "يجعل الطلب المحدد المساعدة قابلة للتنفيذ. صِف خطر المريض واتفق على الخطوة التالية."
+    ]
+  },
+  "startshift": {
+    en: [
+      "Receive handover and check which patients are most unwell, what support they need and what is due soon. Review isolation, falls and swallowing precautions, time-sensitive medicines, devices and pending results. Verify information that directly affects early care against the record or bedside assessment.",
+      "Create a brief task plan with reassessment points and identify who covers when you are unavailable. Complete early safety checks, then update the plan after seeing the patients and as results or changes arise.",
+      "The handover mentions a pending lab and an increasing oxygen requirement. See the patient promptly, clarify the current device and observations, and confirm who will follow the lab.",
+      "Start with acuity, immediate hazards and timed commitments. Validate key information before acting."
+    ],
+    ar: [
+      "استلم التسليم وحدّد من هو أشد اعتلالًا والدعم المطلوب وما يحين قريبًا. راجع العزل والسقوط والبلع والأدوية الحساسة للوقت والأجهزة والنتائج المعلقة. تحقّق من المعلومات المؤثرة في الرعاية المبكرة من السجل أو التقييم بجانب السرير.",
+      "أنشئ خطة مهام مختصرة بنقاط لإعادة التقييم وحدّد من يغطيك عند غيابك. أنجز فحوص السلامة المبكرة وحدّث الخطة بعد رؤية المرضى وعند ورود نتائج أو تغيرات.",
+      "ذكر التسليم فحصًا معلقًا وزيادة الحاجة للأكسجين. راجع المريض سريعًا وتحقق من الجهاز والقياسات الحالية وأكّد من سيتابع الفحص.",
+      "ابدأ بحدة الحالة والأخطار المباشرة والالتزامات الموقّتة. تحقّق من المعلومات الأساسية قبل العمل."
+    ]
+  },
+  "endshift": {
+    en: [
+      "Review completed observations, medicines, care and changes before handover. Update the record promptly and identify unfinished actions, pending results, follow-up and contingencies. Check that the receiving nurse has the most recent assessment and relevant orders.",
+      "Use the authorized handover format. Name who will check each priority and when. Invite questions and confirm critical points. If a new finding appears after handover, tell the receiving clinician and update the record.",
+      "A result returns just after you hand over. Contact the receiving nurse, report the result and its urgency, and agree who will act before closing the loop.",
+      "The shift ends with an explicit transfer of follow-up responsibility and a record the next clinician can use."
+    ],
+    ar: [
+      "راجع القياسات والأدوية والرعاية والتغيرات قبل التسليم. حدّث السجل سريعًا وحدّد الإجراءات غير المنجزة والنتائج المعلقة والمتابعة والخطط البديلة. تحقّق من حصول المستلم على التقييم الأخير والأوامر المهمة.",
+      "استخدم صيغة التسليم المعتمدة وسمِّ من يراجع كل أولوية ومتى. أتح الأسئلة وأكّد النقاط الحرجة. إذا ظهرت نتيجة جديدة بعد التسليم فأبلغ المستلم وحدّث السجل.",
+      "ظهرت نتيجة بعد التسليم مباشرة. تواصل مع الممرض المستلم وأبلغ بالنتيجة واستعجالها واتفق على المسؤول قبل إغلاق الحلقة.",
+      "تنتهي المناوبة بنقل واضح لمسؤولية المتابعة وسجل يستطيع الممارس التالي استخدامه."
+    ]
+  },
+  "feedbacknew": {
+    en: [
+      "Ask for feedback about a specific event or skill. Listen to observed facts and clarify what a better performance would look like. Compare advice with local policy and speak with the preceptor if expectations appear inconsistent.",
+      "Agree on one practical change, when you will practise it and who can observe. Recheck progress after a few shifts and record de-identified examples where appropriate. Raise patient safety issues through the proper pathway when they require immediate action.",
+      "A preceptor says your medicine checks were rushed. Agree to prepare with protected time, ask them to observe the next administration and review which checks were completed reliably.",
+      "Convert feedback into an observable change and a scheduled review."
+    ],
+    ar: [
+      "اطلب تغذية راجعة عن حدث أو مهارة محددة. استمع إلى الوقائع الملحوظة واستوضح كيف يبدو الأداء الأفضل. قارن المشورة بالسياسة المحلية وناقش المرشد عند تضارب التوقعات.",
+      "اتفق على تغيير عملي واحد وموعد ممارسته ومن سيراقب. راجع التقدم بعد عدة مناوبات وسجّل أمثلة دون معرّفات عند الاقتضاء. ارفع قضايا السلامة عبر المسار المناسب إذا استلزمت إجراءً فوريًا.",
+      "أخبرك المرشد أن فحوص الدواء كانت مستعجلة. اتفق على وقت محمي للتحضير واطلب ملاحظته للإعطاء التالي وراجع الفحوص التي أُنجزت بثبات.",
+      "حوّل التغذية الراجعة إلى تغيير ملحوظ ومراجعة مجدولة."
+    ]
+  },
+  "code-role": {
+    en: [
+      "Before an emergency, learn the local response roles and identify which tasks you are authorized to perform. On arrival, check in with the leader and accept a specific role, such as compressions, equipment support or recording, within competence.",
+      "Confirm the assignment aloud and coordinate handoffs for time-sensitive roles. Avoid taking actions outside the agreed role unless directed. If you cannot perform a task safely, state the limitation immediately so the team can reassign it.",
+      "You arrive with equipment and no role. Report what you brought and ask the leader where you can help. Confirm the assignment and update the team when it is complete.",
+      "A clear role supports parallel work and reduces missed or duplicated actions."
+    ],
+    ar: [
+      "قبل الطوارئ تعرّف على أدوار الاستجابة المحلية والمهام المصرح لك بها. عند الوصول تواصل مع القائد وتسلّم دورًا محددًا ضمن كفاءتك كالضغطات أو دعم المعدات أو التوثيق.",
+      "أكّد المهمة بصوت واضح ونسّق تسليم الأدوار المرتبطة بالوقت. التزم بالدور المتفق عليه ما لم تُوجَّه بغيره. إذا تعذّر أداء مهمة بأمان فاذكر الحد فورًا ليعيد الفريق توزيعها.",
+      "وصلت بالمعدات دون دور. اذكر ما أحضرت واسأل القائد أين يمكنك المساعدة. أكّد التكليف وحدّث الفريق عند إتمامه.",
+      "يدعم وضوح الدور العمل بالتوازي ويقلل السهو والتكرار."
+    ]
+  },
+  "code-communication": {
+    en: [
+      "In resuscitation, direct instructions to a specific person. The receiver repeats the task, the sender corrects or confirms it and the receiver reports completion. Use short callouts for vital changes such as a new rhythm, shock delivered or return of circulation.",
+      "Keep reports audible and focused. If an instruction is ambiguous or unsafe, ask for immediate clarification. When handing over a role, state current status, recent actions and what is due next. Do not assume an order was carried out until confirmed.",
+      "A medicine order is called out over several voices. The assigned clinician repeats the product and route for confirmation and announces the actual administration time afterward.",
+      "Closed-loop communication confirms receipt, accuracy and completion. A callout shares a change the whole team needs to hear."
+    ],
+    ar: [
+      "في الإنعاش وجّه التعليمات إلى شخص محدد. يعيد المستلم المهمة ويصححها المرسل أو يؤكدها ثم يعلن المستلم إتمامها. استخدم نداءات قصيرة للتغيرات المهمة كنظم جديد أو صدمة أو عودة الدوران.",
+      "اجعل البلاغ مسموعًا ومركّزًا. إذا غمضت تعليمات أو بدت غير آمنة، فاطلب الاستيضاح فورًا. عند تسليم الدور اذكر الوضع الحالي والإجراءات الأخيرة وما يستحق تاليًا. لا تفترض التنفيذ حتى يؤكَّد.",
+      "أُعلن أمر دوائي وسط أصوات متعددة. أعاد الممارس المكلّف اسم المستحضر والطريق للتأكيد ثم أعلن وقت الإعطاء الفعلي.",
+      "يؤكد التواصل مغلق الحلقة الاستلام والدقة والإتمام. ويبلغ النداء الجماعي تغيرًا يحتاج الجميع إلى سماعه."
+    ]
+  },
+  "code-quality": {
+    en: [
+      "Support high-quality adult chest compressions by watching rate, depth, recoil and pauses. Current adult targets include 100–120 per minute and at least 5 cm depth while avoiding more than 6 cm. Use feedback devices when available and report drift to the team.",
+      "Plan a compressor change about every two minutes or sooner with fatigue. Arrange people and equipment before rhythm checks and minimize interruption. Clear the patient for shock and promptly resume compressions afterward when indicated.",
+      "The compressor is tiring and the feedback device shows shallow compressions. Alert the leader and arrange a replacement at the next brief planned pause or sooner if quality cannot be maintained.",
+      "Check the quality of compressions throughout the event. Plan staffing and equipment to avoid preventable pauses."
+    ],
+    ar: [
+      "ادعم جودة ضغطات صدر البالغ بمراقبة المعدل والعمق والارتداد والتوقفات. تستهدف الإرشادات 100–120 في الدقيقة وعمقًا لا يقل عن 5 cm مع تجنّب تجاوز 6 cm. استخدم أجهزة التغذية الراجعة عند توفرها وأبلغ الفريق عن الانحراف.",
+      "خطط لتبديل من يقوم بالضغط كل دقيقتين تقريبًا أو أبكر مع التعب. رتّب الطاقم والمعدات قبل فحص النظم وقلّل الانقطاع. أبعد الجميع عن المريض للصدمة واستأنف الضغطات سريعًا بعدها عند الحاجة.",
+      "تعب القائم بالضغط وأظهر الجهاز ضغطات سطحية. أبلغ القائد ورتب بديلًا عند الوقفة القصيرة التالية أو أبكر إذا تعذّر الحفاظ على الجودة.",
+      "تابع جودة الضغطات طوال الحدث ونظّم الطاقم والمعدات لتجنّب التوقفات الممكن منعها."
+    ]
+  },
+  "code-documentation": {
+    en: [
+      "Use the approved code record and a common time reference when possible. Record recognition and CPR start, rhythm checks, shocks, medication times, changes in airway support, return of circulation or the end of resuscitation. Confirm uncertain events aloud and mark estimates clearly.",
+      "Give the receiving team a concise timeline and current support needs. In the authorized debrief, identify what helped, where delays occurred and one actionable improvement. Protect confidentiality and keep the clinical record factual.",
+      "Times differ between the monitor and the handwritten record. Reconcile using available verified sources according to policy and label remaining uncertainty. Do not invent a timestamp to complete the form.",
+      "The record supports clinical handover. Debriefing uses the event to identify specific improvements."
+    ],
+    ar: [
+      "استخدم سجل الإنعاش المعتمد ومرجعًا موحدًا للوقت عند الإمكان. سجّل التعرف على التوقف وبداية الإنعاش وفحوص النظم والصدمات وأوقات الأدوية وتغير دعم المجرى الهوائي وعودة الدوران أو انتهاء الإنعاش. أكّد الأحداث غير الواضحة بصوت مسموع وحدّد التقديرات.",
+      "أعطِ الفريق المستلم تسلسلًا مختصرًا واحتياجات الدعم الحالية. في المراجعة المعتمدة حدّد ما ساعد وأين حدث تأخير وتحسينًا قابلًا للتنفيذ. احمِ السرية وأبقِ السجل واقعيًا.",
+      "اختلف الوقت بين الشاشة والسجل الورقي. طابقه بالمصادر الموثقة المتاحة حسب السياسة واذكر ما بقي غير مؤكد. لا تختلق وقتًا لاستكمال النموذج.",
+      "يدعم السجل التسليم السريري، وتستخلص مراجعة الحدث تحسينات محددة."
+    ]
   }
 };
 
