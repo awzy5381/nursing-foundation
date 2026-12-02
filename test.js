@@ -21,3 +21,40 @@ for(const stage of stages){
  }
 }
 console.log('PASS: 25 sourced nursing question bank items across five stages');
+
+// All dedicated bank questions must teach the concept and explain each choice.
+for(const item of questionBank){
+ const [prompt,options,correct,explanation]=item.question;
+ assert.ok(typeof item.keyIdea==='string'&&item.keyIdea.trim().length>=25,item.id+' missing key idea');
+ assert.equal(item.rationales.length,options.length,item.id+' rationale count');
+ assert.ok(item.rationales.every(reason=>typeof reason==='string'&&reason.trim().length>=15),item.id+' empty rationale');
+ assert.equal(item.rationales[correct],explanation,item.id+' answer/rationale mismatch');
+ assert.equal(new Set(item.rationales).size,options.length,item.id+' repeated rationale');
+ assert.ok(prompt.endsWith('?'),item.id+' incomplete question');
+}
+const allPractice=[...lessons,...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview,...questionBank];
+assert.equal(allPractice.length,331);
+assert.equal(new Set(allPractice.map(q=>q.id)).size,331);
+for(const item of allPractice){const lesson=lessons.find(l=>l.id===(item.lesson||item.id));assert.ok(item.reference?.startsWith('https://')||sources[lesson?.source]?.startsWith('https://'),item.id+' missing reading link');}
+console.log('PASS: 331 practice items with reading links; 25 dedicated items with option-specific rationales');
+
+const auditedPriority=[...lessons.filter(l=>['medication','emergency','bls','acls','codepractice'].includes(l.group)),...scenarios.filter(s=>['case-breath','case-bls-collapse','case-bls-infant','case-acls-vf','case-acls-pea','case-code-role','case-code-quality'].includes(s.id))];
+assert.equal(auditedPriority.length,51);
+for(const item of auditedPriority){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.length>=25,item.id);assert.equal(item.rationales.length,options.length,item.id);assert.ok(item.rationales.every(x=>typeof x==='string'&&x.length>=15),item.id);assert.equal(item.rationales[correct],explanation,item.id);assert.equal(new Set(item.rationales).size,options.length,item.id);assert.ok(prompt.endsWith('?'),item.id);}
+console.log('PASS: 51 priority practice items have distinct option rationales and concept teaching');
+
+const auditedClinicalFoundations=[...lessons.filter(l=>['assessment2','conditions','labs','skills'].includes(l.group)),...scenarios.filter(s=>['case-med','case-output','case-iv','case-lab','case-stroke'].includes(s.id))];
+assert.equal(auditedClinicalFoundations.length,47);
+for(const item of auditedClinicalFoundations){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.length>=25,item.id);assert.equal(item.rationales.length,options.length,item.id);assert.ok(item.rationales.every(x=>typeof x==='string'&&x.length>=15),item.id);assert.equal(item.rationales[correct],explanation,item.id);assert.equal(new Set(item.rationales).size,options.length,item.id);assert.ok(prompt.endsWith('?'),item.id);}
+console.log('PASS: 47 clinical foundation practice items have concept teaching and distinct option rationales');
+
+// Final website-wide coverage, not a substitute for independent clinical validation.
+for(const item of allPractice){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.trim().length>=25,item.id+' concept missing');assert.equal(item.rationales?.length,options.length,item.id+' rationale count');assert.ok(item.rationales.every(x=>typeof x==='string'&&x.trim().length>=15),item.id+' rationale missing');assert.equal(item.rationales[correct],explanation,item.id+' correct explanation mismatch');assert.equal(new Set(item.rationales).size,options.length,item.id+' repeated explanation');assert.ok(prompt.trim().endsWith('?'),item.id+' stem punctuation');}
+console.log('PASS: all 331 website practice items have concept teaching, correct-answer explanation, distinct distractor explanations and source links');
+
+const importedBank=Array.from({length:7},(_,i)=>require('./question-bank/part-'+(i+1)+'.js')).flat();
+assert.equal(importedBank.length,1366);
+assert.equal(new Set(importedBank.map(q=>q.id)).size,1366);
+for(const [i,q] of importedBank.entries()){const [stem,choices,correct,rationale]=q.question;assert.equal(q.id,'nf-'+(i+1));assert.equal(q.number,i+1);assert.ok(stem.endsWith('?'),q.id);assert.equal(choices.length,4);assert.equal(new Set(choices).size,4);assert.ok(correct>=0&&correct<4);assert.ok(q.keyIdea&&q.pdfSource,q.id);assert.equal(q.rationales.length,4);assert.equal(q.rationales[correct],rationale);assert.ok(q.rationales.every(x=>typeof x==='string'&&x.trim()),q.id);assert.ok(q.clinicalReferences.every(r=>r.url.startsWith('https://'))&&q.clinicalReferences.length,q.id);}
+assert.equal(new Set([...allPractice,...importedBank].map(q=>q.id)).size,1697);
+console.log('PASS: 1366 imported questions; all 1697 practice IDs are distinct; source, concept, answer and rationale structure preserved');

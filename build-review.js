@@ -3,7 +3,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const crypto=require('node:crypto');
-const files=['index.html','style.css','content.js','app.js'];
+const files=['index.html','style.css','content.js','app.js',...Array.from({length:7},(_,i)=>'question-bank/part-'+(i+1)+'.js')];
 const root=__dirname;
 const dest=path.join(root,'review-dist');
 // Keep successful downloads in an already ignored directory so interrupted builds can resume.
@@ -80,7 +80,7 @@ async function run(){
  // Publish the local candidate only after all image files have been collected.
  const stage=fs.mkdtempSync(path.join(cache,'review-stage-'));
  try{
-  for(const file of files)fs.copyFileSync(path.join(root,file),path.join(stage,file));
+  for(const file of files){fs.mkdirSync(path.dirname(path.join(stage,file)),{recursive:true});fs.copyFileSync(path.join(root,file),path.join(stage,file));}
   fs.mkdirSync(path.join(stage,'assets/educational'),{recursive:true});
   for(const {item,bytes} of packed)fs.writeFileSync(path.join(stage,item.local),bytes);
   if(fs.existsSync(dest))throw Error('review-dist already exists; refusing to replace it.');

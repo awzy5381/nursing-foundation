@@ -21,7 +21,7 @@ const lessons=[
 ["priorities","shift","What to do first","Deal with urgent safety concerns before routine work.",["Notice sudden changes in breathing, alertness or circulation.","Call for help using the local procedure.","Routine tasks can wait if a patient's immediate safety is at risk. Once help is on the way, tell the coordinating nurse which routine care will need to be picked up."],"A patient develops sudden breathing difficulty while you are delivering linens: seek help immediately.","Do not try to manage an emergency beyond your training.","specialtyCheck2",["While completing routine observations, you notice another patient suddenly struggling to breathe. What should take priority?",["Finish the observation round before seeking help","Document the symptom and wait for the routine handover","Activate appropriate help for the breathing difficulty"],2,"Immediate breathing concerns take priority over scheduled tasks and paperwork."],"When two routine tasks are due while a patient is becoming unwell, call for help and tell the coordinator which tasks are still outstanding."],
 ["placement","shift","Preparing for clinical placement","A little preparation helps you learn more during your clinical placement.",["Know what you need to learn and who will supervise you. At the start of the shift, name one task you hope to observe or practice and ask when it might fit.","Confirm the placement's own induction requirements, including uniform and equipment.","Think about what you learned without recording patient details."],"At the end of a shift, ask for feedback on one skill you practiced.","Do not store patient names, photos or record numbers in personal study notes.","specialtyCheck3",["Which personal learning note is suitable after a placement?",["An anonymized note about what you learned","A patient chart photo with their name visible","A list of patient record numbers to review at home"],0,"Personal learning notes must protect patient confidentiality."],"Tell your supervisor which part of a skill you have practiced in simulation and which part you would like them to demonstrate first."],
 ["consent","basics","Consent and dignity","Patients have a right to understand and participate in their care.",["Explain the care in language the person understands. Include what the patient can expect to feel and give them time to ask questions.","Check that the person understands the proposed care, seek consent and respect refusal; document as required.","If capacity, consent or immediate safety is uncertain, seek guidance from the responsible clinician."],"Before a bed bath, explain what you will do and offer choices.","Tell the assigned nurse if the patient refuses care; do not pressure them.","nmcCode",["A patient declines a planned bed bath. What response respects their choice?",["Listen to their concern, discuss alternatives and inform the assigned nurse","Proceed because the bath is included in the care plan","Ask again repeatedly until they agree"],0,"A planned task is not a substitute for consent; respect refusal and seek guidance if needed."],"A patient agrees to a wash but asks you to wait until a visitor leaves. Acknowledge the request and agree when to return."],
-["sharps","basics","Sharps safety","Used needles and other sharp objects can cause injuries and transmit infection.",["Put used sharps in the approved puncture-resistant container as soon as possible. Plan where the used sharp will go before opening the sterile package, so disposal is straightforward once the task is done.","Use safety features as trained; do not bend or break used needles.","Immediately report any sharps or blood exposure and follow the workplace assessment procedure."],"Check that a suitable sharps container is available before a supervised procedure.","Avoid recapping used needles. Never reach into a sharps container.","cdcExposure",["After a supervised injection, where should the used sharp be placed?",["On the procedure tray until the next equipment-cleaning round","Directly into the approved puncture-resistant sharps container","In the clinical waste bag after replacing the needle cap"],1,"Prompt disposal in an approved sharps container reduces exposure risk; avoid recapping."],"In a skills lab, check where the sharps bin is and whether there is room to use it before setting out your equipment."],
+["sharps","basics","Sharps safety","Used needles and other sharp objects can cause injuries and transmit infection.",["Put used sharps in the approved puncture-resistant container as soon as possible. Plan where the used sharp will go before opening the sterile package, so disposal is straightforward once the task is done.","Use safety features as trained; do not bend or break used needles.","Immediately report any sharps or blood exposure and follow the workplace assessment procedure."],"Check that a suitable sharps container is available before a supervised procedure.","Avoid recapping used needles. Never reach into a sharps container.","cdcExposure",["After a supervised injection, where should the used sharp be placed?",["On the procedure tray until the next equipment-cleaning round","Directly into the approved puncture-resistant sharps container","In the clinical waste bag after replacing the needle cap"],1,"Place used sharps immediately into a suitable puncture-resistant sharps container at the point of use; do not routinely recap."],"In a skills lab, check where the sharps bin is and whether there is room to use it before setting out your equipment."],
 ["isolation","basics","Understanding isolation signs","Some infections require extra precautions in addition to routine infection prevention.",["Check the door sign and approved instructions before entering. The sign may also tell you what to do with shared equipment after care.","Use the required protection for contact, droplet or airborne precautions.","Ask the supervisor or infection prevention team if the instructions are unclear."],"Before entering a room marked for airborne precautions, check the required respiratory protection.","A surgical mask is not a substitute for a required respirator.","cdcTransmission",["A door sign requires additional respiratory precautions, but you are unsure which protection is needed. What should you do?",["Enter using your usual surgical mask and clarify afterward","Ask the patient whether the additional precautions are still necessary","Clarify the required precautions before entry"],2,"Required protection must be established before exposure; a surgical mask is not a substitute for a required respirator."],"A patient on transmission-based precautions is due to leave for a test. Check what the receiving team needs to know using the facility’s process."],
 ["privacy","basics","Keeping patient information private","Health information should be used only for authorized care and learning.",["Access information only for an authorized purpose and only as needed.","Share relevant information securely with the authorized care team according to policy.","Use fictional or appropriately anonymized learning examples; removing a name alone may not prevent identification. A rare diagnosis, an exact date and a ward name together may identify a person even when their name is omitted."],"Discuss an assigned patient's care with your supervisor in a suitable clinical area.","Never share identifiable patient information on social media.","nmcCode",["You want to discuss what you learned during placement with a classmate. Which approach protects confidentiality?",["Use a fictional or appropriately anonymized example without identifiers","Share a photograph of the record after covering only the name","Share the record number instead of the patient's name"],0,"Record numbers and clinical photographs may identify patients; personal learning examples must not contain identifiable information."],"A friend asks whether someone you know is on your ward. Direct them to the approved enquiry route and keep the patient’s information confidential."],
 ["cells","body","Cells and tissues","Cells are the small living units that make up the body.",["Cells perform the basic jobs that keep the body alive.","Tissues are groups of cells and surrounding material working together. For example, muscle tissue contracts and nervous tissue carries signals. Each type has a structure suited to its job.","Organs contain different tissues that perform particular functions."],"The heart contains muscle tissue that contracts to move blood.","Learning normal structure helps you understand disease later.","topic_cells",["How are cells, tissues and organs related?",["Organs combine to form individual cells","Cells form tissues, and tissues work together within organs","Tissues are groups of complete organ systems"],1,"Body organization proceeds from cells to tissues to organs, with tissues cooperating to perform functions."],"Compare a single heart muscle cell, cardiac muscle tissue and the whole heart. Each step adds another level of organization."],
@@ -44,11 +44,11 @@ const lessons=[
 ["hydration","comfort","Understanding hydration","Water supports circulation, temperature control and other body functions.",["Fluid needs depend on the person, illness and care plan.","When assigned, record drinks, other prescribed fluids and measurable losses.","Report reduced intake, unexpected changes or signs of fluid imbalance. When reporting poor intake, mention any barrier the patient describes, such as nausea or difficulty reaching their drink."],"A patient asks for more water: check for fluid restrictions before offering it.","Do not encourage extra fluid when restrictions or swallowing precautions are unclear.","fluidAssessment",["A patient asks for a second glass of water. What should you check first?",["How much the patient in the next bed drank","Their fluid and swallowing instructions","The usual daily fluid advice for healthy adults"],1,"Some patients have fluid restrictions or swallowing precautions."],"If someone needs help reaching their water, ask how they would prefer you to assist and check their current fluid and swallowing plan."],
 ["sleep","comfort","Supporting rest and sleep","Rest helps patients recover and cope with illness.",["Reduce unnecessary noise and light when possible.","Respect usual preferences and comfort needs. Ask what usually helps them settle at night and whether hospital routines have interrupted their usual sleep.","Coordinate routine care to limit unnecessary awakenings while maintaining all required checks."],"Ask a patient whether light or noise is disturbing their sleep.","Never skip prescribed checks simply to avoid waking someone.","sleepOpenRN",["A patient asks not to be woken overnight, but scheduled observations are required. What is appropriate?",["Cancel scheduled observations to support uninterrupted sleep","Reduce avoidable disturbance while maintaining required checks and discussing concerns","Combine all observations at the end of the night without checking the plan"],1,"Rest matters, but prescribed safety observations must be maintained unless the authorized plan changes."],"Ask which part of the night is hardest for the patient. A noisy room and difficulty falling asleep point to different support needs."],
 ["hygiene","comfort","Personal hygiene and comfort","Personal care helps maintain cleanliness, dignity and comfort.",["Ask about the patient's preferences and abilities.","Let the patient do what they can safely do themselves. Set supplies within reach and ask which part of the task the person would like help with.","Protect privacy and observe skin during care."],"Offer a choice of washing supplies to a patient who can assist with their own care.","Check mobility needs and water safety before assisting with washing.","foundationRef12",["A patient can wash their face but needs help bathing. What approach preserves independence?",["Let them wash their face safely and assist where needed","Complete every part of the bath without involving them","Leave all bathing to the patient without checking their abilities"],0,"Offer only the assistance needed for safe care."],"Offer the patient a choice of when and how to wash if the care plan allows. Set out the supplies they can reach independently."],
-["diabetes","conditions","Diabetes","Diabetes means the body has trouble controlling blood sugar (glucose).",["Insulin helps regulate blood glucose.","In type 1 diabetes the body produces little or no insulin; in type 2 it responds less effectively to insulin and may not make enough.","Prescribed treatment and glucose monitoring help manage the condition. Meal timing and illness can affect glucose readings, so the context of the measurement helps the team interpret it."],"A patient may need glucose checks before meals.","Report unexpected results and symptoms promptly.","topic_diabetes",["Which statement distinguishes type 1 from type 2 diabetes?",["In type 1 the body responds poorly to insulin but always makes enough; in type 2 insulin is never produced","In type 1 the body makes little or no insulin; in type 2 it responds less effectively and may not make enough","Both types involve identical insulin production and response"],1,"The lesson distinguishes reduced insulin production in type 1 from reduced insulin effectiveness and possible insufficient production in type 2."],"Compare a glucose reading before breakfast with one taken after lunch. Include the meal timing when discussing why the numbers may differ."],
+["diabetes","conditions","Diabetes","Diabetes means the body has trouble controlling blood sugar (glucose).",["Insulin helps regulate blood glucose.","In type 1 diabetes the body produces little or no insulin; in type 2 it responds less effectively to insulin and may not make enough.","Prescribed treatment and glucose monitoring help manage the condition. Meal timing and illness can affect glucose readings, so the context of the measurement helps the team interpret it."],"A patient may need glucose checks before meals.","Report unexpected results and symptoms promptly.","topic_diabetes",["Which statement distinguishes type 1 from type 2 diabetes?",["In type 1 the body responds poorly to insulin but always makes enough; in type 2 insulin is never produced","In type 1 the body makes little or no insulin; in type 2 it responds less effectively and may not make enough","Both types involve identical insulin production and response"],1,"Type 1 usually involves severe insulin deficiency; type 2 involves insulin resistance and relative or progressive insulin deficiency. Both may require insulin treatment."],"Compare a glucose reading before breakfast with one taken after lunch. Include the meal timing when discussing why the numbers may differ."],
 ["hypertension","conditions","High blood pressure","Hypertension means blood pressure stays higher than recommended over time.",["A person may not feel any symptoms.","Correct measurement matters.","Long-term management can reduce complications. Over time, high blood pressure can damage blood vessels and raise the risk of stroke and heart disease."],"A patient may feel well despite raised blood pressure.","Do not diagnose hypertension from a single routine reading.","topic_hypertension",["A patient feels well but has repeated raised blood pressure readings. Which statement is correct?",["High blood pressure always causes a headache","Feeling well confirms the reading is incorrect","High blood pressure can occur without symptoms"],2,"Hypertension can be present even without symptoms; appropriate assessment is needed."],"When discussing a high reading, include the measurement conditions and any earlier readings so the team can judge the pattern."],
-["asthma","conditions","Asthma","Asthma affects the tubes that carry air into and out of the lungs.",["The airways can swell and become narrow. Symptoms can come and go. Exercise, smoke or a respiratory infection can trigger symptoms in some people.","Wheezing and cough may occur.","Prescribed inhalers may help control symptoms."],"A patient with asthma may report chest tightness.","Escalate significant or worsening breathing difficulty immediately.","topic_asthma",["A patient asks why asthma can make breathing difficult. Which explanation fits the lesson?",["The airways can become swollen and narrowed","The main problem is reduced hemoglobin in the blood","The main problem is fluid loss from the digestive tract"],0,"Airway inflammation and narrowing can cause breathing symptoms in asthma."],"When reporting breathlessness, include what the patient was doing when it started and whether it resembles their usual symptoms."],
+["asthma","conditions","Asthma","Asthma affects the tubes that carry air into and out of the lungs.",["The airways can swell and become narrow. Symptoms can come and go. Exercise, smoke or a respiratory infection can trigger symptoms in some people.","Wheezing and cough may occur.","Prescribed inhalers may help control symptoms."],"A patient with asthma may report chest tightness.","Escalate significant or worsening breathing difficulty immediately.","topic_asthma",["A patient asks why asthma can make breathing difficult. Which explanation is most accurate?",["The airways can become swollen and narrowed","The main problem is reduced hemoglobin in the blood","The main problem is fluid loss from the digestive tract"],0,"Asthma involves variable airway narrowing and inflammation, which can obstruct airflow."],"When reporting breathlessness, include what the patient was doing when it started and whether it resembles their usual symptoms."],
 ["pneumonia","conditions","Pneumonia","Pneumonia is an infection of lung tissue.",["Cough, fever and difficulty breathing can occur.","Older adults may have few typical symptoms and may develop new confusion.","Observe breathing and alertness; report new or worsening symptoms. If breathing has changed, describe when it began and what you can see, such as faster breathing or more effort."],"A patient with pneumonia becomes more breathless.","Seek urgent help for significant breathing difficulty or other serious deterioration.","topic_pneumonia",["A patient with pneumonia becomes significantly more breathless during routine care. What should you do?",["Seek urgent help and report the breathing change","Wait for the next scheduled temperature measurement","Assume the change is expected because pneumonia affects the lungs"],0,"Pneumonia can affect breathing; significant new difficulty needs urgent assessment."],"In an observation report, compare current breathing effort, alertness and ability to talk or move with the previous check."],
-["uti","conditions","Urinary tract infection","A urinary tract infection (UTI) affects part of the system that makes, stores or passes urine.",["Painful or frequent urination can occur with a urinary infection. Ask what changed from the patient's usual pattern, such as suddenly needing to pass urine more often.","Fever with new flank or back pain may indicate kidney infection and requires prompt assessment.","Report symptoms and follow the authorized testing plan; cloudy or strong-smelling urine alone is not enough to diagnose infection."],"Record and report new urinary symptoms.","Cloudy urine alone does not confirm infection.","safetyRecheck4",["Which observation is more concerning for a potentially serious urinary infection than cloudy urine alone?",["Cloudy urine without other findings","Fever with new side or back pain","An unchanged usual urinary pattern"],1,"Fever and side or back pain can suggest more serious infection; cloudy urine alone does not establish a UTI."],"When taking a urinary symptom history, state separately what the patient feels, what you observed and which samples were requested."],
+["uti","conditions","Urinary tract infection","A urinary tract infection (UTI) affects part of the system that makes, stores or passes urine.",["Painful or frequent urination can occur with a urinary infection. Ask what changed from the patient's usual pattern, such as suddenly needing to pass urine more often.","Fever with new flank or back pain may indicate kidney infection and requires prompt assessment.","Report symptoms and follow the authorized testing plan; cloudy or strong-smelling urine alone is not enough to diagnose infection."],"Record and report new urinary symptoms.","Cloudy urine alone does not confirm infection.","safetyRecheck4",["Which finding warrants prompt assessment for a possible upper urinary tract infection?",["Cloudy urine without other findings","Fever with new side or back pain","An unchanged usual urinary pattern"],1,"Fever with flank or back pain may indicate pyelonephritis; cloudy urine alone does not establish urinary infection."],"When taking a urinary symptom history, state separately what the patient feels, what you observed and which samples were requested."],
 ["anemia","conditions","Anemia","Anemia means the blood has too little hemoglobin for the person's appropriate reference range.",["Hemoglobin carries oxygen in red blood cells.","Anemia has many possible causes.","Fatigue and breathlessness can occur. Ask which everyday activities now cause fatigue or breathlessness, such as walking to the bathroom."],"Unusual fatigue may warrant clinical assessment.","Do not assume all anemia is caused by iron deficiency.","topic_anemia",["A patient with anemia feels tired and breathless. Which blood component is directly related to oxygen transport?",["Hemoglobin in red blood cells","Platelets involved in clotting","White blood cells involved in immunity"],0,"Hemoglobin carries oxygen. Anemia has multiple causes and should not automatically be attributed to iron deficiency."],"In class, explain why a person with less hemoglobin may tire during activity. Hemoglobin helps carry oxygen to tissues."],
 ["dehydration","conditions","Dehydration","Dehydration means the body loses more water than it takes in.",["Vomiting, diarrhea and reduced intake can contribute to fluid loss.","Thirst, dry mouth and reduced urine output may occur.","Record intake and output as assigned and report concerns; confusion, fainting or absent urine need urgent assessment. Include when losses started and what the person has managed to drink since then."],"Record ongoing fluid losses when assigned.","Check restrictions and swallowing safety before offering fluids; escalate serious deterioration promptly.","dehydration",["A patient has repeated vomiting, poor intake and reduced urine output. Which concern should you report?",["Possible fluid loss exceeding intake","Adequate hydration because urine output is reduced","A confirmed diagnosis of kidney disease from urine output alone"],0,"Vomiting and poor intake may lead to dehydration; reduced output is a possible sign, not a diagnosis."],"Report when the patient last managed to drink and whether there have been ongoing losses, such as repeated vomiting."],
 ["constipation","conditions","Constipation","Constipation means passing stool is difficult or happens less often than usual for that person.",["Normal bowel habits differ between people.","Diet, activity and medicines can affect bowel habits. A change such as moving less after surgery can be relevant when you take a bowel history.","Report persistent or concerning changes."],"Ask about the patient's usual bowel pattern.","Report persistent abdominal pain, vomiting, inability to pass gas, blood in the stool or other serious symptoms promptly for assessment.","safetyRecheck1",["A patient reports a change in bowel habits. Which information helps establish whether the pattern is unusual for them?",["The bowel pattern of a patient of the same age","The time of the last meal without checking the usual bowel pattern","Their usual bowel pattern, recent changes and relevant symptoms"],2,"Normal bowel patterns vary, and persistent or concerning changes should be reported."],"Ask about changes in stool consistency or effort as well as frequency. A change can matter even when the person still passes stool."],
@@ -60,7 +60,7 @@ const lessons=[
 ["glucose","assessment2","Blood glucose checks","A blood glucose check measures blood sugar at that moment.",["Use an approved device and follow required patient checks. Record the time and relevant meal timing when required, so the care team can interpret the result.","For assisted testing use a disposable auto-disabling fingerstick device; never share lancing devices.","Use a dedicated meter when possible; if a professional meter is shared, clean and disinfect it after each use as instructed."],"A student performs an assigned check under supervision.","Wear gloves, clean hands, discard used lancets safely and report results as required. Seek urgent help for reduced consciousness; do not give oral intake when swallowing is unsafe.","cdcGlucose",["You are preparing assisted fingerstick glucose testing for a second patient. Which approach is appropriate?",["Reuse the same lancing device with a changed lancet","Use a new single-use fingerstick device and follow meter disinfection instructions","Use the shared meter without cleaning if there is no visible blood"],1,"Never share lancing devices; use approved single-use devices and disinfect shared professional meters as instructed."],"A patient has an unexpected bedside reading. Report the result with the time, symptoms and any recent meals or prescribed treatment you know about."],
 ["edema","assessment2","Recognizing swelling","Edema is swelling caused by extra fluid in body tissues.",["Swelling may affect one area or several areas.","There are several possible causes.","Observe location and changes. Describe whether swelling is on one side or both, where it starts and whether it has changed since the last check."],"Report new leg swelling.","New unexplained one-sided painful swelling needs prompt assessment. Swelling with new breathing difficulty or chest pain needs emergency help.","oedemaWarning",["A patient develops new swelling together with chest pain and breathing difficulty. What is appropriate?",["Activate emergency help","Wait until the next routine skin assessment","Record the swelling and review it at the end of the shift"],0,"Swelling associated with new chest pain or breathing difficulty requires emergency assessment."],"Describe the location precisely, such as whether swelling reaches the ankle or extends higher, so the next check can use the same landmarks."],
 ["conscious","assessment2","Alertness and responsiveness","A change in how awake or responsive a patient is may be a sign of illness.",["Know the patient's usual level of alertness and responsiveness. A report is clearer when it describes what is new, such as a patient who usually answers immediately now needing repeated prompts.","Notice new confusion, unusual drowsiness or difficulty waking; report significant changes promptly.","For sudden unresponsiveness, activate emergency help immediately and follow the local BLS assessment and response. Do not wait to complete a routine chart."],"A normally alert patient becomes unusually drowsy.","Sudden major changes in responsiveness require urgent help.","finalInitialRef1",["A previously alert patient becomes suddenly unresponsive. What should take priority?",["Activate emergency help and follow the local emergency procedure","Complete a routine assessment chart before seeking help","Recheck at the next scheduled observation time"],0,"Sudden unresponsiveness is an emergency; urgent help should not be delayed."],"Use observable words such as “opened eyes when called” to describe responsiveness and make the change easier to compare."],
-["antibiotic","medication","Antibiotics","Antibiotics are medicines that treat certain infections caused by bacteria.",["They do not treat viruses themselves.","The care team chooses an antibiotic based on the infection and assessment.","Follow the authorized prescription. If a patient asks about a missed dose, check the instructions for that medicine with the supervising nurse or pharmacist."],"Help a patient obtain an explanation of their prescribed antibiotic.","Never suggest leftover antibiotics or independently change a course.","cdcAntibiotics",["A patient asks whether leftover antibiotics would treat every viral illness. What is the best explanation?",["Any previous antibiotic can be reused if the symptoms are similar","Antibiotics treat susceptible bacteria, not viruses themselves, and require appropriate prescribing","Antibiotics are appropriate for all infections regardless of cause"],1,"Antibiotic choice depends on the infection and authorized prescription; leftover treatment is not appropriate."],"If a patient asks how long to take their medicine, check the written plan with the care team so the answer matches their prescription."],
+["antibiotic","medication","Antibiotics","Antibiotics are medicines that treat certain infections caused by bacteria.",["They do not treat viruses themselves.","The care team chooses an antibiotic based on the infection and assessment.","Follow the authorized prescription. If a patient asks about a missed dose, check the instructions for that medicine with the supervising nurse or pharmacist."],"Help a patient obtain an explanation of their prescribed antibiotic.","Never suggest leftover antibiotics or independently change a course.","cdcAntibiotics",["A patient with a suspected viral illness asks whether to use leftover antibiotics. What is the best explanation?",["Any previous antibiotic can be reused if the symptoms are similar","Antibiotics treat susceptible bacteria, not viruses themselves, and require appropriate prescribing","Antibiotics are appropriate for all infections regardless of cause"],1,"Antibiotic choice depends on the infection and authorized prescription; leftover treatment is not appropriate."],"If a patient asks how long to take their medicine, check the written plan with the care team so the answer matches their prescription."],
 ["analgesic","medication","Pain-relieving medicines","Analgesics are medicines that help relieve pain.",["Different pain medicines have different benefits and risks.","Pain assessment guides evaluation. Ask what activity the pain limits. Being able to take a deeper breath or move more easily can help show whether treatment helped.","Check the order and monitor as required."],"Reassess pain after prescribed treatment.","Do not give extra doses without authorization.","medprocess",["A patient has received their prescribed pain relief. What is an important follow-up?",["Reassess their pain and monitor as required","Record the dose without assessing its effect","Decide on the next dose solely from the original pain score"],0,"Reassessment helps determine the effect of pain relief and guides authorized follow-up."],"At reassessment, use the same pain scale if suitable and ask whether the activity that was limited earlier is any easier."],
 ["diuretic","medication","Diuretics","Diuretics are medicines that usually help the kidneys remove extra salt and water in urine.",["They are prescribed for different conditions; monitoring depends on the medicine and patient.","Observe fluid balance and blood pressure as assigned. When fluid monitoring is assigned, the timing of urine output helps the team interpret it alongside the medication schedule.","Kidney function and blood electrolytes, including potassium, may need monitoring."],"Record output if ordered for a patient taking a diuretic.","Do not independently change medication or fluid restrictions.","diureticMonitoring",["A patient is prescribed a diuretic. Which observation is particularly relevant to its expected effects?",["Urine output and fluid balance","Swallowing ability as the primary measure of effect","Temperature alone as the primary measure of effect"],0,"Diuretics usually increase salt and water loss in urine; fluid balance, blood pressure and electrolytes may need monitoring."],"In a case discussion, connect the timing of the medicine, urine output and any reported dizziness so the team can review the whole picture."],
 ["prn","medication","As-needed medicines","PRN means a medicine may be given as needed, within the written order.",["Check the reason the medicine is prescribed and whether it applies now.","Check the previous dose, permitted interval and maximum amount in the order.","Reassess and record the response as required. For pain relief, ask whether the patient can now do something pain made difficult, such as changing position."],"Assess pain before a prescribed as-needed analgesic.","PRN does not mean a medicine may be given at any time.","medprocess",["A patient requests a prescribed as-needed medicine. What should you check before preparing it?",["Only whether the medicine remains on the active order","Current indication, previous dose, permitted interval and maximum amount","Only the time of the last scheduled medicine"],1,"PRN administration depends on assessment and the complete written order, not simply on a request."],"Two patients ask for the same as-needed medicine. Each patient’s own order, symptoms and previous dose time guide the required checks."],
@@ -89,7 +89,7 @@ const lessons=[
 ["linen","infection","Handling used linen","Used linen may contain microorganisms or body fluids.",["Use appropriate precautions when handling used linen.","Handle linen gently and avoid shaking it against yourself or the environment.","Place used linen directly in the approved collection container according to policy. Check where the collection bag is before starting so used linen can go directly into it."],"Place used linen in the approved container.","Do not place contaminated linen on clean supplies or the floor.","finalInitialRef8",["You remove used bedding during patient care. Which approach is appropriate?",["Avoid shaking it and place it in the approved collection container","Shake it out before placing it in the container","Place it temporarily with clean supplies"],0,"Handle used linen in a way that reduces spread of contamination."],"Decide in advance where used linen will be collected so you can handle it directly into the approved container."],
 ["exposure","infection","Reporting an occupational exposure","Needlestick or body-fluid exposure needs timely attention.",["Wash a needlestick or cut with soap and water; rinse exposed mucous membranes with water and irrigate eyes with clean water or saline.","Report the exposure immediately to your supervisor or occupational health team. Be ready to describe what happened, when it occurred and which part of your body was exposed.","Get prompt medical assessment through the approved exposure procedure."],"Report a sharps injury immediately rather than waiting until shift end.","Do not wait for symptoms or the end of the shift before reporting an exposure.","cdcExposure",["A student has a needlestick injury and has completed immediate first aid. What is the next step?",["Wait until the end of the shift to report if the injury still hurts","Report immediately and obtain prompt exposure assessment","Arrange assessment only if symptoms appear"],1,"Exposure assessment can be time-sensitive, even if there are no symptoms."],"In a drill, locate the occupational health instructions and practice stating the time, type of exposure and body area involved."],
 ["oxygenintro","skills","Understanding oxygen therapy","Supplemental oxygen is extra oxygen given when clinically needed.",["Different devices deliver oxygen in different ways. Record the oxygen device, flow and saturation as required by policy. A nasal cannula sits at the nostrils, while a mask covers the nose and mouth. Include the actual device when reporting an oxygen saturation.","Follow the prescribed oxygen saturation target, device and monitoring plan or the authorized emergency protocol.","Oxygen intensifies combustion. Keep it away from smoking, flames and other ignition sources, and follow local safety rules."],"Check the prescribed device and report concerns to the nurse.","Do not independently adjust oxygen outside authorized protocols; escalate respiratory distress.","oxygenBts",["A patient is receiving supplemental oxygen. What should guide its use and monitoring?",["The same oxygen setting used for all patients","The device type alone without considering the prescribed target","The authorized prescription or emergency protocol and prescribed target"],2,"Oxygen delivery and monitoring depend on the clinical plan and authorized protocols."],"When handing over an oxygen saturation, add whether it was measured on room air or with oxygen and name the delivery device if one was in use."],
-["ivintro","skills","Understanding peripheral IV access","A peripheral IV is a small tube placed in a vein for prescribed treatment.",["Observe the IV site and dressing when assigned. Compare the appearance of the skin around the IV with nearby skin and ask about any new discomfort.","Report new pain, warmth, redness, swelling, leakage or device malfunction promptly.","Keep the site protected and do not touch or manipulate the catheter unnecessarily."],"Tell the nurse if the patient reports new pain at an IV site.","If IV leakage into tissue is suspected, alert the supervising nurse immediately and stop the infusion promptly within your authorized role and local procedure. Do not flush a suspected extravasation or remove the cannula independently.","ivSafetyHse",["During an IV-site check, you notice new pain, swelling and leakage. What should a student do?",["Seek prompt assessment and follow the authorized local procedure","Continue using the IV until the dressing is due for a change","Flush the IV independently to check whether it works"],0,"New pain, swelling or leakage may indicate an IV complication; do not continue use without assessment."],"A patient says an IV site started stinging during treatment. Pass on when the discomfort began and any site changes you noticed."],
+["ivintro","skills","Understanding peripheral IV access","A peripheral IV is a small tube placed in a vein for prescribed treatment.",["Observe the IV site and dressing when assigned. Compare the appearance of the skin around the IV with nearby skin and ask about any new discomfort.","Report new pain, warmth, redness, swelling, leakage or device malfunction promptly.","Keep the site protected and do not touch or manipulate the catheter unnecessarily."],"Tell the nurse if the patient reports new pain at an IV site.","If IV leakage into tissue is suspected, alert the supervising nurse immediately and stop the infusion promptly within your authorized role and local procedure. Do not flush a suspected extravasation or remove the cannula independently.","ivSafetyHse",["During an IV-site check, you notice new pain, swelling and leakage. What should a student do?",["Stop use of the affected IV, seek prompt assessment and follow the authorized local procedure","Continue using the IV until the dressing is due for a change","Flush the IV independently to check whether it works"],0,"Pain, swelling or leakage may indicate infiltration or extravasation. Stop the infusion and obtain prompt assessment; do not flush the affected IV."],"A patient says an IV site started stinging during treatment. Pass on when the discomfort began and any site changes you noticed."],
 ["catheterintro","skills","Understanding urinary catheters","A urinary catheter is a tube that drains urine from the bladder.",["Observe urine output and the drainage system as assigned.","Keep the drainage system closed, the tubing free of kinks and the bag below bladder level, off the floor. After repositioning a patient, check that the tubing is free of kinks and the bag is still in the correct position.","Report leakage, unexpected changes or a break in the drainage system promptly."],"Report leakage or a new unexpected change in output.","Do not disconnect, insert or manipulate a catheter without the required training and authorization.","cdcCatheter",["During assigned catheter care, you notice the drainage bag is above bladder level. What should guide your response?",["Disconnect the tubing to reposition the bag","Maintain the bag below bladder level, off the floor, within the approved care plan","Leave the bag above the bladder until the next shift"],1,"The drainage system should remain closed and the bag should be below bladder level and off the floor."],"After a bed-to-chair transfer, check that the tubing has room to move without pulling and the bag is still below bladder level."],
 ["bedbath","comfort","Helping with a bed bath","A bed bath can support hygiene when a patient cannot wash independently.",["Explain the care and ask permission.","Let the patient help with washing when it is safe.","Maintain privacy and comfort; report observed skin changes to the supervising nurse. Ask about water temperature and comfort during the bath, particularly when the patient is tired or in pain."],"Offer appropriate choices and cover areas not being washed.","Check movement restrictions and required assistance before repositioning.","hygienePractice",["During a bed bath, a patient can safely wash some areas themselves. Which approach supports dignity?",["Complete every part without involving the patient to save time","Leave the patient uncovered while gathering supplies","Ask permission, preserve privacy and support their participation"],2,"Respecting choices, privacy and safe independence supports dignity."],"Pause periodically to check how the patient feels and whether they want a rest or a change in position."],
 ["bowelcare","comfort","Supporting bowel care","Bowel care helps patients pass stool comfortably and safely.",["Ask about usual bowel habits, the last bowel movement and recent changes. Ask whether stools have become harder to pass or whether the person is going less often than usual.","Provide safe access to toilet facilities.","Record and report changes as assigned."],"Arrange appropriate assistance for a patient needing the toilet.","Do not administer laxatives or perform rectal procedures without authorization.","bowelAssessment",["A patient needs help accessing the toilet. Which action supports safe bowel care?",["Check assistance needs and provide safe toilet access","Encourage independent walking without checking mobility restrictions","Give a laxative independently instead of checking the care plan"],0,"Bowel care includes safe toilet access, observation and reporting within the authorized plan."],"Ask how the patient usually manages toileting and whether privacy, mobility or pain is making it harder today."],
@@ -100,14 +100,14 @@ const lessons=[
 ["childfluid","pediatric","Fluid balance in children","Babies and children can lose too much body water when they are ill.",["Notice reduced drinking and fewer wet diapers or less urine. If a caregiver reports fewer wet diapers, ask how many there have been and when the last one was.","Look for unusual sleepiness or other changes in behavior.","Record intake and losses when assigned; report concerning changes."],"A caregiver reports fewer wet diapers than usual.","Get urgent help if a baby is difficult to wake, has marked reduction in intake or appears seriously unwell.","childUrgent",["An infant who has been ill is drinking less and has fewer wet diapers than usual. What concern should you report?",["Adequate hydration because the infant is drinking some fluid","A confirmed diagnosis of kidney disease from diaper count alone","Possible dehydration and a change from usual intake and output"],2,"Reduced drinking and urine output can suggest dehydration and require appropriate assessment."],"In a handover drill, describe drinking, urine or wet diapers and any vomiting together, along with when each changed."],
 ["childmed","pediatric","Medication safety in children","Giving medicine to children requires extra safety checks.",["Confirm the child's identity and verify a current documented weight in kilograms for weight-based medication checks.","Check the medicine, formulation, concentration, dose units and route against the authorized order; ask the supervising nurse or pharmacist about discrepancies. Read both the dose unit and the concentration on the label. Liquid products can look similar while containing different amounts per millilitre.","Clarify missing or inconsistent information and follow required independent checks and supervision."],"Clarify an order if the recorded weight is uncertain.","Never calculate or administer an unfamiliar pediatric dose independently.","childPharmacy",["A child's prescribed medicine requires a weight-based check, but the recorded weight is missing. What should you do?",["Stop and clarify the current documented weight with the supervising team","Estimate weight from age without checking","Use the dose given to another child of similar age"],0,"Weight-dependent medication checks need reliable current information and required supervision."],"Check that the recorded weight includes its unit and date. Ask the supervising nurse to clarify any weight that is uncertain."],
 ["childfamily","pediatric","Family-centered care","Parents and caregivers often know what is normal for their child.",["Listen when caregivers describe changes. Ask what the child usually does when tired, uncomfortable or frightened. The answer gives you a baseline for comparison.","Involve the child in decisions in a way they can understand.","Respect cultural preferences and the child's privacy; involve caregivers as appropriate to the child's needs and applicable rules."],"Ask a caregiver what usually comforts the child.","Report safety concerns promptly through the designated safeguarding process; follow local rules on confidentiality and information sharing.","specialtyCheck10",["A caregiver says their child is much quieter than usual even though the child has not complained. How should you respond?",["Use the caregiver's report alone to confirm a diagnosis","Dismiss it because the child has not described a symptom","Take the concern seriously and include it in assessment"],2,"Caregivers may recognize meaningful changes from the child's usual behavior."],"Invite the caregiver to describe the child’s normal routine, then ask the child directly about preferences when they can answer."],
-["childbreath","pediatric","Recognizing breathing difficulty in children","A child with breathing difficulty may breathe harder or behave differently.",["Notice unusually fast or difficult breathing, grunting or pulling in of the chest under the ribs. When you call for help, describe whether the effort is visible at rest or mainly when the child is feeding or active.","Observe feeding, alertness and changes in skin or lip color.","Call for help promptly if the child shows signs of breathing difficulty."],"A child has visibly increased breathing effort and cannot feed normally.","Severe difficulty breathing, blue or grey lips or reduced responsiveness requires emergency help.","childUrgent",["A child develops grunting and pulling in of the chest under the ribs. What is appropriate?",["Wait for the child to describe being breathless","Assume the effort is normal if the child is still awake","Recognize breathing difficulty and seek help promptly"],2,"Grunting and increased chest effort can indicate respiratory distress."],"In a simulation, practice reporting breathing effort, alertness and the ability to feed or speak in a single brief update."],
+["childbreath","pediatric","Recognizing breathing difficulty in children","A child with breathing difficulty may breathe harder or behave differently.",["Notice unusually fast or difficult breathing, grunting or pulling in of the chest under the ribs. When you call for help, describe whether the effort is visible at rest or mainly when the child is feeding or active.","Observe feeding, alertness and changes in skin or lip color.","Call for help promptly if the child shows signs of breathing difficulty."],"A child has visibly increased breathing effort and cannot feed normally.","Severe difficulty breathing, blue or grey lips or reduced responsiveness requires emergency help.","childUrgent",["A child develops grunting and pulling in of the chest under the ribs. What is appropriate?",["Wait for the child to describe being breathless","Assume the effort is normal if the child is still awake","Recognize breathing difficulty and seek urgent assessment"],2,"Grunting and chest retractions suggest respiratory distress and require urgent assessment."],"In a simulation, practice reporting breathing effort, alertness and the ability to feed or speak in a single brief update."],
 ["pregnancy","maternity","Understanding pregnancy","During pregnancy the body changes to support the growing baby.",["The uterus (womb) grows as pregnancy progresses.","The placenta transfers oxygen and nutrients to the fetus and removes waste and carbon dioxide; the two blood supplies normally remain separate. The umbilical cord carries fetal blood between the baby and the placenta.","Pregnancy checkups monitor the health and wellbeing of the pregnant person and baby."],"A patient attends routine antenatal follow-up.","Report concerning symptoms to the maternity team rather than assuming they are normal pregnancy changes.","specialtyCheck12",["Which structure supports oxygen and nutrient exchange between the pregnant person and the fetus?",["Placenta","Cervix","Uterine muscle"],0,"The placenta supports exchange of oxygen, nutrients and waste between the circulations."],"Draw two separate loops for the pregnant person’s and fetus’s circulation, then mark the placenta between them where exchange takes place."],
 ["antenatal","maternity","Antenatal appointments","Antenatal care means healthcare during pregnancy.",["Follow the planned pregnancy checks.","Blood pressure and other tests may be checked.","Give the patient a chance to ask questions. A simple question to invite discussion is “What would you like to understand before your next visit?”"],"Help a patient understand the purpose of a scheduled appointment.","Urgently escalate severe headache, vision changes, significant bleeding, fluid leakage or reduced fetal movement when movements are established.","maternalWarning",["At an antenatal visit, a patient reports a new severe headache and visual disturbance. What should you do?",["Wait for the next routine antenatal visit","Urgently escalate the symptoms to the maternity team","Assume these symptoms are normal pregnancy changes"],1,"Severe headache and visual changes are maternal warning signs requiring urgent assessment."],"Explain what will happen at the appointment within your role and check whether the person needs support with communication or access."],
 ["labor","maternity","Understanding labor","Labor is the process that leads to birth.",["During labor, uterine contractions help the cervix open. The cervix is the opening at the lower end of the uterus. It opens gradually during the first stage of labor.","The baby is delivered during the second stage; the placenta follows in the third stage.","The maternity team monitors the parent and baby's wellbeing."],"Provide reassurance and help a patient contact the assigned midwife or nurse.","Do not perform vaginal examinations or make delivery decisions without authorization.","laborSpecific",["Which sequence describes the basic stages of labor taught in this lesson?",["Birth of the baby, cervical opening, delivery of the placenta","Delivery of the placenta, cervical opening, birth of the baby","Cervical opening, birth of the baby, delivery of the placenta"],2,"The cervix opens during the first stage, the baby is born during the second, and the placenta follows in the third."],"Practice explaining the three stages in everyday words, then identify which questions you would refer to the midwife."],
-["postpartum","maternity","Care after birth","Postpartum means the period after birth. Care supports recovery and adjustment.",["Observe the parent's health according to the care plan. Ask about symptoms such as a severe headache that persists or changes in vision. Both can be urgent warning signs after birth.","Offer appropriate comfort and feeding support.","Report unexpected symptoms or concerns."],"Ask the patient about pain and how they are feeling.","Urgently escalate heavy bleeding, fainting, severe headache, chest pain or difficulty breathing. Serious pregnancy-related problems may occur during the year after birth.","maternalWarning",["A patient develops heavy bleeding and feels faint after birth. What is appropriate?",["Obtain urgent clinical help","Wait for the next scheduled observations","Assume this is expected without further assessment"],0,"Heavy bleeding with faintness after birth is a warning sign that requires urgent assessment."],"If someone reports a new symptom after birth, pass on when it started, how it has changed and any associated symptoms. Follow the local urgent response pathway as indicated."],
+["postpartum","maternity","Care after birth","Postpartum means the period after birth. Care supports recovery and adjustment.",["Observe the parent's health according to the care plan. Ask about symptoms such as a severe headache that persists or changes in vision. Both can be urgent warning signs after birth.","Offer appropriate comfort and feeding support.","Report unexpected symptoms or concerns."],"Ask the patient about pain and how they are feeling.","Urgently escalate heavy bleeding, fainting, severe headache, chest pain or difficulty breathing. Serious pregnancy-related problems may occur during the year after birth.","maternalWarning",["A patient develops heavy bleeding and feels faint after birth. What is appropriate?",["Activate emergency maternity help immediately","Wait for the next scheduled observations","Assume this is expected without further assessment"],0,"Heavy bleeding with faintness after birth may indicate postpartum hemorrhage and shock; activate emergency help immediately."],"If someone reports a new symptom after birth, pass on when it started, how it has changed and any associated symptoms. Follow the local urgent response pathway as indicated."],
 ["newbornwarm","maternity","Keeping a newborn warm","Newborn babies can lose body heat easily.",["Dry and keep the baby warm after birth according to the maternity care plan. A wet baby loses heat as the moisture evaporates, which is why drying after birth matters.","Support supervised skin-to-skin care when appropriate, keeping the baby's airway visible and clear.","Monitor temperature and wellbeing as assigned; avoid overheating."],"Help the team prepare appropriate dry clothing and blankets.","Do not use unapproved heat sources or leave a newborn unattended in unsafe positions.","newbornThermal",["During approved supervised skin-to-skin care, what is an important safety check?",["Cover the baby's face to prevent heat loss","Keep the baby's airway visible and clear while maintaining warmth","Use an unapproved heat source if the baby feels cool"],1,"Newborn thermal care must preserve a clear airway and avoid unsafe heat sources."],"During newborn care practice, talk through how you will prepare warm dry materials and observe the baby during supervised skin-to-skin care."],
 ["feeding","maternity","Supporting infant feeding","Help families feed their babies safely and respectfully.",["Respect the family's feeding goals and follow the individualized feeding plan.","Notice hunger and fullness cues, such as turning toward or away from the breast or bottle; do not force feeding. Pause when the baby turns away or stops sucking, and use the feeding plan to guide what happens next.","Report poor feeding promptly. Difficulty waking, breathing problems or markedly reduced wet nappies require urgent assessment."],"Arrange help from a qualified feeding professional when needed.","Do not pressure families or independently change a prescribed feeding plan.","specialtyCheck13",["A family reports that their newborn is having feeding difficulties. What is appropriate?",["Listen, report the concern and arrange appropriate feeding support","Change the prescribed feeding plan independently","Recommend the same feeding approach to every family"],0,"Feeding assistance should follow the individual care plan and respect family preferences."],"When discussing feeding with the team, describe how the baby behaved during the feed and what the caregiver says is usual."],
-["newbornsafety","maternity","Safe newborn handling","Newborn babies need gentle handling and support.",["Support the baby's head and neck during handling and follow identity checks.","For routine sleep, place a well infant on their back on a firm, flat sleep surface, unless a clinician directs otherwise for a medical reason.","Keep loose bedding, pillows and soft objects out of the sleep space. Check the sleep space for items brought in for comfort, such as a blanket or soft toy, before placing the baby down."],"Check identity before returning a newborn to a caregiver.","Never shake a baby or leave one unattended on a raised surface.","newbornSleep",["Which arrangement is appropriate for routine sleep in a well infant without a different medical instruction?",["On their back, on a firm flat surface without loose bedding","On their side with pillows for support","On a soft surface surrounded by loose blankets"],0,"Routine safe sleep means a back position on a firm flat surface with no soft objects or loose bedding."],"In a simulated room check, identify the baby’s separate, flat sleep surface and remove loose items before putting the baby down to sleep."],
+["newbornsafety","maternity","Safe newborn handling","Newborn babies need gentle handling and support.",["Support the baby's head and neck during handling and follow identity checks.","For routine sleep, place a well infant on their back on a firm, flat sleep surface, unless a clinician directs otherwise for a medical reason.","Keep loose bedding, pillows and soft objects out of the sleep space. Check the sleep space for items brought in for comfort, such as a blanket or soft toy, before placing the baby down."],"Check identity before returning a newborn to a caregiver.","Never shake a baby or leave one unattended on a raised surface.","newbornSleep",["Which arrangement is appropriate for routine sleep in a well infant without a different medical instruction?",["On their back, on a firm, flat, noninclined sleep surface without loose bedding","On their side with pillows for support","On a soft surface surrounded by loose blankets"],0,"Routine safe sleep means a back position on a firm flat surface with no soft objects or loose bedding."],"In a simulated room check, identify the baby’s separate, flat sleep surface and remove loose items before putting the baby down to sleep."],
 ["maternalmental","maternity","Emotional wellbeing after birth","Feelings and mood can change during pregnancy and after birth.",["Listen without judging.","Encourage the person to talk about distress that continues. Ask how long the person has felt this way and how it is affecting sleep or everyday activities.","Report significant changes or safety concerns."],"A new parent describes ongoing low mood and difficulty coping.","Thoughts of harming oneself or the baby require urgent professional assessment and support.","maternalWarning",["A patient describes persistent emotional distress after childbirth. What is a supportive nursing response?",["Reassure them that persistent distress never needs assessment","Listen without judgment and help arrange appropriate assessment","Advise them to wait for symptoms to resolve without telling the team"],1,"Persistent distress deserves professional assessment; safety concerns require urgent support."],"Give the parent space to describe how they are coping. Ask who supports them and bring significant distress or safety concerns to the maternity team."],
 ["mentalintro","mental","Mental health in nursing","Mental health affects how a person feels, thinks and manages daily life.",["Physical and mental health can affect each other.","Use respectful words that describe the person, not just a diagnosis. Use the words the person prefers when discussing their experience and ask if you are unsure.","Listen without making assumptions."],"Ask a patient how they have been coping.","Do not label a person based on their diagnosis.","mentalLanguage",["During handover, which approach respects a patient living with mental illness?",["Use respectful person-centered language and describe relevant individual needs","Refer to the patient only by their psychiatric diagnosis","Assume their care needs from the diagnosis without listening"],0,"Person-centered language recognizes the person rather than reducing them to a diagnosis."],"Ask how the person’s current concerns affect ordinary activities such as sleeping, working or keeping up their routine."],
 ["therapeutic","mental","Therapeutic communication","Therapeutic communication means talking and listening in ways that support the patient.",["Ask questions that invite more than a yes or no answer.","Listen carefully. Reflect back what you heard, for example, “It sounds like you're worried about managing at home.” Give the patient time to respond.","Avoid judging the patient or making promises you cannot keep."],"Ask what has been most difficult for the patient today.","Maintain professional boundaries and confidentiality within safety requirements.","nursingTherapeutic",["A patient appears worried but has not explained why. Which question invites them to describe their experience?",["You are feeling better now, aren't you?","What has been worrying you most today?","Are you worried, yes or no?"],1,"Open questions give the patient room to explain concerns in their own words."],"During role-play, allow a pause after the patient finishes speaking, then summarize the concern and ask whether you understood it correctly."],
@@ -144,7 +144,7 @@ const lessons=[
 ["stroke","emergency","Recognizing possible stroke","A stroke happens when blood flow to part of the brain is interrupted, or a blood vessel in or around the brain bleeds.",["Notice new facial droop, arm weakness or speech problems; sudden loss of balance or vision can also be warning signs.","Activate the local stroke or emergency response without delay, even if symptoms improve.","Note when symptoms began or when the patient was last known to be well, without delaying help. If someone wakes with symptoms, report when they were last seen without symptoms, which may have been before sleep."],"A patient suddenly develops difficulty speaking.","Activate the appropriate emergency or stroke pathway promptly; do not give food or drink when swallowing safety is uncertain.","strokeSigns",["A patient develops sudden speech difficulty that improves a few minutes later. What should you do?",["Cancel escalation because the symptom has improved","Activate the stroke or emergency pathway without delay and note onset time if possible","Wait until the speech difficulty returns before reporting it"],1,"Possible stroke symptoms need urgent assessment even if they improve; note symptom onset without delaying help."],"In a drill, practice saying when the person was last known to be well and which new changes you observed while the emergency response is activated."],
 ["hypoglycemia","emergency","Recognizing possible low blood glucose","Hypoglycemia means the blood glucose level is too low according to the relevant clinical threshold.",["Sweating, shaking or confusion can occur when glucose is low.","Check glucose and follow the local hypoglycemia procedure promptly. When reporting the result, include the time and the symptoms you noticed.","Oral glucose is only appropriate if the person is sufficiently alert and able to swallow safely; severe episodes need urgent help."],"A patient with diabetes becomes sweaty and confused.","Seek prompt help; never give oral food or drink to someone unable to swallow safely.","lowGlucoseCare",["A patient with suspected low glucose has reduced consciousness and cannot swallow safely. What is appropriate?",["Give a sweet drink immediately despite the swallowing concern","Wait for the person to become fully alert before reporting","Seek urgent help and follow the local hypoglycemia response procedure without giving oral intake"],2,"Oral glucose is only appropriate when the patient is sufficiently alert and able to swallow safely."],"In case practice, report the glucose reading, symptoms and level of alertness together. Those details help the team follow the appropriate local pathway."],
 ["allergicemergency","emergency","Recognizing a serious allergic reaction","A serious allergic reaction can affect breathing or blood circulation.",["Suspect anaphylaxis with sudden severe breathing problems or circulatory collapse, sometimes with skin changes.","Activate emergency help immediately; serious reactions may occur without a rash. If a possible trigger is known, such as a medicine just given, tell the responding team what it was and when it was given.","Adrenaline (epinephrine) is the first-line medicine for anaphylaxis; support timely administration under authorized emergency protocols."],"A patient develops sudden breathing difficulty after a medicine.","Activate emergency help promptly and follow authorized emergency protocols.","firstAid2025",["After a medicine, a patient develops sudden severe breathing difficulty without a rash. What is appropriate?",["Activate emergency help immediately and follow the authorized protocol","Wait for a rash before considering a serious allergic reaction","Observe until the next medication round before seeking help"],0,"Anaphylaxis can occur without a rash; severe breathing problems require emergency response."],"In an anaphylaxis drill, have one person activate help while another communicates the suspected trigger and onset to the responding team."],
-["seizure","emergency","Recognizing a seizure","A seizure can cause unusual movements, awareness or behavior.",["Call for appropriate help, stay with the person and move nearby hazards away if safe.","Time the seizure and watch breathing and recovery. Note when the movements stopped and when the person began to respond again. Both times help describe the recovery.","A seizure lasting five minutes or more, repeated seizures without recovery, or breathing difficulty requires emergency help."],"A patient develops sudden uncontrolled movements and altered awareness.","Never restrain the person or put anything in their mouth. Do not offer food or drink until fully alert and safe to swallow.","seizureAid",["A seizure continues for five minutes. What is appropriate?",["Wait until the seizure stops before reporting its duration","Activate emergency help, protect the person and monitor breathing","Restrain the person's movements to stop the seizure"],1,"A seizure lasting five minutes or more requires emergency help; do not restrain the person."],"Use a simulation timer to practice noting when activity begins and ends. Also describe responsiveness and breathing during recovery."],
+["seizure","emergency","Recognizing a seizure","A seizure can cause unusual movements, awareness or behavior.",["Call for appropriate help, stay with the person and move nearby hazards away if safe.","Time the seizure and watch breathing and recovery. Note when the movements stopped and when the person began to respond again. Both times help describe the recovery.","A seizure lasting five minutes or more, repeated seizures without recovery, or breathing difficulty requires emergency help."],"A patient develops sudden uncontrolled movements and altered awareness.","Never restrain the person or put anything in their mouth. Do not offer food or drink until fully alert and safe to swallow.","seizureAid",["A patient has an ongoing convulsive seizure that has reached five minutes. What is appropriate?",["Wait until the seizure stops before reporting its duration","Activate emergency help, protect the person and monitor breathing","Restrain the person's movements to stop the seizure"],1,"A seizure lasting five minutes or more requires emergency help; do not restrain the person."],"Use a simulation timer to practice noting when activity begins and ends. Also describe responsiveness and breathing during recovery."],
 ["bleeding","emergency","Recognizing significant bleeding","Heavy bleeding can affect blood circulation and needs prompt assessment.",["Recognize heavy bleeding or signs of poor circulation such as faintness.","Activate urgent help. Describe where the bleeding is and whether it is increasing so the responding team can assess the urgency.","For visible external bleeding, apply firm direct pressure when appropriate, within your training and local first-aid procedure."],"A surgical patient has rapidly increasing bloody drainage and feels faint.","Do not delay escalation or attempt unfamiliar procedures independently.","firstAid2025",["A patient has heavy visible external bleeding and feels faint. What should take priority?",["Wait to measure the exact amount of blood before seeking help","Complete the routine observations before addressing the bleeding","Activate urgent help and apply appropriate direct pressure within training and protocol"],2,"Heavy bleeding with faintness needs urgent help; direct pressure is a basic first-aid action when appropriate."],"When calling for help in a drill, state where blood is coming from, what changed and whether there is faintness or reduced responsiveness."],
 ["deterioration","emergency","Recognizing deterioration","Deterioration means a patient's condition is getting worse.",["Notice changes in observations and compare with the patient's usual condition.","Listen to concerns raised by the patient, family or staff. A caregiver who says a patient is behaving differently may be describing an important change from baseline.","Escalate concerning changes using the local observation and response system."],"A patient looks increasingly unwell despite a previously normal observation.","Do not let one reassuring number override concerning clinical changes.","deteriorationAdults",["A patient looks increasingly unwell, but one observation remains within its usual range. What should you do?",["Escalate the concerning clinical change using the local response system","Wait until every observation becomes abnormal","Assume the patient is stable based on the single reassuring value"],0,"Clinical deterioration can occur despite one reassuring measurement."],"Read a set of fictional observations in time order and explain which change concerns you. Include how the patient looks and what they report."],
 ["studyplan","shift","Planning your final clinical placement","A simple study plan helps you prepare for supervised clinical practice.",["Review what you need to learn during placement.","Choose skills relevant to your current learning stage and agreed placement outcomes.","Agree on realistic goals with your supervisor. Set a goal you can check afterward, such as explaining a set of vital signs to your supervisor by the end of the week."],"Choose one assessment skill to practice with feedback.","A learning goal does not authorize independent care.","studentLearning",["What should a student do when setting placement goals?",["Use goals from another placement without discussing them","Choose tasks based only on what looks interesting","Agree on achievable goals with the supervisor"],2,"A supervised learning plan helps focus practice safely."],"Turn “get better at observations” into a goal you can demonstrate, such as accurately recording and explaining one supervised set of observations."],
@@ -179,17 +179,17 @@ const lessons=[
 ["clinicalnotes","shift","Reading the nursing care plan","A care plan explains a patient's agreed needs, goals and nursing care.",["Read the current plan for your assigned patient. Look for the goal as well as the task, such as helping the patient move to a chair with the agreed level of support.","Check which care is due and who should provide it.","Clarify unclear or outdated instructions and report changes in the patient's condition before proceeding."],"Review mobility and diet instructions before helping a patient.","Do not change the care plan independently as a student.","specialtyCheck2",["A care-plan instruction is unclear before you begin an assigned task. What should you do?",["Follow the plan used for a previous patient instead","Clarify the instruction with the supervisor before proceeding","Change the instruction independently based on your preference"],1,"Use the current patient's care plan and clarify uncertain instructions within your role."],"After a change in the mobility plan, confirm that you know which help is required and where the current instruction is recorded."],
 ["skillcheck","shift","Practicing a skill safely","A skill checklist helps you remember important steps during practice.",["Review the approved checklist before starting.","Check the patient's identity using approved identifiers, obtain consent and follow infection precautions.","Ask for feedback after supervised practice. Ask which step was easiest to miss and repeat that step in supervised practice."],"Rehearse a basic observation using simulation equipment.","A completed checklist is not proof of independent competence.","specialtyCheck3",["You have completed a skill checklist in simulation. What is an appropriate next step?",["Assume the checklist authorizes independent clinical care","Skip the approved checks when performing the skill again","Seek feedback and follow clinical supervision requirements"],2,"A checklist supports learning but does not establish independent clinical competence."],"Rehearse with a partner who can mark the checklist while you explain each step. Review the missed steps together afterward."],
 ["emergencycall","emergency","Making an emergency call","An emergency call helps the right team find the patient and respond.",["Use the workplace emergency number or system.","Give the location and explain what is happening. In a drill, state the hospital area, ward and room or bed, then give a short description such as “adult collapsed and unresponsive.”","Follow instructions within your training."],"Practice stating the ward and simulated emergency location.","Do not delay activating help to gather nonessential details.","adultBls2025",["You are activating an emergency response. Which information should you give promptly?",["The patient's location and immediate clinical concern","A complete unrelated medical history before giving the location","Only the ward name without explaining what is happening"],0,"Clear location and immediate concern help the responding team reach the patient."],"Practice giving location, type of emergency and a callback route in the order required by your facility."],
-["examquestions","shift","Reading nursing exam questions","Reading a nursing exam question carefully helps you understand what it asks.",["Read the entire question. Notice details about timing or a change from baseline. They can affect which answer best fits the question.","Check whether it asks about knowledge, safety or what to do first.","Choose the answer that best addresses the question; review the explanation afterward."],"Notice the words 'first action' in a practice question.","Exam practice does not replace clinical judgment or local protocols.","finalInitialRef7",["What should you identify before choosing an answer?",["The longest answer automatically","What the question is asking","The position of the previous answer"],1,"Understanding the task helps you choose a relevant answer."],"Put the question into your own words before comparing the choices. For a “first action” question, look for the immediate concern in the scenario."],
+["examquestions","shift","Reading nursing exam questions","Reading a nursing exam question carefully helps you understand what it asks.",["Read the entire question. Notice details about timing or a change from baseline. They can affect which answer best fits the question.","Check whether it asks about knowledge, safety or what to do first.","Choose the answer that best addresses the question; review the explanation afterward."],"Notice the words 'first action' in a practice question.","Exam practice does not replace clinical judgment or local protocols.","finalInitialRef7",["When answering a nursing examination question, what should you identify before evaluating the options?",["The longest answer automatically","What the question is asking","The position of the previous answer"],1,"Understanding the task helps you choose a relevant answer."],"Put the question into your own words before comparing the choices. For a “first action” question, look for the immediate concern in the scenario."],
 ["askhelp","shift","Asking for help as a new nurse","Asking for help is an important part of safe nursing practice.",["Identify a suitably experienced and authorized colleague who can support your work.","Explain exactly what you are unsure about. A specific request helps, such as asking someone to check the equipment setup with you before the patient arrives.","Check that you understand the instructions before proceeding."],"Ask an experienced nurse to supervise an unfamiliar device check.","Do not perform care outside your competence just to appear confident.","nmcCode",["A new nurse is unsure about an unfamiliar procedure. Which response supports safe practice?",["Proceed using a similar procedure from memory","Wait until after completing the procedure to ask for feedback","Explain the uncertainty and seek appropriate guidance before proceeding"],2,"Seeking support protects patients and helps develop competence."],"State the specific decision you need help with, such as whether a device is the one named in the care plan."],
 ["startshift","shift","Starting your shift","A simple start-of-shift routine helps you understand the care assigned to you.",["Receive the approved handover.","Identify patients needing urgent attention and clarify the timing of outstanding tasks. A short list can help you keep track of which tasks are time-sensitive and which can wait.","Confirm your responsibilities and whom to ask for help."],"Check your assigned observations and relevant precautions.","Urgent patient needs may require immediate action before routine planning.","handoverActions",["After receiving handover, what should a nurse identify before organizing routine work?",["Current concerns, assigned responsibilities and time-sensitive care","Only the routine tasks in the previous shift's notes","Only the order in which patients appear on the ward list"],0,"Start-of-shift planning includes current risks, responsibilities and urgent needs."],"At the start of a shift, identify one patient who needs an early check and one task with a fixed deadline. Confirm both with the assigned nurse."],
 ["endshift","shift","Ending your shift","A safe end-of-shift routine helps the next nurse continue patient care.",["Complete required nursing records.","Explain unfinished care, pending results, deadlines and who will follow them up. For a pending test, say where the result will appear and who has agreed to follow it up.","Allow the receiving nurse to clarify concerns and confirm responsibility according to workplace rules."],"Inform the receiving nurse about a pending laboratory result.","Do not conceal incomplete care or leave urgent concerns unreported.","handoverActions",["An assigned care task remains incomplete at the end of the shift. What should you do?",["Mark the task complete because the next nurse can review it","Communicate the outstanding care and confirm transfer of responsibility","Leave the task for the next shift without mentioning it"],1,"Safe handover includes unfinished care and unresolved concerns with clear responsibility."],"Before you finish, review your outstanding tasks with the person taking over and check they know where key information is recorded."],
 ["feedbacknew","shift","Growing through feedback","Regular feedback helps new nurses build safe skills and confidence.",["Ask for specific examples of what went well.","Choose one realistic thing to improve. Pick one action you can practice on your next shift, then ask your mentor how they would recognize improvement.","Ask about available preceptorship or mentoring and agree on learning goals."],"Discuss a difficult but anonymized learning experience with a mentor.","Never include identifiable patient details in personal learning notes.","preceptorshipNhs",["A mentor gives feedback about a nursing skill. What is a useful next step?",["Repeat the skill without considering the feedback","Wait until the next annual review to act","Agree on one realistic improvement goal"],2,"Specific goals help translate feedback into learning."],"Ask for feedback about one observable action, such as whether your report made the urgency and requested response clear."],
 ["bls-recognition","bls","Recognizing cardiac arrest","BLS means basic life support. Early recognition and CPR help preserve circulation.",["Check scene safety and responsiveness; call for emergency help and arrange an AED.","A trained healthcare provider checks breathing and pulse together for no longer than 10 seconds. Gasping is not normal breathing.","If no definite pulse is felt and breathing is absent or abnormal, start CPR. Lay rescuers do not check for a pulse."],"A collapsed adult is gasping and has no definite pulse. In simulation, practice telling the team that brief, irregular gasps are abnormal breathing.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaBLS2025",["An unresponsive adult is gasping and you cannot confirm a pulse within 10 seconds. What next?",["Start CPR, activate emergency help and arrange an AED","Continue checking for a pulse for another minute","Wait for normal breathing"],0,"Gasping is not normal breathing; uncertain pulse must not delay CPR."],"In a manikin drill, say out loud what you noticed about responsiveness and breathing so the team hears the reason for activating help."],
-["bls-adult-cpr","bls","Adult chest compressions","Chest compressions temporarily move blood when the heart cannot pump effectively.",["Position overlapping hands on the lower half of the sternum, on a firm surface when feasible.","For an average adult, compress 100–120 times/minute, at least 5 cm deep while avoiding depths over 6 cm.","Allow full recoil; minimize pauses and change compressors about every two minutes or sooner if fatigued. Full recoil means letting the chest rise back between compressions. That gives the heart time to refill."],"Practice depth, rate and recoil on a manikin with feedback.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaBLS2025",["Which compression approach is appropriate for an average adult?",["60–80/min with shallow depth","100–120/min, about 5–6 cm with full recoil","Lean continuously on the chest between compressions"],1,"Rate, depth and recoil support effective blood flow."],"Ask the instructor to give one piece of feedback on compression quality, then repeat the exercise and compare your performance."],
-["bls-breaths","bls","Rescue breaths and CPR cycles","Ventilation supplies oxygen. Trained providers combine breaths with compressions.",["Use 30 compressions and two breaths during adult CPR before advanced airway placement.","Deliver each breath in about one second, enough for visible chest rise; avoid excessive ventilation.","For an adult with a definite pulse but absent normal breathing, trained providers give one breath about every six seconds and reassess the pulse about every two minutes."],"Practice bag-mask ventilation with an instructor. During manikin practice, ask the instructor to give feedback on whether each breath produces visible chest rise.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaBLS2025",["What adult CPR ratio is used before an advanced airway?",["15:2 for all adults","30:1","30:2"],2,"Conventional adult CPR uses 30 compressions and two breaths."],"Use supervised simulation to connect what you do with the response you see. Ask the instructor to check your airway positioning and chest rise."],
+["bls-adult-cpr","bls","Adult chest compressions","Chest compressions temporarily move blood when the heart cannot pump effectively.",["Position overlapping hands on the lower half of the sternum, on a firm surface when feasible.","For an average adult, compress 100–120 times/minute, at least 5 cm deep while avoiding depths over 6 cm.","Allow full recoil; minimize pauses and change compressors about every two minutes or sooner if fatigued. Full recoil means letting the chest rise back between compressions. That gives the heart time to refill."],"Practice depth, rate and recoil on a manikin with feedback.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaBLS2025",["During adult cardiac arrest, which chest compression technique is recommended?",["60–80/min with shallow depth","100–120/min, about 5–6 cm with full recoil","Lean continuously on the chest between compressions"],1,"Rate, depth and recoil support effective blood flow."],"Ask the instructor to give one piece of feedback on compression quality, then repeat the exercise and compare your performance."],
+["bls-breaths","bls","Rescue breaths and CPR cycles","Ventilation supplies oxygen. Trained providers combine breaths with compressions.",["Use 30 compressions and two breaths during adult CPR before advanced airway placement.","Deliver each breath in about one second, enough for visible chest rise; avoid excessive ventilation.","For an adult with a definite pulse but absent normal breathing, trained providers give one breath about every six seconds and reassess the pulse about every two minutes."],"Practice bag-mask ventilation with an instructor. During manikin practice, ask the instructor to give feedback on whether each breath produces visible chest rise.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaBLS2025",["What compression-to-ventilation ratio is used for conventional adult CPR before an advanced airway?",["15:2 for all adults","30:1","30:2"],2,"Conventional adult CPR uses 30 compressions and two breaths."],"Use supervised simulation to connect what you do with the response you see. Ask the instructor to check your airway positioning and chest rise."],
 ["bls-aed","bls","Using an AED","An automated external defibrillator analyzes the rhythm and advises a shock when appropriate.",["Turn on the AED, expose the chest and apply pads as shown on the device.","Keep people clear during analysis and shock delivery; follow device prompts.","Resume CPR promptly after a shock or no-shock advice unless clear signs of life are present; follow the device and team."],"A colleague brings an AED while compressions continue. In a team practice drill, have the next compressor ready to start as soon as the AED advises resuming CPR.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaBLS2025",["After an AED shock with no signs of life, what should happen?",["Resume CPR promptly","Wait several minutes","Remove the pads"],0,"Prompt CPR limits interruptions in circulation."],"Practice assigning one person to read the AED prompts aloud while the team coordinates the points when everyone needs to be clear."],
 ["bls-child","bls","Child CPR","The child BLS pathway applies from one year of age until puberty.",["Compress 100–120/minute to about one-third of the chest's front-to-back depth (roughly 5 cm).","Use one or two hands on the lower half of the sternum, allowing full recoil.","Without an advanced airway, use 30:2 for one rescuer and 15:2 for two trained healthcare rescuers."],"Two trained rescuers practice child CPR on a manikin. During a drill, count compressions aloud so the second rescuer knows when breaths are due.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaPBLS2025",["Which ratio applies to two trained healthcare rescuers providing child CPR before an advanced airway?",["30:1","15:2","5:1"],1,"Two-rescuer pediatric CPR uses 15 compressions and two breaths."],"Before a child CPR drill, identify who is doing compressions and who will provide breaths so both know their roles."],
-["bls-infant","bls","Infant CPR","Infant BLS covers babies under one year, excluding resuscitation at birth.",["Compress at 100–120/minute to about one-third of the front-to-back chest depth (roughly 4 cm).","Use the heel of one hand or two-thumb encircling hands on the lower half of the sternum; the older two-finger technique is no longer recommended.","Use 30:2 with one rescuer or 15:2 with two trained healthcare rescuers before an advanced airway."],"Practice both recommended techniques on an infant manikin. Ask the instructor to check hand placement and whether the chest returns to its resting position between compressions.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaPBLS2025",["Which technique is recommended for infant CPR in the 2025 update?",["Two-finger compression as the preferred technique","Pressure over the upper abdomen","Two-thumb encircling hands or heel of one hand"],2,"The updated guidance removes two-finger compressions because of difficulty reaching adequate depth."],"Use the manikin’s feedback to check recoil, depth and rate separately. Improve one part at a time with your instructor."],
+["bls-infant","bls","Infant CPR","Infant BLS covers babies under one year, excluding resuscitation at birth.",["Compress at 100–120/minute to about one-third of the front-to-back chest depth (roughly 4 cm).","Use the heel of one hand or two-thumb encircling hands on the lower half of the sternum; the older two-finger technique is no longer recommended.","Use 30:2 with one rescuer or 15:2 with two trained healthcare rescuers before an advanced airway."],"Practice both recommended techniques on an infant manikin. Ask the instructor to check hand placement and whether the chest returns to its resting position between compressions.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaPBLS2025",["Which chest compression technique is recommended for infant BLS (excluding resuscitation at birth) under the 2025 AHA guidance?",["Two-finger compression as the preferred technique","Pressure over the upper abdomen","Two-thumb encircling hands or heel of one hand"],2,"The updated guidance removes two-finger compressions because of difficulty reaching adequate depth."],"Use the manikin’s feedback to check recoil, depth and rate separately. Improve one part at a time with your instructor."],
 ["bls-pediatric-breathing","bls","Pediatric breathing support and AEDs","Breathing support is especially important for infants and children.",["For a definite pulse with inadequate breathing, trained providers support ventilation at one breath every 2–3 seconds and reassess.","Start CPR if no definite pulse, or if heart rate remains below 60/min with poor perfusion despite effective oxygenation and ventilation. Activate emergency help.","Use an AED promptly for cardiac arrest. For children younger than eight years, use pediatric attenuation if available; an unattenuated AED may be used if the recommended equipment is unavailable."],"A trained team uses the pediatric pathway with available equipment. In simulation, practice reporting the breathing and pulse findings together so the team can select the appropriate pathway.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaPBLS2025",["After effective oxygenation and ventilation, a trained pediatric team finds a heart rate of 50/min with persistent poor perfusion. What is indicated?",["Start CPR according to the pediatric BLS pathway","Wait until the pulse disappears completely","Use routine observations only"],0,"Severe pediatric bradycardia with poor perfusion despite effective oxygenation and ventilation is an indication for CPR."],"In a supervised simulation, use the child’s age and the team’s assessment to identify which BLS pathway to follow."],
 ["bls-choking-adult","bls","Choking in adults and children","Severe airway obstruction prevents effective coughing, speaking or breathing.",["Encourage effective coughing and watch for worsening obstruction.","For severe choking in a responsive adult or child aged one year or older, activate help and alternate five back blows with five abdominal thrusts. For adults in late pregnancy or whose abdomen cannot be encircled, substitute chest thrusts.","If unresponsive, begin CPR starting with compressions; when opening the airway, remove only an object you can see. Never sweep blindly."],"Distinguish effective coughing from severe obstruction in simulation. In a drill, compare someone who can still cough forcefully with someone who suddenly cannot speak or cough effectively.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaBLS2025",["Which sequence is recommended for a responsive adult with severe choking in the 2025 update?",["Abdominal thrusts alone as the initial approach","Five back blows followed by five abdominal thrusts where appropriate","Give water to wash the object down"],1,"Repeat the appropriate sequence until relief or unresponsiveness."],"At the start of a drill, have the learner describe whether the person can cough effectively, speak or breathe before choosing the practiced response."],
 ["bls-choking-infant","bls","Choking in an infant","Infants need a different technique for severe airway obstruction.",["Allow an infant with an effective cough to cough and watch for deterioration.","For severe obstruction while responsive, activate help and alternate five back blows with five chest thrusts using the heel of one hand; never use abdominal thrusts.","If unresponsive, begin CPR with compressions without a pulse check for the choking event; remove only a visible object when opening the airway."],"Practice positioning and thrusts with an instructor. During simulation, practice recognizing when an effective cough becomes weak or absent before rehearsing the trained response.","Educational preparation only. Practice on a manikin with a qualified instructor; follow local emergency procedures and your authorized role.","ahaPBLS2025",["Which action is appropriate in a responsive infant with severe choking?",["Perform abdominal thrusts","Sweep the mouth blindly","Alternate five back blows and five chest thrusts"],2,"Infants require chest rather than abdominal thrusts."],"In simulation, ask your instructor to check how you support the infant’s head and neck while practicing the approved technique."],
@@ -200,13 +200,1090 @@ const lessons=[
 ["acls-medicines","acls","Emergency medicines: recognition only","Recognize common adult arrest medicines without independently choosing or administering them.",["For adult asystole or PEA, the team gives epinephrine as early as feasible; for VF/pVT, initial defibrillation attempts take priority before epinephrine.","Amiodarone or lidocaine may be considered if VF/pVT persists despite shocks.","Verify authorized orders and medication details; report administration times. Calcium, bicarbonate and magnesium are not routine arrest drugs, though specific indications may exist. The recorder can confirm the exact time by repeating it back when the administering team member reports it."],"In simulation, repeat back an authorized medication order.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaALS2025",["Which medicines may be considered by the trained team for VF/pVT persisting after shocks?",["An oral antibiotic","Amiodarone or lidocaine","A routine vitamin"],1,"These antiarrhythmics may be considered for shock-refractory VF/pVT."],"During a simulation, separate the time an order was given from the time the team reports the medicine was administered."],
 ["acls-causes","acls","Reversible causes of cardiac arrest","The Hs and Ts help trained teams remember potentially reversible arrest causes.",["Hs: low volume, inadequate oxygen, excess acid, low or high potassium and low body temperature.","Ts: tension pneumothorax, cardiac tamponade, toxins, and pulmonary or coronary thrombosis.","Report relevant history and observations; investigation and treatment must not interrupt essential resuscitation. A short history, such as recent major bleeding, can help the team focus its assessment while resuscitation continues."],"Report a history of major fluid loss if asked about potential causes.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaAlgorithms2025",["Which is a potentially reversible arrest cause?",["A previous discharge appointment","A room change","Hypoxia (inadequate oxygen)"],2,"Identifying and treating reversible causes supports resuscitation."],"In a case review, pick one item from the patient’s recent history and explain why the team might consider it while investigating reversible causes."],
 ["acls-periarrest","acls","Slow and fast rhythms with a pulse","A slow or fast heart rate does not automatically mean cardiac arrest.",["Bradycardia means slow rate; assess symptoms and poor circulation.","Tachycardia means fast rate; low blood pressure, altered alertness or chest discomfort may signal instability. Explain when the symptoms started and what changed as the heart rate changed.","Trained teams may use medication, pacing or synchronized cardioversion as appropriate; pulseless rhythms follow the arrest pathway."],"A patient with a rapid rhythm and pulse becomes faint; seek urgent help.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaALS2025",["A patient has a rapid rhythm with a pulse and develops hypotension and confusion. What should a student do?",["Escalate urgently and support the trained team","Treat every fast rhythm as pulseless VT","Wait for the next routine observation"],0,"Instability with a pulse requires urgent rhythm-specific assessment."],"In a practice report, pair the heart rate and pulse status with what has changed in the patient’s alertness, comfort or circulation."],
-["acls-rosc","acls","After circulation returns","ROSC means return of spontaneous circulation; urgent care continues after arrest.",["The team reassesses airway, breathing, circulation and oxygenation.","Monitor blood pressure, oxygenation and neurological condition as assigned; investigate the cause under team direction.","Support safe transfer and handover and report deterioration. In handover, clearly state when circulation returned and how the patient has responded since then."],"After ROSC, prepare monitoring equipment as directed.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaROSC2025",["What follows ROSC?",["Stop all monitoring","Post-arrest assessment, monitoring and treatment","Immediate discharge"],1,"Return of circulation is a transition to further care."],"During a handover drill, report the time circulation returned, what monitoring is in place and which concerns still need attention."],
+["acls-rosc","acls","After circulation returns","ROSC means return of spontaneous circulation; urgent care continues after arrest.",["The team reassesses airway, breathing, circulation and oxygenation.","Monitor blood pressure, oxygenation and neurological condition as assigned; investigate the cause under team direction.","Support safe transfer and handover and report deterioration. In handover, clearly state when circulation returned and how the patient has responded since then."],"After ROSC, prepare monitoring equipment as directed.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaROSC2025",["After return of spontaneous circulation (ROSC) following adult cardiac arrest, what care is needed?",["Stop all monitoring","Post-arrest assessment, monitoring and treatment","Immediate discharge"],1,"Return of circulation is a transition to further care."],"During a handover drill, report the time circulation returned, what monitoring is in place and which concerns still need attention."],
 ["code-role","codepractice","Your role during a code","Clear roles help resuscitation teams coordinate care.",["Know how to activate help and locate emergency equipment.","Accept an assignment matching competence, such as compressions, equipment support or recording. In a drill, repeat your assignment aloud so the leader knows who is covering it.","Report completion and limitations clearly."],"Confirm your assigned role with the team leader.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaTeam2025",["What if your assigned task is beyond your competence?",["Proceed without communicating","Leave without notifying the team","Explain your limitation and arrange an appropriate role"],2,"Clear responsibilities and competence protect patients."],"Before a drill, agree who you report to and how you will ask for clarification if your assignment is unclear."],
 ["code-communication","codepractice","Communication during resuscitation","Clear communication helps teams coordinate urgent actions.",["Address instructions to a particular person.","Repeat back important instructions and clarify uncertainty.","Confirm completion and report changes to the leader."],"The recorder confirms a reported intervention time. In a drill, the leader asks a named teammate to bring the arrest trolley. The teammate repeats the request and confirms when it arrives.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaEducation2025",["Which example shows closed-loop communication?",["Repeat the instruction and confirm completion","Assume you heard correctly without responding","Mention uncertainty only after the code"],0,"Confirmation helps prevent misunderstandings."],"Practice saying a teammate’s name, making a request, hearing it repeated and confirming the task when it is done."],
 ["code-quality","codepractice","Helping maintain CPR quality","Resuscitation teams work to sustain effective CPR.",["Notice fatigue, poor recoil and unnecessary pauses.","Prepare the next trained compressor and coordinate switching with rhythm checks when possible. During practice, agree who will take over compressions and where they will stand before the switch is due.","Track time and give feedback within your assigned role."],"Alert the team to compressor fatigue.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaBLS2025",["What helps when a compressor becomes tired?",["Stop CPR for a prolonged rest","Coordinate a switch with minimal interruption","Wait until the compressor cannot continue"],1,"Prompt switching supports quality."],"After a practice cycle, review where pauses occurred and decide with your instructor which pause the team can shorten next time."],
 ["code-documentation","codepractice","Code recording and debriefing","Accurate records and supportive reflection improve continuity and team learning.",["Record relevant events and times as assigned.","Communicate the arrest course and remaining concerns during handover.","Participate in a supportive debrief while protecting confidentiality. A brief debrief can name one action that helped and one specific thing to practice before the next drill."],"Review communication and delays after a simulated code.","Supervised educational introduction only. Follow local algorithms and qualified team direction; no independent medication or advanced procedure decisions.","ahaTeam2025",["What is a useful goal of a code debrief?",["Replace the clinical record","Assign blame before examining facts","Identify teamwork and process improvements"],2,"Debriefing supports learning and improvement."],"Write a time-ordered account of a fictional code. Use the sequence to identify one improvement the team can rehearse."]
 ].map(([id,group,title,intro,points,example,safety,source,question,application])=>({id,group,title,intro,points,example,safety,source,question,application}));
-const scenarios=[{"id":"case-breath","title":"A sudden change in breathing","story":"During a routine linen change, an adult patient becomes visibly breathless and has trouble speaking in full sentences.","lesson":"emerghelp","question":["What is the best immediate action within a student's role?",["Finish changing the linen","Call for urgent help and stay with the patient if safe","Wait until the next routine observation"],1,"Significant breathing difficulty takes priority. Activate the local response and follow your supervisor's instructions."]},{"id":"case-med","title":"The medication label differs","story":"During supervised medication preparation, the medicine strength on the package differs from the authorized order.","lesson":"meds","question":["What should you do?",["Stop and clarify the discrepancy","Estimate the intended dose","Give the medicine and mention it later"],0,"A discrepancy must be resolved by an authorized clinician before administration."]},{"id":"case-fall","title":"A patient wants to walk","story":"An older adult asks to walk to the toilet. The care plan states that two staff members must assist with transfers.","lesson":"olderfalls","question":["What is the safest response?",["Let the patient walk alone","Assist alone because the toilet is close","Arrange the required assistance"],2,"Follow the individualized mobility plan and arrange the necessary help."]},{"id":"case-child","title":"A child is unusually sleepy","story":"A caregiver says their child is much sleepier than usual and has been drinking poorly during an illness.","lesson":"childfluid","question":["Which response best addresses the caregiver's concerns?",["Report the change promptly for assessment, and obtain urgent help if the child is difficult to wake or seriously unwell","Assume sleepiness is expected during every illness","Wait for a complete fluid chart before reporting the change"],0,"Poor intake and unusual sleepiness can be concerning. A child who is difficult to wake or seriously unwell needs urgent help."]},{"id":"case-diet","title":"A meal arrives","story":"A meal tray arrives for a patient whose chart specifies a modified food texture for swallowing safety. You are uncertain whether the meal matches the order.","lesson":"swallow","question":["What should happen before feeding?",["Ask the patient to try a bite","Check the order and clarify with the team","Choose any available meal"],1,"Confirm that the food matches the authorized swallowing plan before assisting with intake."]},{"id":"case-confusion","title":"New confusion on the ward","story":"A normally alert older patient becomes confused during the afternoon and cannot follow familiar instructions.","lesson":"confusion","question":["How should you respond?",["Assume normal aging","Leave a note for next week","Report the sudden change promptly"],2,"Acute confusion can reflect illness or other problems and requires timely assessment."]},{"id":"case-id","title":"Two patients share a name","story":"At the bedside you notice that two patients on your ward have the same surname. You need to check the identity of the patient before assigned care.","lesson":"identity","question":["What should you do?",["Use the room number and surname","Use at least two approved patient identifiers and compare them with the record","Ask another student whether the patient looks familiar"],1,"Two approved person-specific identifiers reduce wrong-patient errors."]},{"id":"case-consent","title":"A patient declines personal care","story":"A patient tells you they do not want a bed bath now. The bath is part of the planned routine care.","lesson":"consent","question":["What is your best response?",["Continue because the bath is in the care plan","Record the bath as completed without doing it","Respect their refusal, explore alternatives and inform the assigned nurse"],2,"Explain care, respect refusal and report it appropriately."]},{"id":"case-gloves","title":"Moving from one patient to another","story":"You have finished an assigned task wearing gloves and are about to assist another patient.","lesson":"gloves","question":["What should you do before the next task?",["Remove used gloves, clean your hands and use new gloves if indicated","Keep the same gloves if they appear clean","Change gloves without cleaning your hands"],0,"Gloves do not replace hand hygiene and must be changed as required."]},{"id":"case-output","title":"An unmeasured amount of urine","story":"You are recording intake and output. A urine amount was not measured before it was emptied.","lesson":"fluidchart","question":["How should you record this?",["Enter a typical amount as a measured value","Record the limitation according to policy","Copy the previous output measurement"],1,"Do not report estimates as actual measured values."]},{"id":"case-iv","title":"A painful IV site","story":"During an assigned observation, a patient reports new pain at a peripheral IV site. You also notice swelling.","lesson":"ivintro","question":["What is the appropriate student action?",["Flush the IV independently to test it","Continue using the IV until the end of the shift","Seek prompt assessment from the supervising nurse and do not continue using the concerning IV without assessment"],2,"New IV pain and swelling may indicate a complication; follow authorized local instructions before continued use."]},{"id":"case-lab","title":"A flagged laboratory result","story":"A lab report shows a result flagged outside the reference range. You are unsure what the result means.","lesson":"labflags","question":["What is appropriate within the student's role?",["Verify patient, test and units, then follow the reporting pathway; escalate critical results urgently","Select treatment based solely on the flag","Wait until discharge to report the result"],0,"A reference-range flag does not by itself establish a diagnosis. Critical values require the urgent reporting process."]},{"id":"case-newborn","title":"A newborn is feeding poorly","story":"A parent says their newborn is unusually sleepy and has been feeding poorly.","lesson":"newbornchecks","question":["What should you do?",["Assume poor feeding is expected in every newborn","Report feeding and alertness changes promptly, with emergency help if the baby is difficult to wake or has severe breathing difficulty","Wait for the next scheduled day to report the change"],1,"Poor feeding and unusual sleepiness require timely assessment. Difficulty waking or severe breathing difficulty requires emergency help."]},{"id":"case-postop","title":"A change after surgery","story":"During assigned postoperative observations, a patient who was previously alert is now difficult to wake.","lesson":"postop","question":["What should you do?",["Complete routine documentation before seeking help","Assume it is expected after surgery","Seek urgent help and follow the local escalation procedure"],2,"New difficulty waking a patient after surgery needs urgent assessment."]},{"id":"case-stroke","title":"Sudden speech difficulty","story":"During a routine conversation, a patient suddenly has difficulty speaking clearly.","lesson":"stroke","question":["What is the priority?",["Activate the stroke or emergency pathway promptly and note symptom onset if available without delaying help","Wait until the next observation to see if speech returns","Offer a drink before checking swallowing safety"],0,"Sudden speech difficulty is a possible stroke warning sign. Activate help promptly, even if symptoms improve."]},{"id":"case-careplan","title":"An unclear instruction","story":"A student reads a care plan that contains an instruction they do not understand.","lesson":"clinicalnotes","question":["What should the student do?",["Guess the intended instruction","Ask the supervising nurse to clarify before acting","Follow a previous patient's care plan"],1,"Clarify unfamiliar care instructions rather than guessing."]},{"id":"case-fall-new","title":"A patient is found on the floor","story":"At the start of a shift, a nurse finds a patient on the floor beside the bed. Injury is possible.","lesson":"falls","question":["What is the safest first response?",["Lift the patient back to bed alone","Ask the patient to stand before seeking help","Call for appropriate help and follow the fall-response policy"],2,"Avoid unnecessary movement when injury is possible unless immediate danger requires it."]},{"id":"case-workload","title":"Competing tasks","story":"A newly qualified nurse realizes that several time-sensitive tasks cannot all be completed safely without assistance.","lesson":"workload","question":["What should the nurse do?",["Communicate the unsafe workload, seek support and make delayed care known through the approved process","Silently postpone all time-sensitive tasks","Mark unfinished tasks as completed"],0,"Communicating workload and delayed care helps the team manage safety and allocate appropriate support."]},{"id":"case-bls-collapse","lesson":"bls-recognition","title":"Adult collapse","story":"In simulation, an adult is unresponsive and gasping. The trained student cannot confirm a pulse within ten seconds.","question":["What should happen?",["Wait for normal breathing","Activate help, arrange an AED and start CPR","Repeat a prolonged pulse check"],1,"Do not delay CPR for abnormal breathing and no definite pulse."]},{"id":"case-bls-infant","lesson":"bls-choking-infant","title":"Infant choking","story":"During supervised simulation, a responsive infant has severe airway obstruction.","question":["Which technique is appropriate?",["Back blows alternating with chest thrusts","Abdominal thrusts","Blind finger sweep"],0,"Use the infant choking response and obtain help."]},{"id":"case-acls-vf","lesson":"acls-shockable","title":"Shockable rhythm","story":"The adult resuscitation team confirms VF during cardiac arrest.","question":["What is appropriate for the trained team?",["Wait for routine ECG","Treat VF as asystole","Defibrillate promptly and resume CPR"],2,"VF is shockable; minimize pauses."]},{"id":"case-acls-pea","lesson":"acls-nonshockable","title":"Electrical activity without circulation","story":"The team confirms organized electrical activity but no pulse.","question":["Which pathway applies?",["Nonshockable pathway with CPR and authorized team interventions","Shock every organized rhythm","Stop because electrical activity is present"],0,"PEA is nonshockable and electrical activity alone does not establish circulation."]},{"id":"case-code-role","lesson":"code-role","title":"Joining the code team","story":"A newly qualified nurse is asked to perform an unfamiliar advanced procedure.","question":["What is appropriate?",["Attempt it alone","Communicate the limitation and accept a suitable assignment","Leave without telling the team"],1,"Work within competence and clarify responsibilities."]},{"id":"case-code-quality","lesson":"code-quality","title":"Compressor fatigue","story":"A trained compressor is tiring during a simulated arrest.","question":["How can the team help?",["Stop for a prolonged rest","Continue until the compressor cannot move","Coordinate a switch with minimal interruption"],2,"Prompt switching helps preserve compression quality."]}];
+const scenarios=[{"id":"case-breath","title":"A sudden change in breathing","story":"During a routine linen change, an adult patient becomes visibly breathless and has trouble speaking in full sentences.","lesson":"emerghelp","question":["What is the best immediate action within a student's role?",["Finish changing the linen","Call for urgent help and stay with the patient if safe","Wait until the next routine observation"],1,"Significant breathing difficulty takes priority. Activate the local response and follow your supervisor's instructions."]},{"id":"case-med","title":"The medication label differs","story":"During supervised medication preparation, the medicine strength on the package differs from the authorized order.","lesson":"meds","question":["What should you do?",["Stop and clarify the discrepancy","Estimate the intended dose","Give the medicine and mention it later"],0,"A discrepancy must be resolved by an authorized clinician before administration."]},{"id":"case-fall","title":"A patient wants to walk","story":"An older adult asks to walk to the toilet. The care plan states that two staff members must assist with transfers.","lesson":"olderfalls","question":["What is the safest response?",["Let the patient walk alone","Assist alone because the toilet is close","Arrange the required assistance"],2,"Follow the individualized mobility plan and arrange the necessary help."]},{"id":"case-child","title":"A child is unusually sleepy","story":"A caregiver says their child is much sleepier than usual and has been drinking poorly during an illness.","lesson":"childfluid","question":["Which response best addresses the caregiver's concerns?",["Report the change promptly for assessment, and obtain urgent help if the child is difficult to wake or seriously unwell","Assume sleepiness is expected during every illness","Wait for a complete fluid chart before reporting the change"],0,"Poor intake and unusual sleepiness can be concerning. A child who is difficult to wake or seriously unwell needs urgent help."]},{"id":"case-diet","title":"A meal arrives","story":"A meal tray arrives for a patient whose chart specifies a modified food texture for swallowing safety. You are uncertain whether the meal matches the order.","lesson":"swallow","question":["What should happen before feeding?",["Ask the patient to try a bite","Check the order and clarify with the team","Choose any available meal"],1,"Confirm that the food matches the authorized swallowing plan before assisting with intake."]},{"id":"case-confusion","title":"New confusion on the ward","story":"A normally alert older patient becomes confused during the afternoon and cannot follow familiar instructions.","lesson":"confusion","question":["How should you respond?",["Assume normal aging","Leave a note for next week","Report the sudden change promptly"],2,"Acute confusion can reflect illness or other problems and requires timely assessment."]},{"id":"case-id","title":"Two patients share a name","story":"At the bedside you notice that two patients on your ward have the same surname. You need to check the identity of the patient before assigned care.","lesson":"identity","question":["What should you do?",["Use the room number and surname","Use at least two approved patient identifiers and compare them with the record","Ask another student whether the patient looks familiar"],1,"Two approved person-specific identifiers reduce wrong-patient errors."]},{"id":"case-consent","title":"A patient declines personal care","story":"A patient tells you they do not want a bed bath now. The bath is part of the planned routine care.","lesson":"consent","question":["What is your best response?",["Continue because the bath is in the care plan","Record the bath as completed without doing it","Respect their refusal, explore alternatives and inform the assigned nurse"],2,"Explain care, respect refusal and report it appropriately."]},{"id":"case-gloves","title":"Moving from one patient to another","story":"You have finished an assigned task wearing gloves and are about to assist another patient.","lesson":"gloves","question":["What should you do before the next task?",["Remove used gloves, clean your hands and use new gloves if indicated","Keep the same gloves if they appear clean","Change gloves without cleaning your hands"],0,"Gloves do not replace hand hygiene and must be changed as required."]},{"id":"case-output","title":"An unmeasured amount of urine","story":"You are recording intake and output. A urine amount was not measured before it was emptied.","lesson":"fluidchart","question":["How should you record this?",["Enter a typical amount as a measured value","Record the limitation according to policy","Copy the previous output measurement"],1,"Do not report estimates as actual measured values."]},{"id":"case-iv","title":"A painful IV site","story":"During an assigned observation, a patient reports new pain at a peripheral IV site. You also notice swelling.","lesson":"ivintro","question":["What is the appropriate student action?",["Flush the IV independently to test it","Continue using the IV until the end of the shift","Stop use of the affected IV and seek prompt assessment from the supervising nurse"],2,"Stop the infusion and obtain prompt assessment for possible infiltration or extravasation; do not flush the affected IV."]},{"id":"case-lab","title":"A flagged laboratory result","story":"A lab report shows a result flagged outside the reference range. You are unsure what the result means.","lesson":"labflags","question":["What is appropriate within the student's role?",["Verify patient, test and units, then follow the reporting pathway; escalate critical results urgently","Select treatment based solely on the flag","Wait until discharge to report the result"],0,"A reference-range flag does not by itself establish a diagnosis. Critical values require the urgent reporting process."]},{"id":"case-newborn","title":"A newborn is feeding poorly","story":"A parent says their newborn is unusually sleepy and has been feeding poorly.","lesson":"newbornchecks","question":["What should you do?",["Assume poor feeding is expected in every newborn","Report feeding and alertness changes promptly, with emergency help if the baby is difficult to wake or has severe breathing difficulty","Wait for the next scheduled day to report the change"],1,"Poor feeding and unusual sleepiness require timely assessment. Difficulty waking or severe breathing difficulty requires emergency help."]},{"id":"case-postop","title":"A change after surgery","story":"During assigned postoperative observations, a patient who was previously alert is now difficult to wake.","lesson":"postop","question":["What should you do?",["Complete routine documentation before seeking help","Assume it is expected after surgery","Seek urgent help and follow the local escalation procedure"],2,"New difficulty waking a patient after surgery needs urgent assessment."]},{"id":"case-stroke","title":"Sudden speech difficulty","story":"During a routine conversation, a patient suddenly has difficulty speaking clearly.","lesson":"stroke","question":["What is the priority?",["Activate the stroke or emergency pathway promptly and note symptom onset if available without delaying help","Wait until the next observation to see if speech returns","Offer a drink before checking swallowing safety"],0,"Sudden speech difficulty is a possible stroke warning sign. Activate help promptly, even if symptoms improve."]},{"id":"case-careplan","title":"An unclear instruction","story":"A student reads a care plan that contains an instruction they do not understand.","lesson":"clinicalnotes","question":["What should the student do?",["Guess the intended instruction","Ask the supervising nurse to clarify before acting","Follow a previous patient's care plan"],1,"Clarify unfamiliar care instructions rather than guessing."]},{"id":"case-fall-new","title":"A patient is found on the floor","story":"At the start of a shift, a nurse finds a patient on the floor beside the bed. Injury is possible.","lesson":"falls","question":["What is the safest first response?",["Lift the patient back to bed alone","Ask the patient to stand before seeking help","Call for appropriate help and follow the fall-response policy"],2,"Avoid unnecessary movement when injury is possible unless immediate danger requires it."]},{"id":"case-workload","title":"Competing tasks","story":"A newly qualified nurse realizes that several time-sensitive tasks cannot all be completed safely without assistance.","lesson":"workload","question":["What should the nurse do?",["Communicate the unsafe workload, seek support and make delayed care known through the approved process","Silently postpone all time-sensitive tasks","Mark unfinished tasks as completed"],0,"Communicating workload and delayed care helps the team manage safety and allocate appropriate support."]},{"id":"case-bls-collapse","lesson":"bls-recognition","title":"Adult collapse","story":"In simulation, an adult is unresponsive and gasping. The trained student cannot confirm a pulse within ten seconds.","question":["What should happen?",["Wait for normal breathing","Activate help, arrange an AED and start CPR","Repeat a prolonged pulse check"],1,"Do not delay CPR for abnormal breathing and no definite pulse."]},{"id":"case-bls-infant","lesson":"bls-choking-infant","title":"Infant choking","story":"During supervised simulation, a responsive infant has severe airway obstruction.","question":["Which technique is appropriate?",["Back blows alternating with chest thrusts","Abdominal thrusts","Blind finger sweep"],0,"Use the infant choking response and obtain help."]},{"id":"case-acls-vf","lesson":"acls-shockable","title":"Shockable rhythm","story":"The adult resuscitation team confirms VF during cardiac arrest.","question":["What is appropriate for the trained team?",["Wait for routine ECG","Treat VF as asystole","Defibrillate promptly and resume CPR"],2,"VF is shockable; minimize pauses."]},{"id":"case-acls-pea","lesson":"acls-nonshockable","title":"Electrical activity without circulation","story":"The team confirms organized electrical activity but no pulse.","question":["Which pathway applies?",["Nonshockable pathway with CPR and authorized team interventions","Shock every organized rhythm","Stop because electrical activity is present"],0,"PEA is nonshockable and electrical activity alone does not establish circulation."]},{"id":"case-code-role","lesson":"code-role","title":"Joining the code team","story":"A newly qualified nurse is asked to perform an unfamiliar advanced procedure.","question":["What is appropriate?",["Attempt it alone","Communicate the limitation and accept a suitable assignment","Leave without telling the team"],1,"Work within competence and clarify responsibilities."]},{"id":"case-code-quality","lesson":"code-quality","title":"Compressor fatigue","story":"A trained compressor is tiring during a simulated arrest.","question":["How can the team help?",["Stop for a prolonged rest","Continue until the compressor cannot move","Coordinate a switch with minimal interruption"],2,"Prompt switching helps preserve compression quality."]}];
+// High-priority quiz review: 2026-12-02. Original wording, source keys and correct-answer indices retained except documented stem clarifications.
+const priorityQuestionReview={
+ "drugnames": [
+  "The generic name identifies the active ingredient; also verify strength, formulation and authorized substitution.",
+  "Similar packages can contain different medicines.",
+  "Brand names alone cannot establish equivalence."
+ ],
+ "routes": [
+  "The prescribed route determines how medicine enters the body. Confirm the route and formulation before administration.",
+  "Application to a surface is topical, not oral.",
+  "Delivery into a vein is intravenous, not oral."
+ ],
+ "allergy": [
+  "A patient-reported reaction is relevant even if absent from the chart. Clarify, document and escalate before administering.",
+  "A missing allergy entry is not proof of safety.",
+  "Students must not dismiss a reaction independently."
+ ],
+ "labels": [
+  "Check expiry, integrity, storage, strength and identity before use; obtain a safe replacement.",
+  "A correct active ingredient does not make expired stock acceptable.",
+  "Sealed packaging does not extend expiry."
+ ],
+ "antibiotic": [
+  "Antibiotics act on susceptible bacteria, not viruses. Prescribing depends on the infection and patient.",
+  "Similar symptoms may have different causes; leftovers may be unsuitable.",
+  "Many infections do not benefit from antibiotics."
+ ],
+ "analgesic": [
+  "Reassess pain, function and relevant adverse effects at an appropriate interval for the medicine and route.",
+  "Documentation alone cannot establish effectiveness or harm.",
+  "The next dose must follow the current assessment and authorized order."
+ ],
+ "diuretic": [
+  "Monitor urine output, fluid balance and, as prescribed, blood pressure, renal function and electrolytes.",
+  "Swallowing is not a direct measure of diuretic action.",
+  "Temperature alone does not measure fluid loss."
+ ],
+ "prn": [
+  "Verify indication, order, dose, route, interval, previous doses, cumulative limit and relevant contraindications; reassess after administration.",
+  "An active order alone does not establish whether another dose is appropriate.",
+  "Scheduled medicine timing alone does not establish PRN safety."
+ ],
+ "insulinbasic": [
+  "Blood contamination can occur inside a pen even after changing its needle. Each pen belongs to one patient.",
+  "A new needle does not prevent cross-patient contamination.",
+  "Matching drug and dose does not remove infection risk."
+ ],
+ "anticoag": [
+  "Unexpected bleeding may be medication-related. Obtain prompt assessment; severe bleeding or instability requires emergency escalation.",
+  "Anticoagulants can contribute to bleeding.",
+  "Independent medication changes may be harmful; follow authorized emergency instructions."
+ ],
+ "medrecon": [
+  "Reconciliation compares the best available medication history with current orders and resolves discrepancies through the authorized team.",
+  "Only authorized prescribers can change orders.",
+  "An omission may be intentional or accidental; it needs clarification."
+ ],
+ "medforms": [
+  "Modified-release and other special formulations may be unsuitable for crushing. Ask pharmacy or consult an approved reference for alternatives.",
+  "Crushing can change drug release and cause harm.",
+  "Opening or dividing a formulation also requires verification."
+ ],
+ "medunits": [
+  "Concentration is mass per unit volume. Use the ordered dose and labeled concentration to calculate volume and verify units.",
+  "Milligrams measure mass while millilitres measure volume.",
+  "Concentration does not specify dose timing."
+ ],
+ "emerghelp": [
+  "Unresponsiveness with abnormal breathing suggests cardiac arrest; activate help and start CPR/AED response according to training. Healthcare providers check for a definite pulse for no longer than ten seconds.",
+  "Gasping is not normal breathing.",
+  "Documentation must not delay emergency action."
+ ],
+ "chestpain": [
+  "Chest pressure with sweating or faintness may indicate an acute coronary syndrome or another emergency. Obtain immediate help and monitor within your role.",
+  "Waiting can delay urgent treatment.",
+  "Indigestion cannot be assumed from these symptoms."
+ ],
+ "stroke": [
+  "Sudden speech changes can represent stroke or transient ischemic attack. Activate urgent assessment and record symptom onset or last known well without delaying care.",
+  "Resolution does not exclude a serious event.",
+  "Waiting for recurrence loses valuable time."
+ ],
+ "hypoglycemia": [
+  "An impaired patient may aspirate oral glucose. Obtain urgent help, check glucose if safe without delaying care, and follow the protocol for parenteral glucose or glucagon by authorized staff.",
+  "A sweet drink is unsafe when swallowing is impaired.",
+  "Waiting for recovery delays treatment of possible severe hypoglycemia."
+ ],
+ "allergicemergency": [
+  "Severe airway or breathing symptoms after a medicine can indicate anaphylaxis without skin signs. Activate emergency help; intramuscular epinephrine is first-line under the appropriate protocol.",
+  "Anaphylaxis can occur without rash.",
+  "Delayed response risks rapid deterioration."
+ ],
+ "seizure": [
+  "A convulsive seizure reaching five minutes is an emergency. Protect from injury, time the seizure, monitor airway and breathing, and follow rescue treatment instructions.",
+  "Waiting prolongs the delay to emergency treatment.",
+  "Restraint risks injury and does not stop seizure activity."
+ ],
+ "bleeding": [
+  "Severe external bleeding needs immediate hemorrhage control and emergency help. Apply firm direct pressure where appropriate and follow the local major-bleeding response.",
+  "Exact measurement is unnecessary before initiating help.",
+  "Routine observations must not delay bleeding control."
+ ],
+ "deterioration": [
+  "Escalation uses clinical concern, trends and assessment together. A normal isolated measurement cannot exclude serious deterioration.",
+  "Waiting for multiple abnormalities can delay treatment.",
+  "A single reassuring value does not establish stability."
+ ],
+ "escalationpractice": [
+  "Use the local urgent response system; communicate patient location, immediate concern, relevant findings and requested help.",
+  "A written report must not delay urgent communication.",
+  "Another student alone cannot activate all necessary clinical support."
+ ],
+ "emergencycall": [
+  "State the precise location and emergency immediately, followed by relevant patient details and requested support.",
+  "An unrelated history delays dispatch.",
+  "Ward name alone may not identify the patient or emergency."
+ ],
+ "bls-recognition": [
+  "In trained healthcare-provider BLS, assess breathing and pulse together. If a definite pulse is not felt within ten seconds in an unresponsive, abnormally breathing adult, start CPR and obtain an AED.",
+  "A prolonged pulse check delays circulation.",
+  "Gasping may occur in cardiac arrest and is not a reason to wait."
+ ],
+ "bls-adult-cpr": [
+  "Adult chest compressions should be 100–120 per minute, at least 5 cm deep while avoiding depths greater than 6 cm, with full recoil and minimal interruptions.",
+  "Slow shallow compressions may provide inadequate blood flow.",
+  "Leaning prevents full chest recoil."
+ ],
+ "bls-breaths": [
+  "Conventional adult CPR without an advanced airway uses thirty compressions followed by two breaths, each sufficient for visible chest rise.",
+  "15:2 is used in particular pediatric two-rescuer situations, not standard adult CPR.",
+  "30:1 is not the standard conventional adult ratio."
+ ],
+ "bls-aed": [
+  "After a shock, immediately resume CPR beginning with compressions, following the AED or team rhythm-check prompts unless clear signs of circulation return.",
+  "A prolonged pause reduces blood flow.",
+  "Pads must remain attached for subsequent rhythm analysis and treatment."
+ ],
+ "bls-child": [
+  "Two trained healthcare rescuers use a 15:2 ratio for children before an advanced airway; a single rescuer generally uses 30:2.",
+  "30:1 is not the recommended ratio.",
+  "5:1 is not the current recommended ratio."
+ ],
+ "bls-infant": [
+  "For infant BLS (excluding resuscitation at birth), the 2025 AHA guidance recommends one-hand heel or two-thumb encircling chest compressions over the sternum.",
+  "The two-finger approach was removed from the recommended techniques because of inadequate depth.",
+  "Abdominal pressure is not a chest compression technique."
+ ],
+ "bls-pediatric-breathing": [
+  "Start CPR for pediatric heart rate below 60/min with signs of poor perfusion despite adequate oxygenation and ventilation, using the healthcare-provider pathway.",
+  "Waiting for complete pulselessness can delay needed CPR.",
+  "Routine monitoring alone is insufficient in this situation."
+ ],
+ "bls-choking-adult": [
+  "For responsive adults with severe airway obstruction, alternate five back blows with five abdominal thrusts; use chest thrusts instead when abdominal thrusts are inappropriate, such as late pregnancy or inability to encircle the abdomen.",
+  "Abdominal thrusts alone omit the updated initial back-blow sequence.",
+  "Water may worsen aspiration or obstruction."
+ ],
+ "bls-choking-infant": [
+  "For a responsive infant with severe airway obstruction, alternate five back blows and five chest thrusts. If unresponsive, start CPR and remove only visible objects.",
+  "Abdominal thrusts can injure infants.",
+  "Blind finger sweeps can push the object deeper."
+ ],
+ "acls-overview": [
+  "Advanced interventions supplement rather than replace high-quality compressions, timely defibrillation when indicated and ventilation.",
+  "Preparing IV access should not interrupt CPR.",
+  "Do not delay CPR for a complete ECG."
+ ],
+ "acls-shockable": [
+  "Ventricular fibrillation and pulseless ventricular tachycardia are shockable arrest rhythms. Deliver defibrillation promptly and resume CPR.",
+  "Asystole and PEA are nonshockable arrest rhythms.",
+  "A rapid rhythm with a pulse requires a separate rhythm-specific assessment."
+ ],
+ "acls-nonshockable": [
+  "Pulseless electrical activity is electrical activity without effective circulation. Continue CPR, give epinephrine as soon as feasible under the trained team's protocol, and treat reversible causes.",
+  "Defibrillation does not treat PEA unless a shockable rhythm develops.",
+  "Absence of a pulse is cardiac arrest, not a routine observation finding."
+ ],
+ "acls-cycle": [
+  "Compressions restore some blood flow during arrest. Resume immediately after defibrillation, typically for two minutes before the next scheduled rhythm check.",
+  "Rhythm reassessment remains part of the arrest algorithm.",
+  "Successful electrical conversion does not guarantee a perfusing rhythm."
+ ],
+ "acls-medicines": [
+  "Amiodarone or lidocaine may be considered for VF or pulseless VT that persists despite defibrillation; neither replaces CPR or shocks.",
+  "Antibiotics do not treat shock-refractory ventricular arrhythmia.",
+  "A vitamin is not an indicated arrest antiarrhythmic."
+ ],
+ "acls-causes": [
+  "Consider reversible causes during CPR, including hypoxia, hypovolemia, metabolic or electrolyte problems and obstructive or thrombotic causes.",
+  "A discharge appointment is not a physiological cause.",
+  "A room change is not itself an arrest cause."
+ ],
+ "acls-periarrest": [
+  "Hypotension and altered mental status with tachycardia and a pulse may indicate instability. Obtain urgent expert assessment; synchronized cardioversion may be indicated depending on rhythm and clinical findings.",
+  "A patient with a definite pulse does not automatically follow the pulseless VT arrest algorithm.",
+  "Routine observation delays urgent management."
+ ],
+ "acls-rosc": [
+  "Return of spontaneous circulation requires ongoing post-arrest assessment, oxygenation and ventilation management, hemodynamic support and investigation of the cause.",
+  "Stopping monitoring risks missing re-arrest or deterioration.",
+  "ROSC alone does not establish readiness for discharge."
+ ],
+ "code-role": [
+  "Clarify your competence and obtain a safe alternative assignment. The team leader must know who is responsible for each task.",
+  "Acting beyond competence risks harm.",
+  "Leaving silently creates a gap in team responsibilities."
+ ],
+ "code-communication": [
+  "Closed-loop communication identifies the receiver, repeats the instruction and confirms completion or inability to complete it.",
+  "Silence does not verify understanding.",
+  "Delayed clarification can result in missed or incorrect interventions."
+ ],
+ "code-quality": [
+  "Plan compressor changes approximately every two minutes or sooner when fatigued, with minimal interruption.",
+  "A prolonged pause reduces perfusion.",
+  "Waiting for complete fatigue degrades compression quality."
+ ],
+ "code-documentation": [
+  "Debriefing identifies specific improvement opportunities in a supportive, confidential process; it complements clinical documentation.",
+  "Debriefing does not replace the patient's clinical record.",
+  "Blame without factual review undermines learning."
+ ],
+ "case-breath": [
+  "Significant new dyspnea requires urgent clinical assessment and help; stay with the patient if safe.",
+  "Completing linen care delays response.",
+  "Waiting for the next observation may allow deterioration."
+ ],
+ "case-bls-collapse": [
+  "Abnormal breathing with no definite pulse within ten seconds in an unresponsive adult requires immediate trained BLS.",
+  "Normal breathing may not return without intervention.",
+  "A prolonged pulse check delays CPR."
+ ],
+ "case-bls-infant": [
+  "In responsive infant severe choking, alternate five back blows and five chest thrusts.",
+  "Abdominal thrusts are not recommended for infants.",
+  "Blind sweeps can worsen obstruction."
+ ],
+ "case-acls-vf": [
+  "VF is a shockable arrest rhythm. Deliver the indicated shock and resume compressions promptly.",
+  "A routine ECG must not delay defibrillation.",
+  "Asystole is nonshockable, unlike VF."
+ ],
+ "case-acls-pea": [
+  "PEA is nonshockable. Continue CPR and address reversible causes and early epinephrine according to the trained team's protocol.",
+  "Organized electrical activity alone does not indicate shockability.",
+  "Electrical activity without a pulse does not establish circulation."
+ ],
+ "case-code-role": [
+  "Accept assignments within competence; inform the leader immediately when unable to perform a task.",
+  "Attempting an unfamiliar advanced procedure alone risks harm.",
+  "Leaving without communication leaves the team unaware of the gap."
+ ],
+ "case-code-quality": [
+  "Switch compressors before fatigue seriously compromises quality, minimizing pauses.",
+  "Prolonged rest stops compressions.",
+  "Waiting until the rescuer cannot move allows quality to deteriorate."
+ ]
+};
+for(const item of [...lessons,...scenarios]){const entry=priorityQuestionReview[item.id];if(!entry)continue;const [idea,...wrong]=entry;const [,options,correct,explanation]=item.question;let index=0;item.keyIdea=idea;item.rationales=options.map((_,i)=>i===correct?explanation:wrong[index++]);}
+// Clinical foundations question review: 2026-12-02.
+const clinicalFoundationQuestionReview={
+ "vitals": [
+  "Respiratory rate is the number of breaths per minute; also assess pattern, depth and effort, and document abnormal findings.",
+  "Oxygen saturation estimates arterial hemoglobin oxygen saturation, not breath frequency.",
+  "Pulse rate counts heartbeats, not breaths."
+ ],
+ "pain": [
+  "Assess onset, location, severity, quality, associated symptoms and functional effect; new severe or concerning pain needs prompt escalation rather than a prolonged routine assessment.",
+  "Past response does not explain the new pain.",
+  "A score alone omits clinically important characteristics."
+ ],
+ "mobility": [
+  "Check the current assistance level, equipment, restrictions and ability to mobilize safely. Obtain help if the patient's condition has changed.",
+  "Previous walking distance may not reflect today's ability.",
+  "Home independence does not override current precautions."
+ ],
+ "meds": [
+  "A strength discrepancy may require a verified calculation or a different product; stop and have the authorized clinician confirm the order and preparation before proceeding.",
+  "An independent adjustment without verification can cause dosing errors.",
+  "A previous dose may differ from today's order."
+ ],
+ "assessment": [
+  "Combine the patient's account, baseline, current objective findings and clinical urgency. Escalate acute deterioration immediately.",
+  "A diagnosis alone cannot describe a new symptom.",
+  "Historical observations cannot replace present assessment."
+ ],
+ "oralcare": [
+  "Tailor oral care to the patient's participation, aspiration risk, swallowing plan, positioning and prescribed precautions.",
+  "Another patient's routine may be unsafe.",
+  "Available equipment does not determine individual needs."
+ ],
+ "pressure": [
+  "Prevent pressure injury through individualized repositioning, skin assessment, pressure redistribution and moisture management.",
+  "A patient unable to move may not request repositioning in time.",
+  "Schedules must match individual risk and tolerance."
+ ],
+ "fluidchart": [
+  "Record actual measured volumes, distinguish unknown from zero and communicate incomplete balance.",
+  "Zero falsely indicates no output.",
+  "The usual output is not a measurement of this episode."
+ ],
+ "diabetes": [
+  "Type 1 usually involves autoimmune destruction of insulin-producing beta cells and severe insulin deficiency; type 2 involves insulin resistance and progressive or relative insulin deficiency. Either may require insulin.",
+  "This reverses the usual mechanisms and incorrectly assumes preserved insulin production in type 1.",
+  "The mechanisms are not identical."
+ ],
+ "hypertension": [
+  "Hypertension often has no symptoms. Proper repeated measurements and clinical assessment are needed; markedly elevated readings with acute symptoms warrant urgent assessment.",
+  "Headache is not required for hypertension.",
+  "Feeling well does not invalidate a correctly measured result."
+ ],
+ "asthma": [
+  "Asthma involves airway inflammation, variable airflow obstruction and bronchial hyperresponsiveness, which can cause wheezing, cough or dyspnea.",
+  "Reduced hemoglobin can cause breathlessness but is not asthma's core mechanism.",
+  "Gastrointestinal fluid loss is not the mechanism of asthma."
+ ],
+ "pneumonia": [
+  "Pneumonia may impair gas exchange; new severe breathlessness can indicate deterioration and requires urgent assessment and escalation.",
+  "Waiting for a temperature check delays assessment of breathing.",
+  "Expected disease symptoms do not make new deterioration safe."
+ ],
+ "uti": [
+  "Fever with flank pain may indicate pyelonephritis or systemic infection. Assess promptly; appearance or odor of urine alone cannot diagnose UTI.",
+  "Cloudiness may arise from multiple noninfectious causes.",
+  "An unchanged urinary pattern is less suggestive of acute infection."
+ ],
+ "anemia": [
+  "Anemia means reduced hemoglobin concentration; oxygen-carrying capacity can fall even with a normal oxygen saturation. Assess the cause rather than assuming iron deficiency.",
+  "Platelets mainly support hemostasis.",
+  "White cells support immune defense, not most oxygen transport."
+ ],
+ "dehydration": [
+  "Vomiting and poor intake may produce a fluid deficit; assess vital signs, perfusion, intake/output and other symptoms and report deterioration.",
+  "Low urine output may reflect reduced perfusion or other problems, not adequate hydration.",
+  "Low output alone cannot establish kidney disease."
+ ],
+ "constipation": [
+  "Assess the patient's usual stool pattern, recent change, stool consistency, symptoms, medicines and diet. Severe pain, distension, vomiting or inability to pass gas may require urgent assessment.",
+  "Another person's bowel pattern is not an appropriate baseline.",
+  "Meal timing alone does not describe bowel function."
+ ],
+ "temp": [
+  "Measurement site and device affect temperature readings. Interpret with the clinical condition and trend; a normal temperature does not exclude serious infection.",
+  "Different sites are not directly interchangeable.",
+  "A higher reading may reflect a real change or method difference."
+ ],
+ "pulse": [
+  "Assess rate, rhythm and strength; when the pulse is irregular follow the approved method, commonly counting for a full minute, and report new irregularity or symptoms.",
+  "A short count may misrepresent an irregular rate and misses rhythm information.",
+  "An average rate cannot establish regularity."
+ ],
+ "rr": [
+  "Assess respiratory rate, depth, rhythm, effort and symptoms together. Increased work of breathing can be serious even with an unchanged rate.",
+  "An unchanged rate does not rule out distress.",
+  "Waiting for the number to change risks delaying help."
+ ],
+ "bp": [
+  "Systolic pressure is the peak arterial pressure during ventricular contraction; diastolic is the lowest arterial pressure between beats.",
+  "The definitions are reversed.",
+  "Blood pressure measures pressure, not pulse frequency."
+ ],
+ "spo2": [
+  "Pulse oximetry estimates oxygen saturation and has limitations including poor perfusion, motion and skin pigmentation-related measurement bias. Assess the patient, not only the displayed number.",
+  "Serious respiratory compromise can exist before saturation falls.",
+  "Repeated measurements must not delay urgent help."
+ ],
+ "glucose": [
+  "Use a new single-use auto-disabling fingerstick device for each assisted test; clean and disinfect shared professional meters according to manufacturer instructions.",
+  "A changed lancet does not make a shared lancing device safe.",
+  "Invisible blood contamination is possible."
+ ],
+ "edema": [
+  "New swelling with chest pain or breathlessness may indicate a serious cardiopulmonary condition or thromboembolism; activate emergency assessment.",
+  "Routine skin review is too late for these symptoms.",
+  "End-of-shift reporting delays emergency care."
+ ],
+ "conscious": [
+  "Assess responsiveness, breathing and circulation using the local emergency approach; call for help immediately and begin CPR/AED response if indicated.",
+  "Chart completion must not delay emergency assessment.",
+  "Waiting for the next observation is unsafe."
+ ],
+ "wound": [
+  "New redness, pain and drainage may indicate infection or another complication. Report promptly; assess for systemic deterioration and follow the prescribed dressing plan.",
+  "Independent product changes may harm the wound or delay assessment.",
+  "Recording unchanged findings is inaccurate and conceals deterioration."
+ ],
+ "specimen": [
+  "Never guess an unidentified specimen's origin. Follow the laboratory discrepancy procedure, which may require recollection; do not relabel independently.",
+  "Bed location is not a reliable patient identifier.",
+  "The latest order does not establish specimen identity."
+ ],
+ "cbc": [
+  "Platelets adhere and aggregate to form a primary hemostatic plug and support clotting.",
+  "Red cells containing hemoglobin carry most oxygen.",
+  "White blood cells are the principal immune cells counted on a CBC."
+ ],
+ "electrolytes": [
+  "Potassium is a major intracellular electrolyte essential for membrane potential, muscle contraction and normal cardiac electrical activity.",
+  "Hemoglobin is an oxygen-carrying protein, not an electrolyte.",
+  "Insulin is a hormone, not an electrolyte."
+ ],
+ "creatinine": [
+  "Creatinine reflects filtration imperfectly and is influenced by muscle mass and other factors. Review trends, eGFR when appropriate and urine findings; eGFR may be unreliable in rapidly changing kidney function.",
+  "A normal creatinine does not exclude kidney disease.",
+  "Future changes can be significant even from a normal baseline."
+ ],
+ "labglucose": [
+  "Interpret glucose using sample type, time relative to meals, fasting status, illness and medicines. Do not compare results as if their conditions were identical.",
+  "Chart entry order does not establish physiological context.",
+  "Numbers alone can mislead when collection circumstances differ."
+ ],
+ "urinalysis": [
+  "Dipstick findings need clinical context. Consider symptoms, collection quality and test limitations; asymptomatic bacteriuria does not automatically require treatment.",
+  "A dipstick alone does not establish symptomatic UTI.",
+  "Different abnormalities can have different causes."
+ ],
+ "culture": [
+  "A culture helps identify organisms and guide therapy. In serious deterioration, escalate and continue time-sensitive care without waiting for results.",
+  "Waiting can delay urgent treatment.",
+  "Specimen type does not establish the organism."
+ ],
+ "labflags": [
+  "Verify the patient and result and communicate critical findings immediately through the approved pathway, recording notification as required; do not delay escalation for an unrequested repeat.",
+  "Waiting for a repeat can delay treatment.",
+  "Routine handover is not an appropriate substitute for urgent reporting."
+ ],
+ "labprep": [
+  "Fasting and medicine instructions depend on the test, patient and medicine; confirm the authorized instructions, particularly for glucose-lowering therapy.",
+  "Withholding all medicines can cause harm.",
+  "Taking every medicine without clarification may conflict with test or safety requirements."
+ ],
+ "oxygenintro": [
+  "Oxygen is titrated to an individualized prescribed saturation target or emergency protocol; document the actual device and setting and assess the response. Do not delay emergency oxygen when indicated by protocol.",
+  "One setting cannot meet every patient's needs.",
+  "The device alone does not identify the target or oxygen delivery setting."
+ ],
+ "ivintro": [
+  "Pain, swelling and leakage may indicate infiltration or extravasation. Stop use of the affected infusion, obtain prompt authorized assessment and follow the specific local procedure; do not flush or remove the cannula before determining the appropriate management when extravasation is suspected.",
+  "Continuing the infusion can worsen tissue injury.",
+  "Flushing may force more infusate into tissue."
+ ],
+ "catheterintro": [
+  "Keep the closed system intact, tubing free of kinks and drainage bag below the bladder and off the floor.",
+  "Disconnecting breaks the closed system and can introduce contamination.",
+  "Leaving the bag high can impede gravity drainage and increase backflow risk."
+ ],
+ "heartfailure": [
+  "Heart failure is a clinical syndrome caused by structural or functional cardiac abnormalities resulting in impaired filling or ejection and/or elevated filling pressures. It can occur with preserved ejection fraction.",
+  "Cardiac arrest is cessation of effective circulation, not synonymous with heart failure.",
+  "Airway disease is a different mechanism."
+ ],
+ "copdbasic": [
+  "Acute worsening breathlessness in COPD requires assessment for exacerbation or another serious cause. Use the individualized oxygen target and emergency protocol; do not withhold indicated emergency oxygen.",
+  "Chronic lung disease does not make new symptoms normal.",
+  "Unsupervised changes outside authorized protocols can be unsafe."
+ ],
+ "vomiting": [
+  "Document frequency, approximate volume when measurable, characteristics, intake, urine output and associated symptoms. Blood in vomit, severe pain or signs of shock require urgent escalation.",
+  "Meal timing alone misses ongoing fluid losses.",
+  "Hydration must be assessed rather than assumed."
+ ],
+ "sodiumbasic": [
+  "Abnormal sodium may reflect altered water or sodium balance and multiple causes. Assess symptoms, trend and clinical context; severe neurological symptoms require emergency assessment.",
+  "Extra salt or fluid may worsen the underlying disorder.",
+  "A sodium result alone does not identify the mechanism."
+ ],
+ "potassiumbasic": [
+  "Both low and high potassium can disturb cardiac rhythm and muscle function. Report promptly per critical-result policy; severe abnormalities or symptoms require urgent clinical assessment.",
+  "Potassium reflects more than intake alone.",
+  "Abnormal potassium has many possible causes, including sample hemolysis."
+ ],
+ "case-med": [
+  "Stop before administering when medicine strength or order is discrepant; obtain authorized clarification and verify the preparation.",
+  "An estimate can produce a dosing error.",
+  "Reporting after administration cannot prevent the error."
+ ],
+ "case-output": [
+  "If a measurement was missed, record it as unavailable and communicate the limitation.",
+  "A typical amount is not an actual measurement.",
+  "A prior measurement cannot establish the current output."
+ ],
+ "case-iv": [
+  "Stop use of a painful swollen IV and obtain prompt assessment; follow infiltration or extravasation-specific guidance and avoid flushing.",
+  "Flushing may worsen tissue exposure.",
+  "Continued infusion may worsen tissue injury."
+ ],
+ "case-lab": [
+  "Verify identifiers, units and result while promptly escalating critical values via the local pathway; do not diagnose from a flag alone.",
+  "Treatment requires clinical assessment and authorization.",
+  "Waiting until discharge may delay urgent care."
+ ],
+ "case-stroke": [
+  "Sudden speech difficulty requires urgent stroke assessment even if it resolves; note onset or last known well and avoid oral intake until swallowing safety is established.",
+  "Waiting can delay time-sensitive care.",
+  "A drink may cause aspiration if swallowing is impaired."
+ ]
+};
+for(const item of [...lessons,...scenarios]){const entry=clinicalFoundationQuestionReview[item.id];if(!entry)continue;const [idea,...wrong]=entry;const [,options,correct,explanation]=item.question;let index=0;item.keyIdea=idea;item.rationales=options.map((_,i)=>i===correct?explanation:wrong[index++]);}
+// Remaining lesson quiz editorial review, 2026-12-02.
+const remainingLessonQuestionReview={
+ "role": [
+  "A task assignment does not confer competence; establish appropriate supervision before beginning.",
+  "An online demonstration is not supervised competency assessment.",
+  "A colleague's reassurance does not establish authorization."
+ ],
+ "hand": [
+  "Hand hygiene interrupts transmission; use soap and water when visibly soiled and follow organism-specific precautions.",
+  "Invisible contamination is possible.",
+  "Fresh gloves do not replace hand hygiene."
+ ],
+ "ppe": [
+  "Standard precautions apply to all patients. Select gloves, clothing and face/eye protection according to expected exposure.",
+  "Known infection is not required for splash protection.",
+  "Protection must match the actual exposure."
+ ],
+ "identity": [
+  "Use at least two approved person-specific identifiers and resolve any mismatch before care.",
+  "A matching name alone is insufficient.",
+  "Location is not an acceptable patient identifier."
+ ],
+ "heart": [
+  "The right ventricle pumps blood through the pulmonary artery to the lungs for gas exchange.",
+  "The left heart supplies systemic tissues.",
+  "Blood normally crosses the pulmonary circulation before returning to the left heart."
+ ],
+ "lungs": [
+  "Oxygen diffuses from alveoli into pulmonary capillaries and carbon dioxide diffuses in the opposite direction along partial-pressure gradients.",
+  "The gas directions are reversed.",
+  "Oxygen enters the blood rather than leaving it under normal conditions."
+ ],
+ "kidneys": [
+  "Urine formed in the kidneys travels via ureters into the bladder and leaves through the urethra.",
+  "Urine does not normally flow from bladder to kidneys.",
+  "Ureters precede the bladder."
+ ],
+ "digestion": [
+  "Most nutrient absorption occurs across the small intestinal mucosa; the large intestine absorbs remaining water and electrolytes.",
+  "The stomach mainly stores and breaks down food.",
+  "The large intestine is not the main site of nutrient absorption."
+ ],
+ "communication": [
+  "Teach-back checks the clarity of the clinician's explanation; re-explain misunderstandings without blaming the patient.",
+  "Having a leaflet does not demonstrate understanding.",
+  "Repeating the same wording without checking cannot reveal misunderstandings."
+ ],
+ "documentation": [
+  "Correct records according to local policy with an auditable correction, date/time and author.",
+  "Erasing the original conceals the record history.",
+  "Leaving a known error uncorrected risks unsafe care."
+ ],
+ "priorities": [
+  "Potential airway or breathing threats take precedence over routine work; activate the appropriate urgent response.",
+  "Finishing rounds delays emergency care.",
+  "Routine handover is too late."
+ ],
+ "placement": [
+  "Use deidentified learning reflections and follow placement confidentiality policy; avoid copying clinical records to personal devices.",
+  "An identifiable chart photo breaches confidentiality.",
+  "Record numbers can identify patients."
+ ],
+ "consent": [
+  "Respect an informed refusal, explore concerns and communicate the refusal; capacity or emergency exceptions require applicable law and policy.",
+  "A care plan does not confer consent.",
+  "Repeated pressure may undermine voluntary choice."
+ ],
+ "sharps": [
+  "Dispose of used sharps immediately in the approved nearby puncture-resistant container, without routine recapping.",
+  "Leaving sharps on a tray risks injury.",
+  "Waste bags can be punctured; recapping adds exposure risk."
+ ],
+ "isolation": [
+  "Verify the type of transmission-based precautions and appropriate PPE before entry; respirators require applicable fit testing.",
+  "A surgical mask may not provide required respiratory protection.",
+  "The patient cannot substitute for the isolation policy."
+ ],
+ "privacy": [
+  "Use fictional or appropriately anonymized information only, following the educational organization's rules.",
+  "Covering a name does not remove all identifying details.",
+  "A record number is itself an identifier."
+ ],
+ "cells": [
+  "Cells are basic living units; similar or cooperating cells form tissues, and multiple tissues form organs.",
+  "Organs consist of tissues rather than forming individual cells.",
+  "Organ systems contain organs, not the reverse."
+ ],
+ "brain": [
+  "The spinal cord transmits sensory and motor signals and coordinates some reflexes.",
+  "Kidneys filter blood.",
+  "The brain has central processing functions not replaced by the cord."
+ ],
+ "skin": [
+  "Skin limits water loss, protects against injury and microbes, and contributes to heat regulation through sweating and blood flow.",
+  "Kidneys form urine.",
+  "The digestive tract absorbs nutrients."
+ ],
+ "muscles": [
+  "Skeletal muscle contraction creates tension transmitted through tendons to bones, moving joints.",
+  "Blood flow is not the mechanism of elbow movement.",
+  "Muscles move and stabilize bones rather than replacing their structural support."
+ ],
+ "handover": [
+  "Report relevant changes, assessment, actions, pending tasks and explicit follow-up responsibility.",
+  "Diagnosis alone does not communicate new concerns.",
+  "Omitting pending care risks missed follow-up."
+ ],
+ "falls": [
+  "Assess for injuries and call for appropriate help before moving a patient unless immediate danger requires movement; follow local post-fall policy.",
+  "Normal speech does not exclude injury.",
+  "Moving before assessment can worsen injury."
+ ],
+ "team": [
+  "Clarify the scope of delegated work, competence, supervision and responsibility.",
+  "Delegation does not create competence.",
+  "Clarification after the task cannot prevent harm."
+ ],
+ "reflection": [
+  "Specific measurable goals and feedback support supervised skill development.",
+  "Repetition alone may reinforce mistakes.",
+  "Unsupervised unfamiliar procedures risk harm."
+ ],
+ "nutrition": [
+  "Verify prescribed texture, liquid consistency, positioning and assistance before feeding when swallowing safety is uncertain.",
+  "A trial bite can cause aspiration.",
+  "A standard meal may violate swallowing restrictions."
+ ],
+ "hydration": [
+  "Check fluid allowance, oral intake authorization and swallowing precautions before offering fluids.",
+  "Another patient's allowance is irrelevant.",
+  "Generic hydration advice cannot override individual restrictions."
+ ],
+ "sleep": [
+  "Protect rest by reducing unnecessary interruptions while maintaining authorized safety checks; discuss alternatives with the team.",
+  "Students cannot independently cancel required observations.",
+  "Combining checks without authorization may miss deterioration."
+ ],
+ "hygiene": [
+  "Enable safe independence and obtain consent for assistance; assess fatigue, falls risk and preferences.",
+  "Doing everything unnecessarily reduces participation.",
+  "Leaving all care unsupported may be unsafe."
+ ],
+ "bedspace": [
+  "Keep the call bell accessible and follow the individual fall prevention plan, including assessment of bed-rail risks.",
+  "An unreachable bell cannot summon help.",
+  "Universal bed-rail use can introduce entrapment or injury risk."
+ ],
+ "anxiety": [
+  "Listen, identify specific concerns and explain care; new chest pain or dyspnea still requires appropriate assessment.",
+  "A schedule may not address the patient's concern.",
+  "Comparing with other patients dismisses their experience."
+ ],
+ "preop": [
+  "Resolve allergy discrepancies with the surgical and anesthesia team before proceeding with elective surgery.",
+  "An empty allergy field does not confirm absence of allergy.",
+  "Waiting until after surgery misses a preventable safety check."
+ ],
+ "postop": [
+  "New reduced responsiveness after surgery may reflect airway, breathing, circulatory or medication complications; activate urgent assessment.",
+  "Waiting may delay life-saving intervention.",
+  "Sleep cannot be assumed when responsiveness changes."
+ ],
+ "dressings": [
+  "Increasing bloody drainage may indicate bleeding; assess and escalate promptly, activating emergency help if unstable.",
+  "Covering without assessment may hide ongoing bleeding.",
+  "Independent removal may disturb the wound or hemostasis."
+ ],
+ "drains": [
+  "Device-specific management depends on drain type and reason for disconnection; obtain help promptly and assess the patient.",
+  "Unverified reconnection can contaminate or damage the system.",
+  "Clamping or removal may be unsafe and requires authorization."
+ ],
+ "postmobility": [
+  "Confirm current postoperative restrictions, orthostatic symptoms, pain control, equipment and required assistance.",
+  "Home walking ability may not reflect postoperative status.",
+  "Confidence alone does not establish safe independence."
+ ],
+ "discharge": [
+  "Re-explain in accessible language and repeat teach-back; resolve safety concerns with the discharge team.",
+  "Written information alone does not demonstrate comprehension.",
+  "Verbatim recall may conceal misunderstanding."
+ ],
+ "chain": [
+  "Shared equipment can transmit organisms; use approved cleaning or disinfection and hand hygiene between patients.",
+  "Gloves do not decontaminate equipment.",
+  "Visible soil is not the only contamination."
+ ],
+ "gloves": [
+  "Remove contaminated gloves, perform hand hygiene and put on fresh gloves if indicated before the clean task.",
+  "The same patient's clean sites can be contaminated by dirty tasks.",
+  "Wiping disposable gloves is not a substitute for changing them."
+ ],
+ "cleanaseptic": [
+  "Aseptic key parts and sites must remain protected; replace contaminated equipment before continuing.",
+  "Brief contact can transfer organisms.",
+  "Microbial contamination may be invisible."
+ ],
+ "equipment": [
+  "Follow product concentration, surface compatibility and required wet contact time.",
+  "Drying early may reduce disinfection effectiveness.",
+  "An unapproved stronger chemical may damage equipment or harm people."
+ ],
+ "linen": [
+  "Handle soiled linen with minimal agitation, contain it at the point of use and follow local PPE and laundry procedures.",
+  "Shaking can disperse contamination.",
+  "Used linen must be kept separate from clean supplies."
+ ],
+ "exposure": [
+  "After immediate washing or flushing, urgently report blood/body-fluid exposure and obtain time-sensitive assessment for prophylaxis and follow-up.",
+  "Pain is not a criterion for exposure risk.",
+  "Waiting for symptoms may miss prophylaxis windows."
+ ],
+ "bedbath": [
+  "Seek consent, cover areas not being washed and support safe participation while assessing skin and comfort.",
+  "Speed does not justify removing independence.",
+  "Unnecessary exposure undermines dignity."
+ ],
+ "bowelcare": [
+  "Provide safe, private toileting access; assess assistance needs, symptoms and prescribed bowel-care measures.",
+  "Independent walking may be unsafe.",
+  "Laxatives require authorized assessment and use."
+ ],
+ "childgrowth": [
+  "Loss of previously acquired abilities is a developmental red flag that needs assessment rather than checklist diagnosis.",
+  "Regression should not be dismissed as normal variation.",
+  "One milestone alone does not establish a diagnosis."
+ ],
+ "childcommunication": [
+  "Use developmentally appropriate honest explanations and discuss comfort measures; invite questions.",
+  "Promising no pain can undermine trust.",
+  "Withholding preparation can increase distress."
+ ],
+ "childvitals": [
+  "Use validated age-specific ranges and assess trends, behavior and clinical condition together; escalate concerning signs.",
+  "Adult ranges can misclassify children.",
+  "Age alone does not establish stability."
+ ],
+ "childpain": [
+  "Choose a validated tool matched to developmental and communication ability; prioritize self-report when possible and integrate behavior and caregiver input.",
+  "An adult numeric scale may not be understood.",
+  "Caregiver observations are valuable but not the sole assessment."
+ ],
+ "childfluid": [
+  "Reduced intake and urine output may indicate dehydration; assess alertness, perfusion and other symptoms, escalating severe signs.",
+  "Some fluid intake does not exclude dehydration.",
+  "Diaper count alone cannot diagnose kidney disease."
+ ],
+ "childmed": [
+  "Obtain a reliable current weight in kilograms and verify weight-based dosing, maximum dose and required independent checks.",
+  "Age-based guesses may lead to large dose errors.",
+  "Another child's dose is not patient-specific."
+ ],
+ "childfamily": [
+  "Caregiver observations can identify change from baseline; integrate them with age-appropriate assessment and escalate concerns.",
+  "A report alone is not a diagnosis.",
+  "Children may be unable to communicate symptoms."
+ ],
+ "childbreath": [
+  "Grunting and chest retractions suggest increased respiratory effort; seek urgent assessment, especially with severe signs.",
+  "Young children may not verbalize dyspnea.",
+  "Being awake does not exclude respiratory distress."
+ ],
+ "pregnancy": [
+  "The placenta exchanges oxygen, nutrients and waste across maternal and fetal circulations, which normally remain separate.",
+  "The cervix is the lower uterine opening.",
+  "Uterine muscle supports contractions rather than placental exchange."
+ ],
+ "antenatal": [
+  "Severe headache and visual disturbance in pregnancy may indicate preeclampsia or another serious condition; escalate urgently.",
+  "Routine follow-up may delay urgent treatment.",
+  "These symptoms should not be dismissed as normal pregnancy."
+ ],
+ "labor": [
+  "The first stage ends at full cervical dilation, the second at birth, and the third at placental delivery.",
+  "Cervical dilation normally precedes birth.",
+  "Placental delivery follows birth."
+ ],
+ "postpartum": [
+  "Heavy postpartum bleeding with faintness may indicate hemorrhage and shock; activate emergency maternity help immediately.",
+  "Scheduled observations cannot substitute for urgent response.",
+  "Heavy bleeding with systemic symptoms is not normal recovery."
+ ],
+ "newbornwarm": [
+  "During skin-to-skin care, maintain a visible unobstructed airway, safe positioning, warmth and appropriate supervision.",
+  "Covering the face can obstruct breathing.",
+  "Unapproved heat sources can cause burns or overheating."
+ ],
+ "feeding": [
+  "Assess feeding effectiveness, hydration and alertness; arrange individualized feeding support and escalate concerning signs.",
+  "Independent plan changes can be unsafe.",
+  "Feeding plans must reflect individual needs and circumstances."
+ ],
+ "newbornsafety": [
+  "Routine infant sleep is supine on a firm, flat, noninclined sleep surface with no pillows or loose bedding, unless a specific medical exception is directed.",
+  "Side sleeping is unstable and pillows create suffocation hazards.",
+  "Soft surfaces and loose blankets increase sleep-related risk."
+ ],
+ "maternalmental": [
+  "Persistent postpartum distress deserves assessment; thoughts of harming self or baby, severe confusion or psychotic symptoms require emergency support.",
+  "Persistent distress can represent a treatable condition.",
+  "Waiting without informing the team delays assessment."
+ ],
+ "newbornchecks": [
+  "Newborn poor feeding or unusual sleepiness may indicate illness; seek immediate help if difficult to wake or showing breathing difficulty.",
+  "Waiting a day may delay assessment of serious illness.",
+  "Change from baseline matters despite normal variability."
+ ],
+ "mentalintro": [
+  "Use respectful individualized language and describe relevant symptoms, preferences and care needs without stigma.",
+  "A diagnosis does not define a person.",
+  "Needs cannot be inferred solely from a diagnosis."
+ ],
+ "therapeutic": [
+  "Open-ended questions invite the patient's perspective and support active listening.",
+  "A leading question suggests the desired response.",
+  "A yes/no question limits exploration."
+ ],
+ "depression": [
+  "Persistent anhedonia or low energy may reflect depression or other illness; support assessment and escalate immediate self-harm concerns.",
+  "Symptoms are not evidence of laziness.",
+  "A diagnosis requires fuller clinical assessment."
+ ],
+ "anxietydisorder": [
+  "New serious physical symptoms require appropriate assessment even with a known anxiety disorder.",
+  "Diagnostic overshadowing can miss serious illness.",
+  "Waiting for calm may delay emergency care."
+ ],
+ "confusion": [
+  "Hypoactive delirium can present with new quietness, inattention or reduced alertness; report promptly and investigate acute causes.",
+  "Delirium can occur without agitation.",
+  "An acute change is not normal aging."
+ ],
+ "boundaries": [
+  "Maintain professional communication channels and seek guidance about boundary concerns under local policy.",
+  "Private contact may create conflicts or compromise confidentiality.",
+  "Avoiding guidance leaves uncertainty unresolved."
+ ],
+ "endocrine": [
+  "Insulin is a pancreatic hormone that helps regulate glucose uptake and metabolism; hormones signal target tissues.",
+  "Platelets participate in hemostasis and do not produce urine.",
+  "Gas exchange occurs primarily in the lungs."
+ ],
+ "immunity": [
+  "Intact skin is a first-line physical barrier of innate immunity.",
+  "Antibodies are immune proteins, not a physical barrier.",
+  "Immune cells are cellular defenses rather than a skin barrier."
+ ],
+ "liver": [
+  "The liver produces bile; bile salts aid fat emulsification and absorption, and the gallbladder stores and concentrates bile.",
+  "Salivary glands produce saliva.",
+  "Gastric parietal cells secrete hydrochloric acid."
+ ],
+ "prevention": [
+  "Health promotion should use shared goals and address practical social determinants, including affordability and access.",
+  "Uniform goals may be unrealistic.",
+  "Access barriers do not indicate lack of motivation."
+ ],
+ "screening": [
+  "Screening identifies elevated likelihood of a condition before symptoms or diagnosis; abnormal results may require confirmatory evaluation.",
+  "Screening is not automatically diagnostic.",
+  "An asymptomatic person may still have a significant abnormality."
+ ],
+ "vaccines": [
+  "Vaccines train adaptive immune defenses against specified pathogens; protection varies and other precautions may still be needed.",
+  "Routine vaccines are generally preventive, not treatment for every infection.",
+  "Vaccination does not eliminate all transmission risk."
+ ],
+ "teachback": [
+  "Re-explain using simpler words or demonstrations and ask the patient to describe the plan again.",
+  "Memorization is not equivalent to understanding.",
+  "Written materials alone do not establish comprehension."
+ ],
+ "homecare": [
+  "Collaboratively assess hazards and discuss acceptable modifications with the patient and care team.",
+  "Removing possessions without consent disrespects autonomy.",
+  "Familiar surroundings can still contain trip hazards."
+ ],
+ "access": [
+  "Explore transport barriers without judgment and identify realistic available support.",
+  "Missed visits may reflect barriers rather than motivation.",
+  "Promises should not be made before services are confirmed."
+ ],
+ "aging": [
+  "Assess baseline function, current ability, goals and needed support rather than assuming dependence by age.",
+  "Older adults vary widely in ability.",
+  "Chronological age alone does not determine assistance needs."
+ ],
+ "dementia": [
+  "Use short clear questions, allow response time and support participation and decision-making as appropriate.",
+  "Excluding the person undermines autonomy.",
+  "Rapid questions may increase confusion."
+ ],
+ "olderfalls": [
+  "Keep prescribed aids available and follow individualized assistance and fall prevention plans while promoting safe movement.",
+  "Removing an aid may increase falls risk.",
+  "Unsupported activity may exceed the person's safe ability."
+ ],
+ "polypharmacy": [
+  "New dizziness warrants assessment for medication effects, postural changes and other causes; share an accurate medicine list with the authorized clinician.",
+  "Abruptly stopping medicines can cause harm.",
+  "New dizziness is not an inevitable consequence of aging."
+ ],
+ "sensory": [
+  "Face the person, ensure adequate light, reduce noise and check their preferred hearing support.",
+  "Facing away removes visual cues.",
+  "Speaking from a corridor reduces audibility and clarity."
+ ],
+ "independence": [
+  "Offer sufficient time and only the assistance needed for safe dressing, respecting preferences.",
+  "Doing the whole task unnecessarily reduces participation.",
+  "Unsupported care may be unsafe."
+ ],
+ "nutrients": [
+  "Dietary protein is digested to amino acids used for tissue maintenance, enzymes and other proteins.",
+  "Carbohydrates mainly supply energy and do not supply amino acids.",
+  "Dietary fats provide energy and fatty acids rather than amino acids."
+ ],
+ "nutritionrisk": [
+  "Unintentional weight loss and low intake warrant validated nutrition screening and referral; assess possible swallowing or refeeding risks where relevant.",
+  "Appearance alone cannot establish malnutrition.",
+  "Malnutrition can occur without visible underweight."
+ ],
+ "swallow": [
+  "Stop oral feeding when swallowing appears unsafe; seek assessment and activate emergency help if severe airway obstruction or respiratory compromise occurs.",
+  "Changing texture without assessment may still be unsafe.",
+  "Slower feeding does not resolve an unsafe swallow."
+ ],
+ "dietorders": [
+  "Check patient identity and current diet order, allergies, texture and other restrictions before providing the correct meal.",
+  "Recognizing food does not establish its safety.",
+  "Students cannot independently amend prescribed diets."
+ ],
+ "weight": [
+  "Compare using the same calibrated scale when feasible, similar clothing and timing, and consistent units; interpret trends with clinical context.",
+  "Changing scales and conditions can introduce differences.",
+  "Unit mismatch may create a false trend."
+ ],
+ "foodrecord": [
+  "Document observed intake accurately, identify unknown intake and clarify if feasible.",
+  "Usual intake cannot substitute for observation.",
+  "A removed tray does not demonstrate the amount eaten."
+ ],
+ "studyplan": [
+  "Agree on achievable, supervised, relevant learning objectives and revisit progress.",
+  "Another placement's goals may not fit current learning needs.",
+  "Interest alone does not ensure competence or supervision."
+ ],
+ "prioritization": [
+  "Respond to the urgent clinical change, seek appropriate help and reorganize routine tasks after immediate safety needs are addressed.",
+  "Routine work must not delay escalation.",
+  "Handover may be too late."
+ ],
+ "handoverpractice": [
+  "Communicate patient identity, relevant background, current status, changes, pending tasks and clear responsibility using the approved structure.",
+  "Irrelevant personal details may breach confidentiality or distract.",
+  "An unprioritized list obscures urgent actions."
+ ],
+ "examrevision": [
+  "Practice approved procedures with feedback and understand the reasoning behind safety steps.",
+  "Skipping checks reinforces unsafe habits.",
+  "Memorization alone does not build practical competence."
+ ],
+ "orientation": [
+  "Establish emergency contacts, policies, supervision and responsibilities before undertaking care.",
+  "Policies and resources may differ across wards.",
+  "A timetable alone does not establish safety procedures."
+ ],
+ "workload": [
+  "Escalate workload and time-sensitive tasks early, agree on priorities and support, and document delays truthfully.",
+  "Silent delay prevents workload redistribution.",
+  "False completion creates a serious safety risk."
+ ],
+ "speakingup": [
+  "If the concern remains unresolved, use the escalation chain until appropriate review occurs, with emergency action when necessary.",
+  "One report may not resolve ongoing danger.",
+  "Waiting may prolong unsafe care."
+ ],
+ "incident": [
+  "Protect and assess the patient, obtain immediate help, then record and report facts using the approved incident process.",
+  "Paperwork must not delay treatment.",
+  "Establishing blame is not the first safety priority."
+ ],
+ "wellbeing": [
+  "Seek support for persistent overwhelm and discuss workload and safe practice with appropriate supervisors or health professionals.",
+  "Concealing distress may worsen risks.",
+  "Avoiding supervision removes useful support."
+ ],
+ "blood": [
+  "Plasma is the liquid component containing water, proteins, electrolytes and other dissolved substances that carries blood cells.",
+  "Platelets are cellular fragments involved in hemostasis.",
+  "Red cells are oxygen-carrying cells suspended in plasma."
+ ],
+ "joints": [
+  "A joint is an articulation between skeletal structures; mobility varies with the joint type.",
+  "Muscles are contractile tissues rather than articulations.",
+  "Digestive organ connections are not the definition of a skeletal joint."
+ ],
+ "homeostasis": [
+  "Sweating assists temperature regulation through evaporation; skin blood flow also helps regulate heat loss.",
+  "A meal-related glucose rise is not itself a temperature regulation response.",
+  "Muscle contraction during lifting is not the specific cooling response asked for."
+ ],
+ "microbes": [
+  "Many bacteria coexist harmlessly or beneficially with humans; disease and antibiotic indications depend on organism, site and context.",
+  "Not every bacterium causes disease.",
+  "Colonization does not automatically require antibiotics."
+ ],
+ "bedmaking": [
+  "After changing linen, assess safe positioning, comfort, call bell access and equipment according to the patient's care plan.",
+  "An inaccessible call bell prevents help-seeking.",
+  "Repositioning needs an individualized assistance assessment."
+ ],
+ "respect": [
+  "Ask about preferences without assumptions, protect privacy and accommodate choices when compatible with safe care.",
+  "Ward routines may not fit every person.",
+  "Patients need not disclose all beliefs to receive respectful care."
+ ],
+ "surgerycomfort": [
+  "Reassess pain, functional comfort and relevant adverse effects, including sedation or breathing when indicated, after analgesia.",
+  "Recording administration does not measure response.",
+  "The original score cannot show whether treatment worked."
+ ],
+ "play": [
+  "Developmentally appropriate play supports comfort and engagement; assess preferences, infection control and choking or other hazards.",
+  "Activities must suit different ages and abilities.",
+  "Convenience does not establish safety."
+ ],
+ "stress": [
+  "Persistent distress affecting sleep or daily function warrants supportive listening and access to assessment; urgent safety concerns need immediate help.",
+  "Common distress can still require treatment.",
+  "Concealment may delay appropriate support."
+ ],
+ "familyeducation": [
+  "Verify the patient's permission or applicable legal authority before sharing private information; share only what is appropriate.",
+  "A shared surname does not confer access.",
+  "Convenience does not establish lawful permission."
+ ],
+ "olderhydration": [
+  "Offer allowed fluids and prescribed consistency with safe positioning and assistance; monitor hydration and report concerns.",
+  "Unrestricted fluid may conflict with a prescribed restriction.",
+  "Changing consistency independently can increase aspiration risk."
+ ],
+ "clinicalnotes": [
+  "Verify the current patient's unclear plan with an authorized supervisor before care; document any clarification as required.",
+  "A different patient's plan is not transferable.",
+  "Independent changes may exceed authorization."
+ ],
+ "skillcheck": [
+  "Simulation supports learning but clinical practice requires authorized competency assessment and supervision.",
+  "A completed checklist alone does not authorize independent care.",
+  "Safety checks remain necessary during subsequent procedures."
+ ],
+ "examquestions": [
+  "Identify the clinical situation and what is being asked before evaluating each option based on evidence.",
+  "Length is not evidence of correctness.",
+  "Previous answer position has no bearing on clinical accuracy."
+ ],
+ "askhelp": [
+  "Recognize uncertainty and obtain appropriate guidance before an unfamiliar procedure; work within scope.",
+  "A similar remembered procedure may not apply.",
+  "Feedback afterward cannot prevent an unsafe action."
+ ],
+ "startshift": [
+  "Review current acuity, urgent risks, time-critical treatment, assignments and pending care before routine organization.",
+  "Previous routine tasks may omit new risks.",
+  "Ward-list order is not a clinical prioritization method."
+ ],
+ "endshift": [
+  "Communicate unfinished care, urgency and explicit transfer of responsibility, documenting accurately.",
+  "False completion can cause missed care.",
+  "Uncommunicated tasks may be overlooked."
+ ],
+ "feedbacknew": [
+  "Translate feedback into a specific achievable practice goal and seek follow-up feedback.",
+  "Repeating without reflection may perpetuate errors.",
+  "Delayed review loses an opportunity for timely learning."
+ ]
+};
+for(const item of lessons){const entry=remainingLessonQuestionReview[item.id];if(!entry)continue;const [idea,...wrong]=entry;const [,options,correct,explanation]=item.question;let index=0;item.keyIdea=idea;item.rationales=options.map((_,i)=>i===correct?explanation:wrong[index++]);}
 const stages=[{"id":"y1","name":"Year 1","title":"Foundations","desc":"Understand the body, basic care and infection prevention.","subjects":[["body","Anatomy and physiology"],["basics","Nursing fundamentals"],["infection","Infection prevention"],["comfort","Daily care"],["skills","Basic skills"]]},{"id":"y2","name":"Year 2","title":"Clinical foundations","desc":"Understand observations, common diseases, medicines and tests.","subjects":[["assessment2","Patient observations"],["conditions","Common conditions"],["medication","Medication basics"],["labs","Laboratory tests"],["skills","Clinical skills"],["nutrition2","Nutrition"],["bls","Basic life support (BLS)"]]},{"id":"y3","name":"Year 3","title":"Clinical nursing","desc":"Explore the main areas of nursing practice.","subjects":[["surgical","Medical-surgical nursing"],["pediatric","Children's nursing"],["maternity","Maternity and newborn care"],["mental","Mental health"],["community","Community nursing"],["older","Older adult care"]]},{"id":"y4","name":"Year 4","title":"Preparing for practice","desc":"Recognize emergencies and prepare for placements and exams.","subjects":[["emergency","Recognizing emergencies"],["shift","Preparing for practice"],["acls","ACLS introduction"]]},{"id":"grad","name":"New nurse","title":"Your first year","desc":"Build safe working habits and confidence on the ward.","subjects":[["shift","Your first shifts"],["medication","Medication reconciliation"],["codepractice","Resuscitation team practice"]]}];
 const groupStages={"body":"y1","basics":"y1","infection":"y1","comfort":"y1","skills":"y2","assessment2":"y2","conditions":"y2","medication":"y2","labs":"y2","nutrition2":"y2","surgical":"y3","pediatric":"y3","maternity":"y3","mental":"y3","community":"y3","older":"y3","emergency":"y4","shift":"grad","bls":"y2","acls":"y4","codepractice":"grad"};
 const stageOverrides={"vitals":"y1","pain":"y1","mobility":"y1","oralcare":"y1","pressure":"y1","communication":"y4","placement":"y4","priorities":"y4","reflection":"y4","studyplan":"y4","prioritization":"y4","handoverpractice":"y4","examrevision":"y4","medrecon":"grad","clinicalnotes":"y4","skillcheck":"y4","examquestions":"y4"};
@@ -217,9 +1294,9 @@ function orderedSubjectLessons(id,group){const ls=lessonsForStage(id).filter(l=>
 function subjectsForStage(id){return (stages.find(s=>s.id===id)?.subjects||[]).map(([group,name])=>({id:group,name,lessons:orderedSubjectLessons(id,group)})).filter(s=>s.lessons.length);}
 function scenariosForStage(id){return scenarios.filter(s=>lessonsForStage(id).some(l=>l.id===s.lesson));}
 const anatomyReview=[{"id":"rev-cells","lesson":"cells","title":"Anatomy review","question":["Which structure contains different tissues working together?",["An organ","A single cell","A single molecule"],0,"Organs contain tissues that work together."]},{"id":"rev-skin","lesson":"skin","title":"Anatomy review","question":["Besides protecting underlying tissues, what does skin help regulate?",["Urine storage","Body temperature","Blood glucose through insulin release"],1,"Skin provides a protective barrier and helps regulate body temperature."]},{"id":"rev-blood","lesson":"blood","title":"Anatomy review","question":["Which blood cells help fight infection?",["Red blood cells","Platelets","White blood cells"],2,"White blood cells are part of the immune system."]},{"id":"rev-heart","lesson":"heart","title":"Anatomy review","question":["Where does the left side of the heart send blood?",["Around the body","Only to the lungs","Into the stomach"],0,"The left side pumps blood into the body's circulation."]},{"id":"rev-lungs","lesson":"lungs","title":"Anatomy review","question":["Where does carbon dioxide move during gas exchange?",["From the air sacs into blood as the main process","From blood into the air sacs","From kidneys into urine only"],1,"Carbon dioxide moves into the air sacs to be breathed out."]},{"id":"rev-kidneys","lesson":"kidneys","title":"Anatomy review","question":["What stores urine before it leaves the body?",["Kidneys","Lungs","Bladder"],2,"The bladder stores urine made by the kidneys."]},{"id":"rev-digestion","lesson":"digestion","title":"Anatomy review","question":["What is a main function of the large intestine?",["Absorbing water and helping form stool","Absorbing most nutrients from food","Pumping blood toward the digestive organs"],0,"The large intestine absorbs water and helps form stool; most nutrient absorption occurs in the small intestine."]},{"id":"rev-liver","lesson":"liver","title":"Anatomy review","question":["Apart from producing bile, which function does the liver perform?",["Storing urine before it is passed","Helping process nutrients and many medicines","Exchanging gases between air and blood"],1,"The liver performs several functions, including processing nutrients and many medicines."]},{"id":"rev-brain","lesson":"brain","title":"Anatomy review","question":["Which structure processes information as part of the nervous system?",["Spinal cord as the only processing organ","Peripheral nerves as the only processing structures","Brain"],2,"The brain processes information, while the spinal cord and nerves carry signals between different parts of the nervous system."]},{"id":"rev-muscles","lesson":"muscles","title":"Anatomy review","question":["Which function of bones complements the work of skeletal muscles?",["Supporting the body and protecting organs","Contracting to pump blood","Exchanging oxygen and carbon dioxide"],0,"Bones provide support and protection; skeletal muscles pull on bones to produce movement."]},{"id":"rev-joints","lesson":"joints","title":"Anatomy review","question":["What is the role of cartilage in many joints?",["It contracts to move the joint like a muscle","It helps cushion the surfaces where bones meet","It carries oxygen to the joint like red blood cells"],1,"Cartilage is firm, smooth tissue that helps cushion many joints."]},{"id":"rev-endocrine","lesson":"endocrine","title":"Anatomy review","question":["Which hormones help control how the body uses energy?",["Bile acids","Hemoglobin","Thyroid hormones"],2,"Thyroid hormones help regulate how the body uses energy."]},{"id":"rev-immunity","lesson":"immunity","title":"Anatomy review","question":["What helps train immune defenses against specific infections?",["Vaccines","Urine output","Joint movement"],0,"Vaccines help the immune system prepare for specific infections."]},{"id":"rev-homeostasis","lesson":"homeostasis","title":"Anatomy review","question":["Which example shows the body maintaining internal balance?",["Learning a new movement skill","Adjusting water and salt balance","Increasing body size during growth"],1,"Homeostasis includes regulation of water, salts and temperature."]}];
-const clinicalReview=[{"id":"rev2-diabetes","lesson":"diabetes","title":"Year 2 review","question":["Why is glucose monitoring useful in diabetes care?",["It identifies the exact diabetes type by itself","It helps assess glucose control alongside prescribed treatment","It replaces all prescribed treatment"],1,"Glucose monitoring supports diabetes management but does not independently establish the type or replace treatment."]},{"id":"rev2-hypertension","lesson":"hypertension","title":"Year 2 review","question":["A single routine blood pressure reading is higher than expected. What is an appropriate interpretation?",["Diagnose long-term hypertension from that reading alone","Dismiss the reading if the patient feels well","Use correct measurement and further assessment; one routine reading does not establish hypertension"],2,"Hypertension can be symptomless and describes persistently raised blood pressure; appropriate assessment matters."]},{"id":"rev2-asthma","lesson":"asthma","title":"Year 2 review","question":["Which symptoms can occur when asthma affects the airways?",["Wheezing and cough","Painful urination and frequent urination","New swelling limited to a surgical wound"],0,"Wheezing and cough may occur with airway narrowing in asthma. Significant breathing difficulty needs prompt help."]},{"id":"rev2-anemia","lesson":"anemia","title":"Year 2 review","question":["A patient has low hemoglobin. Which statement is correct?",["Every case is caused by iron deficiency","Anemia has multiple possible causes","The result identifies the exact cause without assessment"],1,"Low hemoglobin can indicate anemia, but its cause must be assessed rather than assumed."]},{"id":"rev2-heartfailure","lesson":"heartfailure","title":"Year 2 review","question":["Which pair of symptoms can occur in heart failure?",["Painful urination and urinary frequency","Itchy eyes and nasal irritation","Breathlessness and swelling"],2,"Breathlessness and swelling can occur when the heart has difficulty filling or pumping. New or worsening breathlessness needs prompt attention."]},{"id":"rev2-routes","lesson":"routes","title":"Year 2 review","question":["A medicine is prescribed for topical use. What does this mean?",["Apply it to the specified body surface as directed","Take it by mouth instead","Inject it into a vein"],0,"Topical medicines are applied to a body surface as directed; do not independently change the prescribed route."]},{"id":"rev2-labels","lesson":"labels","title":"Year 2 review","question":["The medicine name matches the order, but the strength is unreadable. What should you do?",["Assume the strength matches the previous package","Do not use it; clarify and obtain an approved replacement","Use it if the manufacturer is familiar"],1,"An unreadable label prevents reliable medication verification."]},{"id":"rev2-allergy","lesson":"allergy","title":"Year 2 review","question":["New swelling and breathing difficulty occur after a medicine. What should you do?",["Wait for routine rounds","Offer another dose","Seek urgent help"],2,"A serious reaction may affect breathing and requires urgent help."]},{"id":"rev2-antibiotic","lesson":"antibiotic","title":"Year 2 review","question":["What should guide the choice and use of an antibiotic?",["Clinical assessment and the authorized prescription","A previous prescription for a similar symptom","Whether the patient has leftover tablets"],0,"Antibiotics treat susceptible bacteria; the care team selects the treatment based on assessment."]},{"id":"rev2-diuretic","lesson":"diuretic","title":"Year 2 review","question":["What do diuretics usually help remove in urine?",["Hemoglobin","Salt and water","Platelets"],1,"Diuretics generally increase salt and water excretion."]},{"id":"rev2-prn","lesson":"prn","title":"Year 2 review","question":["The reason for a prescribed as-needed medicine applies now. What else must be checked?",["Only the patient's current request","Only whether the medicine is available on the ward","The previous dose, permitted interval and maximum amount"],2,"A PRN medicine must be given within the written timing and dose limits."]},{"id":"rev2-anticoag","lesson":"anticoag","title":"Year 2 review","question":["Which statement describes an anticoagulant's action?",["It reduces clot formation rather than directly dissolving existing clots","It directly dissolves every existing clot","It increases the blood's tendency to clot"],0,"Anticoagulants reduce clot formation and may increase bleeding risk."]},{"id":"rev2-medunits","lesson":"medunits","title":"Year 2 review","question":["Which unit measures volume?",["Milligrams","Millilitres","Micrograms"],1,"Millilitres measure volume; the others measure mass."]},{"id":"rev2-cbc","lesson":"cbc","title":"Year 2 review","question":["Which CBC component provides information about immune cells?",["Platelet count","Hemoglobin concentration","White blood cell count"],2,"White blood cell measurements help assess immune cells."]},{"id":"rev2-creatinine","lesson":"creatinine","title":"Year 2 review","question":["Why might two people with similar kidney function have different creatinine results?",["Factors such as muscle mass can influence creatinine","Creatinine is determined only by kidney function","Creatinine is a direct measurement of urine volume"],0,"Creatinine is influenced by muscle mass and other factors; interpret results in clinical context."]},{"id":"rev2-labglucose","lesson":"labglucose","title":"Year 2 review","question":["A bedside glucose reading and laboratory glucose result differ. What is appropriate?",["Assume the bedside value is always correct","Consider the test method, timing and clinical context and follow the reporting plan","Assume any difference establishes a new diagnosis"],1,"The lesson notes that laboratory and bedside results may differ. Follow authorized assessment and escalation."]},{"id":"rev2-culture","lesson":"culture","title":"Year 2 review","question":["Why is correct specimen collection important for a culture?",["It guarantees that no microorganisms will grow","It replaces the need to interpret the result","It helps reduce unwanted contamination of the sample"],2,"Correct collection helps avoid introducing unwanted germs; culture results still require interpretation."]},{"id":"rev2-labflags","lesson":"labflags","title":"Year 2 review","question":["A patient has symptoms even though a laboratory result is within its reference interval. Which statement is appropriate?",["A normal result does not exclude all illness","A normal result confirms there is no illness","Symptoms can be ignored when any result is normal"],0,"Interpret laboratory results alongside the patient's condition and other findings."]},{"id":"rev2-sodiumbasic","lesson":"sodiumbasic","title":"Year 2 review","question":["Which normal body function is sodium particularly important for?",["Oxygen transport by hemoglobin","Water balance and nerve function","Clot formation by platelets"],1,"Sodium is an electrolyte involved in fluid balance and nerve function."]},{"id":"rev2-potassiumbasic","lesson":"potassiumbasic","title":"Year 2 review","question":["Which organ's normal function depends on potassium as well as other muscles?",["Bladder as the only organ affected","Skin as the only organ affected","Heart"],2,"Potassium supports muscle and nerve function, including normal heart function."]}];
-const specialtyReview=[{"id":"rev3-preop","lesson":"preop","title":"Year 3 review","question":["A planned surgery and the recorded surgical site do not match. What should a student do?",["Choose the site that appears more likely","Mark the checklist complete because the patient is prepared","Report the discrepancy and seek clarification before proceeding"],2,"Preoperative checks include the intended operation and site; discrepancies must reach the responsible team."]},{"id":"rev3-postop","lesson":"postop","title":"Year 3 review","question":["A patient has unexpected bleeding after surgery. What should you do?",["Report it promptly","Wait for the next routine round","Ignore it if the dressing is clean"],0,"Unexpected bleeding needs prompt escalation."]},{"id":"rev3-drains","lesson":"drains","title":"Year 3 review","question":["Which observation is useful during assigned surgical drain care?",["Only whether the dressing has a familiar color","The amount and appearance of drainage","Only the time the drain was originally inserted"],1,"Drain care includes observing drainage and reporting unexpected changes according to the device's care plan."]},{"id":"rev3-childgrowth","lesson":"childgrowth","title":"Year 3 review","question":["Which example represents development rather than growth in body size?",["Increasing body weight","Increasing height","Learning a new communication skill"],2,"Development includes emerging communication, movement, thinking and social skills."]},{"id":"rev3-childvitals","lesson":"childvitals","title":"Year 3 review","question":["A child is upset during an observation. What should you consider when interpreting the result?",["Age-specific ranges, distress, trends and overall condition","The adult reference range alone","The child's age without considering their current condition"],0,"Pediatric observations depend on age and clinical circumstances."]},{"id":"rev3-childfluid","lesson":"childfluid","title":"Year 3 review","question":["Which information helps monitor hydration in an ill child?",["Height alone","Changes in drinking, urine output and alertness","The previous day's temperature alone"],1,"Fluid intake, urine output and changes in alertness are useful observations during illness."]},{"id":"rev3-childbreath","lesson":"childbreath","title":"Year 3 review","question":["A child is working very hard to breathe. What is your priority?",["Finish a routine task first","Wait for the next shift","Seek urgent help"],2,"Significant breathing difficulty requires urgent help."]},{"id":"rev3-pregnancy","lesson":"pregnancy","title":"Year 3 review","question":["Why are pregnancy checkups important?",["They help monitor the health of the pregnant person and growing baby","They replace urgent assessment of concerning symptoms","They establish that every symptom is a normal pregnancy change"],0,"Pregnancy checkups support monitoring; concerning symptoms still need assessment."]},{"id":"rev3-antenatal","lesson":"antenatal","title":"Year 3 review","question":["Which symptom during pregnancy needs urgent maternity assessment?",["A routine question about the next appointment","New severe headache with vision changes","A request for more information about the care plan"],1,"Severe headache and visual disturbance are warning signs requiring urgent assessment."]},{"id":"rev3-newbornsafety","lesson":"newbornsafety","title":"Year 3 review","question":["What should you support when lifting a newborn?",["Only the feet","Only one arm","Head and neck"],2,"Newborns need appropriate head and neck support."]},{"id":"rev3-postpartum","lesson":"postpartum","title":"Year 3 review","question":["A patient develops new chest pain after birth. What is appropriate?",["Obtain urgent clinical assessment","Wait until the next planned postpartum check","Assume chest pain is part of routine recovery"],0,"Chest pain after birth is a maternal warning sign requiring urgent assessment."]},{"id":"rev3-therapeutic","lesson":"therapeutic","title":"Year 3 review","question":["Which question invites a patient to explain their feelings?",["You are fine, right?","How have you been feeling?","You are not worried, are you?"],1,"Open questions encourage the patient to describe their experience."]},{"id":"rev3-confusion","lesson":"confusion","title":"Year 3 review","question":["What should you do about sudden new confusion?",["Assume it is normal aging","Ignore it if the patient is older","Report it promptly"],2,"Sudden confusion needs assessment and may be delirium."]},{"id":"rev3-depression","lesson":"depression","title":"Year 3 review","question":["Which statement about the experience of depression is correct?",["Symptoms may differ between people and affect daily activities","Everyone has exactly the same symptoms","A person can overcome every episode simply by trying harder"],0,"Depression can affect mood, interest, sleep, energy and daily activities in different ways."]},{"id":"rev3-screening","lesson":"screening","title":"Year 3 review","question":["A symptomatic patient had a negative screening result previously. What is appropriate?",["Reassure them solely because screening was negative","Support assessment of the current symptoms","Delay assessment until the next scheduled screen"],1,"Screening can miss disease and does not replace assessment of symptoms."]},{"id":"rev3-teachback","lesson":"teachback","title":"Year 3 review","question":["Which request is an example of teach-back after explaining care?",["Did you receive the information leaflet?","Do you agree that my explanation was clear?","Please tell me how you will follow the instructions at home."],2,"Teach-back asks the person to describe what they will do in their own words."]},{"id":"rev3-dementia","lesson":"dementia","title":"Year 3 review","question":["Which care approach can support a person living with dementia?",["Maintain helpful familiar routines and support safe independence","Complete every activity for them without assessing ability","Change routines frequently without considering preferences"],0,"Person-centered dementia care supports meaningful routines and independence where safe."]},{"id":"rev3-olderfalls","lesson":"olderfalls","title":"Year 3 review","question":["An older person reports dizziness while mobilizing. What is an appropriate nursing response?",["Remove all mobility aids to prevent activity","Report the change and follow the individualized mobility plan","Encourage unsupported walking to build confidence"],1,"Dizziness can contribute to falls; individual assessment and safe mobility support matter."]},{"id":"rev3-polypharmacy","lesson":"polypharmacy","title":"Year 3 review","question":["Which medicines should be included when preparing an accurate list for review?",["Only medicines taken in the hospital","Only the medicine most recently prescribed","Prescribed and relevant nonprescribed medicines"],2,"A complete medicine list helps the team identify interactions and unwanted effects."]},{"id":"rev3-olderhydration","lesson":"olderhydration","title":"Year 3 review","question":["An older adult cannot reach their permitted drinks without assistance. Which action is helpful?",["Offer permitted fluids regularly with appropriate assistance","Leave drinks out of reach and rely on the patient to ask","Offer any drink consistency without checking the plan"],0,"Support access to permitted fluids while following restrictions and swallowing instructions."]}];
-const readinessReview=[{"id":"rev-y4-communication","lesson":"communication","title":"Year 4 review","question":["A patient has difficulty understanding your language during a care explanation. What is appropriate?",["Use approved interpreter or communication support","Continue using unfamiliar words more loudly","Proceed without checking whether the patient understands"],0,"Communication must support understanding; use approved interpreter services when needed."]},{"id":"rev-y4-priorities","lesson":"priorities","title":"Year 4 review","question":["A patient suddenly struggles to breathe during routine care. What should you do first?",["Finish the routine care first","Call for urgent help","Wait for the next shift"],1,"Sudden breathing difficulty is an urgent concern."]},{"id":"rev-y4-placement","lesson":"placement","title":"Year 4 review","question":["What is appropriate in personal placement notes?",["Patient names and record numbers","Photos of patient charts","Anonymized learning points"],2,"Keep personal learning notes free of identifiable patient information."]},{"id":"rev-y4-reflection","lesson":"reflection","title":"Year 4 review","question":["After receiving feedback on a supervised skill, how can you use reflection effectively?",["Identify a specific improvement and discuss how to practice it safely","Repeat the skill without reviewing feedback","Record patient identifiers to remember the encounter"],0,"Reflection helps identify achievable improvements without including identifiable patient details."]},{"id":"rev-y4-stroke","lesson":"stroke","title":"Year 4 review","question":["After activating help for possible stroke, which time information is useful if available?",["When the patient last ate their usual meal, instead of symptom onset","When the symptoms began or the patient was last known to be well","The time of the next routine observation"],1,"Note onset or last known well without delaying activation of the stroke pathway."]},{"id":"rev-y4-hypoglycemia","lesson":"hypoglycemia","title":"Year 4 review","question":["Which symptoms may prompt assessment for possible hypoglycemia?",["A stable old scar without new symptoms","An unchanged usual level of alertness","New sweating, shakiness or confusion"],2,"Sweating, shaking and confusion can accompany low glucose; follow the approved glucose-check and response procedure."]},{"id":"rev-y4-allergicemergency","lesson":"allergicemergency","title":"Year 4 review","question":["Which medicine is identified in the lesson as first-line treatment for anaphylaxis under an authorized emergency protocol?",["Adrenaline (epinephrine)","A routine oral antibiotic","A routine oral pain medicine"],0,"Adrenaline is first-line for anaphylaxis; activate emergency help and support authorized administration."]},{"id":"rev-y4-seizure","lesson":"seizure","title":"Year 4 review","question":["What should you avoid during a seizure?",["Calling for help","Putting objects in the mouth","Protecting the person from nearby hazards"],1,"Never put objects in the person's mouth."]},{"id":"rev-y4-deterioration","lesson":"deterioration","title":"Year 4 review","question":["A family member reports a major change from the patient's usual condition. What should you do?",["Ignore it if the last recorded observation was normal","Wait until a scheduled review regardless of the concern","Take the concern seriously and escalate concerning changes"],2,"Concerns from patients and families can help identify deterioration."]},{"id":"rev-y4-studyplan","lesson":"studyplan","title":"Year 4 review","question":["How should a student choose placement goals?",["Agree on realistic goals with the supervisor","Choose unfamiliar tasks to do alone","Avoid setting goals"],0,"Supervised goals help guide safe learning."]},{"id":"rev-y4-escalationpractice","lesson":"escalationpractice","title":"Year 4 review","question":["When raising an urgent concern, what matters most?",["Wait to prepare a perfect report","Clearly explain the concern and get help","Keep the concern to yourself"],1,"Do not delay urgent help while preparing a report."]},{"id":"rev-y4-skillcheck","lesson":"skillcheck","title":"Year 4 review","question":["Which checks should be included when practicing a bedside skill safely?",["Only the technical steps of the procedure","Only completion of the checklist without supervision","Patient identity, permission and infection prevention"],2,"Skill practice includes safety and communication checks as well as technical steps."]},{"id":"rev-y4-emergencycall","lesson":"emergencycall","title":"Year 4 review","question":["A patient has collapsed and you need emergency help. What should not delay the call?",["Gathering nonessential details before giving the location and concern","Communicating where the patient is","Explaining the immediate problem"],0,"Give the essential location and concern promptly; do not delay emergency activation for nonessential details."]},{"id":"rev-y4-examquestions","lesson":"examquestions","title":"Year 4 review","question":["What should you do before choosing an exam answer?",["Choose the longest answer automatically","Read the whole question and identify what it asks","Skip the question stem"],1,"The question stem identifies the task."]},{"id":"rev-y4-clinicalnotes","lesson":"clinicalnotes","title":"Year 4 review","question":["Before starting assigned care, what does the current care plan help establish?",["Permission to change the treatment independently","The care routine for every patient on the ward","The patient's agreed care needs, goals and tasks due"],2,"A care plan guides individualized assigned care; clarify unclear instructions with the supervisor."]}];
+const clinicalReview=[{"id":"rev2-diabetes","lesson":"diabetes","title":"Year 2 review","question":["Why is glucose monitoring useful in diabetes care?",["It identifies the exact diabetes type by itself","It helps assess glucose control alongside prescribed treatment","It replaces all prescribed treatment"],1,"Glucose monitoring supports diabetes management but does not independently establish the type or replace treatment."]},{"id":"rev2-hypertension","lesson":"hypertension","title":"Year 2 review","question":["A single non-emergency routine blood pressure reading is higher than expected. What is an appropriate interpretation?",["Diagnose long-term hypertension from that reading alone","Dismiss the reading if the patient feels well","Use correct measurement and further assessment; one routine reading does not establish hypertension"],2,"Hypertension can be symptomless and describes persistently raised blood pressure; appropriate assessment matters."]},{"id":"rev2-asthma","lesson":"asthma","title":"Year 2 review","question":["Which symptoms can occur when asthma affects the airways?",["Wheezing and cough","Painful urination and frequent urination","New swelling limited to a surgical wound"],0,"Wheezing and cough may occur with airway narrowing in asthma. Significant breathing difficulty needs prompt help."]},{"id":"rev2-anemia","lesson":"anemia","title":"Year 2 review","question":["A patient has low hemoglobin. Which statement is correct?",["Every case is caused by iron deficiency","Anemia has multiple possible causes","The result identifies the exact cause without assessment"],1,"Low hemoglobin can indicate anemia, but its cause must be assessed rather than assumed."]},{"id":"rev2-heartfailure","lesson":"heartfailure","title":"Year 2 review","question":["Which pair of symptoms can occur in heart failure?",["Painful urination and urinary frequency","Itchy eyes and nasal irritation","Breathlessness and swelling"],2,"Breathlessness and swelling can occur when the heart has difficulty filling or pumping. New or worsening breathlessness needs prompt attention."]},{"id":"rev2-routes","lesson":"routes","title":"Year 2 review","question":["A medicine is prescribed for topical use. What does this mean?",["Apply it to the specified body surface as directed","Take it by mouth instead","Inject it into a vein"],0,"Topical medicines are applied to a body surface as directed; do not independently change the prescribed route."]},{"id":"rev2-labels","lesson":"labels","title":"Year 2 review","question":["The medicine name matches the order, but the strength is unreadable. What should you do?",["Assume the strength matches the previous package","Do not use it; clarify and obtain an approved replacement","Use it if the manufacturer is familiar"],1,"An unreadable label prevents reliable medication verification."]},{"id":"rev2-allergy","lesson":"allergy","title":"Year 2 review","question":["New swelling and breathing difficulty occur after a medicine. What should you do?",["Wait for routine rounds","Offer another dose","Activate emergency help immediately"],2,"Breathing difficulty with swelling after medicine exposure may indicate anaphylaxis; activate emergency help immediately."]},{"id":"rev2-antibiotic","lesson":"antibiotic","title":"Year 2 review","question":["What should guide the choice and use of an antibiotic?",["Clinical assessment and the authorized prescription","A previous prescription for a similar symptom","Whether the patient has leftover tablets"],0,"Antibiotics treat susceptible bacteria; the care team selects the treatment based on assessment."]},{"id":"rev2-diuretic","lesson":"diuretic","title":"Year 2 review","question":["What do diuretics usually help remove in urine?",["Hemoglobin","Salt and water","Platelets"],1,"Diuretics generally increase salt and water excretion."]},{"id":"rev2-prn","lesson":"prn","title":"Year 2 review","question":["The reason for a prescribed as-needed medicine applies now. What else must be checked?",["Only the patient's current request","Only whether the medicine is available on the ward","The previous dose, permitted interval and maximum amount"],2,"A PRN medicine must be given within the written timing and dose limits."]},{"id":"rev2-anticoag","lesson":"anticoag","title":"Year 2 review","question":["Which statement describes an anticoagulant's action?",["It reduces clot formation rather than directly dissolving existing clots","It directly dissolves every existing clot","It increases the blood's tendency to clot"],0,"Anticoagulants reduce clot formation and may increase bleeding risk."]},{"id":"rev2-medunits","lesson":"medunits","title":"Year 2 review","question":["Which unit measures volume?",["Milligrams","Millilitres","Micrograms"],1,"Millilitres measure volume; the others measure mass."]},{"id":"rev2-cbc","lesson":"cbc","title":"Year 2 review","question":["Which CBC component provides information about immune cells?",["Platelet count","Hemoglobin concentration","White blood cell count"],2,"White blood cell measurements help assess immune cells."]},{"id":"rev2-creatinine","lesson":"creatinine","title":"Year 2 review","question":["Why might two people with similar kidney function have different creatinine results?",["Factors such as muscle mass can influence creatinine","Creatinine is determined only by kidney function","Creatinine is a direct measurement of urine volume"],0,"Creatinine is influenced by muscle mass and other factors; interpret results in clinical context."]},{"id":"rev2-labglucose","lesson":"labglucose","title":"Year 2 review","question":["A bedside glucose reading and laboratory glucose result differ. What is appropriate?",["Assume the bedside value is always correct","Consider the test method, timing and clinical context and follow the reporting plan","Assume any difference establishes a new diagnosis"],1,"The lesson notes that laboratory and bedside results may differ. Follow authorized assessment and escalation."]},{"id":"rev2-culture","lesson":"culture","title":"Year 2 review","question":["Why is correct specimen collection important for a culture?",["It guarantees that no microorganisms will grow","It replaces the need to interpret the result","It helps reduce unwanted contamination of the sample"],2,"Correct collection helps avoid introducing unwanted germs; culture results still require interpretation."]},{"id":"rev2-labflags","lesson":"labflags","title":"Year 2 review","question":["A patient has symptoms even though a laboratory result is within its reference interval. Which statement is appropriate?",["A normal result does not exclude all illness","A normal result confirms there is no illness","Symptoms can be ignored when any result is normal"],0,"Interpret laboratory results alongside the patient's condition and other findings."]},{"id":"rev2-sodiumbasic","lesson":"sodiumbasic","title":"Year 2 review","question":["Which normal body function is sodium particularly important for?",["Oxygen transport by hemoglobin","Water balance and nerve function","Clot formation by platelets"],1,"Sodium is an electrolyte involved in fluid balance and nerve function."]},{"id":"rev2-potassiumbasic","lesson":"potassiumbasic","title":"Year 2 review","question":["Which organ's normal function depends on potassium as well as other muscles?",["Bladder as the only organ affected","Skin as the only organ affected","Heart"],2,"Potassium supports muscle and nerve function, including normal heart function."]}];
+const specialtyReview=[{"id":"rev3-preop","lesson":"preop","title":"Year 3 review","question":["A planned surgery and the recorded surgical site do not match. What should a student do?",["Choose the site that appears more likely","Mark the checklist complete because the patient is prepared","Report the discrepancy and seek clarification before proceeding"],2,"Preoperative checks include the intended operation and site; discrepancies must reach the responsible team."]},{"id":"rev3-postop","lesson":"postop","title":"Year 3 review","question":["A postoperative patient develops unexpected bleeding. What is appropriate?",["Assess and escalate promptly, activating emergency help if severe or unstable","Wait for the next routine round","Ignore it if the dressing is clean"],0,"Unexpected bleeding needs prompt escalation."]},{"id":"rev3-drains","lesson":"drains","title":"Year 3 review","question":["Which observation is useful during assigned surgical drain care?",["Only whether the dressing has a familiar color","The amount and appearance of drainage","Only the time the drain was originally inserted"],1,"Drain care includes observing drainage and reporting unexpected changes according to the device's care plan."]},{"id":"rev3-childgrowth","lesson":"childgrowth","title":"Year 3 review","question":["Which example represents development rather than growth in body size?",["Increasing body weight","Increasing height","Learning a new communication skill"],2,"Development includes emerging communication, movement, thinking and social skills."]},{"id":"rev3-childvitals","lesson":"childvitals","title":"Year 3 review","question":["A child is upset during an observation. What should you consider when interpreting the result?",["Age-specific ranges, distress, trends and overall condition","The adult reference range alone","The child's age without considering their current condition"],0,"Pediatric observations depend on age and clinical circumstances."]},{"id":"rev3-childfluid","lesson":"childfluid","title":"Year 3 review","question":["Which information helps monitor hydration in an ill child?",["Height alone","Changes in drinking, urine output and alertness","The previous day's temperature alone"],1,"Fluid intake, urine output and changes in alertness are useful observations during illness."]},{"id":"rev3-childbreath","lesson":"childbreath","title":"Year 3 review","question":["A child is working very hard to breathe. What is your priority?",["Finish a routine task first","Wait for the next shift","Seek urgent help"],2,"Significant breathing difficulty requires urgent help."]},{"id":"rev3-pregnancy","lesson":"pregnancy","title":"Year 3 review","question":["Why are pregnancy checkups important?",["They help monitor the health of the pregnant person and growing baby","They replace urgent assessment of concerning symptoms","They establish that every symptom is a normal pregnancy change"],0,"Pregnancy checkups support monitoring; concerning symptoms still need assessment."]},{"id":"rev3-antenatal","lesson":"antenatal","title":"Year 3 review","question":["Which symptom during pregnancy needs urgent maternity assessment?",["A routine question about the next appointment","New severe headache with vision changes","A request for more information about the care plan"],1,"Severe headache and visual disturbance are warning signs requiring urgent assessment."]},{"id":"rev3-newbornsafety","lesson":"newbornsafety","title":"Year 3 review","question":["What should you support when lifting a newborn?",["Only the feet","Only one arm","Head and neck"],2,"Newborns need appropriate head and neck support."]},{"id":"rev3-postpartum","lesson":"postpartum","title":"Year 3 review","question":["A patient develops new chest pain after birth. What is appropriate?",["Activate immediate emergency clinical assessment","Wait until the next planned postpartum check","Assume chest pain is part of routine recovery"],0,"New chest pain after birth may represent a life-threatening complication and requires immediate assessment."]},{"id":"rev3-therapeutic","lesson":"therapeutic","title":"Year 3 review","question":["Which question invites a patient to explain their feelings?",["You are fine, right?","How have you been feeling?","You are not worried, are you?"],1,"Open questions encourage the patient to describe their experience."]},{"id":"rev3-confusion","lesson":"confusion","title":"Year 3 review","question":["What should you do about sudden new confusion?",["Assume it is normal aging","Ignore it if the patient is older","Report it promptly"],2,"Sudden confusion needs assessment and may be delirium."]},{"id":"rev3-depression","lesson":"depression","title":"Year 3 review","question":["Which statement about the experience of depression is correct?",["Symptoms may differ between people and affect daily activities","Everyone has exactly the same symptoms","A person can overcome every episode simply by trying harder"],0,"Depression can affect mood, interest, sleep, energy and daily activities in different ways."]},{"id":"rev3-screening","lesson":"screening","title":"Year 3 review","question":["A symptomatic patient had a negative screening result previously. What is appropriate?",["Reassure them solely because screening was negative","Support assessment of the current symptoms","Delay assessment until the next scheduled screen"],1,"Screening can miss disease and does not replace assessment of symptoms."]},{"id":"rev3-teachback","lesson":"teachback","title":"Year 3 review","question":["Which request is an example of teach-back after explaining care?",["Did you receive the information leaflet?","Do you agree that my explanation was clear?","Please tell me how you will follow the instructions at home."],2,"Teach-back asks the person to describe what they will do in their own words."]},{"id":"rev3-dementia","lesson":"dementia","title":"Year 3 review","question":["Which care approach can support a person living with dementia?",["Maintain helpful familiar routines and support safe independence","Complete every activity for them without assessing ability","Change routines frequently without considering preferences"],0,"Person-centered dementia care supports meaningful routines and independence where safe."]},{"id":"rev3-olderfalls","lesson":"olderfalls","title":"Year 3 review","question":["An older person reports dizziness while mobilizing. What is an appropriate nursing response?",["Remove all mobility aids to prevent activity","Report the change and follow the individualized mobility plan","Encourage unsupported walking to build confidence"],1,"Dizziness can contribute to falls; individual assessment and safe mobility support matter."]},{"id":"rev3-polypharmacy","lesson":"polypharmacy","title":"Year 3 review","question":["Which medicines should be included when preparing an accurate list for review?",["Only medicines taken in the hospital","Only the medicine most recently prescribed","Prescribed and relevant nonprescribed medicines"],2,"A complete medicine list helps the team identify interactions and unwanted effects."]},{"id":"rev3-olderhydration","lesson":"olderhydration","title":"Year 3 review","question":["An older adult cannot reach their permitted drinks without assistance. Which action is helpful?",["Offer permitted fluids regularly with appropriate assistance","Leave drinks out of reach and rely on the patient to ask","Offer any drink consistency without checking the plan"],0,"Support access to permitted fluids while following restrictions and swallowing instructions."]}];
+const readinessReview=[{"id":"rev-y4-communication","lesson":"communication","title":"Year 4 review","question":["A patient has difficulty understanding your language during a care explanation. What is appropriate?",["Use approved interpreter or communication support","Continue using unfamiliar words more loudly","Proceed without checking whether the patient understands"],0,"Communication must support understanding; use approved interpreter services when needed."]},{"id":"rev-y4-priorities","lesson":"priorities","title":"Year 4 review","question":["A patient suddenly struggles to breathe during routine care. What should you do first?",["Finish the routine care first","Call for urgent help","Wait for the next shift"],1,"Sudden breathing difficulty is an urgent concern."]},{"id":"rev-y4-placement","lesson":"placement","title":"Year 4 review","question":["What is appropriate in personal placement notes?",["Patient names and record numbers","Photos of patient charts","Anonymized learning points"],2,"Keep personal learning notes free of identifiable patient information."]},{"id":"rev-y4-reflection","lesson":"reflection","title":"Year 4 review","question":["After receiving feedback on a supervised skill, how can you use reflection effectively?",["Identify a specific improvement and discuss how to practice it safely","Repeat the skill without reviewing feedback","Record patient identifiers to remember the encounter"],0,"Reflection helps identify achievable improvements without including identifiable patient details."]},{"id":"rev-y4-stroke","lesson":"stroke","title":"Year 4 review","question":["After activating help for possible stroke, which time information is useful if available?",["When the patient last ate their usual meal, instead of symptom onset","When the symptoms began or the patient was last known to be well","The time of the next routine observation"],1,"Note onset or last known well without delaying activation of the stroke pathway."]},{"id":"rev-y4-hypoglycemia","lesson":"hypoglycemia","title":"Year 4 review","question":["Which symptoms may prompt assessment for possible hypoglycemia?",["A stable old scar without new symptoms","An unchanged usual level of alertness","New sweating, shakiness or confusion"],2,"Sweating, shaking and confusion can accompany low glucose; follow the approved glucose-check and response procedure."]},{"id":"rev-y4-allergicemergency","lesson":"allergicemergency","title":"Year 4 review","question":["Which medicine is identified in the lesson as first-line treatment for anaphylaxis under an authorized emergency protocol?",["Intramuscular adrenaline (epinephrine)","A routine oral antibiotic","A routine oral pain medicine"],0,"Adrenaline is first-line for anaphylaxis; activate emergency help and support authorized administration."]},{"id":"rev-y4-seizure","lesson":"seizure","title":"Year 4 review","question":["What should you avoid during a seizure?",["Calling for help","Putting objects in the mouth","Protecting the person from nearby hazards"],1,"Never put objects in the person's mouth."]},{"id":"rev-y4-deterioration","lesson":"deterioration","title":"Year 4 review","question":["A family member reports a major change from the patient's usual condition. What should you do?",["Ignore it if the last recorded observation was normal","Wait until a scheduled review regardless of the concern","Take the concern seriously and escalate concerning changes"],2,"Concerns from patients and families can help identify deterioration."]},{"id":"rev-y4-studyplan","lesson":"studyplan","title":"Year 4 review","question":["How should a student choose placement goals?",["Agree on realistic goals with the supervisor","Choose unfamiliar tasks to do alone","Avoid setting goals"],0,"Supervised goals help guide safe learning."]},{"id":"rev-y4-escalationpractice","lesson":"escalationpractice","title":"Year 4 review","question":["When raising an urgent concern, what matters most?",["Wait to prepare a perfect report","Clearly explain the concern and get help","Keep the concern to yourself"],1,"Do not delay urgent help while preparing a report."]},{"id":"rev-y4-skillcheck","lesson":"skillcheck","title":"Year 4 review","question":["Which checks should be included when practicing a bedside skill safely?",["Only the technical steps of the procedure","Only completion of the checklist without supervision","Patient identity, permission and infection prevention"],2,"Skill practice includes safety and communication checks as well as technical steps."]},{"id":"rev-y4-emergencycall","lesson":"emergencycall","title":"Year 4 review","question":["A patient has collapsed and you need emergency help. What should not delay the call?",["Gathering nonessential details before giving the location and concern","Communicating where the patient is","Explaining the immediate problem"],0,"Give the essential location and concern promptly; do not delay emergency activation for nonessential details."]},{"id":"rev-y4-examquestions","lesson":"examquestions","title":"Year 4 review","question":["What should you do before choosing an exam answer?",["Choose the longest answer automatically","Read the whole question and identify what it asks","Skip the question stem"],1,"The question stem identifies the task."]},{"id":"rev-y4-clinicalnotes","lesson":"clinicalnotes","title":"Year 4 review","question":["Before starting assigned care, what does the current care plan help establish?",["Permission to change the treatment independently","The care routine for every patient on the ward","The patient's agreed care needs, goals and tasks due"],2,"A care plan guides individualized assigned care; clarify unclear instructions with the supervisor."]}];
 const newNurseReview=[{"id":"rev-grad-documentation","lesson":"documentation","title":"New nurse review","question":["Which entry best documents what was actually observed or reported?",["Patient reported pain of 6/10","Patient probably has little pain","Patient appears to be exaggerating"],0,"Document the patient's actual report and relevant observations rather than personal judgments."]},{"id":"rev-grad-handover","lesson":"handover","title":"New nurse review","question":["A time-sensitive task remains unfinished during handover. What should the outgoing nurse establish?",["Only that the previous shift was busy","The task, its urgency and who will take responsibility","That the task is complete because the next nurse is present"],1,"Handover must communicate pending care and clear responsibility."]},{"id":"rev-grad-falls","lesson":"falls","title":"New nurse review","question":["A patient is found on the floor after a fall and says they feel fine. What is appropriate?",["Lift the patient immediately because they report no pain","Wait until the patient requests help again","Obtain help and follow the fall-response procedure rather than assume there is no injury"],2,"A fall requires prompt attention even if the patient appears well; avoid unnecessary movement when injury is possible."]},{"id":"rev-grad-team","lesson":"team","title":"New nurse review","question":["What should you do if a delegated task is beyond your training?",["Ask the appropriate team member for help","Do it alone regardless","Pretend it was completed"],0,"Delegation does not extend competence or authorization."]},{"id":"rev-grad-medrecon","lesson":"medrecon","title":"New nurse review","question":["Which step follows identifying a difference between home medicines and new orders?",["Independently restart every home medicine","Bring the discrepancy to an authorized clinician for clarification","Remove all discrepant medicines without review"],1,"Medication reconciliation identifies discrepancies for authorized resolution and documentation."]},{"id":"rev-grad-orientation","lesson":"orientation","title":"New nurse review","question":["What should a new nurse clarify about an unfamiliar ward's emergency response?",["Whether the previous ward's emergency procedure must be identical","Only the names of staff who worked yesterday","How to call for help and locate emergency equipment"],2,"Orientation includes local emergency contacts and equipment."]},{"id":"rev-grad-workload","lesson":"workload","title":"New nurse review","question":["What should you do if your workload becomes unsafe?",["Tell the team and seek support","Hide missed care","Continue silently"],0,"Communication helps the team manage safety concerns."]},{"id":"rev-grad-speakingup","lesson":"speakingup","title":"New nurse review","question":["What should you do if an important safety concern remains unresolved?",["Ignore it because a senior person disagrees","Seek further help through the approved pathway","Discuss it only outside work"],1,"Unresolved safety concerns need appropriate escalation."]},{"id":"rev-grad-incident","lesson":"incident","title":"New nurse review","question":["After immediate patient safety has been addressed, how should an incident be documented?",["Delete earlier records that may be relevant","Record only who is believed to be at fault","Record relevant clinical facts and use the approved incident-reporting process"],2,"Accurate clinical documentation and the approved incident-reporting process support learning and patient safety."]},{"id":"rev-grad-startshift","lesson":"startshift","title":"New nurse review","question":["A patient has urgent new symptoms while you are organizing the start of your shift. What is appropriate?",["Address and escalate the urgent concern before routine planning","Finish the entire routine task list first","Wait until all handover paperwork is complete"],0,"Urgent patient needs take priority over routine start-of-shift planning."]},{"id":"rev-grad-endshift","lesson":"endshift","title":"New nurse review","question":["What must you communicate at the end of your shift?",["Only tasks already completed","Unfinished care and unresolved concerns","Nothing if you are tired"],1,"The next nurse needs information to continue care safely."]},{"id":"rev-grad-feedbacknew","lesson":"feedbacknew","title":"New nurse review","question":["How can feedback support your growth?",["Avoid further supervision","Ignore specific advice","Choose one realistic improvement goal"],2,"Specific goals make feedback useful."]}];
 // Adapted activities use only the publisher's CC BY 4.0 chapter text.
 // Separately licensed interactive assignments and images are excluded.
@@ -228,6 +1305,139 @@ const openRNActivities={
  process:'4-10-learning-activities',
  mobility:'13-5-learning-activities',
  nutrition:'14-5-learning-activities',
+};
+// 2026-12-02 editorial audit: concept teaching and individual distractor rationales.
+const bankReview={
+ "privacy": [
+  "Confidentiality applies in staff-only spaces too. Report concerns privately through the authorized route.",
+  "The chart is for care information, not a transcript of a privacy incident.",
+  "A breach can occur without a visitor hearing it."
+ ],
+ "role": [
+  "Work within competence, authorization and supervision; arrange authorized help.",
+  "A second student cannot confer authorization.",
+  "A verbal instruction does not override practice restrictions."
+ ],
+ "hand": [
+  "Prevent transfer of organisms from surfaces to food; use soap and water when hands are visibly soiled.",
+  "Gloves do not replace hand hygiene.",
+  "Hands may carry microorganisms even when visibly clean."
+ ],
+ "pain": [
+  "Assess pain and its effect on function; assess and escalate concerning breathing difficulty.",
+  "A lower score alone misses persistent functional limitation.",
+  "The remaining limitation does not invalidate the pain score."
+ ],
+ "mobility": [
+  "Check the updated individualized transfer plan and current ability.",
+  "Locating the walker does not establish required assistance.",
+  "An old transfer record cannot replace the updated plan."
+ ],
+ "dietorders": [
+  "Verify the authorized oral intake plan, including swallowing or texture restrictions where relevant.",
+  "Thirst does not establish safe oral intake.",
+  "IV fluid status does not determine authorization to drink."
+ ],
+ "nutritionrisk": [
+  "Discharge nutrition depends on access to food, preparation and practical support; stroke may also affect swallowing.",
+  "Meal preferences do not establish access.",
+  "Weighing time does not address preparation difficulties."
+ ],
+ "fluidchart": [
+  "If intake cannot be established, document it as unknown and communicate the incomplete balance.",
+  "Zero falsely implies measured absence of intake.",
+  "Breakfast intake does not establish lunch intake."
+ ],
+ "oxygenintro": [
+  "Interpret SpO2 with the prescribed target, actual oxygen device and flow or setting, symptoms and trend; escalate concerning findings.",
+  "Packaging time does not describe delivered oxygen.",
+  "Tubing position does not establish the oxygen dose."
+ ],
+ "catheterintro": [
+  "Keep gravity drainage unobstructed and the closed system intact; avoid kinks.",
+  "Floor contact risks contamination.",
+  "Bladder-level placement can impair gravity drainage."
+ ],
+ "postmobility": [
+  "Explore pain, function and postoperative weight-bearing instructions; coordinate safe assistance.",
+  "Meal selections do not explain mobility barriers.",
+  "Admission duration does not establish readiness to walk."
+ ],
+ "surgerycomfort": [
+  "Agree a realistic goal with the patient, using appropriate equipment and assistance.",
+  "Independent walking may be unsafe and is unsupported by the stated plan.",
+  "Goals can be adapted rather than abandoned."
+ ],
+ "discharge": [
+  "Plan food access, prescribed diet or swallowing support, and follow-up before discharge.",
+  "Paperwork alone does not address nutrition.",
+  "The previous routine may not provide enough support."
+ ],
+ "confusion": [
+  "New inattention or withdrawal may indicate delirium or acute illness. Report promptly for assessment.",
+  "Visitor details do not describe the clinical change.",
+  "Usual bedtime alone misses onset and change from baseline."
+ ],
+ "teachback": [
+  "Teach-back checks the clarity of teaching; re-explain gaps and ask again without blame.",
+  "A yes/no response can conceal misunderstanding.",
+  "A leaflet alone does not demonstrate understanding."
+ ],
+ "communication": [
+  "Explore concerns with open questions. Assess and escalate new or worsening abdominal pain rather than assuming anxiety.",
+  "An unverified promise may mislead.",
+  "A sheet alone may not address fear or language needs."
+ ],
+ "clinicalnotes": [
+  "Separate the patient's report, observed facts and actions in a timed entry.",
+  "Anxiety is an inference not established by dry mouth.",
+  "Uncooperative is a judgment rather than a specific observation."
+ ],
+ "deterioration": [
+  "New or increasing work of breathing needs immediate assessment and escalation; obtain help and stay with the patient if safe.",
+  "Waiting can delay assessment.",
+  "An old observation must not be presented as current."
+ ],
+ "escalationpractice": [
+  "Communicate identity, location, urgency, relevant findings and a clear request; confirm understanding.",
+  "Inviting chart review fails to convey urgency.",
+  "A vague task list omits the urgent concern."
+ ],
+ "prioritization": [
+  "Possible airway or breathing threats take priority over routine work; activate appropriate help.",
+  "Restocking is not the priority.",
+  "Routine handover is too late for an urgent change."
+ ],
+ "documentation": [
+  "Record time, reported symptoms, observed findings, actions and response when available.",
+  "Impression alone obscures facts.",
+  "The test plan does not capture new symptoms."
+ ],
+ "handover": [
+  "Name the pending test, follow-up timing, responsible clinician and expected action where known.",
+  "Mentioning tests without specifics leaves follow-up unclear.",
+  "Optional review leaves responsibility uncertain."
+ ],
+ "falls": [
+  "Obtain help and check for injury under the post-fall protocol before moving the patient, unless immediate danger requires it. Document facts and reports separately.",
+  "The unwitnessed cause cannot be stated as fact.",
+  "Medication use alone does not establish dizziness or cause."
+ ],
+ "speakingup": [
+  "Pause, verify the correct equipment and escalate unresolved discrepancies before proceeding.",
+  "Proceeding may cause harm.",
+  "Changing documentation conceals the mismatch."
+ ],
+ "team": [
+  "Identify one responsible person, timing and reporting route; confirm agreement and escalate if the task cannot be completed.",
+  "Assuming delegation risks omission.",
+  "Documenting assignment without resolving ownership is inadequate."
+ ]
+};
+const bankClinicalReferences={
+ "catheterintro": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+ "confusion": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+ "falls": "https://www.nice.org.uk/guidance/qs86/chapter/Quality-statement-4-Checks-for-injury-after-an-inpatient-fall"
 };
 const questionBank=[
  // Year 1
@@ -240,34 +1450,506 @@ const questionBank=[
  // Year 2
  ['dietorders','nutrition','A patient recovering from bowel surgery is still documented as fasting and asks for a drink. What should you confirm before offering one?', ['Whether the care team has changed the current diet order','Whether the patient feels hungry or thirsty','Whether the IV fluids have been stopped'],0,'Follow the active order. Time since surgery, thirst and IV status are insufficient to determine whether oral intake has been authorized.'],
  ['nutritionrisk','nutrition','An older adult recovering from a stroke has been eating well in rehabilitation but worries about having meals after returning home. Which question best explores their concern?', ['Which meals did you enjoy here?','Who will help you shop or prepare food at home?','Would you rather be weighed in the morning or evening?'],1,'Ability to shop, cook and obtain regular meals matters when planning safe nutrition support after discharge.'],
- ['fluidchart',null,'At the end of a shift, the lunch fluid entry is blank. You did not observe the meal. What should you do before totaling the chart?', ['Record zero because no intake was entered','Estimate the intake from the breakfast entry','Clarify what was taken and distinguish missing information from zero'],2,'A blank entry means the volume is unknown until clarified. Substituting zero or guessing distorts the balance.'],
- ['oxygenintro',null,'You are reporting a pulse oximeter reading while a patient uses a nasal cannula. What additional detail helps the next nurse interpret it?', ['The delivery device and oxygen flow shown at the time','The time the cannula box was opened','The side of the bed where the tubing runs'],0,'Saturation should be reported in the context of the oxygen delivery device and prescribed flow or setting.'],
+ ['fluidchart',null,'At the end of a shift, the lunch fluid entry is blank. You did not observe the meal. What should you do before totaling the chart?', ['Record zero because no intake was entered','Estimate the intake from the breakfast entry','Clarify what was taken and distinguish missing information from zero'],2,'A blank entry is unknown, not zero. If the volume cannot be confirmed, document it as unknown and communicate the incomplete balance.'],
+ ['oxygenintro',null,'You are reporting a pulse oximeter reading while a patient uses a nasal cannula. What additional detail helps the next nurse interpret it?', ['The delivery device and oxygen flow shown at the time','The time the cannula box was opened','The side of the bed where the tubing runs'],0,'Report measured saturation with the actual oxygen delivery device and flow or setting; compare with the prescribed target.'],
  ['catheterintro',null,'A patient is moved from the bed to a chair. Where should the urinary drainage bag sit during the transfer and afterward?', ['On the floor below the chair','Below bladder level and off the floor','At bladder level on the bed while seated'],1,'Keeping the bag below bladder level and off the floor supports drainage and helps reduce contamination.'],
 
  // Year 3
  ['postmobility','mobility','A patient recovering from knee replacement agrees to sit out of bed but has declined walking because of pain. Which information best helps plan the next session?', ['Whether the patient has filled in their meal choices','How long the patient has been on the ward','How pain limits movement and what assistance the plan requires'],2,'Assess the pain and its effect on function, then confirm mobility instructions with the team and plan with the patient.'],
  ['surgerycomfort','mobility','During recovery from knee replacement, a patient declines walking but wants to try sitting in a chair. Which goal best involves the patient?', ['Agree on an assisted chair transfer today if the current mobility plan allows it','Use an independent walk as today’s goal because walking was previously discussed','Leave mobility goals blank until the patient can walk without pain'],0,'Specific, achievable goals are agreed with the patient and fit the current mobility plan.'],
  ['discharge','nutrition','An older adult recovering from a stroke says they will miss the regular meals available in rehabilitation. What belongs in discharge planning?', ['A reminder to collect the discharge letter only','A plan for meal access and who will follow up if intake remains poor','An instruction to return to their previous routine without discussing support'],1,'Confirm access to food and a follow-up plan for nutrition concerns as part of coordinated discharge planning.'],
- ['confusion',null,'A family member says a patient who normally follows conversation has been unusually quiet and inattentive since this morning. What information is most useful to pass on?', ['The visitor’s name and how long they stayed','The patient’s usual bedtime without today’s observations','The usual level of attention, when the change began and what you saw today'],2,'Time of onset and change from baseline help the care team assess new confusion or inattention.'],
+ ['confusion',null,'A family member says a patient who normally follows conversation has been unusually quiet and inattentive since this morning. What information should you promptly report to the supervising nurse?', ['The visitor’s name and how long they stayed','The patient’s usual bedtime without today’s observations','The usual level of attention, when the change began and what you saw today'],2,'Promptly report the change, baseline and onset for assessment of possible delirium or other acute illness.'],
  ['teachback',null,'After teaching a caregiver how to follow a home-care plan, which question checks understanding most directly?', ['How will you follow the plan when you get home?','Are the instructions clear?','Would you prefer another copy of this leaflet?'],0,'Teach-back asks the person to explain the plan in their own words, which makes gaps easier to identify and correct.'],
 
  // Year 4
  ['communication','process','A patient with abdominal pain repeatedly asks how long tomorrow’s investigations will take. They look tense. Which reply best starts the conversation?', ['The tests should be finished quickly','What are you most worried will happen during the tests?','Everything you need to know is on the appointment sheet'],1,'An open question helps identify the patient’s concern before you provide information or arrange support.'],
  ['clinicalnotes','process','A patient awaiting tests reports a dry mouth, and you observe restless pacing. Which note separates reported symptoms from observations?', ['Patient is anxious because their mouth is dry','Patient is uncooperative and keeps pacing','Patient reports a dry mouth. Observed pacing beside the bed'],2,'Record what the patient reports and what you observe as distinct facts.'],
- ['deterioration',null,'During a shift, a patient looks increasingly breathless and their breathing effort is greater than on your last check. What is the most appropriate response?', ['Escalate the change using the local response process and report the trend','Wait for the routine check before mentioning the change','Report the earlier normal observation as the current one'],0,'Concerning clinical changes warrant timely escalation. A previously normal observation does not remove the need to act.'],
+ ['deterioration',null,'During a shift, a patient looks increasingly breathless and their breathing effort is greater than on your last check. What is the most appropriate response?', ['Escalate the change using the local response process and report the trend','Wait for the routine check before mentioning the change','Report the earlier normal observation as the current one'],0,'New or increasing work of breathing warrants immediate assessment and escalation according to local emergency procedures, even if earlier observations were normal.'],
  ['escalationpractice',null,'In a simulated urgent call, which request most clearly tells the receiver what to do?', ['A patient’s observations are on the chart if you want to look','Breathing has become more difficult over ten minutes. Please assess the patient at the bedside now','This patient has several things to review before the end of the shift'],1,'An actionable escalation describes the current concern, how it changed and the response needed.'],
  ['prioritization',null,'You are restocking supplies when a patient’s call for help is followed by a new concern about their breathing. What should take priority?', ['Finish restocking so the area is safe','Write down the concern for routine handover','Respond to the breathing concern and obtain help through the local process'],2,'A change that may threaten breathing takes priority over routine ward tasks.'],
 
  // New nurse
  ['documentation','process','Before scheduled tests, a patient says they expect trouble sleeping and you observe repeated pacing. Which documentation is most useful?', ['A timed entry with the patient’s report, the pacing you observed and any action taken','An entry giving your impression only','An entry recording the planned tests without the new observations'],0,'A timed record of the report, observed behavior and response supports continuity of care.'],
  ['handover',null,'An ordered result is still pending when your shift ends. Which handover makes follow-up clearest?', ['Mention that tests were sent during your shift','Name the pending test and confirm who will check it and when','Ask the next nurse to look at the chart if there is time'],1,'Naming the result, follow-up time and responsible person makes it easier for the next team to act.'],
- ['falls',null,'You find a patient on the floor. After seeking help and following the facility’s falls procedure, which account is clearest?', ['The patient fell while trying to stand, although you did not see it','The patient was probably dizzy because they take several medicines','The fall was unwitnessed. Record where and when you found the patient and what they reported'],2,'Separate witnessed facts from reported details and assumptions so the team can assess the event accurately.'],
+ ['falls',null,'You find a patient on the floor. After obtaining help and completing immediate post-fall safety assessment under local policy, which account is clearest?', ['The patient fell while trying to stand, although you did not see it','The patient was probably dizzy because they take several medicines','The fall was unwitnessed. Record where and when you found the patient and what they reported'],2,'Separate witnessed facts from reported details and assumptions so the team can assess the event accurately.'],
  ['speakingup',null,'The expected equipment and the equipment brought to the bedside differ. A colleague says to go ahead. What should you do?', ['State the mismatch clearly, pause the task and use the escalation route if unresolved','Proceed and mention the mismatch at the end of the shift','Change the documented equipment to match what arrived'],0,'Speaking up early allows verification before a mismatch becomes a safety incident.'],
  ['team',null,'Two staff members think the other person has agreed to repeat a patient observation. What is the best way to resolve the uncertainty?', ['Both assume the task was delegated to someone else','Name the person doing the check, when it is due and who should receive the result','Ask both staff members to document the check as assigned'],1,'A clear assignment and a check-back establish ownership and prevent missed or duplicated work.'],
 ].map(([lesson,activity,prompt,options,correct,explanation])=>{
  const original=lessons.find(l=>l.id===lesson);
  const reference=activity?'https://wtcs.pressbooks.pub/nursingfundamentals/chapter/'+openRNActivities[activity]+'/':sources[original.source];
- return {id:'bank-'+lesson,lesson,title:original.title,reference,adapted:activity!==null,question:[prompt,options,correct,explanation]};
+ const [keyIdea,...wrongReasons]=bankReview[lesson];
+ let wrongIndex=0;
+ const rationales=options.map((_,index)=>index===correct?explanation:wrongReasons[wrongIndex++]);
+ return {id:'bank-'+lesson,lesson,title:original.title,reference:bankClinicalReferences[lesson]||reference,adapted:activity!==null,question:[prompt,options,correct,explanation],keyIdea,rationales};
 });
+// Final website review: revision questions and remaining scenarios, 2026-12-02.
+const revisionAndCaseReview={
+ "case-fall": [
+  "Check the current mobility plan and obtain the prescribed assistance; toileting urgency does not remove the need for safety.",
+  "Independent walking may exceed the patient's ability.",
+  "A short distance does not eliminate the required assistance."
+ ],
+ "case-child": [
+  "Poor intake and unusual sleepiness may signal dehydration or other illness; seek urgent help for altered responsiveness or severe illness.",
+  "New sleepiness is not necessarily normal.",
+  "An incomplete chart must not delay assessment."
+ ],
+ "case-diet": [
+  "Verify the prescribed diet texture and swallowing plan before any oral intake.",
+  "A trial bite may cause aspiration.",
+  "Available meals may not meet the prescribed restrictions."
+ ],
+ "case-confusion": [
+  "Sudden change from usual cognition suggests possible delirium or acute illness and needs prompt assessment.",
+  "Acute confusion is not normal aging.",
+  "Delayed reporting may miss a treatable acute cause."
+ ],
+ "case-id": [
+  "Confirm at least two approved person-specific identifiers and resolve discrepancies before care.",
+  "Room number is a location rather than a patient identifier.",
+  "Familiarity is not reliable identification."
+ ],
+ "case-consent": [
+  "Respect refusal, explore the reason and alternatives, and inform the assigned nurse; document care accurately.",
+  "A planned bath does not confer consent.",
+  "False documentation conceals missed care."
+ ],
+ "case-gloves": [
+  "Change gloves between contaminated and clean tasks and perform hand hygiene; wear new gloves when indicated.",
+  "Visible cleanliness does not exclude contamination.",
+  "Glove changes do not replace hand hygiene."
+ ],
+ "case-newborn": [
+  "Poor feeding and unusual sleepiness are neonatal warning signs; urgent help is needed for difficulty waking or severe breathing difficulty.",
+  "Feeding changes should not be assumed normal.",
+  "Waiting until another day can delay assessment."
+ ],
+ "case-postop": [
+  "New difficulty waking after surgery may reflect airway compromise, medication effects or other deterioration; call for immediate assessment.",
+  "Routine paperwork must not delay help.",
+  "A change in responsiveness cannot be presumed normal."
+ ],
+ "case-careplan": [
+  "Clarify ambiguous instructions with an authorized supervisor before beginning care.",
+  "Guessing can cause errors.",
+  "Another patient's plan does not apply."
+ ],
+ "case-fall-new": [
+  "Activate the post-fall response and assess for injuries before movement unless immediate danger requires otherwise.",
+  "Lifting alone may injure the patient or nurse.",
+  "Standing can worsen an unrecognized injury."
+ ],
+ "case-workload": [
+  "Communicate unsafe workload early, agree on priorities and allocate support; document actual care and delays.",
+  "Silent postponement prevents effective prioritization.",
+  "Recording unperformed care is unsafe and inaccurate."
+ ],
+ "rev-cells": [
+  "Organs contain multiple tissues cooperating to perform specific functions.",
+  "A single cell is a basic living unit, not an organ.",
+  "A molecule is a chemical structure, not a collection of tissues."
+ ],
+ "rev-skin": [
+  "Skin helps regulate temperature through sweating and changes in cutaneous blood flow.",
+  "The bladder stores urine.",
+  "Pancreatic beta cells release insulin."
+ ],
+ "rev-blood": [
+  "White blood cells include immune cells that recognize and respond to infection.",
+  "Red blood cells primarily carry oxygen.",
+  "Platelets primarily contribute to hemostasis."
+ ],
+ "rev-heart": [
+  "The left ventricle pumps oxygenated blood into the aorta and systemic circulation.",
+  "The right ventricle supplies the lungs.",
+  "The stomach receives blood through systemic arteries, not directly from a heart chamber."
+ ],
+ "rev-lungs": [
+  "Carbon dioxide normally diffuses from pulmonary capillary blood into alveolar air and is exhaled.",
+  "This reverses normal pulmonary carbon dioxide exchange.",
+  "Kidneys regulate acid-base balance but do not replace pulmonary gas exchange."
+ ],
+ "rev-kidneys": [
+  "Urine formed in the kidneys travels through ureters to the bladder, which stores it until voiding.",
+  "The kidneys produce urine rather than serving as its primary storage reservoir.",
+  "Lungs exchange respiratory gases."
+ ],
+ "rev-digestion": [
+  "The colon absorbs remaining water and electrolytes and helps form feces.",
+  "Most nutrient absorption occurs in the small intestine.",
+  "The heart pumps blood; the intestine receives its arterial supply."
+ ],
+ "rev-liver": [
+  "The liver processes absorbed nutrients, synthesizes many proteins and metabolizes many medications.",
+  "The bladder stores urine.",
+  "Pulmonary alveoli perform respiratory gas exchange."
+ ],
+ "rev-brain": [
+  "The brain integrates sensory information, cognition and many motor and autonomic functions; other neural structures also process signals.",
+  "The spinal cord processes reflexes but is not the only processing organ.",
+  "Peripheral nerves transmit signals but are not the only processing structures."
+ ],
+ "rev-muscles": [
+  "Bones support the body, protect organs and provide attachment points for muscles that move joints.",
+  "Cardiac muscle pumps blood; bones do not contract.",
+  "Respiratory gas exchange occurs mainly in the lungs."
+ ],
+ "rev-joints": [
+  "Articular cartilage reduces friction and distributes loads across many joint surfaces.",
+  "Cartilage does not actively contract to move joints.",
+  "Red blood cells transport oxygen; cartilage has a structural function."
+ ],
+ "rev-endocrine": [
+  "Thyroid hormones influence metabolic rate and energy use across many tissues.",
+  "Bile acids assist fat digestion and absorption.",
+  "Hemoglobin is an oxygen-carrying protein, not a thyroid hormone."
+ ],
+ "rev-immunity": [
+  "Vaccination stimulates specific adaptive immune responses and immune memory.",
+  "Urine output reflects renal and fluid status, not vaccine-like immune training.",
+  "Joint movement is a musculoskeletal function."
+ ],
+ "rev-homeostasis": [
+  "Homeostasis uses regulated physiological processes to maintain internal conditions within appropriate ranges, including fluid and electrolyte balance.",
+  "Learning a movement is motor learning, not the example of physiological regulation asked for.",
+  "Increasing body size represents growth rather than maintaining a regulated internal variable."
+ ],
+ "rev2-diabetes": [
+  "Glucose monitoring provides information about glycemic patterns, treatment response and risks of low or high glucose.",
+  "Glucose readings alone do not classify diabetes type.",
+  "Monitoring informs management but does not replace treatment."
+ ],
+ "rev2-hypertension": [
+  "Use correct technique and appropriate repeat or out-of-office assessment for diagnosis; severely elevated readings with concerning symptoms may require urgent evaluation.",
+  "One routine reading alone generally does not establish chronic hypertension.",
+  "Hypertension may be asymptomatic."
+ ],
+ "rev2-asthma": [
+  "Variable airway obstruction can produce wheeze, cough, chest tightness and breathlessness.",
+  "Urinary symptoms suggest a different system.",
+  "Localized wound swelling is not a typical manifestation of asthma."
+ ],
+ "rev2-anemia": [
+  "Low hemoglobin has multiple causes, including blood loss, impaired production and increased destruction; the cause requires evaluation.",
+  "Iron deficiency is only one possible cause.",
+  "A hemoglobin value alone cannot establish etiology."
+ ],
+ "rev2-heartfailure": [
+  "Heart failure may cause dyspnea and edema through congestion and impaired cardiac function; findings vary with the individual.",
+  "Urinary symptoms are not the characteristic pair requested.",
+  "Itchy eyes and nasal irritation suggest other conditions."
+ ],
+ "rev2-routes": [
+  "Topical administration applies a medicine to a specified body surface according to its directions.",
+  "Oral administration is a different route.",
+  "Intravenous injection is a different route."
+ ],
+ "rev2-labels": [
+  "An unreadable strength prevents verification of the medication; obtain a correctly labeled product and authorized clarification.",
+  "Previous packaging cannot verify this product's strength.",
+  "Manufacturer familiarity does not verify dose or concentration."
+ ],
+ "rev2-allergy": [
+  "Acute swelling with breathing difficulty after medicine exposure can indicate anaphylaxis; activate emergency help immediately and follow the epinephrine protocol.",
+  "Routine rounds delay emergency treatment.",
+  "Another dose may worsen the reaction."
+ ],
+ "rev2-antibiotic": [
+  "Use antibiotics only for an appropriate clinical indication according to the current authorized prescription.",
+  "Similar symptoms may have a different cause or susceptibility.",
+  "Leftovers are not evidence of an appropriate treatment."
+ ],
+ "rev2-diuretic": [
+  "Most commonly used diuretics increase renal excretion of sodium and water; monitoring depends on the specific agent.",
+  "Hemoglobin is not the intended substance removed by diuretics.",
+  "Platelets are not the target of diuretic action."
+ ],
+ "rev2-prn": [
+  "Check indication, dose, route, timing of previous doses, interval, cumulative limit, contraindications and the current order.",
+  "A request alone does not establish safe dosing.",
+  "Stock availability does not establish whether a dose is due."
+ ],
+ "rev2-anticoag": [
+  "Anticoagulants inhibit clot formation or extension; they do not directly lyse existing thrombi as thrombolytics do.",
+  "Direct clot dissolution is not the usual mechanism of anticoagulants.",
+  "Anticoagulants reduce rather than increase clotting tendency."
+ ],
+ "rev2-medunits": [
+  "Millilitres measure volume; dose mass and liquid concentration determine the required volume.",
+  "Milligrams measure mass.",
+  "Micrograms measure mass."
+ ],
+ "rev2-cbc": [
+  "The white cell count and differential provide information about leukocytes, interpreted in clinical context.",
+  "Platelets are mainly involved in hemostasis.",
+  "Hemoglobin primarily reflects oxygen-carrying capacity."
+ ],
+ "rev2-creatinine": [
+  "Creatinine concentration depends on production, including muscle mass, and renal clearance; interpret alongside trends and other findings.",
+  "Production varies even at similar renal filtration.",
+  "Creatinine concentration is not urine volume."
+ ],
+ "rev2-labglucose": [
+  "Point-of-care and laboratory measurements can differ because of timing, sample type, perfusion and method; follow the confirmation and escalation protocol.",
+  "Point-of-care meters have limitations.",
+  "A difference by itself does not establish a diagnosis."
+ ],
+ "rev2-culture": [
+  "Appropriate collection, labeling and transport reduce contamination and support interpretation of potential pathogens.",
+  "Proper collection does not prevent genuine pathogens from growing.",
+  "The culture still needs interpretation in clinical context."
+ ],
+ "rev2-labflags": [
+  "Reference intervals are statistical ranges, not guarantees of health; investigate symptoms and relevant trends.",
+  "A single normal result cannot exclude all disease.",
+  "Symptoms may indicate illness despite normal results."
+ ],
+ "rev2-sodiumbasic": [
+  "Sodium is a major extracellular ion involved in osmotic fluid balance and electrical signaling.",
+  "Hemoglobin carries oxygen.",
+  "Platelets are central to primary hemostasis."
+ ],
+ "rev2-potassiumbasic": [
+  "Potassium supports cardiac electrical conduction and skeletal and smooth muscle function; abnormalities can cause arrhythmias.",
+  "Effects are not limited to the bladder.",
+  "Effects are not limited to skin."
+ ],
+ "rev3-preop": [
+  "Resolve any discrepancy in planned operation or site through the surgical safety process before proceeding.",
+  "Guessing may lead to wrong-site surgery.",
+  "Preparation does not establish that the recorded site is correct."
+ ],
+ "rev3-postop": [
+  "Unexpected postoperative bleeding requires prompt assessment; heavy bleeding or hemodynamic instability requires emergency escalation.",
+  "Waiting may allow ongoing blood loss.",
+  "A clean dressing does not exclude internal or other bleeding."
+ ],
+ "rev3-drains": [
+  "Track drain volume, character, patency and changes according to the prescribed device-specific plan; report concerning findings.",
+  "Dressing color alone does not quantify drainage.",
+  "Insertion time alone does not indicate current drain function."
+ ],
+ "rev3-childgrowth": [
+  "Development refers to acquisition of functional skills; growth describes changes in physical size.",
+  "Weight gain measures physical growth.",
+  "Height increase measures physical growth."
+ ],
+ "rev3-childvitals": [
+  "Interpret pediatric observations using age-specific thresholds, distress, baseline and trends; do not dismiss concerning signs as distress alone.",
+  "Adult ranges may misclassify pediatric values.",
+  "Clinical context remains essential even with age-specific thresholds."
+ ],
+ "rev3-childfluid": [
+  "Assess fluid intake, urine output, alertness and perfusion; seek urgent help for severe signs.",
+  "Height alone does not measure current hydration.",
+  "A previous temperature cannot establish current hydration."
+ ],
+ "rev3-childbreath": [
+  "Severe work of breathing requires urgent assessment and help; monitor the child and follow the emergency protocol.",
+  "Routine tasks must not delay respiratory assessment.",
+  "Waiting until the next shift is unsafe."
+ ],
+ "rev3-pregnancy": [
+  "Antenatal care monitors maternal and fetal wellbeing, screens for problems and supports individualized advice; urgent symptoms need separate assessment.",
+  "Scheduled visits do not replace urgent evaluation.",
+  "Pregnancy can involve serious complications."
+ ],
+ "rev3-antenatal": [
+  "Severe headache with visual symptoms may signal preeclampsia or another serious condition and requires urgent maternity assessment.",
+  "An appointment question alone is not an emergency symptom.",
+  "Requesting information alone is not a maternal warning sign."
+ ],
+ "rev3-newbornsafety": [
+  "Support the newborn's head and neck while lifting and carrying, because independent head control is limited.",
+  "Foot support alone leaves the head unsupported.",
+  "Supporting one arm alone does not safely support the infant."
+ ],
+ "rev3-postpartum": [
+  "New chest pain after childbirth may indicate serious cardiopulmonary complications, including pulmonary embolism; seek immediate emergency assessment.",
+  "Waiting for a routine check may delay urgent treatment.",
+  "Chest pain should not be assumed to be normal recovery."
+ ],
+ "rev3-therapeutic": [
+  "Open questions allow the patient to describe feelings in their own words.",
+  "A leading question implies an expected answer.",
+  "This negatively framed question discourages disclosure."
+ ],
+ "rev3-confusion": [
+  "Acute new confusion may indicate delirium or other illness and requires prompt assessment.",
+  "Acute confusion is not normal aging.",
+  "Age does not justify ignoring a change from baseline."
+ ],
+ "rev3-depression": [
+  "Depression presentations vary and can impair sleep, energy, concentration and daily function; assessment and support are appropriate.",
+  "Symptoms are not identical in everyone.",
+  "Depression is not simply a failure of effort."
+ ],
+ "rev3-screening": [
+  "Negative screening does not exclude all disease; investigate new symptoms through the appropriate clinical pathway.",
+  "Past screening cannot establish the cause of new symptoms.",
+  "Waiting for routine screening may delay diagnosis."
+ ],
+ "rev3-teachback": [
+  "Ask the person to describe how they will perform the care; use the response to improve teaching and recheck understanding.",
+  "Receiving written information does not demonstrate comprehension.",
+  "Agreement that an explanation was clear may conceal gaps."
+ ],
+ "rev3-dementia": [
+  "Individualized familiar routines and supported independence can reduce distress and maintain participation.",
+  "Doing everything without assessing ability may remove independence.",
+  "Frequent unplanned changes may increase confusion."
+ ],
+ "rev3-olderfalls": [
+  "Stop unsafe mobilization, assist the person into a safe position, report new dizziness and follow the current mobility plan.",
+  "Removing all aids may increase risk and unnecessarily restrict activity.",
+  "Unsupported walking during dizziness can cause a fall."
+ ],
+ "rev3-polypharmacy": [
+  "Reconcile all prescribed, nonprescribed, herbal and supplement products where relevant to interactions and adverse effects.",
+  "Hospital medicines alone omit home exposures.",
+  "The most recent prescription is only part of the medication history."
+ ],
+ "rev3-olderhydration": [
+  "Assist with regular access to permitted fluids, observing fluid restrictions, prescribed consistency and swallowing precautions.",
+  "Inaccessible drinks may lead to inadequate intake.",
+  "Unverified consistency may increase aspiration risk."
+ ],
+ "rev-y4-communication": [
+  "Use qualified or approved interpreter support and accessible communication; verify understanding before consent or care explanations.",
+  "Speaking louder does not overcome a language barrier.",
+  "Proceeding without understanding compromises informed participation."
+ ],
+ "rev-y4-priorities": [
+  "Recognize acute breathing difficulty as potentially life-threatening and activate urgent help while assessing within competence.",
+  "Routine tasks must not delay emergency response.",
+  "Waiting until another shift risks deterioration."
+ ],
+ "rev-y4-placement": [
+  "Keep personal educational notes anonymized and avoid identifiable clinical records or images.",
+  "Names and record numbers identify patients.",
+  "Chart photographs may reveal sensitive information."
+ ],
+ "rev-y4-reflection": [
+  "Use feedback to identify a specific improvement, plan supervised practice and request further feedback.",
+  "Repeating without reviewing feedback may reinforce mistakes.",
+  "Patient identifiers are unnecessary and compromise privacy."
+ ],
+ "rev-y4-stroke": [
+  "Symptom onset or last known well helps the stroke team assess time-sensitive treatment options; obtain it without delaying help.",
+  "Meal time is not a substitute for symptom onset.",
+  "Routine observation timing does not establish the onset."
+ ],
+ "rev-y4-hypoglycemia": [
+  "Sweating, tremor and confusion can reflect hypoglycemia; check glucose and follow the appropriate urgency and swallowing-safety protocol.",
+  "A stable scar does not suggest acute low glucose.",
+  "An unchanged alertness level is not the new warning sign requested."
+ ],
+ "rev-y4-allergicemergency": [
+  "Intramuscular epinephrine is first-line treatment for anaphylaxis under an appropriate authorized emergency protocol.",
+  "An oral antibiotic does not reverse anaphylaxis.",
+  "Routine pain medicine does not treat airway or circulatory compromise."
+ ],
+ "rev-y4-seizure": [
+  "Protect the person from injury, time the seizure, monitor breathing and obtain help when indicated; never put objects into the mouth.",
+  "Calling for help may be necessary, especially for prolonged or first seizures.",
+  "Moving nearby hazards helps prevent injury."
+ ],
+ "rev-y4-deterioration": [
+  "Family observations may reveal deterioration before abnormal measurements; assess the current condition and escalate concerns.",
+  "A previous normal observation cannot rule out new deterioration.",
+  "Scheduled review may be too late for a significant change."
+ ],
+ "rev-y4-studyplan": [
+  "Agree on realistic goals that match competence, learning needs and available supervision.",
+  "Unfamiliar tasks should not be attempted alone.",
+  "Goals guide and evaluate learning."
+ ],
+ "rev-y4-escalationpractice": [
+  "Provide clear location, urgent concern, findings and requested response through the escalation pathway.",
+  "A perfect report is not required before seeking urgent help.",
+  "Keeping concerns private prevents the team from responding."
+ ],
+ "rev-y4-skillcheck": [
+  "Safe skill practice integrates identification, consent, infection prevention, competence and the relevant procedure checks.",
+  "Technical steps alone do not address patient safety.",
+  "Checklist completion does not replace required supervision."
+ ],
+ "rev-y4-emergencycall": [
+  "Give the exact location and immediate concern first; additional details follow without delaying the emergency response.",
+  "Location helps responders reach the patient and should be communicated promptly.",
+  "The immediate problem guides the response and is essential."
+ ],
+ "rev-y4-examquestions": [
+  "Read the full stem and identify the specific task before comparing options against clinical evidence.",
+  "Answer length does not establish accuracy.",
+  "Skipping the stem loses necessary context."
+ ],
+ "rev-y4-clinicalnotes": [
+  "The individualized current care plan specifies needs, goals, interventions and tasks; clarify ambiguity before acting.",
+  "The plan does not authorize independent treatment changes.",
+  "Care plans differ between patients."
+ ],
+ "rev-grad-documentation": [
+  "Document the patient's own report with time and relevant observations, assessment and actions; distinguish facts from interpretations.",
+  "A subjective estimate does not accurately represent the patient's report.",
+  "An accusation is judgmental and unsupported."
+ ],
+ "rev-grad-handover": [
+  "Identify the pending task, urgency, required action and named receiving clinician; confirm ownership.",
+  "A statement about workload does not transfer responsibility.",
+  "A task is not complete simply because the next nurse arrives."
+ ],
+ "rev-grad-falls": [
+  "Obtain help and assess for injury under the post-fall protocol before unnecessary movement unless immediate danger requires it.",
+  "Absence of reported pain does not exclude injury.",
+  "Waiting without assessment can miss harm."
+ ],
+ "rev-grad-team": [
+  "Seek authorized support or reassignment before working beyond competence.",
+  "Attempting the task alone risks harm.",
+  "Pretending completion creates missed care and false documentation."
+ ],
+ "rev-grad-medrecon": [
+  "Discrepancies require authorized review to determine whether a medication change was intentional and safe.",
+  "Restarting everything may duplicate treatment or cause adverse effects.",
+  "Removing all discrepancies may interrupt essential medicines."
+ ],
+ "rev-grad-orientation": [
+  "Locate emergency equipment and establish how to summon help, use local procedures and obtain support.",
+  "Emergency arrangements can differ between wards.",
+  "Previous staff names do not identify current response procedures."
+ ],
+ "rev-grad-workload": [
+  "Escalate unsafe workload, agree priorities and obtain assistance; document actual care and delays.",
+  "Hiding missed care prevents corrective action.",
+  "Silence allows safety risks to continue."
+ ],
+ "rev-grad-speakingup": [
+  "Continue escalation through authorized channels when a significant risk remains; use urgent help when immediate danger exists.",
+  "Seniority does not remove the need to address unresolved safety risks.",
+  "Outside discussion does not activate the clinical safety process."
+ ],
+ "rev-grad-incident": [
+  "After ensuring immediate safety, document clinical facts and follow the incident reporting policy; preserve relevant records.",
+  "Deleting records compromises integrity and investigation.",
+  "Blame is not a substitute for factual reporting."
+ ],
+ "rev-grad-startshift": [
+  "Address urgent symptoms using the appropriate assessment and escalation process before nonurgent organization.",
+  "Completing routine tasks may delay treatment.",
+  "Paperwork must not delay emergency assessment."
+ ],
+ "rev-grad-endshift": [
+  "Transfer unfinished care, unresolved concerns and time-sensitive actions explicitly to the receiving team.",
+  "Completed tasks alone omit outstanding risks.",
+  "Fatigue does not remove the duty to hand over care safely."
+ ],
+ "rev-grad-feedbacknew": [
+  "Choose a specific achievable improvement, practice safely and seek follow-up feedback.",
+  "Supervision supports competence development.",
+  "Ignoring specific feedback misses an opportunity to improve."
+ ]
+};
+for(const item of [...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview]){const entry=revisionAndCaseReview[item.id];if(!entry)continue;const [idea,...wrong]=entry;const [,options,correct,explanation]=item.question;let index=0;item.keyIdea=idea;item.rationales=options.map((_,i)=>i===correct?explanation:wrong[index++]);}
 function questionBankForStage(id){return questionBank.filter(q=>lessonsForStage(id).some(l=>l.id===q.lesson));}
 if(typeof module!=='undefined') module.exports={sources,groups,lessons,scenarios,stages,stageFor,lessonsForStage,subjectsForStage,scenariosForStage,anatomyReview,clinicalReview,specialtyReview,readinessReview,newNurseReview,questionBank,questionBankForStage};
