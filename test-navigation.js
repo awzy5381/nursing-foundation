@@ -168,11 +168,11 @@ assert.equal(check('quizIds.length'),check("subjectsForStage('y1').find(g=>g.id=
 click('Exit practice');
 console.log('PASS: subject covers, unique symbols, numbered lesson rows, continue subject and scoped practice');
 
- // Session-specific review: revision and scenario retries must preserve mode and never overwrite lesson answers.
+ // Session-specific review: extra practice retries must preserve mode and never overwrite lesson answers.
 check("changeStage('y1')");nav[1].click();
-assert.equal(walk(main).filter(n=>n.className==='card practice-activity').length,2);
+assert.equal(walk(main).filter(n=>n.className==='card practice-activity').length,3);
 assert.ok(walk(main).some(n=>n.className==='practice-overview'));
-for(const [mode,source] of [['revision','anatomyReview'],['scenario','scenariosForStage(state.stage)']]){
+for(const [mode,source] of [['revision','anatomyReview'],['scenario','scenariosForStage(state.stage)'],['question-bank','questionBankForStage(state.stage)']]){
  const items=check(source+'.slice(0,2)');
  const oldAnswers=check('JSON.stringify(state.answers)');
  check('startQuiz('+JSON.stringify(items.map(x=>x.id))+','+JSON.stringify(mode)+')');
@@ -180,6 +180,11 @@ for(const [mode,source] of [['revision','anatomyReview'],['scenario','scenariosF
  if(mode==='scenario')assert.ok(walk(main).some(n=>n.className==='scenario-story'));
  click(items[0].question[1][(items[0].question[2]+1)%3]);
  assert.equal(check('sessionMissed.length'),1);
+ if(mode==='question-bank'){
+  const links=walk(main).filter(n=>n.tagName==='a');
+  assert.ok(links.some(n=>n.href===items[0].reference));
+  assert.ok(links.some(n=>n.href==='https://creativecommons.org/licenses/by/4.0/'));
+ }
  click('Review lesson');click('Return to practice question');
  assert.equal(check('sessionMissed[0]'),items[0].id);
  click('Next question →');click(items[1].question[1][items[1].question[2]]);click('Finish practice');
@@ -196,7 +201,18 @@ for(const [mode,source] of [['revision','anatomyReview'],['scenario','scenariosF
 }
 console.log('PASS: redesigned practice home, scenario panels, result breakdown, missed-session retry and quiz mode preservation');
 
- // Real pictures must be mapped to every anatomy lesson; verify attribution and fallback paths.
+ for(const stage of ['y1','y2','y3','y4','grad']){
+ check('changeStage('+JSON.stringify(stage)+')');nav[1].click();
+ click('Start question bank');
+ assert.equal(check('quizMode'),'question-bank');
+ assert.equal(check('quizIds.length'),5);
+ assert.ok(check('quizIds.every(id=>questionBankForStage(state.stage).some(q=>q.id===id))'));
+ click('Exit practice');
+}
+check("changeStage('y1')");
+console.log('PASS: nursing question bank entry point, stage isolation, answer attribution and retries');
+
+// Real pictures must be mapped to every anatomy lesson; verify attribution and fallback paths.
 assert.equal(check("lessons.filter(l=>l.group==='body'&&educationalMedia[l.id]).length"),14);
 assert.equal(check("Object.keys(educationalMedia).length"),201);
 assert.equal(check("new Set(Object.values(educationalMedia).map(x=>x.src)).size"),201);
