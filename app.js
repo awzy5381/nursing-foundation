@@ -205,21 +205,85 @@ const relatedTokens=new Map(allPracticeItems.map(q=>[q.id,new Set(clueWords(q.qu
 function similarQuestions(item,limit=3){
  const words=relatedTokens.get(item.id)||new Set();const linked=item.lesson||((lessons.some(l=>l.id===item.id))?item.id:null);const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
  const stem=norm(item.question[0]);const seen=new Set([stem]);
- const scored=allPracticeItems.filter(q=>q.id!==item.id&&norm(q.question[0])!==stem).map(q=>{const other=relatedTokens.get(q.id);let overlap=0,shared=0;for(const w of words)if(other.has(w)){overlap+=wordWeight(w);shared++;}const same=linked&&(q.lesson===linked||q.id===linked);return {q,score:overlap/Math.sqrt(Math.max(1,words.size)*Math.max(1,other.size))+(same?2:0),shared,same};}).filter(x=>x.same||x.shared>=2).sort((x,y)=>y.score-x.score||x.q.id.localeCompare(y.q.id));
+ const scored=allPracticeItems.filter(q=>q.id!==item.id&&norm(q.question[0])!==stem&&(snleAcknowledged||!snleTopicById.has(q.id))).map(q=>{const other=relatedTokens.get(q.id);let overlap=0,shared=0;for(const w of words)if(other.has(w)){overlap+=wordWeight(w);shared++;}const same=linked&&(q.lesson===linked||q.id===linked);return {q,score:overlap/Math.sqrt(Math.max(1,words.size)*Math.max(1,other.size))+(same?2:0),shared,same};}).filter(x=>x.same||x.shared>=2).sort((x,y)=>y.score-x.score||x.q.id.localeCompare(y.q.id));
  const output=[];for(const x of scored){const k=norm(x.q.question[0]);if(seen.has(k))continue;seen.add(k);output.push(x.q);if(output.length===limit)break;}return output;
 }
 function startRelated(items){if(relatedOrigin||!items.length)return;const origin={ids:[...quizIds],index:quizIndex,mode:quizMode,selected,score:sessionCorrect,missed:[...sessionMissed],optionKey,optionOrder:[...optionOrder],hintKey,reportKey};startQuiz(items.map(x=>x.id),'all-practice');relatedOrigin=origin;render();}
 function resumeRelated(){if(!relatedOrigin)return;const s=relatedOrigin;relatedOrigin=null;quizIds=s.ids;quizIndex=s.index;quizMode=s.mode;selected=s.selected;sessionCorrect=s.score;sessionMissed=s.missed;optionKey=s.optionKey;optionOrder=s.optionOrder;hintKey=s.hintKey;reportKey=s.reportKey;render();main.focus();}
 function toggleFlag(id){if(state.flagged.includes(id))state.flagged=state.flagged.filter(x=>x!==id);else state.flagged.push(id);save();render();document.getElementById('flag-question')?.focus();}
 function reportPanel(item){const box=add(el('section',undefined,'question-report'),el('h3','Report a question'),el('p','Choose the issue to open an email to support. Add details and send it from your email app. Do not include patient information.','meta'));for(const reason of ['Incorrect answer or explanation','Missing or unclear information','Reference or citation problem','Other issue']){const link=el('a',reason,'report-option');link.href='mailto:iculearningplatform@gmail.com?subject='+encodeURIComponent('Nursing Foundation — question '+item.id)+'&body='+encodeURIComponent('Question ID: '+item.id+'\nIssue: '+reason+'\n\nDetails: ');box.append(link);}return box;}
+const snleSourceFiles=['بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf','شرح المذكرات بدون الأجوبة.pdf','EKG Interpretation Cheat sheet .pdf','بدون الأجوبة EMS 1.pdf','بدون الأجوبة EMS 2.pdf','تجميعات سعيد بدون الأجوبة.pdf'];
+let snleAcknowledged=false;try{snleAcknowledged=sessionStorage.getItem('nursing-snle-source-ack-v1')==='yes';}catch{}
+function snleSourceNotice(){
+ const notice=add(el('section',undefined,'snle-source-notice'),el('h3','About these practice questions'),el('p','This independent study bank uses the following study files as source material. Questions were developed, reworded and reorganized from these materials, with explanations and clinical references added. It is not an official SCFHS question bank and does not claim to reproduce the actual licensing exam.'),el('p','Source files (names only):'));
+ const names=el('ul',undefined,'snle-source-files');for(const name of snleSourceFiles){const item=el('li',name,undefined,false);item.dir='auto';names.append(item);}notice.append(names,el('p','If you have additional study files that you have permission to share, please send them to the following email address:'));
+ const email=el('a','iculearningplatform@gmail.com',undefined,false);email.href='mailto:iculearningplatform@gmail.com';email.setAttribute('dir','ltr');notice.append(email,btn('I understand — continue to SNLE',()=>{snleAcknowledged=true;try{sessionStorage.setItem('nursing-snle-source-ack-v1','yes');}catch{}render();document.getElementById('snle-bank')?.focus();},'primary snle-ack'));return notice;
+}
+// Independent study categories based on each item's primary clinical reference.
+const snleTopics=[
+ ['all','All topics'],
+ ['fundamentals','Nursing fundamentals and skills'],
+ ['medical','Adult medical-surgical nursing'],
+ ['cardiac','Cardiovascular nursing and ECG'],
+ ['respiratory','Respiratory nursing'],
+ ['emergency','Emergency and critical care'],
+ ['pediatric','Pediatric nursing'],
+ ['maternity','Maternity and newborn nursing'],
+ ['mental','Mental health nursing'],
+ ['community','Community health and infection prevention'],
+ ['pharmacology','Pharmacology and medication calculations'],
+ ['leadership','Leadership, ethics and research'],
+ ['nutrition','Nutrition and fluids'],
+ ['assessment','Assessment and diagnostic tests']
+];
+function snleTopic(q){
+ const label=(q.clinicalReferences?.[0]?.label||'').toLowerCase();
+ const rules=[
+ ['leadership',/scope of practice|nursing ethics|nmc code|midwifery council code|teamstepps|leadership|delegation|clinical audit|model for improvement|study designs|randomized clinical trial|reporting patient safety|decision support|checklists|conflict management|incident command|after action review|code of medical ethics|performance indicator/],
+ ['maternity',/pregnancy|pregnant|maternal|childbirth|placenta|praevia|ectopic|miscarriage|postpartum|postnatal|fetus|fetal|newborn|neonatal|intrapartum|labour|labor and birth|umbilical|apgar|breastfeeding|breast milk|mastitis|perinatal|contracepti|gestational|leopold|molar pregnancy|ovary syndrome|methergine|preterm|low.birth.weight|perineal|infant health/],
+ ['mental',/mental health|mental status|psychiatr|bipolar|suicid|emotional pain|dementia|delirium|de.escalation|therapeutic communication|illusion|echolalia|neologism|antipsychotic|tardive dyskinesia|eating disorders|bereavement|depression|electroconvulsive|lithium/],
+ ['emergency',/abcde|first aid|resuscitation|advanced life support|basic life support|cardiac.arrest|deterioration|opioid emergencies|emergency preparedness|head injury|glasgow coma scale|burn patient referral/],
+ ['pediatric',/children|pediatric|paediatric|infants|pyloric stenosis|hirschsprung|intussusception|cleft lip|tetralogy of fallot|ventricular septal|patent ductus|down syndrome|neural tube|myelomeningocele|croup|bronchiolitis|tonsillectomy|hypospadias|undescended testicles|anorectal malformation|hydrocephalus|hip dysplasia|esophageal atresia|diaphragmatic hernia|developmental monitoring|growth charts|ear infections|otitis media/],
+ ['community',/infection prevention|infection control|hand hygiene|isolation precautions|asepsis and ppe|vaccin|immuniz|epidemiology|prevention levels|tuberculosis|tuberculin|hiv|hepatitis a|pertussis|mumps|tetanus|syphilis|genital herpes|intravascular catheter recommendations|sharps|mrsa|c\. difficile/],
+ ['pharmacology',/prescribing information|medication administration|medication dosage|infusion calculation|pharmacology|drug.susceptible|vancomycin|gentamicin|ondansetron|furosemide|nitroglycerin|digitalis toxicity|parenteral medication|insulin therapy|safe medication|verbal order|protamine sulfate|sodium phosphate/],
+ ['cardiac',/ecg|arrhythmia|conduction disorder|heart failure|chest pain|cardiac electrical|cardiac catheter|cardiac tamponade|pacemaker|acute coronary|myocardial infarction|stemi|endocarditis|blood pressure monitoring|pericardial/],
+ ['respiratory',/asthma|spirometer|tracheostomy|airway suction|copd|emphysema|breath sounds|pleural effusion|chest drain|inhaler|nebulizer|pulmonary function|ventilator|respiratory support|cpap|bronchoscopy|intubation|pulse oximeter|difficulty while lying/],
+ ['nutrition',/fluid and electrolytes|fluids, electrolytes|electrolyte panel|nutrition|dietary supplements|intravenous solutions|tonicity|dehydration|fluid restriction|folate|vitamin|calcium blood|magnesium blood|sodium blood|bmi|swallowing problems|nasogastric feeding|fiber for constipation/],
+ ['assessment',/prothrombin time|complete blood count|creatinine test|thyroid tests|sputum culture|cerebrospinal fluid analysis|screening tests|abdominal ultrasound|visual acuity|physical assessment|physical examination|general survey|urine culture|nitrites in urine|leukocyte esterase|tests and imaging/],
+ ['fundamentals',/nursing fundamentals|nursing skills|clinical nursing skills|pressure ulcer|pressure injury|wound assessment|mobility chapter|using crutches|falls in hospitals|teach.back|nursing care and positioning|neurovascular observations|extravasation|surgical safety checklist/]
+ ];
+ for(const [topic,pattern] of rules)if(pattern.test(label))return topic;
+ return 'medical';
+}
+const snleTopicById=new Map(importedBank.map(q=>[q.id,snleTopic(q)]));
+let snleConfig={topic:'all',mode:'unanswered',count:25};
+function snlePool(topic,mode,base=importedBank){
+ return base.filter(q=>(topic==='all'||snleTopicById.get(q.id)===topic)&&(mode==='all'||(mode==='unanswered'&&typeof state.practiceAnswers[q.id]!=='boolean')||(mode==='incorrect'&&state.practiceAnswers[q.id]===false)||(mode==='flagged'&&state.flagged.includes(q.id))));
+}
+function snleSelect(id,label,options,value){
+ const control=el('select');control.id=id;for(const [key,name] of options){const option=el('option',name);option.value=key;control.append(option);}control.value=value;const caption=el('label',label);caption.setAttribute('for',id);return {control,field:add(el('div',undefined,'snle-field'),caption,control)};
+}
+function snleExamBuilder(){
+ const box=add(el('section',undefined,'snle-builder'),el('h3','Build your SNLE practice session'));
+ const topics=snleTopics.map(([key,label])=>[key,label+' ('+snlePool(key,'all').length+')']);
+ const topic=snleSelect('snle-topic','Topic',topics,snleConfig.topic);
+ const mode=snleSelect('snle-mode','Question selection',[['unanswered','Unanswered only (no repeats)'],['all','All questions — randomized'],['incorrect','Previously incorrect questions'],['flagged','Flagged questions']],snleConfig.mode);
+ const count=el('input');count.id='snle-count';count.type='number';count.min='1';count.max='200';count.step='1';count.value=String(snleConfig.count);count.inputMode='numeric';const countLabel=el('label','Number of questions (1–200)');countLabel.setAttribute('for',count.id);
+ const status=el('p',undefined,'snle-availability');status.setAttribute('role','status');const launch=btn('Start practice',()=>{const pool=snlePool(snleConfig.topic,snleConfig.mode);const n=Math.min(200,Math.max(1,Math.floor(Number(i18n.digits(count.value))||1)),pool.length);if(n>0)startQuiz(shuffledIds(pool,n),'imported-bank');},'primary snle-start');
+ const update=()=>{snleConfig.topic=topic.control.value;snleConfig.mode=mode.control.value;const value=Math.floor(Number(i18n.digits(count.value)));if(Number.isFinite(value)&&value>=1&&value<=200)snleConfig.count=value;const available=snlePool(snleConfig.topic,snleConfig.mode).length;const actual=Math.min(available,200,Math.max(1,Number.isFinite(value)?value:1));status.textContent=tr(available+' matching questions available · '+actual+' in this session');launch.disabled=!available||!Number.isFinite(value)||value<1||value>200;};
+ topic.control.addEventListener('change',update);mode.control.addEventListener('change',update);count.addEventListener('input',update);
+ const presets=el('div',undefined,'snle-presets');for(const n of [10,25,50,100,150,200])presets.append(btn(String(n),()=>{count.value=String(n);update();},'snle-preset'));
+ box.append(add(el('div',undefined,'snle-builder-fields'),topic.field,mode.field,add(el('div',undefined,'snle-field'),countLabel,count)),presets,status,el('p','Unanswered mode excludes previously answered questions. If fewer questions remain, the session is shortened; answered questions are never added automatically.','meta'),launch);update();return box;
+}
 function expandedBankPanel(){
  const panel=add(el('section',undefined,'card expanded-bank snle-bank'),el('p','SNLE EXAM PREPARATION','eyebrow'),el('h2','SNLE — Saudi Nursing License Exam'),el('p',importedBank.length+' practice questions · Available to every nursing year','snle-count'),el('p','Independent exam preparation; not official SCFHS exam questions.','meta'));panel.id='snle-bank';panel.tabIndex=-1;
+ if(!snleAcknowledged){panel.append(snleSourceNotice());return panel;}
+ const about=btn('Source files and acknowledgement',()=>{snleAcknowledged=false;try{sessionStorage.removeItem('nursing-snle-source-ack-v1');}catch{}render();document.getElementById('snle-bank')?.focus();},'snle-about');panel.append(about);
  const attempted=importedBank.filter(q=>typeof state.practiceAnswers[q.id]==='boolean');const missed=attempted.filter(q=>state.practiceAnswers[q.id]===false);const unseen=importedBank.filter(q=>typeof state.practiceAnswers[q.id]!=='boolean');
  panel.append(el('p',attempted.length+' / '+importedBank.length+' attempted · '+missed.length+' to revisit','meta'),meter(attempted.length,Math.max(1,importedBank.length),'Question bank progress'));
- const buttons=el('div',undefined,'bank-actions');if(importedBank.length){buttons.append(btn('Random 10 questions',()=>startQuiz(shuffledIds(importedBank,10),'imported-bank'),'primary'),btn('Random 25 questions',()=>startQuiz(shuffledIds(importedBank,25),'imported-bank')),btn('Continue unattempted',()=>startQuiz((unseen.length?unseen:importedBank).slice(0,25).map(q=>q.id),'imported-bank')));if(missed.length)buttons.append(btn('Retry missed bank questions ('+missed.length+')',()=>startQuiz(missed.map(q=>q.id),'imported-bank')));}
- if(state.flagged.length)buttons.append(btn('Review flagged questions ('+state.flagged.length+')',()=>startQuiz([...state.flagged],'all-practice')));
- panel.append(buttons);
- if(importedBank.length){const input=el('input',undefined,'bank-search-input');input.type='search';input.placeholder=tr('Search topic or question number');input.setAttribute('aria-label',tr('Search nursing question bank'));const results=el('div',undefined,'bank-search-results');const run=()=>{const value=i18n.digits(input.value||'').trim().toLowerCase();if(!value){results.replaceChildren(el('p','Enter a keyword or question number.','meta'));return;}const numeric=value.match(/^(?:(?:q(?:uestion)?|السؤال|سؤال)\s*)?#?(\d+)$/);const found=importedBank.filter(q=>numeric?q.number===Number(numeric[1]):(q.question[0]+' '+q.keyIdea).toLowerCase().includes(value));results.replaceChildren(el('p',found.length+' matching questions','meta'));if(found.length)results.append(btn('Practice matches (up to 25)',()=>startQuiz(found.slice(0,25).map(q=>q.id),'imported-bank'),'primary'));for(const q of found.slice(0,5))results.append(englishBtn('Q'+q.number+' · '+q.question[0],()=>startQuiz([q.id],'imported-bank'),'bank-search-result'));};input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault?.();run();}});panel.append(add(el('div',undefined,'bank-search'),input,btn('Search',run)),results);}
+ if(importedBank.length)panel.append(snleExamBuilder());
+ if(state.flagged.length)panel.append(btn('Review flagged questions ('+state.flagged.length+')',()=>startQuiz(state.flagged.slice(0,200),'all-practice')));
+ if(importedBank.length){const input=el('input',undefined,'bank-search-input');input.type='search';input.placeholder=tr('Search topic or question number');input.setAttribute('aria-label',tr('Search nursing question bank'));const results=el('div',undefined,'bank-search-results');const run=()=>{const value=i18n.digits(input.value||'').trim().toLowerCase();if(!value){results.replaceChildren(el('p','Enter a keyword or question number.','meta'));return;}const numeric=value.match(/^(?:(?:q(?:uestion)?|السؤال|سؤال)\s*)?#?(\d+)$/);const found=importedBank.filter(q=>numeric?q.number===Number(numeric[1]):(q.question[0]+' '+q.keyIdea).toLowerCase().includes(value));results.replaceChildren(el('p',found.length+' matching questions','meta'));if(found.length)results.append(btn('Practice matching questions',()=>{const pool=snlePool('all',snleConfig.mode,found);if(pool.length)startQuiz(shuffledIds(pool,Math.min(snleConfig.count,200)),'imported-bank');else results.append(el('p','No questions match the selected question mode.','meta'));},'primary'));for(const q of found.slice(0,5))results.append(englishBtn('Q'+q.number+' · '+q.question[0],()=>startQuiz([q.id],'imported-bank'),'bank-search-result'));};input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault?.();run();}});panel.append(add(el('div',undefined,'bank-search'),input,btn('Search',run)),results);}
  panel.append(el('p','Flags and question-bank progress are saved on this device. Question reports are sent only when you send the email.','meta'));return panel;
 }
 
