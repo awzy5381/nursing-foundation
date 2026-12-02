@@ -37,3 +37,8 @@ assert.equal(allPractice.length,331);
 assert.equal(new Set(allPractice.map(q=>q.id)).size,331);
 for(const item of allPractice){const lesson=lessons.find(l=>l.id===(item.lesson||item.id));assert.ok(item.reference?.startsWith('https://')||sources[lesson?.source]?.startsWith('https://'),item.id+' missing reading link');}
 console.log('PASS: 331 practice items with reading links; 25 dedicated items with option-specific rationales');
+
+const auditedPriority=[...lessons.filter(l=>['medication','emergency','bls','acls','codepractice'].includes(l.group)),...scenarios.filter(s=>['case-breath','case-bls-collapse','case-bls-infant','case-acls-vf','case-acls-pea','case-code-role','case-code-quality'].includes(s.id))];
+assert.equal(auditedPriority.length,51);
+for(const item of auditedPriority){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.length>=25,item.id);assert.equal(item.rationales.length,options.length,item.id);assert.ok(item.rationales.every(x=>typeof x==='string'&&x.length>=15),item.id);assert.equal(item.rationales[correct],explanation,item.id);assert.equal(new Set(item.rationales).size,options.length,item.id);assert.ok(prompt.endsWith('?'),item.id);}
+console.log('PASS: 51 priority practice items have distinct option rationales and concept teaching');
