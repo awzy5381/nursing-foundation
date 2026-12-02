@@ -9,7 +9,7 @@ const {lessons,stages,lessonsForStage}=require('./content.js');
 const root=__dirname;
 const reviewRoot=path.join(root,'review-dist');
 const media=JSON.parse(fs.readFileSync(path.join(root,'app.js'),'utf8').match(/const educationalMedia=(\{[^\n]*\});/)[1]);
-const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
+const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg'};
 for(const item of Object.values(media))assert.ok(fs.existsSync(path.join(reviewRoot,item.local)),'Run node build-review.js before browser testing: missing '+item.local);
 const server=http.createServer((req,res)=>{
@@ -49,6 +49,28 @@ async function testView(browser,engine,viewport,base){
   eq(await page.evaluate(()=>document.activeElement?.textContent),'Skip to content','keyboard skip link');
   await page.keyboard.press('Enter');
   eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
+  // Switching the interface must never change clinical question content.
+  await page.locator('#language-switch').click();
+  eq(await page.locator('html').getAttribute('lang'),'ar','Arabic language');
+  eq(await page.locator('html').getAttribute('dir'),'rtl','right-to-left interface');
+  await visible(heading(page,'اختر سنتك الدراسية'),'Arabic year picker');
+  await click(page,'السنة الأولى · الأساسيات');
+  await visible(heading(page,'دروس قصيرة، وثقة حقيقية.'),'Arabic dashboard');
+  await layout(page,tag+' Arabic dashboard');
+  await click(page,'متابعة: الخلايا والأنسجة');
+  await visible(heading(page,'الخلايا والأنسجة'),'Arabic lesson title');
+  await visible(page.getByText('الخلايا هي الوحدات الحية الصغيرة التي يتكوّن منها الجسم.',{exact:true}),'Arabic lesson body');
+  await click(page,'جرّب سؤالًا');
+  const originalArabicCheck=lessons.find(l=>l.id==='cells');
+  await visible(heading(page,originalArabicCheck.question[0]),'unchanged English question');
+  eq(await page.locator('.quiz-card h1').getAttribute('dir'),'ltr','English stem direction');
+  await click(page,originalArabicCheck.question[1][originalArabicCheck.question[2]]);
+  await visible(page.getByText(originalArabicCheck.keyIdea,{exact:true}),'unchanged English teaching explanation');
+  await page.locator('#language-switch').click();
+  eq(await page.locator('html').getAttribute('dir'),'ltr','English direction');
+  await visible(page.getByText('Correct!',{exact:true}),'answer preserved during language switch');
+  await click(page,'Exit practice');
+  await click(page,'Change year');
   await click(page,'Year 1 · Foundations');
   await visible(page.locator('.learning-hero'),'redesigned learning hero');
   eq(await page.locator('.learning-summary .summary-tile').count(),3,'dashboard summary');
