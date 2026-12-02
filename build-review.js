@@ -3,7 +3,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const crypto=require('node:crypto');
-const files=['index.html','style.css','content.js','app.js','i18n.js','lessons-ar.js','question-ideas-ar/anatomy.js','question-ideas-ar/part-01.js','question-ideas-ar/part-02.js','question-ideas-ar/part-03.js','question-ideas-ar/part-04.js','question-ideas-ar/part-05.js','question-ideas-ar/part-06.js','question-ideas-ar/part-07.js','question-ideas-ar/part-08.js',...Array.from({length:7},(_,i)=>'question-bank/part-'+(i+1)+'.js')];
+const files=['index.html','style.css','content.js','app.js','i18n.js','lessons-ar.js','question-ideas-ar/anatomy.js','question-ideas-ar/part-01.js','question-ideas-ar/part-02.js','question-ideas-ar/part-03.js','question-ideas-ar/part-04.js','question-ideas-ar/part-05.js','question-ideas-ar/part-06.js','question-ideas-ar/part-07.js','question-ideas-ar/part-08.js','question-ideas-ar/part-09.js','question-ideas-ar/part-10.js',...Array.from({length:7},(_,i)=>'question-bank/part-'+(i+1)+'.js')];
 const root=__dirname;
 const dest=path.join(root,'review-dist');
 // Keep successful downloads in an already ignored directory so interrupted builds can resume.
