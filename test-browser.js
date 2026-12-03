@@ -10,7 +10,7 @@ const root=__dirname;
 const arabicOnly=process.env.NURSING_ARABIC_ONLY==='1';
 const reviewRoot=arabicOnly?root:path.join(root,'review-dist');
 const media=JSON.parse(fs.readFileSync(path.join(root,'app.js'),'utf8').match(/const educationalMedia=(\{[^\n]*\});/)[1]);
-const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js','/question-ideas-ar/anatomy.js','/question-ideas-ar/part-01.js','/question-ideas-ar/part-02.js','/question-ideas-ar/part-03.js','/question-ideas-ar/part-04.js','/question-ideas-ar/part-05.js','/question-ideas-ar/part-06.js','/question-ideas-ar/part-07.js','/question-ideas-ar/part-08.js','/question-ideas-ar/part-09.js','/question-ideas-ar/part-10.js','/question-ideas-ar/part-11.js','/question-ideas-ar/part-12.js','/question-ideas-ar/part-13.js','/question-ideas-ar/part-14.js','/question-ideas-ar/original-lessons-01.js','/question-ideas-ar/original-lessons-02.js','/question-ideas-ar/original-bank-cases.js','/question-ideas-ar/original-revisions.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
+const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js','/curriculum.js','/question-ideas-ar/anatomy.js','/question-ideas-ar/part-01.js','/question-ideas-ar/part-02.js','/question-ideas-ar/part-03.js','/question-ideas-ar/part-04.js','/question-ideas-ar/part-05.js','/question-ideas-ar/part-06.js','/question-ideas-ar/part-07.js','/question-ideas-ar/part-08.js','/question-ideas-ar/part-09.js','/question-ideas-ar/part-10.js','/question-ideas-ar/part-11.js','/question-ideas-ar/part-12.js','/question-ideas-ar/part-13.js','/question-ideas-ar/part-14.js','/question-ideas-ar/original-lessons-01.js','/question-ideas-ar/original-lessons-02.js','/question-ideas-ar/original-bank-cases.js','/question-ideas-ar/original-revisions.js',...Array.from({length:7},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg'};
 if(!arabicOnly)for(const item of Object.values(media))assert.ok(fs.existsSync(path.join(reviewRoot,item.local)),'Run node build-review.js before browser testing: missing '+item.local);
 const server=http.createServer((req,res)=>{
@@ -107,6 +107,17 @@ async function testView(browser,engine,viewport,base){
   await click(page,'متابعة: الخلايا والأنسجة');
   await visible(heading(page,'الخلايا والأنسجة'),'Arabic lesson title');
   await visible(page.getByText('الخلايا هي الوحدات الحية الصغيرة التي يتكوّن منها الجسم.',{exact:true}),'Arabic lesson body');
+  for(const label of ['الدرس الكامل','التطبيق السريري','نقاط مهمة للاختبار']){
+   await page.locator('summary').filter({hasText:label}).click();
+  }
+  eq(await page.locator('.curriculum-details[open]').count(),3,'expanded curriculum sections open');
+  await visible(page.getByText(require('./curriculum.js').cells.ar[0],{exact:true}),'Arabic full lesson content');
+  await layout(page,tag+' Arabic expanded lesson');
+  await page.locator('#language-switch').click();
+  await page.locator('summary').filter({hasText:'Full Lesson'}).click();
+  await visible(page.getByText(require('./curriculum.js').cells.en[0],{exact:true}),'English full lesson content');
+  await layout(page,tag+' English expanded lesson');
+  await page.locator('#language-switch').click();
   await click(page,'جرّب سؤالًا');
   const originalArabicCheck=lessons.find(l=>l.id==='cells');
   await visible(heading(page,originalArabicCheck.question[0]),'unchanged English question');

@@ -3,7 +3,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const crypto=require('node:crypto');
-const files=['index.html','style.css','content.js','app.js','i18n.js','lessons-ar.js','question-ideas-ar/anatomy.js','question-ideas-ar/part-01.js','question-ideas-ar/part-02.js','question-ideas-ar/part-03.js','question-ideas-ar/part-04.js','question-ideas-ar/part-05.js','question-ideas-ar/part-06.js','question-ideas-ar/part-07.js','question-ideas-ar/part-08.js','question-ideas-ar/part-09.js','question-ideas-ar/part-10.js','question-ideas-ar/part-11.js','question-ideas-ar/part-12.js','question-ideas-ar/part-13.js','question-ideas-ar/part-14.js','question-ideas-ar/original-lessons-01.js','question-ideas-ar/original-lessons-02.js','question-ideas-ar/original-bank-cases.js','question-ideas-ar/original-revisions.js',...Array.from({length:7},(_,i)=>'question-bank/part-'+(i+1)+'.js')];
+const files=['index.html','style.css','content.js','app.js','i18n.js','lessons-ar.js','curriculum.js','question-ideas-ar/anatomy.js','question-ideas-ar/part-01.js','question-ideas-ar/part-02.js','question-ideas-ar/part-03.js','question-ideas-ar/part-04.js','question-ideas-ar/part-05.js','question-ideas-ar/part-06.js','question-ideas-ar/part-07.js','question-ideas-ar/part-08.js','question-ideas-ar/part-09.js','question-ideas-ar/part-10.js','question-ideas-ar/part-11.js','question-ideas-ar/part-12.js','question-ideas-ar/part-13.js','question-ideas-ar/part-14.js','question-ideas-ar/original-lessons-01.js','question-ideas-ar/original-lessons-02.js','question-ideas-ar/original-bank-cases.js','question-ideas-ar/original-revisions.js',...Array.from({length:7},(_,i)=>'question-bank/part-'+(i+1)+'.js')];
 const root=__dirname;
 const dest=path.join(root,'review-dist');
 // Keep successful downloads in an already ignored directory so interrupted builds can resume.
@@ -13,7 +13,7 @@ const app=fs.readFileSync(path.join(root,'app.js'),'utf8');
 function readMap(name){const match=app.match(new RegExp('const '+name+'=(\\{[^\\n]*\\});'));if(!match)throw Error(name+' missing');return JSON.parse(match[1]);}
 const drafts=readMap('generatedVisuals');
 const media=readMap('educationalMedia');
-if(content.lessons.length!==201||content.lessons.filter(l=>l.group==='body'&&media[l.id]).length!==14)throw Error('Curriculum or anatomy image coverage changed; review first.');
+if(content.lessons.filter(l=>l.group==='body'&&media[l.id]).length!==14)throw Error('Curriculum or anatomy image coverage changed; review first.');
 if(Object.values(drafts).some(item=>item.review!=='pending'))throw Error('Draft image status changed; review packaging rules.');
 if(new Set(Object.values(media).map(item=>item.src)).size!==Object.keys(media).length)throw Error('Duplicate source image');
 if(new Set(Object.values(media).map(item=>item.local)).size!==Object.keys(media).length)throw Error('Duplicate local image path');

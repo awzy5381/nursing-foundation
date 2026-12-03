@@ -270,3 +270,15 @@ html[dir=rtl] .subject-lesson-copy,html[dir=rtl] .reader-context-copy{text-align
  .subject-card>button{grid-area:btn;margin-top:12px}
  .subject-card>.lesson-list{grid-area:details}
 }
+.curriculum-sections {
+  display: grid;
+  gap: 0.75rem;
+  margin-block: 1rem;
+}
+.curriculum-details summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+.curriculum-details p {
+  margin-block: 0.75rem 0;
+  overflow-wrap: anywhere;
