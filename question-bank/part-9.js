@@ -1,0 +1,2670 @@
+'use strict';
+(function(){
+  const items = [
+    {
+      "id": "nf-1388",
+      "number": 1388,
+      "title": "Question 1388",
+      "topic": "medical",
+      "question": [
+        "A patient is recovering at home after TURP. What should the nurse say when the patient asks about moving heavy furniture this week?",
+        [
+          "Avoid heavy lifting until the discharge team clears it",
+          "Resume heavy lifting if the catheter is out",
+          "Stay in bed until the surgeon reviews you",
+          "Resume lifting when urine first becomes clear"
+        ],
+        0,
+        "Straining too early can trigger bleeding while the surgical site heals."
+      ],
+      "keyIdea": "Activity after TURP can progress gradually. Use the discharge plan to distinguish light walking from lifting and straining.",
+      "rationales": [
+        "Straining too early can trigger bleeding while the surgical site heals.",
+        "Catheter removal does not establish that the surgical site has healed.",
+        "Gentle walking is usually encouraged within the discharge plan.",
+        "Clear urine does not establish that strain is safe."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q8",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Recovery after transurethral resection of the prostate",
+          "url": "https://www.nhs.uk/tests-and-treatments/transurethral-resection-of-the-prostate-turp/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/tests-and-treatments/transurethral-resection-of-the-prostate-turp/"
+    },
+    {
+      "id": "nf-1389",
+      "number": 1389,
+      "title": "Question 1389",
+      "topic": "community",
+      "question": [
+        "As immunity to measles increases in a community, transmission decreases and some people who cannot be vaccinated have fewer exposures. Which concept explains this indirect protection?",
+        [
+          "Passive immunity",
+          "Population immunity",
+          "Innate immunity",
+          "Individual active immunity"
+        ],
+        1,
+        "When fewer people can transmit an infection, chains of transmission are less likely to reach susceptible people."
+      ],
+      "keyIdea": "Population immunity reduces exposure through fewer transmission chains. Susceptible individuals remain at risk if exposed.",
+      "rationales": [
+        "Passive immunity comes from receiving antibodies.",
+        "When fewer people can transmit an infection, chains of transmission are less likely to reach susceptible people.",
+        "Innate immunity is a person's immediate general defense.",
+        "Individual immune responses contribute, but the question asks about protection at population level."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q39",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Population immunity",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/herd-immunity-lockdowns-and-covid-19"
+        }
+      ],
+      "reference": "https://www.who.int/news-room/questions-and-answers/item/herd-immunity-lockdowns-and-covid-19"
+    },
+    {
+      "id": "nf-1390",
+      "number": 1390,
+      "title": "Question 1390",
+      "topic": "nutrition",
+      "question": [
+        "A patient with recurrent uric acid stones asks which food to limit after the stone prevention team recommends reducing purine-rich animal foods. Which choice fits that advice?",
+        [
+          "White rice",
+          "Carrots",
+          "Liver",
+          "Plain low-fat yogurt"
+        ],
+        2,
+        "Organ meats are high in purines and are a target for this counseling."
+      ],
+      "keyIdea": "Confirm the stone type before giving dietary advice. Uric acid stone prevention may involve reducing purine-rich animal foods and following the individualized fluid and treatment plan.",
+      "rationales": [
+        "Plain rice is not a purine-rich animal food.",
+        "Carrots are not the animal-food source described in the plan.",
+        "Organ meats are high in purines and are a target for this counseling.",
+        "Low-fat dairy is not the purine-rich organ meat targeted here."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q57",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Eating, diet and nutrition for kidney stones",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+    },
+    {
+      "id": "nf-1391",
+      "number": 1391,
+      "title": "Question 1391",
+      "topic": "maternity",
+      "question": [
+        "During a prolonged oxytocin infusion, a patient develops new confusion and a falling serum sodium. Which rare infusion complication should the nurse report urgently?",
+        [
+          "Hypernatremia from free-water loss",
+          "Isolated uterine tachysystole",
+          "Hypoglycemia from an insulin overdose",
+          "Water intoxication with dilutional hyponatremia"
+        ],
+        3,
+        "The antidiuretic effect of oxytocin can promote water retention and dilute sodium."
+      ],
+      "keyIdea": "Oxytocin monitoring includes maternal fluid balance and neurologic changes as well as contractions and fetal status.",
+      "rationales": [
+        "The measured sodium is falling.",
+        "Excessive contractions can occur with oxytocin, but do not explain the sodium trend.",
+        "The stem identifies sodium dilution during oxytocin exposure, not an insulin error.",
+        "The antidiuretic effect of oxytocin can promote water retention and dilute sodium."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q68",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Pitocin prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad"
+    },
+    {
+      "id": "nf-1392",
+      "number": 1392,
+      "title": "Question 1392",
+      "topic": "maternity",
+      "question": [
+        "A patient starting a progestin-only contraceptive pill asks what change in bleeding may occur. Which information is appropriate?",
+        [
+          "Irregular spotting can occur",
+          "Bleeding should occur on the same day each month",
+          "Any spotting confirms the pill has failed",
+          "Bleeding should stop permanently after the first pill"
+        ],
+        0,
+        "Unscheduled bleeding is a recognized pattern during progestin-only contraception."
+      ],
+      "keyIdea": "Counsel about possible changes in bleeding patterns and assess heavy, persistent, or concerning bleeding when indicated.",
+      "rationales": [
+        "Unscheduled bleeding is a recognized pattern during progestin-only contraception.",
+        "A predictable monthly pattern is not assured.",
+        "Spotting alone does not establish pregnancy or loss of effectiveness.",
+        "Immediate permanent amenorrhea is not an expected effect."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q79",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Progestin-only contraception and bleeding patterns",
+          "url": "https://www.cdc.gov/contraception/hcp/usmec/progestin-only-contraceptives.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/contraception/hcp/usmec/progestin-only-contraceptives.html"
+    },
+    {
+      "id": "nf-1393",
+      "number": 1393,
+      "title": "Question 1393",
+      "topic": "leadership",
+      "question": [
+        "A unit wants to change how missed observations are escalated. Which step should the team take before selecting a solution?",
+        [
+          "Require every shift to use the first proposed solution",
+          "Define the problem and measure current practice",
+          "Set a goal before identifying what is failing",
+          "Evaluate the proposed change before it is tested"
+        ],
+        1,
+        "A baseline helps the team understand the gap and judge whether a change improves it."
+      ],
+      "keyIdea": "Planned change starts with understanding how the current process works and which problem the team needs to solve.",
+      "rationales": [
+        "Immediate rollout can lock in a poorly targeted change.",
+        "A baseline helps the team understand the gap and judge whether a change improves it.",
+        "Goals are more meaningful when they address a defined problem.",
+        "Evaluation requires data from implementation or a pilot."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q91",
+      "clinicalReferences": [
+        {
+          "label": "IHI: Model for Improvement, selecting changes",
+          "url": "https://www.ihi.org/library/model-for-improvement/selecting-changes"
+        }
+      ],
+      "reference": "https://www.ihi.org/library/model-for-improvement/selecting-changes"
+    },
+    {
+      "id": "nf-1394",
+      "number": 1394,
+      "title": "Question 1394",
+      "topic": "maternity",
+      "question": [
+        "Which hormone from developing trophoblastic tissue supports the corpus luteum during early pregnancy?",
+        [
+          "Follicle-stimulating hormone",
+          "Antidiuretic hormone",
+          "Human chorionic gonadotropin",
+          "Prolactin"
+        ],
+        2,
+        "Trophoblastic hCG maintains corpus luteum function early in pregnancy."
+      ],
+      "keyIdea": "Early placental tissue produces hCG. One of its roles is maintaining progesterone production by the corpus luteum in early pregnancy.",
+      "rationales": [
+        "FSH is a pituitary hormone that supports follicle development.",
+        "ADH regulates water balance.",
+        "Trophoblastic hCG maintains corpus luteum function early in pregnancy.",
+        "Prolactin supports milk production rather than maintaining the corpus luteum."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q95",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Human chorionic gonadotropin",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK532950/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK532950/"
+    },
+    {
+      "id": "nf-1395",
+      "number": 1395,
+      "title": "Question 1395",
+      "topic": "pharmacology",
+      "question": [
+        "A young adult develops sustained neck twisting and upward eye deviation soon after receiving metoclopramide. Which adverse effect should the nurse recognize?",
+        [
+          "Akathisia",
+          "Orthostatic hypotension",
+          "Tardive dyskinesia",
+          "Acute dystonia"
+        ],
+        3,
+        "Sustained involuntary muscle contractions are an extrapyramidal reaction associated with metoclopramide."
+      ],
+      "keyIdea": "New involuntary posturing after a dopamine-blocking medicine warrants prompt assessment. Airway symptoms make the situation urgent.",
+      "rationales": [
+        "Akathisia primarily causes a distressing urge to move.",
+        "This causes symptoms on standing rather than fixed neck and eye posturing.",
+        "Tardive dyskinesia is generally associated with longer exposure and a different movement pattern.",
+        "Sustained involuntary muscle contractions are an extrapyramidal reaction associated with metoclopramide."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q127",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Metoclopramide prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c143e210-4ce7-44e5-b1e2-bf0e6bfde485"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c143e210-4ce7-44e5-b1e2-bf0e6bfde485"
+    },
+    {
+      "id": "nf-1396",
+      "number": 1396,
+      "title": "Question 1396",
+      "topic": "leadership",
+      "question": [
+        "A nurse asks family caregivers open-ended questions about their experience and analyzes interview transcripts for recurring themes. Which approach is being used?",
+        [
+          "Qualitative research",
+          "Randomized controlled trial",
+          "Case-control study",
+          "Cross-sectional prevalence survey"
+        ],
+        0,
+        "The study analyzes accounts and meanings rather than estimating numerical effects."
+      ],
+      "keyIdea": "The research question determines the method. Open-ended interviews and thematic analysis fit questions about lived experience.",
+      "rationales": [
+        "The study analyzes accounts and meanings rather than estimating numerical effects.",
+        "There is no assigned intervention or random allocation.",
+        "Participants are not grouped by presence or absence of an outcome.",
+        "The aim is to understand experience, not estimate how common a finding is."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q168",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Clinical Nursing Skills, evidence-based practice",
+          "url": "https://assets.openstax.org/oscms-prodcms/media/documents/Clinical-Nursing-Skills-WEB.pdf#page=37"
+        }
+      ],
+      "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/Clinical-Nursing-Skills-WEB.pdf#page=37"
+    },
+    {
+      "id": "nf-1397",
+      "number": 1397,
+      "title": "Question 1397",
+      "topic": "leadership",
+      "question": [
+        "A student needs a source that publishes Cochrane systematic reviews of healthcare interventions. Where should the student start?",
+        [
+          "A hospital incident reporting portal",
+          "The Cochrane Library",
+          "A national formulary",
+          "A clinical trial registry"
+        ],
+        1,
+        "It contains the Cochrane Database of Systematic Reviews."
+      ],
+      "keyIdea": "A systematic review synthesizes several studies using predefined methods. Use a dedicated review database when looking for an evidence synthesis.",
+      "rationales": [
+        "Incident reports provide local safety records rather than systematic reviews.",
+        "It contains the Cochrane Database of Systematic Reviews.",
+        "A formulary helps with medicine use but is not the named review collection.",
+        "A registry documents individual studies rather than publishing Cochrane reviews."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q212",
+      "clinicalReferences": [
+        {
+          "label": "Cochrane: The Cochrane Library",
+          "url": "https://www.cochrane.org/products-and-services/cochrane-library"
+        }
+      ],
+      "reference": "https://www.cochrane.org/products-and-services/cochrane-library"
+    },
+    {
+      "id": "nf-1398",
+      "number": 1398,
+      "title": "Question 1398",
+      "topic": "community",
+      "question": [
+        "A student prepares a contact history for a confirmed rubella case. Which incubation range should the student recognize as typical?",
+        [
+          "1 to 3 days",
+          "4 to 7 days",
+          "12 to 23 days",
+          "6 to 8 weeks"
+        ],
+        2,
+        "CDC describes an average near 17 days and a range of 12 to 23 days."
+      ],
+      "keyIdea": "Incubation is the time from exposure to symptom onset. Use the infection-specific range for a contact history.",
+      "rationales": [
+        "This is shorter than the usual rubella incubation period.",
+        "A single week is shorter than the cited usual range.",
+        "CDC describes an average near 17 days and a range of 12 to 23 days.",
+        "This is substantially longer than the usual incubation range."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q227",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Clinical overview of rubella",
+          "url": "https://www.cdc.gov/rubella/hcp/clinical-overview/"
+        }
+      ],
+      "reference": "https://www.cdc.gov/rubella/hcp/clinical-overview/"
+    },
+    {
+      "id": "nf-1399",
+      "number": 1399,
+      "title": "Question 1399",
+      "topic": "assessment",
+      "question": [
+        "What was the historical Brodie–Trendelenburg bedside test intended to detect when examining varicose veins?",
+        [
+          "Arterial stenosis in the leg",
+          "Acute deep-vein thrombosis",
+          "Peripheral nerve dysfunction",
+          "Venous valve incompetence in the superficial system"
+        ],
+        3,
+        "The historical maneuver used patterns of vein refilling to infer venous reflux."
+      ],
+      "keyIdea": "Know what the historical maneuver assessed. Contemporary assessment of venous reflux uses duplex ultrasound when indicated.",
+      "rationales": [
+        "Arterial perfusion is assessed through different examinations.",
+        "The maneuver was not designed to diagnose a clot.",
+        "It assessed vein filling rather than sensation or motor function.",
+        "The historical maneuver used patterns of vein refilling to infer venous reflux."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q234",
+      "clinicalReferences": [
+        {
+          "label": "Postgraduate Medical Journal: Historical Brodie–Trendelenburg test",
+          "url": "https://pmj.bmj.com/content/postgradmedj/21/231/64.full.pdf#page=3"
+        },
+        {
+          "label": "NICE: Varicose veins diagnosis and management",
+          "url": "https://www.nice.org.uk/guidance/cg168/chapter/recommendations"
+        }
+      ],
+      "reference": "https://pmj.bmj.com/content/postgradmedj/21/231/64.full.pdf#page=3"
+    },
+    {
+      "id": "nf-1400",
+      "number": 1400,
+      "title": "Question 1400",
+      "topic": "maternity",
+      "question": [
+        "Which finding distinguishes a fourth-degree obstetric perineal tear from a third-degree tear?",
+        [
+          "Extension through the anal sphincter into the anorectal lining",
+          "A tear limited to perineal skin",
+          "A tear extending into perineal muscle but sparing the sphincter",
+          "An anal sphincter tear with intact anorectal mucosa"
+        ],
+        0,
+        "Involvement of the anorectal mucosa makes the injury fourth degree."
+      ],
+      "keyIdea": "Classify a perineal tear by the deepest structure involved. A fourth-degree tear extends into the anorectal lining.",
+      "rationales": [
+        "Involvement of the anorectal mucosa makes the injury fourth degree.",
+        "This is a superficial injury.",
+        "This does not reach the anal sphincter.",
+        "This describes a third-degree injury."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q252",
+      "clinicalReferences": [
+        {
+          "label": "RCOG: Third- and fourth-degree perineal tears",
+          "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/care-of-a-third-or-fourth-degree-tear-that-occurred-during-childbirth-also-known-as-obstetric-anal-sphincter-injury-oasi"
+        }
+      ],
+      "reference": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/care-of-a-third-or-fourth-degree-tear-that-occurred-during-childbirth-also-known-as-obstetric-anal-sphincter-injury-oasi"
+    },
+    {
+      "id": "nf-1401",
+      "number": 1401,
+      "title": "Question 1401",
+      "topic": "nutrition",
+      "question": [
+        "A patient with gout asks which beverage change fits the agreed plan to reduce flare risk. Which change should the nurse reinforce?",
+        [
+          "Replace water with sweetened soft drinks",
+          "Replace beer with an unsweetened nonalcoholic drink",
+          "Switch from beer to spirits without reducing alcohol intake",
+          "Avoid low-fat milk and continue drinking beer"
+        ],
+        1,
+        "Limiting alcohol, especially beer, is consistent with gout counseling."
+      ],
+      "keyIdea": "Diet can support gout management. Alcohol and high-fructose beverages are useful targets for individualized counseling.",
+      "rationales": [
+        "High-fructose drinks can increase gout risk.",
+        "Limiting alcohol, especially beer, is consistent with gout counseling.",
+        "Alcohol reduction is the relevant change.",
+        "Avoiding low-fat milk does not address the agreed alcohol reduction."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q254",
+      "clinicalReferences": [
+        {
+          "label": "American College of Rheumatology: Gout",
+          "url": "https://rheumatology.org/Portals/0/Files/Gout-Fact-Sheet.pdf"
+        }
+      ],
+      "reference": "https://rheumatology.org/Portals/0/Files/Gout-Fact-Sheet.pdf"
+    },
+    {
+      "id": "nf-1402",
+      "number": 1402,
+      "title": "Question 1402",
+      "topic": "community",
+      "question": [
+        "Which exposure best illustrates how seasonal influenza commonly spreads between people?",
+        [
+          "Receiving a blood transfusion",
+          "Eating food prepared by an infected person",
+          "Breathing in respiratory particles released by someone who is coughing nearby",
+          "Being bitten by an insect"
+        ],
+        2,
+        "Respiratory particles transmit influenza when an infected person coughs, sneezes or talks."
+      ],
+      "keyIdea": "Respiratory exposure is the focus of routine influenza prevention. Use the facility’s current transmission precautions and hand hygiene guidance.",
+      "rationales": [
+        "Blood transfusion is not the usual route of seasonal influenza transmission.",
+        "Influenza is primarily a respiratory infection rather than a foodborne illness.",
+        "Respiratory particles transmit influenza when an infected person coughs, sneezes or talks.",
+        "Influenza does not depend on an insect vector."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q269",
+      "clinicalReferences": [
+        {
+          "label": "CDC: How flu spreads",
+          "url": "https://www.cdc.gov/flu/spread/index.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/flu/spread/index.html"
+    },
+    {
+      "id": "nf-1403",
+      "number": 1403,
+      "title": "Question 1403",
+      "topic": "medical",
+      "question": [
+        "Which symptom in a patient with urinary complaints most strongly suggests a cystocele?",
+        [
+          "Sudden flank pain radiating toward the groin",
+          "Fever with new unilateral flank pain",
+          "Burning on urination without a bulge",
+          "A vaginal bulge or pressure that is more noticeable when standing or straining"
+        ],
+        3,
+        "A cystocele occurs when the bladder bulges into the anterior vaginal wall."
+      ],
+      "keyIdea": "A cystocele may cause a vaginal bulge, pressure, or difficulty emptying the bladder. The structural symptom helps distinguish it from other urinary conditions.",
+      "rationales": [
+        "This pattern better suggests a ureteric stone.",
+        "This raises concern for upper urinary infection.",
+        "Dysuria alone does not identify an anterior vaginal wall prolapse.",
+        "A cystocele occurs when the bladder bulges into the anterior vaginal wall."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q277",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Cystocele",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/cystocele"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/urologic-diseases/cystocele"
+    },
+    {
+      "id": "nf-1404",
+      "number": 1404,
+      "title": "Question 1404",
+      "topic": "maternity",
+      "question": [
+        "A pregnant patient without known diabetes asks when routine gestational diabetes screening is usually offered. Which time window is appropriate?",
+        [
+          "24 to 28 weeks of gestation",
+          "Before an intrauterine pregnancy is confirmed",
+          "At 34 to 36 weeks for all patients",
+          "Only after delivery"
+        ],
+        0,
+        "That is the usual routine screening window in the cited guidance."
+      ],
+      "keyIdea": "Routine screening generally occurs at 24 to 28 weeks. Early evaluation may be indicated when the patient has risk factors for previously unrecognized diabetes.",
+      "rationales": [
+        "That is the usual routine screening window in the cited guidance.",
+        "Routine gestational screening occurs later, although early assessment may be indicated for some patients.",
+        "That delays routine screening beyond the usual window.",
+        "Postpartum testing serves a different purpose."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q320",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Tests and diagnosis for gestational diabetes",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/tests-diagnosis"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/tests-diagnosis"
+    },
+    {
+      "id": "nf-1405",
+      "number": 1405,
+      "title": "Question 1405",
+      "topic": "pediatric",
+      "question": [
+        "A family says a child with ADHD misses multi-step instructions at school. Which support should the nurse help the family discuss with the school?",
+        [
+          "Give all instructions once at the beginning of the day",
+          "Break assignments into short steps and provide clear feedback",
+          "Remove every classroom break",
+          "Change schools before trying classroom supports"
+        ],
+        1,
+        "Specific, individualized classroom supports can make tasks easier to follow."
+      ],
+      "keyIdea": "Choose supports around the child’s functional needs and review how well they work with the family and school.",
+      "rationales": [
+        "Long verbal instructions can be difficult to retain.",
+        "Specific, individualized classroom supports can make tasks easier to follow.",
+        "Planned breaks may support attention and self-regulation.",
+        "School transfer is not the first practical response to this concern."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q334",
+      "clinicalReferences": [
+        {
+          "label": "CDC: ADHD in the classroom",
+          "url": "https://www.cdc.gov/adhd/treatment/classroom.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/adhd/treatment/classroom.html"
+    },
+    {
+      "id": "nf-1406",
+      "number": 1406,
+      "title": "Question 1406",
+      "topic": "leadership",
+      "question": [
+        "Which combination best describes evidence-based nursing practice?",
+        [
+          "Research findings alone",
+          "The most experienced clinician’s judgment alone",
+          "Best available evidence, clinical expertise, and the patient’s values and preferences",
+          "The patient’s preference and a unit habit alone"
+        ],
+        2,
+        "Evidence-based practice integrates research with professional judgment and what matters to the patient."
+      ],
+      "keyIdea": "Apply research evidence to the patient’s situation using clinical expertise and shared decision-making.",
+      "rationales": [
+        "Research findings still need clinical interpretation and patient input.",
+        "Experience is one component of the decision.",
+        "Evidence-based practice integrates research with professional judgment and what matters to the patient.",
+        "Usual practice is not a substitute for examining the evidence."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q343",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Clinical Nursing Skills, evidence-based practice",
+          "url": "https://assets.openstax.org/oscms-prodcms/media/documents/Clinical-Nursing-Skills-WEB.pdf#page=37"
+        }
+      ],
+      "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/Clinical-Nursing-Skills-WEB.pdf#page=37"
+    },
+    {
+      "id": "nf-1407",
+      "number": 1407,
+      "title": "Question 1407",
+      "topic": "fundamentals",
+      "question": [
+        "What baseline output can a nurse explain to a patient with a functioning transverse colostomy after bowel activity has returned?",
+        [
+          "Consistently hard, dry pellets",
+          "Clear urine-like fluid",
+          "No output in the long term",
+          "Loose to soft or pasty stool, depending on the segment and the patient"
+        ],
+        3,
+        "More water remains in stool from a transverse stoma than from a more distal colostomy."
+      ],
+      "keyIdea": "The amount of colon upstream of the stoma affects how much water is absorbed. Establish the patient's baseline and investigate an abrupt change.",
+      "rationales": [
+        "This is not the expected teaching baseline for a transverse stoma.",
+        "The stoma drains stool rather than urine.",
+        "A functioning colostomy normally produces output after bowel function returns.",
+        "More water remains in stool from a transverse stoma than from a more distal colostomy."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q358",
+      "clinicalReferences": [
+        {
+          "label": "American Cancer Society: Types of colostomies",
+          "url": "https://www.cancer.org/cancer/managing-cancer/treatment-types/surgery/ostomies/colostomy/types-of-colostomies.html"
+        }
+      ],
+      "reference": "https://www.cancer.org/cancer/managing-cancer/treatment-types/surgery/ostomies/colostomy/types-of-colostomies.html"
+    },
+    {
+      "id": "nf-1408",
+      "number": 1408,
+      "title": "Question 1408",
+      "topic": "fundamentals",
+      "question": [
+        "A patient has an ascending colostomy. Which baseline consistency should the nurse anticipate once bowel function has returned?",
+        [
+          "Usually liquid or loose stool",
+          "Firm and formed stool in every pouch",
+          "Urine mixed with mucus as the normal output",
+          "Only flatus with no stool after recovery"
+        ],
+        0,
+        "The stool exits early in the colon before much water has been absorbed."
+      ],
+      "keyIdea": "A proximal colostomy generally has looser output. Output and hydration should still be monitored against the patient's baseline.",
+      "rationales": [
+        "The stool exits early in the colon before much water has been absorbed.",
+        "A more distal colostomy is more likely to produce formed stool.",
+        "An ascending colostomy is part of the bowel, not the urinary tract.",
+        "Gas without stool indefinitely is not expected from a functioning colostomy."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q359",
+      "clinicalReferences": [
+        {
+          "label": "American Cancer Society: Types of colostomies",
+          "url": "https://www.cancer.org/cancer/managing-cancer/treatment-types/surgery/ostomies/colostomy/types-of-colostomies.html"
+        }
+      ],
+      "reference": "https://www.cancer.org/cancer/managing-cancer/treatment-types/surgery/ostomies/colostomy/types-of-colostomies.html"
+    },
+    {
+      "id": "nf-1409",
+      "number": 1409,
+      "title": "Question 1409",
+      "topic": "leadership",
+      "question": [
+        "A nurse records five waiting times of 8, 12, 13, 16 and 21 minutes. What is the range?",
+        [
+          "8 minutes",
+          "13 minutes",
+          "12 minutes",
+          "21 minutes"
+        ],
+        1,
+        "Subtract the smallest observation, 8, from the largest, 21."
+      ],
+      "keyIdea": "The range is the difference between the largest and smallest values. It describes spread, while the mean and median describe central tendency.",
+      "rationales": [
+        "This is the smallest observation.",
+        "Subtract the smallest observation, 8, from the largest, 21.",
+        "This is a recorded value rather than the spread.",
+        "This is the largest observation."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q380",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Measures of variation",
+          "url": "https://openstax.org/books/principles-data-science/pages/3-2-measures-of-variation"
+        }
+      ],
+      "reference": "https://openstax.org/books/principles-data-science/pages/3-2-measures-of-variation"
+    },
+    {
+      "id": "nf-1410",
+      "number": 1410,
+      "title": "Question 1410",
+      "topic": "pediatric",
+      "question": [
+        "A school nurse is reviewing possible consequences of chronic neglect. Which finding is primarily emotional or psychosocial?",
+        [
+          "Poorly fitting shoes",
+          "Untreated dental decay",
+          "Persistent social withdrawal",
+          "Declining weight gain"
+        ],
+        2,
+        "Withdrawal may be an emotional or social sign and warrants assessment in context."
+      ],
+      "keyIdea": "A psychosocial change is a cue to assess support and safety. It should be interpreted alongside other observations and explanations.",
+      "rationales": [
+        "This concerns clothing or physical care.",
+        "This is a physical health finding.",
+        "Withdrawal may be an emotional or social sign and warrants assessment in context.",
+        "This is a growth finding that may have several causes."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q407",
+      "clinicalReferences": [
+        {
+          "label": "NICE: Recognizing possible child maltreatment",
+          "url": "https://www.nice.org.uk/guidance/cg89/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg89/chapter/Recommendations"
+    },
+    {
+      "id": "nf-1411",
+      "number": 1411,
+      "title": "Question 1411",
+      "topic": "pediatric",
+      "question": [
+        "Which documented finding would most directly raise concern about a child’s unmet physical care needs?",
+        [
+          "Reluctance to speak during an unfamiliar exam",
+          "Preference for individual rather than group play",
+          "Low confidence when answering a school question",
+          "Repeated hunger with faltering growth and no identified medical explanation after assessment"
+        ],
+        3,
+        "A repeated pattern of unmet nutrition needs warrants a safeguarding assessment."
+      ],
+      "keyIdea": "Document patterns objectively, consider medical and social explanations, and follow the appropriate safeguarding pathway.",
+      "rationales": [
+        "This isolated reaction does not identify unmet physical care.",
+        "Play preference by itself is not evidence of neglect.",
+        "This is a psychosocial observation and is not specific to physical care.",
+        "A repeated pattern of unmet nutrition needs warrants a safeguarding assessment."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q408",
+      "clinicalReferences": [
+        {
+          "label": "NICE: Recognizing possible child maltreatment",
+          "url": "https://www.nice.org.uk/guidance/cg89/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg89/chapter/Recommendations"
+    },
+    {
+      "id": "nf-1412",
+      "number": 1412,
+      "title": "Question 1412",
+      "topic": "leadership",
+      "question": [
+        "A newly formed improvement team argues about who should lead and how to divide the work. Which Tuckman stage best fits this behavior?",
+        [
+          "Storming",
+          "Forming",
+          "Norming",
+          "Performing"
+        ],
+        0,
+        "Disagreement over roles and approach is characteristic of storming."
+      ],
+      "keyIdea": "In the Tuckman model, conflict about roles often becomes visible in storming. Teams may move back and forth between stages.",
+      "rationales": [
+        "Disagreement over roles and approach is characteristic of storming.",
+        "Forming typically involves first introductions and establishing purpose.",
+        "Norming involves growing agreement on roles and ways of working.",
+        "Performing emphasizes effective work toward the shared goal."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q442",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Stages of work group development",
+          "url": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations"
+        }
+      ],
+      "reference": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations"
+    },
+    {
+      "id": "nf-1413",
+      "number": 1413,
+      "title": "Question 1413",
+      "topic": "leadership",
+      "question": [
+        "A team has begun to agree on how to share its workload and members now give each other constructive feedback. Which stage best fits?",
+        [
+          "Storming",
+          "Norming",
+          "Forming",
+          "Adjourning"
+        ],
+        1,
+        "The team is developing shared expectations and cohesion."
+      ],
+      "keyIdea": "Shared working agreements and increased cohesion are characteristic of norming.",
+      "rationales": [
+        "Storming is more marked by disagreement over roles and process.",
+        "The team is developing shared expectations and cohesion.",
+        "Forming is the initial orientation stage.",
+        "Adjourning occurs as the team finishes and disbands."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q443",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Stages of work group development",
+          "url": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations"
+        }
+      ],
+      "reference": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations"
+    },
+    {
+      "id": "nf-1414",
+      "number": 1414,
+      "title": "Question 1414",
+      "topic": "leadership",
+      "question": [
+        "Which change most clearly shows movement from storming toward norming?",
+        [
+          "Members begin arguing about who should be in charge",
+          "Members introduce themselves for the first time",
+          "Members turn disagreements into agreed roles and working rules",
+          "Members hand in their final report and disband"
+        ],
+        2,
+        "Resolving role conflict by developing shared expectations signals the transition."
+      ],
+      "keyIdea": "The transition involves a practical agreement on how the team will work and manage differences.",
+      "rationales": [
+        "This signals emerging storming rather than progress beyond it.",
+        "This is characteristic of forming.",
+        "Resolving role conflict by developing shared expectations signals the transition.",
+        "This represents closing the work rather than resolving early conflict."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q444",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Stages of work group development",
+          "url": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations"
+        }
+      ],
+      "reference": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations"
+    },
+    {
+      "id": "nf-1415",
+      "number": 1415,
+      "title": "Question 1415",
+      "topic": "leadership",
+      "question": [
+        "At the first meeting of a new ward safety group, members introduce themselves, learn the goal and ask what is expected. Which stage is illustrated?",
+        [
+          "Storming",
+          "Norming",
+          "Performing",
+          "Forming"
+        ],
+        3,
+        "The early stage centers on orientation and understanding the group’s purpose."
+      ],
+      "keyIdea": "Look for initial orientation and uncertainty about roles when identifying forming.",
+      "rationales": [
+        "Storming would involve emerging competition or disagreement.",
+        "Agreement on stable norms usually develops after initial orientation.",
+        "Performing involves effective joint work toward the outcome.",
+        "The early stage centers on orientation and understanding the group’s purpose."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q445b",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Stages of work group development",
+          "url": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations"
+        }
+      ],
+      "reference": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations"
+    },
+    {
+      "id": "nf-1416",
+      "number": 1416,
+      "title": "Question 1416",
+      "topic": "emergency",
+      "question": [
+        "Where should the rescuer place the heel of the first hand for adult chest compressions during CPR?",
+        [
+          "In the center of the chest over the lower half of the sternum",
+          "At the tip of the xiphoid process",
+          "Over the left nipple",
+          "On the upper sternum near the collarbones"
+        ],
+        0,
+        "This is the recommended sternal target for adult compressions."
+      ],
+      "keyIdea": "Use the sternal landmark for hand position. Compression rate, depth, and recoil are separate elements of high-quality CPR.",
+      "rationales": [
+        "This is the recommended sternal target for adult compressions.",
+        "Pressure over the xiphoid places the hands too low.",
+        "The target is the sternum rather than the lateral chest.",
+        "This position is higher than the recommended target."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q482",
+      "clinicalReferences": [
+        {
+          "label": "American Heart Association: 2025 adult basic life support",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support-"
+        }
+      ],
+      "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support-"
+    },
+    {
+      "id": "nf-1417",
+      "number": 1417,
+      "title": "Question 1417",
+      "topic": "leadership",
+      "question": [
+        "A screening test correctly identifies 80 of 100 people who are known to have the condition. The other 20 test negative. What is the sensitivity?",
+        [
+          "20%",
+          "80%",
+          "100%",
+          "Cannot be calculated without people who do not have the condition"
+        ],
+        1,
+        "Sensitivity is the proportion of people with the condition who test positive."
+      ],
+      "keyIdea": "Sensitivity asks how often a test detects a condition when the condition is present. False negatives lower sensitivity.",
+      "rationales": [
+        "That is the false-negative proportion among affected people.",
+        "Sensitivity is the proportion of people with the condition who test positive.",
+        "Twenty affected people were missed.",
+        "People without the condition are needed to calculate specificity, not sensitivity."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q497",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Sensitivity and specificity",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK611900/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK611900/"
+    },
+    {
+      "id": "nf-1418",
+      "number": 1418,
+      "title": "Question 1418",
+      "topic": "community",
+      "question": [
+        "Which advantage is specific to assessing a patient during a home nursing visit rather than relying on an office interview alone?",
+        [
+          "The nurse can assess more patients in the same time",
+          "The visit removes the need to ask about patient preferences",
+          "The nurse can observe real barriers to carrying out the care plan",
+          "The nurse can assume all recommended household changes are possible"
+        ],
+        2,
+        "Seeing the home can reveal practical obstacles the patient may not think to describe."
+      ],
+      "keyIdea": "Direct observation can reveal how equipment, access, and household resources affect a care plan.",
+      "rationales": [
+        "Travel typically limits the number of visits.",
+        "The patient’s preferences remain central to planning.",
+        "Seeing the home can reveal practical obstacles the patient may not think to describe.",
+        "The visit helps determine what is feasible instead of relying on assumptions."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q498",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Family health nursing and home visits",
+          "url": "https://openstax.org/books/population-health/pages/28-3-family-health-nursing"
+        }
+      ],
+      "reference": "https://openstax.org/books/population-health/pages/28-3-family-health-nursing"
+    },
+    {
+      "id": "nf-1419",
+      "number": 1419,
+      "title": "Question 1419",
+      "topic": "community",
+      "question": [
+        "With a family’s agreement, which encounter best lets the nurse observe how relatives share daily caregiving tasks in their usual setting?",
+        [
+          "A brief telephone reminder",
+          "A group health lecture",
+          "A chart review only",
+          "A home visit"
+        ],
+        3,
+        "A home visit provides context for how caregiving is actually organized."
+      ],
+      "keyIdea": "Choose the assessment setting based on what needs to be observed. Consent and respect for privacy still apply in the home.",
+      "rationales": [
+        "A reminder does not allow direct observation of daily tasks.",
+        "A lecture does not show how one household shares care.",
+        "Documentation may describe roles but cannot show interactions in the home.",
+        "A home visit provides context for how caregiving is actually organized."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q499",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Family health nursing and home visits",
+          "url": "https://openstax.org/books/population-health/pages/28-3-family-health-nursing"
+        }
+      ],
+      "reference": "https://openstax.org/books/population-health/pages/28-3-family-health-nursing"
+    },
+    {
+      "id": "nf-1420",
+      "number": 1420,
+      "title": "Question 1420",
+      "topic": "community",
+      "question": [
+        "Which outcome best indicates that a community-organizing initiative is building local ownership?",
+        [
+          "Residents choose a priority and lead parts of the plan to address it",
+          "Staff select the priority and inform residents after launch",
+          "The clinic collects attendance figures but never asks residents for input",
+          "An outside team manages every activity and excludes local groups"
+        ],
+        0,
+        "Local participation in decisions and implementation demonstrates ownership."
+      ],
+      "keyIdea": "Community organizing helps people identify their own priority and participate in a shared solution.",
+      "rationales": [
+        "Local participation in decisions and implementation demonstrates ownership.",
+        "Informing residents offers little decision-making participation.",
+        "Attendance alone does not show ownership.",
+        "Excluding residents prevents local leadership."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q501",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Population health assessment and community organizing",
+          "url": "https://openstax.org/books/population-health/pages/a-assessment-tools"
+        }
+      ],
+      "reference": "https://openstax.org/books/population-health/pages/a-assessment-tools"
+    },
+    {
+      "id": "nf-1421",
+      "number": 1421,
+      "title": "Question 1421",
+      "topic": "medical",
+      "question": [
+        "A witnessed seizure begins with a focal warning, followed by impaired responsiveness and repetitive lip movements. Under current ILAE terminology, what is the best classification if impaired consciousness is established?",
+        [
+          "Focal seizure with preserved consciousness",
+          "Focal seizure with impaired consciousness",
+          "Generalized absence seizure",
+          "Generalized tonic seizure"
+        ],
+        1,
+        "The described focal onset and affected consciousness support this classification."
+      ],
+      "keyIdea": "Use onset and consciousness to classify a focal seizure when those features can be determined. Document the observed sequence rather than relying on older labels.",
+      "rationales": [
+        "The observed impairment argues against preserved consciousness.",
+        "The described focal onset and affected consciousness support this classification.",
+        "The localized onset history favors a focal event.",
+        "There is no described generalized sustained stiffening."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q510",
+      "clinicalReferences": [
+        {
+          "label": "ILAE: Updated classification of epileptic seizures",
+          "url": "https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf"
+        }
+      ],
+      "reference": "https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf"
+    },
+    {
+      "id": "nf-1422",
+      "number": 1422,
+      "title": "Question 1422",
+      "topic": "medical",
+      "question": [
+        "During a seizure, a patient’s arms become rigid and remain stiff for several seconds without rhythmic jerking. How should the nurse describe this motor finding?",
+        [
+          "Clonic jerking",
+          "Atonic loss of tone",
+          "Tonic stiffening",
+          "Myoclonic jerks"
+        ],
+        2,
+        "A tonic manifestation is a sustained increase in muscle contraction."
+      ],
+      "keyIdea": "Motor descriptions help distinguish seizure manifestations. Sustained stiffening and rhythmic jerking describe different movements.",
+      "rationales": [
+        "Clonic movement consists of repeated rhythmic jerks.",
+        "An atonic manifestation involves a sudden reduction in muscle tone.",
+        "A tonic manifestation is a sustained increase in muscle contraction.",
+        "Myoclonic movements are brief shock-like jerks."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q512",
+      "clinicalReferences": [
+        {
+          "label": "ILAE: Updated classification of epileptic seizures",
+          "url": "https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf"
+        }
+      ],
+      "reference": "https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf"
+    },
+    {
+      "id": "nf-1423",
+      "number": 1423,
+      "title": "Question 1423",
+      "topic": "emergency",
+      "question": [
+        "A ventilated patient with acute brain injury remains unresponsive while receiving neuromuscular blockade. What helps the team determine whether ongoing seizures are present despite no visible movements?",
+        [
+          "Pulse oximetry alone",
+          "Observation for limb jerks alone",
+          "A single temperature measurement",
+          "Continuous EEG when indicated by the critical care team"
+        ],
+        3,
+        "Neuromuscular blockade can mask movement while seizures continue electrically."
+      ],
+      "keyIdea": "When movement is pharmacologically suppressed, the absence of jerks cannot exclude ongoing seizure activity. EEG can detect electrical events.",
+      "rationales": [
+        "Oxygen saturation does not measure cortical electrical activity.",
+        "Paralysis can prevent visible jerks.",
+        "Temperature does not establish whether an electrographic seizure is occurring.",
+        "Neuromuscular blockade can mask movement while seizures continue electrically."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q514",
+      "clinicalReferences": [
+        {
+          "label": "ACNS: Indications for continuous EEG in critical illness",
+          "url": "https://www.acns.org/UserFiles/file/Consensus_Statement_on_Continuous_EEG_in.1.pdf"
+        }
+      ],
+      "reference": "https://www.acns.org/UserFiles/file/Consensus_Statement_on_Continuous_EEG_in.1.pdf"
+    },
+    {
+      "id": "nf-1424",
+      "number": 1424,
+      "title": "Question 1424",
+      "topic": "medical",
+      "question": [
+        "A patient becomes unresponsive, stiffens, and then has rhythmic limb jerking. How should the nurse describe the observed sequence?",
+        [
+          "Tonic phase followed by a clonic phase",
+          "Clonic phase followed by an atonic phase",
+          "A tonic phase only",
+          "An absence episode without motor changes"
+        ],
+        0,
+        "Stiffening is tonic and repeated rhythmic jerking is clonic."
+      ],
+      "keyIdea": "Describe the chronology of observed signs. The tonic–clonic sequence alone does not establish whether the seizure started focally or was generalized from onset.",
+      "rationales": [
+        "Stiffening is tonic and repeated rhythmic jerking is clonic.",
+        "The observed sequence starts with stiffening, not jerking or loss of tone.",
+        "The subsequent rhythmic jerking also needs to be documented.",
+        "The witnessed motor changes are prominent."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q515",
+      "clinicalReferences": [
+        {
+          "label": "ILAE: Updated classification of epileptic seizures",
+          "url": "https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf"
+        }
+      ],
+      "reference": "https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf"
+    },
+    {
+      "id": "nf-1425",
+      "number": 1425,
+      "title": "Question 1425",
+      "topic": "leadership",
+      "question": [
+        "A ward measures burnout in one group of nurses before a schedule change and measures the same group again eight weeks later. There is no comparison group. What is the design?",
+        [
+          "Randomized controlled trial",
+          "One-group pretest–posttest design",
+          "Case-control study",
+          "Cross-sectional study"
+        ],
+        1,
+        "The same group is assessed before and after an intervention without a separate control group."
+      ],
+      "keyIdea": "A single-group before-and-after study can detect change but cannot confidently attribute it to the intervention alone.",
+      "rationales": [
+        "There is neither random allocation nor a comparison group.",
+        "The same group is assessed before and after an intervention without a separate control group.",
+        "Participants are not sampled based on outcome status.",
+        "The same group is measured at two time points rather than once."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q536",
+      "clinicalReferences": [
+        {
+          "label": "AHRQ: Research design terminology and evidence tables",
+          "url": "https://effectivehealthcare.ahrq.gov/sites/default/files/pdf/public-reporting-quality-improvement_research.pdf#page=298"
+        }
+      ],
+      "reference": "https://effectivehealthcare.ahrq.gov/sites/default/files/pdf/public-reporting-quality-improvement_research.pdf#page=298"
+    },
+    {
+      "id": "nf-1426",
+      "number": 1426,
+      "title": "Question 1426",
+      "topic": "leadership",
+      "question": [
+        "After a trial of a new roster, the manager finds that missed breaks decreased but overtime increased. Which response best illustrates iterative decision-making?",
+        [
+          "Keep the initial roster regardless of results",
+          "Change the goal to match the original plan",
+          "Review both measures, revise the roster, and test it again",
+          "End measurement after any single improvement"
+        ],
+        2,
+        "Iteration uses results from one cycle to refine the next decision."
+      ],
+      "keyIdea": "A decision can be revisited as evidence develops. Track intended outcomes and unintended effects before making the next adjustment.",
+      "rationales": [
+        "This ignores information learned during the trial.",
+        "The findings should inform revision rather than be explained away by moving the target.",
+        "Iteration uses results from one cycle to refine the next decision.",
+        "One improved measure can hide adverse effects elsewhere."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q538",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Managerial decision-making",
+          "url": "https://openstax.org/books/principles-management/pages/2-summary-of-learning-outcomes"
+        }
+      ],
+      "reference": "https://openstax.org/books/principles-management/pages/2-summary-of-learning-outcomes"
+    },
+    {
+      "id": "nf-1427",
+      "number": 1427,
+      "title": "Question 1427",
+      "topic": "assessment",
+      "question": [
+        "What is an appropriate starting position when a nurse trained in jugular venous pressure assessment cannot see the venous pulsation with the patient supine?",
+        [
+          "Keep the patient fully flat for every measurement",
+          "Seat every patient upright at exactly 90 degrees",
+          "Lower the head of the bed below the patient’s feet",
+          "Raise the head of the bed to about 30 to 45 degrees and adjust until the pulsation can be seen"
+        ],
+        3,
+        "A semirecumbent start is common, and the angle is adjusted for visibility."
+      ],
+      "keyIdea": "Position the patient so the top of the venous pulsation is visible. The ideal angle varies with the patient’s venous pressure.",
+      "rationales": [
+        "The top of the venous column may be difficult to see at that angle.",
+        "A fixed upright angle can make pulsations disappear below view.",
+        "This is not a routine starting position and may distort assessment.",
+        "A semirecumbent start is common, and the angle is adjusted for visibility."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q544",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Jugular venous pressure positioning",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK526097/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK526097/"
+    },
+    {
+      "id": "nf-1428",
+      "number": 1428,
+      "title": "Question 1428",
+      "topic": "maternity",
+      "question": [
+        "One uterine contraction starts at 09:00 and the next starts at 09:03. How often are the contractions occurring?",
+        [
+          "Every 3 minutes",
+          "Every 1 minute",
+          "Every 6 minutes",
+          "Duration cannot be timed from these data, so frequency cannot be described"
+        ],
+        0,
+        "The interval is measured from the beginning of one contraction to the beginning of the next."
+      ],
+      "keyIdea": "For contraction spacing use start to start. A labor chart may also record the number of contractions in a defined time window.",
+      "rationales": [
+        "The interval is measured from the beginning of one contraction to the beginning of the next.",
+        "That value does not match the start-to-start interval.",
+        "Only one start-to-start interval was measured.",
+        "The two start times are sufficient to determine the interval."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q545",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Fetal heart rate and contraction patterns",
+          "url": "https://openstax.org/books/maternal-newborn-nursing/pages/16-1-basic-terms-of-fetal-heart-rate-and-contraction-patterns"
+        }
+      ],
+      "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/16-1-basic-terms-of-fetal-heart-rate-and-contraction-patterns"
+    },
+    {
+      "id": "nf-1429",
+      "number": 1429,
+      "title": "Question 1429",
+      "topic": "maternity",
+      "question": [
+        "A uterine contraction starts at 10:14:20 and ends at 10:15:05. What duration should the nurse document?",
+        [
+          "25 seconds",
+          "45 seconds",
+          "60 seconds",
+          "The duration requires the start time of the next contraction"
+        ],
+        1,
+        "Duration is the elapsed time from the beginning to the end of the same contraction."
+      ],
+      "keyIdea": "Duration describes how long one contraction lasts. Time from its onset until it relaxes.",
+      "rationales": [
+        "This does not account for the full interval across the minute boundary.",
+        "Duration is the elapsed time from the beginning to the end of the same contraction.",
+        "The clock passing into a new minute does not make the interval a full minute.",
+        "That additional start time is used to determine spacing, not duration."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q546",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Fetal heart rate and contraction patterns",
+          "url": "https://openstax.org/books/maternal-newborn-nursing/pages/16-1-basic-terms-of-fetal-heart-rate-and-contraction-patterns"
+        }
+      ],
+      "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/16-1-basic-terms-of-fetal-heart-rate-and-contraction-patterns"
+    },
+    {
+      "id": "nf-1430",
+      "number": 1430,
+      "title": "Question 1430",
+      "topic": "leadership",
+      "question": [
+        "An adult without decision-making capacity needs immediate lifesaving surgery. Delay would be dangerous, no surrogate can be reached, and no relevant advance refusal is known. What should the nurse support?",
+        [
+          "Wait until the closest relative arrives before escalating",
+          "Sign the consent as the patient’s surrogate",
+          "Escalate immediately so the treating team can apply the emergency consent process and document the circumstances",
+          "Ask another patient to act as a witness and give consent"
+        ],
+        2,
+        "Urgent treatment can proceed under the applicable emergency process when the required conditions are met."
+      ],
+      "keyIdea": "Emergency consent requires urgency, impaired decision-making capacity, and lack of an available authorized decision-maker. Follow applicable law and the facility process.",
+      "rationales": [
+        "A delay may cause serious harm when the process permits urgent treatment.",
+        "A nurse does not acquire surrogate authority by being present.",
+        "Urgent treatment can proceed under the applicable emergency process when the required conditions are met.",
+        "A witness cannot supply legal consent for an unrelated patient."
+      ],
+      "pdfSource": "EMS.docx, Q5",
+      "clinicalReferences": [
+        {
+          "label": "AMA: Informed consent and emergencies",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        }
+      ],
+      "reference": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+    },
+    {
+      "id": "nf-1431",
+      "number": 1431,
+      "title": "Question 1431",
+      "topic": "assessment",
+      "question": [
+        "Which color distinction is most often affected in inherited color vision deficiency?",
+        [
+          "Blue versus yellow",
+          "Black versus white",
+          "Any light versus darkness",
+          "Red versus green"
+        ],
+        3,
+        "Red–green deficiency is the most common type."
+      ],
+      "keyIdea": "People with color vision deficiency may need labels or patterns in addition to color to identify equipment or information reliably.",
+      "rationales": [
+        "Blue–yellow deficiency occurs less commonly.",
+        "Complete color vision loss is much rarer.",
+        "Light perception is different from distinguishing colors.",
+        "Red–green deficiency is the most common type."
+      ],
+      "pdfSource": "EMS.docx, Q11",
+      "clinicalReferences": [
+        {
+          "label": "National Eye Institute: Types of color vision deficiency",
+          "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency"
+        }
+      ],
+      "reference": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency"
+    },
+    {
+      "id": "nf-1432",
+      "number": 1432,
+      "title": "Question 1432",
+      "topic": "pharmacology",
+      "question": [
+        "A patient with open-angle glaucoma has been prescribed pilocarpine eye drops. What is the intended effect?",
+        [
+          "Lower intraocular pressure by improving aqueous outflow",
+          "Dilate the pupil for a retinal exam",
+          "Provide local anesthesia of the cornea",
+          "Treat a bacterial eye infection"
+        ],
+        0,
+        "Pilocarpine’s miotic action can increase outflow through the trabecular pathway."
+      ],
+      "keyIdea": "In glaucoma, prescribed medication may lower pressure by reducing aqueous production or increasing outflow. Pilocarpine is a miotic that improves outflow.",
+      "rationales": [
+        "Pilocarpine’s miotic action can increase outflow through the trabecular pathway.",
+        "Pilocarpine constricts the pupil.",
+        "Pilocarpine is not an ophthalmic anesthetic.",
+        "Pilocarpine is not an antibiotic."
+      ],
+      "pdfSource": "EMS.docx, Q12",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Pilocarpine ophthalmic prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93e37b61-7b90-4740-b0b4-17d39d3b03f6"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93e37b61-7b90-4740-b0b4-17d39d3b03f6"
+    },
+    {
+      "id": "nf-1433",
+      "number": 1433,
+      "title": "Question 1433",
+      "topic": "pharmacology",
+      "question": [
+        "An authorized prescriber orders an antiemetic once at 08:00 before a planned procedure. Which type of medication order is this?",
+        [
+          "STAT order",
+          "Scheduled one-time order",
+          "PRN order",
+          "Recurring order"
+        ],
+        1,
+        "It authorizes one administration at a specified time."
+      ],
+      "keyIdea": "Read the frequency, timing, and number of doses together. A one-time order ends after the specified dose.",
+      "rationales": [
+        "STAT denotes administration without routine delay rather than a scheduled future time.",
+        "It authorizes one administration at a specified time.",
+        "A PRN order is given when stated conditions are met.",
+        "This order does not authorize subsequent doses."
+      ],
+      "pdfSource": "EMS.docx, Q19",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Medication order types",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration"
+    },
+    {
+      "id": "nf-1434",
+      "number": 1434,
+      "title": "Question 1434",
+      "topic": "pharmacology",
+      "question": [
+        "A patient taking oral tetracycline hydrochloride asks whether to take each capsule with milk. Which response is appropriate?",
+        [
+          "Take each capsule with milk to improve absorption",
+          "Crush the capsule into yogurt to avoid the interaction",
+          "Milk can reduce absorption, so follow the product’s timing and administration instructions",
+          "Double the next dose if the medicine was taken with milk"
+        ],
+        2,
+        "Calcium-containing dairy can interfere with absorption of this specific medicine."
+      ],
+      "keyIdea": "Check food and mineral interactions for the specific antibiotic and formulation. Ask the pharmacist if the patient needs help arranging doses around meals.",
+      "rationales": [
+        "Milk has the opposite effect on this product.",
+        "Yogurt still contains calcium and the alteration is unverified.",
+        "Calcium-containing dairy can interfere with absorption of this specific medicine.",
+        "Doubling an unverified dose can cause harm."
+      ],
+      "pdfSource": "EMS.docx, Q20",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Tetracycline hydrochloride capsules",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=edf54a38-41a7-42ec-a05f-46ab20cb6fc3"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=edf54a38-41a7-42ec-a05f-46ab20cb6fc3"
+    },
+    {
+      "id": "nf-1435",
+      "number": 1435,
+      "title": "Question 1435",
+      "topic": "leadership",
+      "question": [
+        "In an approved trial with informed consent, a capsule looks like the study medicine but has no active study drug. What is the capsule called?",
+        [
+          "An active comparator",
+          "A rescue medicine",
+          "An antidote",
+          "A placebo"
+        ],
+        3,
+        "A placebo resembles the intervention without its active study treatment."
+      ],
+      "keyIdea": "A placebo can support a valid comparison in a trial. Its possible use should be explained through the approved consent process.",
+      "rationales": [
+        "An active comparator contains a treatment expected to have a pharmacological effect.",
+        "A rescue medicine treats symptoms under the trial protocol.",
+        "An antidote counteracts a toxic effect.",
+        "A placebo resembles the intervention without its active study treatment."
+      ],
+      "pdfSource": "EMS.docx, Q26",
+      "clinicalReferences": [
+        {
+          "label": "AMA: Ethical use of placebos",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/use-placebo-clinical-practice"
+        }
+      ],
+      "reference": "https://code-medical-ethics.ama-assn.org/ethics-opinions/use-placebo-clinical-practice"
+    },
+    {
+      "id": "nf-1436",
+      "number": 1436,
+      "title": "Question 1436",
+      "topic": "assessment",
+      "question": [
+        "A patient with chest pain suddenly becomes pale, breathless and difficult to rouse. Which type of nursing assessment takes priority?",
+        [
+          "Rapid emergency assessment",
+          "Comprehensive admission assessment",
+          "Scheduled follow-up assessment",
+          "Routine shift-end assessment"
+        ],
+        0,
+        "The change requires immediate identification and treatment of threats to airway, breathing and circulation."
+      ],
+      "keyIdea": "The patient’s stability determines assessment depth. Identify immediate threats first when the condition suddenly deteriorates.",
+      "rationales": [
+        "The change requires immediate identification and treatment of threats to airway, breathing and circulation.",
+        "A full history must not delay assessment of life-threatening problems.",
+        "This is acute deterioration rather than a planned reassessment.",
+        "Assessment and help are needed immediately."
+      ],
+      "pdfSource": "EMS.docx, Q31",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Types of nursing assessment",
+          "url": "https://openstax.org/books/fundamentals-nursing/pages/12-2-types-of-assessment"
+        }
+      ],
+      "reference": "https://openstax.org/books/fundamentals-nursing/pages/12-2-types-of-assessment"
+    },
+    {
+      "id": "nf-1437",
+      "number": 1437,
+      "title": "Question 1437",
+      "topic": "community",
+      "question": [
+        "Which advice best reduces UV exposure for a patient who spends several hours outdoors?",
+        [
+          "Wear sunscreen only after the skin starts burning",
+          "Combine shade, protective clothing, and broad-spectrum sunscreen on exposed skin",
+          "Use a tanning bed to prepare the skin for outdoor work",
+          "Use shade only and assume reflected UV cannot reach skin"
+        ],
+        1,
+        "Layered measures reduce ultraviolet exposure more reliably than relying on one measure."
+      ],
+      "keyIdea": "Sun protection works best through a combination of shade, clothing and correctly used sunscreen.",
+      "rationales": [
+        "Skin damage starts before visible burning.",
+        "Layered measures reduce ultraviolet exposure more reliably than relying on one measure.",
+        "Indoor tanning adds ultraviolet exposure.",
+        "UV can still reach exposed skin in shade."
+      ],
+      "pdfSource": "EMS.docx, Q37",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Sun safety",
+          "url": "https://www.cdc.gov/skin-cancer/sun-safety/index.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/skin-cancer/sun-safety/index.html"
+    },
+    {
+      "id": "nf-1438",
+      "number": 1438,
+      "title": "Question 1438",
+      "topic": "mental",
+      "question": [
+        "Asked why she missed an appointment, a patient gives a long account of her morning and then explains that her bus did not arrive. Which speech pattern does this illustrate?",
+        [
+          "Tangential speech",
+          "Flight of ideas",
+          "Circumstantial speech",
+          "Aphasia"
+        ],
+        2,
+        "The response includes unnecessary detail but eventually answers the question."
+      ],
+      "keyIdea": "Notice whether the speaker eventually answers. Returning after extra detail distinguishes circumstantial from tangential speech.",
+      "rationales": [
+        "A tangential response moves away without returning to the requested point.",
+        "This involves rapid shifts between topics rather than a long route back to one answer.",
+        "The response includes unnecessary detail but eventually answers the question.",
+        "Aphasia is impairment of language, which the example does not establish."
+      ],
+      "pdfSource": "EMS.docx, Q39",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Circumstantiality and tangentiality",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK532945/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK532945/"
+    },
+    {
+      "id": "nf-1439",
+      "number": 1439,
+      "title": "Question 1439",
+      "topic": "medical",
+      "question": [
+        "A referral mentions extracorporeal shock-wave lithotripsy for a pregnant patient with a urinary stone. What should the nurse do before the procedure is arranged?",
+        [
+          "Confirm the booking because a single shock-wave session is acceptable",
+          "Ask only whether the patient has passed a stone before",
+          "Recommend that the patient decline all urologic assessment until delivery",
+          "Flag the pregnancy to the treating team for an alternative plan"
+        ],
+        3,
+        "Shock-wave lithotripsy is contraindicated in pregnancy and the team must reassess management."
+      ],
+      "keyIdea": "Confirm pregnancy status when reviewing a procedure. The indication and appropriate alternatives depend on clinical urgency and obstetric and urologic assessment.",
+      "rationales": [
+        "Pregnancy makes this procedure inappropriate regardless of the number of sessions.",
+        "Prior stones do not address the safety concern.",
+        "A pregnant patient may still need timely specialist assessment or another intervention.",
+        "Shock-wave lithotripsy is contraindicated in pregnancy and the team must reassess management."
+      ],
+      "pdfSource": "EMS.docx, Q45",
+      "clinicalReferences": [
+        {
+          "label": "European Association of Urology: Urolithiasis guideline",
+          "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+        }
+      ],
+      "reference": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+    },
+    {
+      "id": "nf-1440",
+      "number": 1440,
+      "title": "Question 1440",
+      "topic": "maternity",
+      "question": [
+        "Which step distinguishes in vitro fertilization from intrauterine insemination?",
+        [
+          "Oocytes are fertilized outside the body before a resulting embryo may be transferred",
+          "Prepared sperm are placed in the uterus for fertilization in the body",
+          "Ovulation is monitored with no handling of eggs or embryos",
+          "A donated embryo is produced by fertilization inside the uterus"
+        ],
+        0,
+        "Laboratory fertilization is the defining feature of IVF."
+      ],
+      "keyIdea": "In IVF an egg and sperm are brought together in the laboratory. Embryo transfer is a later step.",
+      "rationales": [
+        "Laboratory fertilization is the defining feature of IVF.",
+        "This describes intrauterine insemination.",
+        "Ovulation monitoring alone is not IVF.",
+        "IVF fertilization occurs in the laboratory."
+      ],
+      "pdfSource": "EMS.docx, Q47",
+      "clinicalReferences": [
+        {
+          "label": "CDC: About assisted reproductive technology",
+          "url": "https://www.cdc.gov/art/about/"
+        }
+      ],
+      "reference": "https://www.cdc.gov/art/about/"
+    },
+    {
+      "id": "nf-1441",
+      "number": 1441,
+      "title": "Question 1441",
+      "topic": "medical",
+      "question": [
+        "When preparing an alert patient for planned abdominal paracentesis, why might the nurse ask the patient to void beforehand if the protocol directs it?",
+        [
+          "To remove the ascites without a needle",
+          "To reduce the risk of bladder puncture",
+          "To raise portal venous pressure",
+          "To prevent every episode of post-procedure hypotension"
+        ],
+        1,
+        "An emptied bladder is less distended and less likely to lie in the needle path."
+      ],
+      "keyIdea": "Paracentesis removes fluid from the peritoneal cavity. Preparation includes confirming the planned safety checks and bladder status per protocol.",
+      "rationales": [
+        "Voiding does not drain peritoneal fluid.",
+        "An emptied bladder is less distended and less likely to lie in the needle path.",
+        "Raising portal pressure is not a preparation goal.",
+        "Bladder emptying does not eliminate hemodynamic risk."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q4",
+      "clinicalReferences": [
+        {
+          "label": "UC San Diego Health: Peritoneal paracentesis standardized procedure",
+          "url": "https://health.ucsd.edu/globalassets/content/for-health-care-professionals/medical-staff/standardized-procedures/sp043-peritoneal-paracentesis-adult-peds.pdf"
+        }
+      ],
+      "reference": "https://health.ucsd.edu/globalassets/content/for-health-care-professionals/medical-staff/standardized-procedures/sp043-peritoneal-paracentesis-adult-peds.pdf"
+    },
+    {
+      "id": "nf-1442",
+      "number": 1442,
+      "title": "Question 1442",
+      "topic": "fundamentals",
+      "question": [
+        "During inflation of a urinary catheter balloon, the patient reports sharp urethral pain. What is the safest immediate response?",
+        [
+          "Quickly finish balloon inflation",
+          "Gently pull on the catheter while the balloon is inflated",
+          "Stop inflation, deflate the balloon if inflation has begun, and verify position per protocol",
+          "Document the pain and continue without checking placement"
+        ],
+        2,
+        "Pain may mean the balloon is in the urethra. Further inflation can cause injury."
+      ],
+      "keyIdea": "Balloon inflation should never be forced. New sharp pain calls for stopping and checking catheter position according to protocol.",
+      "rationales": [
+        "More inflation could worsen urethral injury.",
+        "Traction on an incorrectly positioned balloon can damage the urethra.",
+        "Pain may mean the balloon is in the urethra. Further inflation can cause injury.",
+        "The placement concern requires immediate action."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q6",
+      "clinicalReferences": [
+        {
+          "label": "Open RN: Urinary catheterization and elimination",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK593198/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593198/"
+    },
+    {
+      "id": "nf-1443",
+      "number": 1443,
+      "title": "Question 1443",
+      "topic": "pharmacology",
+      "question": [
+        "Which age-related change can alter absorption of some oral medicines even though overall absorption is often preserved in older adults?",
+        [
+          "Increased glomerular filtration in all older adults",
+          "Increased lean body mass",
+          "Complete loss of stomach absorption in normal aging",
+          "Higher gastric pH in some older adults"
+        ],
+        3,
+        "Changes in acidity can affect absorption of selected drugs or compounds."
+      ],
+      "keyIdea": "Age-related changes affect different pharmacokinetic steps. Absorption effects are drug specific; kidney function and distribution also matter.",
+      "rationales": [
+        "Renal filtration concerns elimination and generally declines with age.",
+        "Lean body mass relates more to distribution and typically declines.",
+        "Aging does not stop oral drug absorption.",
+        "Changes in acidity can affect absorption of selected drugs or compounds."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q15",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Pharmacokinetics in older adults",
+          "url": "https://www.merckmanuals.com/professional/geriatrics/pharmacologic-therapy-in-older-adults/pharmacokinetics-in-older-adults"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/geriatrics/pharmacologic-therapy-in-older-adults/pharmacokinetics-in-older-adults"
+    },
+    {
+      "id": "nf-1444",
+      "number": 1444,
+      "title": "Question 1444",
+      "topic": "pharmacology",
+      "question": [
+        "A palliative-care patient has persistent pain between doses and occasional breakthrough episodes. Which proposed medication plan best addresses both patterns?",
+        [
+          "Prescribed regular baseline analgesia with a separate rescue plan and reassessment",
+          "Wait until pain becomes severe before offering any analgesic",
+          "Give the rescue medicine at every scheduled time regardless of assessment",
+          "Increase every dose automatically after the first painful episode"
+        ],
+        0,
+        "Scheduled treatment addresses continuous pain while rescue dosing addresses episodes."
+      ],
+      "keyIdea": "Persistent and breakthrough pain require different components of a plan. Reassess pain relief, alertness and adverse effects.",
+      "rationales": [
+        "Scheduled treatment addresses continuous pain while rescue dosing addresses episodes.",
+        "Delaying all treatment leaves persistent pain unaddressed.",
+        "Rescue and baseline doses have distinct purposes and should follow the prescription.",
+        "Adjustments require review of response and adverse effects."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q36",
+      "clinicalReferences": [
+        {
+          "label": "NICE: Strong opioids for pain relief in palliative care",
+          "url": "https://www.nice.org.uk/guidance/cg140/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg140/chapter/Recommendations"
+    },
+    {
+      "id": "nf-1445",
+      "number": 1445,
+      "title": "Question 1445",
+      "topic": "fundamentals",
+      "question": [
+        "A person who has been taught colostomy irrigation reports cramping while fluid is running in. What should the nurse suggest first within the established care plan?",
+        [
+          "Increase the flow to finish sooner",
+          "Pause the flow and allow the cramp to settle before reassessing",
+          "Push the cone farther in against resistance",
+          "Keep fluid running and ignore worsening pain"
+        ],
+        1,
+        "Continued rapid flow can worsen cramping. Persistent or severe pain warrants review."
+      ],
+      "keyIdea": "Irrigation is suitable only for selected patients with an individualized plan. Cramping during inflow is a reason to pause and assess.",
+      "rationales": [
+        "Faster flow can increase discomfort.",
+        "Continued rapid flow can worsen cramping. Persistent or severe pain warrants review.",
+        "Force or deeper insertion can injure the stoma.",
+        "Increasing or persistent pain needs assessment."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q49",
+      "clinicalReferences": [
+        {
+          "label": "United Ostomy Associations of America: Colostomy irrigation",
+          "url": "https://www.ostomy.org/wp-content/uploads/2024/11/UOAA_2024_NPG_Colostomy_Irrigation.pdf"
+        }
+      ],
+      "reference": "https://www.ostomy.org/wp-content/uploads/2024/11/UOAA_2024_NPG_Colostomy_Irrigation.pdf"
+    },
+    {
+      "id": "nf-1446",
+      "number": 1446,
+      "title": "Question 1446",
+      "topic": "medical",
+      "question": [
+        "Which position is commonly used for a planned percutaneous biopsy of a native kidney when the patient can tolerate it and the proceduralist has not specified a variation?",
+        [
+          "Supine in every case",
+          "High Fowler position",
+          "Prone",
+          "Lithotomy"
+        ],
+        2,
+        "Prone positioning commonly provides posterior access to a native kidney."
+      ],
+      "keyIdea": "Positioning depends on the kidney location and procedural plan. Confirm the operator’s instructions, especially for a transplant or a patient who cannot lie prone.",
+      "rationales": [
+        "Transplant biopsies are more often supine because the graft is anterior.",
+        "Upright positioning is not the usual starting position for this procedure.",
+        "Prone positioning commonly provides posterior access to a native kidney.",
+        "Lithotomy does not provide the intended posterior access."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q52",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Kidney biopsy preparation and positioning",
+          "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/kidney-biopsy"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/diagnostic-tests/kidney-biopsy"
+    },
+    {
+      "id": "nf-1447",
+      "number": 1447,
+      "title": "Question 1447",
+      "topic": "fundamentals",
+      "question": [
+        "Which chart entry best demonstrates that dressing-change teaching was evaluated?",
+        [
+          "Wound teaching done",
+          "Patient understands dressing care",
+          "Handout given to patient",
+          "Patient changed the practice dressing using the agreed technique without prompting and named two signs that require a call"
+        ],
+        3,
+        "It documents an observed skill and a specific check of understanding."
+      ],
+      "keyIdea": "Document what the learner actually demonstrated, where help was needed, and any follow-up plan.",
+      "rationales": [
+        "It does not describe how understanding was verified.",
+        "It offers a conclusion with no observed evidence.",
+        "It records the resource but not the patient’s ability to use it.",
+        "It documents an observed skill and a specific check of understanding."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q58",
+      "clinicalReferences": [
+        {
+          "label": "AHRQ: Health literacy precautions toolkit and teach-back",
+          "url": "https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/quality-patient-safety/quality-resources/tools/literacy-toolkit/healthliteracytoolkit.pdf"
+        }
+      ],
+      "reference": "https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/quality-patient-safety/quality-resources/tools/literacy-toolkit/healthliteracytoolkit.pdf"
+    },
+    {
+      "id": "nf-1448",
+      "number": 1448,
+      "title": "Question 1448",
+      "topic": "leadership",
+      "question": [
+        "A nurse has a residual amount left in a single-use controlled-medication vial after giving the prescribed dose. What should the nurse do under a policy requiring witnessed disposal?",
+        [
+          "Have an authorized witness observe the disposal and record the amount in the approved system",
+          "Ask a colleague to sign later without seeing disposal",
+          "Store the open vial for an unassigned future patient",
+          "Record the entire vial as administered"
+        ],
+        0,
+        "Direct observation and documentation support accountability for the residual dose."
+      ],
+      "keyIdea": "Follow the local chain of custody for controlled-medication waste. Document actual administration and actual disposal accurately.",
+      "rationales": [
+        "Direct observation and documentation support accountability for the residual dose.",
+        "A witness should verify what actually occurred.",
+        "This bypasses proper disposal and accountability.",
+        "The record must distinguish what was administered from what was discarded."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q59",
+      "clinicalReferences": [
+        {
+          "label": "North Carolina Board of Nursing: Controlled substance administration and disposal",
+          "url": "https://www.ncbon.com/sites/default/files/documents/2024-03/ce-2019-protect-your-nursing-license.pdf"
+        }
+      ],
+      "reference": "https://www.ncbon.com/sites/default/files/documents/2024-03/ce-2019-protect-your-nursing-license.pdf"
+    },
+    {
+      "id": "nf-1449",
+      "number": 1449,
+      "title": "Question 1449",
+      "topic": "leadership",
+      "question": [
+        "A nurse notices a knowledge gap after transferring to a new specialty. Which approach best supports ongoing competence?",
+        [
+          "Count years of service as proof of competency in every procedure",
+          "Complete relevant continuing education and seek supervised practice and feedback",
+          "Wait until a patient incident identifies the gap",
+          "Choose unrelated courses only to collect attendance credits"
+        ],
+        1,
+        "Targeted learning and feedback help translate knowledge into safe performance."
+      ],
+      "keyIdea": "Ongoing competence combines relevant education, reflection, and demonstrated performance within scope.",
+      "rationales": [
+        "Experience in one area does not verify a new specialty skill.",
+        "Targeted learning and feedback help translate knowledge into safe performance.",
+        "Unaddressed competency gaps can cause preventable harm.",
+        "Education is most useful when it addresses the actual practice need."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q60",
+      "clinicalReferences": [
+        {
+          "label": "Nursing and Midwifery Council: Continuing professional development",
+          "url": "https://www.nmc.org.uk/revalidation/requirements/cpd/"
+        }
+      ],
+      "reference": "https://www.nmc.org.uk/revalidation/requirements/cpd/"
+    },
+    {
+      "id": "nf-1450",
+      "number": 1450,
+      "title": "Question 1450",
+      "topic": "emergency",
+      "question": [
+        "A patient develops abrupt dyspnea and hypotension just after a central-line connection is found open. Which complication should the nurse immediately escalate as a possibility?",
+        [
+          "Gradual iron-deficiency anemia",
+          "Catheter site dermatitis",
+          "Venous air embolism",
+          "Uncomplicated peripheral phlebitis"
+        ],
+        2,
+        "The abrupt deterioration after an open central connection makes air entry a concern requiring urgent assessment."
+      ],
+      "keyIdea": "Recognize the timing of deterioration around central-line manipulation and activate the emergency response while following the facility’s line safety protocol.",
+      "rationales": [
+        "It would not explain the sudden event linked to the line.",
+        "A local skin reaction does not explain abrupt circulatory collapse.",
+        "The abrupt deterioration after an open central connection makes air entry a concern requiring urgent assessment.",
+        "A peripheral vein reaction does not fit the central line event and systemic instability."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q65",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Central vascular access complications",
+          "url": "https://www.merckmanuals.com/professional/critical-care-medicine/approach-to-the-critically-ill-patient/vascular-access"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/critical-care-medicine/approach-to-the-critically-ill-patient/vascular-access"
+    },
+    {
+      "id": "nf-1451",
+      "number": 1451,
+      "title": "Question 1451",
+      "topic": "fundamentals",
+      "question": [
+        "A patient with diabetes has poor vision and cannot see their toenails clearly. Which foot-care advice is safest?",
+        [
+          "Cut deep into each corner to keep nails short",
+          "Use a razor to remove calluses at home",
+          "Wear tight shoes to stop the toenails moving",
+          "Arrange professional nail care and inspect the feet daily with assistance if needed"
+        ],
+        3,
+        "Poor vision increases the chance of a cut being missed. Qualified foot care and inspection reduce that risk."
+      ],
+      "keyIdea": "Foot care should match the patient’s vision, sensation, mobility, and vascular status. Refer for help when safe self-care is difficult.",
+      "rationales": [
+        "Deep trimming can damage the skin.",
+        "Self-cutting can cause injury or infection.",
+        "Tight shoes add pressure and may cause injury.",
+        "Poor vision increases the chance of a cut being missed. Qualified foot care and inspection reduce that risk."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q122",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Diabetes and foot care",
+          "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+    },
+    {
+      "id": "nf-1452",
+      "number": 1452,
+      "title": "Question 1452",
+      "topic": "assessment",
+      "question": [
+        "A patient booked for a routine EEG asks about breakfast and coffee. Which teaching is appropriate?",
+        [
+          "Avoid caffeine for the instructed period and take medicines as directed by the EEG team",
+          "Stop all antiseizure medicines independently",
+          "Apply styling gel to help attach the electrodes",
+          "Stay awake all night before every EEG regardless of instructions"
+        ],
+        0,
+        "Caffeine can affect the test and medication changes require clinical instructions."
+      ],
+      "keyIdea": "EEG preparation varies by protocol. Confirm caffeine restrictions, hair preparation, and any medication or sleep instructions.",
+      "rationales": [
+        "Caffeine can affect the test and medication changes require clinical instructions.",
+        "Unsupervised discontinuation can precipitate seizures.",
+        "Hair products can interfere with electrode attachment.",
+        "Sleep deprivation is used only when specifically ordered."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q144",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: EEG preparation",
+          "url": "https://medlineplus.gov/ency/article/003931.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/003931.htm"
+    },
+    {
+      "id": "nf-1453",
+      "number": 1453,
+      "title": "Question 1453",
+      "topic": "pharmacology",
+      "question": [
+        "An eye-drop order uses the abbreviation OS, and the patient recalls being told to treat the other eye. What should the nurse do?",
+        [
+          "Administer the drops to both eyes to cover either interpretation",
+          "Hold the drops and clarify the intended eye with the authorized prescriber",
+          "Choose the eye that looks more inflamed",
+          "Ask the patient to choose and amend the order yourself"
+        ],
+        1,
+        "The ambiguous order and conflicting history create a wrong-site risk."
+      ],
+      "keyIdea": "Write and confirm the intended eye in plain language. Clarify any conflict before administering drops.",
+      "rationales": [
+        "This gives unverified treatment and could cause harm.",
+        "The ambiguous order and conflicting history create a wrong-site risk.",
+        "Appearance is not a valid substitute for a clarified order.",
+        "The order needs confirmation through the authorized process."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q147",
+      "clinicalReferences": [
+        {
+          "label": "ISMP: Error-prone abbreviations and symbols",
+          "url": "https://www.ismp.org/system/files/resources/2024-04/ISMP_ErrorProneAbbreviation_List.pdf"
+        }
+      ],
+      "reference": "https://www.ismp.org/system/files/resources/2024-04/ISMP_ErrorProneAbbreviation_List.pdf"
+    },
+    {
+      "id": "nf-1454",
+      "number": 1454,
+      "title": "Question 1454",
+      "topic": "pharmacology",
+      "question": [
+        "A patient taking aluminum hydroxide regularly reports a new bowel symptom. Which effect is commonly associated with this drug?",
+        [
+          "Persistent watery diarrhea",
+          "Dark, tarry stool as an expected benign effect",
+          "Constipation",
+          "New urinary incontinence"
+        ],
+        2,
+        "Aluminum-containing antacids can slow bowel movements and cause constipation."
+      ],
+      "keyIdea": "When reviewing antacid adverse effects, check the actual ingredient. Persistent symptoms and concerning findings require assessment.",
+      "rationales": [
+        "Diarrhea is more associated with some magnesium-containing antacids.",
+        "Tarry stool needs assessment for possible bleeding.",
+        "Aluminum-containing antacids can slow bowel movements and cause constipation.",
+        "This is not a typical aluminum hydroxide effect."
+      ],
+      "pdfSource": "HAAD Questions 2018.docx, Q148",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Aluminum hydroxide",
+          "url": "https://medlineplus.gov/druginfo/meds/a699048.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/druginfo/meds/a699048.html"
+    },
+    {
+      "id": "nf-1455",
+      "number": 1455,
+      "title": "Question 1455",
+      "topic": "leadership",
+      "question": [
+        "A nurse assigned to continuous one-to-one observation needs a short break. What should happen before the nurse leaves?",
+        [
+          "Ask the patient to use the call bell until the nurse returns",
+          "Leave briefly and rely on routine rounds",
+          "Ask a visitor to assume responsibility without notifying the team",
+          "Arrange a qualified replacement and give a direct handoff under facility policy"
+        ],
+        3,
+        "Continuous observation must continue through the break with clear responsibility."
+      ],
+      "keyIdea": "A continuous observation order requires explicit coverage and a handoff whenever responsibility changes.",
+      "rationales": [
+        "A call bell does not replace continuous observation.",
+        "Intermittent rounds do not meet a continuous observation order.",
+        "A visitor is not an authorized replacement for a qualified observer.",
+        "Continuous observation must continue through the break with clear responsibility."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q1",
+      "clinicalReferences": [
+        {
+          "label": "Joint Commission: Continuous observation requirements",
+          "url": "https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001221?p=1"
+        }
+      ],
+      "reference": "https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001221?p=1"
+    },
+    {
+      "id": "nf-1456",
+      "number": 1456,
+      "title": "Question 1456",
+      "topic": "emergency",
+      "question": [
+        "A patient with suspected Pneumocystis pneumonia has worsening breathlessness and low oxygen saturation. What should the nurse prioritize?",
+        [
+          "Assess breathing and oxygenation, activate the appropriate escalation pathway, and support oxygenation per protocol",
+          "Finish discharge teaching before reassessing",
+          "Wait for microbiology confirmation before acting on the low saturation",
+          "Focus only on obtaining a detailed food history"
+        ],
+        0,
+        "Hypoxemia can become severe and takes priority over nonurgent tasks."
+      ],
+      "keyIdea": "Suspected Pneumocystis pneumonia can cause significant hypoxemia. Assess the severity and escalate deterioration promptly.",
+      "rationales": [
+        "Hypoxemia can become severe and takes priority over nonurgent tasks.",
+        "Teaching should wait during respiratory deterioration.",
+        "Respiratory compromise requires action before confirmation of the cause.",
+        "A nutritional history will not address the immediate problem."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q3",
+      "clinicalReferences": [
+        {
+          "label": "NIH: Pneumocystis pneumonia guidelines",
+          "url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-oi/pneumocystis-pneumonia-adult-adolescent-oi.pdf"
+        }
+      ],
+      "reference": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-oi/pneumocystis-pneumonia-adult-adolescent-oi.pdf"
+    },
+    {
+      "id": "nf-1457",
+      "number": 1457,
+      "title": "Question 1457",
+      "topic": "pharmacology",
+      "question": [
+        "A continuous therapeutic unfractionated heparin infusion is ordered for acute venous thrombosis. Which laboratory monitoring should the nurse use to follow the facility’s titration protocol?",
+        [
+          "INR only",
+          "aPTT or heparin anti-factor Xa, as specified by the protocol",
+          "Platelet count as the only measure of anticoagulant effect",
+          "Serum potassium alone"
+        ],
+        1,
+        "These tests can be used to titrate therapeutic intravenous unfractionated heparin."
+      ],
+      "keyIdea": "A therapeutic heparin nomogram distinguishes the assay used for titration from safety surveillance for bleeding and thrombocytopenia.",
+      "rationales": [
+        "INR is used primarily to monitor warfarin.",
+        "These tests can be used to titrate therapeutic intravenous unfractionated heparin.",
+        "Platelets help assess complications but do not quantify therapeutic heparin activity.",
+        "Potassium does not measure heparin’s anticoagulant activity."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q37",
+      "clinicalReferences": [
+        {
+          "label": "Anticoagulation Forum: Practical management of heparin for venous thromboembolism",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4715846/"
+        }
+      ],
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4715846/"
+    },
+    {
+      "id": "nf-1458",
+      "number": 1458,
+      "title": "Question 1458",
+      "topic": "medical",
+      "question": [
+        "An adult reports several episodes of painless visibly bloody urine. Which condition should the nurse recognize as a possible cause requiring evaluation?",
+        [
+          "Uncomplicated constipation",
+          "Simple muscular back strain",
+          "Bladder cancer",
+          "Uncomplicated bronchitis"
+        ],
+        2,
+        "Visible hematuria can be a presenting symptom even when there is no pain."
+      ],
+      "keyIdea": "Visible hematuria has several possible causes, including malignancy. Absence of pain should not delay evaluation.",
+      "rationales": [
+        "Constipation does not usually explain visible blood in urine.",
+        "A muscle strain alone does not explain urinary bleeding.",
+        "Visible hematuria can be a presenting symptom even when there is no pain.",
+        "A respiratory infection does not account for this urinary finding."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q44",
+      "clinicalReferences": [
+        {
+          "label": "National Cancer Institute: Bladder cancer symptoms",
+          "url": "https://www.cancer.gov/types/bladder/symptoms"
+        }
+      ],
+      "reference": "https://www.cancer.gov/types/bladder/symptoms"
+    },
+    {
+      "id": "nf-1459",
+      "number": 1459,
+      "title": "Question 1459",
+      "topic": "leadership",
+      "question": [
+        "An older adult who depends on a caregiver has repeated dehydration and reports being left without access to drinks. What should the nurse do?",
+        [
+          "Conclude from dehydration alone that abuse has been proved",
+          "Wait for physical injury before recording the concern",
+          "Discuss the concern openly with visitors in the corridor",
+          "Assess immediate safety, document objective findings, and follow the safeguarding pathway"
+        ],
+        3,
+        "The pattern raises concern for possible neglect while medical and social causes are evaluated."
+      ],
+      "keyIdea": "Suspected neglect calls for a clinical and safety assessment, objective documentation, and appropriate escalation under local policy.",
+      "rationales": [
+        "A concerning finding does not by itself establish what happened.",
+        "Neglect can lead to harm without visible injury.",
+        "Confidentiality and safe reporting are important.",
+        "The pattern raises concern for possible neglect while medical and social causes are evaluated."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q128",
+      "clinicalReferences": [
+        {
+          "label": "Saudi Ministry of Health: Recognizing and reporting elder abuse",
+          "url": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/health-of-older-persons/pages/abuse-elderly.aspx"
+        }
+      ],
+      "reference": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/health-of-older-persons/pages/abuse-elderly.aspx"
+    },
+    {
+      "id": "nf-1460",
+      "number": 1460,
+      "title": "Question 1460",
+      "topic": "maternity",
+      "question": [
+        "A pregnant patient describes first feeling fluttering movements that the clinician identifies as fetal movement. What is the term for the patient’s first perception of fetal movement?",
+        [
+          "Quickening",
+          "Lightening",
+          "Engagement",
+          "Ballottement"
+        ],
+        0,
+        "Quickening describes when the pregnant person first perceives fetal movement."
+      ],
+      "keyIdea": "Quickening describes the first movements perceived by the patient. Timing varies with factors such as previous pregnancy experience and placental position.",
+      "rationales": [
+        "Quickening describes when the pregnant person first perceives fetal movement.",
+        "Lightening describes descent of the presenting part later in pregnancy.",
+        "Engagement refers to the widest part of the presenting head passing the pelvic inlet.",
+        "Ballottement is a rebound felt by an examiner rather than the patient’s first perception."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q306",
+      "clinicalReferences": [
+        {
+          "label": "Cleveland Clinic: First perceived fetal movement",
+          "url": "https://my.clevelandclinic.org/health/articles/22829-quickening-in-pregnancy"
+        }
+      ],
+      "reference": "https://my.clevelandclinic.org/health/articles/22829-quickening-in-pregnancy"
+    },
+    {
+      "id": "nf-1461",
+      "number": 1461,
+      "title": "Question 1461",
+      "topic": "community",
+      "question": [
+        "Which action is the clearest example of health promotion through creating a supportive environment?",
+        [
+          "Treat a wound infection once it is diagnosed",
+          "Work with residents to create safe, accessible walking routes",
+          "Screen for undiagnosed hypertension at a clinic",
+          "Provide rehabilitation after a disabling stroke"
+        ],
+        1,
+        "It changes community conditions so residents can more easily take control of physical activity."
+      ],
+      "keyIdea": "Health promotion can create environments that make healthy choices easier. It often reaches beyond a single disease or clinical service.",
+      "rationales": [
+        "This is treatment of an existing problem.",
+        "It changes community conditions so residents can more easily take control of physical activity.",
+        "This is early detection of a particular condition.",
+        "This restores function after a condition is established."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q331",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Health promotion",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/health-promotion"
+        }
+      ],
+      "reference": "https://www.who.int/news-room/questions-and-answers/item/health-promotion"
+    },
+    {
+      "id": "nf-1462",
+      "number": 1462,
+      "title": "Question 1462",
+      "topic": "assessment",
+      "question": [
+        "A patient asks whether an HbA1c result explains a high glucose reading from this morning. Which explanation is best?",
+        [
+          "HbA1c gives the exact glucose value at the time of the blood draw",
+          "HbA1c measures insulin concentration",
+          "HbA1c reflects average glucose over roughly three months and can be affected by conditions that alter red cells",
+          "HbA1c is unaffected by all forms of anemia or hemoglobin variation"
+        ],
+        2,
+        "HbA1c is a longer-term measure with limitations related to red-cell biology and the assay."
+      ],
+      "keyIdea": "Interpret HbA1c as a longer-term measure. Use current glucose and clinical context for acute changes or conditions that can make HbA1c unreliable.",
+      "rationales": [
+        "A current glucose measurement is needed for that value.",
+        "It measures the proportion of hemoglobin with attached glucose.",
+        "HbA1c is a longer-term measure with limitations related to red-cell biology and the assay.",
+        "Some red-cell disorders or hemoglobin variants can affect interpretation."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q411",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Interpreting A1C and hemoglobin variants",
+          "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/interpreting-a1c-diabetes-and-hemoglobin-variants"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/interpreting-a1c-diabetes-and-hemoglobin-variants"
+    },
+    {
+      "id": "nf-1463",
+      "number": 1463,
+      "title": "Question 1463",
+      "topic": "respiratory",
+      "question": [
+        "Why might a team choose a Venturi mask for a spontaneously breathing patient who needs a specified oxygen concentration?",
+        [
+          "It delivers the same concentration as any nasal cannula at the same flow",
+          "It provides invasive positive-pressure ventilation",
+          "The mask setting replaces the need to monitor oxygen saturation",
+          "A correctly set Venturi adapter provides a controlled inspired oxygen concentration"
+        ],
+        3,
+        "The adapter entrains room air in a defined proportion when used correctly."
+      ],
+      "keyIdea": "Select an oxygen device based on the target and the need for controlled delivery. Use the correct adapter and verify the patient’s response.",
+      "rationales": [
+        "Different devices deliver oxygen differently and a cannula is generally variable performance.",
+        "A Venturi mask is an oxygen delivery device, not an invasive ventilator.",
+        "The patient’s response and prescribed target still require monitoring.",
+        "The adapter entrains room air in a defined proportion when used correctly."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q413",
+      "clinicalReferences": [
+        {
+          "label": "British Thoracic Society: Oxygen use in adults",
+          "url": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+        }
+      ],
+      "reference": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+    },
+    {
+      "id": "nf-1464",
+      "number": 1464,
+      "title": "Question 1464",
+      "topic": "mental",
+      "question": [
+        "Several months after a traumatic assault, a patient has nightmares, avoids reminders, feels detached, and startles easily. Which condition should the nurse consider for further assessment?",
+        [
+          "Post-traumatic stress disorder",
+          "A specific phobia alone",
+          "Acute stress disorder",
+          "A manic episode"
+        ],
+        0,
+        "Intrusion, avoidance, negative changes in mood or cognition, and heightened arousal fit the described pattern."
+      ],
+      "keyIdea": "Assess duration, functional impact and safety when a patient presents with symptoms after trauma. A screening observation is not a diagnosis.",
+      "rationales": [
+        "Intrusion, avoidance, negative changes in mood or cognition, and heightened arousal fit the described pattern.",
+        "A phobia does not explain the full trauma-related symptom pattern.",
+        "The duration extends beyond the early time window.",
+        "The symptoms do not establish elevated mood and increased goal-directed activity."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q418",
+      "clinicalReferences": [
+        {
+          "label": "US National Center for PTSD: PTSD and DSM-5",
+          "url": "https://ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+        }
+      ],
+      "reference": "https://ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+    },
+    {
+      "id": "nf-1465",
+      "number": 1465,
+      "title": "Question 1465",
+      "topic": "community",
+      "question": [
+        "Under the US CDC surveillance framework, an adult with confirmed HIV has a CD4 count of 180 cells per microliter. Which stage does that count meet?",
+        [
+          "Stage 1",
+          "Stage 3",
+          "Stage 2",
+          "Unknown stage because viral load was not provided"
+        ],
+        1,
+        "A CD4 count below 200 cells per microliter meets the adult surveillance threshold for stage 3."
+      ],
+      "keyIdea": "Name the framework when applying an HIV stage. CD4 count describes immune status and serves a different purpose from viral load.",
+      "rationales": [
+        "Stage 1 uses a substantially higher CD4 count.",
+        "A CD4 count below 200 cells per microliter meets the adult surveillance threshold for stage 3.",
+        "Stage 2 corresponds to counts of 200 to 499 cells per microliter in this framework.",
+        "The given CD4 count is sufficient for this surveillance classification."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q476",
+      "clinicalReferences": [
+        {
+          "label": "CDC: HIV surveillance staging and CD4 thresholds",
+          "url": "https://stacks.cdc.gov/view/cdc/156511/cdc_156511_DS1.pdf#page=58"
+        }
+      ],
+      "reference": "https://stacks.cdc.gov/view/cdc/156511/cdc_156511_DS1.pdf#page=58"
+    },
+    {
+      "id": "nf-1466",
+      "number": 1466,
+      "title": "Question 1466",
+      "topic": "medical",
+      "question": [
+        "A patient with joint symptoms develops facial erythema over both cheeks and the bridge of the nose after sun exposure. Which term describes the rash pattern that can occur in lupus?",
+        [
+          "Dermatomal rash",
+          "Petechiae",
+          "Malar rash",
+          "Urticaria"
+        ],
+        2,
+        "A malar rash is the pattern across the cheeks and nasal bridge often called a butterfly rash."
+      ],
+      "keyIdea": "Recognize the distribution and describe it precisely. A malar pattern can support clinical assessment for lupus but cannot diagnose it alone.",
+      "rationales": [
+        "A dermatomal rash follows a nerve distribution, often on one side.",
+        "Petechiae are small pinpoint nonblanching spots.",
+        "A malar rash is the pattern across the cheeks and nasal bridge often called a butterfly rash.",
+        "Urticaria presents as raised, often itchy wheals."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q709",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Malar rash recognition",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK555981/"
+        },
+        {
+          "label": "American College of Rheumatology: 2025 systemic lupus erythematosus guideline",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711245/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK555981/"
+    },
+    {
+      "id": "nf-1467",
+      "number": 1467,
+      "title": "Question 1467",
+      "topic": "medical",
+      "question": [
+        "Which teaching is appropriate for a patient with lupus whose skin symptoms worsen after sun exposure?",
+        [
+          "Increase sun exposure to build tolerance",
+          "Use an indoor tanning bed instead of going outdoors",
+          "Apply sunscreen only after a rash appears",
+          "Use broad-spectrum sunscreen and protective clothing and seek shade"
+        ],
+        3,
+        "Photoprotection can reduce ultraviolet exposure and help limit photosensitive flares."
+      ],
+      "keyIdea": "For photosensitive lupus, build sun protection into usual activities and discuss recurrent or worsening rashes with the care team.",
+      "rationales": [
+        "Additional UV exposure may worsen photosensitive disease.",
+        "Tanning beds also expose the skin to ultraviolet radiation.",
+        "Protection is intended before exposure.",
+        "Photoprotection can reduce ultraviolet exposure and help limit photosensitive flares."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q710",
+      "clinicalReferences": [
+        {
+          "label": "American College of Rheumatology: 2025 systemic lupus erythematosus guideline",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711245/"
+        }
+      ],
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711245/"
+    },
+    {
+      "id": "nf-1468",
+      "number": 1468,
+      "title": "Question 1468",
+      "topic": "pharmacology",
+      "question": [
+        "A patient with chronic kidney disease is prescribed epoetin alfa after the team reviews the anemia. What is the expected pharmacologic effect?",
+        [
+          "Stimulate red blood cell production, with response followed by hemoglobin trends",
+          "Immediately replace circulating red blood cells",
+          "Increase platelet aggregation as the principal treatment effect",
+          "Supply iron directly to correct an iron deficiency"
+        ],
+        0,
+        "Epoetin acts like endogenous erythropoietin and increases erythropoiesis."
+      ],
+      "keyIdea": "Erythropoiesis-stimulating treatment acts over time. Follow the prescribed hemoglobin and safety monitoring plan.",
+      "rationales": [
+        "Epoetin acts like endogenous erythropoietin and increases erythropoiesis.",
+        "The marrow response takes time and is not a transfusion.",
+        "The intended effect is red-cell production.",
+        "Epoetin does not replace iron. The team monitors iron status separately."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q829",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Epogen prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f2d0b28-9cc5-4523-80b8-637fdaf3f7a5"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f2d0b28-9cc5-4523-80b8-637fdaf3f7a5"
+    },
+    {
+      "id": "nf-1469",
+      "number": 1469,
+      "title": "Question 1469",
+      "topic": "pharmacology",
+      "question": [
+        "A patient with Parkinson disease takes levodopa and has troublesome medication-related dyskinesia. Why might the specialist prescribe extended-release amantadine specifically licensed for this indication?",
+        [
+          "To cure Parkinson disease",
+          "To reduce dyskinesia associated with levodopa-based therapy",
+          "To replace all Parkinson medications immediately",
+          "To treat a concurrent bacterial infection"
+        ],
+        1,
+        "This is a recognized indication for the specified extended-release product."
+      ],
+      "keyIdea": "Check the specific formulation and indication. Medicines for dyskinesia may be added to a broader Parkinson treatment plan.",
+      "rationales": [
+        "Amantadine does not reverse the underlying neurodegeneration.",
+        "This is a recognized indication for the specified extended-release product.",
+        "The question describes add-on treatment and only the prescriber should alter therapy.",
+        "Amantadine is not a treatment for bacterial infection."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q929",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Gocovri extended-release amantadine prescribing information",
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed&type=display"
+        }
+      ],
+      "reference": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed&type=display"
+    },
+    {
+      "id": "nf-1470",
+      "number": 1470,
+      "title": "Question 1470",
+      "topic": "assessment",
+      "question": [
+        "Which function is primarily supported by autonomic centers in the medulla, with respiratory modulation from the pons?",
+        [
+          "Recognition of written words",
+          "Voluntary planning and decision-making",
+          "Regulation of breathing and cardiovascular function",
+          "Interpretation of color in the visual field"
+        ],
+        2,
+        "Brainstem centers help govern ventilation, heart rate and vascular tone."
+      ],
+      "keyIdea": "The pons and medulla help regulate vital functions. Assess breathing and circulation promptly when brainstem dysfunction is suspected.",
+      "rationales": [
+        "Reading depends on higher cortical networks.",
+        "Executive functions depend mainly on frontal cortical networks.",
+        "Brainstem centers help govern ventilation, heart rate and vascular tone.",
+        "Color processing depends on visual pathways and cortex."
+      ],
+      "pdfSource": "Nursing Questions.docx, Q980",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Central nervous system anatomy",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK542179/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK542179/"
+    }
+  ];
+  if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
+})();
