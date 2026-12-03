@@ -8936,6 +8936,230 @@
         }
       ],
       "reference": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf#page=77"
+    },
+    {
+      "id": "nf-1667",
+      "number": 1667,
+      "title": "Question 1667",
+      "topic": "medical",
+      "question": [
+        "A patient develops fever, severe flank pain, hypotension and dark red urine shortly after a red-cell transfusion starts. The transfusion is stopped, and the blood bank identifies a possible ABO mismatch. Which complication should the nurse suspect?",
+        [
+          "Acute hemolytic transfusion reaction",
+          "Mild allergic transfusion reaction",
+          "Transfusion-associated circulatory overload",
+          "Delayed hemolytic transfusion reaction"
+        ],
+        0,
+        "An ABO-incompatible red-cell transfusion can cause rapid hemolysis. Flank pain, hypotension and dark urine are warning signs."
+      ],
+      "keyIdea": "Fever, flank pain, hypotension and dark urine during a red-cell transfusion raise concern for acute hemolysis. Activate the suspected transfusion-reaction pathway and communicate any possible compatibility error.",
+      "rationales": [
+        "An ABO-incompatible red-cell transfusion can cause rapid hemolysis. Flank pain, hypotension and dark urine are warning signs.",
+        "A mild allergic reaction typically causes itching or isolated hives. It does not explain this pattern of shock and possible hemoglobinuria.",
+        "Circulatory overload tends to present with respiratory distress and evidence of excess volume. It does not explain the hemolysis pattern.",
+        "A delayed reaction generally occurs days after transfusion. This reaction began immediately."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 15, Q64",
+      "clinicalReferences": [
+        {
+          "label": "European Commission and ISBT: Acute hemolytic transfusion reaction",
+          "url": "https://health.ec.europa.eu/document/download/ca7b4156-6b55-4768-9c06-4ce59e77d69b_en?filename=btco_2025_blood_common-approach_en.pdf#page=25"
+        }
+      ],
+      "reference": "https://health.ec.europa.eu/document/download/ca7b4156-6b55-4768-9c06-4ce59e77d69b_en?filename=btco_2025_blood_common-approach_en.pdf#page=25"
+    },
+    {
+      "id": "nf-1668",
+      "number": 1668,
+      "title": "Question 1668",
+      "topic": "medical",
+      "question": [
+        "Two hours after a plasma transfusion, a patient develops severe hypoxemia and new bilateral pulmonary edema. The patient had no respiratory deterioration before transfusion. The team finds no evidence that circulatory overload or elevated cardiac filling pressures explain the edema. Which transfusion reaction should the nurse raise?",
+        [
+          "Transfusion-associated circulatory overload",
+          "Transfusion-related acute lung injury",
+          "A mild allergic transfusion reaction",
+          "Delayed hemolytic transfusion reaction"
+        ],
+        1,
+        "Acute hypoxemia and bilateral pulmonary edema within six hours of transfusion, without a primarily circulatory explanation, should prompt evaluation for this reaction."
+      ],
+      "keyIdea": "Acute hypoxemia and bilateral pulmonary edema soon after transfusion require urgent assessment. Evidence of circulatory overload helps distinguish a volume-related reaction from possible transfusion-related acute lung injury.",
+      "rationales": [
+        "Pulmonary edema can occur with overload, but the assessment does not support a circulatory or cardiac-pressure cause in this case.",
+        "Acute hypoxemia and bilateral pulmonary edema within six hours of transfusion, without a primarily circulatory explanation, should prompt evaluation for this reaction.",
+        "Isolated hives or itching do not account for severe hypoxemia and bilateral pulmonary edema.",
+        "Delayed hemolysis usually presents days later with a falling hemoglobin or jaundice, not acute bilateral pulmonary edema."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 19, Q85",
+      "clinicalReferences": [
+        {
+          "label": "Australian Red Cross Lifeblood: Management of suspected transfusion reactions",
+          "url": "https://prod2.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+        }
+      ],
+      "reference": "https://prod2.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+    },
+    {
+      "id": "nf-1669",
+      "number": 1669,
+      "title": "Question 1669",
+      "topic": "fundamentals",
+      "question": [
+        "A red-cell transfusion is about to start. The hospital policy specifies an approved compatible solution to prime the blood administration tubing when fluid priming is needed. Which standard IV fluid should the nurse select?",
+        [
+          "5% dextrose in water",
+          "Lactated Ringer’s solution",
+          "0.9% sodium chloride",
+          "0.45% sodium chloride"
+        ],
+        2,
+        "Normal saline is compatible with blood components and is the standard fluid for priming transfusion tubing when fluid priming is used."
+      ],
+      "keyIdea": "Verify the fluid before connecting blood administration tubing. If fluid priming is needed, use 0.9% sodium chloride under the transfusion policy.",
+      "rationales": [
+        "Dextrose solution can damage red cells and should not be used to prime the red-cell line.",
+        "Calcium in lactated Ringer’s may promote clotting when mixed with citrated blood. Use the compatible fluid specified for the transfusion.",
+        "Normal saline is compatible with blood components and is the standard fluid for priming transfusion tubing when fluid priming is used.",
+        "Half-normal saline is hypotonic and is not interchangeable with 0.9% sodium chloride for this purpose."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 146, Q968",
+      "clinicalReferences": [
+        {
+          "label": "Australian Red Cross Lifeblood: Administration of blood components",
+          "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/administration-blood-components"
+        }
+      ],
+      "reference": "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/administration-blood-components"
+    },
+    {
+      "id": "nf-1670",
+      "number": 1670,
+      "title": "Question 1670",
+      "topic": "medical",
+      "question": [
+        "An adult taking oral iron reports new sticky, tar-like stools and dizziness on standing. Which advice should the nurse give?",
+        [
+          "Continue routine care because all dark stools during iron therapy are harmless.",
+          "Switch to a liquid iron formulation and reassess in a week.",
+          "Check whether the next stool is also dark before arranging assessment.",
+          "Seek urgent medical assessment for possible gastrointestinal bleeding."
+        ],
+        3,
+        "Tarry stool and postural dizziness are warning signs even in a patient taking iron."
+      ],
+      "keyIdea": "Oral iron can darken otherwise normal stool. Tarry stool with dizziness, weakness or other bleeding symptoms needs urgent evaluation for possible gastrointestinal bleeding.",
+      "rationales": [
+        "Iron can darken formed stool, but a tar-like texture with dizziness is concerning for gastrointestinal bleeding.",
+        "A formulation change would not address possible bleeding and could delay assessment.",
+        "The combination of symptoms warrants evaluation now.",
+        "Tarry stool and postural dizziness are warning signs even in a patient taking iron."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 144, Q950",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Black or tarry stools",
+          "url": "https://medlineplus.gov/ency/article/003130.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/003130.htm"
+    },
+    {
+      "id": "nf-1671",
+      "number": 1671,
+      "title": "Question 1671",
+      "topic": "pharmacology",
+      "question": [
+        "A patient with transfusion-dependent thalassemia receives prescribed deferoxamine for iron overload. They report new ringing in both ears and trouble hearing conversation. What should the nurse do?",
+        [
+          "Reassure the patient that hearing changes are part of iron removal.",
+          "Notify the treating team promptly about possible auditory toxicity.",
+          "Wait until the next scheduled ferritin test before reporting the symptoms.",
+          "Recommend taking extra deferoxamine because hearing changes prove iron overload has worsened."
+        ],
+        1,
+        "Deferoxamine can cause tinnitus or impaired hearing. Prompt review allows assessment and decisions about ongoing treatment."
+      ],
+      "keyIdea": "Ask about hearing and vision changes during deferoxamine therapy. New tinnitus or reduced hearing should prompt review for drug toxicity.",
+      "rationales": [
+        "Hearing changes are a potential adverse effect that needs evaluation, not an expected harmless sign of chelation.",
+        "Deferoxamine can cause tinnitus or impaired hearing. Prompt review allows assessment and decisions about ongoing treatment.",
+        "Serum ferritin monitoring does not assess new hearing impairment and should not delay review.",
+        "The symptom can be drug-related. Additional dosing without assessment may worsen toxicity."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 84, Q514",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Desferal auditory and ocular toxicity",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7174843-5965-49fc-b842-f7eff7b48bbc"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7174843-5965-49fc-b842-f7eff7b48bbc"
+    },
+    {
+      "id": "nf-1672",
+      "number": 1672,
+      "title": "Question 1672",
+      "topic": "pediatric",
+      "question": [
+        "A caregiver calls about a five-year-old child with sickle cell disease whose measured temperature is 38.8°C. The child is alert and has no usual pain symptoms. Which instruction should the nurse give?",
+        [
+          "Wait for a typical pain crisis before seeking care.",
+          "Give an antipyretic and seek care only if the fever stays high tomorrow.",
+          "Take the child for immediate assessment at an emergency department and tell staff about the sickle cell disease.",
+          "Arrange a routine appointment if oral fluid intake decreases."
+        ],
+        2,
+        "Fever at this level can be the first sign of serious infection in a child with sickle cell disease and requires prompt hospital assessment."
+      ],
+      "keyIdea": "Fever in a child with sickle cell disease can be a sign of serious infection even when the child looks well. Follow the emergency fever plan and seek prompt hospital assessment at the specified temperature threshold.",
+      "rationales": [
+        "Serious infection can present with fever before pain or other symptoms appear.",
+        "Lowering the temperature does not treat a possible serious infection, and waiting can delay care.",
+        "Fever at this level can be the first sign of serious infection in a child with sickle cell disease and requires prompt hospital assessment.",
+        "Adequate fluid intake does not rule out serious infection in a child with sickle cell disease and fever."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 82, Q504",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Fever in sickle cell disease",
+          "url": "https://www.cdc.gov/sickle-cell/complications/fever.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/sickle-cell/complications/fever.html"
+    },
+    {
+      "id": "nf-1673",
+      "number": 1673,
+      "title": "Question 1673",
+      "topic": "fundamentals",
+      "question": [
+        "A stable adult is prescribed a red-cell transfusion through a newly inserted subclavian central venous catheter. The unit’s confirmation plan calls for a chest radiograph, which has been taken but has not yet been reviewed. What should the nurse do before using the new line?",
+        [
+          "Wait for documented confirmation of appropriate catheter tip position and clearance to use the line.",
+          "Start the transfusion if normal saline flushes without resistance.",
+          "Start the transfusion as soon as blood can be aspirated from the line.",
+          "Use the catheter if the patient can lie flat comfortably and has no chest pain."
+        ],
+        0,
+        "A newly inserted central catheter requires documented position confirmation by the approved method before initial use."
+      ],
+      "keyIdea": "Use the approved method to verify central catheter tip position before initial use. Blood return and an easy flush are patency checks and do not replace documented positioning.",
+      "rationales": [
+        "A newly inserted central catheter requires documented position confirmation by the approved method before initial use.",
+        "A patent flush does not establish correct location of the catheter tip.",
+        "Blood return alone does not verify tip location or exclude a placement problem.",
+        "The absence of symptoms does not confirm correct placement."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 182, Q1228",
+      "clinicalReferences": [
+        {
+          "label": "NSW Agency for Clinical Innovation: Central venous access devices",
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0010/239626/ACI-CVAD-clinical-practice-guide.pdf#page=28"
+        }
+      ],
+      "reference": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0010/239626/ACI-CVAD-clinical-practice-guide.pdf#page=28"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
