@@ -5800,6 +5800,390 @@
         }
       ],
       "reference": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/016131Orig1s028.pdf#page=10"
+    },
+    {
+      "id": "nf-1569",
+      "number": 1569,
+      "title": "Question 1569",
+      "topic": "emergency",
+      "question": [
+        "An adult with known primary adrenal insufficiency has vomiting, profound weakness and persistent hypotension after being unable to keep prescribed replacement medicine down. Which complication should the nurse suspect while activating urgent help?",
+        [
+          "Uncomplicated gastroenteritis",
+          "Adrenal crisis",
+          "A stable chronic endocrine finding",
+          "Thyroid storm"
+        ],
+        1,
+        "An acute cortisol deficit can cause severe hypotension and systemic deterioration. Inability to absorb replacement medicine increases concern."
+      ],
+      "keyIdea": "Suspect adrenal crisis when a patient with adrenal insufficiency develops acute illness and circulatory instability. Escalate immediately and follow the emergency treatment pathway.",
+      "rationales": [
+        "Vomiting can be a trigger, but persistent hypotension in a patient with adrenal insufficiency requires emergency assessment for crisis.",
+        "An acute cortisol deficit can cause severe hypotension and systemic deterioration. Inability to absorb replacement medicine increases concern.",
+        "This is an acute deterioration with circulatory compromise, rather than a stable baseline finding.",
+        "The history of adrenal insufficiency, missed replacement and hypotension points to adrenal crisis in this vignette."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 217, Q1500",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG243: Emergency management of adrenal crisis",
+          "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations#emergency-management-of-adrenal-crisis"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations#emergency-management-of-adrenal-crisis"
+    },
+    {
+      "id": "nf-1570",
+      "number": 1570,
+      "title": "Question 1570",
+      "topic": "emergency",
+      "question": [
+        "An older adult with longstanding untreated hypothyroidism becomes difficult to rouse during a respiratory infection. The patient has hypothermia, bradycardia and slow, shallow breathing. Which endocrine emergency best fits?",
+        [
+          "Thyroid storm",
+          "Uncomplicated chronic hypothyroidism",
+          "Myxedema coma, also called decompensated severe hypothyroidism",
+          "Hyperosmolar hyperglycemic state identified by the temperature alone"
+        ],
+        2,
+        "The combination of altered mental status, hypothermia, bradycardia and hypoventilation in severe hypothyroidism warrants emergency assessment."
+      ],
+      "keyIdea": "Myxedema coma is severe decompensated hypothyroidism and can occur even without complete coma. Altered consciousness, hypothermia and hypoventilation warrant emergency action.",
+      "rationales": [
+        "Thyroid storm more typically involves fever and tachycardia in a hyperthyroid patient.",
+        "Reduced consciousness and hypoventilation indicate severe acute deterioration, not routine stable hypothyroidism.",
+        "The combination of altered mental status, hypothermia, bradycardia and hypoventilation in severe hypothyroidism warrants emergency assessment.",
+        "The temperature does not diagnose a hyperglycemic crisis. The full pattern and thyroid history support severe hypothyroid decompensation."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 71",
+      "clinicalReferences": [
+        {
+          "label": "Joint endocrine consensus: Management of myxoedema coma",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
+        }
+      ],
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
+    },
+    {
+      "id": "nf-1571",
+      "number": 1571,
+      "title": "Question 1571",
+      "topic": "assessment",
+      "question": [
+        "An adult reports reduced hearing in the left ear. The Weber sound is louder on the left, and on that side the Rinne test finds bone conduction greater than air conduction. Which pattern is most consistent with these findings?",
+        [
+          "Left-sided sensorineural hearing loss",
+          "Right-sided conductive hearing loss",
+          "Normal, symmetric hearing",
+          "Left-sided conductive hearing loss"
+        ],
+        3,
+        "Weber lateralization to the symptomatic ear and bone conduction greater than air conduction in that ear support a conductive deficit."
+      ],
+      "keyIdea": "Weber assesses where the tone is heard more loudly. Rinne compares bone and air conduction. Together they can suggest a pattern that can be investigated with formal hearing assessment.",
+      "rationales": [
+        "In isolated left sensorineural loss, Weber usually lateralizes toward the better right ear and Rinne typically still has air conduction greater than bone conduction.",
+        "A right conductive deficit would usually make Weber louder on the right.",
+        "Normal symmetric hearing would not explain both the lateralization and bone conduction exceeding air conduction.",
+        "Weber lateralization to the symptomatic ear and bone conduction greater than air conduction in that ear support a conductive deficit."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 185, Q1243–Q1246",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Bone conduction evaluation",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK578177/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK578177/"
+    },
+    {
+      "id": "nf-1572",
+      "number": 1572,
+      "title": "Question 1572",
+      "topic": "community",
+      "question": [
+        "A patient has received an allogeneic hematopoietic stem cell transplant and is assigned a Protective Environment room. Which engineering feature helps prevent unfiltered corridor air from entering the room?",
+        [
+          "Positive room pressure relative to the corridor, with appropriately filtered supply air.",
+          "Negative room pressure relative to the corridor.",
+          "Open windows to dilute indoor contaminants.",
+          "Discontinuing ventilation when the room is occupied."
+        ],
+        0,
+        "Positive pressure directs air outward through leaks or openings. Filtration of supply air lowers exposure to airborne environmental particles."
+      ],
+      "keyIdea": "A Protective Environment for eligible transplant patients uses filtered supply air and positive pressure. An airborne infection isolation room uses negative pressure for containment.",
+      "rationales": [
+        "Positive pressure directs air outward through leaks or openings. Filtration of supply air lowers exposure to airborne environmental particles.",
+        "Negative pressure draws air inward and is used for containment in an airborne infection isolation room.",
+        "Open windows bypass controlled airflow and filtration.",
+        "Protective airflow and filtration must continue while the room is in clinical use."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 85, Q411",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Components of a protective environment",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-5.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-5.html"
+    },
+    {
+      "id": "nf-1573",
+      "number": 1573,
+      "title": "Question 1573",
+      "topic": "medical",
+      "question": [
+        "A patient receiving cytotoxic chemotherapy phones to report a new temperature of 38.3°C and a sore throat. What should the nurse advise first?",
+        [
+          "Wait until the fever has lasted 24 hours before reporting it again.",
+          "Arrange urgent assessment through the oncology fever pathway and identify the recent chemotherapy.",
+          "Take an antipyretic and cancel assessment if the temperature falls.",
+          "Start leftover oral antibiotics and report back at the next scheduled visit."
+        ],
+        1,
+        "Fever during chemotherapy can be the only early sign of a serious infection and requires urgent evaluation."
+      ],
+      "keyIdea": "A new fever during chemotherapy is an urgent finding, even when symptoms are mild and the neutrophil count is not yet known. Follow the oncology team's emergency pathway.",
+      "rationales": [
+        "Waiting can delay treatment of serious infection in a patient who may be neutropenic.",
+        "Fever during chemotherapy can be the only early sign of a serious infection and requires urgent evaluation.",
+        "A fall in temperature after an antipyretic does not exclude infection and should not delay assessment.",
+        "Self-treatment can delay appropriate cultures, assessment and treatment."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 69, Q413",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Fever during chemotherapy",
+          "url": "https://www.cdc.gov/cancer-preventing-infections/patients/fever.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/cancer-preventing-infections/patients/fever.html"
+    },
+    {
+      "id": "nf-1574",
+      "number": 1574,
+      "title": "Question 1574",
+      "topic": "medical",
+      "question": [
+        "Shortly after a blood transfusion, an adult develops hypoxemia and new pulmonary edema. Blood pressure is higher than baseline, neck veins are distended, and fluid balance is markedly positive. The transfusion has been stopped. Which reaction best fits the volume-overload findings?",
+        [
+          "A mild allergic transfusion reaction",
+          "A febrile nonhemolytic transfusion reaction",
+          "Transfusion-associated circulatory overload",
+          "Transfusion-related acute lung injury"
+        ],
+        2,
+        "Pulmonary edema with increased blood pressure, elevated venous pressure and positive fluid balance favors circulatory overload."
+      ],
+      "keyIdea": "Acute breathlessness after transfusion warrants prompt assessment. Signs of circulatory overload help distinguish TACO from other reactions that can also cause respiratory distress.",
+      "rationales": [
+        "A mild allergic reaction typically presents with features such as urticaria or itching and does not explain the circulatory overload.",
+        "Fever and chills are typical. The prominent findings here are respiratory compromise and volume overload.",
+        "Pulmonary edema with increased blood pressure, elevated venous pressure and positive fluid balance favors circulatory overload.",
+        "Transfusion-related acute lung injury can cause hypoxemia and edema, but the pressure and volume findings described favor circulatory overload."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 19, Q85",
+      "clinicalReferences": [
+        {
+          "label": "AABB: Transfusion-associated circulatory overload",
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02-revised.pdf#page=15"
+        }
+      ],
+      "reference": "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02-revised.pdf#page=15"
+    },
+    {
+      "id": "nf-1575",
+      "number": 1575,
+      "title": "Question 1575",
+      "topic": "emergency",
+      "question": [
+        "An adult had sudden one-sided arm weakness and difficulty speaking 20 minutes ago. Both symptoms have resolved by the time the patient reaches triage. What should the nurse do?",
+        [
+          "Arrange a routine clinic appointment because the symptoms have resolved.",
+          "Wait for a second episode before initiating the stroke pathway.",
+          "Discharge the patient if the current neurological examination is normal.",
+          "Activate urgent stroke or TIA assessment and document the last-known-well and symptom timing."
+        ],
+        3,
+        "Resolved focal neurological symptoms may represent TIA or stroke. A time history and urgent assessment remain important."
+      ],
+      "keyIdea": "Sudden focal deficits are an emergency even when they resolve. Document when the patient was last well and when symptoms began and resolved, then follow the local stroke pathway.",
+      "rationales": [
+        "Transient focal symptoms can signal a serious cerebrovascular event and still require emergency assessment.",
+        "Waiting can delay evaluation and measures to reduce the risk of subsequent stroke.",
+        "A normal examination after symptom resolution does not make the preceding episode safe to ignore.",
+        "Resolved focal neurological symptoms may represent TIA or stroke. A time history and urgent assessment remain important."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 21, Q96",
+      "clinicalReferences": [
+        {
+          "label": "American Stroke Association: Transient ischemic attack",
+          "url": "https://www.stroke.org/en/about-Stroke/types-of-Stroke/tia-transient-ischemic-attack"
+        }
+      ],
+      "reference": "https://www.stroke.org/en/about-Stroke/types-of-Stroke/tia-transient-ischemic-attack"
+    },
+    {
+      "id": "nf-1576",
+      "number": 1576,
+      "title": "Question 1576",
+      "topic": "assessment",
+      "question": [
+        "An examiner palpates the right upper quadrant while an adult inhales deeply. Localized pain makes the patient abruptly stop inhaling. Which finding is being described?",
+        [
+          "Murphy sign",
+          "Rovsing sign",
+          "Cullen sign",
+          "Costovertebral angle tenderness"
+        ],
+        0,
+        "Inspiration brings the gallbladder area against the examining hand. Pain causing abrupt inspiratory arrest is a positive Murphy sign."
+      ],
+      "keyIdea": "A positive Murphy sign is an examination finding that supports gallbladder inflammation in the appropriate clinical context. It should be interpreted alongside the full assessment.",
+      "rationales": [
+        "Inspiration brings the gallbladder area against the examining hand. Pain causing abrupt inspiratory arrest is a positive Murphy sign.",
+        "Rovsing sign is right lower quadrant pain produced by palpation in the left lower quadrant.",
+        "Cullen sign refers to bruising around the umbilicus rather than a response to palpation.",
+        "That finding is elicited over the posterior flank, not by right upper quadrant palpation during inspiration."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 23, Q107",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual Professional Edition: Acute cholecystitis",
+          "url": "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
+    },
+    {
+      "id": "nf-1577",
+      "number": 1577,
+      "title": "Question 1577",
+      "topic": "medical",
+      "question": [
+        "An adult with worsening right lower quadrant pain, guarding and nausea says they want to take a laxative at home because they have not passed stool today. Which instruction is most appropriate?",
+        [
+          "Try a stimulant laxative and seek care only if it fails.",
+          "Avoid self-treatment with laxatives or enemas and seek urgent medical assessment.",
+          "Use an enema before medical assessment to determine whether the pain is bowel-related.",
+          "Wait until a fever develops because guarding alone cannot justify assessment."
+        ],
+        1,
+        "Suspected appendicitis or another acute abdominal condition needs evaluation before treatment for constipation."
+      ],
+      "keyIdea": "Progressive right lower quadrant pain with guarding should be evaluated for an acute abdominal cause. Laxatives and enemas should not be used as a test or substitute for evaluation.",
+      "rationales": [
+        "A laxative does not address a possible acute abdominal condition and could delay evaluation.",
+        "Suspected appendicitis or another acute abdominal condition needs evaluation before treatment for constipation.",
+        "An enema does not safely establish the cause of acute focal pain.",
+        "Progressive localized pain and guarding warrant urgent assessment even without a fever."
+      ],
+      "pdfSource": "summary Prometic- AMANI BAHARI (2).pdf, p. 2",
+      "clinicalReferences": [
+        {
+          "label": "Saudi Gastroenterology Association: Appendicitis",
+          "url": "https://www.saudigastro.com/patients/appendicitis"
+        }
+      ],
+      "reference": "https://www.saudigastro.com/patients/appendicitis"
+    },
+    {
+      "id": "nf-1578",
+      "number": 1578,
+      "title": "Question 1578",
+      "topic": "fundamentals",
+      "question": [
+        "Before an elective procedure requiring anesthesia, a patient tells the nurse they drank a large coffee with milk during the prescribed fasting period. What should the nurse do first?",
+        [
+          "Record the patient as fasted because the drink contained no solid food.",
+          "Cancel the surgery independently without consulting the anesthesia team.",
+          "Record the type, amount and time of intake and inform the anesthesia team before proceeding.",
+          "Wait until anesthesia begins to mention the drink."
+        ],
+        2,
+        "The anesthesia team needs accurate intake information to assess the applicable fasting requirements and aspiration risk."
+      ],
+      "keyIdea": "Verify recent oral intake before a procedure with anesthesia. If fasting instructions were not followed, report what was consumed, how much and when so the anesthesia team can assess the risk.",
+      "rationales": [
+        "Coffee with milk differs from a clear liquid, and the intake must be accurately reported.",
+        "The anesthesia team should assess aspiration risk and determine whether and how the procedure can proceed.",
+        "The anesthesia team needs accurate intake information to assess the applicable fasting requirements and aspiration risk.",
+        "Delayed disclosure prevents the team from incorporating the information into its preprocedure decision."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 185, Q1247",
+      "clinicalReferences": [
+        {
+          "label": "American Society of Anesthesiologists: Preoperative fasting guideline",
+          "url": "https://www.asahq.org/coveo/~/media/sites/asahq/files/public/resources/standards-guidelines/practice-guidelines-for-preoperative-fasting.pdf#page=4"
+        }
+      ],
+      "reference": "https://www.asahq.org/coveo/~/media/sites/asahq/files/public/resources/standards-guidelines/practice-guidelines-for-preoperative-fasting.pdf#page=4"
+    },
+    {
+      "id": "nf-1579",
+      "number": 1579,
+      "title": "Question 1579",
+      "topic": "assessment",
+      "question": [
+        "After a stroke, a patient speaks fluently but often uses words that do not fit the conversation. Hearing is adequate and the patient has marked difficulty understanding simple spoken instructions. Which communication impairment best fits?",
+        [
+          "Dysarthria",
+          "Predominantly expressive nonfluent aphasia",
+          "A peripheral hearing deficit",
+          "Fluent aphasia with impaired comprehension, often called receptive aphasia"
+        ],
+        3,
+        "Fluent but poorly meaningful speech together with impaired comprehension is characteristic of this language impairment."
+      ],
+      "keyIdea": "Assess comprehension and expression separately after stroke. Speaking fluently does not guarantee the person understands instructions or communicates their intended meaning.",
+      "rationales": [
+        "Dysarthria affects speech production and clarity, not primary understanding of language.",
+        "This typically involves effortful, limited speech. The pattern described is fluent speech with marked comprehension difficulty.",
+        "The patient hears adequately, and the word substitutions and comprehension impairment point to a language disorder.",
+        "Fluent but poorly meaningful speech together with impaired comprehension is characteristic of this language impairment."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 21, Q96",
+      "clinicalReferences": [
+        {
+          "label": "American Speech-Language-Hearing Association: Aphasia",
+          "url": "https://www.asha.org/Practice-Portal/Clinical-Topics/Aphasia"
+        }
+      ],
+      "reference": "https://www.asha.org/Practice-Portal/Clinical-Topics/Aphasia"
+    },
+    {
+      "id": "nf-1580",
+      "number": 1580,
+      "title": "Question 1580",
+      "topic": "medical",
+      "question": [
+        "A nurse reviews a complete blood count showing low hemoglobin with a reduced red cell count, low white cells and low platelets. Which term describes this combined finding?",
+        [
+          "Pancytopenia",
+          "Isolated anemia",
+          "Isolated thrombocytopenia",
+          "Leukocytosis"
+        ],
+        0,
+        "Pancytopenia is a decrease across the red cell, white cell and platelet lines."
+      ],
+      "keyIdea": "Pancytopenia describes reductions across all three major blood cell lines. It names a laboratory pattern rather than its underlying cause.",
+      "rationales": [
+        "Pancytopenia is a decrease across the red cell, white cell and platelet lines.",
+        "Anemia describes the red cell or hemoglobin reduction but does not account for the other low cell counts.",
+        "Thrombocytopenia describes the platelet reduction alone.",
+        "Leukocytosis means an elevated white cell count, the opposite of one finding described."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 143, Q944",
+      "clinicalReferences": [
+        {
+          "label": "National Cancer Institute: Pancytopenia",
+          "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pancytopenia"
+        }
+      ],
+      "reference": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pancytopenia"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
