@@ -7816,6 +7816,230 @@
         }
       ],
       "reference": "https://link.springer.com/article/10.1007/s00467-022-05739-3"
+    },
+    {
+      "id": "nf-1632",
+      "number": 1632,
+      "title": "Question 1632",
+      "topic": "pharmacology",
+      "question": [
+        "A patient taking a stable maintenance dose of lithium plans to start a very low-sodium diet without discussing it with the care team. If the lithium dose stays the same, what change should the nurse anticipate?",
+        [
+          "Lithium concentration may rise because the kidneys can retain more lithium during sodium depletion.",
+          "Lithium concentration will reliably fall because less sodium is available in the diet.",
+          "Lithium concentration will stay unchanged as long as no tablets are missed.",
+          "Lithium will be excreted faster because the liver metabolizes it more quickly on a low-sodium diet."
+        ],
+        0,
+        "Reduced sodium intake can contribute to sodium depletion, which can decrease renal lithium clearance and increase toxicity risk."
+      ],
+      "keyIdea": "A marked drop in sodium intake can increase lithium retention. Patients on lithium should discuss major changes in salt intake or fluid balance with their care team.",
+      "rationales": [
+        "Reduced sodium intake can contribute to sodium depletion, which can decrease renal lithium clearance and increase toxicity risk.",
+        "Sodium depletion can increase lithium retention. This is not a reliable way to lower the lithium level.",
+        "Lithium levels can change when renal clearance changes, even with identical dosing.",
+        "Lithium is cleared primarily by the kidneys. This is not a hepatic metabolism effect."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 3, Q5",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Lithium and sodium balance",
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=266b92c5-867a-d024-e063-6394a90a3875"
+        }
+      ],
+      "reference": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=266b92c5-867a-d024-e063-6394a90a3875"
+    },
+    {
+      "id": "nf-1633",
+      "number": 1633,
+      "title": "Question 1633",
+      "topic": "pharmacology",
+      "question": [
+        "An adult taking maintenance theophylline develops repeated vomiting and new palpitations at rest. The next dose is due. Which nursing action is most appropriate?",
+        [
+          "Give the dose with a snack and reassess tomorrow.",
+          "Withhold the next dose, promptly notify the clinical team and arrange a serum theophylline level according to protocol.",
+          "Give half the next dose without contacting the clinical team.",
+          "Give an extra dose to replace the dose the patient might have vomited."
+        ],
+        1,
+        "Vomiting and palpitations can signal toxicity. The team needs to assess the patient and measure the concentration before further doses."
+      ],
+      "keyIdea": "Theophylline has a narrow margin between therapeutic and toxic concentrations. Repeated vomiting or new cardiovascular symptoms during treatment warrant prompt assessment and a level before further dosing.",
+      "rationales": [
+        "Food does not address possible theophylline toxicity, and an additional dose may worsen it.",
+        "Vomiting and palpitations can signal toxicity. The team needs to assess the patient and measure the concentration before further doses.",
+        "Even a reduced dose adds exposure when toxicity is possible. Dose adjustment requires clinical assessment.",
+        "Absorption is uncertain. An extra dose can increase the drug concentration further."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 10, Q3",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Theophylline, signs of toxicity and monitoring",
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=32b9780f-c46f-4e0f-9641-2cab60600e6e&type=pdf#page=9"
+        }
+      ],
+      "reference": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=32b9780f-c46f-4e0f-9641-2cab60600e6e&type=pdf#page=9"
+    },
+    {
+      "id": "nf-1634",
+      "number": 1634,
+      "title": "Question 1634",
+      "topic": "pharmacology",
+      "question": [
+        "Six days after starting unfractionated heparin, a patient’s platelet count falls from 248 to 105 × 10⁹/L and a new deep vein thrombosis is confirmed. Which complication should the nurse raise immediately with the clinical team?",
+        [
+          "Expected platelet variation during effective anticoagulation",
+          "Vitamin K deficiency caused by heparin",
+          "Heparin-induced thrombocytopenia with thrombosis",
+          "An isolated heparin-related bleeding event"
+        ],
+        2,
+        "A substantial relative platelet fall within the usual time window, together with a new thrombosis, should trigger urgent assessment for immune-mediated HIT."
+      ],
+      "keyIdea": "Suspect immune-mediated HIT when platelets fall substantially several days after heparin exposure, particularly with a new clot. Use the baseline count, timing and clinical context to guide urgent evaluation.",
+      "rationales": [
+        "This fall is more than half of baseline, and a new clot makes routine variation unlikely.",
+        "Vitamin K deficiency affects clotting factor activity. It does not explain this pattern of platelet fall and thrombosis after heparin exposure.",
+        "A substantial relative platelet fall within the usual time window, together with a new thrombosis, should trigger urgent assessment for immune-mediated HIT.",
+        "The new finding is a clot. A bleeding event alone does not explain this combination of timing, platelet fall and thrombosis."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 51",
+      "clinicalReferences": [
+        {
+          "label": "American Society of Hematology: Evaluation and management of suspected HIT",
+          "url": "https://www.hematology.org/-/media/Hematology/Files/Education/Clinicians/Guidelines-Quality/Documents/ASH_VTE_HIT_PocketGuide.pdf#page=2"
+        }
+      ],
+      "reference": "https://www.hematology.org/-/media/Hematology/Files/Education/Clinicians/Guidelines-Quality/Documents/ASH_VTE_HIT_PocketGuide.pdf#page=2"
+    },
+    {
+      "id": "nf-1635",
+      "number": 1635,
+      "title": "Question 1635",
+      "topic": "pharmacology",
+      "question": [
+        "An adult with acute chest pain has a prescribed as-needed dose of sublingual nitroglycerin. During medication reconciliation, the patient reports taking sildenafil two hours ago. What should the nurse do?",
+        [
+          "Give the prescribed dose because sublingual medication has no systemic interaction.",
+          "Give the dose if the initial blood pressure is normal.",
+          "Give half the dose and have the patient lie down.",
+          "Withhold nitroglycerin, alert the clinical team immediately and continue urgent chest pain assessment."
+        ],
+        3,
+        "Recent sildenafil use contraindicates nitroglycerin because the combination can cause severe hypotension. Withholding it should not delay assessment of the chest pain."
+      ],
+      "keyIdea": "Nitrates and PDE5 inhibitors can produce a dangerous drop in blood pressure together. Ask about recent use and communicate it immediately while continuing the acute chest pain pathway.",
+      "rationales": [
+        "Sublingual nitroglycerin acts systemically. Sildenafil can amplify its blood pressure effect.",
+        "A normal starting blood pressure does not prevent a severe fall after the two drugs are combined.",
+        "Dose reduction and positioning do not make the combination safe.",
+        "Recent sildenafil use contraindicates nitroglycerin because the combination can cause severe hypotension. Withholding it should not delay assessment of the chest pain."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 32, Q165",
+      "clinicalReferences": [
+        {
+          "label": "FDA: Nitrostat and PDE5 inhibitor contraindication",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/021134s009lbl.pdf#page=4"
+        }
+      ],
+      "reference": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/021134s009lbl.pdf#page=4"
+    },
+    {
+      "id": "nf-1636",
+      "number": 1636,
+      "title": "Question 1636",
+      "topic": "pharmacology",
+      "question": [
+        "During an independent medication check, a nurse sees an order to give potassium chloride concentrate by direct IV push for a low serum potassium level. What should the nurse do?",
+        [
+          "Give the concentrate over several minutes with ECG monitoring.",
+          "Stop and clarify the order so any needed IV potassium can be given as a properly diluted, pump-controlled infusion under protocol.",
+          "Give the concentrate through a central line instead of a peripheral line.",
+          "Give the concentrate through the port of a running saline bag so it mixes in the tubing."
+        ],
+        1,
+        "Direct IV injection of potassium chloride concentrate can cause fatal arrhythmia or cardiac arrest. Replacement requires a verified and appropriately prepared infusion."
+      ],
+      "keyIdea": "Concentrated potassium chloride is a high-alert medication. Verify the formulation, dilution and infusion rate before giving IV replacement. Never give the concentrate by direct IV injection.",
+      "rationales": [
+        "Direct IV administration is unsafe even if it is slowed or continuously monitored.",
+        "Direct IV injection of potassium chloride concentrate can cause fatal arrhythmia or cardiac arrest. Replacement requires a verified and appropriately prepared infusion.",
+        "Central access does not make direct IV injection of potassium concentrate safe.",
+        "Mixing in the tubing does not ensure adequate dilution or a controlled dose rate."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 14, Q2",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Potassium chloride injection concentrate warning",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=559a0a8c-a8fe-40a5-b196-21f9308780ab"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=559a0a8c-a8fe-40a5-b196-21f9308780ab"
+    },
+    {
+      "id": "nf-1637",
+      "number": 1637,
+      "title": "Question 1637",
+      "topic": "pharmacology",
+      "question": [
+        "A patient taking isoniazid for latent tuberculosis reports new dark brown urine, poor appetite and yellowing of the eyes. What is the most appropriate response?",
+        [
+          "Reassure the patient that yellowing is an expected effect of treatment.",
+          "Advise taking the next dose with an antiemetic and report symptoms at the next routine visit.",
+          "Tell the patient to hold isoniazid and seek urgent assessment for possible drug-induced liver injury.",
+          "Continue isoniazid and add pyridoxine for the new symptoms."
+        ],
+        2,
+        "Dark urine, anorexia and jaundice are warning signs of hepatitis. The patient needs prompt clinical and laboratory evaluation."
+      ],
+      "keyIdea": "During isoniazid treatment, new jaundice or dark urine with systemic symptoms warrants holding the medication and urgent contact with the treating team. Early assessment helps identify possible liver injury.",
+      "rationales": [
+        "Yellow sclera is a warning sign that needs assessment, not an expected harmless effect of isoniazid.",
+        "Treating nausea alone and delaying review can miss a serious liver adverse effect.",
+        "Dark urine, anorexia and jaundice are warning signs of hepatitis. The patient needs prompt clinical and laboratory evaluation.",
+        "Pyridoxine helps prevent isoniazid-related neuropathy in selected patients. It does not treat suspected liver injury."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 159, Q1070",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Adverse reactions to latent tuberculosis treatment",
+          "url": "https://www.cdc.gov/tb/webcourses/TB101/page16747.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/tb/webcourses/TB101/page16747.html"
+    },
+    {
+      "id": "nf-1638",
+      "number": 1638,
+      "title": "Question 1638",
+      "topic": "pharmacology",
+      "question": [
+        "A hospitalized adult with severe renal impairment is receiving gentamicin. The team plans to add IV furosemide. Which risk should the nurse raise with the prescriber and pharmacist before administration?",
+        [
+          "Increased risk of ototoxicity from combining the two drugs",
+          "Reduced gentamicin absorption because furosemide binds it in the gut",
+          "Expected sedation from additive opioid activity",
+          "Loss of furosemide’s diuretic action from direct receptor blockade by gentamicin"
+        ],
+        0,
+        "Both medicines can affect hearing, and severe renal impairment adds risk. The proposed combination and administration plan need review."
+      ],
+      "keyIdea": "The risk of furosemide-associated hearing injury is higher with severe renal impairment, rapid IV administration or other ototoxic drugs. Check these factors when reviewing the medication plan.",
+      "rationales": [
+        "Both medicines can affect hearing, and severe renal impairment adds risk. The proposed combination and administration plan need review.",
+        "The patient is receiving IV therapy. A gut absorption interaction does not explain the principal concern.",
+        "Neither drug is an opioid, and this is not an opioid interaction.",
+        "The important recognized interaction is the increased risk of hearing toxicity."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 53, Q258",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Furosemide injection and ototoxicity",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d9caaab-d874-4cf1-b9fe-408452a18998"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d9caaab-d874-4cf1-b9fe-408452a18998"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
