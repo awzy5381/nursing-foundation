@@ -102,6 +102,19 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('.answer[aria-pressed="true"]').count(),1,'saved selected answer');
   eq(await page.locator('#flag-question').getAttribute('aria-pressed'),'true','saved flag');
   await visible(page.getByText('Not quite.',{exact:true}),'saved feedback');
+  eq(await page.locator('.option-rationales').getAttribute('open'),null,'rationales collapsed by default');
+  await page.locator('.option-rationales summary').click();
+  eq(await page.locator('.option-rationales li:visible').count(),4,'all rationales available on demand');
+  await page.locator('.general-idea summary').click();
+  await visible(page.locator('.general-idea-ar'),'Arabic explanation available in English mode');
+  await click(page,'Review lesson · Hand hygiene');
+  await visible(heading(page,'Hand hygiene'),'linked SNLE lesson');
+  eq(await page.locator('#lesson-quick-review').evaluate(summary=>summary.parentElement.open),true,'quick revision open');
+  eq(await page.evaluate(()=>state.stage),null,'lesson review does not choose a year');
+  await click(page,'Return to practice question');
+  await visible(page.getByText('Not quite.',{exact:true}),'original answer after lesson review');
+  eq(JSON.stringify(await page.locator('.answer').allTextContents()),JSON.stringify(originalOrder),'choice order after lesson review');
+  eq(await page.locator('.answer[aria-pressed="true"]').count(),1,'selected answer after lesson review');
   await click(page,'Flagged ✓');
   await click(page,'Finish practice');
   await click(page,'Back to practice');
@@ -259,7 +272,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Report question');
   await click(page,firstImported.question[1][firstImported.question[2]]);
   await visible(heading(page,'Understand the question'),'separate concept explanation');
-  await visible(heading(page,'Why each option is correct or incorrect'),'answer rationales');
+  await visible(page.locator('.option-rationales summary'),'answer rationale toggle');
   await visible(heading(page,'Sources'),'imported citations');
   await visible(heading(page,'Similar questions'),'related practice');
   await layout(page,tag+' imported feedback');

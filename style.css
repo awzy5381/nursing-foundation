@@ -306,3 +306,10 @@ html[dir=rtl] .subject-lesson-copy,html[dir=rtl] .reader-context-copy{text-align
 .snle-study-card button{width:100%;min-height:44px;text-align:center}
 .snle-weak-results{display:grid;gap:.5rem;margin:0;padding-inline-start:1.2rem}
 .snle-weak-results .meta{display:block}
+
+.answer-summary{font-weight:650}
+.option-rationales{margin-block-start:.75rem}
+.option-rationales summary,.original-explanation summary{cursor:pointer;min-height:44px;align-content:center}
+.option-rationales li+li{margin-block-start:.5rem}
+.option-rationales li p{margin-block-end:0}
+#lesson-quick-review{scroll-margin-block-start:5rem}
