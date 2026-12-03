@@ -6184,6 +6184,262 @@
         }
       ],
       "reference": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pancytopenia"
+    },
+    {
+      "id": "nf-1581",
+      "number": 1581,
+      "title": "Question 1581",
+      "topic": "fundamentals",
+      "question": [
+        "After emptying a Hemovac drain, a nurse finds the reservoir is fully expanded and the stopper is still open. Which action restores the prescribed closed suction?",
+        [
+          "Leave the reservoir expanded and close the stopper.",
+          "Compress the reservoir and close the stopper while it is compressed.",
+          "Fill the reservoir with sterile water and close it.",
+          "Attach the reservoir to wall suction without a new order."
+        ],
+        1,
+        "The sealed, compressed reservoir generates suction as it tries to expand."
+      ],
+      "keyIdea": "A Hemovac generates suction from its compressed reservoir. After emptying and measuring drainage, re-establish suction according to the device instructions and local policy.",
+      "rationales": [
+        "Closing an expanded reservoir does not create the intended negative pressure.",
+        "The sealed, compressed reservoir generates suction as it tries to expand.",
+        "Adding water does not restore the device's suction and can interfere with accurate drainage measurement.",
+        "A Hemovac provides its own suction when compressed and sealed. Wall suction is not the routine setup."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 134, Q873",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hemovac drain care",
+          "url": "https://medlineplus.gov/ency/patientinstructions/000038.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/patientinstructions/000038.htm"
+    },
+    {
+      "id": "nf-1582",
+      "number": 1582,
+      "title": "Question 1582",
+      "topic": "pediatric",
+      "question": [
+        "An infant being followed for hydrocephalus has head circumference measurements that have risen rapidly across percentile lines. Which additional finding most strongly supports concern for raised intracranial pressure?",
+        [
+          "A soft, flat anterior fontanelle in a calm infant.",
+          "Brief fullness of the anterior fontanelle only while crying.",
+          "A tense, bulging anterior fontanelle while calm and held upright.",
+          "A small, mobile scalp lump with a normal fontanelle."
+        ],
+        2,
+        "Persistent bulging at rest, together with accelerated head growth, raises concern for increased intracranial pressure and warrants prompt assessment."
+      ],
+      "keyIdea": "Evaluate the fontanelle with the infant calm and consider the head-growth trend. Persistent bulging or rapidly increasing head size warrants prompt clinical assessment.",
+      "rationales": [
+        "A soft, flat fontanelle does not add evidence of raised pressure.",
+        "Transient fullness with crying is less concerning than persistent bulging at rest.",
+        "Persistent bulging at rest, together with accelerated head growth, raises concern for increased intracranial pressure and warrants prompt assessment.",
+        "A localized scalp lump does not account for the pressure findings in this scenario."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 119, Q762",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hydrocephalus",
+          "url": "https://www.medlineplus.gov/ency/article/001571.htm"
+        }
+      ],
+      "reference": "https://www.medlineplus.gov/ency/article/001571.htm"
+    },
+    {
+      "id": "nf-1583",
+      "number": 1583,
+      "title": "Question 1583",
+      "topic": "nutrition",
+      "question": [
+        "A patient with recurrent gout asks which food to eat less often as part of a clinician's advice to limit very high-purine foods. Which example should the nurse identify?",
+        [
+          "Plain low-fat yogurt.",
+          "Fresh apple slices.",
+          "Whole-grain toast.",
+          "Beef liver."
+        ],
+        3,
+        "Organ meats such as liver are high in purines and are a common target for reduction."
+      ],
+      "keyIdea": "Limiting high-purine foods can be part of a gout care plan. Make specific, sustainable dietary changes alongside the agreed medication and follow-up plan.",
+      "rationales": [
+        "Low-fat dairy is generally lower in purines than organ meats.",
+        "Fruit does not represent the very high-purine choice among these options.",
+        "Whole-grain toast is not the main high-purine food in this list.",
+        "Organ meats such as liver are high in purines and are a common target for reduction."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 49, Q235",
+      "clinicalReferences": [
+        {
+          "label": "American College of Rheumatology: Guideline for management of gout",
+          "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41247"
+        }
+      ],
+      "reference": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41247"
+    },
+    {
+      "id": "nf-1584",
+      "number": 1584,
+      "title": "Question 1584",
+      "topic": "medical",
+      "question": [
+        "An ambulatory adult with osteoporosis has been cleared for low-impact weight-bearing exercise. Which activity fits that part of the plan?",
+        [
+          "Walking on a level surface at an appropriate pace.",
+          "Swimming laps in a pool.",
+          "Cycling on a seated stationary bicycle.",
+          "Stretching while lying on a treatment table."
+        ],
+        0,
+        "Walking loads the bones through the feet while the person supports their own body weight."
+      ],
+      "keyIdea": "Weight-bearing activities load the skeleton while the person supports their body against gravity. Choose the intensity and surface according to fracture and fall risk.",
+      "rationales": [
+        "Walking loads the bones through the feet while the person supports their own body weight.",
+        "Swimming can improve fitness, but the water supports much of the body weight.",
+        "Cycling can improve fitness, but the seat supports the person's weight and limits skeletal loading compared with walking.",
+        "Supported stretching can help flexibility but does not provide the intended weight-bearing load."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 145, Q955",
+      "clinicalReferences": [
+        {
+          "label": "Bone Health and Osteoporosis Foundation: Weight-bearing exercise",
+          "url": "https://www.bonehealthandosteoporosis.org/preventing-fractures/exercise-to-stay-healthy/weight-bearing/"
+        }
+      ],
+      "reference": "https://www.bonehealthandosteoporosis.org/preventing-fractures/exercise-to-stay-healthy/weight-bearing/"
+    },
+    {
+      "id": "nf-1585",
+      "number": 1585,
+      "title": "Question 1585",
+      "topic": "pharmacology",
+      "question": [
+        "An adult taking warfarin has major bleeding. The team has started rapid factor replacement with four-factor prothrombin complex concentrate. Which additional prescribed agent supports sustained reversal of warfarin's effect?",
+        [
+          "Protamine sulfate.",
+          "Vitamin K.",
+          "Idarucizumab.",
+          "Naloxone."
+        ],
+        1,
+        "Vitamin K supports renewed production of functional vitamin K-dependent clotting factors. Its effect takes time, so it complements rapid factor replacement."
+      ],
+      "keyIdea": "For major warfarin-related bleeding, rapid factor replacement supplies clotting factors while vitamin K supports sustained reversal. Follow the emergency reversal protocol.",
+      "rationales": [
+        "Protamine reverses unfractionated heparin. It does not restore vitamin K-dependent factor synthesis inhibited by warfarin.",
+        "Vitamin K supports renewed production of functional vitamin K-dependent clotting factors. Its effect takes time, so it complements rapid factor replacement.",
+        "Idarucizumab is a specific reversal agent for dabigatran rather than warfarin.",
+        "Naloxone reverses opioid effects and does not reverse anticoagulation."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 8, Q2",
+      "clinicalReferences": [
+        {
+          "label": "American College of Cardiology: Bleeding on oral anticoagulants",
+          "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2020.04.053"
+        }
+      ],
+      "reference": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2020.04.053"
+    },
+    {
+      "id": "nf-1586",
+      "number": 1586,
+      "title": "Question 1586",
+      "topic": "pharmacology",
+      "question": [
+        "A patient with acute deep vein thrombosis is starting warfarin under a specialist plan and asks why prescribed heparin continues during the first days. Which explanation is accurate?",
+        [
+          "Heparin is given to prevent warfarin from being absorbed too quickly.",
+          "Both medicines must always be continued for the entire treatment course.",
+          "Heparin supplies prompt anticoagulation while warfarin's full anticoagulant effect develops.",
+          "The overlap is needed only because heparin increases the INR more reliably than warfarin."
+        ],
+        2,
+        "Warfarin's effect is delayed while existing clotting factors clear, so initial coverage is needed when this treatment strategy is chosen."
+      ],
+      "keyIdea": "When warfarin is chosen for acute venous thrombosis, continue the prescribed initial anticoagulant until the overlap and INR requirements of the treatment protocol are met.",
+      "rationales": [
+        "The overlap does not control absorption of warfarin.",
+        "Heparin is usually stopped once the prescribed overlap and anticoagulation criteria are met.",
+        "Warfarin's effect is delayed while existing clotting factors clear, so initial coverage is needed when this treatment strategy is chosen.",
+        "INR guides warfarin monitoring. The reason for overlap is the need for immediate anticoagulation during initiation."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 8, Q3",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG158: Venous thromboembolic diseases",
+          "url": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+    },
+    {
+      "id": "nf-1587",
+      "number": 1587,
+      "title": "Question 1587",
+      "topic": "maternity",
+      "question": [
+        "A term newborn develops tachypnea, grunting and an oxygen requirement soon after delivery through thick meconium-stained fluid. The chest radiograph shows patchy opacities and hyperinflation. Which condition fits the findings?",
+        [
+          "Transient tachypnea of the newborn.",
+          "Isolated meconium staining without respiratory illness.",
+          "Normal transition after birth.",
+          "Meconium aspiration syndrome."
+        ],
+        3,
+        "Respiratory distress after meconium exposure with compatible chest imaging supports this diagnosis in the appropriate clinical context."
+      ],
+      "keyIdea": "Meconium passage alone does not establish aspiration syndrome. The diagnosis is considered when a newborn has respiratory distress and compatible findings after meconium exposure.",
+      "rationales": [
+        "Transient tachypnea can occur soon after birth, but the meconium exposure and patchy lung findings favor aspiration in this case.",
+        "Meconium staining alone is not a disease, but this infant also has respiratory distress and abnormal imaging.",
+        "An oxygen requirement, grunting and abnormal imaging require assessment rather than assuming normal transition.",
+        "Respiratory distress after meconium exposure with compatible chest imaging supports this diagnosis in the appropriate clinical context."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 33, Q159",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual Professional Edition: Meconium aspiration syndrome",
+          "url": "https://www.merckmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome"
+    },
+    {
+      "id": "nf-1588",
+      "number": 1588,
+      "title": "Question 1588",
+      "topic": "assessment",
+      "question": [
+        "During evaluation for possible meningitis, a clinician observes involuntary flexion of the hips and knees when the patient's neck is gently flexed. Which finding is being described?",
+        [
+          "Brudzinski sign.",
+          "Kernig sign.",
+          "Babinski sign.",
+          "Romberg sign."
+        ],
+        0,
+        "Involuntary hip and knee flexion during passive neck flexion is the classic description of Brudzinski sign."
+      ],
+      "keyIdea": "Brudzinski sign can suggest meningeal irritation. Its absence does not rule out meningitis, so urgent assessment should be based on the entire presentation.",
+      "rationales": [
+        "Involuntary hip and knee flexion during passive neck flexion is the classic description of Brudzinski sign.",
+        "Kernig sign involves pain or resistance during attempted knee extension with the hip flexed.",
+        "Babinski sign is an abnormal plantar response elicited at the sole of the foot.",
+        "Romberg testing assesses balance and does not involve passive neck flexion."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 131, Q858",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual Professional Edition: Overview of meningitis",
+          "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
