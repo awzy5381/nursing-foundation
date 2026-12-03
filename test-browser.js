@@ -63,6 +63,11 @@ async function testView(browser,engine,viewport,base){
   eq(await page.evaluate(()=>document.activeElement?.textContent),'Skip to content','keyboard skip link');
   await page.keyboard.press('Enter');
   eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
+  const theme0=await page.evaluate(()=>document.documentElement.dataset.theme);
+  await page.locator('#theme-switch').click();
+  eq(await page.evaluate(()=>document.documentElement.dataset.theme),theme0==='dark'?'light':'dark','theme switch toggles');
+  await page.locator('#theme-switch').click();
+  eq(await page.evaluate(()=>document.documentElement.dataset.theme),theme0,'theme switch restores');
   // SNLE must be visible and usable even without choosing a nursing year.
   await visible(page.locator('.snle-feature'),'SNLE on year picker');
   await snleLayout(page,tag+' English SNLE picker');
