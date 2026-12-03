@@ -7368,6 +7368,230 @@
         }
       ],
       "reference": "https://medlineplus.gov/ency/imagepages/1598.htm"
+    },
+    {
+      "id": "nf-1618",
+      "number": 1618,
+      "title": "Question 1618",
+      "topic": "maternity",
+      "question": [
+        "A stable newborn is breastfeeding and receiving standard overhead phototherapy for jaundice. The care team confirms that brief interruptions are clinically appropriate. What should the nurse advise the parent about feeding?",
+        [
+          "Continue breastfeeding during brief planned breaks and resume phototherapy promptly after feeds.",
+          "Replace breastfeeds with sterile water until the bilirubin falls.",
+          "Switch to formula for the entire course because breast milk makes phototherapy ineffective.",
+          "Wait until phototherapy ends before offering any feed."
+        ],
+        0,
+        "Short breaks permit continued breastfeeding when the newborn's condition and treatment plan allow them."
+      ],
+      "keyIdea": "Support feeding during standard phototherapy. When the clinical plan permits brief breastfeeding breaks, return the newborn to the lights promptly. Intensified treatment may require an uninterrupted exposure and a different feeding plan.",
+      "rationales": [
+        "Short breaks permit continued breastfeeding when the newborn's condition and treatment plan allow them.",
+        "Water does not provide the nutrition of breast milk and should not replace feeds.",
+        "Standard phototherapy does not by itself require stopping breast milk. Supplementation depends on individual feeding and clinical needs.",
+        "Newborns still need adequate intake during phototherapy. A feeding plan should continue throughout treatment."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 81, Q493",
+      "clinicalReferences": [
+        {
+          "label": "NICE: Jaundice in newborn babies, feeding during phototherapy",
+          "url": "https://www.nice.org.uk/guidance/cg98/resources/jaundice-innewborn-babies-under-28-days-975756073669#page=17"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg98/resources/jaundice-innewborn-babies-under-28-days-975756073669#page=17"
+    },
+    {
+      "id": "nf-1619",
+      "number": 1619,
+      "title": "Question 1619",
+      "topic": "pediatric",
+      "question": [
+        "A child with myelomeningocele is admitted for a planned procedure. The caregiver reports no known latex reaction. Which step should the nurse take when preparing supplies?",
+        [
+          "Use natural-rubber latex gloves unless a reaction is documented.",
+          "Select supplies made without natural-rubber latex and communicate the precaution to the procedure team.",
+          "Use the usual supplies if the child has tolerated latex balloons before.",
+          "Reserve latex-safe supplies for children with a positive allergy test."
+        ],
+        1,
+        "Reducing latex exposure is appropriate for children with spina bifida, including those with no known previous reaction."
+      ],
+      "keyIdea": "Children with spina bifida can become sensitized to natural-rubber latex, especially after repeated medical exposures. Preventive precautions include checking gloves and equipment before care begins.",
+      "rationales": [
+        "Children with spina bifida are at increased risk of latex sensitization. Avoidance starts before a reaction occurs.",
+        "Reducing latex exposure is appropriate for children with spina bifida, including those with no known previous reaction.",
+        "Previous apparent tolerance does not establish future safety.",
+        "A positive test is not required to apply preventive latex precautions in spina bifida."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 88, Q546",
+      "clinicalReferences": [
+        {
+          "label": "Spina Bifida Association: Latex and latex allergy guideline",
+          "url": "https://www.spinabifidaassociation.org/blog/latex-and-latex-allergy-in-spina-bifida-guideline/"
+        }
+      ],
+      "reference": "https://www.spinabifidaassociation.org/blog/latex-and-latex-allergy-in-spina-bifida-guideline/"
+    },
+    {
+      "id": "nf-1620",
+      "number": 1620,
+      "title": "Question 1620",
+      "topic": "pediatric",
+      "question": [
+        "A newborn with an open lumbosacral myelomeningocele is awaiting surgical closure in the neonatal unit. Breathing is stable, and the neonatal team has authorized positioning. Which position protects the exposed lesion from direct pressure?",
+        [
+          "Supine with the lower back resting on the mattress",
+          "Supine with a rolled towel under the lesion",
+          "Prone under neonatal observation",
+          "Seated with the lumbosacral area against a firm support"
+        ],
+        2,
+        "For this monitored newborn, prone positioning keeps the mattress off the open spinal lesion while awaiting repair."
+      ],
+      "keyIdea": "An open myelomeningocele contains vulnerable neural tissue. Before repair, use the neonatal team's prescribed positioning to prevent direct pressure on the defect.",
+      "rationales": [
+        "The mattress can press directly on a lumbosacral lesion in the supine position.",
+        "A towel under the lesion still applies pressure to exposed tissue.",
+        "For this monitored newborn, prone positioning keeps the mattress off the open spinal lesion while awaiting repair.",
+        "The firm support can press on the spinal lesion and is unsuitable for routine positioning."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 88, Q548",
+      "clinicalReferences": [
+        {
+          "label": "UW Health: Initial neonatal management of myelomeningocele",
+          "url": "https://nicu.pediatrics.wisc.edu/wp-content/uploads/sites/11/2022/05/Myelomeningocele-Neonatal-Protocol-5.2.2022.pdf#page=1"
+        }
+      ],
+      "reference": "https://nicu.pediatrics.wisc.edu/wp-content/uploads/sites/11/2022/05/Myelomeningocele-Neonatal-Protocol-5.2.2022.pdf#page=1"
+    },
+    {
+      "id": "nf-1621",
+      "number": 1621,
+      "title": "Question 1621",
+      "topic": "maternity",
+      "question": [
+        "During a routine newborn head assessment, the nurse feels a diamond-shaped soft gap where the frontal and parietal bones meet. Which structure is this?",
+        [
+          "Posterior fontanelle",
+          "Sagittal suture",
+          "Coronal suture",
+          "Anterior fontanelle"
+        ],
+        3,
+        "The anterior fontanelle is the diamond-shaped space at the junction of the frontal and parietal bones."
+      ],
+      "keyIdea": "Use shape and location to identify the fontanelles. The anterior fontanelle is diamond-shaped near the front of the skull. The posterior fontanelle is smaller and usually triangular.",
+      "rationales": [
+        "The posterior fontanelle is typically triangular and lies toward the back of the skull.",
+        "The sagittal suture is the narrow seam between the parietal bones.",
+        "The coronal suture is a seam between the frontal and parietal bones. The wider diamond-shaped gap at the midline is the anterior fontanelle.",
+        "The anterior fontanelle is the diamond-shaped space at the junction of the frontal and parietal bones."
+      ],
+      "pdfSource": "3-3NEONATES,SNLE_KSA.pdf, p. 5, Q24",
+      "clinicalReferences": [
+        {
+          "label": "American Academy of Family Physicians: Newborn head examination",
+          "url": "https://www.aafp.org/afp/2014/0901/p289.pdf#page=3"
+        }
+      ],
+      "reference": "https://www.aafp.org/afp/2014/0901/p289.pdf#page=3"
+    },
+    {
+      "id": "nf-1622",
+      "number": 1622,
+      "title": "Question 1622",
+      "topic": "maternity",
+      "question": [
+        "A nurse helps a caregiver position a stable preterm newborn upright against their chest for supervised kangaroo mother care. Which head and neck position helps keep the airway clear?",
+        [
+          "The head facing into the caregiver's chest, with the nose resting against the skin",
+          "The head turned to one side, neck slightly extended and nose and mouth visible",
+          "The chin pressed firmly against the infant's chest",
+          "The neck sharply extended with the face pointed upward"
+        ],
+        1,
+        "This position keeps the airway open and lets the caregiver and clinical team observe breathing."
+      ],
+      "keyIdea": "During supervised kangaroo mother care, position the preterm newborn so the face stays visible and the nose and mouth remain clear. Observe breathing and follow the neonatal team's positioning instructions.",
+      "rationales": [
+        "Pressure against the nose or mouth can obstruct airflow.",
+        "This position keeps the airway open and lets the caregiver and clinical team observe breathing.",
+        "Neck flexion can narrow the infant's airway.",
+        "Marked extension is unnecessary. Slight extension with the face visible supports a clear airway."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 196, Q1347",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Kangaroo mother care, a clinical practice guide",
+          "url": "https://cdn.who.int/media/docs/default-source/newborn-health/kangaroo_mother_care_a_clinical_practice_guide.pdf?download=true#page=69"
+        }
+      ],
+      "reference": "https://cdn.who.int/media/docs/default-source/newborn-health/kangaroo_mother_care_a_clinical_practice_guide.pdf?download=true#page=69"
+    },
+    {
+      "id": "nf-1623",
+      "number": 1623,
+      "title": "Question 1623",
+      "topic": "maternity",
+      "question": [
+        "At 33 weeks of pregnancy, a patient reports new right upper abdominal pain and nausea. Testing shows hemolysis, elevated liver enzymes and a platelet count of 74 × 10⁹/L. Which complication should the nurse suspect and escalate urgently?",
+        [
+          "Intrahepatic cholestasis of pregnancy",
+          "Gestational thrombocytopenia",
+          "HELLP syndrome",
+          "Uncomplicated biliary colic"
+        ],
+        2,
+        "The findings match the three components of HELLP. The patient needs urgent obstetric assessment."
+      ],
+      "keyIdea": "HELLP combines hemolysis, elevated liver enzymes and low platelets. Right upper abdominal pain in late pregnancy together with this lab pattern warrants urgent obstetric assessment.",
+      "rationales": [
+        "Cholestasis typically presents with itching and elevated bile acids. It does not account for the combination of hemolysis and thrombocytopenia.",
+        "Gestational thrombocytopenia is usually mild and isolated. Hemolysis and liver enzyme elevation require another explanation.",
+        "The findings match the three components of HELLP. The patient needs urgent obstetric assessment.",
+        "Biliary colic can cause right upper abdominal pain. It does not usually explain concurrent hemolysis and thrombocytopenia."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 43, Q240",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: HELLP syndrome",
+          "url": "https://medlineplus.gov/ency/article/000890.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/000890.htm"
+    },
+    {
+      "id": "nf-1624",
+      "number": 1624,
+      "title": "Question 1624",
+      "topic": "maternity",
+      "question": [
+        "The nurse is preparing the prescribed intramuscular vitamin K dose for a healthy term newborn. Which injection site should the nurse use?",
+        [
+          "Vastus lateralis in the anterolateral thigh",
+          "Deltoid in the upper arm",
+          "Dorsogluteal muscle in the buttock",
+          "Subcutaneous tissue of the abdomen"
+        ],
+        0,
+        "This thigh muscle is the preferred site for routine intramuscular injection in newborns."
+      ],
+      "keyIdea": "For newborn intramuscular vitamin K prophylaxis, identify the vastus lateralis on the outer front of the thigh and use the neonatal medication protocol.",
+      "rationales": [
+        "This thigh muscle is the preferred site for routine intramuscular injection in newborns.",
+        "The newborn's deltoid has less muscle mass and is not the preferred site for this dose.",
+        "This site is avoided in newborns because of nearby structures including the sciatic nerve.",
+        "The prescription specifies delivery into muscle. Abdominal subcutaneous tissue is a different route."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 84, Q518",
+      "clinicalReferences": [
+        {
+          "label": "Queensland Health: Neonatal medicines and intramuscular injection technique",
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0043/859678/g-neomed.pdf#page=18"
+        }
+      ],
+      "reference": "https://www.health.qld.gov.au/__data/assets/pdf_file/0043/859678/g-neomed.pdf#page=18"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
