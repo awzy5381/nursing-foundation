@@ -13,3 +13,10 @@
 ## Targeted review and practice access
 
 Reviewed 21 lessons with public 2025 AHA chapters; updated 10 lessons. Pediatric severe bradycardia with poor perfusion despite effective oxygenation and ventilation, age-specific AED attenuation, infant choking technique and adult medication timing were clarified. Added dedicated resuscitation question and case shortcuts in Practice for Year 2, Year 4 and New Nurse. Existing bank size unchanged. No copied algorithms or images. Full competency and independent educator review still pending.
+
+## Decision pathways and mastery practice
+
+- Year 2 BLS includes adult CPR and AED use, pediatric CPR and AED use, and choking across ages.
+- Year 4 ACLS includes VF or pulseless VT, PEA or asystole, bradycardia and tachycardia with a pulse, and post-arrest care.
+- Eight original bilingual flow diagrams link to the official AHA algorithms. The adult pathways include selected algorithm doses and timing for education.
+- Each pathway has four original case questions. Practice offers mixed BLS and ACLS sessions, option-specific feedback, an Arabic explanation, and retry for missed answers. Questions follow the site's existing English question format.

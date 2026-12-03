@@ -124,6 +124,38 @@ console.log('PASS: resuscitation subjects, lesson quizzes and return navigation'
 for(const [stage,group,count] of [['y2','bls',9],['y4','acls',8],['grad','codepractice',4]]){check("changeStage("+JSON.stringify(stage)+")");nav[1].click();click('Start resuscitation quiz · '+count+' questions');assert.equal(check('quizIds.length'),count);assert.ok(check("quizIds.every(id=>lessons.find(l=>l.id===id).group==="+JSON.stringify(group)+")"));click('Exit practice');click('Start resuscitation scenarios · 2');assert.equal(check('quizMode'),'scenario');assert.equal(check('quizIds.length'),2);assert.ok(check("quizIds.every(id=>lessons.find(l=>l.id===scenarios.find(c=>c.id===id).lesson).group==="+JSON.stringify(group)+")"));click('Exit practice');}
 console.log('PASS: dedicated resuscitation quizzes and scenario shortcuts in all three stages');
 
+for(const [stage,group,count] of [['y2','bls',12],['y4','acls',20]]){
+ check('changeStage('+JSON.stringify(stage)+')');
+ walk(main).find(n=>n.id==='module-'+group).click();
+ const guide=walk(main).find(n=>n.className==='resus-guide');
+ assert.equal(walk(guide).filter(n=>n.className==='resus-step').length,count);
+ assert.ok(walk(guide).filter(n=>n.tagName==='a').every(n=>n.href.startsWith('https://')));
+ nav[1].click();
+ click('Practice all '+count+' '+group.toUpperCase()+' decisions');
+ assert.equal(check('quizMode'),'resuscitation');
+ assert.equal(check('quizIds.length'),count);
+ const items=check('quizIds.map(id=>resuscitationBank.find(q=>q.id===id))');
+ for(const [index,item] of items.entries()){
+  click(item.question[1][index===0?(item.question[2]+1)%3:item.question[2]]);
+  assert.ok(walk(main).some(n=>n.textContent===item.keyIdeaAr));
+  if(index===0){
+   click('Review lesson');
+   assert.equal(check('current'),item.lesson);
+   click('Return to practice question');
+   assert.equal(check('sessionCorrect'),0);
+  }
+  click(index===count-1?'Finish practice':'Next question →');
+ }
+ assert.equal(check('sessionCorrect'),count-1);
+ click('Retry this session’s missed questions');
+ assert.equal(check('quizIds[0]'),items[0].id);
+ assert.equal(check('quizIds.length'),1);
+ click(items[0].question[1][items[0].question[2]]);
+ assert.equal(check('sessionCorrect'),1);
+ click('Exit practice');
+}
+console.log('PASS: BLS and ACLS maps, all 32 cases, explanations, review return and missed-question retry');
+
 check("changeStage('y1')");check("openLesson('cells')");click('← Year lessons');assert.equal(check('current'),null);assert.equal(check('expandedGroup'),'body');assert.equal(focused.id,'lesson-row-cells');console.log('PASS: returning to year lessons restores the original lesson focus');
 
  // Search never crosses the selected year, and opening a result retains progress.
