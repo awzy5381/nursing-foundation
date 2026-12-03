@@ -8488,6 +8488,230 @@
         }
       ],
       "reference": "https://www.cdc.gov/infection-control/media/pdfs/guidelines-cdi-primer-2016-508.pdf#page=40"
+    },
+    {
+      "id": "nf-1653",
+      "number": 1653,
+      "title": "Question 1653",
+      "topic": "maternity",
+      "question": [
+        "Twelve days after birth, a patient develops sudden heavy vaginal bleeding and dizziness. The team begins emergency assessment. How should the nurse classify the bleeding by its timing?",
+        [
+          "Secondary postpartum hemorrhage",
+          "Primary postpartum hemorrhage",
+          "Normal lochia at this stage",
+          "Antepartum hemorrhage"
+        ],
+        0,
+        "Excessive bleeding after the first 24 hours can be secondary postpartum hemorrhage. Day 12 falls within the recognized postpartum interval."
+      ],
+      "keyIdea": "Use the time since delivery to classify postpartum hemorrhage. Heavy new bleeding days or weeks after birth can be secondary postpartum hemorrhage and warrants urgent evaluation.",
+      "rationales": [
+        "Excessive bleeding after the first 24 hours can be secondary postpartum hemorrhage. Day 12 falls within the recognized postpartum interval.",
+        "Primary postpartum hemorrhage occurs within the first 24 hours after birth.",
+        "Sudden heavy bleeding with dizziness needs urgent assessment and is not an expected lochia pattern.",
+        "Antepartum bleeding occurs before birth."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 47, Q230",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Urgent care for postpartum hemorrhage",
+          "url": "https://dam.acog.org/download/assets/acog_urgent-care-postpartum-hemorrhage-guideline.pdf/c4ea8904d48711f1b4e77ee92a45f438#page=1"
+        }
+      ],
+      "reference": "https://dam.acog.org/download/assets/acog_urgent-care-postpartum-hemorrhage-guideline.pdf/c4ea8904d48711f1b4e77ee92a45f438#page=1"
+    },
+    {
+      "id": "nf-1654",
+      "number": 1654,
+      "title": "Question 1654",
+      "topic": "maternity",
+      "question": [
+        "Shortly after a vaginal birth, a patient has persistent bright red vaginal bleeding. The fundus is firm and midline, and the placenta appears complete. While the hemorrhage response is underway, which cause should the nurse flag for assessment?",
+        [
+          "Uterine atony as the only likely cause",
+          "Genital tract laceration",
+          "A distended bladder displacing the uterus",
+          "Expected postpartum discharge"
+        ],
+        1,
+        "A cervical or vaginal laceration can bleed even when the uterus is well contracted."
+      ],
+      "keyIdea": "Ongoing bleeding despite a well-contracted uterus should prompt inspection for genital tract trauma while the team evaluates other causes and treats blood loss.",
+      "rationales": [
+        "Atony typically produces an inadequately contracted, boggy uterus. The firm fundus should prompt assessment for other causes as well.",
+        "A cervical or vaginal laceration can bleed even when the uterus is well contracted.",
+        "A full bladder can displace the fundus from the midline. It does not best explain persistent bright red bleeding with these findings.",
+        "Persistent bright red bleeding after birth needs assessment for hemorrhage rather than reassurance."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 53, Q308",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual Professional Edition: Postpartum hemorrhage, causes and assessment",
+          "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/postpartum-hemorrhage"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/postpartum-hemorrhage"
+    },
+    {
+      "id": "nf-1655",
+      "number": 1655,
+      "title": "Question 1655",
+      "topic": "maternity",
+      "question": [
+        "Two hours after vaginal birth, a stable patient has only scant lochia, but the nurse finds a firm fundus above the expected level and shifted to the right. The patient has not voided since birth. Which action is most appropriate?",
+        [
+          "Begin fundal massage despite the uterus already being firm.",
+          "Wait until the next routine shift check without further assessment.",
+          "Assess bladder fullness, assist the patient to void safely and reassess the fundal position.",
+          "Assume a genital tract laceration is causing the shifted fundus."
+        ],
+        2,
+        "A distended bladder can shift the fundus laterally and upward. Reassessment after bladder emptying helps verify whether it contributed."
+      ],
+      "keyIdea": "A full bladder can push the postpartum uterus upward or to one side. Assist with safe bladder emptying, then reassess the fundus and follow the unit protocol if the patient cannot void.",
+      "rationales": [
+        "The finding points to possible bladder distension. Massaging a firm uterus does not address that cause.",
+        "A laterally displaced fundus and no postpartum void warrant timely bladder assessment.",
+        "A distended bladder can shift the fundus laterally and upward. Reassessment after bladder emptying helps verify whether it contributed.",
+        "A laceration can cause bleeding despite a firm uterus, but usually does not explain lateral fundal displacement."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 56, Q329",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Maternal Newborn Nursing: Postpartum assessment",
+          "url": "https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period"
+        }
+      ],
+      "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period"
+    },
+    {
+      "id": "nf-1656",
+      "number": 1656,
+      "title": "Question 1656",
+      "topic": "maternity",
+      "question": [
+        "During labor after membrane rupture, the clinician identifies a prolapsed umbilical cord and sustained fetal bradycardia. The emergency team is preparing for urgent birth. Which immediate maneuver by a trained clinician can reduce cord compression while preparations continue?",
+        [
+          "Push the exposed cord back above the presenting part.",
+          "Pull gently on the cord to straighten it.",
+          "Press downward on the uterine fundus.",
+          "Lift the fetal presenting part off the cord with a gloved hand during vaginal examination."
+        ],
+        3,
+        "Elevating the presenting part can temporarily relieve pressure on the cord while the team arranges urgent birth."
+      ],
+      "keyIdea": "With confirmed cord prolapse, the skilled birth team can temporarily relieve cord compression by elevating the presenting part while arranging urgent birth. Minimize handling of the cord.",
+      "rationales": [
+        "Trying to replace the cord is not recommended as routine management and can lead to unnecessary cord handling.",
+        "Traction can harm the cord. Minimize handling.",
+        "Downward pressure can push the presenting part against the cord and worsen compression.",
+        "Elevating the presenting part can temporarily relieve pressure on the cord while the team arranges urgent birth."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 47, Q267",
+      "clinicalReferences": [
+        {
+          "label": "RCOG Green-top Guideline No. 50: Umbilical cord prolapse",
+          "url": "https://www-preview.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf#page=3"
+        }
+      ],
+      "reference": "https://www-preview.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf#page=3"
+    },
+    {
+      "id": "nf-1657",
+      "number": 1657,
+      "title": "Question 1657",
+      "topic": "maternity",
+      "question": [
+        "An obstetric team is preparing for birth in a twin pregnancy complicated by marked polyhydramnios. Which mechanism explains the increased risk of uterine atony after delivery?",
+        [
+          "Placental fragments necessarily remain after both babies are delivered.",
+          "An overdistended uterus may contract less effectively after delivery.",
+          "Extra amniotic fluid directly thins maternal clotting factors.",
+          "Multiple gestation makes all postpartum bleeding a result of tears."
+        ],
+        1,
+        "Multiple gestation and excess amniotic fluid stretch the uterus. This can impair contraction after birth."
+      ],
+      "keyIdea": "Uterine overdistension, such as in multiple gestation or polyhydramnios, can contribute to ineffective uterine contraction after birth. Plan appropriate surveillance for atony and bleeding.",
+      "rationales": [
+        "Retained tissue is a separate possible cause of bleeding. A twin pregnancy does not establish that tissue will remain.",
+        "Multiple gestation and excess amniotic fluid stretch the uterus. This can impair contraction after birth.",
+        "Amniotic fluid does not directly dilute maternal clotting factors in this scenario.",
+        "Genital tract trauma is another cause of bleeding. It does not explain the increased risk of atony from uterine stretching."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 71, Q433",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual Professional Edition: Risk factors for uterine atony",
+          "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/postpartum-hemorrhage"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/postpartum-hemorrhage"
+    },
+    {
+      "id": "nf-1658",
+      "number": 1658,
+      "title": "Question 1658",
+      "topic": "maternity",
+      "question": [
+        "During prenatal teaching, a patient asks how oxygen normally crosses from maternal blood to fetal blood at the placenta. Which mechanism should the nurse explain?",
+        [
+          "Active transport powered directly by ATP",
+          "Mixing of the maternal and fetal bloodstreams as the usual route",
+          "Diffusion across the placental exchange surface down a partial-pressure gradient",
+          "Osmosis of oxygen carried by water molecules"
+        ],
+        2,
+        "Oxygen moves from a higher partial pressure on the maternal side toward the lower partial pressure on the fetal side."
+      ],
+      "keyIdea": "Placental gas exchange follows partial-pressure gradients. Oxygen can diffuse toward fetal blood and carbon dioxide toward maternal blood without the two circulations normally mixing.",
+      "rationales": [
+        "Oxygen crosses the placental exchange surface down a partial-pressure gradient without direct ATP use.",
+        "Exchange occurs across the placental barrier. Direct mixing of blood is not the normal transfer mechanism.",
+        "Oxygen moves from a higher partial pressure on the maternal side toward the lower partial pressure on the fetal side.",
+        "Osmosis describes water movement. Oxygen crosses by diffusion."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, p. 3, Q10",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Anatomy and Physiology: Placental gas exchange",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+        }
+      ],
+      "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+    },
+    {
+      "id": "nf-1659",
+      "number": 1659,
+      "title": "Question 1659",
+      "topic": "maternity",
+      "question": [
+        "A patient develops clinically diagnosed postpartum hemorrhage 45 minutes after birth. The team has begun standard hemorrhage care. Which additional prescribed medication helps limit clot breakdown and is time-sensitive in this setting?",
+        [
+          "Intravenous tranexamic acid",
+          "Intravenous protamine sulfate",
+          "Intravenous magnesium sulfate",
+          "Subcutaneous enoxaparin"
+        ],
+        0,
+        "Tranexamic acid inhibits fibrinolysis. When indicated for postpartum hemorrhage, it is given early as an adjunct to standard care."
+      ],
+      "keyIdea": "Tranexamic acid limits clot breakdown. For clinically diagnosed postpartum hemorrhage, WHO recommends early intravenous use within three hours of birth alongside standard hemorrhage care.",
+      "rationales": [
+        "Tranexamic acid inhibits fibrinolysis. When indicated for postpartum hemorrhage, it is given early as an adjunct to standard care.",
+        "Protamine reverses heparin. There is no indication here that the hemorrhage is related to heparin.",
+        "Magnesium sulfate is used in obstetrics for indications such as seizure prevention. It does not inhibit clot breakdown.",
+        "Enoxaparin is an anticoagulant. It does not treat established postpartum hemorrhage."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 59, Q341",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Tranexamic acid for the treatment of postpartum hemorrhage",
+          "url": "https://iris.who.int/bitstream/handle/10665/259374/9789241550154-eng.pdf#page=18"
+        }
+      ],
+      "reference": "https://iris.who.int/bitstream/handle/10665/259374/9789241550154-eng.pdf#page=18"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
