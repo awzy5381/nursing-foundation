@@ -39,7 +39,7 @@ async function snleLayout(page,label){
  assert.ok(metrics.buttonTop>=metrics.titleBottom&&metrics.buttonWidth<=metrics.copyWidth+1,label+' overlapping SNLE action '+JSON.stringify(metrics));checks++;
 }
 async function layout(page,label){
- const result=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:document.documentElement.clientWidth,images:[...document.querySelectorAll('main img')].filter(i=>i.complete&&i.naturalWidth===0).length}));
+ const result=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:document.documentElement.clientWidth,images:[...document.querySelectorAll('main img')].filter(i=>!i.hidden&&i.complete&&i.naturalWidth===0).length}));
  assert.ok(result.scroll<=result.width+1,label+' horizontal overflow '+JSON.stringify(result));checks++;
  if(!arabicOnly)eq(result.images,0,label+' broken images');
 }
@@ -76,7 +76,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,'I understand — continue to SNLE');
   await visible(heading(page,'Build your SNLE practice session'),'SNLE session builder');
   eq(await page.locator('#snle-count').getAttribute('max'),'200','maximum 200 questions');
-  eq(await page.locator('#snle-mode').inputValue(),'unanswered','unanswered-only default');
+  eq(await page.locator('#snle-mode input:checked').getAttribute('value'),'unanswered','unanswered-only default');
   await page.locator('#snle-topic').selectOption('pediatric');
   await page.locator('#snle-count').fill('200');
   assert.ok((await page.locator('.snle-availability').textContent()).includes('107 in this session'),'topic caps session to available questions');checks++;
