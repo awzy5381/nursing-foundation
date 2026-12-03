@@ -7144,6 +7144,230 @@
         }
       ],
       "reference": "https://assets.contenthub.wolterskluwer.com/api/public/content/2563860-kyle-sample-d31d124017#page=25"
+    },
+    {
+      "id": "nf-1611",
+      "number": 1611,
+      "title": "Question 1611",
+      "topic": "maternity",
+      "question": [
+        "Which instruction should the nurse give a caregiver about routine cord care for a well newborn delivered in a health facility?",
+        [
+          "Cover the stump with an airtight dressing until it separates.",
+          "Keep the stump clean and dry and fold the diaper below it.",
+          "Apply baby powder after each diaper change.",
+          "Pull the stump free when it is hanging by a small attachment."
+        ],
+        1,
+        "Folding the diaper down keeps the stump exposed to air and away from urine and stool."
+      ],
+      "keyIdea": "Routine cord care helps the stump dry and separate on its own. Keeping the diaper below the stump reduces moisture and contamination.",
+      "rationales": [
+        "An airtight covering holds moisture against the stump.",
+        "Folding the diaper down keeps the stump exposed to air and away from urine and stool.",
+        "Powder is unnecessary for routine clean, dry cord care.",
+        "The stump should separate on its own. Pulling it can cause bleeding or tissue injury."
+      ],
+      "pdfSource": "3-3NEONATES,SNLE_KSA.pdf, p. 2, Q6",
+      "clinicalReferences": [
+        {
+          "label": "Postnatal care guideline: Routine umbilical cord care",
+          "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/MMR-MN-48-01-GUIDELINE-2015-eng-Standard-Guideline-on-Postnatal-Care.pdf#page=27"
+        }
+      ],
+      "reference": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/MMR-MN-48-01-GUIDELINE-2015-eng-Standard-Guideline-on-Postnatal-Care.pdf#page=27"
+    },
+    {
+      "id": "nf-1612",
+      "number": 1612,
+      "title": "Question 1612",
+      "topic": "pediatric",
+      "question": [
+        "A 5-week-old infant has progressively forceful, nonbilious vomiting after feeds. The clinician suspects hypertrophic pyloric stenosis. Which initial imaging study should the nurse anticipate?",
+        [
+          "Abdominal CT with intravenous contrast",
+          "Abdominal radiography alone",
+          "Fluoroscopic contrast enema",
+          "Targeted ultrasound of the pylorus"
+        ],
+        3,
+        "Ultrasound can assess pyloric muscle thickening and observe whether gastric contents pass through the pylorus."
+      ],
+      "keyIdea": "Progressive nonbilious vomiting in early infancy can point to narrowing of the stomach outlet. A targeted ultrasound assesses the pylorus directly without ionizing radiation.",
+      "rationales": [
+        "CT exposes the infant to ionizing radiation and is unnecessary as the initial study for suspected pyloric stenosis.",
+        "Plain films do not directly measure the pyloric muscle.",
+        "A contrast enema examines the lower gastrointestinal tract. The pylorus is at the stomach outlet.",
+        "Ultrasound can assess pyloric muscle thickening and observe whether gastric contents pass through the pylorus."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 29, Q138",
+      "clinicalReferences": [
+        {
+          "label": "American College of Radiology: Vomiting in infants",
+          "url": "https://acsearch.acr.org/docs/69445/Narrative/#page=2"
+        }
+      ],
+      "reference": "https://acsearch.acr.org/docs/69445/Narrative/#page=2"
+    },
+    {
+      "id": "nf-1613",
+      "number": 1613,
+      "title": "Question 1613",
+      "topic": "maternity",
+      "question": [
+        "Two days after a cesarean birth, a patient develops a temperature of 38.7°C, lower abdominal pain, uterine tenderness and foul-smelling lochia. Which complication should the nurse suspect and promptly report?",
+        [
+          "Postpartum endometritis",
+          "Uterine atony",
+          "Normal uterine involution",
+          "Uncomplicated breast engorgement"
+        ],
+        0,
+        "Fever, uterine tenderness and foul-smelling lochia together suggest infection of the uterine lining after birth."
+      ],
+      "keyIdea": "Postpartum fever together with a tender uterus and foul-smelling lochia should prompt assessment for uterine infection. Cesarean birth increases the risk.",
+      "rationales": [
+        "Fever, uterine tenderness and foul-smelling lochia together suggest infection of the uterine lining after birth.",
+        "Atony typically presents with a poorly contracted uterus and excessive bleeding.",
+        "Involution can cause cramping, but the fever and foul-smelling lochia need evaluation.",
+        "Engorgement causes breast fullness and discomfort. It does not explain uterine tenderness and malodorous lochia."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 50, Q284",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual Professional Edition: Postpartum endometritis",
+          "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-endometritis"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-endometritis"
+    },
+    {
+      "id": "nf-1614",
+      "number": 1614,
+      "title": "Question 1614",
+      "topic": "respiratory",
+      "question": [
+        "An adult is awake after flexible bronchoscopy but reports persistent throat numbness from the local anesthetic. The patient asks for water. What should the nurse do?",
+        [
+          "Offer ice chips because they melt slowly.",
+          "Allow sips through a straw while sitting upright.",
+          "Keep the patient nil by mouth until throat sensation returns and swallowing is cleared per the recovery protocol.",
+          "Give thickened fluids instead of water."
+        ],
+        2,
+        "Throat anesthesia can impair protective swallowing even in an alert patient. The recovery protocol guides safe resumption of oral intake."
+      ],
+      "keyIdea": "Throat numbing after bronchoscopy can temporarily impair protective swallowing. Resume oral intake after sensation has returned and swallowing is safe according to the unit’s recovery protocol.",
+      "rationales": [
+        "Melted ice still needs to be swallowed and can enter the airway while sensation is reduced.",
+        "Upright positioning and a straw do not restore protective swallowing.",
+        "Throat anesthesia can impair protective swallowing even in an alert patient. The recovery protocol guides safe resumption of oral intake.",
+        "Changing the fluid consistency does not establish that swallowing is safe after local anesthesia."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 125, Q808",
+      "clinicalReferences": [
+        {
+          "label": "Cambridge University Hospitals: Bronchoscopy and recovery",
+          "url": "https://www.cuh.nhs.uk/patient-information/bronchoscopy/"
+        }
+      ],
+      "reference": "https://www.cuh.nhs.uk/patient-information/bronchoscopy/"
+    },
+    {
+      "id": "nf-1615",
+      "number": 1615,
+      "title": "Question 1615",
+      "topic": "assessment",
+      "question": [
+        "An adult opens their eyes only when spoken to, converses but is disoriented, and reaches toward a pressure stimulus above the clavicle to remove it. All components are testable. How should the nurse document the Glasgow Coma Scale?",
+        [
+          "E4 V4 M5, total 13",
+          "E3 V4 M5, total 12",
+          "E3 V3 M5, total 11",
+          "E3 V4 M4, total 11"
+        ],
+        1,
+        "Eye opening to sound scores 3, confused conversation scores 4, and localizing pressure scores 5."
+      ],
+      "keyIdea": "The Glasgow Coma Scale records the best observed eye, verbal and motor responses separately. Including all three components with the total makes it clear which response has changed over time.",
+      "rationales": [
+        "E4 is spontaneous eye opening. This patient opens their eyes only to sound.",
+        "Eye opening to sound scores 3, confused conversation scores 4, and localizing pressure scores 5.",
+        "V3 describes recognizable words without sustained conversation. This patient can converse despite confusion.",
+        "M4 describes normal flexion in response to pressure. Reaching toward the stimulus to remove it is localization, which scores M5."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 138, Q903",
+      "clinicalReferences": [
+        {
+          "label": "Glasgow Coma Scale: Assessing and recording responses",
+          "url": "https://www.glasgowcomascale.org/"
+        }
+      ],
+      "reference": "https://www.glasgowcomascale.org/"
+    },
+    {
+      "id": "nf-1616",
+      "number": 1616,
+      "title": "Question 1616",
+      "topic": "maternity",
+      "question": [
+        "A term infant is born to a mother with a positive hepatitis B surface antigen (HBsAg) result. Under CDC guidance, which prophylaxis should the nurse arrange within 12 hours of birth?",
+        [
+          "Hepatitis B vaccine alone",
+          "Hepatitis B immune globulin alone",
+          "Delay prophylaxis until the infant’s hepatitis B testing is complete.",
+          "Single-antigen hepatitis B vaccine and hepatitis B immune globulin in separate limbs"
+        ],
+        3,
+        "The vaccine begins active immunity and the immune globulin provides passive protection. Both are indicated within 12 hours for this exposure."
+      ],
+      "keyIdea": "A positive maternal HBsAg result identifies an infant who needs both active and passive protection promptly after birth. The vaccine and immune globulin are given in separate limbs.",
+      "rationales": [
+        "The vaccine provides active protection. An exposed infant also needs hepatitis B immune globulin for immediate passive protection.",
+        "Immune globulin offers temporary protection. The vaccine is needed to begin active immunity.",
+        "Waiting for infant testing can miss the recommended window for postexposure prophylaxis.",
+        "The vaccine begins active immunity and the immune globulin provides passive protection. Both are indicated within 12 hours for this exposure."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 95, Q590",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Management of perinatally hepatitis B-exposed infants",
+          "url": "https://www.cdc.gov/hepatitis-b/media/pdfs/2025/03/HepB-Provider-tipsheet-508.pdf#page=1"
+        }
+      ],
+      "reference": "https://www.cdc.gov/hepatitis-b/media/pdfs/2025/03/HepB-Provider-tipsheet-508.pdf#page=1"
+    },
+    {
+      "id": "nf-1617",
+      "number": 1617,
+      "title": "Question 1617",
+      "topic": "pediatric",
+      "question": [
+        "A child with unrepaired cyanotic congenital heart disease has enlarged fingertips and nails that curve more than usual over the tips. Which finding should the nurse document?",
+        [
+          "Digital clubbing",
+          "Peripheral cyanosis",
+          "Koilonychia",
+          "Peripheral edema"
+        ],
+        0,
+        "Bulbous fingertips and increased nail curvature describe digital clubbing, which can accompany chronic cyanotic heart disease."
+      ],
+      "keyIdea": "Digital clubbing changes the shape of the distal digits and nail beds and can develop with chronic cyanotic heart disease. Current oxygenation requires its own assessment.",
+      "rationales": [
+        "Bulbous fingertips and increased nail curvature describe digital clubbing, which can accompany chronic cyanotic heart disease.",
+        "Cyanosis describes a change in color. It does not describe enlargement or reshaping of the fingertips.",
+        "Koilonychia describes spoon-shaped nails with a central depression.",
+        "Edema is soft-tissue fluid accumulation. It does not describe the characteristic shape of the tips and nails in this case."
+      ],
+      "pdfSource": "3-4PEDIATRIC,SNLE_KSA.pdf, p. 3, Q13",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Digital clubbing",
+          "url": "https://medlineplus.gov/ency/imagepages/1598.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/imagepages/1598.htm"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
