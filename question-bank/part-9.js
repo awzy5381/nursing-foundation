@@ -6664,6 +6664,262 @@
         }
       ],
       "reference": "https://www.ncbi.nlm.nih.gov/books/NBK549801/"
+    },
+    {
+      "id": "nf-1596",
+      "number": 1596,
+      "title": "Question 1596",
+      "topic": "maternity",
+      "question": [
+        "A pregnant patient with newly diagnosed gestational diabetes has a fasting plasma glucose of 6.1 mmol/L at diagnosis and no complications requiring immediate pharmacotherapy. The team prescribes an initial trial of dietary changes and activity. What should the nurse teach to help determine whether the plan is working?",
+        [
+          "Check urine glucose only when feeling thirsty.",
+          "Check and record fasting and post-meal blood glucose at the times agreed with the maternity team.",
+          "Wait until the next pregnancy to start glucose monitoring.",
+          "Stop checking glucose as soon as the first value meets the target."
+        ],
+        1,
+        "A record of fasting and post-meal values helps the team assess whether the initial plan meets individualized targets or needs adjustment."
+      ],
+      "keyIdea": "A lifestyle trial for gestational diabetes still requires glucose monitoring. Use the agreed fasting and post-meal targets to guide follow-up and any treatment changes.",
+      "rationales": [
+        "Urine glucose and symptoms cannot reliably show whether maternal blood glucose is meeting the agreed targets.",
+        "A record of fasting and post-meal values helps the team assess whether the initial plan meets individualized targets or needs adjustment.",
+        "Monitoring is needed during this pregnancy to guide treatment.",
+        "A single result cannot show fasting and post-meal trends over time."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 28, Q129",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG3: Diabetes in pregnancy",
+          "url": "https://www.nice.org.uk/guidance/ng3/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng3/chapter/Recommendations"
+    },
+    {
+      "id": "nf-1597",
+      "number": 1597,
+      "title": "Question 1597",
+      "topic": "medical",
+      "question": [
+        "After uncomplicated gallbladder removal, a patient asks what to eat at home. They are tolerating oral intake and have no special diet order. Which advice is appropriate?",
+        [
+          "Stay on clear liquids for several weeks.",
+          "Avoid all dietary fat for life.",
+          "Resume a balanced diet as tolerated, using smaller meals at first if helpful.",
+          "Eat only foods with no fiber until the follow-up visit."
+        ],
+        2,
+        "Most people can return to a balanced diet. Smaller meals may be easier during the first few days."
+      ],
+      "keyIdea": "After uncomplicated gallbladder removal, build back toward a balanced diet as tolerated. Follow any individualized advice and report persistent or concerning symptoms.",
+      "rationales": [
+        "A prolonged clear-liquid diet is not routinely needed after uncomplicated recovery.",
+        "A permanent fat-free diet is generally unnecessary after gallbladder removal.",
+        "Most people can return to a balanced diet. Smaller meals may be easier during the first few days.",
+        "A blanket ban on fiber is not routinely recommended for this recovery."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 31, Q146",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Recovering from gallbladder removal",
+          "url": "https://www.nhs.uk/tests-and-treatments/gallbladder-removal/recovery/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/tests-and-treatments/gallbladder-removal/recovery/"
+    },
+    {
+      "id": "nf-1598",
+      "number": 1598,
+      "title": "Question 1598",
+      "topic": "pediatric",
+      "question": [
+        "An otherwise well infant has mild redness and soreness limited to the injection site several hours after DTaP vaccination. Which comfort measure should the nurse suggest?",
+        [
+          "Rub the site firmly until the redness disappears.",
+          "Apply a very hot compress over the injection site.",
+          "Ask the clinic to repeat the vaccine immediately.",
+          "Place a cool, damp cloth over the sore area."
+        ],
+        3,
+        "A cool, damp cloth can ease mild localized redness, soreness or swelling."
+      ],
+      "keyIdea": "Mild injection-site symptoms can occur after vaccination and often respond to simple comfort measures. Assess worsening symptoms or signs of a serious reaction promptly.",
+      "rationales": [
+        "Firm rubbing can irritate the site and does not speed recovery.",
+        "Heat intense enough to feel very hot can burn infant skin.",
+        "A mild local reaction does not indicate that the vaccine dose needs to be repeated.",
+        "A cool, damp cloth can ease mild localized redness, soreness or swelling."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 73, Q354",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Before, during, and after shots",
+          "url": "https://www.cdc.gov/vaccines-children/before-during-after-shots/"
+        }
+      ],
+      "reference": "https://www.cdc.gov/vaccines-children/before-during-after-shots/"
+    },
+    {
+      "id": "nf-1599",
+      "number": 1599,
+      "title": "Question 1599",
+      "topic": "pediatric",
+      "question": [
+        "An infant admitted with bronchiolitis has started prescribed supplemental oxygen. Which reassessment best evaluates the response?",
+        [
+          "Review oxygen saturation against the prescribed target and reassess work of breathing.",
+          "Assess the oxygen flow setting alone.",
+          "Use the first improved saturation value to rule out respiratory deterioration.",
+          "Use body temperature alone to determine whether the oxygen is effective."
+        ],
+        0,
+        "The saturation trend shows whether oxygenation is improving. Work of breathing helps detect ongoing distress despite a better saturation."
+      ],
+      "keyIdea": "Evaluate oxygen therapy using reliable saturation readings and the clinical examination. Persistent increased work of breathing, apnea or fatigue needs review even if saturation improves.",
+      "rationales": [
+        "The saturation trend shows whether oxygenation is improving. Work of breathing helps detect ongoing distress despite a better saturation.",
+        "The setting shows what is being delivered, rather than how the infant is responding.",
+        "A satisfactory saturation on oxygen does not exclude worsening respiratory effort or fatigue.",
+        "Temperature can inform the broader assessment but does not measure the response to oxygen."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 71, Q429",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG9: Bronchiolitis in children",
+          "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+    },
+    {
+      "id": "nf-1600",
+      "number": 1600,
+      "title": "Question 1600",
+      "topic": "pediatric",
+      "question": [
+        "A newborn screen detects hemoglobin S and the family asks what kind of test helps clarify whether the infant has sickle cell disease or trait. Which response is accurate?",
+        [
+          "A platelet count determines the infant's hemoglobin type.",
+          "Confirmatory testing can use hemoglobin separation methods such as electrophoresis or high-performance liquid chromatography.",
+          "A single hemoglobin concentration establishes whether an infant has sickle cell trait.",
+          "A blood glucose result can distinguish disease from trait."
+        ],
+        1,
+        "These methods distinguish hemoglobin fractions. The specialist interprets the pattern and may order further testing."
+      ],
+      "keyIdea": "An abnormal newborn screen needs follow-up. Confirmatory testing identifies hemoglobin types, and the specialist may use genetic testing when the pattern needs clarification.",
+      "rationales": [
+        "A platelet count measures platelets and cannot identify a hemoglobin variant.",
+        "These methods distinguish hemoglobin fractions. The specialist interprets the pattern and may order further testing.",
+        "Hemoglobin concentration does not identify which types of hemoglobin are present.",
+        "Blood glucose measures sugar concentration, not hemoglobin type."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 80, Q486",
+      "clinicalReferences": [
+        {
+          "label": "NHLBI: Sickle cell disease diagnosis",
+          "url": "https://www.nhlbi.nih.gov/health/sickle-cell-disease/diagnosis"
+        }
+      ],
+      "reference": "https://www.nhlbi.nih.gov/health/sickle-cell-disease/diagnosis"
+    },
+    {
+      "id": "nf-1601",
+      "number": 1601,
+      "title": "Question 1601",
+      "topic": "emergency",
+      "question": [
+        "During assessment of a suspected mixed overdose in a patient who takes benzodiazepines daily, a trainee proposes routine flumazenil. Which concern should prompt urgent clarification with the toxicology team?",
+        [
+          "The drug will cause irreversible opioid withdrawal in every patient.",
+          "The drug cannot affect a patient exposed to a benzodiazepine.",
+          "It can precipitate seizures in a dependent patient or when a proconvulsant co-ingestion is possible.",
+          "It permanently prevents the patient from responding to oxygen."
+        ],
+        2,
+        "Abrupt reversal can trigger withdrawal, and removing benzodiazepine effects can unmask seizures from another drug."
+      ],
+      "keyIdea": "Flumazenil is not a routine treatment for undifferentiated mixed overdose. Dependence and possible proconvulsant co-ingestion increase seizure risk, so reversal requires specialist assessment.",
+      "rationales": [
+        "Flumazenil acts at the benzodiazepine receptor and is not an opioid antagonist.",
+        "Flumazenil can reverse benzodiazepine effects. The main concern here is that reversal can be dangerous in selected patients.",
+        "Abrupt reversal can trigger withdrawal, and removing benzodiazepine effects can unmask seizures from another drug.",
+        "Flumazenil does not prevent oxygenation, and airway and ventilatory support remain priorities."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 45, Q215",
+      "clinicalReferences": [
+        {
+          "label": "FDA: Prescribing information on benzodiazepine overdose and flumazenil risks",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/211844s005lbl.pdf#page=16"
+        }
+      ],
+      "reference": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/211844s005lbl.pdf#page=16"
+    },
+    {
+      "id": "nf-1602",
+      "number": 1602,
+      "title": "Question 1602",
+      "topic": "pharmacology",
+      "question": [
+        "A patient taking long-term phenytoin reports that the gums have gradually enlarged and are harder to clean. Which response is appropriate?",
+        [
+          "Stop phenytoin independently until the gums return to normal.",
+          "Avoid brushing around the enlarged gums.",
+          "Assume the finding is caused by dehydration and increase water intake only.",
+          "Reinforce careful oral hygiene and arrange dental and prescriber review for possible gingival overgrowth."
+        ],
+        3,
+        "Phenytoin can cause gingival overgrowth. Dental care and medication review address the symptom while protecting seizure control."
+      ],
+      "keyIdea": "Gingival overgrowth can occur during phenytoin therapy. Encourage routine oral hygiene and dental review, and coordinate medication decisions with the prescriber.",
+      "rationales": [
+        "Abrupt withdrawal of an antiseizure medication can precipitate seizures. Arrange medication review rather than stopping it independently.",
+        "Avoiding oral hygiene can worsen plaque buildup. A dental professional can advise on appropriate cleaning.",
+        "Gum enlargement is a recognized adverse effect and merits oral and medication assessment.",
+        "Phenytoin can cause gingival overgrowth. Dental care and medication review address the symptom while protecting seizure control."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 18, Q1",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Phenytoin prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a9d26b-4419-43ec-98f3-43d4534c2e76"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a9d26b-4419-43ec-98f3-43d4534c2e76"
+    },
+    {
+      "id": "nf-1603",
+      "number": 1603,
+      "title": "Question 1603",
+      "topic": "medical",
+      "question": [
+        "An older adult reports worsening symptoms over several months. Which pattern is most consistent with bladder outlet obstruction from benign prostatic enlargement?",
+        [
+          "Difficulty starting the stream, weak flow and a sense of incomplete bladder emptying.",
+          "Sudden flank pain radiating toward the groin.",
+          "Leakage only when coughing or lifting, with otherwise normal flow.",
+          "Fever, rigors and new flank tenderness."
+        ],
+        0,
+        "These are common voiding symptoms when prostate enlargement obstructs urine flow."
+      ],
+      "keyIdea": "Hesitancy, a weak stream and incomplete emptying can occur with prostate enlargement. Symptoms alone do not establish the cause, and inability to pass urine requires urgent assessment.",
+      "rationales": [
+        "These are common voiding symptoms when prostate enlargement obstructs urine flow.",
+        "Acute colicky flank pain suggests another cause, such as a ureteral stone.",
+        "This pattern is more characteristic of stress incontinence.",
+        "These findings warrant assessment for infection rather than routine attribution to uncomplicated prostate enlargement."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 76, Q366",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Enlarged prostate and urinary symptoms",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
