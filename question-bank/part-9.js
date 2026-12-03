@@ -6920,6 +6920,230 @@
         }
       ],
       "reference": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia"
+    },
+    {
+      "id": "nf-1604",
+      "number": 1604,
+      "title": "Question 1604",
+      "topic": "maternity",
+      "question": [
+        "Before feeding, a nurse gently strokes a newborn's cheek. The infant turns toward the touch and opens the mouth. Which reflex is being observed?",
+        [
+          "Moro reflex.",
+          "Rooting reflex.",
+          "Palmar grasp reflex.",
+          "Tonic neck reflex."
+        ],
+        1,
+        "Turning toward cheek stimulation and opening the mouth helps the infant find a feeding source."
+      ],
+      "keyIdea": "The rooting reflex helps a newborn locate the breast or bottle. Assess latch and milk transfer separately during feeding.",
+      "rationales": [
+        "The Moro reflex involves a startle response with characteristic arm movements.",
+        "Turning toward cheek stimulation and opening the mouth helps the infant find a feeding source.",
+        "Palmar grasp is elicited by pressure against the palm.",
+        "Turning the head can elicit an asymmetric arm posture, which differs from this mouth-seeking response."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 84, Q517",
+      "clinicalReferences": [
+        {
+          "label": "Stanford Medicine Newborn Nursery: Newborn reflexes",
+          "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/neuro-reflexes.html"
+        }
+      ],
+      "reference": "https://med.stanford.edu/newborns/professional-education/photo-gallery/neuro-reflexes.html"
+    },
+    {
+      "id": "nf-1605",
+      "number": 1605,
+      "title": "Question 1605",
+      "topic": "pediatric",
+      "question": [
+        "A newborn has hypospadias and has not yet been assessed by pediatric urology. The parents ask to schedule routine circumcision. What should the nurse explain?",
+        [
+          "Proceed with circumcision before the referral to simplify the repair.",
+          "Circumcision alone will correct the location of the urethral opening.",
+          "Defer circumcision until pediatric urology has assessed the child and advised the family.",
+          "The family should forcibly retract the foreskin daily instead."
+        ],
+        2,
+        "Foreskin may be needed for reconstruction. The specialist should evaluate the anatomy first."
+      ],
+      "keyIdea": "When hypospadias is identified, defer routine circumcision pending specialist review because foreskin may be useful for repair.",
+      "rationales": [
+        "Circumcision removes foreskin that may be useful during repair.",
+        "Circumcision does not reposition the urethral opening.",
+        "Foreskin may be needed for reconstruction. The specialist should evaluate the anatomy first.",
+        "Forceful retraction is unnecessary and can injure the tissue."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 82, Q501",
+      "clinicalReferences": [
+        {
+          "label": "Children’s Hospital of Philadelphia: Hypospadias",
+          "url": "https://www.chop.edu/conditions-diseases/hypospadias"
+        }
+      ],
+      "reference": "https://www.chop.edu/conditions-diseases/hypospadias"
+    },
+    {
+      "id": "nf-1606",
+      "number": 1606,
+      "title": "Question 1606",
+      "topic": "fundamentals",
+      "question": [
+        "An adult with dysphagia has been cleared for oral meals under an individualized swallowing plan. The patient can sit comfortably and the plan specifies upright feeding. Which setup should the nurse use?",
+        [
+          "Recline the patient so liquids move into the throat by gravity.",
+          "Keep the patient supine and support only the neck with a pillow.",
+          "Ask the patient to extend the neck for every bite.",
+          "Sit the patient upright with the trunk supported, then follow the prescribed texture and pacing."
+        ],
+        3,
+        "This follows the positioning plan and preserves the individualized instructions for safe eating."
+      ],
+      "keyIdea": "For an adult cleared to eat, follow the swallowing plan for position, texture and pacing. Check that the patient can maintain the prescribed position before starting.",
+      "rationales": [
+        "Reclining conflicts with the prescribed position and may increase aspiration risk.",
+        "Supporting the neck alone does not achieve the upright position in the plan.",
+        "Head and neck maneuvers should only be used when individually recommended.",
+        "This follows the positioning plan and preserves the individualized instructions for safe eating."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 76, Q367",
+      "clinicalReferences": [
+        {
+          "label": "Sussex NHS: Swallowing safety and positioning",
+          "url": "https://www.sussex.ics.nhs.uk/wp-content/uploads/sites/9/2024/05/Stop-Look-Care-2023.pdf#page=18"
+        }
+      ],
+      "reference": "https://www.sussex.ics.nhs.uk/wp-content/uploads/sites/9/2024/05/Stop-Look-Care-2023.pdf#page=18"
+    },
+    {
+      "id": "nf-1607",
+      "number": 1607,
+      "title": "Question 1607",
+      "topic": "community",
+      "question": [
+        "A 35-year-old adult in a clinic that follows U.S. CDC guidance has never received HPV vaccine and asks whether it might be useful. Which response is appropriate?",
+        [
+          "Discuss potential benefits and individual circumstances with the clinician as a shared decision.",
+          "Tell the patient the vaccine is unavailable to anyone older than 26.",
+          "Tell the patient vaccination can clear an existing HPV infection.",
+          "Tell the patient that vaccination will replace recommended cervical screening when applicable."
+        ],
+        0,
+        "For some adults aged 27–45, U.S. CDC guidance supports shared clinical decision-making about HPV vaccination."
+      ],
+      "keyIdea": "Under U.S. CDC guidance, some adults aged 27–45 may benefit from HPV vaccination after shared decision-making. Keep preventive counseling and applicable screening in the plan.",
+      "rationales": [
+        "For some adults aged 27–45, U.S. CDC guidance supports shared clinical decision-making about HPV vaccination.",
+        "Routine catch-up recommendations end at 26, but some older adults may still choose vaccination after discussion.",
+        "HPV vaccines prevent new infections from covered types and do not treat established infections.",
+        "Vaccination does not replace cervical screening recommended for eligible patients."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 100, Q484",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Adult immunization schedule notes",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html"
+    },
+    {
+      "id": "nf-1608",
+      "number": 1608,
+      "title": "Question 1608",
+      "topic": "emergency",
+      "question": [
+        "An adult has partial-thickness burns covering the entire anterior trunk and one entire arm. There are no other burns. Using the adult Rule of Nines, what percentage of total body surface area is burned?",
+        [
+          "18%.",
+          "27%.",
+          "36%.",
+          "45%."
+        ],
+        1,
+        "The anterior trunk is 18% and one whole arm is 9%, giving a total of 27%."
+      ],
+      "keyIdea": "For an adult estimate, the anterior trunk is 18% and one entire arm is 9%. Count the affected regions and exclude superficial erythema without partial-thickness injury.",
+      "rationales": [
+        "The anterior trunk accounts for 18%. This omits the burned arm.",
+        "The anterior trunk is 18% and one whole arm is 9%, giving a total of 27%.",
+        "This would count the entire anterior trunk and both arms.",
+        "This would count both surfaces of the trunk plus one arm, rather than the anterior trunk alone."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 188, Q1274",
+      "clinicalReferences": [
+        {
+          "label": "NSW Agency for Clinical Innovation: Adult burn assessment",
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/assessment/burn"
+        }
+      ],
+      "reference": "https://aci.health.nsw.gov.au/ecat/adult/assessment/burn"
+    },
+    {
+      "id": "nf-1609",
+      "number": 1609,
+      "title": "Question 1609",
+      "topic": "maternity",
+      "question": [
+        "Two hours after birth, a vigorous term newborn has bluish hands and feet. The lips and tongue are pink, breathing is unlabored and perfusion is otherwise reassuring. Which interpretation best fits?",
+        [
+          "Central cyanosis.",
+          "A finding that confirms sepsis by itself.",
+          "Peripheral acrocyanosis, with continued assessment of temperature and transition.",
+          "A sign that oxygen is required regardless of other findings."
+        ],
+        2,
+        "Isolated bluish extremities with pink central tissues can occur during newborn transition. Temperature, perfusion and breathing still need assessment."
+      ],
+      "keyIdea": "Acrocyanosis is peripheral. Pink oral tissues and comfortable breathing help distinguish it from central cyanosis, which needs urgent assessment.",
+      "rationales": [
+        "Central cyanosis affects central tissues such as the tongue and oral mucosa. The color change here is limited to the extremities.",
+        "Color confined to the hands and feet does not confirm sepsis. Assess the full clinical picture.",
+        "Isolated bluish extremities with pink central tissues can occur during newborn transition. Temperature, perfusion and breathing still need assessment.",
+        "Oxygen decisions depend on a full assessment, and isolated acrocyanosis alone does not establish hypoxemia."
+      ],
+      "pdfSource": "3-3NEONATES,SNLE_KSA.pdf, p. 4, Q17",
+      "clinicalReferences": [
+        {
+          "label": "Stanford Medicine Newborn Nursery: Acrocyanosis",
+          "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/general.html"
+        }
+      ],
+      "reference": "https://med.stanford.edu/newborns/professional-education/photo-gallery/general.html"
+    },
+    {
+      "id": "nf-1610",
+      "number": 1610,
+      "title": "Question 1610",
+      "topic": "pharmacology",
+      "question": [
+        "Before giving prescribed digoxin to a toddler, a nurse counts the apical pulse for one full minute. The rate is below the hold parameter written for this child. What should the nurse do?",
+        [
+          "Give the usual dose because the pulse was counted apically.",
+          "Give half the dose without contacting the prescriber.",
+          "Recheck after the child cries and give the dose if the rate rises once.",
+          "Withhold the dose, assess the child and promptly notify the appropriate clinician per protocol."
+        ],
+        3,
+        "A heart rate below the child's prescribed parameter requires review before administration."
+      ],
+      "keyIdea": "Check the prescribed age- and patient-specific pulse parameter before pediatric digoxin. A below-parameter rate calls for withholding the dose and obtaining clinical review.",
+      "rationales": [
+        "The measurement method does not override the prescribed hold parameter.",
+        "The nurse should not independently change the dose to bypass the hold parameter.",
+        "A transient increase during crying does not resolve the below-parameter finding.",
+        "A heart rate below the child's prescribed parameter requires review before administration."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 11, Q4",
+      "clinicalReferences": [
+        {
+          "label": "Pediatric nursing: Digoxin assessment and monitoring",
+          "url": "https://assets.contenthub.wolterskluwer.com/api/public/content/2563860-kyle-sample-d31d124017#page=25"
+        }
+      ],
+      "reference": "https://assets.contenthub.wolterskluwer.com/api/public/content/2563860-kyle-sample-d31d124017#page=25"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
