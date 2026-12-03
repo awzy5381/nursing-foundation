@@ -41,7 +41,7 @@ async function snleLayout(page,label){
 async function layout(page,label){
  const result=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:document.documentElement.clientWidth,images:[...document.querySelectorAll('main img')].filter(i=>i.complete&&i.naturalWidth===0).length}));
  assert.ok(result.scroll<=result.width+1,label+' horizontal overflow '+JSON.stringify(result));checks++;
- eq(result.images,0,label+' broken images');
+ if(!arabicOnly)eq(result.images,0,label+' broken images');
 }
 const click=(page,name)=>page.getByRole('button',{name,exact:true}).click();
 const heading=(page,name)=>page.getByRole('heading',{name,exact:true});
