@@ -8712,6 +8712,230 @@
         }
       ],
       "reference": "https://iris.who.int/bitstream/handle/10665/259374/9789241550154-eng.pdf#page=18"
+    },
+    {
+      "id": "nf-1660",
+      "number": 1660,
+      "title": "Question 1660",
+      "topic": "medical",
+      "question": [
+        "A patient doing peritoneal dialysis at home notices that the drained fluid is newly cloudy and reports mild abdominal discomfort. The temperature is normal. What should the nurse advise?",
+        [
+          "Contact the dialysis team immediately and retain the drained bag for sampling if the team requests it.",
+          "Wait until the next appointment unless fever develops.",
+          "Discard the bag and wait to see whether the next exchange is clear.",
+          "Increase the dextrose concentration in the next exchange without consulting the team."
+        ],
+        0,
+        "New cloudiness can signal peritonitis even without fever. Prompt assessment and testing of dialysis fluid are important."
+      ],
+      "keyIdea": "New cloudy peritoneal dialysis effluent requires prompt evaluation for peritonitis. Absence of fever does not exclude infection.",
+      "rationales": [
+        "New cloudiness can signal peritonitis even without fever. Prompt assessment and testing of dialysis fluid are important.",
+        "Fever is not required for peritonitis. Delaying assessment can postpone treatment.",
+        "The team may need the effluent for testing. Waiting for another exchange can delay assessment.",
+        "Changing the dialysis solution does not address possible infection and should follow the prescribed plan."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 41",
+      "clinicalReferences": [
+        {
+          "label": "International Society for Peritoneal Dialysis: Peritonitis guideline",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/08968608221080586"
+        }
+      ],
+      "reference": "https://journals.sagepub.com/doi/full/10.1177/08968608221080586"
+    },
+    {
+      "id": "nf-1661",
+      "number": 1661,
+      "title": "Question 1661",
+      "topic": "medical",
+      "question": [
+        "A patient weighs 72.4 kg immediately before hemodialysis and 70.6 kg afterward using the same calibrated scale and comparable clothing. There was no substantial intake or other fluid loss. Approximately how much net fluid loss does the weight change represent?",
+        [
+          "0.18 L",
+          "1.8 L",
+          "3.6 L",
+          "18 L"
+        ],
+        1,
+        "A 1.8 kg decrease represents approximately 1.8 L of net water loss because 1 L of water weighs about 1 kg."
+      ],
+      "keyIdea": "Consistent pre- and post-dialysis weights help estimate net fluid change. Subtract the post-dialysis weight from the pre-dialysis weight, then use approximately 1 kg per liter of water.",
+      "rationales": [
+        "The weight fell by 1.8 kg. A tenth of that amount comes from an incorrect unit conversion.",
+        "A 1.8 kg decrease represents approximately 1.8 L of net water loss because 1 L of water weighs about 1 kg.",
+        "Doubling the difference overestimates the fluid loss.",
+        "A 1.8 kg decrease does not represent a tenfold larger volume."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 41",
+      "clinicalReferences": [
+        {
+          "label": "NHS Scotland: Haemodialysis patient information and monitoring fluid removal",
+          "url": "https://admin.rightdecisions.scot.nhs.uk/media/iaslici3/817_patient_info_leaflet_haemodialysis_english.pdf#page=11"
+        }
+      ],
+      "reference": "https://admin.rightdecisions.scot.nhs.uk/media/iaslici3/817_patient_info_leaflet_haemodialysis_english.pdf#page=11"
+    },
+    {
+      "id": "nf-1662",
+      "number": 1662,
+      "title": "Question 1662",
+      "topic": "medical",
+      "question": [
+        "During hemodialysis with active fluid removal, an adult becomes dizzy and nauseated, and blood pressure drops from 126/74 to 82/46 mmHg. Which immediate action is appropriate for the dialysis nurse?",
+        [
+          "Increase fluid removal to finish the session sooner.",
+          "Wait for the next scheduled blood pressure measurement before taking action.",
+          "Pause ultrafiltration per protocol, reassess the patient promptly and alert the dialysis team.",
+          "Ask the patient to stand and walk to improve circulation."
+        ],
+        2,
+        "Stopping fluid removal can help stabilize the patient while the team treats hypotension and evaluates its cause."
+      ],
+      "keyIdea": "Symptomatic hypotension during hemodialysis warrants prompt assessment. Pause fluid removal according to the unit protocol and evaluate for other causes as well as excess ultrafiltration.",
+      "rationales": [
+        "More ultrafiltration can worsen the drop in blood pressure.",
+        "Marked symptomatic hypotension needs immediate assessment and intervention.",
+        "Stopping fluid removal can help stabilize the patient while the team treats hypotension and evaluates its cause.",
+        "Mobilizing a patient with symptomatic hypotension increases fall risk and delays treatment."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 41",
+      "clinicalReferences": [
+        {
+          "label": "UK Kidney Association: Fluid management in haemodialysis",
+          "url": "https://guidelines.ukkidney.org/haemodialysis/rationale%20for%20clinical%20practice%20guidelines/fluid%20in%20haemodialysis/"
+        }
+      ],
+      "reference": "https://guidelines.ukkidney.org/haemodialysis/rationale%20for%20clinical%20practice%20guidelines/fluid%20in%20haemodialysis/"
+    },
+    {
+      "id": "nf-1663",
+      "number": 1663,
+      "title": "Question 1663",
+      "topic": "nutrition",
+      "question": [
+        "An adult with recurrent calcium oxalate stones and elevated urinary oxalate asks whether to remove all calcium-containing foods. Which advice should the nurse reinforce from the dietary plan?",
+        [
+          "Eliminate dietary calcium because every calcium-containing food increases stone risk.",
+          "Take extra calcium supplements at bedtime without discussing them with the care team.",
+          "Replace calcium-containing foods with high-sodium snacks.",
+          "Maintain the recommended amount of dietary calcium and consume calcium-containing foods with meals."
+        ],
+        3,
+        "Calcium in food can bind oxalate in the intestine when consumed together, reducing the amount absorbed."
+      ],
+      "keyIdea": "Calcium oxalate stone prevention usually includes adequate dietary calcium. Taking calcium-containing foods with meals can bind oxalate in the gut.",
+      "rationales": [
+        "Very low dietary calcium can leave more oxalate available for absorption from the gut.",
+        "Unsupervised supplements can exceed intake targets. Timing and need should follow the clinical plan.",
+        "This does not address urinary oxalate, and excess sodium can increase urinary calcium.",
+        "Calcium in food can bind oxalate in the intestine when consumed together, reducing the amount absorbed."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 13, Q55",
+      "clinicalReferences": [
+        {
+          "label": "American Urological Association: Medical management of kidney stones",
+          "url": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf"
+        }
+      ],
+      "reference": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf"
+    },
+    {
+      "id": "nf-1664",
+      "number": 1664,
+      "title": "Question 1664",
+      "topic": "medical",
+      "question": [
+        "A patient with a functioning nephrostomy is preparing to walk with assistance. Where should the nurse secure the drainage bag to support gravity drainage?",
+        [
+          "At shoulder height so the tubing stays off the floor",
+          "Below the level of the kidney, with the tube free of kinks and traction",
+          "At waist height above the insertion site with the tube looped tightly",
+          "Disconnect the bag and cap the catheter for the walk."
+        ],
+        1,
+        "A dependent bag supports gravity drainage. Securing the tubing reduces pulling and obstruction."
+      ],
+      "keyIdea": "A nephrostomy should drain by gravity into a bag secured below the kidney. Avoid kinks and pulling on the tube during movement.",
+      "rationales": [
+        "Raising the bag above the kidney opposes gravity drainage.",
+        "A dependent bag supports gravity drainage. Securing the tubing reduces pulling and obstruction.",
+        "An elevated bag and tightly looped tubing can impede drainage.",
+        "Capping interrupts prescribed drainage and requires authorization from the treating team."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 213, Q1476",
+      "clinicalReferences": [
+        {
+          "label": "North Mississippi Health Services: Nephrostomy tube home care",
+          "url": "https://nmhsib.staywellsolutionsonline.com/Bedside/22%2C243"
+        }
+      ],
+      "reference": "https://nmhsib.staywellsolutionsonline.com/Bedside/22%2C243"
+    },
+    {
+      "id": "nf-1665",
+      "number": 1665,
+      "title": "Question 1665",
+      "topic": "medical",
+      "question": [
+        "A 70 kg adult admitted with significant gastrointestinal fluid loss has a patent urinary catheter. The nurse measures 175 mL of urine over the last seven hours. What does this finding mean under NICE adult acute kidney injury criteria?",
+        [
+          "Urine output averages 2.5 mL/kg/hour and is reassuring.",
+          "The volume establishes irreversible kidney failure regardless of other findings.",
+          "Urine output averages about 0.36 mL/kg/hour and meets the low-output criterion for acute kidney injury.",
+          "175 mL is above a 100 mL threshold, so additional assessment is unnecessary."
+        ],
+        2,
+        "175 mL divided by seven hours and 70 kg is about 0.36 mL/kg/hour. This falls below 0.5 mL/kg/hour for more than six hours."
+      ],
+      "keyIdea": "Measure urine output as mL per kg per hour when assessing possible acute kidney injury. Under NICE guidance, less than 0.5 mL/kg/hour for more than six hours is an adult detection criterion.",
+      "rationales": [
+        "The 2.5 mL/kg figure is for all seven hours combined and must be divided by seven to give an hourly average.",
+        "Low urine output warrants prompt assessment but does not show that impairment is irreversible or establish its cause.",
+        "175 mL divided by seven hours and 70 kg is about 0.36 mL/kg/hour. This falls below 0.5 mL/kg/hour for more than six hours.",
+        "Use a weight-adjusted hourly rate and the duration of the fall. A fixed total without time or weight is not the criterion."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 179, Q1205",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG148: Detecting acute kidney injury",
+          "url": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621#page=14"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621#page=14"
+    },
+    {
+      "id": "nf-1666",
+      "number": 1666,
+      "title": "Question 1666",
+      "topic": "pharmacology",
+      "question": [
+        "A patient with severe hyperkalemia has new ECG changes, and the emergency team prescribes intravenous calcium as part of the treatment plan. What is the immediate purpose of the calcium?",
+        [
+          "Temporarily protect cardiac electrical stability while other treatment lowers potassium.",
+          "Shift potassium into cells by increasing insulin activity.",
+          "Remove excess potassium through the kidneys.",
+          "Bind potassium in the gastrointestinal tract for excretion."
+        ],
+        0,
+        "Intravenous calcium counteracts the effect of hyperkalemia on cardiac excitability. It does not lower the potassium concentration."
+      ],
+      "keyIdea": "In severe hyperkalemia with ECG changes, intravenous calcium can protect the heart rapidly. Treatments that shift or remove potassium are still needed because calcium does not reduce serum potassium.",
+      "rationales": [
+        "Intravenous calcium counteracts the effect of hyperkalemia on cardiac excitability. It does not lower the potassium concentration.",
+        "Insulin is used for intracellular potassium shift. This is not the mechanism of intravenous calcium.",
+        "Calcium is not a potassium-removal therapy.",
+        "Potassium binders act in the gut. Intravenous calcium acts on cardiac electrical stability."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 39",
+      "clinicalReferences": [
+        {
+          "label": "UK Kidney Association: Management of hyperkalemia in adults",
+          "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf#page=77"
+        }
+      ],
+      "reference": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf#page=77"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
