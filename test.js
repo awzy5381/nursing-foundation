@@ -5,7 +5,7 @@ for(const [stage,id,count] of [['y2','bls',9],['y4','acls',8],['grad','codepract
 console.log('PASS: new resuscitation modules and six cases');
 
 
-const {questionBank,questionBankForStage}=require('./content.js');
+const {questionBank,questionBankForStage,resuscitationPathways,resuscitationBank}=require('./content.js');
 assert.equal(questionBank.length,25);
 assert.equal(new Set(questionBank.map(item=>item.id)).size,25);
 for(const stage of stages){
@@ -32,11 +32,21 @@ for(const item of questionBank){
  assert.equal(new Set(item.rationales).size,options.length,item.id+' repeated rationale');
  assert.ok(prompt.endsWith('?'),item.id+' incomplete question');
 }
-const allPractice=[...lessons,...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview,...questionBank];
-assert.equal(allPractice.length,335);
-assert.equal(new Set(allPractice.map(q=>q.id)).size,335);
+assert.equal(resuscitationPathways.length,8);
+assert.equal(resuscitationBank.length,32);
+for(const pathway of resuscitationPathways){
+ assert.ok(pathway.steps.length>=4);
+ assert.ok(pathway.steps.every(step=>step.length===4&&step.every(Boolean)));
+ assert.equal(lessons.find(l=>l.id===pathway.lesson)?.group,pathway.group);
+ const items=resuscitationBank.filter(q=>q.pathway===pathway.id);
+ assert.equal(items.length,4);
+ assert.ok(items.every(q=>q.lesson===pathway.lesson&&q.reference===pathway.reference));
+}
+const allPractice=[...lessons,...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview,...questionBank,...resuscitationBank];
+assert.equal(allPractice.length,367);
+assert.equal(new Set(allPractice.map(q=>q.id)).size,367);
 for(const item of allPractice){const lesson=lessons.find(l=>l.id===(item.lesson||item.id));assert.ok(item.reference?.startsWith('https://')||sources[lesson?.source]?.startsWith('https://'),item.id+' missing reading link');}
-console.log('PASS: 335 practice items with reading links; 25 dedicated items with option-specific rationales');
+console.log('PASS: 367 practice items with reading links; 25 dedicated items with option-specific rationales');
 
 const auditedPriority=[...lessons.filter(l=>['medication','emergency','bls','acls','codepractice'].includes(l.group)),...scenarios.filter(s=>['case-breath','case-bls-collapse','case-bls-infant','case-acls-vf','case-acls-pea','case-code-role','case-code-quality'].includes(s.id))];
 assert.equal(auditedPriority.length,51);
@@ -50,17 +60,18 @@ console.log('PASS: 47 clinical foundation practice items have concept teaching a
 
 // Final website-wide coverage, not a substitute for independent clinical validation.
 for(const item of allPractice){const [prompt,options,correct,explanation]=item.question;assert.ok(item.keyIdea?.trim().length>=25,item.id+' concept missing');assert.equal(item.rationales?.length,options.length,item.id+' rationale count');assert.ok(item.rationales.every(x=>typeof x==='string'&&x.trim().length>=15),item.id+' rationale missing');assert.equal(item.rationales[correct],explanation,item.id+' correct explanation mismatch');assert.equal(new Set(item.rationales).size,options.length,item.id+' repeated explanation');assert.ok(prompt.trim().endsWith('?'),item.id+' stem punctuation');}
-console.log('PASS: all 335 website practice items have concept teaching, correct-answer explanation, distinct distractor explanations and source links');
+console.log('PASS: all 367 website practice items have concept teaching, correct-answer explanation, distinct distractor explanations and source links');
 
-const importedBank=Array.from({length:8},(_,i)=>require('./question-bank/part-'+(i+1)+'.js')).flat();
-assert.equal(importedBank.length,1387);
-assert.equal(new Set(importedBank.map(q=>q.id)).size,1387);
+const importedBank=Array.from({length:9},(_,i)=>require('./question-bank/part-'+(i+1)+'.js')).flat();
+assert.equal(importedBank.length,1687);
+assert.equal(new Set(importedBank.map(q=>q.id)).size,1687);
 for(const [i,q] of importedBank.entries()){const [stem,choices,correct,rationale]=q.question;assert.equal(q.id,'nf-'+(i+1));assert.equal(q.number,i+1);assert.ok(stem.endsWith('?'),q.id);assert.equal(choices.length,4);assert.equal(new Set(choices).size,4);assert.ok(correct>=0&&correct<4);assert.ok(q.keyIdea&&q.pdfSource,q.id);assert.equal(q.rationales.length,4);assert.equal(q.rationales[correct],rationale);assert.ok(q.rationales.every(x=>typeof x==='string'&&x.trim()),q.id);assert.ok(q.clinicalReferences.every(r=>r.url.startsWith('https://'))&&q.clinicalReferences.length,q.id);}
-assert.equal(new Set([...allPractice,...importedBank].map(q=>q.id)).size,1722);
-console.log('PASS: 1387 imported questions; all 1722 practice IDs are distinct; source, concept, answer and rationale structure preserved');
+assert.equal(new Set([...allPractice,...importedBank].map(q=>q.id)).size,2054);
+console.log('PASS: 1687 imported questions; all 2054 practice IDs are distinct; source, concept, answer and rationale structure preserved');
 
-const generalIdeasAr={...require('./question-ideas-ar/anatomy.js'),...require('./question-ideas-ar/part-01.js'),...require('./question-ideas-ar/part-02.js'),...require('./question-ideas-ar/part-03.js'),...require('./question-ideas-ar/part-04.js'),...require('./question-ideas-ar/part-05.js'),...require('./question-ideas-ar/part-06.js'),...require('./question-ideas-ar/part-07.js'),...require('./question-ideas-ar/part-08.js'),...require('./question-ideas-ar/part-09.js'),...require('./question-ideas-ar/part-10.js'),...require('./question-ideas-ar/part-11.js'),...require('./question-ideas-ar/part-12.js'),...require('./question-ideas-ar/part-13.js'),...require('./question-ideas-ar/part-14.js'),...require('./question-ideas-ar/part-15.js'),...require('./question-ideas-ar/original-lessons-01.js'),...require('./question-ideas-ar/original-lessons-02.js'),...require('./question-ideas-ar/original-bank-cases.js'),...require('./question-ideas-ar/original-revisions.js')};
-assert.equal(Object.keys(generalIdeasAr).length,1722);
+const generalIdeasAr={...require('./question-ideas-ar/anatomy.js'),...require('./question-ideas-ar/part-01.js'),...require('./question-ideas-ar/part-02.js'),...require('./question-ideas-ar/part-03.js'),...require('./question-ideas-ar/part-04.js'),...require('./question-ideas-ar/part-05.js'),...require('./question-ideas-ar/part-06.js'),...require('./question-ideas-ar/part-07.js'),...require('./question-ideas-ar/part-08.js'),...require('./question-ideas-ar/part-09.js'),...require('./question-ideas-ar/part-10.js'),...require('./question-ideas-ar/part-11.js'),...require('./question-ideas-ar/part-12.js'),...require('./question-ideas-ar/part-13.js'),...require('./question-ideas-ar/part-14.js'),...require('./question-ideas-ar/part-15.js'),...require('./question-ideas-ar/part-16.js'),...require('./question-ideas-ar/original-lessons-01.js'),...require('./question-ideas-ar/original-lessons-02.js'),...require('./question-ideas-ar/original-bank-cases.js'),...require('./question-ideas-ar/original-revisions.js')};
+Object.assign(generalIdeasAr,Object.fromEntries(resuscitationBank.map(q=>[q.id,q.keyIdeaAr])));
+assert.equal(Object.keys(generalIdeasAr).length,2054);
 const allIdeaItems=new Map([...allPractice,...importedBank].map(q=>[q.id,q]));
 for(const [id,idea] of Object.entries(generalIdeasAr)){assert.ok(allIdeaItems.get(id)?.keyIdea,id+' missing English original');assert.ok(/\p{Script=Arabic}/u.test(idea),id+' missing Arabic text');}
 console.log('PASS: Arabic general explanations have matching original English question IDs');

@@ -175,6 +175,8 @@ html[data-theme=dark] .snle-feature h2,html[data-theme=dark] .snle-bank h2{color
 html[data-theme=dark] .snle-count{color:#c2e4dc}
 html[data-theme=dark] .snle-source-notice{background:#131a16;border:1px solid #547468}
 html[data-theme=dark] .snle-source-notice h3{color:#c7eae4}
+html[data-theme=dark] .snle-source-details{border:1px solid #547468;background:#1d2822}
+html[data-theme=dark] .snle-source-details[open] summary{border-block-end:1px solid #425b4c}
 html[data-theme=dark] .snle-source-notice a{color:#c7eae4}
 html[data-theme=dark] .snle-builder{border:1px solid #547468;background:#131a16}
 html[data-theme=dark] .snle-builder h3{color:#c7eae4}
@@ -183,6 +185,10 @@ html[data-theme=dark] .snle-availability{color:#c7eae4!important}
 @media(max-width:560px) and (orientation:portrait){html[data-theme=dark] header nav{background:#131a16;border-top:1px solid #415a55}}
 html[data-theme=dark] .snle-choice .snle-choice-option{border:1px solid #5c7e71}
 html[data-theme=dark] .snle-choice .snle-choice-option:has(input:checked){background:#202d28}
+html[data-theme=dark] .snle-study-card{border:1px solid #547468;background:#131a16}
+html[data-theme=dark] .resus-pathway{background:#131313;border:1px solid #5f8376}
+html[data-theme=dark] .resus-pathway[open] summary{background:#212e28}
+html[data-theme=dark] .resus-step{background:#18211c}
 /* Hand-written overrides (scripts/dark-theme-overrides.css) */
 html[data-theme=dark]{color-scheme:dark}
 html[data-theme=dark] button.primary,html[data-theme=dark] .primary{background:#1f7d6c;border-color:#1f7d6c;color:#f6fbf9;box-shadow:none}

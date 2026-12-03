@@ -7,9 +7,27 @@ let quizReturn=null;
 try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&Array.isArray(saved.done)&&saved.answers&&typeof saved.answers==='object'){state={stage:stages.some(s=>s.id===saved.stage)?saved.stage:null,done:[...new Set(saved.done.filter(id=>lessons.some(l=>l.id===id)))],answers:Object.fromEntries(Object.entries(saved.answers).filter(([id,v])=>lessons.some(l=>l.id===id)&&typeof v==='boolean'))};}}catch{storageAvailable=false;}
 let view='learn',current=null,quizIndex=0,selected=null,quizIds=[],quizMode='lesson',sessionCorrect=0,sessionMissed=[];
 const importedBank=Array.isArray(globalThis.nursingImportedBank)?globalThis.nursingImportedBank:[];
-const allPracticeItems=[...lessons,...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview,...questionBank,...importedBank];
+const allPracticeItems=[...lessons,...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview,...questionBank,...resuscitationBank,...importedBank];
 const practiceById=new Map(allPracticeItems.map(q=>[q.id,q]));
-try{const saved=JSON.parse(localStorage.getItem(key));state.flagged=Array.isArray(saved?.flagged)?[...new Set(saved.flagged.filter(id=>practiceById.has(id)))]:[];state.practiceAnswers=Object.fromEntries(Object.entries(saved?.practiceAnswers||{}).filter(([id,v])=>practiceById.has(id)&&typeof v==='boolean'));}catch{state.flagged=[];state.practiceAnswers={};}
+const snleById=new Map(importedBank.map(q=>[q.id,q]));
+const snleSessionLimit=200;
+function readSnleSession(session){
+ if(!Array.isArray(session?.ids)||!session.ids.length||session.ids.length>snleSessionLimit||
+   new Set(session.ids).size!==session.ids.length||session.ids.some(id=>!snleById.has(id)))return null;
+ const {ids,index,selected,score,missed,order,hint}=session;
+ if(!Number.isInteger(index)||index<0||index>=ids.length)return null;
+ const [,options,correct]=snleById.get(ids[index]).question;
+ if(selected!==null&&(!Number.isInteger(selected)||selected<0||selected>=options.length))return null;
+ if(!Array.isArray(order)||order.length!==options.length||new Set(order).size!==order.length||
+   order.some(i=>!Number.isInteger(i)||i<0||i>=options.length))return null;
+ if(!Array.isArray(missed)||new Set(missed).size!==missed.length||!Number.isInteger(score)||score<0||
+   missed.some(id=>!ids.slice(0,index).includes(id)&&!(id===ids[index]&&selected!==null&&selected!==correct))||
+   missed.includes(ids[index])!==(selected!==null&&selected!==correct)||
+   score+missed.length!==index+Number(selected!==null))return null;
+ return {ids,index,selected,score,missed,order,hint:hint===true};
+}
+
+try{const saved=JSON.parse(localStorage.getItem(key));state.flagged=Array.isArray(saved?.flagged)?[...new Set(saved.flagged.filter(id=>practiceById.has(id)))]:[];state.practiceAnswers=Object.fromEntries(Object.entries(saved?.practiceAnswers||{}).filter(([id,v])=>practiceById.has(id)&&typeof v==='boolean'));state.snleSession=readSnleSession(saved?.snleSession);}catch{state.flagged=[];state.practiceAnswers={};}
 let hintKey='',reportKey='',relatedOrigin=null;
 function save(){try{localStorage.setItem(key,JSON.stringify(state));storageAvailable=true;}catch{storageAvailable=false;}}
 const i18n=globalThis.NursingI18n||{tr:x=>x,ar:()=>false,set:()=>{},lessonTitle:x=>x.title,lessonData:()=>null,digits:String};
@@ -100,7 +118,7 @@ function lessonSearch(subjects){
 function readerContext(l,subject){const index=subject.lessons.findIndex(item=>item.id===l.id);const context=el('section',undefined,'reader-context');context.setAttribute('aria-label',tr('Lesson position within subject'));const complete=state.done.includes(l.id);return add(context,subjectMark(l.group),add(el('div',undefined,'reader-context-copy'),el('strong',subject.name),el('p','Lesson '+(index+1)+' of '+subject.lessons.length+(curriculum[l.id]?'':' · 3 min'),'meta'),meter(index+1,subject.lessons.length,'Lesson position')),el('span',complete?'Completed':'To learn',complete?'reader-status complete':'reader-status'));}
 
 function change(v,focus=true){quizReturn=null;view=v;current=null;selected=null;render();if(focus)main.focus();}
-function render(){localizeHeader();main.replaceChildren();if(!storageAvailable){const warning=el('p','Progress cannot be saved on this device right now. You can keep learning, but changes may be lost when you close or reload the page.','storage-warning');warning.setAttribute('role','status');main.append(warning);}document.querySelectorAll('nav button').forEach(b=>{if((state.stage||view==='practice')&&b.dataset.view===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});if(!state.stage){if(view==='practice')showQuiz();else showStagePicker();return;}if(view==='learn')current?showLesson():showLearn();else if(view==='practice')showQuiz();else showProgress();}
+function render(){localizeHeader();main.replaceChildren();if(!storageAvailable){const warning=el('p','Progress cannot be saved on this device right now. You can keep learning, but changes may be lost when you close or reload the page.','storage-warning');warning.setAttribute('role','status');main.append(warning);}document.querySelectorAll('nav button').forEach(b=>{if((state.stage||view==='practice')&&b.dataset.view===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});if(view==='learn'&&current){showLesson();return;}if(!state.stage){if(view==='practice')showQuiz();else showStagePicker();return;}if(view==='learn')showLearn();else if(view==='practice')showQuiz();else showProgress();}
 let expandedGroup=null;
 function activeStage(){return stages.find(s=>s.id===state.stage);}
 function changeStage(id){state.stage=id;expandedGroup=null;quizIds=[];quizIndex=0;quizMode='lesson';sessionCorrect=0;sessionMissed=[];save();change('learn');}
@@ -110,8 +128,15 @@ function openSnle(){practiceHome();const panel=document.getElementById('snle-ban
 function showStagePicker(){if(importedBank.length)main.append(snleFeature());main.append(add(el('section',undefined,'hero welcome-hero'),el('p','Nursing foundation · your learning path','eyebrow'),el('h1','Choose your nursing year'),el('p','Build your confidence, one short lesson at a time. Start where you are and change your year whenever you need.'),add(el('div',undefined,'hero-facts'),el('span',lessons.length+' lessons'),el('span',allPracticeItems.length+' practice items'),el('span','5 learning pathways'))));const grid=el('div',undefined,'year-grid');for(const s of stages){const count=lessonsForStage(s.id).length;const done=lessonsForStage(s.id).filter(l=>state.done.includes(l.id)).length;const b=btn(s.name+' · '+s.title,()=>changeStage(s.id),'year-button');const card=el('article',undefined,'card year-card');card.dataset.stage=s.id;grid.append(add(card,add(el('div',undefined,'year-card-top'),stageMark(s),el('span',count+' lessons','count-chip')),b,el('p',s.desc),meter(done,count,s.name+' lesson progress'),el('p',done+' / '+count+' lessons complete','meta')));}main.append(grid,el('p','Suggested learning pathway. Nursing school curricula vary by university and country.','meta'));}
 function meter(value,total,label){const p=el('progress');p.max=total;p.value=value;p.setAttribute('aria-label',tr(label));return p;}
 function stageHeader(){const s=activeStage();return add(el('div',undefined,'stage-bar'),stageMark(s),add(el('div',undefined,'stage-copy'),el('span','Current pathway','stage-label'),el('strong',s.name+' · '+s.title),el('p',s.desc,'meta')),btn('Change year',chooseAnotherYear));}
-function showLearn(){const ls=subjectsForStage(state.stage).flatMap(s=>s.lessons);const completed=ls.filter(l=>state.done.includes(l.id)).length;const next=ls.find(l=>!state.done.includes(l.id));const hero=add(el('section',undefined,'hero learning-hero'),el('p','Your learning space','eyebrow'),el('h1','Small lessons. Real confidence.'),el('p',completed+' of '+ls.length+' lessons completed.'),meter(completed,ls.length,'Your year lesson progress'),btn(next?'Continue: '+lt(next):'Review lessons',()=>openLesson(next?.id??ls[0].id),'primary'));const subjects=subjectsForStage(state.stage);const subjectCount=subjects.length;main.append(stageHeader());if(importedBank.length)main.append(snleFeature());main.append(hero,dashboardSummary(ls,subjects),lessonSearch(subjects),sectionHeading('Your subjects',subjectCount+' subjects · Learn at your own pace'));const grid=el('div',undefined,'grid subject-grid');for(const g of subjects){const count=g.lessons.filter(l=>state.done.includes(l.id)).length;const b=btn(expandedGroup===g.id?'Hide lessons':'View lessons',()=>{expandedGroup=expandedGroup===g.id?null:g.id;render();document.getElementById('module-'+g.id)?.focus();});b.id='module-'+g.id;b.setAttribute('aria-expanded',String(expandedGroup===g.id));b.setAttribute('aria-controls','lessons-'+g.id);const details=el('div');details.id='lessons-'+g.id;details.className='lesson-list';details.hidden=expandedGroup!==g.id;if(!details.hidden){details.append(subjectOverview(g,count));const rows=el('div',undefined,'subject-lesson-rows');g.lessons.forEach((l,i)=>rows.append(subjectLessonRow(l,i)));details.append(rows);}grid.append(add(subjectCard(g,expandedGroup===g.id?'expanded-subject':''),subjectCover(g),el('h3',g.name),el('p',groups.find(item=>item.id===g.id)?.desc||'Learn the essentials.','subject-description'),add(el('div',undefined,'subject-progress-label'),el('span',count+' of '+g.lessons.length+' complete','meta'),el('span',Math.round(count/g.lessons.length*100)+'%','subject-percent')),meter(count,g.lessons.length,g.name+' lesson progress'),b,details));}main.append(grid);}
-function openLesson(id,fromQuiz=false){if(!fromQuiz)quizReturn=null;const l=lessons.find(l=>l.id===id);if(!l)return;state.stage=stageFor(l);save();expandedGroup=l.group;current=id;view='learn';render();main.focus();}
+function showLearn(){const ls=subjectsForStage(state.stage).flatMap(s=>s.lessons);const completed=ls.filter(l=>state.done.includes(l.id)).length;const next=ls.find(l=>!state.done.includes(l.id));const hero=add(el('section',undefined,'hero learning-hero'),el('p','Your learning space','eyebrow'),el('h1','Small lessons. Real confidence.'),el('p',completed+' of '+ls.length+' lessons completed.'),meter(completed,ls.length,'Your year lesson progress'),btn(next?'Continue: '+lt(next):'Review lessons',()=>openLesson(next?.id??ls[0].id),'primary'));const subjects=subjectsForStage(state.stage);const subjectCount=subjects.length;main.append(stageHeader());if(importedBank.length)main.append(snleFeature());main.append(hero,dashboardSummary(ls,subjects),lessonSearch(subjects),sectionHeading('Your subjects',subjectCount+' subjects · Learn at your own pace'));const grid=el('div',undefined,'grid subject-grid');for(const g of subjects){const count=g.lessons.filter(l=>state.done.includes(l.id)).length;const b=btn(expandedGroup===g.id?'Hide lessons':'View lessons',()=>{expandedGroup=expandedGroup===g.id?null:g.id;render();document.getElementById('module-'+g.id)?.focus();});b.id='module-'+g.id;b.setAttribute('aria-expanded',String(expandedGroup===g.id));b.setAttribute('aria-controls','lessons-'+g.id);const details=el('div');details.id='lessons-'+g.id;details.className='lesson-list';details.hidden=expandedGroup!==g.id;if(!details.hidden){details.append(subjectOverview(g,count));if(resuscitationPathways.some(path=>path.group===g.id))details.append(resuscitationGuide(g.id));const rows=el('div',undefined,'subject-lesson-rows');g.lessons.forEach((l,i)=>rows.append(subjectLessonRow(l,i)));details.append(rows);}grid.append(add(subjectCard(g,expandedGroup===g.id?'expanded-subject':''),subjectCover(g),el('h3',g.name),el('p',groups.find(item=>item.id===g.id)?.desc||'Learn the essentials.','subject-description'),add(el('div',undefined,'subject-progress-label'),el('span',count+' of '+g.lessons.length+' complete','meta'),el('span',Math.round(count/g.lessons.length*100)+'%','subject-percent')),meter(count,g.lessons.length,g.name+' lesson progress'),b,details));}main.append(grid);}
+function openLesson(id,fromQuiz=false){
+ const lesson=lessons.find(l=>l.id===id);
+ if(!lesson)return;
+ if(!fromQuiz){
+  quizReturn=null;state.stage=stageFor(lesson);expandedGroup=lesson.group;save();
+ }
+ current=id;view='learn';render();main.focus();
+}
 const simpleTerms={"heart":["Circulation","The movement of blood around the body."],"lungs":["Alveoli","Tiny air sacs in the lungs where gases are exchanged."],"kidneys":["Electrolytes","Minerals in body fluids that help nerves, muscles and other functions."],"endocrine":["Hormone","A chemical message made by the body."],"homeostasis":["Homeostasis","Keeping the body's internal conditions balanced."],"edema":["Edema","Swelling caused by extra fluid in body tissues."],"spo2":["SpO₂","An estimate of oxygen saturation from a pulse oximeter."],"anemia":["Hemoglobin","The protein in red blood cells that carries oxygen."],"anticoag":["Anticoagulant","A medicine that reduces the tendency to form blood clots."],"prn":["PRN","As needed, under the conditions written in the order."],"swallow":["Dysphagia","Difficulty swallowing."],"confusion":["Delirium","A sudden change in attention and awareness."],"labor":["Cervix","The lower part of the uterus that opens during labor."],"cbc":["CBC","Complete blood count, a test of several blood components."],"medrecon":["Medication reconciliation","Checking and clarifying differences between medication lists."],"deterioration":["Deterioration","A change where a patient's condition becomes worse."],"copdbasic":["COPD","Chronic obstructive pulmonary disease, a long-term lung condition that limits airflow."],"ppe":["Standard precautions","Basic infection-prevention measures used with every patient."],"identity":["Patient identifier","An approved detail that identifies a person, such as name and date of birth."],"consent":["Consent","Permission given after the person has appropriate information."],"sharps":["Sharps","Items that can cut or puncture skin, such as used needles."],"isolation":["Isolation precautions","Extra measures to help prevent certain infections spreading."],"cells":["Tissue","A group of cells and surrounding material working together."],"brain":["Central nervous system","The brain and spinal cord."],"pressure":["Shear","A force that occurs when skin and the tissue beneath it move in different directions."],"oralcare":["Aspiration","When food, fluid or other material enters the airway."],"cleanaseptic":["Aseptic technique","Methods that help prevent harmful germs from contaminating vulnerable sites or equipment."],"microbes":["Microorganism","A living thing so small that it generally needs a microscope to be seen."],"joints":["Cartilage","Firm, smooth tissue that cushions many joints."],"drugnames":["Generic name","The name of the active medicine."],"routes":["Route","How a medicine is given."],"labels":["Strength","The amount of medicine in a stated unit of product."],"diabetes":["Glucose","A sugar the body uses for energy."],"hypertension":["Hypertension","Blood pressure that remains higher than recommended."],"asthma":["Wheezing","A whistling sound when breathing."],"uti":["UTI","An infection of part of the urinary system."],"dehydration":["Dehydration","When water loss exceeds intake."],"rr":["Respiratory rate","Breaths per minute."],"bp":["Systolic and diastolic","The upper and lower blood pressure numbers."],"diuretic":["Diuretic","A medicine that generally increases salt and water removal in urine."],"creatinine":["Creatinine","A waste product measured to help assess kidney function."],"labflags":["Reference range","A range supplied by a laboratory to help interpret results."],"culture":["Culture","A test that can help identify germs in a sample."],"ivintro":["IV","Intravenous: into a vein."],"nutritionrisk":["Malnutrition","Poor nutrition that affects health or function."],"medunits":["mL","Millilitre, a unit of volume."],"oxygenintro":["Supplemental oxygen","Extra oxygen provided when clinically needed."],"catheterintro":["Catheter","A tube used for a clinical purpose, such as draining urine."],"medforms":["Formulation","The way a medicine is made."],"preop":["Preoperative","Before surgery."],"postop":["Postoperative","After surgery."],"drains":["Surgical drain","A tube that helps remove fluid from a surgical area."],"childgrowth":["Development","Learning new physical, thinking and social abilities."],"childvitals":["Pediatric","Related to children and their healthcare."],"pregnancy":["Placenta","An organ that supports exchange between the pregnant person and growing baby."],"antenatal":["Antenatal","During pregnancy."],"postpartum":["Postpartum","The period after birth."],"newbornwarm":["Newborn","A baby in the first weeks after birth."],"therapeutic":["Open-ended question","A question that invites a person to explain in their own words."],"depression":["Depression","A condition that can affect mood, interest, energy and daily life."],"screening":["Screening","Checking for possible health problems before symptoms appear."],"teachback":["Teach-back","Asking a person to explain information in their own words."],"dementia":["Dementia","A decline in thinking abilities that affects daily life."],"polypharmacy":["Polypharmacy","The use of multiple medicines."],"sensory":["Sensory","Related to senses such as hearing and sight."],"documentation":["Documentation","The written record of patient care and observations."],"handover":["Handover","Sharing important information when responsibility for care passes to another person."],"reflection":["Reflection","Thinking about an experience to learn from it."],"stroke":["Stroke","Brain injury caused by interrupted blood flow or bleeding in the brain."],"hypoglycemia":["Hypoglycemia","Blood glucose below the relevant clinical threshold."],"seizure":["Seizure","A temporary episode of abnormal brain activity that may affect movement, awareness or behavior."],"escalationpractice":["Escalation","Getting help from someone who can respond to a concern."],"orientation":["Orientation","Learning how a new workplace works."],"incident":["Safety incident","An event that caused or could have caused harm."],"clinicalnotes":["Care plan","The agreed record of patient needs, goals and nursing care."],"skillcheck":["Competence","The ability to perform a task safely to the required standard."],"wellbeing":["Wellbeing","Physical and mental health and the ability to manage everyday life."]};
 const anatomyImages={heart:['assets/heart.svg','Blood moves from the body to the right heart, then to the lungs, left heart and body.'],lungs:['assets/lungs.svg','Oxygen moves from air sacs to blood, and carbon dioxide moves from blood to air sacs.'],kidneys:['assets/kidneys.svg','Two kidneys connect by ureters to the bladder, which empties through the urethra.'],digestion:["assets/digestion.svg","Simplified digestive tract: mouth, esophagus, stomach, small intestine and large intestine."],blood:["assets/blood.svg","Red blood cells carry oxygen, white blood cells help fight infection and platelets help blood clot."],skin:["assets/skin.svg","The epidermis and dermis form the skin; the fat layer lies underneath."],bp:["assets/bp.svg","Illustrative blood pressure reading of 120 over 80 millimeters of mercury. Upper is systolic, lower is diastolic. Not a treatment target."],diabetes:["assets/diabetes.svg","Insulin helps many body cells take up glucose from the blood."],pregnancy:["assets/pregnancy.svg","Oxygen and nutrients move toward the fetus, and waste products toward the pregnant person across the placenta; blood supplies normally stay separate."],brain:["assets/brain.svg","The brain connects to the spinal cord and peripheral nerves, which carry signals in both directions."],joints:["assets/joints.svg","A simplified movable joint shows bone, cushioning cartilage and supporting tissue."],ivintro:["assets/ivintro.svg","A peripheral intravenous catheter is a small tube with its tip in a vein. This is not an insertion guide."],catheterintro:["assets/catheterintro.svg","A urinary catheter drains urine from the bladder into a collection bag through a closed system."]};
 const generatedVisuals={"blood":{"src":"assets/generated/blood.webp","alt":"Conceptual 3D view of red and white blood cells and platelets. Relative sizes are illustrative.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":750,"height":308,"quality":"draft-candidate"},"skin":{"src":"assets/generated/skin.webp","alt":"Conceptual skin cross-section showing the surface, deeper tissue and fat below the skin.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":488,"height":422,"quality":"draft-candidate"},"bp":{"src":"assets/generated/bp.webp","alt":"An upper-arm cuff and electronic blood pressure monitor. The displayed numbers are illustrative only.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":519,"height":353,"quality":"draft-candidate"},"digestion":{"src":"assets/generated/digestion.webp","alt":"Conceptual 3D view of the digestive organs.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":519,"height":416,"quality":"draft-candidate"},"ivintro":{"src":"assets/generated/ivintro.webp","alt":"Illustrative peripheral IV site with a dressing. Not a placement or maintenance guide.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":406,"height":440,"quality":"draft-candidate"},"hand":{"src":"assets/generated/hand.webp","alt":"Hands being washed under running water. Not a complete hand hygiene technique guide.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":372,"height":314,"quality":"draft-candidate"},"pain":{"src":"assets/generated/pain.webp","alt":"A nurse speaking with a patient about discomfort.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":341,"height":444,"quality":"draft-candidate"},"vitals":{"src":"assets/generated/vitals.webp","alt":"A nurse checking a patient at the bedside. Monitor readings are illustrative.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":416,"height":353,"quality":"draft-candidate"},"oxygenintro":{"src":"assets/generated/oxygenintro.webp","alt":"A patient wearing an oxygen face mask. No device settings or treatment guidance are implied.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":352,"height":425,"quality":"draft-candidate"},"glucose":{"src":"assets/generated/glucose.webp","alt":"An illustrative handheld glucose meter showing a sample reading, with a test strip. The reading is not a target or a testing guide.","review":"pending","source":"AI-generated conceptual image; cropped from prior draft; not a clinical photograph.","width":383,"height":286,"quality":"draft-candidate"},"heart":{"src":"assets/generated/heart.webp","alt":"External view of the heart and major blood vessels; labels require anatomical review.","width":373,"height":289,"review":"pending","quality":"draft-candidate","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"lungs":{"src":"assets/generated/lungs.webp","alt":"Conceptual view of the lungs, trachea and diaphragm; not an examination guide.","width":405,"height":412,"review":"pending","quality":"draft-candidate","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"kidneys":{"src":"assets/generated/kidneys.webp","alt":"Conceptual view of two kidneys and a kidney cross-section; simplified labels require review.","width":368,"height":287,"review":"pending","quality":"draft-candidate","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"brain":{"src":"assets/generated/brain.webp","alt":"Conceptual view of brain regions; labels require anatomical review.","width":366,"height":287,"review":"pending","quality":"draft-candidate","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"muscles":{"src":"assets/generated/muscles.webp","alt":"Illustration of bones in the chest and shoulder region.","width":373,"height":283,"review":"pending","quality":"draft-candidate","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"ppe":{"src":"assets/generated/ppe.webp","alt":"A healthcare worker wearing protective equipment; selection depends on the task and local policy.","width":191,"height":252,"review":"pending","quality":"small-source-crop","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"childcommunication":{"src":"assets/generated/childcommunication.webp","alt":"A nurse interacting with a child in a clinical setting.","width":200,"height":280,"review":"pending","quality":"small-source-crop","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"preop":{"src":"assets/generated/preop.webp","alt":"A healthcare worker in a perioperative environment.","width":183,"height":281,"review":"pending","quality":"small-source-crop","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"specimen":{"src":"assets/generated/specimen.webp","alt":"Specimen tubes in a rack; tube colours and additives vary by system.","width":180,"height":268,"review":"pending","quality":"small-source-crop","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"handover":{"src":"assets/generated/handover.webp","alt":"Two healthcare workers discussing care during a handover.","width":189,"height":268,"review":"pending","quality":"small-source-crop","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."},"discharge":{"src":"assets/generated/discharge.webp","alt":"An illustrative discharge checklist on a clipboard.","width":191,"height":261,"review":"pending","quality":"small-source-crop","source":"AI-generated image cropped from an existing concept sheet; not a clinical photograph."}};
@@ -152,15 +177,35 @@ function makeGeneratedVisual(l){
 function makeAnatomyImage(l){const [src,alt]=anatomyImages[l.id];const fig=el('figure',undefined,'anatomy-image');const img=el('img');img.src=src;img.alt=alt;img.width=400;img.height=240;fig.append(img,el('figcaption','Simplified teaching illustration · not to scale','meta'));return fig;}
 const diagrams={"heart":{"title":"Blood circulation","nodes":["Body tissues","Right side of heart","Lungs","Left side of heart","Body tissues"],"note":"Simplified circulation loop. Blood returns from the body, travels through the lungs, then goes back to the body."},"lungs":{"title":"Air and gas exchange","nodes":["Airways","Alveoli","Oxygen enters blood"],"note":"Carbon dioxide travels in the opposite direction, from blood into the alveoli."},"kidneys":{"title":"Urine pathway","nodes":["Kidneys","Ureters","Bladder","Urethra"],"note":"Urine is made in the kidneys and stored in the bladder before leaving the body."},"digestion":{"title":"Food pathway","nodes":["Mouth","Esophagus","Stomach","Small intestine","Large intestine"],"note":"Most nutrient absorption takes place in the small intestine."},"brain":{"title":"Nervous system","nodes":["Brain","Spinal cord","Peripheral nerves"],"note":"Signals travel in both directions between the central nervous system and the body."},"cells":{"title":"From small to large","nodes":["Cells","Tissues","Organs","Organ systems"],"note":"Each level is organized to perform functions in the body."},"cbc":{"title":"Three parts of a CBC","nodes":["Red blood cells: oxygen transport","White blood cells: immune defense","Platelets: clotting"],"note":"These are separate blood components, not steps in a process.","parallel":true},"chain":{"title":"Reducing infection transmission","nodes":["Source","Route of spread","Susceptible person"],"note":"Hand hygiene, appropriate precautions and equipment cleaning help interrupt transmission."},"catheterintro":{"title":"Urinary drainage","nodes":["Bladder","Catheter","Collection bag"],"note":"A urinary catheter allows urine to drain from the bladder into a collection system. Follow device-specific care instructions."},"endocrine":{"title":"How hormones send messages","nodes":["Endocrine gland","Hormone enters blood","Target cells respond"],"note":"A simplified endocrine signaling pathway. Only cells with appropriate receptors respond to a particular hormone."},"pregnancy":{"title":"Placental exchange","nodes":["Maternal blood","Placental exchange surface","Fetal blood"],"note":"Oxygen and nutrients move toward the fetus and waste products move toward the mother. Maternal and fetal circulation are normally separate.","parallel":true},"childgrowth":{"title":"Areas of development","nodes":["Movement","Communication","Thinking","Social skills"],"note":"Development includes multiple areas that progress together, not a fixed sequence of these four skills.","parallel":true},"nutrients":{"title":"Three major energy-providing nutrients","nodes":["Carbohydrates: energy","Proteins: amino acids","Fats: energy and vitamin absorption"],"note":"All three have important roles. Individual diets vary.","parallel":true},"stroke":{"title":"Common stroke warning signs","nodes":["Face weakness","Arm weakness","Speech difficulty","Seek emergency help"],"note":"These signs are not exhaustive and may occur separately. Any suspected stroke needs urgent assessment.","parallel":true},"deterioration":{"title":"Recognize and report","nodes":["Notice a concerning change","Call for appropriate help","Communicate the concern"],"note":"Do not delay escalation to complete routine tasks."},"blood":{"title":"Blood's main cells and platelets","nodes":["Red cells: oxygen","White cells: defense","Platelets: clotting"],"note":"These components have different jobs and work together.","parallel":true},"liver":{"title":"Three jobs of the liver","nodes":["Makes bile","Processes nutrients and many medicines","Makes clotting proteins"],"note":"These are separate liver functions.","parallel":true},"skin":{"title":"Skin protects the body","nodes":["Protective barrier","Temperature control","Sensory information"],"note":"Skin helps protect the body and respond to the environment.","parallel":true},"homeostasis":{"title":"Keeping body temperature balanced","nodes":["Body gets too warm","Sweating increases","Evaporation helps cool the body"],"note":"A simplified example of temperature regulation."},"muscles":{"title":"How movement happens","nodes":["Muscle contracts","Muscle pulls on bone","Joint moves"],"note":"A simplified example of skeletal muscle movement."},"bp":{"title":"Reading blood pressure","nodes":["Upper: systolic","Lower: diastolic"],"note":"These describe arterial pressure at different parts of the heartbeat.","parallel":true},"medunits":{"title":"Units are different","nodes":["mg: mass","micrograms: mass","mL: volume"],"note":"Always check the order and label.","parallel":true},"diabetes":{"title":"How insulin helps","nodes":["Glucose in blood","Insulin helps many cells take up glucose","Cells use or store glucose"],"note":"A simplified example of blood glucose regulation."},"fluidchart":{"title":"Fluid chart","nodes":["Intake: fluids taken in","Output: measured fluids lost"],"note":"Record only measured values and follow the care plan.","parallel":true},"labflags":{"title":"Reading a lab report","nodes":["Check patient and test","Check value, units and range","Report as required"],"note":"Do not delay urgent escalation while reviewing a report."},"routes":{"title":"Common medicine routes","nodes":["Oral: mouth","Topical: body surface","Injection: tissue or vein"],"note":"These are separate routes, not steps. Check the order.","parallel":true},"preop":{"title":"Before surgery","nodes":["Check identity and instructions","Complete assigned preparation","Report concerns before transfer"],"note":"Follow the local surgical checklist and supervision requirements."},"postop":{"title":"After surgery: what to observe","nodes":["Breathing and alertness","Pain and comfort","Unexpected bleeding or changes"],"note":"These are important observations, not a complete postoperative protocol.","parallel":true},"childvitals":{"title":"Checking a child's observations","nodes":["Child's age","Suitable equipment","Activity and condition"],"note":"These factors help you interpret vital signs using approved pediatric ranges.","parallel":true},"newbornwarm":{"title":"Supporting newborn warmth","nodes":["Observe temperature","Use approved warmth measures","Observe feeding and wellbeing"],"note":"Follow the local newborn care plan.","parallel":true},"teachback":{"title":"Check understanding","nodes":["Explain simply","Ask for an explanation in their own words","Clarify any misunderstanding"],"note":"Teach-back checks the explanation, not the patient's intelligence."},"olderfalls":{"title":"Supporting safe movement","nodes":["Clear walking path","Suitable footwear","Individual mobility plan"],"note":"Use the person's assessed needs and prescribed assistance.","parallel":true},"handover":{"title":"A simple handover","nodes":["Identify the patient","Share concerns and changes","Mention unfinished care"],"note":"Use the approved workplace handover process."},"emergencycall":{"title":"Calling for help","nodes":["Use the emergency system","Give location and concern","Follow instructions within your role"],"note":"Do not delay calling for help."},"clinicalnotes":{"title":"Reading a care plan","nodes":["Patient needs","Care goals","Agreed nursing actions"],"note":"Ask about any unclear instructions.","parallel":true},"startshift":{"title":"Starting a shift","nodes":["Receive handover","Review concerns and priorities","Confirm responsibilities and support"],"note":"Urgent patient needs come before routine planning."},"endshift":{"title":"Ending a shift","nodes":["Complete required records","Report unfinished care","Confirm transfer of responsibility"],"note":"Do not leave urgent concerns unreported."},"reflection":{"title":"Learning from practice","nodes":["What went well?","What could improve?","Ask for feedback"],"note":"Do not record identifying patient information."}};
 function makeDiagram(d){const fig=el('figure',undefined,'diagram');fig.append(el('h2',d.title));const flow=el('div',undefined,'diagram-flow');d.nodes.forEach((n,i)=>{if(i&&!d.parallel){const arrow=el('span','→','diagram-arrow');arrow.setAttribute('aria-hidden','true');flow.append(arrow);}flow.append(el('span',n,'diagram-node'));});fig.append(flow,el('figcaption',d.note,'meta'));return fig;}
-function reviewQuizLesson(id){quizReturn={ids:[...quizIds],index:quizIndex,mode:quizMode,selected,score:sessionCorrect,missed:[...sessionMissed],stage:state.stage};openLesson(id,true);}
-function resumeQuiz(){const saved=quizReturn;if(!saved)return;quizReturn=null;state.stage=saved.stage;quizIds=saved.ids;quizIndex=saved.index;quizMode=saved.mode;selected=saved.selected;sessionCorrect=saved.score;sessionMissed=saved.missed;view='practice';current=null;save();render();main.focus();}
-function expandedLesson(lesson){
+function reviewQuizLesson(id,quickReview=false){
+ quizReturn={ids:[...quizIds],index:quizIndex,mode:quizMode,selected,score:sessionCorrect,missed:[...sessionMissed],
+  order:[...optionOrder],optionKey,hintKey,reportKey,quickReview};
+ openLesson(id,true);
+ if(quickReview){
+  const review=document.getElementById('lesson-quick-review');
+  if(review)review.focus();
+ }
+}
+function resumeQuiz(){
+ const saved=quizReturn;
+ if(!saved)return;
+ quizReturn=null;quizIds=saved.ids;quizIndex=saved.index;quizMode=saved.mode;selected=saved.selected;
+ sessionCorrect=saved.score;sessionMissed=saved.missed;optionOrder=saved.order;
+ optionKey=saved.optionKey;hintKey=saved.hintKey;reportKey=saved.reportKey;
+ view='practice';current=null;render();
+ (document.getElementById('feedback')||main).focus();
+}
+function expandedLesson(lesson,quickReview=false){
  const language=i18n.ar()?'ar':'en';
  const [structure,mechanism,application,exam]=lesson[language];
  const full=add(el('details',undefined,'card curriculum-details'),el('summary','Full Lesson'));
  full.append(el('p',structure,undefined,false),el('p',mechanism,undefined,false));
  const clinical=add(el('details',undefined,'card curriculum-details'),el('summary','Clinical Application'),el('p',application,undefined,false));
  const revision=add(el('details',undefined,'card curriculum-details'),el('summary','Key Exam Points'),el('p',exam,undefined,false));
+ if(quickReview){
+  revision.open=true;
+  revision.children[0].id='lesson-quick-review';
+ }
  const sections=add(el('div',undefined,'curriculum-sections'),full,clinical,revision);
  if(lesson.references?.length){
   const references=el('ul');
@@ -175,13 +220,78 @@ function expandedLesson(lesson){
  }
  return sections;
 }
-function showLesson(){const l=lessons.find(x=>x.id===current);if(!l){current=null;showLearn();return;}const article=el('article',undefined,'lesson');const body=lessonText(l);article.append(quizReturn?btn('← Back to practice question',resumeQuiz,'back'):btn('← Year lessons',()=>{const id=l.id;expandedGroup=l.group;change('learn',false);const row=document.getElementById('lesson-row-'+id);if(row)row.focus();else main.focus();},'back'),el('p',activeStage().name.toUpperCase()+' · '+(subjectsForStage(state.stage).find(g=>g.id===l.group)?.name||'').toUpperCase()+(curriculum[l.id]?'':' · 3 MIN'),'eyebrow'),el('h1',lt(l)),el('p',body.intro,undefined,false),add(el('section',undefined,'card key-points'),el('h2',curriculum[l.id]?'Quick Revision':'3 things to remember'),list(body.points)),add(el('section',undefined,'card lesson-example'),el('h2','Example'),el('p',body.example,undefined,false)),add(el('section',undefined,'card lesson-example'),el('h2','Apply it'),el('p',body.application,undefined,false)),add(el('aside',undefined,'note'),el('strong','Safety first'),el('span',body.safety,undefined,false)));const notice=lessonNotice(l);if(notice)article.insertBefore(notice,article.children[3]);if(i18n.ar()&&!i18n.lessonData(l)){for(const section of Array.from(article.children).slice(4)){if(section.tagName?.toLowerCase()==='p'){section.setAttribute('lang','en');section.setAttribute('dir','ltr');}}}if(simpleTerms[l.id])article.insertBefore(add(el('aside',undefined,'word-help'),el('strong','Simple meaning: '+simpleTerms[l.id][0]),el('p',simpleTerms[l.id][1])),article.children[4]);if(shouldShowGenerated(l.id)&&localVisualPreview())article.insertBefore(makeGeneratedVisual(l),article.children[4]);else if(educationalMedia[l.id])article.insertBefore(makeEducationalVisual(l),article.children[4]);else if(diagrams[l.id])article.insertBefore(makeDiagram(diagrams[l.id]),article.children[4]);const subject=subjectsForStage(state.stage).find(g=>g.id===l.group);if(subject)article.insertBefore(readerContext(l,subject),article.children[1]);if(curriculum[l.id])article.append(expandedLesson(curriculum[l.id]));const ref=el('a','Further reading');ref.href=sources[l.source];ref.target='_blank';ref.rel='noopener noreferrer';article.append(add(el('p',undefined,'meta'),ref));const ordered=subjectsForStage(state.stage).flatMap(s=>s.lessons);const next=ordered[ordered.indexOf(l)+1];if(!quizReturn&&next){article.append(add(el('aside',undefined,'next-lesson'),el('span','Up next','eyebrow'),el('strong',lt(next)),el('p','Continue when you feel ready.','meta')));}if(quizReturn){article.append(add(el('div',undefined,'actions'),btn('Return to practice question',resumeQuiz,'primary')));}else{article.append(add(el('div',undefined,'actions'),btn(state.done.includes(l.id)?'✓ Completed · continue':'Done · continue',()=>{if(!state.done.includes(l.id))state.done.push(l.id);save();if(next)openLesson(next.id);else change('learn');},'primary'),btn('Try a question',()=>startQuiz([l.id]))));}main.append(article);}
-function startQuiz(ids=lessonsForStage(state.stage).map(l=>l.id),mode='lesson'){relatedOrigin=null;quizMode=mode;optionKey='';hintKey='';reportKey='';quizIds=ids;quizIndex=0;selected=null;sessionCorrect=0;sessionMissed=[];change('practice');}
+function showLesson(){const l=lessons.find(x=>x.id===current);if(!l){current=null;showLearn();return;}const article=el('article',undefined,'lesson');const body=lessonText(l);const lessonStage=stageFor(l);article.append(quizReturn?btn('← Back to practice question',resumeQuiz,'back'):btn('← Year lessons',()=>{const id=l.id;expandedGroup=l.group;change('learn',false);const row=document.getElementById('lesson-row-'+id);if(row)row.focus();else main.focus();},'back'),el('p',stages.find(stage=>stage.id===lessonStage).name.toUpperCase()+' · '+(subjectsForStage(lessonStage).find(g=>g.id===l.group)?.name||'').toUpperCase()+(curriculum[l.id]?'':' · 3 MIN'),'eyebrow'),el('h1',lt(l)),el('p',body.intro,undefined,false),add(el('section',undefined,'card key-points'),el('h2',curriculum[l.id]?'Quick Revision':'3 things to remember'),list(body.points)),add(el('section',undefined,'card lesson-example'),el('h2','Example'),el('p',body.example,undefined,false)),add(el('section',undefined,'card lesson-example'),el('h2','Apply it'),el('p',body.application,undefined,false)),add(el('aside',undefined,'note'),el('strong','Safety first'),el('span',body.safety,undefined,false)));const notice=lessonNotice(l);if(notice)article.insertBefore(notice,article.children[3]);if(i18n.ar()&&!i18n.lessonData(l)){for(const section of Array.from(article.children).slice(4)){if(section.tagName?.toLowerCase()==='p'){section.setAttribute('lang','en');section.setAttribute('dir','ltr');}}}if(simpleTerms[l.id])article.insertBefore(add(el('aside',undefined,'word-help'),el('strong','Simple meaning: '+simpleTerms[l.id][0]),el('p',simpleTerms[l.id][1])),article.children[4]);if(shouldShowGenerated(l.id)&&localVisualPreview())article.insertBefore(makeGeneratedVisual(l),article.children[4]);else if(educationalMedia[l.id])article.insertBefore(makeEducationalVisual(l),article.children[4]);else if(diagrams[l.id])article.insertBefore(makeDiagram(diagrams[l.id]),article.children[4]);const subject=subjectsForStage(lessonStage).find(g=>g.id===l.group);if(subject)article.insertBefore(readerContext(l,subject),article.children[1]);for(const path of resuscitationPathways.filter(path=>path.lesson===l.id))article.append(resuscitationPathway(path));if(curriculum[l.id])article.append(expandedLesson(curriculum[l.id],quizReturn?.quickReview));const ref=el('a','Further reading');ref.href=sources[l.source];ref.target='_blank';ref.rel='noopener noreferrer';article.append(add(el('p',undefined,'meta'),ref));const ordered=subjectsForStage(lessonStage).flatMap(s=>s.lessons);const next=ordered[ordered.indexOf(l)+1];if(!quizReturn&&next){article.append(add(el('aside',undefined,'next-lesson'),el('span','Up next','eyebrow'),el('strong',lt(next)),el('p','Continue when you feel ready.','meta')));}if(quizReturn){article.append(add(el('div',undefined,'actions'),btn('Return to practice question',resumeQuiz,'primary')));}else{article.append(add(el('div',undefined,'actions'),btn(state.done.includes(l.id)?'✓ Completed · continue':'Done · continue',()=>{if(!state.done.includes(l.id))state.done.push(l.id);save();if(next)openLesson(next.id);else change('learn');},'primary'),btn('Try a question',()=>startQuiz([l.id]))));}main.append(article);}
+function saveSnleSession(){
+ if(quizMode!=='imported-bank')return;
+ if(quizIndex>=quizIds.length){
+  state.snleSession=null;
+ }else{
+  const id=quizIds[quizIndex], questionKey=quizMode+':'+quizIndex+':'+id;
+  state.snleSession={ids:[...quizIds],index:quizIndex,selected,score:sessionCorrect,missed:[...sessionMissed],
+   order:[...orderFor(questionKey,snleById.get(id).question[1].length)],hint:hintKey===questionKey};
+ }
+ save();
+}
+function continueSnle(){
+ const saved=state.snleSession;
+ if(!saved||!snleAcknowledged)return;
+ relatedOrigin=null;
+ quizReturn=null;
+ quizMode='imported-bank';
+ quizIds=[...saved.ids];
+ quizIndex=saved.index;
+ selected=saved.selected;
+ sessionCorrect=saved.score;
+ sessionMissed=[...saved.missed];
+ optionKey=quizMode+':'+quizIndex+':'+quizIds[quizIndex];
+ optionOrder=[...saved.order];
+ hintKey=saved.hint?optionKey:'';
+ reportKey='';
+ view='practice';
+ current=null;
+ render();
+ main.focus();
+}
+function startQuiz(ids=lessonsForStage(state.stage).map(l=>l.id),mode='lesson'){
+ if(mode==='imported-bank'&&state.snleSession&&!window.confirm(tr('Replace your saved SNLE session?')))return;
+ relatedOrigin=null;quizMode=mode;optionKey='';hintKey='';reportKey='';quizIds=ids;quizIndex=0;selected=null;sessionCorrect=0;sessionMissed=[];
+ saveSnleSession();
+ change('practice');
+}
 function practiceHome(){relatedOrigin=null;quizIds=[];optionKey='';hintKey='';reportKey='';quizIndex=0;selected=null;sessionCorrect=0;sessionMissed=[];quizMode='lesson';change('practice');}
 function shuffledIds(ls,size){const ids=ls.map(l=>l.id);for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]];}return ids.slice(0,size);}
 const revisionModes={y1:['Anatomy review','14 extra questions based on your anatomy lessons.','Review anatomy',()=>anatomyReview,'revision'],y2:['Year 2 review','20 extra questions on medicines, common conditions and lab tests.','Review Year 2',()=>clinicalReview,'clinical-review'],y3:['Year 3 review','20 extra questions on nursing specialties.','Review Year 3',()=>specialtyReview,'specialty-review'],y4:['Year 4 review','15 extra questions on placement and safe decisions.','Review Year 4',()=>readinessReview,'readiness-review'],grad:['New nurse review','12 extra questions on everyday ward care.','Review first shifts',()=>newNurseReview,'new-nurse-review']};
-function modeItems(){return ({scenario:scenarios,revision:anatomyReview,'clinical-review':clinicalReview,'specialty-review':specialtyReview,'readiness-review':readinessReview,'new-nurse-review':newNurseReview,'question-bank':questionBank,'imported-bank':importedBank,'all-practice':allPracticeItems})[quizMode]||lessons;}
+function modeItems(){return ({scenario:scenarios,revision:anatomyReview,'clinical-review':clinicalReview,'specialty-review':specialtyReview,'readiness-review':readinessReview,'new-nurse-review':newNurseReview,'question-bank':questionBank,'resuscitation':resuscitationBank,'imported-bank':importedBank,'all-practice':allPracticeItems})[quizMode]||lessons;}
 function activityCard(symbol,kind,name,description,action,fn){const card=el('article',undefined,'card practice-activity');card.dataset.activity=kind;return add(card,subjectMark(symbol),el('p',kind==='case'?'Apply your knowledge':'Build confidence','eyebrow'),el('h2',name),el('p',description),btn(action,fn,'activity-action'));}
+function resusText(english,arabic){return i18n.ar()?arabic:english;}
+function resuscitationPathway(path){
+ const name=resusText(path.title,path.titleAr);
+ const map=el('ol',undefined,'resus-flow');
+ for(const [title,detail,titleAr,detailAr] of path.steps){
+  map.append(add(el('li',undefined,'resus-step'),el('strong',resusText(title,titleAr),undefined,false),el('p',resusText(detail,detailAr),undefined,false)));
+ }
+ const items=resuscitationBank.filter(item=>item.pathway===path.id);
+ const practice=btn(resusText('Practice '+items.length+' decisions','تدرّب على '+items.length+' قرارات'),()=>startQuiz(shuffledIds(items,items.length),'resuscitation'),'primary',false);
+ const mastered=items.filter(item=>state.practiceAnswers[item.id]===true).length;
+ const progress=resusText(mastered+' of '+items.length+' answered correctly',mastered+' من '+items.length+' أُجيب عنها بشكل صحيح');
+ const reference=el('a',resusText('Open the AHA algorithm','افتح مخطط جمعية القلب الأمريكية'),undefined,false);
+ reference.href=path.algorithm;
+ reference.target='_blank';
+ reference.rel='noopener noreferrer';
+ return add(el('details',undefined,'resus-pathway'),el('summary',name,undefined,false),map,add(el('div',undefined,'resus-pathway-actions'),practice,reference),el('p',progress,'resus-pathway-progress meta',false));
+}
+function resuscitationGuide(group){
+ const paths=resuscitationPathways.filter(path=>path.group===group);
+ const items=resuscitationBank.filter(item=>paths.some(path=>path.id===item.pathway));
+ const label=resusText(group.toUpperCase()+' decision pathways','مسارات القرار في '+group.toUpperCase());
+ const guide=el('section',undefined,'resus-guide');
+ guide.setAttribute('aria-label',label);
+ guide.append(el('h4',label,undefined,false),
+  el('p',resusText('Open a pathway, then practice the decisions it covers. Follow your local resuscitation protocol in clinical care.','افتح أحد المسارات، ثم تدرّب على القرارات التي يتناولها. اتبع بروتوكول الإنعاش المحلي عند تقديم الرعاية.'),'meta',false));
+ for(const path of paths)guide.append(resuscitationPathway(path));
+ guide.append(btn(resusText('Practice all '+items.length+' '+group.toUpperCase()+' decisions','تدرّب على جميع قرارات '+group.toUpperCase()+' ('+items.length+')'),()=>startQuiz(shuffledIds(items,items.length),'resuscitation'),'resus-start',false));
+ return guide;
+}
 function showPracticeHome(wrap){
  wrap.className='practice-home';if(!state.stage){wrap.append(title('Practice','Prepare for the SNLE or choose a nursing year for lesson practice.'));if(importedBank.length||state.flagged.length)wrap.append(expandedBankPanel());wrap.append(btn('Choose your nursing year',()=>change('learn'),'primary'));return;}const ls=lessonsForStage(state.stage);const size=Math.min(10,ls.length);
  const attempted=ls.filter(l=>typeof state.answers[l.id]==='boolean').length;
@@ -201,7 +311,7 @@ function showPracticeHome(wrap){
  wrap.append(activities);
  const resuscitationGroup={y2:'bls',y4:'acls',grad:'codepractice'}[state.stage];
  const course=subjectsForStage(state.stage).find(g=>g.id===resuscitationGroup);
- if(course){const ids=course.lessons.map(l=>l.id);const codeCases=cases.filter(c=>ids.includes(c.lesson));wrap.append(add(el('section',undefined,'card resuscitation-practice'),subjectMark(course.id),el('h2',course.name+' practice'),el('p','Review the lesson questions and short resuscitation scenarios.'),add(el('div',undefined,'resus-actions'),btn('Start resuscitation quiz · '+ids.length+' questions',()=>startQuiz(ids)),btn('Start resuscitation scenarios · '+codeCases.length,()=>startQuiz(codeCases.map(c=>c.id),'scenario')))));}
+ if(course){const ids=course.lessons.map(l=>l.id);const codeCases=cases.filter(c=>ids.includes(c.lesson));wrap.append(add(el('section',undefined,'card resuscitation-practice'),subjectMark(course.id),el('h2',course.name+' practice'),el('p','Review the lesson questions and short resuscitation scenarios.'),add(el('div',undefined,'resus-actions'),btn('Start resuscitation quiz · '+ids.length+' questions',()=>startQuiz(ids)),btn('Start resuscitation scenarios · '+codeCases.length,()=>startQuiz(codeCases.map(c=>c.id),'scenario'))),...(resuscitationPathways.some(path=>path.group===course.id)?[resuscitationGuide(course.id)]:[])));}
  const grid=el('div',undefined,'grid');
  for(const g of subjectsForStage(state.stage)){const ids=g.lessons.map(l=>l.id);const tried=ids.filter(id=>typeof state.answers[id]==='boolean').length;grid.append(add(subjectCard(g,'practice-subject'),subjectCover(g),el('h3',g.name),el('p',tried+' of '+ids.length+' attempted','meta'),meter(tried,ids.length,g.name+' practice progress'),btn(ids.length+' questions',()=>startQuiz(ids))));}
  wrap.append(sectionHeading('Practice by subject','Choose a topic to reinforce your learning.'),grid);
@@ -241,12 +351,42 @@ function startRelated(items){if(relatedOrigin||!items.length)return;const origin
 function resumeRelated(){if(!relatedOrigin)return;const s=relatedOrigin;relatedOrigin=null;quizIds=s.ids;quizIndex=s.index;quizMode=s.mode;selected=s.selected;sessionCorrect=s.score;sessionMissed=s.missed;optionKey=s.optionKey;optionOrder=s.optionOrder;hintKey=s.hintKey;reportKey=s.reportKey;render();main.focus();}
 function toggleFlag(id){if(state.flagged.includes(id))state.flagged=state.flagged.filter(x=>x!==id);else state.flagged.push(id);save();render();document.getElementById('flag-question')?.focus();}
 function reportPanel(item){const box=add(el('section',undefined,'question-report'),el('h3','Report a question'),el('p','Choose the issue to open an email to support. Add details and send it from your email app. Do not include patient information.','meta'));for(const reason of ['Incorrect answer or explanation','Missing or unclear information','Reference or citation problem','Other issue']){const link=el('a',reason,'report-option');link.href='mailto:iculearningplatform@gmail.com?subject='+encodeURIComponent('Nursing Foundation — question '+item.id)+'&body='+encodeURIComponent('Question ID: '+item.id+'\nIssue: '+reason+'\n\nDetails: ');box.append(link);}return box;}
-const snleSourceFiles=['بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf','شرح المذكرات بدون الأجوبة.pdf','EKG Interpretation Cheat sheet .pdf','بدون الأجوبة EMS 1.pdf','بدون الأجوبة EMS 2.pdf','تجميعات سعيد بدون الأجوبة.pdf'];
-let snleAcknowledged=false;try{snleAcknowledged=sessionStorage.getItem('nursing-snle-source-ack-v1')==='yes';}catch{}
+// The first six source files have abbreviated titles in the original bank entries.
+const snleOriginalSourceFiles=[
+ 'بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf','شرح المذكرات بدون الأجوبة.pdf',
+ 'EKG Interpretation Cheat sheet .pdf','بدون الأجوبة EMS 1.pdf',
+ 'بدون الأجوبة EMS 2.pdf','تجميعات سعيد بدون الأجوبة.pdf'
+];
+const snleCitedSourceFiles=importedBank.flatMap(item=>(item.pdfSource||'').split(';')
+ .map(source=>source.trim().match(/^(.+?\.(?:pdf|docx))(?=,|$)/i)?.[1])
+ .filter(Boolean));
+const snleSourceFiles=[...new Set([...snleOriginalSourceFiles,...snleCitedSourceFiles])];
+const snleSourceAcknowledgement=JSON.stringify(snleSourceFiles);
+let snleAcknowledged=false;
+try{snleAcknowledged=sessionStorage.getItem('nursing-snle-source-ack-v1')===snleSourceAcknowledgement;}catch{}
 function snleSourceNotice(){
- const notice=add(el('section',undefined,'snle-source-notice'),el('h3','About these practice questions'),el('p','This independent study bank uses the following study files as source material. Questions were developed, reworded and reorganized from these materials, with explanations and clinical references added. It is not an official SCFHS question bank and does not claim to reproduce the actual licensing exam.'),el('p','Source files (names only):'));
- const names=el('ul',undefined,'snle-source-files');for(const name of snleSourceFiles){const item=el('li',name,undefined,false);item.dir='auto';names.append(item);}notice.append(names,el('p','Additional source: Leadership practice questions supplied as text.'),el('p','We do not own any of these questions. You can find the original questions and files through their official channels. We only reorganized them and added explanations in Arabic and English. Full credit belongs to the owners of these files.','snle-credit'),el('p','If you have additional study files that you have permission to share, please send them to the following email address:'));
- const email=el('a','iculearningplatform@gmail.com',undefined,false);email.href='mailto:iculearningplatform@gmail.com';email.setAttribute('dir','ltr');notice.append(email,btn('I understand — continue to SNLE',()=>{snleAcknowledged=true;try{sessionStorage.setItem('nursing-snle-source-ack-v1','yes');}catch{}render();document.getElementById('snle-bank')?.focus();},'primary snle-ack'));return notice;
+ const notice=add(el('section',undefined,'snle-source-notice'),
+  el('h3','About these practice questions'),
+  el('p','Nursing Foundation is an independent study resource. This practice bank is not an official SCFHS question bank and does not reproduce the licensing exam.'),
+  el('p','We used the study materials below to write, reword and reorganize practice questions by topic. We added answer explanations, English and Arabic explanations of the main concepts, and clinical references.'),
+  el('p','We do not own any of these questions. You can find the original questions and files through their official channels. We only reorganized them and added explanations in Arabic and English. Full credit belongs to the owners of these files.','snle-credit'));
+ const count=snleSourceFiles.length;
+ const label=i18n.ar()?'عرض أسماء ملفات الدراسة ('+count+')':'View study filenames ('+count+')';
+ const files=add(el('details',undefined,'snle-source-details'),el('summary',label,undefined,false));
+ const names=el('ul',undefined,'snle-source-files');
+ for(const name of snleSourceFiles)names.append(add(el('li'),el('bdi',name,undefined,false)));
+ files.append(names,el('p','Leadership practice questions were also supplied as text.','meta'));
+ notice.append(files,el('p','Have another study file we can use? If you have permission to share it, email it to us.'));
+ const email=el('a','iculearningplatform@gmail.com',undefined,false);
+ email.href='mailto:iculearningplatform@gmail.com';
+ email.setAttribute('dir','ltr');
+ notice.append(email,btn('I understand — continue to SNLE',()=>{
+  snleAcknowledged=true;
+  try{sessionStorage.setItem('nursing-snle-source-ack-v1',snleSourceAcknowledgement);}catch{}
+  render();
+  document.getElementById('snle-bank')?.focus();
+ },'primary snle-ack'));
+ return notice;
 }
 // Independent study categories based on each item's primary clinical reference.
 const snleTopics=[
@@ -290,6 +430,48 @@ let snleConfig={topic:'all',mode:'unanswered',count:25};
 function snlePool(topic,mode,base=importedBank){
  return base.filter(q=>(topic==='all'||snleTopicById.get(q.id)===topic)&&(mode==='all'||(mode==='unanswered'&&typeof state.practiceAnswers[q.id]!=='boolean')||(mode==='incorrect'&&state.practiceAnswers[q.id]===false)||(mode==='flagged'&&state.flagged.includes(q.id))));
 }
+function snleWeakTopics(){
+ return snleTopics.slice(1).map(([topic,label])=>{
+  const attempted=snlePool(topic,'all').filter(q=>typeof state.practiceAnswers[q.id]==='boolean');
+  const correct=attempted.filter(q=>state.practiceAnswers[q.id]).length;
+  return {topic,label,attempted:attempted.length,correct};
+ }).filter(row=>row.correct<row.attempted)
+   .sort((a,b)=>a.correct/a.attempted-b.correct/b.attempted||b.attempted-a.attempted)
+   .slice(0,3);
+}
+function snleWeakQuiz(topics){
+ const topicIds=new Set(topics.map(({topic})=>topic));
+ const pool=importedBank.filter(q=>topicIds.has(snleTopicById.get(q.id)));
+ const missed=shuffledIds(snlePool('all','incorrect',pool),10);
+ const fresh=shuffledIds(snlePool('all','unanswered',pool),10);
+ const review=missed.slice(0,5);
+ const unseen=fresh.slice(0,10-review.length);
+ return [...review,...unseen,...missed.slice(review.length)].slice(0,10);
+}
+function snleStudyActions(){
+ const section=el('section',undefined,'snle-study-actions');
+ if(state.snleSession){
+  const {index,ids}=state.snleSession;
+  const resume=add(el('section',undefined,'snle-study-card'),el('h3','Your saved session'),
+   el('p','Resume at question '+(index+1)+' of '+ids.length,'meta'),
+   btn('Continue my session',continueSnle,'primary'));
+  section.append(resume);
+ }
+ const topics=snleWeakTopics();
+ const weak=add(el('section',undefined,'snle-study-card'),el('h3','Weak topics'));
+ if(!topics.length){
+  weak.append(el('p','Topics with missed questions will appear here after you practice.','meta'));
+ }else{
+  const results=el('ul',undefined,'snle-weak-results');
+  for(const {label,correct,attempted} of topics){
+   results.append(add(el('li'),el('span',label),el('span',correct+' of '+attempted+' answered correctly','meta')));
+  }
+  const ids=snleWeakQuiz(topics);
+  weak.append(results,btn('Practice '+ids.length+' questions from my weak topics',()=>startQuiz(ids,'imported-bank'),state.snleSession?'':'primary'));
+ }
+ section.append(weak);
+ return section;
+}
 function snleSelect(id,label,options,value){
  const control=el('select');control.id=id;for(const [key,name] of options){const option=el('option',name);option.value=key;control.append(option);}control.value=value;const caption=el('label',label);caption.setAttribute('for',id);return {control,field:add(el('div',undefined,'snle-field'),caption,control)};
 }
@@ -317,7 +499,7 @@ function expandedBankPanel(){
  const about=btn('Source files and acknowledgement',()=>{snleAcknowledged=false;try{sessionStorage.removeItem('nursing-snle-source-ack-v1');}catch{}render();document.getElementById('snle-bank')?.focus();},'snle-about');panel.append(about);
  const attempted=importedBank.filter(q=>typeof state.practiceAnswers[q.id]==='boolean');const missed=attempted.filter(q=>state.practiceAnswers[q.id]===false);const unseen=importedBank.filter(q=>typeof state.practiceAnswers[q.id]!=='boolean');
  panel.append(el('p',attempted.length+' / '+importedBank.length+' attempted · '+missed.length+' to revisit','meta'),meter(attempted.length,Math.max(1,importedBank.length),'Question bank progress'));
- if(importedBank.length)panel.append(snleExamBuilder());
+ if(importedBank.length)panel.append(snleStudyActions(),snleExamBuilder());
  if(state.flagged.length)panel.append(btn('Review flagged questions ('+state.flagged.length+')',()=>startQuiz(state.flagged.slice(0,200),'all-practice')));
  if(importedBank.length){const input=el('input',undefined,'bank-search-input');input.type='search';input.placeholder=tr('Search topic or question number');input.setAttribute('aria-label',tr('Search nursing question bank'));const results=el('div',undefined,'bank-search-results');const run=()=>{const value=i18n.digits(input.value||'').trim().toLowerCase();if(!value){results.replaceChildren(el('p','Enter a keyword or question number.','meta'));return;}const numeric=value.match(/^(?:(?:q(?:uestion)?|السؤال|سؤال)\s*)?#?(\d+)$/);const found=importedBank.filter(q=>numeric?q.number===Number(numeric[1]):(q.question[0]+' '+q.keyIdea).toLowerCase().includes(value));results.replaceChildren(el('p',found.length+' matching questions','meta'));if(found.length)results.append(btn('Practice matching questions',()=>{const pool=snlePool('all',snleConfig.mode,found);if(pool.length)startQuiz(shuffledIds(pool,Math.min(snleConfig.count,200)),'imported-bank');else results.append(el('p','No questions match the selected question mode.','meta'));},'primary'));for(const q of found.slice(0,5))results.append(englishBtn('Q'+q.number+' · '+q.question[0],()=>startQuiz([q.id],'imported-bank'),'bank-search-result'));};input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault?.();run();}});panel.append(add(el('div',undefined,'bank-search'),input,btn('Search',run)),results);}
  panel.append(el('p','Flags and question-bank progress are saved on this device. Question reports are sent only when you send the email.','meta'));return panel;
@@ -325,16 +507,22 @@ function expandedBankPanel(){
 
 function generalIdea(item){
  const original=englishEl('p',item.keyIdea,'general-idea-en');
- if(!i18n.ar())return original;
- const translated=globalThis.NursingArabicIdeas?.[item.id];
- const section=el('section',undefined,'general-idea');
- if(typeof translated==='string'&&translated.trim()){
-  const paragraph=el('p',translated,'general-idea-ar',false);paragraph.setAttribute('lang','ar');paragraph.setAttribute('dir','rtl');
-  const details=el('details',undefined,'original-explanation');details.append(el('summary','Read English explanation'),original);section.append(paragraph,details);
- }else{
-  section.append(el('p','Arabic explanation is not available yet. The original English explanation is shown below.','language-notice'),original);
+ const translated=item.keyIdeaAr??globalThis.NursingArabicIdeas?.[item.id];
+ if(typeof translated!=='string'||!translated.trim()){
+  if(!i18n.ar())return original;
+  return add(el('section',undefined,'general-idea'),el('p','Arabic explanation is not available yet. The original English explanation is shown below.','language-notice'),original);
  }
- return section;
+ const arabic=el('p',translated,'general-idea-ar',false);
+ arabic.setAttribute('lang','ar');arabic.setAttribute('dir','rtl');
+ const alternate=el('details',undefined,'original-explanation');
+ if(i18n.ar()){
+  alternate.append(el('summary','Read English explanation'),original);
+  return add(el('section',undefined,'general-idea'),arabic,alternate);
+ }
+ const label=el('summary','الشرح بالعربية',undefined,false);
+ label.setAttribute('lang','ar');
+ alternate.append(label,arabic);
+ return add(el('section',undefined,'general-idea'),original,alternate);
 }
 function questionReference(item){
  if(item.clinicalReferences?.length){const box=add(el('section',undefined,'question-sources'),el('h3','Sources'));if(item.pdfSource)box.append(el('p','Original question source: '+item.pdfSource,'meta'));for(const ref of item.clinicalReferences){if(!/^https:\/\//.test(ref.url))continue;const link=el('a',ref.label||'Clinical reference');link.href=ref.url;link.target='_blank';link.rel='noopener noreferrer';box.append(add(el('p',undefined,'meta'),link));}return box;}
@@ -350,25 +538,158 @@ function questionReference(item){
 let optionOrder=[],optionKey='';
 function shuffledOrder(n){const o=Array.from({length:n},(_,i)=>i);for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]];}return o;}
 function orderFor(key,n){if(optionKey!==key||optionOrder.length!==n){optionKey=key;optionOrder=shuffledOrder(n);}return optionOrder;}
+// Specific teaching cues keep lesson suggestions tied to the question being reviewed.
+const snleLessonCues=[
+ ['bls-choking-infant',/choking.*infant|infant.*choking/i],
+ ['bls-infant',/infant.*(?:chest compressions|cpr)|(?:chest compressions|cpr).*infant/i],
+ ['bls-adult-cpr',/chest compression|full chest recoil|hand placement.*sternum/i],
+ ['acls-shockable',/ventricular fibrillation|pulseless ventricular tachycardia/i],
+ ['bls-aed',/automated external defibrillator|\bAED\b/i],
+ ['allergicemergency',/anaphylaxis|widespread hives.*wheez/i],
+ ['hypoglycemia',/hypoglycemi|glucose.*(?:50|55|60) ?mg\/dL/i],
+ ['catheterintro',/urinary catheter|catheter drainage bag|foley catheter/i],
+ ['pressure',/pressure injur|pressure ulcer|non.blanching redness/i],
+ ['teachback',/teach.back|return demonstration.*teaching|understanding.*teaching/i],
+ ['identity',/two (?:approved |patient )?identifiers|positive patient identif|wrong.patient/i],
+ ['ppe',/standard precautions|anticipat.*splash|personal protective equipment/i],
+ ['isolation',/droplet precautions|airborne precautions|transmission.based precaution/i],
+ ['hand',/hand hygiene|hand washing|clean dressing pack|cleaning (?:their|the nurse.s) hands/i],
+ ['consent',/informed consent|obtaining consent|refuses.*procedure/i],
+ ['privacy',/confidentiality|private patient information|unauthorized access.*record/i],
+ ['handover',/\bSBAR\b|shift (?:report|handover)|patient handoff/i],
+ ['incident',/near miss|incident report|safety event/i],
+ ['nursing-diagnosis',/nursing diagnosis|nursing diagnostic statement/i],
+ ['adpie',/nursing process|\bADPIE\b/i],
+ ['anticoag',/warfarin|unfractionated heparin|anticoagulation monitoring/i],
+ ['insulinbasic',/insulin injection|intermediate.acting insulin|insulin pen|insulin administration/i],
+ ['diuretic',/furosemide|loop diuretic/i],
+ ['prn',/\bPRN\b|as.needed order/i],
+ ['medunits',/how many (?:milliliters|milligrams|tablets)|drops per minute|gtts\/min/i],
+ ['oxygenintro',/venturi mask|oxygen delivery device|nasal cannula.*oxygen/i],
+ ['spo2',/pulse oximetry|pulse oximeter/i],
+ ['labor',/contraction frequency|frequency of contractions|uterine contraction|fully dilated.*labor/i],
+ ['postpartum',/postpartum hemorrhage|uterine atony|boggy uterus/i],
+ ['newbornwarm',/newborn.*heat loss|heat loss.*newborn|newborn.*thermal/i],
+ ['vaccines',/active immunity|passive immunity|immunity.*vaccine|vaccination.*immunity/i],
+ ['seizure',/generalized convulsive seizure|protect.*seizure|injury.*during a seizure/i],
+ ['stroke',/stroke.*(face|face.*droop)|facial droop.*weakness|last known.*well/i],
+ ['uti',/lower urinary tract infection|cystitis|urinary urgency.*dysuria/i],
+ ['heartfailure',/left.sided heart failure|heart failure.*swelling|heart failure.*orthopnea/i],
+ ['copdbasic',/chronic obstructive pulmonary disease|\bCOPD\b/i],
+ ['labglucose',/\bHbA1c\b|hemoglobin A1c/i],
+ ['potassiumbasic',/hypokalemia|hyperkalemia|serum potassium/i],
+ ['sodiumbasic',/hypo(?:natremia|natraemia)|hyper(?:natremia|natraemia)/i],
+ ['preop',/surgical time.out|preoperative checklist/i],
+ ['wound',/serous drainage|sanguineous drainage|purulent drainage|wound (?:exudate|drainage)/i],
+ ['sharps',/needlestick|sharps container|sharps injury/i],
+ ['gloves',/clean gloves|sterile gloves|glove removal/i],
+ ['cleanaseptic',/aseptic technique|sterile field|sterile technique/i],
+ ['falls',/found on the floor|assess.*after a fall/i],
+ ['deterioration',/activate.*(?:rapid response|emergency assessment)|acute deterioration/i],
+ ['conscious',/glasgow coma scale|level of consciousness|responsiveness to voice/i],
+ ['childpain',/FLACC|observational pain (?:score|scale)/i],
+ ['childfluid',/child.*dehydration|infant.*dehydration/i],
+ ['childbreath',/infant.*retractions|child.*increased work of breathing/i],
+ ['dehydration',/fluid.volume deficit|\bdehydration\b/i],
+ ['hydration',/oral rehydration/i],
+ ['fluidchart',/intake and output|fluid balance calculation|net fluid balance/i],
+ ['cbc',/complete blood count|platelet count|neutrophil count/i],
+ ['anemia',/iron deficiency anemia|megaloblastic anemia|microcytic anemia/i],
+ ['creatinine',/serum creatinine|estimated glomerular filtration/i],
+ ['urinalysis',/midstream.{0,28}urine|urine dipstick/i],
+ ['nutritionrisk',/nutrition screening|unintentional weight loss/i],
+ ['swallow',/dysphagia|swallowing safety/i],
+ ['constipation',/\bconstipation\b/i],
+ ['feeding',/breastfeeding support|breast engorgement|effective latch/i],
+ ['newbornchecks',/apgar score|newborn screening/i],
+ ['pregnancy',/gestational age|estimated due date|naegele.s rule/i],
+ ['maternalmental',/postpartum depression|postpartum blues/i],
+ ['therapeutic',/therapeutic communication|open.ended questions|active listening/i],
+ ['confusion',/\bdelirium\b|sudden confusion/i],
+ ['dementia',/\bdementia\b|alzheimer.s disease/i],
+ ['olderfalls',/older adult.*fall risk|orthostatic hypotension.*falls/i],
+ ['prevention',/levels? of prevention|primary prevention|secondary prevention|tertiary prevention/i],
+ ['screening',/screening tests?|test sensitivity|false.negative/i],
+ ['edema',/pitting edema|dependent edema/i],
+ ['asthma',/\basthma\b|inhaled corticosteroid.*controller/i],
+ ['pneumonia',/community.acquired pneumonia|(?:findings|suspect).*pneumonia/i],
+ ['allergy',/medication allergy|drug allergy|allergy record/i],
+ ['medrecon',/medication reconciliation|reconcile.*medications/i],
+ ['code-quality',/cpr quality|compression fraction/i]
+];
+function questionLesson(item){
+ const linked=quizMode==='lesson'?item.id:item.lesson;
+ if(linked)return lessons.find(lesson=>lesson.id===linked);
+ if(!snleById.has(item.id))return null;
+ const [stem,choices,correct]=item.question;
+ const teachingCue=choices[correct]+' '+stem;
+ const [id]=snleLessonCues.find(([,cue])=>cue.test(teachingCue))||[];
+ return id?lessons.find(lesson=>lesson.id===id):null;
+}
+function showAnswerFeedback(card,item,qkey){
+ const [,options,correct,explanation]=item.question;
+ const feedback=add(el('div',undefined,'feedback'+(selected===correct?'':' wrong')),
+  el('strong',selected===correct?'Correct!':'Not quite.'),
+  englishEl('p','Answer: '+options[correct]+(item.keyIdea?'':'. '+explanation),'answer-summary'));
+ feedback.id='feedback';
+ feedback.tabIndex=-1;
+ feedback.setAttribute('role','status');
+ if(item.keyIdea)feedback.append(el('h3','Understand the question'),generalIdea(item));
+ if(Array.isArray(item.rationales)){
+  const details=add(el('details',undefined,'option-rationales'),el('summary','Why each option?'));
+  const reasons=el('ul');
+  for(const i of orderFor(qkey,options.length)){
+   reasons.append(add(el('li'),englishEl('strong',(i===correct?'Correct: ':'Incorrect: ')+options[i]),englishEl('p',item.rationales[i])));
+  }
+  details.append(reasons);
+  feedback.append(details);
+ }
+ card.append(feedback);
+ const lesson=questionLesson(item);
+ const actions=el('div',undefined,'actions');
+ if(relatedOrigin)actions.append(btn('Return to original question',resumeRelated));
+ actions.append(btn(quizIndex===quizIds.length-1?'Finish practice':'Next question →',()=>{
+  quizIndex++;selected=null;hintKey='';reportKey='';saveSnleSession();render();main.focus();
+ },'primary'));
+ if(lesson){
+  const snle=snleById.has(item.id);
+  const label=snle?tr('Review lesson')+' · '+lt(lesson):tr('Review lesson');
+  actions.append(btn(label,()=>reviewQuizLesson(lesson.id,snle),undefined,false));
+ }
+ card.append(actions);
+ if(item.reference)card.append(questionReference(item));
+ else if(lesson&&sources[lesson.source]){
+  card.append(add(el('div'),el('span','Linked lesson reading','meta'),questionReference({reference:sources[lesson.source]})));
+ }
+ if(!relatedOrigin){
+  const related=similarQuestions(item);
+  if(related.length){
+   const section=add(el('section',undefined,'similar-questions'),el('h3','Similar questions'),el('p','Practice another question testing a related concept.','meta'));
+   for(const match of related)section.append(englishBtn((match.number?'Q'+match.number+' · ':'')+match.question[0],()=>startRelated([match]),'similar-question'));
+   section.append(btn('Practice all '+related.length+' similar questions',()=>startRelated(related),'similar-all'));
+   card.append(section);
+  }
+ }
+}
 function showQuiz(){
  const wrap=el('section',undefined,'lesson');main.append(wrap);
  if(!quizIds.length){showPracticeHome(wrap);return;}
  if(quizIndex>=quizIds.length){showQuizResult(wrap);return;}
  const l=modeItems().find(x=>x.id===quizIds[quizIndex]);if(!l){practiceHome();return;}
- const [prompt,opts,correct,explanation]=l.question;const card=el('article',undefined,'card quiz-card');
- const tracker=add(el('section',undefined,'quiz-tracker'),add(el('div',undefined,'quiz-tracker-head'),el('span',quizMode==='scenario'?'Clinical scenario':quizMode==='lesson'?'Lesson practice':(quizMode==='imported-bank'||(quizMode==='all-practice'&&importedBank.some(q=>q.id===l.id)))?'SNLE exam preparation':['question-bank','all-practice'].includes(quizMode)?'Question bank':'Revision','eyebrow'),el('span',(quizIndex+1)+' / '+quizIds.length,'quiz-count')),meter(quizIndex+(selected!==null?1:0),quizIds.length,'Practice progress'));
+ const [,opts,correct]=l.question;const card=el('article',undefined,'card quiz-card');
+ const tracker=add(el('section',undefined,'quiz-tracker'),add(el('div',undefined,'quiz-tracker-head'),el('span',quizMode==='scenario'?'Clinical scenario':quizMode==='lesson'?'Lesson practice':(quizMode==='imported-bank'||(quizMode==='all-practice'&&importedBank.some(q=>q.id===l.id)))?'SNLE exam preparation':l.pathway?resusText('Resuscitation practice','تدريب الإنعاش'):['question-bank','all-practice'].includes(quizMode)?'Question bank':'Revision','eyebrow'),el('span',(quizIndex+1)+' / '+quizIds.length,'quiz-count')),meter(quizIndex+(selected!==null?1:0),quizIds.length,'Practice progress'));
  wrap.append(tracker,el('p','Question '+(quizIndex+1)+' of '+quizIds.length+' · '+l.title,'eyebrow'),card);
  if(quizMode==='scenario')card.append(add(el('section',undefined,'scenario-story'),add(el('div',undefined,'scenario-heading'),subjectMark('pediatric'),el('h2','Patient scenario')),englishEl('p',l.story),el('span','Fictional learning case','meta')));
  const qkey=quizMode+':'+quizIndex+':'+l.id;
  const flag=btn(state.flagged.includes(l.id)?'Flagged ✓':'Flag question',()=>toggleFlag(l.id),'question-tool');flag.id='flag-question';flag.setAttribute('aria-pressed',String(state.flagged.includes(l.id)));
  const report=btn('Report question',()=>{reportKey=reportKey===qkey?'':qkey;render();document.getElementById('report-question')?.focus();},'question-tool');report.id='report-question';report.setAttribute('aria-expanded',String(reportKey===qkey));
  const tools=add(el('div',undefined,'question-tools'),flag,report);
- if(selected===null){const hint=btn(hintKey===qkey?'Hide hint':'Show hint',()=>{hintKey=hintKey===qkey?'':qkey;render();document.getElementById('hint-question')?.focus();},'question-tool hint-tool');hint.id='hint-question';hint.setAttribute('aria-pressed',String(hintKey===qkey));tools.append(hint);}
+ if(selected===null){const hint=btn(hintKey===qkey?'Hide hint':'Show hint',()=>{hintKey=hintKey===qkey?'':qkey;saveSnleSession();render();document.getElementById('hint-question')?.focus();},'question-tool hint-tool');hint.id='hint-question';hint.setAttribute('aria-pressed',String(hintKey===qkey));tools.append(hint);}
  if(i18n.ar())card.append(el('p','Questions, answer choices and individual rationales remain in English. General concepts are available in Arabic.','language-notice'));card.append(tools,questionHeading(l,hintKey===qkey),el('p','Choose the best answer.','answer-instruction'));
  if(hintKey===qkey&&selected===null)card.append(el('p','Focus on the highlighted clues in the question.','hint-note'));
  if(reportKey===qkey)card.append(reportPanel(l));
- orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>{const opt=opts[i];const b=englishBtn(opt,()=>{if(selected!==null)return;selected=i;if(i===correct)sessionCorrect++;else sessionMissed.push(l.id);if(quizMode==='lesson')state.answers[l.id]=i===correct;state.practiceAnswers[l.id]=i===correct;save();render();document.getElementById('feedback')?.focus();},'answer');b.setAttribute('aria-pressed',String(selected===i));if(selected!==null){b.disabled=true;if(i===correct){b.className+=' answer-correct';b.setAttribute('aria-label',opt+' — correct answer');}else if(i===selected){b.className+=' answer-incorrect';b.setAttribute('aria-label',opt+' — your answer, incorrect');}}card.append(b);});
- if(selected!==null){const feedback=add(el('div',undefined,'feedback'+(selected===correct?'':' wrong')),el('strong',selected===correct?'Correct!':'Not quite.'),englishEl('p','Answer: '+opts[correct]+'. '+explanation));feedback.id='feedback';feedback.tabIndex=-1;feedback.setAttribute('role','status');if(l.keyIdea&&Array.isArray(l.rationales)){feedback.append(el('h3','Understand the question'),generalIdea(l),el('h3','Why each option is correct or incorrect'));const reasons=el('ul');orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>reasons.append(add(el('li'),englishEl('strong',(i===correct?'Correct: ':'Incorrect: ')+opts[i]),englishEl('p',l.rationales[i]))));feedback.append(reasons);}card.append(feedback);if(l.reference)card.append(questionReference(l));else{const linkedLesson=lessons.find(x=>x.id===(quizMode==='lesson'?l.id:l.lesson));const linkedReference=linkedLesson&&sources[linkedLesson.source];if(linkedReference){const reading=questionReference({reference:linkedReference});card.append(add(el('div'),el('span','Linked lesson reading','meta'),reading));}}if(!relatedOrigin){const related=similarQuestions(l);if(related.length){const section=add(el('section',undefined,'similar-questions'),el('h3','Similar questions'),el('p','Practice another question testing a related concept.','meta'));for(const item of related)section.append(englishBtn((item.number?'Q'+item.number+' · ':'')+item.question[0],()=>startRelated([item]),'similar-question'));section.append(btn('Practice all '+related.length+' similar questions',()=>startRelated(related),'similar-all'));card.append(section);}}const actions=el('div',undefined,'actions');const lessonId=quizMode==='lesson'?l.id:(l.lesson|| (lessons.some(x=>x.id===l.id)?l.id:null));if(lessonId)actions.append(btn('Review lesson',()=>reviewQuizLesson(lessonId)));if(relatedOrigin)actions.append(btn('Return to original question',resumeRelated));actions.append(btn(quizIndex===quizIds.length-1?'Finish practice':'Next question →',()=>{quizIndex++;selected=null;hintKey='';reportKey='';render();main.focus();},'primary'));card.append(actions);}
+ orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>{const opt=opts[i];const b=englishBtn(opt,()=>{if(selected!==null)return;selected=i;if(i===correct)sessionCorrect++;else sessionMissed.push(l.id);if(quizMode==='lesson')state.answers[l.id]=i===correct;state.practiceAnswers[l.id]=i===correct;if(quizMode==='imported-bank')saveSnleSession();else save();render();document.getElementById('feedback')?.focus();},'answer');b.setAttribute('aria-pressed',String(selected===i));if(selected!==null){b.disabled=true;if(i===correct){b.className+=' answer-correct';b.setAttribute('aria-label',opt+' — correct answer');}else if(i===selected){b.className+=' answer-incorrect';b.setAttribute('aria-label',opt+' — your answer, incorrect');}}card.append(b);});
+ if(selected!==null)showAnswerFeedback(card,l,qkey);
  wrap.append(relatedOrigin?btn('Return to original question',resumeRelated,'exit-practice'):btn('Exit practice',practiceHome,'exit-practice'));
 }
 function showProgress(){const ls=lessonsForStage(state.stage);const completed=ls.filter(l=>state.done.includes(l.id)).length,answered=ls.filter(l=>typeof state.answers[l.id]==='boolean').length,correct=ls.filter(l=>state.answers[l.id]===true).length;main.append(stageHeader(),title('Your progress',storageAvailable?'Progress for your selected year. Saved on this device only.':'Progress for your selected year. Saving is currently unavailable.'));const grid=el('div',undefined,'grid progress-overview');for(const [value,label,kind,ratio] of [[completed+'/'+ls.length,'Lessons completed','care',completed/ls.length],[answered+'/'+ls.length,'Questions attempted','clipboard',answered/ls.length],[answered?Math.round(correct/answered*100)+'%':'—','Most recent answer accuracy','pulse',answered?correct/answered:0]]){const icon=el('span',undefined,'subject-mark');icon.dataset.symbol=kind;icon.setAttribute('aria-hidden','true');const card=el('article',undefined,'card stat-card');grid.append(add(card,icon,el('div',value,'stat'),el('p',label),meter(Math.round(ratio*100),100,label)));}main.append(grid,sectionHeading('Progress by subject','Every completed lesson counts.'));for(const g of subjectsForStage(state.stage)){const count=g.lessons.filter(l=>state.done.includes(l.id)).length;const p=el('progress');p.max=g.lessons.length;p.value=count;p.setAttribute('aria-label',g.name);main.append(add(el('section',undefined,'card progress-subject'),add(el('div',undefined,'progress-subject-title'),subjectMark(g.id),el('h2',g.name)),p,el('p',count+' of '+g.lessons.length+' lessons complete','meta')));}main.append(add(el('div',undefined,'actions'),btn('Keep learning',()=>change('learn'),'primary'),btn('Reset this year',()=>{if(window.confirm(tr('Clear progress for this year only?'))){const ids=new Set(ls.map(l=>l.id));state.done=state.done.filter(id=>!ids.has(id));for(const id of ids)delete state.answers[id];save();render();main.focus();}}))); }

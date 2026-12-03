@@ -124,6 +124,38 @@ console.log('PASS: resuscitation subjects, lesson quizzes and return navigation'
 for(const [stage,group,count] of [['y2','bls',9],['y4','acls',8],['grad','codepractice',4]]){check("changeStage("+JSON.stringify(stage)+")");nav[1].click();click('Start resuscitation quiz · '+count+' questions');assert.equal(check('quizIds.length'),count);assert.ok(check("quizIds.every(id=>lessons.find(l=>l.id===id).group==="+JSON.stringify(group)+")"));click('Exit practice');click('Start resuscitation scenarios · 2');assert.equal(check('quizMode'),'scenario');assert.equal(check('quizIds.length'),2);assert.ok(check("quizIds.every(id=>lessons.find(l=>l.id===scenarios.find(c=>c.id===id).lesson).group==="+JSON.stringify(group)+")"));click('Exit practice');}
 console.log('PASS: dedicated resuscitation quizzes and scenario shortcuts in all three stages');
 
+for(const [stage,group,count] of [['y2','bls',12],['y4','acls',20]]){
+ check('changeStage('+JSON.stringify(stage)+')');
+ walk(main).find(n=>n.id==='module-'+group).click();
+ const guide=walk(main).find(n=>n.className==='resus-guide');
+ assert.equal(walk(guide).filter(n=>n.className==='resus-step').length,count);
+ assert.ok(walk(guide).filter(n=>n.tagName==='a').every(n=>n.href.startsWith('https://')));
+ nav[1].click();
+ click('Practice all '+count+' '+group.toUpperCase()+' decisions');
+ assert.equal(check('quizMode'),'resuscitation');
+ assert.equal(check('quizIds.length'),count);
+ const items=check('quizIds.map(id=>resuscitationBank.find(q=>q.id===id))');
+ for(const [index,item] of items.entries()){
+  click(item.question[1][index===0?(item.question[2]+1)%3:item.question[2]]);
+  assert.ok(walk(main).some(n=>n.textContent===item.keyIdeaAr));
+  if(index===0){
+   click('Review lesson');
+   assert.equal(check('current'),item.lesson);
+   click('Return to practice question');
+   assert.equal(check('sessionCorrect'),0);
+  }
+  click(index===count-1?'Finish practice':'Next question →');
+ }
+ assert.equal(check('sessionCorrect'),count-1);
+ click('Retry this session’s missed questions');
+ assert.equal(check('quizIds[0]'),items[0].id);
+ assert.equal(check('quizIds.length'),1);
+ click(items[0].question[1][items[0].question[2]]);
+ assert.equal(check('sessionCorrect'),1);
+ click('Exit practice');
+}
+console.log('PASS: BLS and ACLS maps, all 32 cases, explanations, review return and missed-question retry');
+
 check("changeStage('y1')");check("openLesson('cells')");click('← Year lessons');assert.equal(check('current'),null);assert.equal(check('expandedGroup'),'body');assert.equal(focused.id,'lesson-row-cells');console.log('PASS: returning to year lessons restores the original lesson focus');
 
  // Search never crosses the selected year, and opening a result retains progress.
@@ -233,13 +265,13 @@ console.log('PASS: sourced pictures in all anatomy lessons, unique image URLs, c
 // Recreate a fresh VM so the application initializes against the imported bank.
 const fullMain=new Element('main');const fullNav=['learn','practice','progress'].map(v=>{const n=new Element('button');n.dataset.view=v;return n;});const fullStorage=new Map();
 const full=vm.createContext({document:{querySelector:()=>fullMain,querySelectorAll:()=>fullNav,createElement:t=>new Element(t),getElementById:id=>walk(fullMain).find(n=>n.id===id)},localStorage:{getItem:k=>fullStorage.get(k)||null,setItem:(k,v)=>fullStorage.set(k,v)},window:{confirm:()=>true}});
-for(const file of ['content.js',...Array.from({length:8},(_,i)=>'question-bank/part-'+(i+1)+'.js'),'curriculum.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),full,{filename:file});
+for(const file of ['content.js',...Array.from({length:9},(_,i)=>'question-bank/part-'+(i+1)+'.js'),'curriculum.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),full,{filename:file});
 const run=expr=>vm.runInContext(expr,full);
 const tap=label=>{const n=walk(fullMain).find(x=>x.tagName==='button'&&x.textContent===label);assert.ok(n,'Missing button '+label);n.click();};
 tap('Year 1 · Foundations');fullNav[1].click();assert.ok(walk(fullMain).some(n=>n.textContent==='SNLE — Saudi Nursing License Exam'));
-run("startQuiz(['nf-1','nf-2'],'imported-bank')");assert.equal(run('importedBank.length'),1387);
-assert.equal(run("snlePool('leadership','all').filter(q=>q.number>=1367).length"),16);
-assert.equal(run("snlePool('community','all').filter(q=>q.number>=1367).length"),2);
+run("startQuiz(['nf-1','nf-2'],'imported-bank')");assert.equal(run('importedBank.length'),1687);
+assert.equal(run("snlePool('leadership','all').filter(q=>q.number>=1367&&q.number<1388).length"),16);
+assert.equal(run("snlePool('community','all').filter(q=>q.number>=1367&&q.number<1388).length"),2);
 assert.ok(run("snlePool('fundamentals','all').some(q=>q.id==='nf-1369')"));
 tap('Flag question');assert.ok(run("state.flagged.includes('nf-1')"));assert.ok(JSON.parse(fullStorage.get('nursing-foundation-v1')).flagged.includes('nf-1'));
 tap('Show hint');assert.ok(walk(fullMain).some(n=>n.tagName==='mark'));assert.equal(run('selected'),null);assert.ok(!walk(fullMain).some(n=>n.id==='feedback'));
