@@ -2912,7 +2912,7 @@
         "Usual mobility care is the comparator against which the intervention is evaluated.",
         "This is the outcome, represented by O."
       ],
-      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, p. 9",
+      "pdfSource": "الإدارة_والبحث_بالمختصر_المفيد_هدية_Master_Review.pdf, p. 9",
       "clinicalReferences": [
         {
           "label": "Cochrane Handbook: Determining the scope and questions",
@@ -2944,7 +2944,7 @@
         "Restricting access protects identifiable data. In this survey, the responses have no link to individual identities.",
         "The description concerns whether answers can be linked to people. It gives no random assignment procedure."
       ],
-      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, pp. 12–13",
+      "pdfSource": "الإدارة_والبحث_بالمختصر_المفيد_هدية_Master_Review.pdf, pp. 12–13",
       "clinicalReferences": [
         {
           "label": "HHS Office for Human Research Protections: Research involving coded private information",
@@ -2976,7 +2976,7 @@
         "This p-value does not estimate the probability of replication.",
         "The reported p-value is below 0.05. This establishes the threshold comparison under the stated analysis."
       ],
-      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, p. 13",
+      "pdfSource": "الإدارة_والبحث_بالمختصر_المفيد_هدية_Master_Review.pdf, p. 13",
       "clinicalReferences": [
         {
           "label": "American Statistical Association statement on p-values",
@@ -3008,7 +3008,7 @@
         "The enrolled patients form the study sample.",
         "The educator is a feature of intervention delivery. The outcome described is the patient's score."
       ],
-      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, pp. 10–11",
+      "pdfSource": "الإدارة_والبحث_بالمختصر_المفيد_هدية_Master_Review.pdf, pp. 10–11",
       "clinicalReferences": [
         {
           "label": "OpenStax Psychology: Independent and dependent variables",
@@ -3040,7 +3040,7 @@
         "Current participants help recruit further participants through their networks.",
         "Systematic sampling selects people at a fixed interval from an ordered frame, usually after a random start."
       ],
-      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, p. 11",
+      "pdfSource": "الإدارة_والبحث_بالمختصر_المفيد_هدية_Master_Review.pdf, p. 11",
       "clinicalReferences": [
         {
           "label": "Queen’s University Research Ethics Board: Snowball sampling recruitment guidelines",
@@ -3072,7 +3072,7 @@
         "Accuracy would require results close to the reference. Poor repeatability would produce inconsistent readings.",
         "Several consistent readings provide evidence of repeatability under the test conditions."
       ],
-      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, p. 12",
+      "pdfSource": "الإدارة_والبحث_بالمختصر_المفيد_هدية_Master_Review.pdf, p. 12",
       "clinicalReferences": [
         {
           "label": "OpenStax Psychology: Reliability and validity",
@@ -3200,7 +3200,7 @@
         "The narrower accreta subtype describes abnormal attachment to the myometrium without invasion into its muscle.",
         "Previa describes the placental relationship to the internal cervical opening, rather than depth of attachment."
       ],
-      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, pp. 7–8",
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, pp. 7–8",
       "clinicalReferences": [
         {
           "label": "ACOG and SMFM: Placenta accreta spectrum",
@@ -3232,7 +3232,7 @@
         "Unstageable applies when obscuring material prevents determination of the depth.",
         "Visible subcutaneous fat with full-thickness skin loss and no exposed or directly palpable deeper structures fits Stage 3."
       ],
-      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, p. 3, Q3",
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 3, Q3",
       "clinicalReferences": [
         {
           "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
@@ -3264,7 +3264,7 @@
         "The exposed tissue in Stage 2 is dermis rather than muscle.",
         "The wound has a visible finding that establishes Stage 4, so its depth is stageable."
       ],
-      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, p. 3, Q4",
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 3, Q4",
       "clinicalReferences": [
         {
           "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
@@ -3296,7 +3296,7 @@
         "The extent of tissue loss cannot be confirmed because slough and eschar obscure the wound bed.",
         "Deep tissue pressure injury is characterized by deep discoloration or a dark wound bed or blister, rather than this obscured full-thickness wound."
       ],
-      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, pp. 3–4, Q5 and Q10",
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, pp. 3–4, Q5 and Q10",
       "clinicalReferences": [
         {
           "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
@@ -3328,7 +3328,7 @@
         "Stage 3 involves open, full-thickness skin loss. The skin described here is intact.",
         "An unstageable injury has full-thickness loss with the extent obscured, such as by slough or eschar."
       ],
-      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, p. 3, Q6",
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 3, Q6",
       "clinicalReferences": [
         {
           "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
@@ -3496,6 +3496,902 @@
         }
       ],
       "reference": "https://www.moh.gov.sa/Ministry/Rules/Documents/Healthcare-Associated-Outbreak-Management-Manual.pdf#page=8"
+    },
+    {
+      "id": "nf-1497",
+      "number": 1497,
+      "title": "Question 1497",
+      "topic": "leadership",
+      "question": [
+        "A hospital has a written escalation policy, but junior nurses routinely stay silent because the unit treats questioning a senior colleague as disloyal. What should the manager examine to understand this shared pattern?",
+        [
+          "The staffing matrix",
+          "Organizational culture",
+          "The hospital's organizational chart",
+          "An individual competency checklist"
+        ],
+        1,
+        "Shared expectations about acceptable behavior can shape what staff do even when an approved policy says otherwise."
+      ],
+      "keyIdea": "Culture includes shared assumptions and norms that influence conduct. A written rule can coexist with an informal norm that makes it hard to follow.",
+      "rationales": [
+        "The staffing matrix describes how many staff are allocated. It does not explain the shared expectation about speaking up.",
+        "Shared expectations about acceptable behavior can shape what staff do even when an approved policy says otherwise.",
+        "The organizational chart shows roles and reporting lines. It does not describe the shared beliefs behind the silence.",
+        "A competency checklist evaluates personal performance. The scenario describes a recurring pattern among colleagues."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, p. 4, Q15",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Organizational culture",
+          "url": "https://openstax.org/books/foundations-information-systems/pages/11-3-culture-in-information-systems-and-global-information-systems-teams"
+        }
+      ],
+      "reference": "https://openstax.org/books/foundations-information-systems/pages/11-3-culture-in-information-systems-and-global-information-systems-teams"
+    },
+    {
+      "id": "nf-1498",
+      "number": 1498,
+      "title": "Question 1498",
+      "topic": "leadership",
+      "question": [
+        "A unit is revising its evening workflow. Which factor is an internal source of pressure for change within that unit?",
+        [
+          "A new national reporting requirement",
+          "A supplier's decision to discontinue a product",
+          "Repeated complaints from the unit's own nurses about handover delays",
+          "A change to area-wide ambulance referral rules"
+        ],
+        2,
+        "The concern originates in the unit's current staff and workflow."
+      ],
+      "keyIdea": "When analyzing change at unit level, identify where each pressure originates. Staff concerns and workflow problems within the unit are internal factors.",
+      "rationales": [
+        "A requirement set by a national body originates outside the unit.",
+        "The supplier is an external organization that can affect the unit.",
+        "The concern originates in the unit's current staff and workflow.",
+        "The change comes from outside the unit's own staff and operations."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, p. 9, Q35",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Organizational Behavior: Managing change",
+          "url": "https://openstax.org/books/organizational-behavior/pages/16-3-managing-change"
+        }
+      ],
+      "reference": "https://openstax.org/books/organizational-behavior/pages/16-3-managing-change"
+    },
+    {
+      "id": "nf-1499",
+      "number": 1499,
+      "title": "Question 1499",
+      "topic": "leadership",
+      "question": [
+        "Under Lewin's change model, a ward has already piloted a new handover routine successfully. The manager incorporates it into orientation, updates the standard checklist and checks that staff keep using it. Which phase does this illustrate?",
+        [
+          "Unfreezing",
+          "Moving",
+          "Problem identification",
+          "Refreezing"
+        ],
+        3,
+        "Orientation, checklists and follow-up embed the new practice into routine work."
+      ],
+      "keyIdea": "Lewin's final phase emphasizes sustaining a change. Reinforcement through training, procedures and follow-up helps the new behavior become routine.",
+      "rationales": [
+        "Unfreezing creates readiness by explaining the need to change and examining the current routine.",
+        "Moving is the phase in which the team puts the new practice into use and learns how to perform it.",
+        "Identifying why the old process needs improvement precedes embedding the new routine.",
+        "Orientation, checklists and follow-up embed the new practice into routine work."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, pp. 10–11, Q42",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Organizational Behavior: Managing change",
+          "url": "https://openstax.org/books/organizational-behavior/pages/16-3-managing-change"
+        }
+      ],
+      "reference": "https://openstax.org/books/organizational-behavior/pages/16-3-managing-change"
+    },
+    {
+      "id": "nf-1500",
+      "number": 1500,
+      "title": "Question 1500",
+      "topic": "leadership",
+      "question": [
+        "Investigators divide all eligible nurses into day, evening and night shifts. They then randomly select participants separately within each shift. What sampling method are they using?",
+        [
+          "Stratified random sampling",
+          "Cluster sampling",
+          "Convenience sampling",
+          "Snowball sampling"
+        ],
+        0,
+        "The investigators define groups first and randomly select some members from each group."
+      ],
+      "keyIdea": "Stratified random sampling divides a population into defined subgroups before random selection within each subgroup. It can ensure representation of groups important to the study.",
+      "rationales": [
+        "The investigators define groups first and randomly select some members from each group.",
+        "In single-stage cluster sampling, whole randomly selected clusters are included, rather than sampling inside every group.",
+        "Convenience sampling selects accessible volunteers or participants without the described random process.",
+        "Snowball sampling uses participant referrals to recruit additional participants."
+      ],
+      "pdfSource": "الإدارة_والبحث_بالمختصر_المفيد_هدية_Master_Review.pdf, p. 11",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Introductory Statistics: Stratified sampling",
+          "url": "https://openstax.org/books/introductory-statistics/pages/1-key-terms"
+        }
+      ],
+      "reference": "https://openstax.org/books/introductory-statistics/pages/1-key-terms"
+    },
+    {
+      "id": "nf-1501",
+      "number": 1501,
+      "title": "Question 1501",
+      "topic": "leadership",
+      "question": [
+        "Using closed occupational health records from several years ago, investigators group staff by whether they worked a rotating schedule at the start of that period. They then compare documented sleep-related leave later in the same historical period. Which design fits?",
+        [
+          "Case-control study",
+          "Retrospective cohort study",
+          "Prospective cohort study",
+          "Cross-sectional study"
+        ],
+        1,
+        "The investigators define cohorts by a past exposure and use existing data to observe later outcomes within the historical period."
+      ],
+      "keyIdea": "In a retrospective cohort study, researchers use existing records to reconstruct exposure groups and subsequent outcomes. The grouping starts with exposure rather than outcome.",
+      "rationales": [
+        "A case-control study selects people by outcome status first. The investigators grouped people by the earlier exposure.",
+        "The investigators define cohorts by a past exposure and use existing data to observe later outcomes within the historical period.",
+        "A prospective cohort follows participants forward to observe outcomes after enrollment.",
+        "A cross-sectional design measures exposure and outcome at a single point or period without reconstructing the sequence described here."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 41, Q198",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Population Health for Nurses: Study designs",
+          "url": "https://openstax.org/books/population-health/pages/12-4-types-of-study-design"
+        }
+      ],
+      "reference": "https://openstax.org/books/population-health/pages/12-4-types-of-study-design"
+    },
+    {
+      "id": "nf-1502",
+      "number": 1502,
+      "title": "Question 1502",
+      "topic": "maternity",
+      "question": [
+        "A patient is currently pregnant. Her history includes twin delivery at 35 weeks with both children living, one singleton birth at 39 weeks with the child living, and one pregnancy loss at 9 weeks. What is the GTPAL designation?",
+        [
+          "G5 T1 P2 A1 L3",
+          "G4 T1 P1 A1 L2",
+          "G4 T1 P1 A1 L3",
+          "G3 T1 P1 A1 L3"
+        ],
+        2,
+        "There are four pregnancies including the current one, one term delivery, one preterm delivery, one early loss and three living children."
+      ],
+      "keyIdea": "In GTPAL, a multiple gestation contributes one pregnancy and one term or preterm delivery event. The L component counts each living child.",
+      "rationales": [
+        "Counting each twin as a separate pregnancy or preterm birth overstates G and P.",
+        "Three children are living. L counts individual children including both twins.",
+        "There are four pregnancies including the current one, one term delivery, one preterm delivery, one early loss and three living children.",
+        "Gravidity includes the current pregnancy as well as the three previous pregnancies."
+      ],
+      "pdfSource": "MATERNITY SNLE_NURSING.pdf, p. 6",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Maternal Newborn Nursing: First prenatal visit",
+          "url": "https://openstax.org/books/maternal-newborn-nursing/pages/11-1-first-prenatal-visit"
+        }
+      ],
+      "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/11-1-first-prenatal-visit"
+    },
+    {
+      "id": "nf-1503",
+      "number": 1503,
+      "title": "Question 1503",
+      "topic": "maternity",
+      "question": [
+        "On postpartum day 5, a patient reports light pink-brown vaginal discharge that has decreased since delivery. She has no fever, foul odor, dizziness or heavy bleeding. Which name best describes the discharge?",
+        [
+          "Lochia alba",
+          "Lochia rubra",
+          "Postpartum hemorrhage",
+          "Lochia serosa"
+        ],
+        3,
+        "Pink-brown discharge that follows the initial red phase is consistent with lochia serosa."
+      ],
+      "keyIdea": "Lochia commonly shifts from red to pink or brown, then to pale or yellow-white as recovery progresses. Amount, odor and associated symptoms matter when evaluating discharge.",
+      "rationales": [
+        "Alba is generally white or yellowish and occurs later.",
+        "Rubra is the red, bloodier discharge usually seen in the first few postpartum days.",
+        "The described amount is light and decreasing, without symptoms that suggest heavy bleeding.",
+        "Pink-brown discharge that follows the initial red phase is consistent with lochia serosa."
+      ],
+      "pdfSource": "MATERNITY SNLE_NURSING.pdf, p. 24",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Maternal Newborn Nursing: Postpartum key terms",
+          "url": "https://openstax.org/books/maternal-newborn-nursing/pages/20-key-terms"
+        }
+      ],
+      "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/20-key-terms"
+    },
+    {
+      "id": "nf-1504",
+      "number": 1504,
+      "title": "Question 1504",
+      "topic": "maternity",
+      "question": [
+        "An obstetric team prescribes a course of antenatal betamethasone because preterm delivery is expected soon. What is a major purpose of this treatment?",
+        [
+          "To accelerate fetal lung maturation and lower the risk of neonatal respiratory distress",
+          "To stop uterine contractions so that labor cannot progress",
+          "To prevent maternal eclamptic seizures",
+          "To induce fetal lung fluid clearance immediately after delivery"
+        ],
+        0,
+        "Antenatal corticosteroids promote maturation and reduce important complications of preterm birth, including respiratory distress."
+      ],
+      "keyIdea": "When an eligible pregnancy is at risk of preterm birth, an obstetric team may prescribe antenatal corticosteroids to improve neonatal outcomes. The purpose includes lung maturation rather than stopping labor.",
+      "rationales": [
+        "Antenatal corticosteroids promote maturation and reduce important complications of preterm birth, including respiratory distress.",
+        "Corticosteroids are not prescribed as tocolytic drugs.",
+        "Magnesium sulfate is used for seizure prophylaxis in appropriate preeclampsia cases.",
+        "The prescribed course is given before birth to promote fetal maturation, not as a delivery-room intervention."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, p. 9, Q42",
+      "clinicalReferences": [
+        {
+          "label": "ACOG Committee Opinion No. 713: Antenatal corticosteroids for fetal maturation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28742678/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/28742678/"
+    },
+    {
+      "id": "nf-1505",
+      "number": 1505,
+      "title": "Question 1505",
+      "topic": "maternity",
+      "question": [
+        "During a routine newborn exam, a brief loss-of-support sensation elicits symmetric arm extension and hand opening, followed by bringing the arms back inward. Which reflex is being observed?",
+        [
+          "Rooting reflex",
+          "Moro reflex",
+          "Palmar grasp reflex",
+          "Stepping reflex"
+        ],
+        1,
+        "The reflex has an initial extension and opening response followed by inward movement of the arms."
+      ],
+      "keyIdea": "The Moro reflex is identified by the sequence of arm movement after a brief startle or loss-of-support sensation. Symmetry is an important part of the newborn assessment.",
+      "rationales": [
+        "Rooting turns the mouth toward touch near the cheek.",
+        "The reflex has an initial extension and opening response followed by inward movement of the arms.",
+        "Palmar grasp involves closing the hand around pressure on the palm.",
+        "Stepping is an alternating leg response when the feet touch a supporting surface."
+      ],
+      "pdfSource": "3-3NEONATES,SNLE_KSA.pdf, p. 1, Q3",
+      "clinicalReferences": [
+        {
+          "label": "Stanford Medicine Newborn Nursery: Newborn exam",
+          "url": "https://med.stanford.edu/newborns/clinical-rotations/students/students-newborn-exam.html"
+        }
+      ],
+      "reference": "https://med.stanford.edu/newborns/clinical-rotations/students/students-newborn-exam.html"
+    },
+    {
+      "id": "nf-1506",
+      "number": 1506,
+      "title": "Question 1506",
+      "topic": "pediatric",
+      "question": [
+        "A family is preparing a crib for a healthy young infant at home. Which plan should the nurse reinforce for both naps and nighttime sleep?",
+        [
+          "Side-lying with a rolled towel behind the infant",
+          "Face-down on a firm mattress",
+          "On the back on a firm, flat, clear sleep surface",
+          "On the back in an inclined infant seat"
+        ],
+        2,
+        "The recommended starting sleep position for healthy infants is supine for every sleep, on a firm flat surface free of soft items."
+      ],
+      "keyIdea": "Start each sleep with the infant on their back. A firm, flat sleep surface without loose bedding or positioning devices supports safer sleep.",
+      "rationales": [
+        "Positioning aids introduce a hazard and the side is an unstable starting sleep position.",
+        "A firm mattress is appropriate, but prone positioning does not meet the recommended starting sleep position.",
+        "The recommended starting sleep position for healthy infants is supine for every sleep, on a firm flat surface free of soft items.",
+        "An inclined seat does not provide the firm, flat sleep surface needed for routine sleep."
+      ],
+      "pdfSource": "3-3NEONATES,SNLE_KSA.pdf, p. 3, Q13–Q14",
+      "clinicalReferences": [
+        {
+          "label": "American Academy of Pediatrics: Back to sleep",
+          "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Where-We-Stand-Back-To-Sleep.aspx"
+        }
+      ],
+      "reference": "https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Where-We-Stand-Back-To-Sleep.aspx"
+    },
+    {
+      "id": "nf-1507",
+      "number": 1507,
+      "title": "Question 1507",
+      "topic": "maternity",
+      "question": [
+        "Immediately after birth a stable newborn has a small, soft superficial swelling over the presenting part of the scalp. It crosses a suture and is steadily decreasing. Which finding best matches?",
+        [
+          "Cephalohematoma",
+          "Caput succedaneum",
+          "Subgaleal hemorrhage",
+          "Craniosynostosis"
+        ],
+        1,
+        "A decreasing superficial area of edema present at birth can cross suture lines because it is not limited by the periosteum."
+      ],
+      "keyIdea": "Caput succedaneum is superficial scalp edema and can cross a suture. Progressive diffuse swelling or signs of circulatory compromise warrant urgent assessment for bleeding.",
+      "rationales": [
+        "A cephalohematoma is beneath the periosteum and is bounded by the sutures of one bone.",
+        "A decreasing superficial area of edema present at birth can cross suture lines because it is not limited by the periosteum.",
+        "Subgaleal hemorrhage is a concern with diffuse or progressive fluctuant swelling and requires urgent assessment. The localized, decreasing edema fits caput.",
+        "Craniosynostosis involves early fusion of a cranial suture and can change head shape. It does not present as transient superficial edema."
+      ],
+      "pdfSource": "3-3NEONATES,SNLE_KSA.pdf, p. 4, Q18",
+      "clinicalReferences": [
+        {
+          "label": "Stanford Medicine Newborn Nursery: Newborn exam",
+          "url": "https://med.stanford.edu/newborns/clinical-rotations/students/students-newborn-exam.html"
+        }
+      ],
+      "reference": "https://med.stanford.edu/newborns/clinical-rotations/students/students-newborn-exam.html"
+    },
+    {
+      "id": "nf-1508",
+      "number": 1508,
+      "title": "Question 1508",
+      "topic": "maternity",
+      "question": [
+        "A stable breastfed newborn has jaundice, is below the treatment threshold and has a follow-up bilirubin check arranged. The parent plans to stop offering the breast until the skin color improves. What teaching is appropriate?",
+        [
+          "Stop breast milk and use water until the bilirubin check.",
+          "Delay feeds until the infant cries strongly every time.",
+          "Maintain the usual plan only if the skin looks less yellow by evening.",
+          "Continue frequent breastfeeding, assess milk transfer and keep the planned follow-up."
+        ],
+        3,
+        "Supporting effective feeding and completing follow-up are appropriate for the stable newborn described."
+      ],
+      "keyIdea": "Jaundice often calls for closer attention to feeding adequacy and bilirubin follow-up. Routine interruption of breastfeeding is usually unnecessary.",
+      "rationales": [
+        "Water does not supply the nutrition needed by the newborn or replace breastfeeding support.",
+        "An alert, vigorous cry is a late feeding cue, and infants with jaundice may need to be awakened for feeds.",
+        "Visual appearance alone cannot guide bilirubin follow-up or feeding adequacy.",
+        "Supporting effective feeding and completing follow-up are appropriate for the stable newborn described."
+      ],
+      "pdfSource": "Pediatric 2.pdf, p. 10",
+      "clinicalReferences": [
+        {
+          "label": "NICE CG98: Jaundice in newborn babies under 28 days",
+          "url": "https://www.nice.org.uk/guidance/cg98/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg98/chapter/Recommendations"
+    },
+    {
+      "id": "nf-1509",
+      "number": 1509,
+      "title": "Question 1509",
+      "topic": "maternity",
+      "question": [
+        "During the routine examination of a well newborn, the nurse sees a white, creamy coating in the skin folds. What is the correct name for this coating?",
+        [
+          "Vernix caseosa",
+          "Lanugo",
+          "Milia",
+          "Meconium"
+        ],
+        0,
+        "Vernix is the white, waxy or creamy coating normally found on parts of newborn skin."
+      ],
+      "keyIdea": "Vernix is a normal creamy coating on newborn skin. It is distinct from fine lanugo hair and from discrete skin lesions.",
+      "rationales": [
+        "Vernix is the white, waxy or creamy coating normally found on parts of newborn skin.",
+        "Lanugo is fine hair, rather than a creamy coating.",
+        "Milia are discrete small white bumps, often on the nose or face.",
+        "Meconium is the thick first stool, typically dark green or black."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 78, Q473",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Maternal Newborn Nursing: Newborn assessment",
+          "url": "https://openstax.org/books/maternal-newborn-nursing/pages/23-2-estimation-of-gestational-age-of-the-newborn-and-newborn-behavioral-assessment"
+        }
+      ],
+      "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/23-2-estimation-of-gestational-age-of-the-newborn-and-newborn-behavioral-assessment"
+    },
+    {
+      "id": "nf-1510",
+      "number": 1510,
+      "title": "Question 1510",
+      "topic": "pediatric",
+      "question": [
+        "A preschooler is frightened before a planned blood pressure check in an unfamiliar room. Which approach best uses medical play?",
+        [
+          "Explain the physiology of blood pressure with a written handout.",
+          "Let the child try a clean demonstration cuff on a doll while describing what it will feel like.",
+          "Tell the child they will lose their toy if they cry.",
+          "Hide the cuff until it is time to apply it."
+        ],
+        1,
+        "A developmentally appropriate demonstration helps the child explore equipment and express concerns safely."
+      ],
+      "keyIdea": "Medical play can make unfamiliar equipment predictable and allow a child to rehearse a procedure on a doll. Choose safe materials and explain the expected sensations honestly.",
+      "rationales": [
+        "Written physiology is unlikely to address a preschooler's immediate fear or developmental level.",
+        "A developmentally appropriate demonstration helps the child explore equipment and express concerns safely.",
+        "Punishment can increase fear and discourages expression of feelings.",
+        "Hiding equipment removes the opportunity for preparation and may increase surprise."
+      ],
+      "pdfSource": "3-4PEDIATRIC,SNLE_KSA.pdf, p. 11, Q49",
+      "clinicalReferences": [
+        {
+          "label": "Therapeutic play and hospital adaptation in young children",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13237907/"
+        }
+      ],
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13237907/"
+    },
+    {
+      "id": "nf-1511",
+      "number": 1511,
+      "title": "Question 1511",
+      "topic": "pediatric",
+      "question": [
+        "The caregiver of a developmentally ready 8-month-old who already tolerates several complementary foods asks how to offer egg for the first time. There is no known egg allergy or prior food reaction. Which advice is appropriate?",
+        [
+          "Offer raw egg blended into a familiar food.",
+          "Offer only egg yolk until the child is one year old.",
+          "Try a small amount of fully cooked whole egg in a texture the infant can manage.",
+          "Wait until the child can chew firm pieces of egg independently."
+        ],
+        2,
+        "Cooked egg can be introduced once the infant is ready for complementary foods. A suitable texture reduces choking risk."
+      ],
+      "keyIdea": "Fully cooked egg can be introduced as a complementary food in an age-appropriate texture. A history of reactions or individual allergy concerns warrants a tailored plan.",
+      "rationales": [
+        "Raw egg raises food-safety concerns and is not needed for allergen introduction.",
+        "Routine avoidance of egg white during the first year is not the recommended approach for this infant.",
+        "Cooked egg can be introduced once the infant is ready for complementary foods. A suitable texture reduces choking risk.",
+        "Egg can be served in a soft texture suitable for an infant at this developmental stage."
+      ],
+      "pdfSource": "3-4PEDIATRIC,SNLE_KSA.pdf, p. 14, Q65",
+      "clinicalReferences": [
+        {
+          "label": "AAAAI, ACAAI and CSACI: Food allergy prevention through nutrition",
+          "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/A-Consensus-Approach-to-the-Primary-Prevention-of-Food-Allergy-Through-Nutrition-Jan-21-%281%29.pdf#page=13"
+        }
+      ],
+      "reference": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/A-Consensus-Approach-to-the-Primary-Prevention-of-Food-Allergy-Through-Nutrition-Jan-21-%281%29.pdf#page=13"
+    },
+    {
+      "id": "nf-1512",
+      "number": 1512,
+      "title": "Question 1512",
+      "topic": "community",
+      "question": [
+        "After a cluster is detected, the public health team phones clinics each week and reviews their logs to find recent eligible cases that may not have been reported. What type of surveillance is this?",
+        [
+          "Passive surveillance",
+          "Sentinel surveillance solely because clinics are contacted",
+          "Active surveillance",
+          "Syndromic surveillance solely because the search is weekly"
+        ],
+        2,
+        "The public health team proactively contacts providers and searches records for cases."
+      ],
+      "keyIdea": "Active surveillance seeks reports through direct outreach or record review. Passive surveillance receives reports through the routine reporting system.",
+      "rationales": [
+        "Passive surveillance relies mainly on routine reports submitted to the health agency.",
+        "Sentinel surveillance uses selected reporting sites. Direct case seeking is the feature the scenario establishes.",
+        "The public health team proactively contacts providers and searches records for cases.",
+        "Syndromic surveillance groups clinical indicators such as symptoms. The search interval does not define it."
+      ],
+      "pdfSource": "7-2INFECTION CONTROL,SNLE_KSA.pdf, p. 1, Q1",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Introduction to public health surveillance",
+          "url": "https://www.cdc.gov/training-publichealth101/media/pdfs/introduction-to-surveillance.pdf#page=24"
+        }
+      ],
+      "reference": "https://www.cdc.gov/training-publichealth101/media/pdfs/introduction-to-surveillance.pdf#page=24"
+    },
+    {
+      "id": "nf-1513",
+      "number": 1513,
+      "title": "Question 1513",
+      "topic": "community",
+      "question": [
+        "A hospital admits a patient with suspected pharyngeal diphtheria and no skin lesions. Under CDC isolation guidance, which transmission-based precautions should be added to Standard Precautions?",
+        [
+          "Airborne Precautions",
+          "Droplet Precautions",
+          "Contact Precautions alone",
+          "Protective environment precautions"
+        ],
+        1,
+        "Droplet Precautions are indicated for pharyngeal diphtheria in addition to Standard Precautions."
+      ],
+      "keyIdea": "Precautions for diphtheria depend on the site of disease. Under CDC guidance, pharyngeal disease requires Droplet Precautions and cutaneous disease requires Contact Precautions, in addition to Standard Precautions.",
+      "rationales": [
+        "CDC classifies pharyngeal diphtheria under Droplet Precautions for routine care.",
+        "Droplet Precautions are indicated for pharyngeal diphtheria in addition to Standard Precautions.",
+        "Contact Precautions apply to the cutaneous form. They do not replace the droplet precautions indicated for this presentation.",
+        "A protective environment protects selected immunocompromised patients from environmental hazards. It does not address this transmission route."
+      ],
+      "pdfSource": "7-2INFECTION CONTROL,SNLE_KSA.pdf, p. 1, Q2",
+      "clinicalReferences": [
+        {
+          "label": "CDC Appendix A: Type and duration of isolation precautions",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+    },
+    {
+      "id": "nf-1514",
+      "number": 1514,
+      "title": "Question 1514",
+      "topic": "community",
+      "question": [
+        "In an investigation that uses the agent–host–environment model, cases increased where families had limited access to clean running water. Which part of the model is represented by the water-access problem?",
+        [
+          "Agent",
+          "Host",
+          "Vector",
+          "Environment"
+        ],
+        3,
+        "Water access is an external condition that can influence exposure and transmission."
+      ],
+      "keyIdea": "The epidemiologic triad organizes disease factors into the agent, the susceptible host and the environment. Sanitation infrastructure is an environmental factor.",
+      "rationales": [
+        "The agent is the cause of disease, such as an infectious organism.",
+        "The host is the person at risk. Factors such as immune status or age are host characteristics.",
+        "A vector carries an infectious agent between hosts. The question describes the availability of a sanitation resource.",
+        "Water access is an external condition that can influence exposure and transmission."
+      ],
+      "pdfSource": "7-2INFECTION CONTROL,SNLE_KSA.pdf, p. 3, Q16",
+      "clinicalReferences": [
+        {
+          "label": "CDC Principles of Epidemiology: The epidemiologic triad",
+          "url": "https://stacks.cdc.gov/view/cdc/11200/cdc_11200_DS1.pdf#page=37"
+        }
+      ],
+      "reference": "https://stacks.cdc.gov/view/cdc/11200/cdc_11200_DS1.pdf#page=37"
+    },
+    {
+      "id": "nf-1515",
+      "number": 1515,
+      "title": "Question 1515",
+      "topic": "respiratory",
+      "question": [
+        "A patient with pneumothorax has an ongoing air leak through a chest drain. Why should the nurse avoid routinely clamping the drain during transport?",
+        [
+          "Clamping can trap pleural air and allow pressure to rise.",
+          "Clamping lowers the risk of a tension pneumothorax.",
+          "Clamping is needed to maintain the function of the water seal.",
+          "Clamping increases the rate at which pleural air leaves the chest."
+        ],
+        0,
+        "An ongoing leak can keep adding air to the pleural space after the exit path is blocked, creating a risk of tension pneumothorax."
+      ],
+      "keyIdea": "A bubbling drain can be providing the exit path for air from an ongoing leak. Routine clamping can obstruct this path and carries a risk of pressure buildup.",
+      "rationales": [
+        "An ongoing leak can keep adding air to the pleural space after the exit path is blocked, creating a risk of tension pneumothorax.",
+        "Blocking the drain while air is still entering the pleural space can increase this risk.",
+        "An appropriately positioned drainage system can maintain its water seal without routine clamping of the tube.",
+        "Clamping interrupts flow through the tube and does not speed air removal."
+      ],
+      "pdfSource": "Chest tube SNLE .pdf, p. 4",
+      "clinicalReferences": [
+        {
+          "label": "British Thoracic Society: Clinical statement on pleural procedures",
+          "url": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+        }
+      ],
+      "reference": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+    },
+    {
+      "id": "nf-1516",
+      "number": 1516,
+      "title": "Question 1516",
+      "topic": "fundamentals",
+      "question": [
+        "A bedbound patient with deeply pigmented skin reports new heel tenderness after prolonged pressure. Bright redness is difficult to see. Which assessment approach is best?",
+        [
+          "Rule out early pressure injury if redness is not visible.",
+          "Offload the heel and compare its color, temperature and firmness with nearby tissue and the other heel.",
+          "Massage the tender heel and reassess only if skin breaks down.",
+          "Assess the heel only for an open wound."
+        ],
+        1,
+        "Early pressure-related changes can include altered color, temperature, consistency or localized pain. Comparison helps detect subtle differences."
+      ],
+      "keyIdea": "Assess for subtle color differences, warmth or coolness, firmness and localized discomfort. In patients with darker skin tones, visual redness alone is an inadequate screening sign.",
+      "rationales": [
+        "Visual redness can be hard to recognize in some skin tones, so this finding alone does not rule out injury.",
+        "Early pressure-related changes can include altered color, temperature, consistency or localized pain. Comparison helps detect subtle differences.",
+        "Rubbing a pressure-exposed area can cause harm and delays assessment of early changes.",
+        "An early pressure injury can occur with intact skin."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 3, Q8",
+      "clinicalReferences": [
+        {
+          "label": "NPIAP, EPUAP and PPPIA: Skin and tissue assessment",
+          "url": "https://static1.squarespace.com/static/6479484083027f25a6246fcb/t/6a9e6dda4ef0614aa0069c71/1788767706138/NPIAP-EPUAP-PPPIA-26-Guideline-Skin%2BAssess-standard-FINAL.pdf#page=4"
+        }
+      ],
+      "reference": "https://static1.squarespace.com/static/6479484083027f25a6246fcb/t/6a9e6dda4ef0614aa0069c71/1788767706138/NPIAP-EPUAP-PPPIA-26-Guideline-Skin%2BAssess-standard-FINAL.pdf#page=4"
+    },
+    {
+      "id": "nf-1517",
+      "number": 1517,
+      "title": "Question 1517",
+      "topic": "pharmacology",
+      "question": [
+        "A patient is prescribed an ophthalmic solution. With the patient looking up, where should the nurse place the drop?",
+        [
+          "On the center of the cornea",
+          "On the eyelashes of the closed eyelid",
+          "In the lower conjunctival sac without touching the eye or lashes with the dropper",
+          "On the upper eyelid skin close to the eyebrow"
+        ],
+        2,
+        "The lower lid pocket is the intended site for standard drops. Keeping the tip clear helps prevent contamination or injury."
+      ],
+      "keyIdea": "Gently lower the bottom eyelid to form a pocket and place the drop there. Avoid contact between the bottle tip and the eye, eyelid or lashes.",
+      "rationales": [
+        "Direct instillation on the cornea can cause discomfort and a blink response.",
+        "This placement can leave treatment outside the eye and delivers an uncertain dose.",
+        "The lower lid pocket is the intended site for standard drops. Keeping the tip clear helps prevent contamination or injury.",
+        "Applying the drop to the outer skin does not deliver it to the conjunctival sac."
+      ],
+      "pdfSource": "Medication administration SNLE.pdf, p. 22",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Clinical Nursing Skills: Administering eye medications",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-1-administering-eye-medications"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/14-1-administering-eye-medications"
+    },
+    {
+      "id": "nf-1518",
+      "number": 1518,
+      "title": "Question 1518",
+      "topic": "pharmacology",
+      "question": [
+        "A patient with swallowing difficulty is due to receive an enteric-coated tablet. A colleague suggests crushing it into a spoonful of soft food. What is the appropriate nursing response?",
+        [
+          "Crush the tablet only if the powder is mixed with a full spoonful of food.",
+          "Split the tablet into several fragments and give them in sequence.",
+          "Dissolve the tablet in hot water before administration.",
+          "Check the product instructions and consult the pharmacist or prescriber for a suitable alternative formulation."
+        ],
+        3,
+        "Crushing an enteric-coated tablet can defeat the coating. Verification and an appropriate alternative address the swallowing problem."
+      ],
+      "keyIdea": "Enteric coatings change where the drug is released. When a patient cannot swallow the tablet, seek a suitable alternative and check the exact product's instructions.",
+      "rationales": [
+        "Mixing the powder into food does not restore the protective coating.",
+        "Breaking an enteric-coated tablet can disrupt its coating unless the specific product permits division.",
+        "Dissolving the tablet alters the intended formulation and can create an unreliable dose.",
+        "Crushing an enteric-coated tablet can defeat the coating. Verification and an appropriate alternative address the swallowing problem."
+      ],
+      "pdfSource": "Medication administration SNLE.pdf, p. 6",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Clinical Nursing Skills: Administering oral medications",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-1-administering-oral-medications"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/12-1-administering-oral-medications"
+    },
+    {
+      "id": "nf-1519",
+      "number": 1519,
+      "title": "Question 1519",
+      "topic": "pharmacology",
+      "question": [
+        "A patient receiving prescribed enoxaparin for postoperative thrombosis prevention plans to take over-the-counter ibuprofen for a new headache. Which concern makes it important to review the plan first?",
+        [
+          "Increased bleeding risk with the combination",
+          "Reduced absorption of enoxaparin from the stomach",
+          "Loss of the analgesic effect of ibuprofen",
+          "Predictable loss of all anticoagulant activity"
+        ],
+        0,
+        "NSAIDs such as ibuprofen can increase bleeding risk when combined with enoxaparin."
+      ],
+      "keyIdea": "Ask about nonprescription medicines when counseling a patient on enoxaparin. NSAID use should be reviewed because it can add to bleeding risk.",
+      "rationales": [
+        "NSAIDs such as ibuprofen can increase bleeding risk when combined with enoxaparin.",
+        "Enoxaparin does not depend on absorption from the stomach when given by injection.",
+        "Reduced analgesic effect is not the reason for reviewing this drug combination.",
+        "Ibuprofen does not neutralize the anticoagulant action of enoxaparin."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 7, Q3",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Lovenox prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5017A927-2A24-4F27-89F9-27C805BF7D59"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5017A927-2A24-4F27-89F9-27C805BF7D59"
+    },
+    {
+      "id": "nf-1520",
+      "number": 1520,
+      "title": "Question 1520",
+      "topic": "pharmacology",
+      "question": [
+        "An older patient started donepezil recently. At follow-up, the patient describes fainting and is found to have a new slow pulse. Which medication-related problem should the nurse consider while arranging prompt assessment?",
+        [
+          "Increased ventricular rate from an anticholinergic effect",
+          "Bradycardia or impaired atrioventricular conduction",
+          "Expected improvement in cognitive function",
+          "An expected benign pulse change that needs no review"
+        ],
+        1,
+        "Donepezil can exert vagotonic effects that slow the heart or contribute to heart block."
+      ],
+      "keyIdea": "Cholinesterase inhibitors such as donepezil can slow cardiac conduction. A new slow pulse with syncope warrants assessment for an adverse effect and other possible causes.",
+      "rationales": [
+        "Donepezil is a cholinesterase inhibitor. The clinical concern in this case is a slow rate.",
+        "Donepezil can exert vagotonic effects that slow the heart or contribute to heart block.",
+        "Fainting and a new slow pulse are adverse findings that need assessment.",
+        "Syncope coupled with new bradycardia warrants prompt evaluation."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 5",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Aricept prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+    },
+    {
+      "id": "nf-1521",
+      "number": 1521,
+      "title": "Question 1521",
+      "topic": "pharmacology",
+      "question": [
+        "A caregiver wants to give a child an over-the-counter product for influenza symptoms. Which ingredient should the nurse specifically flag because of its association with Reye syndrome in this setting?",
+        [
+          "Acetaminophen",
+          "Oral rehydration salts",
+          "Aspirin",
+          "Plain saline nasal spray"
+        ],
+        2,
+        "Aspirin use in children or teenagers with influenza-like illness or chickenpox is associated with Reye syndrome."
+      ],
+      "keyIdea": "Check active ingredients in over-the-counter remedies. Aspirin products carry a Reye syndrome warning for children and teenagers with chickenpox or flu-like illness.",
+      "rationales": [
+        "Acetaminophen is not the salicylate associated with Reye syndrome. Use depends on the child's age, history and correct dosing.",
+        "Rehydration salts replace water and electrolytes and do not contain aspirin.",
+        "Aspirin use in children or teenagers with influenza-like illness or chickenpox is associated with Reye syndrome.",
+        "Saline spray is not a salicylate and does not carry this warning."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 9, Q2",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Aspirin and the Reye syndrome warning",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39e142a7-8590-4e1e-8319-6904fb57cc8a"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39e142a7-8590-4e1e-8319-6904fb57cc8a"
+    },
+    {
+      "id": "nf-1522",
+      "number": 1522,
+      "title": "Question 1522",
+      "topic": "mental",
+      "question": [
+        "During an interview a patient stops abruptly in the middle of a sentence and says the thought disappeared. After a pause, they start a different sentence. Which term best describes the abrupt interruption?",
+        [
+          "Circumstantiality",
+          "Echolalia",
+          "Neologism",
+          "Thought blocking"
+        ],
+        3,
+        "A sudden break in the train of thought, often accompanied by losing the intended idea, is thought blocking."
+      ],
+      "keyIdea": "When describing a thought process, record what happened and what the patient reports. Thought blocking describes a sudden interruption in the train of thought.",
+      "rationales": [
+        "Circumstantiality adds excessive detail but eventually returns to the main point.",
+        "Echolalia involves repeating words spoken by someone else.",
+        "A neologism is a newly invented word or word form.",
+        "A sudden break in the train of thought, often accompanied by losing the intended idea, is thought blocking."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 197, Q1358",
+      "clinicalReferences": [
+        {
+          "label": "NCBI dbGaP: Clinical interview glossary of thought processes",
+          "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/document.cgi?phd=1056&study_id=phs000092.v1.p1"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/document.cgi?phd=1056&study_id=phs000092.v1.p1"
+    },
+    {
+      "id": "nf-1523",
+      "number": 1523,
+      "title": "Question 1523",
+      "topic": "mental",
+      "question": [
+        "A patient with schizophrenia says they no longer initiate ordinary activities such as preparing meals or doing laundry despite having the skills and supplies. Assessment highlights markedly reduced motivation. Which symptom is the nurse describing?",
+        [
+          "Avolition",
+          "Auditory hallucination",
+          "Persecutory delusion",
+          "Echolalia"
+        ],
+        0,
+        "Avolition is reduced motivation or initiation of goal-directed activity and is considered a negative symptom."
+      ],
+      "keyIdea": "Reduced initiation and motivation are characteristic of avolition. In practice, also assess other reasons for inactivity, such as depression, sedation or environmental barriers.",
+      "rationales": [
+        "Avolition is reduced motivation or initiation of goal-directed activity and is considered a negative symptom.",
+        "An auditory hallucination is hearing a sound or voice without a corresponding external stimulus.",
+        "A persecutory delusion is a fixed belief of being harmed or targeted. The scenario describes reduced initiative.",
+        "Echolalia is repetition of another person's speech. It does not describe reduced motivation."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 68, Q330",
+      "clinicalReferences": [
+        {
+          "label": "National Institutes of Health: Schizophrenia symptoms",
+          "url": "https://health.nih.gov/health-topics-a-z/schizophrenia"
+        }
+      ],
+      "reference": "https://health.nih.gov/health-topics-a-z/schizophrenia"
+    },
+    {
+      "id": "nf-1524",
+      "number": 1524,
+      "title": "Question 1524",
+      "topic": "fundamentals",
+      "question": [
+        "For a perioperative procedure, the entire support table is tilted so that the supine patient's head is higher than the feet, while the trunk and legs stay aligned on the same incline. What is the name of this position?",
+        [
+          "Semi-Fowler position",
+          "Reverse Trendelenburg position",
+          "Trendelenburg position",
+          "Lateral recumbent position"
+        ],
+        1,
+        "Reverse Trendelenburg tilts the whole supine support surface head-up."
+      ],
+      "keyIdea": "In reverse Trendelenburg, the support surface tilts with the head end elevated while the patient's body remains aligned. Fowler positions elevate the head and trunk relative to the lower body.",
+      "rationales": [
+        "Semi-Fowler elevates the head and trunk through a bend of the support surface. The question describes the whole surface tilting.",
+        "Reverse Trendelenburg tilts the whole supine support surface head-up.",
+        "Trendelenburg tilts the entire support surface head-down.",
+        "Lateral recumbency places the patient on one side rather than supine."
+      ],
+      "pdfSource": "Patient position SNLE 1.pdf, p. 3",
+      "clinicalReferences": [
+        {
+          "label": "Association of periOperative Registered Nurses: Patient positioning",
+          "url": "https://www.aorn.org/docs/globalsurgicalconferenceexpolibraries/expo-2023/digital-bag/AORN-Positioning-Pocket-Card-042723.pdf#page=2"
+        }
+      ],
+      "reference": "https://www.aorn.org/docs/globalsurgicalconferenceexpolibraries/expo-2023/digital-bag/AORN-Positioning-Pocket-Card-042723.pdf#page=2"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
