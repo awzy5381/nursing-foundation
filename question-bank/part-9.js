@@ -8264,6 +8264,230 @@
         }
       ],
       "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-5.html"
+    },
+    {
+      "id": "nf-1646",
+      "number": 1646,
+      "title": "Question 1646",
+      "topic": "community",
+      "question": [
+        "A hospitalized adult with confirmed invasive meningococcal disease received the first dose of effective antimicrobial therapy 12 hours ago. The patient is now afebrile. Which precautions should the nurse maintain?",
+        [
+          "Continue Standard and Droplet Precautions until at least 24 hours of effective therapy have elapsed.",
+          "Discontinue Droplet Precautions as soon as fever resolves.",
+          "Replace Droplet Precautions with Contact Precautions alone.",
+          "Switch to Airborne Precautions for the rest of treatment."
+        ],
+        0,
+        "Patients can remain infectious during the first 24 hours of effective treatment. Resolution of fever alone does not change the precaution interval."
+      ],
+      "keyIdea": "For invasive meningococcal disease, continue Droplet Precautions through the first 24 hours after effective treatment begins. Standard Precautions continue throughout care.",
+      "rationales": [
+        "Patients can remain infectious during the first 24 hours of effective treatment. Resolution of fever alone does not change the precaution interval.",
+        "The recommended interval is tied to effective treatment, not temperature alone.",
+        "Contact Precautions alone do not address the respiratory droplet route.",
+        "Routine care for meningococcal disease requires Droplet Precautions during the infectious interval. Airborne Precautions are not routinely indicated for this diagnosis."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 13, Q39",
+      "clinicalReferences": [
+        {
+          "label": "AAP Red Book: Meningococcal infection and droplet precautions",
+          "url": "https://publications.aap.org/DocumentLibrary/Solutions/RBO/Redlined_Meningococcal_Infections_2024RedBook.pdf#page=6"
+        }
+      ],
+      "reference": "https://publications.aap.org/DocumentLibrary/Solutions/RBO/Redlined_Meningococcal_Infections_2024RedBook.pdf#page=6"
+    },
+    {
+      "id": "nf-1647",
+      "number": 1647,
+      "title": "Question 1647",
+      "topic": "community",
+      "question": [
+        "A nurse directly handled the airway of a patient with newly confirmed invasive meningococcal disease and had unprotected exposure to respiratory secretions before effective antibiotics began. The nurse has received meningococcal vaccine. What should the nurse do?",
+        [
+          "Take no action because vaccination rules out the need for postexposure management.",
+          "Report the exposure promptly to occupational health for postexposure assessment and antimicrobial prophylaxis.",
+          "Wait until symptoms appear before reporting the contact.",
+          "Wait for a screening throat culture to determine whether to report."
+        ],
+        1,
+        "Unprotected contact with respiratory secretions during airway management is a qualifying exposure. Prophylaxis is recommended even for vaccinated personnel."
+      ],
+      "keyIdea": "Direct, unprotected contact with respiratory secretions from an infectious meningococcal case requires prompt occupational health assessment. Prior vaccination does not replace indicated prophylaxis.",
+      "rationales": [
+        "Vaccination does not eliminate the indication to assess direct, unprotected exposure for prophylaxis.",
+        "Unprotected contact with respiratory secretions during airway management is a qualifying exposure. Prophylaxis is recommended even for vaccinated personnel.",
+        "Postexposure prophylaxis is time-sensitive and intended to prevent disease before symptoms appear.",
+        "A throat culture is not required to initiate exposure evaluation and can delay prophylaxis."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 183, Q1233",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Meningococcal disease in healthcare personnel",
+          "url": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/meningococcal-disease.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/meningococcal-disease.html"
+    },
+    {
+      "id": "nf-1648",
+      "number": 1648,
+      "title": "Question 1648",
+      "topic": "community",
+      "question": [
+        "An adult with infectious pulmonary tuberculosis must leave an airborne infection isolation room for an essential imaging study. The patient can tolerate a mask. What should the nurse do before transport?",
+        [
+          "Send the patient without a mask because the imaging visit is brief.",
+          "Place a mask on the patient only after arrival in the imaging room.",
+          "Place a medical mask on the patient and notify the receiving team of the airborne precautions.",
+          "Keep the patient unmasked but ask them to avoid speaking during the trip."
+        ],
+        2,
+        "A medical mask limits the release of respiratory particles from the patient. Notifying staff supports safe transport and preparation."
+      ],
+      "keyIdea": "Limit movement outside airborne isolation to essential care. If transport is necessary for a patient with infectious pulmonary tuberculosis, use a medical mask on the patient when tolerated and coordinate precautions with the destination.",
+      "rationales": [
+        "A short visit can still expose people along the route. Use patient source control for necessary transport.",
+        "Waiting until arrival leaves the transport route without patient source control.",
+        "A medical mask limits the release of respiratory particles from the patient. Notifying staff supports safe transport and preparation.",
+        "Avoiding speech does not control particles released by coughing or breathing."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 14, Q47",
+      "clinicalReferences": [
+        {
+          "label": "Saudi Ministry of Health: Transmission-based precautions and tuberculosis transport",
+          "url": "https://www.moh.gov.sa/Ministry/MediaCenter/Publications/Documents/2018-11-22-005.pdf#page=117"
+        }
+      ],
+      "reference": "https://www.moh.gov.sa/Ministry/MediaCenter/Publications/Documents/2018-11-22-005.pdf#page=117"
+    },
+    {
+      "id": "nf-1649",
+      "number": 1649,
+      "title": "Question 1649",
+      "topic": "community",
+      "question": [
+        "An inpatient has confirmed acquired rubella. Following CDC guidance, how long after rash onset should the team maintain the rubella-specific isolation period?",
+        [
+          "Until the first normal temperature reading",
+          "Until 24 hours after the rash appears",
+          "For four days after the rash begins",
+          "For seven days after the rash begins"
+        ],
+        3,
+        "Patients with acquired rubella should be isolated for seven days after rash onset. Use Droplet Precautions in the healthcare setting."
+      ],
+      "keyIdea": "For acquired rubella, use the date the rash started to calculate the seven-day isolation interval. Congenital rubella has separate infection-control guidance.",
+      "rationales": [
+        "The isolation interval is measured from rash onset rather than resolution of fever.",
+        "One day is shorter than the recommended interval for acquired rubella.",
+        "Four days is associated with typical measles isolation. Acquired rubella has a different post-rash interval.",
+        "Patients with acquired rubella should be isolated for seven days after rash onset. Use Droplet Precautions in the healthcare setting."
+      ],
+      "pdfSource": "7-2INFECTION CONTROL,SNLE_KSA.pdf, p. 6, Q37",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Clinical overview of rubella",
+          "url": "https://www.cdc.gov/rubella/hcp/clinical-overview/"
+        }
+      ],
+      "reference": "https://www.cdc.gov/rubella/hcp/clinical-overview/"
+    },
+    {
+      "id": "nf-1650",
+      "number": 1650,
+      "title": "Question 1650",
+      "topic": "community",
+      "question": [
+        "An immunocompetent inpatient has laboratory-confirmed measles (rubeola). Under CDC guidance, what is the usual duration of Airborne Precautions once the rash begins?",
+        [
+          "Until fever has resolved for 24 hours",
+          "For four days after rash onset",
+          "For seven days after rash onset in every case",
+          "Only while the patient is visibly coughing"
+        ],
+        1,
+        "The usual CDC interval for an immunocompetent patient is four days after the rash begins."
+      ],
+      "keyIdea": "Use the onset of rash and the patient’s immune status to set the measles isolation interval. An immunocompetent patient is usually isolated for four days after rash onset, while patients with severe immunocompromise need a longer plan.",
+      "rationales": [
+        "The end of fever alone is not the criterion for ending Airborne Precautions.",
+        "The usual CDC interval for an immunocompetent patient is four days after the rash begins.",
+        "Seven days is used for acquired rubella. The usual duration differs for measles, and immune status can change the plan.",
+        "The presence or absence of visible coughing is not used by itself to end measles precautions."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 191, Q1307",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Clinical overview of measles",
+          "url": "https://www.cdc.gov/measles/hcp/clinical-overview/index.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/measles/hcp/clinical-overview/index.html"
+    },
+    {
+      "id": "nf-1651",
+      "number": 1651,
+      "title": "Question 1651",
+      "topic": "community",
+      "question": [
+        "An immunocompetent adult remains hospitalized on day five after seasonal influenza symptoms began. Fever and respiratory symptoms resolved 36 hours ago. Under CDC healthcare guidance, which plan is appropriate?",
+        [
+          "End Droplet Precautions because both sets of symptoms have been absent for 24 hours.",
+          "End Droplet Precautions five days after onset if the patient is no longer coughing.",
+          "Continue Droplet Precautions through at least seven days after illness onset.",
+          "Switch to Airborne Precautions for the remainder of the stay."
+        ],
+        2,
+        "The symptom-resolution interval has elapsed, but precautions continue until at least seven days after illness onset. Use the longer interval."
+      ],
+      "keyIdea": "For hospitalized patients with seasonal influenza, continue Droplet Precautions for seven days after illness onset or until at least 24 hours after fever and respiratory symptoms resolve, whichever is longer.",
+      "rationales": [
+        "The guidance uses the longer of the illness-onset and symptom-resolution intervals. The first interval has not elapsed.",
+        "Absence of cough on day five does not fulfill the seven-day interval.",
+        "The symptom-resolution interval has elapsed, but precautions continue until at least seven days after illness onset. Use the longer interval.",
+        "Routine seasonal influenza care uses Droplet Precautions. Additional respiratory protection during certain procedures follows separate guidance."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 16, Q62",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Transmission-based precautions for seasonal influenza",
+          "url": "https://www.cdc.gov/infection-control/media/pdfs/IPC-mod3-TBP-508.pdf#page=8"
+        }
+      ],
+      "reference": "https://www.cdc.gov/infection-control/media/pdfs/IPC-mod3-TBP-508.pdf#page=8"
+    },
+    {
+      "id": "nf-1652",
+      "number": 1652,
+      "title": "Question 1652",
+      "topic": "community",
+      "question": [
+        "A hospital unit is managing a Clostridioides difficile outbreak. After removing gloves following direct care for a patient with confirmed infection, which hand hygiene step should the nurse use under the outbreak protocol?",
+        [
+          "Wash hands with soap and water.",
+          "Wipe the palms with a dry towel.",
+          "Skip hand hygiene because both gloves remained intact.",
+          "Use alcohol hand rub alone as the preferred method for removing spores during this outbreak."
+        ],
+        0,
+        "During a C. difficile outbreak, soap and water is encouraged after care because washing helps physically remove spores."
+      ],
+      "keyIdea": "During a C. difficile outbreak, use soap and water after caring for affected patients when the outbreak protocol calls for it. Appropriate glove use and careful removal remain important.",
+      "rationales": [
+        "During a C. difficile outbreak, soap and water is encouraged after care because washing helps physically remove spores.",
+        "A dry towel is not an effective hand hygiene method after patient care.",
+        "Gloves do not replace hand hygiene. Hands can be contaminated during removal.",
+        "Alcohol hand rub is useful in routine care, but it does not reliably remove or inactivate C. difficile spores. Follow the outbreak handwashing protocol."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 13, Q40",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Hand hygiene during C. difficile outbreaks",
+          "url": "https://www.cdc.gov/infection-control/media/pdfs/guidelines-cdi-primer-2016-508.pdf#page=40"
+        }
+      ],
+      "reference": "https://www.cdc.gov/infection-control/media/pdfs/guidelines-cdi-primer-2016-508.pdf#page=40"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
