@@ -9160,6 +9160,230 @@
         }
       ],
       "reference": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0010/239626/ACI-CVAD-clinical-practice-guide.pdf#page=28"
+    },
+    {
+      "id": "nf-1674",
+      "number": 1674,
+      "title": "Question 1674",
+      "topic": "mental",
+      "question": [
+        "A patient admitted with acute mania paces rapidly, interrupts conversations and becomes more agitated in a crowded dayroom. The patient agrees to move with the nurse. Which care approach is most appropriate?",
+        [
+          "Offer a quieter area with staff available and give brief, clear instructions.",
+          "Encourage the patient to join a competitive group activity immediately.",
+          "Give several detailed explanations at once to occupy the patient's attention.",
+          "Move the patient away from staff and discontinue observation so they can settle."
+        ],
+        0,
+        "A calm, structured setting reduces stimulation. Brief instructions are easier to follow when attention is impaired."
+      ],
+      "keyIdea": "During acute mania, reduce stimulation while maintaining observation and support. Use a calm manner, clear limits and short instructions.",
+      "rationales": [
+        "A calm, structured setting reduces stimulation. Brief instructions are easier to follow when attention is impaired.",
+        "Competition and a crowded group can increase stimulation during acute agitation.",
+        "Long explanations can be difficult to follow during acute mania and may add stimulation.",
+        "A quieter space can still allow therapeutic contact and appropriate observation."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 97",
+      "clinicalReferences": [
+        {
+          "label": "Saudi Ministry of Health: Handbook of Mental Health Nursing Practices",
+          "url": "https://www.moh.gov.sa/Ministry/MediaCenter/Publications/Pages/Mental-health.pdf#page=69"
+        }
+      ],
+      "reference": "https://www.moh.gov.sa/Ministry/MediaCenter/Publications/Pages/Mental-health.pdf#page=69"
+    },
+    {
+      "id": "nf-1675",
+      "number": 1675,
+      "title": "Question 1675",
+      "topic": "pharmacology",
+      "question": [
+        "An adult began a prescribed SSRI for depression five days ago and reports no improvement yet. There are no urgent adverse effects or new safety concerns. Which response should the nurse give?",
+        [
+          "Stop the medicine today because it has already had enough time to work.",
+          "Continue taking it as prescribed and keep the planned follow-up because mood improvement can take several weeks.",
+          "Double the next dose to make the benefit appear sooner.",
+          "Take it only on days when your mood feels worse."
+        ],
+        1,
+        "Antidepressant benefits build gradually. Follow-up allows the team to review response and tolerability."
+      ],
+      "keyIdea": "Antidepressant benefits usually develop gradually. Reinforce regular dosing and planned follow-up, and advise the patient to contact the treating team promptly if symptoms worsen.",
+      "rationales": [
+        "Five days is too soon to judge the full effect. Changes should be discussed with the prescriber.",
+        "Antidepressant benefits build gradually. Follow-up allows the team to review response and tolerability.",
+        "Taking an extra dose can increase adverse effects without producing immediate mood improvement.",
+        "A prescribed daily SSRI is intended for consistent dosing rather than as-needed use."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 156, Q1042",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Treatment for depression in adults",
+          "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/"
+    },
+    {
+      "id": "nf-1676",
+      "number": 1676,
+      "title": "Question 1676",
+      "topic": "mental",
+      "question": [
+        "A patient scheduled for electroconvulsive therapy asks what they might notice about memory after treatment. Which response is most accurate?",
+        [
+          "Memory is unaffected because the procedure is done under anesthesia.",
+          "Permanent loss of all autobiographical memories is expected.",
+          "You may be confused just after a session or have difficulty with recent memories. Some memory gaps can last longer.",
+          "Memory problems occur only if the intended seizure lasts much longer than planned."
+        ],
+        2,
+        "Early confusion and memory problems are recognized effects. Some patients report longer-lasting gaps, so discuss individual risks with the treating team."
+      ],
+      "keyIdea": "Discuss memory effects before ECT. Brief confusion and trouble recalling recent events can occur, and some patients report gaps that persist.",
+      "rationales": [
+        "Anesthesia is part of the procedure. It does not prevent ECT-related confusion or memory effects.",
+        "Memory effects vary. Global permanent memory loss is not the expected outcome.",
+        "Early confusion and memory problems are recognized effects. Some patients report longer-lasting gaps, so discuss individual risks with the treating team.",
+        "Memory effects can occur even when the session proceeds as intended."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 7, Q24",
+      "clinicalReferences": [
+        {
+          "label": "NHS and Royal College of Psychiatrists: ECT and memory effects",
+          "url": "https://eput.nhs.uk/wp-content/uploads/2025/05/ect-patient-information-leaflet.pdf#page=6"
+        }
+      ],
+      "reference": "https://eput.nhs.uk/wp-content/uploads/2025/05/ect-patient-information-leaflet.pdf#page=6"
+    },
+    {
+      "id": "nf-1677",
+      "number": 1677,
+      "title": "Question 1677",
+      "topic": "mental",
+      "question": [
+        "A clinician documents at least one major depressive episode and a separate hypomanic episode in an adult. The assessment finds no lifetime manic episode, and excludes a substance or medical cause. Which diagnosis fits this pattern?",
+        [
+          "Bipolar I disorder",
+          "Major depressive disorder",
+          "Cyclothymic disorder",
+          "Bipolar II disorder"
+        ],
+        3,
+        "At least one major depressive episode and at least one hypomanic episode, without a manic episode, fit bipolar II disorder."
+      ],
+      "keyIdea": "A history of full mania distinguishes bipolar I from bipolar II. Bipolar II involves both hypomania and major depression without a manic episode.",
+      "rationales": [
+        "Bipolar I disorder requires at least one manic episode. Hypomania alone does not meet that requirement.",
+        "A distinct hypomanic episode points toward a bipolar diagnosis in this scenario.",
+        "Cyclothymic disorder involves chronic fluctuating symptoms that do not meet full criteria for major depressive or hypomanic episodes during the qualifying period.",
+        "At least one major depressive episode and at least one hypomanic episode, without a manic episode, fit bipolar II disorder."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 109, Q684",
+      "clinicalReferences": [
+        {
+          "label": "American Association of Nurse Practitioners: Bipolar disorder clinician tool",
+          "url": "https://storage.aanp.org/www/documents/education/AANP_Bipolar_Clinician_Tool_English.pdf#page=1"
+        }
+      ],
+      "reference": "https://storage.aanp.org/www/documents/education/AANP_Bipolar_Clinician_Tool_English.pdf#page=1"
+    },
+    {
+      "id": "nf-1678",
+      "number": 1678,
+      "title": "Question 1678",
+      "topic": "mental",
+      "question": [
+        "A 16-year-old with severe food restriction reports near-fainting on standing. The awake resting pulse is 42 beats/min and blood pressure is 86/48 mmHg. Which nursing action takes priority?",
+        [
+          "Begin with a discussion of body image and defer physical assessment.",
+          "Arrange urgent medical assessment for instability related to the restrictive eating disorder.",
+          "Encourage a supervised walk to see if the pulse increases.",
+          "Reassure the patient that a low pulse is expected with dietary restriction and arrange a routine visit."
+        ],
+        1,
+        "Marked bradycardia, low blood pressure and near-syncope can indicate medical instability requiring urgent evaluation and monitoring."
+      ],
+      "keyIdea": "In a young person with restrictive eating, marked bradycardia, hypotension or presyncope raises concern for medical instability. Stabilization and assessment take priority.",
+      "rationales": [
+        "Psychological support is important, but this patient has signs of physiological instability that need immediate attention.",
+        "Marked bradycardia, low blood pressure and near-syncope can indicate medical instability requiring urgent evaluation and monitoring.",
+        "Exertion and standing may worsen symptoms or lead to a fall. The patient needs medical assessment first.",
+        "These findings can reflect complications of malnutrition and should not wait for routine follow-up."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 158, Q1065",
+      "clinicalReferences": [
+        {
+          "label": "Society for Adolescent Health and Medicine: Restrictive eating disorders and medical instability",
+          "url": "https://cdn.ciusss-ouestmtl.gouv.qc.ca/Fichiers_Sante_Quebec_ODIM/Installations/Programme_ECHO/ECHO_DH_hospital_admission.pdf#page=29"
+        }
+      ],
+      "reference": "https://cdn.ciusss-ouestmtl.gouv.qc.ca/Fichiers_Sante_Quebec_ODIM/Installations/Programme_ECHO/ECHO_DH_hospital_admission.pdf#page=29"
+    },
+    {
+      "id": "nf-1679",
+      "number": 1679,
+      "title": "Question 1679",
+      "topic": "pharmacology",
+      "question": [
+        "Three days after an antipsychotic dose increase, a patient develops a temperature of 39.6°C, diffuse severe muscle rigidity, confusion and fluctuating blood pressure. Which adverse drug reaction should the nurse raise immediately during emergency assessment?",
+        [
+          "Akathisia",
+          "Tardive dyskinesia",
+          "Neuroleptic malignant syndrome",
+          "Isolated acute dystonia"
+        ],
+        2,
+        "High fever, generalized rigidity, altered mental status and autonomic instability after antipsychotic exposure are warning signs."
+      ],
+      "keyIdea": "Neuroleptic malignant syndrome is a medication-related emergency. Recognize the combination of fever, severe rigidity, altered mental status and autonomic instability after dopamine-blocking medication exposure.",
+      "rationales": [
+        "Akathisia causes subjective restlessness and a need to move. It does not explain high fever and generalized severe rigidity.",
+        "Tardive dyskinesia causes involuntary movements, often involving the face or tongue. The systemic signs here point to another condition.",
+        "High fever, generalized rigidity, altered mental status and autonomic instability after antipsychotic exposure are warning signs.",
+        "A focal sustained spasm can occur after antipsychotic exposure. It does not explain this combination of systemic signs."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 24, Q110",
+      "clinicalReferences": [
+        {
+          "label": "MHRA: Neuroleptic malignant syndrome",
+          "url": "https://cpd.mhra.gov.uk/antipsychotics/CON155606_16/"
+        }
+      ],
+      "reference": "https://cpd.mhra.gov.uk/antipsychotics/CON155606_16/"
+    },
+    {
+      "id": "nf-1680",
+      "number": 1680,
+      "title": "Question 1680",
+      "topic": "mental",
+      "question": [
+        "An adult with no previous diagnosis of panic attacks is breathing rapidly and reports lightheadedness and tingling after an upsetting event. Which initial nursing approach is appropriate?",
+        [
+          "Assess breathing and vital signs, consider medical causes and offer calm support while monitoring the patient.",
+          "Ask the patient to breathe into a paper bag until the tingling stops.",
+          "Confirm that this is a panic attack because it followed an upsetting event.",
+          "Leave the patient alone to rest before obtaining observations."
+        ],
+        0,
+        "Rapid breathing can occur with panic or a medical problem. Initial assessment and support help avoid missing deterioration."
+      ],
+      "keyIdea": "Rapid breathing can have medical and psychological causes. Assess and monitor the patient while offering calm support. Avoid paper-bag rebreathing.",
+      "rationales": [
+        "Rapid breathing can occur with panic or a medical problem. Initial assessment and support help avoid missing deterioration.",
+        "Rebreathing can lower oxygen levels and is not recommended for undifferentiated rapid breathing.",
+        "A stressful trigger does not exclude a cardiac, respiratory or metabolic cause.",
+        "A patient with unexplained rapid breathing should be assessed and monitored for deterioration."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 7, Q9",
+      "clinicalReferences": [
+        {
+          "label": "ANZCOR: First aid management of rapid breathing",
+          "url": "https://www.anzcor.org/assets/anzcor-guidelines/guideline-9-2-8-first-aid-management-of-rapid-breathing-including-panic-attack-269.pdf#page=1"
+        }
+      ],
+      "reference": "https://www.anzcor.org/assets/anzcor-guidelines/guideline-9-2-8-first-aid-management-of-rapid-breathing-including-panic-attack-269.pdf#page=1"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
