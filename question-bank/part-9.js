@@ -9384,6 +9384,230 @@
         }
       ],
       "reference": "https://www.anzcor.org/assets/anzcor-guidelines/guideline-9-2-8-first-aid-management-of-rapid-breathing-including-panic-attack-269.pdf#page=1"
+    },
+    {
+      "id": "nf-1681",
+      "number": 1681,
+      "title": "Question 1681",
+      "topic": "respiratory",
+      "question": [
+        "An adult with an acute COPD exacerbation needs controlled oxygen. The team is following NICE guidance and has not prescribed an individualized target. Which oxygen saturation range should the nurse aim for initially?",
+        [
+          "88%–92%",
+          "85%–87%",
+          "94%–98%",
+          "100%"
+        ],
+        0,
+        "NICE recommends titrating emergency oxygen to this range during an acute COPD exacerbation. Obtain blood gases as indicated and follow the plan as results become available."
+      ],
+      "keyIdea": "In an acute COPD exacerbation, treat hypoxemia with controlled oxygen and reassess. NICE uses an initial saturation target of 88%–92%; adjust to the individualized plan when available.",
+      "rationales": [
+        "NICE recommends titrating emergency oxygen to this range during an acute COPD exacerbation. Obtain blood gases as indicated and follow the plan as results become available.",
+        "This range is below the recommended initial target and may leave significant hypoxemia uncorrected.",
+        "This range may be appropriate for other acutely ill adults, but exceeds the standard initial target in this COPD scenario.",
+        "Routine titration to 100% can give excessive oxygen and increase the risk of hypercapnia in susceptible patients."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 214, Q1480",
+      "clinicalReferences": [
+        {
+          "label": "NICE QS10: Emergency oxygen during a COPD exacerbation",
+          "url": "https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adultspdf-2098478592709#page=24"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adultspdf-2098478592709#page=24"
+    },
+    {
+      "id": "nf-1682",
+      "number": 1682,
+      "title": "Question 1682",
+      "topic": "respiratory",
+      "question": [
+        "A patient with COPD becomes mildly breathless while getting dressed, sits down and begins to recover. The nurse coaches pursed-lip breathing. Which instruction demonstrates the technique?",
+        [
+          "Breathe quickly through the mouth, keeping inspiration and expiration the same length.",
+          "Breathe in gently through the nose and breathe out slowly through lightly pursed lips.",
+          "Inhale through pursed lips and exhale forcefully through the nose.",
+          "Hold each breath until the urge to inhale becomes strong."
+        ],
+        1,
+        "A gentle, prolonged exhalation through pursed lips can help control breathlessness."
+      ],
+      "keyIdea": "Pursed-lip breathing pairs a gentle nasal inhalation with a longer, unforced exhalation through lightly pursed lips. Use it as a breathlessness-management skill within the patient’s care plan.",
+      "rationales": [
+        "Rapid breathing shortens expiration and does not teach the intended breathing pattern.",
+        "A gentle, prolonged exhalation through pursed lips can help control breathlessness.",
+        "The lips are pursed during exhalation. Exhalation should be slow and unforced.",
+        "Prolonged breath-holding can worsen discomfort and is not part of this technique."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 46, Q220",
+      "clinicalReferences": [
+        {
+          "label": "Living Well with COPD: Management of breathlessness",
+          "url": "https://www.livingwellwithcopd.com/DATA/DOCUMENT/122_en~v~session-1-management-of-breathlessness.pdf#page=17"
+        }
+      ],
+      "reference": "https://www.livingwellwithcopd.com/DATA/DOCUMENT/122_en~v~session-1-management-of-breathlessness.pdf#page=17"
+    },
+    {
+      "id": "nf-1683",
+      "number": 1683,
+      "title": "Question 1683",
+      "topic": "respiratory",
+      "question": [
+        "A trained nurse is preparing an adult for indicated endotracheal suctioning. Under the AARC artificial-airway guideline, what is the maximum time to apply suction during one procedure, with earlier cessation if the patient deteriorates?",
+        [
+          "30 seconds",
+          "45 seconds",
+          "15 seconds",
+          "60 seconds"
+        ],
+        2,
+        "The guideline limits application of suction to a maximum of 15 seconds per procedure. Stop sooner when indicated."
+      ],
+      "keyIdea": "Keep artificial-airway suction brief. The AARC upper limit is 15 seconds per procedure, and the nurse should stop earlier if the patient does not tolerate it.",
+      "rationales": [
+        "This exceeds the guideline's maximum and prolongs the risk of interruption to ventilation.",
+        "Prolonged suction can worsen hypoxemia and exceeds the recommended duration.",
+        "The guideline limits application of suction to a maximum of 15 seconds per procedure. Stop sooner when indicated.",
+        "A full minute is not a safe routine suction duration for an artificial airway."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 152, Q1011",
+      "clinicalReferences": [
+        {
+          "label": "AARC: Artificial Airway Suctioning clinical practice guideline",
+          "url": "https://journals.sagepub.com/doi/10.4187/respcare.09548"
+        }
+      ],
+      "reference": "https://journals.sagepub.com/doi/10.4187/respcare.09548"
+    },
+    {
+      "id": "nf-1684",
+      "number": 1684,
+      "title": "Question 1684",
+      "topic": "respiratory",
+      "question": [
+        "An adult being treated for an acute asthma exacerbation had loud wheezing at first. They are now drowsy, visibly working to breathe and have almost no audible breath sounds. What should the nurse do?",
+        [
+          "Document that the bronchodilator worked because the wheezing is quieter.",
+          "Ask the patient to walk before deciding whether escalation is needed.",
+          "Wait for the next scheduled observation if oxygen is already being given.",
+          "Activate emergency escalation and prepare for advanced respiratory support as directed."
+        ],
+        3,
+        "A silent chest and altered consciousness in acute asthma are life-threatening signs that need urgent team assessment."
+      ],
+      "keyIdea": "When wheezing disappears during acute asthma, reassess the whole patient. A quiet chest with poor air movement and drowsiness can signal impending respiratory failure.",
+      "rationales": [
+        "Less wheeze together with drowsiness and poor air entry suggests deterioration, not improvement.",
+        "Exertion delays emergency assessment and is unsafe in this setting.",
+        "Supplemental oxygen does not remove the risk of ventilation failure. The patient needs immediate reassessment.",
+        "A silent chest and altered consciousness in acute asthma are life-threatening signs that need urgent team assessment."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 73, Q355",
+      "clinicalReferences": [
+        {
+          "label": "GINA: Management of acute asthma exacerbations",
+          "url": "https://ginasthma.org/wp-content/uploads/2025/11/GINA-Summary-Guide-2025-WEB_FINAL-WMS.pdf#page=35"
+        }
+      ],
+      "reference": "https://ginasthma.org/wp-content/uploads/2025/11/GINA-Summary-Guide-2025-WEB_FINAL-WMS.pdf#page=35"
+    },
+    {
+      "id": "nf-1685",
+      "number": 1685,
+      "title": "Question 1685",
+      "topic": "respiratory",
+      "question": [
+        "A patient demonstrates a prescribed pressurized metered-dose inhaler without a spacer. Which action shows correct coordination for an inhaler that is manually actuated?",
+        [
+          "Press the canister after completely finishing the inhalation.",
+          "Begin breathing in slowly, press once at the start of inhalation and keep breathing in slowly and deeply.",
+          "Press twice rapidly into the mouth, then take a fast breath.",
+          "Exhale into the mouthpiece immediately after pressing."
+        ],
+        1,
+        "Coordinating a single actuation with a slow inhalation helps deliver the medicine to the lungs."
+      ],
+      "keyIdea": "With a manually actuated pressurized metered-dose inhaler used without a spacer, coordinate one press with the start of a slow, deep inhalation. Use the specific device instructions.",
+      "rationales": [
+        "The medicine needs to be released as inhalation starts so it can travel into the airway.",
+        "Coordinating a single actuation with a slow inhalation helps deliver the medicine to the lungs.",
+        "Two rapid actuations followed by fast inhalation are not the instructed delivery technique.",
+        "Exhaling does not carry the medicine into the lungs."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 130, Q837",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: How to use an inhaler without a spacer",
+          "url": "https://medlineplus.gov/ency/patientinstructions/000041.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/patientinstructions/000041.htm"
+    },
+    {
+      "id": "nf-1686",
+      "number": 1686,
+      "title": "Question 1686",
+      "topic": "pharmacology",
+      "question": [
+        "An adult is starting a daily inhaled corticosteroid. Which instruction should the nurse give to reduce the chance of oral thrush?",
+        [
+          "Skip the dose on days without asthma symptoms.",
+          "Swallow juice immediately after the dose.",
+          "Rinse the mouth with water after the dose and spit the water out.",
+          "Use an antibiotic mouthwash after every dose."
+        ],
+        2,
+        "Rinsing clears residual steroid from the mouth and helps lower the risk of candidiasis."
+      ],
+      "keyIdea": "Inhaled corticosteroids can leave residue in the mouth. Rinse with water and spit after taking the dose to help prevent oral candidiasis.",
+      "rationales": [
+        "A scheduled controller should be taken as prescribed. Skipping doses does not address residue in the mouth.",
+        "Swallowing a drink is not the recommended rinse-and-spit technique.",
+        "Rinsing clears residual steroid from the mouth and helps lower the risk of candidiasis.",
+        "Routine antibiotic mouthwash is not indicated for prevention of steroid-associated thrush."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 130, Q838",
+      "clinicalReferences": [
+        {
+          "label": "Scottish Dental Clinical Effectiveness Programme: Local measures to prevent oral candidosis",
+          "url": "https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/candidosis/local-measures/"
+        }
+      ],
+      "reference": "https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/candidosis/local-measures/"
+    },
+    {
+      "id": "nf-1687",
+      "number": 1687,
+      "title": "Question 1687",
+      "topic": "respiratory",
+      "question": [
+        "An adult has suspected pulmonary embolism and is hemodynamically stable. The team documents a PE-likely Wells score under NICE guidance. There is no contraindication to iodinated contrast. Which imaging study should the nurse anticipate?",
+        [
+          "CT pulmonary angiography",
+          "A plain chest radiograph as the definitive test",
+          "Noncontrast CT of the chest",
+          "Routine spirometry"
+        ],
+        0,
+        "For a PE-likely Wells score, NICE recommends immediate CTPA when possible. It uses contrast to visualize the pulmonary arteries."
+      ],
+      "keyIdea": "CT pulmonary angiography evaluates the pulmonary arteries in a patient with likely PE when contrast is suitable. Other imaging pathways apply if CTPA is unavailable or unsuitable.",
+      "rationales": [
+        "For a PE-likely Wells score, NICE recommends immediate CTPA when possible. It uses contrast to visualize the pulmonary arteries.",
+        "A radiograph can help assess alternative causes of symptoms but cannot reliably rule out pulmonary embolism.",
+        "A noncontrast CT does not adequately show contrast filling defects in the pulmonary arteries.",
+        "Spirometry assesses airflow and does not identify a clot in a pulmonary artery."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 102, Q641",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG158: Investigation of suspected pulmonary embolism",
+          "url": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
