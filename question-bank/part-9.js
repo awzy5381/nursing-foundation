@@ -7592,6 +7592,230 @@
         }
       ],
       "reference": "https://www.health.qld.gov.au/__data/assets/pdf_file/0043/859678/g-neomed.pdf#page=18"
+    },
+    {
+      "id": "nf-1625",
+      "number": 1625,
+      "title": "Question 1625",
+      "topic": "pediatric",
+      "question": [
+        "A school-age child with cystic fibrosis has prescribed chest physiotherapy that includes postural drainage. The family is choosing a time around dinner. Which schedule should the nurse suggest to reduce the chance of vomiting?",
+        [
+          "Complete the planned session before dinner.",
+          "Start the session during dinner.",
+          "Start as soon as dinner is finished.",
+          "Begin 15 minutes after a large dinner."
+        ],
+        0,
+        "Doing chest physiotherapy before a meal avoids performing it on a full stomach."
+      ],
+      "keyIdea": "When planning chest physiotherapy around meals, doing it before eating is one way to reduce vomiting. The cystic fibrosis team can tailor the schedule and drainage positions.",
+      "rationales": [
+        "Doing chest physiotherapy before a meal avoids performing it on a full stomach.",
+        "Eating during the session interferes with effective coughing and airway clearance.",
+        "Starting immediately after a meal can increase the chance of vomiting.",
+        "A short delay after a large meal still leaves the stomach relatively full. The family should use the timing advised by the cystic fibrosis team."
+      ],
+      "pdfSource": "3-4PEDIATRIC,SNLE_KSA.pdf, p. 5, Q23",
+      "clinicalReferences": [
+        {
+          "label": "Cystic Fibrosis Foundation: Chest physical therapy",
+          "url": "https://www.cff.org/managing-cf/chest-physical-therapy"
+        }
+      ],
+      "reference": "https://www.cff.org/managing-cf/chest-physical-therapy"
+    },
+    {
+      "id": "nf-1626",
+      "number": 1626,
+      "title": "Question 1626",
+      "topic": "pediatric",
+      "question": [
+        "A newborn with esophageal atresia and a distal tracheoesophageal fistula is awaiting repair. The neonatal team has prescribed low continuous suction through a Replogle tube. What is the main purpose of the suction?",
+        [
+          "Empty the stomach through the blind upper esophageal pouch.",
+          "Remove pooled secretions from the upper esophageal pouch and reduce overflow into the airway.",
+          "Keep the fistula open so the newborn can breathe through it.",
+          "Deliver small feeds into the upper pouch until surgery."
+        ],
+        1,
+        "Saliva collects in the blind pouch and can spill into the airway. Prescribed suction helps keep the pouch clear."
+      ],
+      "keyIdea": "When the upper esophagus ends in a blind pouch, saliva has nowhere to drain normally. The neonatal team can prescribe pouch suction to lower the risk of pooled secretions entering the airway before repair.",
+      "rationales": [
+        "The upper esophageal pouch ends blindly. A tube in that pouch does not enter or drain the stomach.",
+        "Saliva collects in the blind pouch and can spill into the airway. Prescribed suction helps keep the pouch clear.",
+        "The fistula is an abnormal connection. It is not a safe route for breathing.",
+        "Feeds into the upper pouch cannot reach the stomach through the atresia and can increase aspiration risk."
+      ],
+      "pdfSource": "3-4PEDIATRIC,SNLE_KSA.pdf, p. 11, Q48",
+      "clinicalReferences": [
+        {
+          "label": "NHS Thames Valley and Wessex Neonatal Network: Esophageal atresia and fistula care",
+          "url": "https://neonatalnetworkssoutheast.nhs.uk/wp-content/uploads/2023/10/TVW-TOF-OA-Guideline-v1-ratified-June-2023.pdf#page=9"
+        }
+      ],
+      "reference": "https://neonatalnetworkssoutheast.nhs.uk/wp-content/uploads/2023/10/TVW-TOF-OA-Guideline-v1-ratified-June-2023.pdf#page=9"
+    },
+    {
+      "id": "nf-1627",
+      "number": 1627,
+      "title": "Question 1627",
+      "topic": "pediatric",
+      "question": [
+        "An infant with a hemodynamically significant patent ductus arteriosus has predominantly left-to-right flow and no pulmonary hypertension. Which cardiovascular findings would the nurse expect?",
+        [
+          "A fixed split second heart sound with a systolic ejection murmur",
+          "A harsh murmur limited to systole at the lower left sternal border",
+          "A continuous murmur at the upper left sternal border and bounding peripheral pulses",
+          "An isolated mid-diastolic apical murmur with weak peripheral pulses"
+        ],
+        2,
+        "Flow through the patent duct can continue in systole and diastole. A substantial shunt can produce bounding pulses."
+      ],
+      "keyIdea": "When pressure in the aorta exceeds pressure in the pulmonary artery throughout the cardiac cycle, a patent duct can produce a continuous murmur. Bounding pulses can accompany a sizable left-to-right shunt.",
+      "rationales": [
+        "This combination is more typical of an atrial septal defect than a patent ductus arteriosus.",
+        "A holosystolic murmur in this location is more typical of a ventricular septal defect.",
+        "Flow through the patent duct can continue in systole and diastole. A substantial shunt can produce bounding pulses.",
+        "This combination is not the classic finding of a significant patent ductus arteriosus with left-to-right flow."
+      ],
+      "pdfSource": "3-4PEDIATRIC,SNLE_KSA.pdf, p. 15, Q67",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual Professional Edition: Patent ductus arteriosus",
+          "url": "https://www.merckmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/patent-ductus-arteriosus-pda"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/patent-ductus-arteriosus-pda"
+    },
+    {
+      "id": "nf-1628",
+      "number": 1628,
+      "title": "Question 1628",
+      "topic": "pediatric",
+      "question": [
+        "A newborn boy has no visible anal opening and passes dark green, stool-like material from the urethral opening during urination. Which finding should the nurse report promptly to the neonatal team?",
+        [
+          "Physiologic urate crystals in the diaper",
+          "Normal passage of transitional stool",
+          "Expected concentrated urine during the first day after birth",
+          "Possible meconium in the urine from a rectourinary fistula"
+        ],
+        3,
+        "In a newborn with an anorectal malformation, meconium emerging from the urethra suggests an abnormal connection to the urinary tract."
+      ],
+      "keyIdea": "When the anal opening is absent, identify where any meconium emerges. Meconium in the urine is a clue to a rectourinary fistula and should be reported promptly.",
+      "rationales": [
+        "Urate crystals typically leave a pink or orange deposit. They are different from green stool-like material passing from the urethra.",
+        "Stool passing through the urethral opening is abnormal, especially when the anal opening is absent.",
+        "Concentrated urine does not explain stool-like material arising from the urethra.",
+        "In a newborn with an anorectal malformation, meconium emerging from the urethra suggests an abnormal connection to the urinary tract."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 83, Q509",
+      "clinicalReferences": [
+        {
+          "label": "Belize Neonatal Clinical Practice Guidelines: Anorectal malformations",
+          "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/blz-mn-32-02-guideline-2018-eng-neonatal-clinical-guidelines-2018-2021.pdf#page=202"
+        }
+      ],
+      "reference": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/blz-mn-32-02-guideline-2018-eng-neonatal-clinical-guidelines-2018-2021.pdf#page=202"
+    },
+    {
+      "id": "nf-1629",
+      "number": 1629,
+      "title": "Question 1629",
+      "topic": "pediatric",
+      "question": [
+        "A child with a confirmed Wilms tumor is awaiting nephrectomy. Which routine bedside action should the nurse specifically avoid to reduce the risk of disrupting the tumor?",
+        [
+          "Recording the child's blood pressure",
+          "Repeatedly palpating the abdominal mass to estimate its size",
+          "Monitoring and documenting urine output",
+          "Asking about new abdominal pain"
+        ],
+        1,
+        "Pressure on the tumor should be avoided because disruption can cause spillage. The team uses imaging to assess tumor size."
+      ],
+      "keyIdea": "With a known Wilms tumor awaiting surgery, avoid routine manipulation of the mass. Continue nursing observations that do not put pressure on the abdomen.",
+      "rationales": [
+        "Blood pressure measurement is part of the assessment. It does not put pressure on the tumor.",
+        "Pressure on the tumor should be avoided because disruption can cause spillage. The team uses imaging to assess tumor size.",
+        "Measuring urine output helps assess renal function and does not manipulate the abdominal mass.",
+        "Asking about symptoms helps detect a change without applying pressure to the tumor."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 89, Q557",
+      "clinicalReferences": [
+        {
+          "label": "IGNOU: Pediatric nursing care for Wilms tumor",
+          "url": "https://egyankosh.ac.in/bitstream/123456789/31538/1/Unit-5.pdf#page=10"
+        }
+      ],
+      "reference": "https://egyankosh.ac.in/bitstream/123456789/31538/1/Unit-5.pdf#page=10"
+    },
+    {
+      "id": "nf-1630",
+      "number": 1630,
+      "title": "Question 1630",
+      "topic": "pediatric",
+      "question": [
+        "Ultrasound confirms ileocolic intussusception in a stable toddler. The team finds no peritonitis or evidence of perforation and arranges pediatric surgical backup. Which treatment should the nurse prepare the family for?",
+        [
+          "Immediate colonoscopy to pull the bowel back into position",
+          "An oral laxative to stimulate bowel transit",
+          "Image-guided air enema reduction",
+          "Observation until the child passes stool without pain"
+        ],
+        2,
+        "In an eligible stable child, pressure from an image-guided air enema can reduce the telescoped bowel. Surgical backup is needed if reduction fails or a complication occurs."
+      ],
+      "keyIdea": "Ultrasound can identify intussusception. For an eligible stable child with the ileocolic form, a radiology-guided enema can reduce it with surgical support available.",
+      "rationales": [
+        "Colonoscopy is not the usual reduction procedure for pediatric ileocolic intussusception.",
+        "Laxatives do not correct telescoped bowel and can delay urgent treatment.",
+        "In an eligible stable child, pressure from an image-guided air enema can reduce the telescoped bowel. Surgical backup is needed if reduction fails or a complication occurs.",
+        "Confirmed intussusception needs timely assessment and reduction planning because bowel obstruction and ischemia can develop."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 94, Q454",
+      "clinicalReferences": [
+        {
+          "label": "Royal Children’s Hospital Melbourne: Intussusception",
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Intussusception/"
+        }
+      ],
+      "reference": "https://www.rch.org.au/clinicalguide/guideline_index/Intussusception/"
+    },
+    {
+      "id": "nf-1631",
+      "number": 1631,
+      "title": "Question 1631",
+      "topic": "pediatric",
+      "question": [
+        "A child with steroid-sensitive nephrotic syndrome has a relapse with moderate edema. The dietitian is teaching the family about meals during the relapse. Which instruction fits the care plan?",
+        [
+          "Choose lower-sodium foods and limit added salt while the edema is present.",
+          "Add salt to meals to replace the protein lost in urine.",
+          "Follow a strict low-sodium diet permanently even after remission.",
+          "Use a high-sodium diet and rely on extra oral water to control swelling."
+        ],
+        0,
+        "Reducing sodium intake during an edematous relapse helps limit further sodium and fluid retention."
+      ],
+      "keyIdea": "Sodium intake is reduced during nephrotic relapses with moderate or severe edema. The care team reassesses the plan as edema resolves and remission is achieved.",
+      "rationales": [
+        "Reducing sodium intake during an edematous relapse helps limit further sodium and fluid retention.",
+        "Sodium does not replace urinary protein loss and can contribute to fluid retention.",
+        "Salt recommendations are adjusted with disease activity. Usual sodium intake can resume in remission according to the care plan.",
+        "Extra sodium and water are not a treatment for edema and may worsen fluid accumulation."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 101, Q635",
+      "clinicalReferences": [
+        {
+          "label": "IPNA: Recommendations for steroid-sensitive nephrotic syndrome",
+          "url": "https://link.springer.com/article/10.1007/s00467-022-05739-3"
+        }
+      ],
+      "reference": "https://link.springer.com/article/10.1007/s00467-022-05739-3"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
