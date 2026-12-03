@@ -204,6 +204,27 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('html').getAttribute('dir'),'rtl','Arabic language survives reload');
   await page.locator('#language-switch').click();
   eq(await page.locator('html').getAttribute('dir'),'ltr','return to English after reload');
+  await click(page,'Change year');
+  await click(page,'Year 2 · Clinical foundations');
+  await click(page,'Practice');
+  const adultPath=page.locator('.resus-pathway').filter({hasText:'Adult BLS and AED'});
+  await adultPath.locator('summary').click();
+  eq(await adultPath.locator('.resus-step:visible').count(),4,'adult BLS flow visible');
+  await visible(adultPath.getByRole('link',{name:'Open the AHA algorithm'}),'official BLS algorithm link');
+  await page.locator('#language-switch').click();
+  const arabicPath=page.locator('.resus-pathway').filter({hasText:'الإنعاش الأساسي للبالغين ومزيل الرجفان'});
+  await arabicPath.locator('summary').click();
+  await layout(page,tag+' Arabic resuscitation pathway');
+  await arabicPath.getByRole('button',{name:'تدرّب على 4 قرارات'}).click();
+  eq(await page.locator('.quiz-card h1').getAttribute('dir'),'ltr','resuscitation stem in original English');
+  const learningItems=require('./content.js').resuscitationBank;
+  const visibleQuestion=await page.locator('.quiz-card h1').textContent();
+  const mastery=learningItems.find(q=>q.question[0]===visibleQuestion);
+  assert.equal(mastery.pathway,'adult');
+  await click(page,mastery.question[1][mastery.question[2]]);
+  await visible(page.getByText(mastery.keyIdeaAr,{exact:true}),'Arabic resuscitation explanation');
+  await page.locator('#language-switch').click();
+  await click(page,'Exit practice');
   if(arabicOnly){eq(errors.length,0,tag+' JavaScript errors: '+errors.join('; '));console.log('PASS Arabic localization '+tag);return;}
   await click(page,'Change year');
   await click(page,'Year 1 · Foundations');
