@@ -4495,31 +4495,31 @@
       "title": "Question 1528",
       "topic": "assessment",
       "question": [
-        "A patient has cold fingers and a pulse oximeter intermittently reports a low value with no stable pulse signal. The nurse is assessing breathing and circulation. What action can improve confidence in the reading without delaying assessment?",
+        "An adult with deeply pigmented skin has new tachypnea and confusion. The pulse oximeter shows a steady 95% with a good signal. What should the nurse do about this discrepancy?",
         [
-          "Check probe position and signal quality, and use an approved better-perfused site if needed.",
-          "Enter the lowest displayed value as confirmed saturation without comment.",
-          "Assume oxygenation is adequate because the patient is awake.",
-          "Switch off monitoring and wait for the patient to report worsening symptoms."
+          "Continue urgent assessment and escalate the discrepancy for confirmation with an appropriate blood measurement when indicated.",
+          "Use the displayed value to rule out hypoxemia and defer urgent assessment.",
+          "Subtract a fixed number from the reading based on the patient’s skin tone.",
+          "Use another pulse oximeter and accept matching readings as proof that arterial oxygenation is normal."
         ],
         0,
-        "Poor peripheral perfusion can make readings unreliable. Confirming sensor setup and signal at an appropriate site helps interpretation."
+        "A steady reading can still overestimate arterial oxygen saturation. Assess and escalate based on the patient’s condition and seek appropriate confirmation when indicated."
       ],
-      "keyIdea": "Cold skin and poor circulation can affect pulse oximetry. Interpret the reading with the signal quality and clinical assessment, and confirm it by an appropriate method when needed.",
+      "keyIdea": "Pulse oximeters can overestimate arterial oxygen saturation in some patients, including people with darker skin pigmentation. A good signal cannot resolve every source of measurement bias. Interpret unexpected readings in clinical context.",
       "rationales": [
-        "Poor peripheral perfusion can make readings unreliable. Confirming sensor setup and signal at an appropriate site helps interpretation.",
-        "A reading without a stable signal may be unreliable. Document the circumstances and assess the patient.",
-        "Wakefulness alone does not establish adequate oxygenation.",
-        "A questionable reading should prompt assessment and verification rather than a delay."
+        "A steady reading can still overestimate arterial oxygen saturation. Assess and escalate based on the patient’s condition and seek appropriate confirmation when indicated.",
+        "A stable signal indicates a usable waveform. It does not exclude measurement bias or serious respiratory illness.",
+        "Accuracy varies by device and patient. There is no universal skin-tone correction factor.",
+        "A second device can help with troubleshooting but may share the same limitation and cannot conclusively rule out hypoxemia."
       ],
-      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 129",
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, pp. 129 and 217, Q835 and Q1498",
       "clinicalReferences": [
         {
-          "label": "FDA: Pulse oximeter accuracy and limitations",
-          "url": "https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters"
+          "label": "Health Canada: Pulse oximeters for health care providers",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medical-devices/pulse-oximeters/health-care-providers.html"
         }
       ],
-      "reference": "https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters"
+      "reference": "https://www.canada.ca/en/health-canada/services/drugs-medical-devices/pulse-oximeters/health-care-providers.html"
     },
     {
       "id": "nf-1529",
@@ -5032,6 +5032,390 @@
         }
       ],
       "reference": "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders"
+    },
+    {
+      "id": "nf-1545",
+      "number": 1545,
+      "title": "Question 1545",
+      "topic": "emergency",
+      "question": [
+        "A patient with a newly formed tracheostomy becomes distressed when the tube comes out during care. The patient has a patent upper airway documented in the bedside plan. What should the bedside nurse prioritize?",
+        [
+          "Replace the tube blindly before calling for help.",
+          "Call for emergency airway assistance and begin oxygenation according to the bedside tracheostomy plan.",
+          "Cover the stoma and leave to obtain a replacement tube.",
+          "Wait for pulse oximetry to confirm desaturation before responding."
+        ],
+        1,
+        "Immediate help and oxygenation are priorities. With a patent upper airway, the plan may direct oxygen to the face and stoma while trained responders secure the airway."
+      ],
+      "keyIdea": "In tracheostomy displacement, prioritize oxygenation and summon trained help. A newly formed tract can make unassisted reinsertion unsafe, so follow the bedside airway plan.",
+      "rationales": [
+        "A fresh tract can be difficult to identify. Blind replacement can create a false passage and delay oxygenation.",
+        "Immediate help and oxygenation are priorities. With a patent upper airway, the plan may direct oxygen to the face and stoma while trained responders secure the airway.",
+        "Do not leave a distressed patient unattended or obstruct a possible route for oxygenation.",
+        "Acute distress and tube displacement already indicate an airway emergency."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 40, Q192",
+      "clinicalReferences": [
+        {
+          "label": "NSW Agency for Clinical Innovation: Emergency tracheostomy management with a patent upper airway",
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0003/685308/ACI-Emergency-tracheostomy-management-patent-upper-airway-plan.pdf#page=1"
+        }
+      ],
+      "reference": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0003/685308/ACI-Emergency-tracheostomy-management-patent-upper-airway-plan.pdf#page=1"
+    },
+    {
+      "id": "nf-1546",
+      "number": 1546,
+      "title": "Question 1546",
+      "topic": "pediatric",
+      "question": [
+        "An otherwise well infant has a mild irritant rash over the surfaces normally in contact with a diaper. Which home-care advice is appropriate?",
+        [
+          "Clean the area with fragranced wipes at every change.",
+          "Scrub until all the previous layer of barrier cream is removed.",
+          "Change wet or soiled diapers promptly and apply a zinc oxide or petrolatum barrier.",
+          "Apply a potent topical steroid with each diaper change without review."
+        ],
+        2,
+        "Reducing prolonged moisture and protecting the skin from direct contact with urine and stool can help healing."
+      ],
+      "keyIdea": "For mild irritant diaper dermatitis, reduce moisture and friction and protect the skin with a barrier. A worsening, persistent or atypical rash needs reassessment.",
+      "rationales": [
+        "Fragrances can irritate the skin. Gentle cleaning with suitable unscented products or water is preferable.",
+        "Repeated scrubbing can injure already irritated skin.",
+        "Reducing prolonged moisture and protecting the skin from direct contact with urine and stool can help healing.",
+        "Potent steroids under an occlusive diaper can cause harm and should not be used without appropriate clinical direction."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 40, Q193",
+      "clinicalReferences": [
+        {
+          "label": "American Academy of Dermatology: Diaper rash care",
+          "url": "https://www.aad.org/public/everyday-care/itchy-skin/rash/treat-diaper-rash"
+        }
+      ],
+      "reference": "https://www.aad.org/public/everyday-care/itchy-skin/rash/treat-diaper-rash"
+    },
+    {
+      "id": "nf-1547",
+      "number": 1547,
+      "title": "Question 1547",
+      "topic": "assessment",
+      "question": [
+        "An adult with deeply pigmented skin develops new breathlessness. While obtaining urgent observations, where should the nurse look for signs of central cyanosis?",
+        [
+          "Only the fingernails on a cold hand",
+          "Only the soles of the feet",
+          "Only the forehead under the room light",
+          "The tongue and oral mucosa, alongside urgent assessment of oxygenation."
+        ],
+        3,
+        "Central cyanosis may be visible on the tongue, gums or oral mucosa. Inspection is one component of urgent respiratory assessment."
+      ],
+      "keyIdea": "Central cyanosis can be easier to see on oral mucosa, particularly in deeply pigmented skin. Color alone does not establish or exclude hypoxemia.",
+      "rationales": [
+        "Cold extremities may change color because of peripheral vasoconstriction. Inspect central sites too.",
+        "The soles are a peripheral site and can be affected by local perfusion.",
+        "Changes can be subtle on pigmented skin and should not be assessed at that site alone.",
+        "Central cyanosis may be visible on the tongue, gums or oral mucosa. Inspection is one component of urgent respiratory assessment."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 154, Q1025",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Blue or grey skin or lips (cyanosis)",
+          "url": "https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/"
+    },
+    {
+      "id": "nf-1548",
+      "number": 1548,
+      "title": "Question 1548",
+      "topic": "medical",
+      "question": [
+        "A stable patient with a working left-arm arteriovenous fistula comes to an outpatient appointment. Both arms are otherwise suitable for a cuff. How should the nurse obtain a routine blood pressure?",
+        [
+          "Measure it on the right arm and note that the left arm is the dialysis access arm.",
+          "Use the left arm with a smaller cuff to avoid covering the fistula.",
+          "Use the access arm if the thrill is normal before inflation.",
+          "Alternate arms at every measurement, including the access arm."
+        ],
+        0,
+        "Use the arm without the fistula whenever possible to protect the dialysis access."
+      ],
+      "keyIdea": "Protect the hemodialysis access by avoiding routine blood pressure cuffs, venipuncture and IV insertion in that arm when alternatives are available.",
+      "rationales": [
+        "Use the arm without the fistula whenever possible to protect the dialysis access.",
+        "A smaller cuff can distort the reading and still compress the access arm.",
+        "A normal thrill does not make routine cuff compression of the access arm appropriate.",
+        "Routine measurements should avoid the access arm when a suitable alternative is available."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 41",
+      "clinicalReferences": [
+        {
+          "label": "National Kidney Foundation: Hemodialysis access",
+          "url": "https://www.kidney.org/kidney-topics/hemodialysis-access?page=0"
+        }
+      ],
+      "reference": "https://www.kidney.org/kidney-topics/hemodialysis-access?page=0"
+    },
+    {
+      "id": "nf-1549",
+      "number": 1549,
+      "title": "Question 1549",
+      "topic": "community",
+      "question": [
+        "A hospital patient has disseminated herpes zoster with lesions beyond a single dermatome. Under CDC guidance, which precautions are indicated?",
+        [
+          "Standard Precautions with covered lesions alone.",
+          "Airborne and Contact Precautions, in addition to Standard Precautions.",
+          "Droplet Precautions alone.",
+          "Contact Precautions alone."
+        ],
+        1,
+        "Disseminated zoster warrants both Airborne and Contact Precautions because of the possible transmission routes."
+      ],
+      "keyIdea": "Distinguish disseminated herpes zoster from localized disease when selecting precautions. Under CDC guidance, disseminated disease requires both airborne and contact measures.",
+      "rationales": [
+        "This is insufficient for disseminated herpes zoster.",
+        "Disseminated zoster warrants both Airborne and Contact Precautions because of the possible transmission routes.",
+        "The recommended precautions for disseminated disease include airborne and contact measures rather than droplet measures alone.",
+        "Contact Precautions address spread by touch but are insufficient by themselves for disseminated zoster."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 58",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Isolation precautions by condition",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+    },
+    {
+      "id": "nf-1550",
+      "number": 1550,
+      "title": "Question 1550",
+      "topic": "medical",
+      "question": [
+        "The day after a femoral shaft fracture, an adult develops new hypoxemia, confusion and a fine petechial rash over the upper chest. Which complication should the nurse suspect while arranging urgent assessment?",
+        [
+          "An isolated deep vein thrombosis of the injured leg",
+          "A localized skin reaction to adhesive",
+          "Fat embolism syndrome",
+          "An uncomplicated healing fracture"
+        ],
+        2,
+        "The combination of respiratory compromise, neurological change and petechiae after a long-bone fracture raises concern for fat embolism syndrome."
+      ],
+      "keyIdea": "After a long-bone injury, respiratory deterioration with neurological change and petechiae suggests fat embolism syndrome. The findings warrant urgent assessment for this and other causes.",
+      "rationales": [
+        "Deep vein thrombosis alone does not explain this pattern of respiratory, neurological and skin findings.",
+        "An adhesive reaction does not account for the new hypoxemia and confusion.",
+        "The combination of respiratory compromise, neurological change and petechiae after a long-bone fracture raises concern for fat embolism syndrome.",
+        "New hypoxemia and confusion are urgent complications and are not expected signs of healing."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, pp. 73–74",
+      "clinicalReferences": [
+        {
+          "label": "College of Intensive Care Medicine: Fat embolism syndrome",
+          "url": "https://cicm.org.au/common/Uploaded%20files/Assets/Training%20and%20Education/General%20and%20Paediatric%20Intensive%20Care/Assessments%20and%20Examination/Second%20Part%20Examination/2015-2019/TE-SP2-AUGOCT2018-Exam-Report-Final_1.pdf#page=24"
+        }
+      ],
+      "reference": "https://cicm.org.au/common/Uploaded%20files/Assets/Training%20and%20Education/General%20and%20Paediatric%20Intensive%20Care/Assessments%20and%20Examination/Second%20Part%20Examination/2015-2019/TE-SP2-AUGOCT2018-Exam-Report-Final_1.pdf#page=24"
+    },
+    {
+      "id": "nf-1551",
+      "number": 1551,
+      "title": "Question 1551",
+      "topic": "emergency",
+      "question": [
+        "In a burn-resuscitation exercise, an adult weighs 75 kg and has partial-thickness or deeper burns over 24% of total body surface area. The team's protocol gives an initial 24-hour estimate of 2 mL × kg × %TBSA. What is the estimated volume?",
+        [
+          "1,800 mL",
+          "3,000 mL",
+          "7,200 mL",
+          "3,600 mL"
+        ],
+        3,
+        "Calculate 2 × 75 × 24 to obtain 3,600 mL. This is an initial estimate, with actual therapy adjusted by the burn team."
+      ],
+      "keyIdea": "A burn fluid formula gives a starting estimate. Use the burn size and factor supplied by the protocol, and adjust clinical therapy according to the patient's response and burn-team guidance.",
+      "rationales": [
+        "This uses only 1 mL per kg per percentage point instead of the stated factor of 2.",
+        "This uses a burn size of 20% rather than the stated 24%.",
+        "This applies a factor of 4 rather than the factor of 2 specified by the exercise.",
+        "Calculate 2 × 75 × 24 to obtain 3,600 mL. This is an initial estimate, with actual therapy adjusted by the burn team."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 147, Q974",
+      "clinicalReferences": [
+        {
+          "label": "American Burn Association: Clinical practice guideline on burn shock resuscitation",
+          "url": "https://academic.oup.com/jbcr/article/45/3/565/7458089"
+        }
+      ],
+      "reference": "https://academic.oup.com/jbcr/article/45/3/565/7458089"
+    },
+    {
+      "id": "nf-1552",
+      "number": 1552,
+      "title": "Question 1552",
+      "topic": "leadership",
+      "question": [
+        "A patient asks whether a new test result is conclusive. The nurse explains what it shows, states what is still uncertain and arranges a discussion with the clinician. Which ethical principle does this response most directly illustrate?",
+        [
+          "Veracity",
+          "Justice",
+          "Fidelity",
+          "Confidentiality"
+        ],
+        0,
+        "Veracity means communicating honestly, including being clear about uncertainty."
+      ],
+      "keyIdea": "Veracity involves explaining what is known and what is uncertain in language the patient can understand. Seek help when a question exceeds your scope.",
+      "rationales": [
+        "Veracity means communicating honestly, including being clear about uncertainty.",
+        "Justice concerns fairness and equitable treatment. The distinctive behavior here is truthful communication.",
+        "Fidelity concerns keeping commitments. The clearest feature here is the honest explanation of the result.",
+        "Confidentiality concerns protecting information from unauthorized disclosure. This example focuses on communicating honestly with the patient."
+      ],
+      "pdfSource": "الإدارة_والبحث_بالمختصر_المفيد_هدية_Master_Review.pdf, p. 8",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Clinical Nursing Skills: Principles of nursing practice",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/1-1-principles-of-nursing-practice"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/1-1-principles-of-nursing-practice"
+    },
+    {
+      "id": "nf-1553",
+      "number": 1553,
+      "title": "Question 1553",
+      "topic": "leadership",
+      "question": [
+        "A team plans to compare a structured medication handover with routine practice. Which statement is a testable research hypothesis?",
+        [
+          "Medication handovers should always be taken seriously.",
+          "Units using the structured handover will have fewer undocumented doses per 100 transfers than units using routine practice.",
+          "Data will be collected from three units on weekdays.",
+          "Medication safety is an important topic for nursing research."
+        ],
+        1,
+        "The comparison and outcome are defined so the prediction can be tested with data."
+      ],
+      "keyIdea": "A testable research hypothesis predicts a relationship or difference that data could support or contradict. Define the groups or variables and the measurable outcome.",
+      "rationales": [
+        "This expresses a professional value rather than a measurable prediction.",
+        "The comparison and outcome are defined so the prediction can be tested with data.",
+        "This describes a collection procedure without predicting an outcome or relationship.",
+        "This identifies a broad topic rather than a testable prediction."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 193, Q1321",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Psychology: Testable hypotheses",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-1-why-is-research-important"
+        }
+      ],
+      "reference": "https://openstax.org/books/psychology-2e/pages/2-1-why-is-research-important"
+    },
+    {
+      "id": "nf-1554",
+      "number": 1554,
+      "title": "Question 1554",
+      "topic": "maternity",
+      "question": [
+        "During a post-circumcision observation, a nurse finds a newborn has fresh blood that continues to accumulate in the diaper rather than a few small spots. What is the priority?",
+        [
+          "Document the observation and reassess at the next routine diaper change.",
+          "Treat the blood as a normal yellow healing film.",
+          "Assess the newborn and bleeding site promptly, and seek immediate clinical assistance per protocol.",
+          "Remove any adherent clot to inspect the entire wound before seeking help."
+        ],
+        2,
+        "Ongoing bleeding is a post-procedure complication. Prompt assessment and escalation allow bleeding control and monitoring."
+      ],
+      "keyIdea": "A few drops may occur after circumcision. Persistent or increasing bleeding requires prompt assessment, monitoring and management under the neonatal protocol.",
+      "rationales": [
+        "Persistent or increasing bleeding warrants immediate evaluation.",
+        "Fresh red blood is different from the thin yellowish coating that can occur in normal healing.",
+        "Ongoing bleeding is a post-procedure complication. Prompt assessment and escalation allow bleeding control and monitoring.",
+        "Removing an adherent clot can worsen bleeding and should not delay escalation."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 154, Q1026",
+      "clinicalReferences": [
+        {
+          "label": "Stanford Medicine Newborn Nursery: Circumcision complications",
+          "url": "https://med.stanford.edu/newborns/professional-education/circumcision/complications.html"
+        }
+      ],
+      "reference": "https://med.stanford.edu/newborns/professional-education/circumcision/complications.html"
+    },
+    {
+      "id": "nf-1555",
+      "number": 1555,
+      "title": "Question 1555",
+      "topic": "leadership",
+      "question": [
+        "A capable adult explicitly refuses a nonemergency injection. A clinician understands that refusal but intentionally gives the injection anyway. In standard U.S. nursing legal terminology, what tort does this illustrate?",
+        [
+          "Assault as a threat without contact",
+          "False imprisonment",
+          "Defamation",
+          "Battery through intentional contact without consent"
+        ],
+        3,
+        "The clinician knowingly performed physical contact after an explicit refusal in a situation without emergency justification."
+      ],
+      "keyIdea": "A capable patient can decline a nonemergency intervention. In U.S. nursing legal terminology, intentional unauthorized contact can constitute battery.",
+      "rationales": [
+        "Assault can involve an apprehension of harmful contact. The injection involves completed contact.",
+        "False imprisonment involves unlawfully restricting freedom of movement, which the scenario does not describe.",
+        "Defamation concerns certain false statements that harm a person's reputation.",
+        "The clinician knowingly performed physical contact after an explicit refusal in a situation without emergency justification."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 109, Q522",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Fundamentals of Nursing: Legal dimensions of care",
+          "url": "https://openstax.org/books/fundamentals-nursing/pages/16-3-legal-dimensions-of-care"
+        }
+      ],
+      "reference": "https://openstax.org/books/fundamentals-nursing/pages/16-3-legal-dimensions-of-care"
+    },
+    {
+      "id": "nf-1556",
+      "number": 1556,
+      "title": "Question 1556",
+      "topic": "medical",
+      "question": [
+        "An adult being evaluated for diabetic ketoacidosis has a pattern of sustained deep, rapid breaths. Which explanation best describes the purpose of this pattern?",
+        [
+          "Respiratory compensation for metabolic acidosis by lowering PaCO₂.",
+          "Respiratory depression from excess insulin.",
+          "Compensation for primary metabolic alkalosis by lowering PaCO₂.",
+          "Normal breathing because the respiratory rate is the only abnormal sign."
+        ],
+        0,
+        "Deep ventilation increases carbon dioxide removal and partially offsets the metabolic acidemia."
+      ],
+      "keyIdea": "Kussmaul breathing involves deep ventilation in severe metabolic acidosis. It lowers carbon dioxide while the underlying metabolic problem still requires urgent treatment.",
+      "rationales": [
+        "Deep ventilation increases carbon dioxide removal and partially offsets the metabolic acidemia.",
+        "Respiratory depression would reduce ventilation rather than produce sustained deep rapid breathing.",
+        "Lowering PaCO₂ would aggravate alkalemia. The described pattern fits metabolic acidosis.",
+        "Marked depth and rate changes in this context warrant urgent assessment and are not a normal breathing pattern."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 64",
+      "clinicalReferences": [
+        {
+          "label": "ADA and partner societies: Hyperglycemic crises in adults with diabetes",
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+        }
+      ],
+      "reference": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
