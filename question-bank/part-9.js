@@ -4392,6 +4392,646 @@
         }
       ],
       "reference": "https://www.aorn.org/docs/globalsurgicalconferenceexpolibraries/expo-2023/digital-bag/AORN-Positioning-Pocket-Card-042723.pdf#page=2"
+    },
+    {
+      "id": "nf-1525",
+      "number": 1525,
+      "title": "Question 1525",
+      "topic": "cardiac",
+      "question": [
+        "A nurse is practicing how to estimate mean arterial pressure from a stable adult's cuff blood pressure of 108/66 mmHg. Using the approximation (systolic pressure + 2 × diastolic pressure) ÷ 3, what is the estimate?",
+        [
+          "42 mmHg",
+          "80 mmHg",
+          "87 mmHg",
+          "108 mmHg"
+        ],
+        1,
+        "Add 108 to twice 66, then divide 240 by 3 to obtain 80 mmHg."
+      ],
+      "keyIdea": "Mean arterial pressure estimates the average pressure across a cardiac cycle. The cuff-based formula is an approximation and is not a direct measurement of tissue perfusion.",
+      "rationales": [
+        "This is the difference between systolic and diastolic pressures, called pulse pressure.",
+        "Add 108 to twice 66, then divide 240 by 3 to obtain 80 mmHg.",
+        "This is the simple average of the two values. The stated approximation weights diastolic pressure twice.",
+        "This is the systolic pressure, which describes the peak rather than the average pressure."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 149, Q993",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Blood pressure measurement and mean arterial pressure",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK482189/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK482189/"
+    },
+    {
+      "id": "nf-1526",
+      "number": 1526,
+      "title": "Question 1526",
+      "topic": "assessment",
+      "question": [
+        "While evaluating possible hypocalcemia, the team notices involuntary flexion at the wrist and knuckles after a blood pressure cuff has been inflated. Which sign is being described?",
+        [
+          "Chvostek sign",
+          "Babinski sign",
+          "Trousseau sign",
+          "Romberg sign"
+        ],
+        2,
+        "Cuff-induced carpal spasm is Trousseau sign and is consistent with increased neuromuscular excitability."
+      ],
+      "keyIdea": "Trousseau sign describes carpal spasm associated with cuff inflation. Interpret it alongside symptoms and laboratory results, including calcium when indicated.",
+      "rationales": [
+        "Chvostek sign is a facial twitch after tapping over the facial nerve, rather than hand spasm after cuff inflation.",
+        "Babinski sign is assessed by stimulating the sole of the foot and observing the toes.",
+        "Cuff-induced carpal spasm is Trousseau sign and is consistent with increased neuromuscular excitability.",
+        "Romberg testing assesses postural stability, usually by comparing stance with eyes open and closed."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 19, Q79–Q81",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Trousseau sign",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK557832/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK557832/"
+    },
+    {
+      "id": "nf-1527",
+      "number": 1527,
+      "title": "Question 1527",
+      "topic": "assessment",
+      "question": [
+        "One day after a lumbar puncture, a patient reports a new headache that rapidly worsens when sitting upright and improves on lying flat. Which complication should the nurse report as a possibility?",
+        [
+          "Tension-type headache",
+          "Bacterial meningitis confirmed by the headache",
+          "Typical puncture-site soreness",
+          "Post-dural puncture headache"
+        ],
+        3,
+        "An orthostatic headache occurring after dural puncture is characteristic of this complication and should be assessed."
+      ],
+      "keyIdea": "After a dural puncture, a new headache that worsens upright and improves when lying down suggests a post-dural puncture headache. Atypical features or red flags warrant investigation for other causes.",
+      "rationales": [
+        "The close timing after dural puncture and pronounced positional pattern point toward another possibility.",
+        "Headache alone does not establish meningitis. Fever, focal symptoms or other warning signs require further assessment.",
+        "Puncture-site soreness would primarily affect the back rather than cause a distinctly positional headache.",
+        "An orthostatic headache occurring after dural puncture is characteristic of this complication and should be assessed."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 177, Q1192",
+      "clinicalReferences": [
+        {
+          "label": "American Society of Anesthesiologists: Post-dural puncture headache",
+          "url": "https://www.asahq.org/standards-and-practice-parameters/statement-on-post-dural-puncture-headache-management"
+        }
+      ],
+      "reference": "https://www.asahq.org/standards-and-practice-parameters/statement-on-post-dural-puncture-headache-management"
+    },
+    {
+      "id": "nf-1528",
+      "number": 1528,
+      "title": "Question 1528",
+      "topic": "assessment",
+      "question": [
+        "A patient has cold fingers and a pulse oximeter intermittently reports a low value with no stable pulse signal. The nurse is assessing breathing and circulation. What action can improve confidence in the reading without delaying assessment?",
+        [
+          "Check probe position and signal quality, and use an approved better-perfused site if needed.",
+          "Enter the lowest displayed value as confirmed saturation without comment.",
+          "Assume oxygenation is adequate because the patient is awake.",
+          "Switch off monitoring and wait for the patient to report worsening symptoms."
+        ],
+        0,
+        "Poor peripheral perfusion can make readings unreliable. Confirming sensor setup and signal at an appropriate site helps interpretation."
+      ],
+      "keyIdea": "Cold skin and poor circulation can affect pulse oximetry. Interpret the reading with the signal quality and clinical assessment, and confirm it by an appropriate method when needed.",
+      "rationales": [
+        "Poor peripheral perfusion can make readings unreliable. Confirming sensor setup and signal at an appropriate site helps interpretation.",
+        "A reading without a stable signal may be unreliable. Document the circumstances and assess the patient.",
+        "Wakefulness alone does not establish adequate oxygenation.",
+        "A questionable reading should prompt assessment and verification rather than a delay."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 129",
+      "clinicalReferences": [
+        {
+          "label": "FDA: Pulse oximeter accuracy and limitations",
+          "url": "https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters"
+        }
+      ],
+      "reference": "https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters"
+    },
+    {
+      "id": "nf-1529",
+      "number": 1529,
+      "title": "Question 1529",
+      "topic": "mental",
+      "question": [
+        "A patient with obsessive-compulsive disorder repeatedly checks a door lock after intrusive fears of a break-in. They explain that checking makes the distress ease for a few minutes before it returns. What function is the checking serving?",
+        [
+          "Seeking lasting enjoyment",
+          "Temporarily reducing anxiety associated with the intrusive thought",
+          "Confirming that the feared event is happening now",
+          "Correcting a loss of memory for how to operate the lock"
+        ],
+        1,
+        "This short relief can reinforce repeating the checking ritual when the fear returns."
+      ],
+      "keyIdea": "Obsessions are intrusive, distressing thoughts, urges or images. Compulsions are repeated behaviors or mental acts often performed for brief relief from associated distress.",
+      "rationales": [
+        "The patient describes a brief reduction in distress, which differs from lasting enjoyment.",
+        "This short relief can reinforce repeating the checking ritual when the fear returns.",
+        "Checking is a response to the fear. It does not establish that a break-in is occurring.",
+        "The concern is the intrusive fear and repetitive checking, with no evidence of lost practical skills."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 127, Q820",
+      "clinicalReferences": [
+        {
+          "label": "NIH: Obsessive-compulsive disorder",
+          "url": "https://health.nih.gov/health-topics-a-z/ocd"
+        }
+      ],
+      "reference": "https://health.nih.gov/health-topics-a-z/ocd"
+    },
+    {
+      "id": "nf-1530",
+      "number": 1530,
+      "title": "Question 1530",
+      "topic": "maternity",
+      "question": [
+        "During routine prenatal education, a pregnant patient asks which meal needs a change to reduce the risk of foodborne infection. Which example should the nurse identify?",
+        [
+          "Thoroughly cooked chicken with washed vegetables",
+          "Pasteurized yogurt stored as directed",
+          "Beef tartare prepared with raw minced beef",
+          "Fully cooked salmon from a lower-mercury fish category"
+        ],
+        2,
+        "Raw minced meat can contain harmful organisms. A thoroughly cooked meal is a safer choice in pregnancy."
+      ],
+      "keyIdea": "In pregnancy, choose thoroughly cooked meat and poultry and follow food-safety guidance on washing, storage and separation of raw and cooked foods.",
+      "rationales": [
+        "Cooking the chicken thoroughly and washing the vegetables reduce foodborne risk.",
+        "Pasteurization reduces risks associated with unpasteurized dairy.",
+        "Raw minced meat can contain harmful organisms. A thoroughly cooked meal is a safer choice in pregnancy.",
+        "Properly cooked lower-mercury fish is an appropriate choice within current pregnancy guidance."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 206, Q1431",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Safer food choices for pregnant women",
+          "url": "https://www.cdc.gov/food-safety/foods/pregnant-women.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/food-safety/foods/pregnant-women.html"
+    },
+    {
+      "id": "nf-1531",
+      "number": 1531,
+      "title": "Question 1531",
+      "topic": "maternity",
+      "question": [
+        "The obstetric team prescribes short-term tocolysis for an eligible patient with preterm labor. Which purpose best explains this intervention?",
+        [
+          "It replaces antenatal corticosteroids for fetal lung maturation.",
+          "It induces delivery by increasing uterine contraction strength.",
+          "It rules out infection as the cause of the contractions.",
+          "It can delay birth briefly to allow other time-sensitive care when appropriate."
+        ],
+        3,
+        "A short delay can allow antenatal corticosteroid administration or transfer to an appropriate neonatal center when suitable."
+      ],
+      "keyIdea": "Tocolysis is intended to gain time in selected cases of preterm labor. Its use depends on the clinical circumstances and whether delaying birth is appropriate.",
+      "rationales": [
+        "Tocolysis can create time for corticosteroid treatment. The interventions have different functions.",
+        "Tocolytic drugs suppress uterine contractions rather than stimulate them.",
+        "The response to a tocolytic does not diagnose or exclude infection.",
+        "A short delay can allow antenatal corticosteroid administration or transfer to an appropriate neonatal center when suitable."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 211, Q1468",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG25: Preterm labour and birth",
+          "url": "https://www.nice.org.uk/guidance/ng25/chapter/Recommendations#tocolysis"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng25/chapter/Recommendations#tocolysis"
+    },
+    {
+      "id": "nf-1532",
+      "number": 1532,
+      "title": "Question 1532",
+      "topic": "maternity",
+      "question": [
+        "An antenatal transvaginal ultrasound report describes a placental edge 12 mm from the internal cervical opening, with no placental tissue covering it. Under the report's 20 mm threshold, which term fits?",
+        [
+          "Low-lying placenta",
+          "Placenta previa",
+          "Placental abruption",
+          "Placenta accreta spectrum"
+        ],
+        0,
+        "The placental edge is within 20 mm of the internal os without covering it."
+      ],
+      "keyIdea": "A low-lying placenta is close to the internal os without covering it. Placenta previa covers the os. Use the ultrasound measurement and the applicable reporting threshold.",
+      "rationales": [
+        "The placental edge is within 20 mm of the internal os without covering it.",
+        "Placenta previa describes placental tissue covering the internal os.",
+        "Abruption is premature separation of the placenta, which is not described by the measured edge distance.",
+        "Accreta spectrum concerns abnormal placental attachment or invasion and is not determined by proximity to the os."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 5",
+      "clinicalReferences": [
+        {
+          "label": "RCOG Green-top Guideline No. 27a: Placenta praevia and placenta accreta",
+          "url": "https://www.rcog.org.uk/media/r1cpqapm/bjog-2018-jauniaux-placenta-praevia-and-placenta-accreta-diagnos.pdf#page=2"
+        }
+      ],
+      "reference": "https://www.rcog.org.uk/media/r1cpqapm/bjog-2018-jauniaux-placenta-praevia-and-placenta-accreta-diagnos.pdf#page=2"
+    },
+    {
+      "id": "nf-1533",
+      "number": 1533,
+      "title": "Question 1533",
+      "topic": "maternity",
+      "question": [
+        "During labor, intermittent variable fetal heart rate decelerations have no concerning characteristics. Baseline and variability are unchanged, and the patient is not receiving oxytocin. Under NICE guidance, which supportive action is appropriate?",
+        [
+          "Start routine oxygen despite normal maternal oxygen saturation.",
+          "Support the patient to change position or mobilize, and continue monitoring.",
+          "Stop a presumed oxytocin infusion without checking the medication record.",
+          "Arrange emergency birth based solely on this isolated tracing feature."
+        ],
+        1,
+        "Position changes or mobilization are appropriate supportive measures for this pattern under NICE guidance."
+      ],
+      "keyIdea": "Variable decelerations without concerning features can be managed initially with supportive measures and observation. Reassess the tracing and clinical context if the features change.",
+      "rationales": [
+        "Oxygen is not routinely used solely for these decelerations in a patient without maternal hypoxia.",
+        "Position changes or mobilization are appropriate supportive measures for this pattern under NICE guidance.",
+        "The patient is not receiving oxytocin, so there is no such infusion to stop.",
+        "The described pattern alone does not establish the need for emergency birth."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 17, Q7",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG229: Fetal monitoring in labour",
+          "url": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations"
+    },
+    {
+      "id": "nf-1534",
+      "number": 1534,
+      "title": "Question 1534",
+      "topic": "maternity",
+      "question": [
+        "In a neonatal intensive care unit, the team has prescribed surfactant for respiratory distress syndrome in a preterm infant. What route delivers the medicine to the intended site?",
+        [
+          "Intravenous infusion",
+          "Intramuscular injection",
+          "Intratracheal administration using the neonatal team's selected airway technique",
+          "Oral administration into the stomach"
+        ],
+        2,
+        "Surfactant is delivered into the trachea by a technique appropriate to the infant's respiratory support and the unit's protocol."
+      ],
+      "keyIdea": "Neonatal surfactant replacement acts within the lungs. The neonatal team chooses the airway delivery technique according to the infant's condition and local protocol.",
+      "rationales": [
+        "An intravenous infusion delivers medicine to the bloodstream rather than directly to the airways.",
+        "An intramuscular injection is not a delivery route for neonatal surfactant.",
+        "Surfactant is delivered into the trachea by a technique appropriate to the infant's respiratory support and the unit's protocol.",
+        "Oral administration does not deliver surfactant to the lung air spaces."
+      ],
+      "pdfSource": "Pediatric 2.pdf, p. 8",
+      "clinicalReferences": [
+        {
+          "label": "Canadian Paediatric Society: Surfactant replacement therapy in neonates",
+          "url": "https://cps.ca/en/documents/position/guidelines-for-surfactant-replacement-therapy-in-neonates"
+        }
+      ],
+      "reference": "https://cps.ca/en/documents/position/guidelines-for-surfactant-replacement-therapy-in-neonates"
+    },
+    {
+      "id": "nf-1535",
+      "number": 1535,
+      "title": "Question 1535",
+      "topic": "pediatric",
+      "question": [
+        "During an Adams forward-bend screening examination, the nurse observes that one side of an adolescent's rib cage is more prominent than the other. What is the most appropriate interpretation?",
+        [
+          "This is a confirmed measurement of the spinal curve angle.",
+          "This is a normal finding that rules out scoliosis.",
+          "This shows that the patient has a leg fracture.",
+          "This is a screening finding that can warrant further evaluation for scoliosis."
+        ],
+        3,
+        "The forward-bend test makes rotational trunk asymmetry visible. An abnormal screen is followed up according to the local pathway."
+      ],
+      "keyIdea": "The Adams test screens for trunk asymmetry, including rib or flank prominence. It helps decide whether further assessment is appropriate.",
+      "rationales": [
+        "The screening observation does not measure a Cobb angle. That measurement is made from imaging when indicated.",
+        "Trunk asymmetry during forward bending may warrant further assessment.",
+        "An asymmetric rib prominence during this test does not establish a fracture.",
+        "The forward-bend test makes rotational trunk asymmetry visible. An abnormal screen is followed up according to the local pathway."
+      ],
+      "pdfSource": "3-4PEDIATRIC,SNLE_KSA.pdf, p. 13, Q57",
+      "clinicalReferences": [
+        {
+          "label": "Scoliosis Research Society: Diagnosis and screening of scoliosis",
+          "url": "https://etext.srs.org/patients-and-families/common-questions-and-glossary/frequently-asked-questions/diagnosis--screening-of-scoliosis"
+        }
+      ],
+      "reference": "https://etext.srs.org/patients-and-families/common-questions-and-glossary/frequently-asked-questions/diagnosis--screening-of-scoliosis"
+    },
+    {
+      "id": "nf-1536",
+      "number": 1536,
+      "title": "Question 1536",
+      "topic": "community",
+      "question": [
+        "In a teaching chart for one district, childhood vaccine coverage increases from 60% to 90% over several years while deaths from the tracked disease decline from 20 to 5 per 100,000 children. Which conclusion is supported by those data alone?",
+        [
+          "Coverage rose while the death rate fell. The chart does not isolate the cause of the decline.",
+          "The figures show that deaths rose as coverage increased.",
+          "The chart identifies which individual children were protected by vaccination.",
+          "The chart proves that every change in mortality was due to vaccine coverage."
+        ],
+        0,
+        "The data show opposite time trends. Other changes during the same period could also influence mortality."
+      ],
+      "keyIdea": "Separate what a graph shows from what it can explain. Aggregate changes over time can suggest an association, while causal estimates require more evidence.",
+      "rationales": [
+        "The data show opposite time trends. Other changes during the same period could also influence mortality.",
+        "The death rate fell from 20 to 5 per 100,000.",
+        "The chart contains aggregate district measures rather than linked individual records.",
+        "The chart alone does not quantify what part of the change was attributable to vaccination."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 10",
+      "clinicalReferences": [
+        {
+          "label": "CDC Principles of Epidemiology: Presenting epidemiologic data",
+          "url": "https://stacks.cdc.gov/view/cdc/6914/cdc_6914_DS1.pdf#page=312"
+        }
+      ],
+      "reference": "https://stacks.cdc.gov/view/cdc/6914/cdc_6914_DS1.pdf#page=312"
+    },
+    {
+      "id": "nf-1537",
+      "number": 1537,
+      "title": "Question 1537",
+      "topic": "community",
+      "question": [
+        "A primary care team plans to improve access to preventive care in a rural area. Which action best demonstrates meaningful community participation?",
+        [
+          "Choose outreach hours internally and notify residents after the decision.",
+          "Ask residents to identify barriers and jointly choose and review outreach locations and hours.",
+          "Ask residents to attend an educational lecture without seeking feedback.",
+          "Measure only how many brochures the team distributed."
+        ],
+        1,
+        "Residents help set priorities, make decisions and evaluate how well the service works."
+      ],
+      "keyIdea": "Community engagement involves working with residents in decisions that affect their services. It can reveal barriers that are hard to see from service counts alone.",
+      "rationales": [
+        "This informs the community after the plan is already determined.",
+        "Residents help set priorities, make decisions and evaluate how well the service works.",
+        "Attendance alone does not give residents a role in planning or evaluating the service.",
+        "Brochure counts measure staff activity, not community participation in decisions."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 103, Q494",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Community engagement for quality health services",
+          "url": "https://www.who.int/publications/m/item/community-engagement-for-quality--people-centred-health-services"
+        }
+      ],
+      "reference": "https://www.who.int/publications/m/item/community-engagement-for-quality--people-centred-health-services"
+    },
+    {
+      "id": "nf-1538",
+      "number": 1538,
+      "title": "Question 1538",
+      "topic": "community",
+      "question": [
+        "Staff on a ward repeatedly move dependent patients between beds and stretchers while bending and twisting. Several staff report back pain. What type of occupational hazard is most directly described?",
+        [
+          "Chemical hazard",
+          "Biological hazard",
+          "Ergonomic hazard",
+          "Ionizing radiation hazard"
+        ],
+        2,
+        "Repeated forceful handling and awkward posture can contribute to work-related musculoskeletal injury."
+      ],
+      "keyIdea": "Ergonomic hazards include awkward postures, forceful exertion and repetitive tasks. In health care, safe patient-handling planning and appropriate equipment help reduce exposure.",
+      "rationales": [
+        "The scenario describes force, repetition and awkward posture rather than exposure to a chemical agent.",
+        "No exposure to a potentially infectious organism or material is described.",
+        "Repeated forceful handling and awkward posture can contribute to work-related musculoskeletal injury.",
+        "No radiation source or procedure is described."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 15, Q63",
+      "clinicalReferences": [
+        {
+          "label": "OSHA: Work-related musculoskeletal disorders in hospitals",
+          "url": "https://www.osha.gov/etools/hospitals/emergency-department/work-related-musculoskeletal-disorders"
+        }
+      ],
+      "reference": "https://www.osha.gov/etools/hospitals/emergency-department/work-related-musculoskeletal-disorders"
+    },
+    {
+      "id": "nf-1539",
+      "number": 1539,
+      "title": "Question 1539",
+      "topic": "pharmacology",
+      "question": [
+        "A patient has used a topical nasal decongestant daily beyond the recommended duration. The nose now feels more blocked as each dose wears off. Which medication-related problem should the nurse consider?",
+        [
+          "An expected sign that the product must be used more frequently",
+          "A predictable loss of the ability to smell from a nasal fracture",
+          "Dependence on nasal saline irrigation",
+          "Rebound congestion from prolonged topical decongestant use"
+        ],
+        3,
+        "Overuse can cause worsening nasal congestion as the effect wears off. Review the product and discuss next steps with a qualified clinician."
+      ],
+      "keyIdea": "Topical nasal decongestants have product-specific duration limits. Worsening congestion with extended use should prompt review for rebound congestion and other causes.",
+      "rationales": [
+        "More frequent use can perpetuate worsening congestion associated with overuse.",
+        "A fracture is not established by the worsening symptoms after prolonged spray use.",
+        "The medicine described is a topical decongestant, not saline.",
+        "Overuse can cause worsening nasal congestion as the effect wears off. Review the product and discuss next steps with a qualified clinician."
+      ],
+      "pdfSource": "Medication administration SNLE.pdf, p. 24",
+      "clinicalReferences": [
+        {
+          "label": "Saudi Food and Drug Authority: Rebound congestion and nasal decongestant safety",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-09/RISKOF~1.PDF#page=2"
+        }
+      ],
+      "reference": "https://www.sfda.gov.sa/sites/default/files/2026-09/RISKOF~1.PDF#page=2"
+    },
+    {
+      "id": "nf-1540",
+      "number": 1540,
+      "title": "Question 1540",
+      "topic": "pharmacology",
+      "question": [
+        "The nurse is administering prescribed ear drops to an adult. How should the pinna be moved to help straighten the external auditory canal?",
+        [
+          "Gently upward and backward.",
+          "Downward and backward.",
+          "Upward and forward.",
+          "Pulling it straight outward with force."
+        ],
+        0,
+        "For an adult, gently pulling the pinna up and back helps straighten the canal for instillation."
+      ],
+      "keyIdea": "For adult ear-drop administration, gently move the outer ear up and back. Use the appropriate age-specific technique and keep the dropper tip clear of the ear.",
+      "rationales": [
+        "For an adult, gently pulling the pinna up and back helps straighten the canal for instillation.",
+        "The down-and-back approach is used for younger children according to the applicable technique.",
+        "This direction is not the standard adult maneuver for straightening the canal.",
+        "Forceful traction is unnecessary and can cause discomfort or injury."
+      ],
+      "pdfSource": "Medication administration SNLE.pdf, p. 23",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Clinical Nursing Skills: Administering ear medications",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-2-administering-ear-medications"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/14-2-administering-ear-medications"
+    },
+    {
+      "id": "nf-1541",
+      "number": 1541,
+      "title": "Question 1541",
+      "topic": "maternity",
+      "question": [
+        "A nurse is documenting a postpartum perineal repair using REEDA and inspects whether the wound edges meet. Which element of the assessment is being documented?",
+        [
+          "Ecchymosis",
+          "Approximation",
+          "Edema",
+          "Discharge"
+        ],
+        1,
+        "Approximation describes whether the wound edges are together or separated."
+      ],
+      "keyIdea": "REEDA records redness, edema, ecchymosis, discharge and approximation. Approximation describes the alignment of the wound edges.",
+      "rationales": [
+        "Ecchymosis describes bruising of the tissue.",
+        "Approximation describes whether the wound edges are together or separated.",
+        "Edema describes tissue swelling, not how the wound edges meet.",
+        "Discharge describes drainage from the repair."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, p. 22",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Maternal Newborn Nursing: Postpartum assessment",
+          "url": "https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period"
+        }
+      ],
+      "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period"
+    },
+    {
+      "id": "nf-1542",
+      "number": 1542,
+      "title": "Question 1542",
+      "topic": "community",
+      "question": [
+        "A family asks why public health advice recommends considering home radon testing even when nobody in the household smokes. Which explanation is appropriate?",
+        [
+          "Radon exposure can be confirmed by noticing a strong odor indoors.",
+          "Radon affects lung cancer risk only in households that contain cigarette smoke.",
+          "Long-term inhalation of radon can increase lung cancer risk in people who do not smoke.",
+          "Testing is advised mainly because radon commonly causes immediate fever."
+        ],
+        2,
+        "Indoor radon exposure can contribute to lung cancer risk even without tobacco exposure."
+      ],
+      "keyIdea": "Indoor radon can accumulate without an obvious smell or other warning. Long-term exposure increases lung cancer risk, including among nonsmokers.",
+      "rationales": [
+        "Radon cannot be reliably detected by smell, so testing is needed to measure indoor levels.",
+        "Smoking and radon together carry greater risk, but radon can also increase risk in people who do not smoke.",
+        "Indoor radon exposure can contribute to lung cancer risk even without tobacco exposure.",
+        "Radon is a long-term cancer risk rather than a common cause of acute fever."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 156, Q1046",
+      "clinicalReferences": [
+        {
+          "label": "National Cancer Institute: Radon and cancer",
+          "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/radon/radon-fact-sheet"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/radon/radon-fact-sheet"
+    },
+    {
+      "id": "nf-1543",
+      "number": 1543,
+      "title": "Question 1543",
+      "topic": "fundamentals",
+      "question": [
+        "A patient is being assessed for new abdominal discomfort. Which finding should the nurse document as subjective data?",
+        [
+          "A temperature of 38.2°C measured by the nurse.",
+          "A heart rate of 108/min recorded by the monitor.",
+          "Visible guarding during the examination.",
+          "The patient's statement that the pain feels sharp and worsens after meals."
+        ],
+        3,
+        "The patient's own description of the symptom is subjective data."
+      ],
+      "keyIdea": "Subjective data are what the patient or another person reports. Objective data are measured or observed findings. Both contribute to the nursing assessment.",
+      "rationales": [
+        "A measured temperature is objective data.",
+        "A monitor reading is an objective observation.",
+        "Guarding observed by the nurse is objective data.",
+        "The patient's own description of the symptom is subjective data."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 40, Q191",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Clinical Nursing Skills: Data collection and documentation",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation"
+    },
+    {
+      "id": "nf-1544",
+      "number": 1544,
+      "title": "Question 1544",
+      "topic": "respiratory",
+      "question": [
+        "An ABG shows pH 7.12, PaCO₂ 38 mmHg and HCO₃⁻ 12 mmol/L. Using Winter's formula for metabolic acidosis, expected PaCO₂ = 1.5 × HCO₃⁻ + 8 ± 2 mmHg. Which interpretation fits?",
+        [
+          "Metabolic acidosis with an additional respiratory acidosis.",
+          "Metabolic acidosis with the expected respiratory compensation.",
+          "Metabolic acidosis with an additional respiratory alkalosis.",
+          "Primary respiratory alkalosis with renal compensation."
+        ],
+        0,
+        "Expected PaCO₂ is 24–28 mmHg. The actual PaCO₂ of 38 mmHg is higher than expected, indicating an additional respiratory acidifying process."
+      ],
+      "keyIdea": "Judge respiratory compensation against the expected response for the measured bicarbonate. A PaCO₂ above that range suggests a concurrent respiratory acidosis.",
+      "rationales": [
+        "Expected PaCO₂ is 24–28 mmHg. The actual PaCO₂ of 38 mmHg is higher than expected, indicating an additional respiratory acidifying process.",
+        "The PaCO₂ is outside the expected compensatory range, even if it is within a usual laboratory reference interval.",
+        "An additional respiratory alkalosis would make PaCO₂ lower than the expected range.",
+        "The marked acidemia and reduced bicarbonate support a metabolic acidosis, with PaCO₂ higher than the predicted response."
+      ],
+      "pdfSource": "محاضرات (2).pdf, pp. 4–6",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual Professional Edition: Primary changes and compensations in acid-base disorders",
+          "url": "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
