@@ -8040,6 +8040,230 @@
         }
       ],
       "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d9caaab-d874-4cf1-b9fe-408452a18998"
+    },
+    {
+      "id": "nf-1639",
+      "number": 1639,
+      "title": "Question 1639",
+      "topic": "fundamentals",
+      "question": [
+        "An adult with a colostomy reports itching under the skin barrier. The nurse sees a moist red patch with small separate red spots just beyond its edge. Which problem should the nurse consider when assessing the skin and pouch fit?",
+        [
+          "Peristomal fungal rash, such as candidiasis",
+          "Ischemia of the stoma",
+          "Normal healing of the stoma",
+          "Adhesive injury confined to a narrow strip where the tape was pulled"
+        ],
+        0,
+        "An itchy rash with distinct satellite spots around the main red patch suggests a fungal cause. Moisture under the barrier can contribute."
+      ],
+      "keyIdea": "Assess both the skin pattern and the pouch seal when irritation develops around a stoma. An itchy rash with satellite spots suggests a fungal cause and should guide further assessment.",
+      "rationales": [
+        "An itchy rash with distinct satellite spots around the main red patch suggests a fungal cause. Moisture under the barrier can contribute.",
+        "Ischemia changes the appearance of the stoma tissue itself. This finding is on the surrounding skin.",
+        "An itchy rash spreading beyond the main patch is a skin complication to assess.",
+        "Adhesive stripping is more likely to follow the area where tape was removed. Separate satellite spots suggest a different cause."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 16, Q57",
+      "clinicalReferences": [
+        {
+          "label": "Wound, Ostomy and Continence Nurses Society: Peristomal skin assessment",
+          "url": "https://psag-consumer.wocn.org/index"
+        }
+      ],
+      "reference": "https://psag-consumer.wocn.org/index"
+    },
+    {
+      "id": "nf-1640",
+      "number": 1640,
+      "title": "Question 1640",
+      "topic": "nutrition",
+      "question": [
+        "An adult with diabetes has just started dextrose-containing parenteral nutrition. Which measurement should the nurse check at the scheduled early intervals to detect a metabolic effect of the infusion?",
+        [
+          "Serum albumin",
+          "Blood glucose",
+          "Body weight alone",
+          "Pulse oximetry"
+        ],
+        1,
+        "Parenteral dextrose can raise blood glucose, especially during initiation and in patients with diabetes. The monitoring schedule guides adjustments to the care plan."
+      ],
+      "keyIdea": "Parenteral nutrition delivers glucose directly into the bloodstream. Check blood glucose early and at protocol-defined intervals, especially when therapy starts or changes.",
+      "rationales": [
+        "Serum albumin does not track immediate tolerance of the glucose load.",
+        "Parenteral dextrose can raise blood glucose, especially during initiation and in patients with diabetes. The monitoring schedule guides adjustments to the care plan.",
+        "Weight helps assess fluid and nutrition trends but cannot detect early hyperglycemia.",
+        "Oxygen saturation helps assess breathing and does not directly measure the metabolic response to IV dextrose."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 99, Q624",
+      "clinicalReferences": [
+        {
+          "label": "NICE CG32: Laboratory monitoring during nutrition support",
+          "url": "https://www.nice.org.uk/guidance/cg32/resources/nutrition-support-for-adultsoral-nutrition-support-enteral-tube-feeding-and-parenteral-nutritionpdf-975383198917#page=20"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg32/resources/nutrition-support-for-adultsoral-nutrition-support-enteral-tube-feeding-and-parenteral-nutritionpdf-975383198917#page=20"
+    },
+    {
+      "id": "nf-1641",
+      "number": 1641,
+      "title": "Question 1641",
+      "topic": "fundamentals",
+      "question": [
+        "A newly inserted nasogastric feeding tube has not been used. No aspirate can be obtained after the steps allowed by the local protocol. Under NHS placement guidance, what should happen before any feed, water or medicine is given through the tube?",
+        [
+          "Inject air and proceed if a sound is heard over the stomach.",
+          "Start water slowly if the patient has no cough or breathing difficulty.",
+          "Arrange radiographic confirmation and wait until an authorized clinician documents the tube can be used.",
+          "Use the expected external tube length as the only placement check."
+        ],
+        2,
+        "When gastric aspirate pH cannot be checked, X-ray is the accepted confirmation method under this protocol. It must be interpreted and documented before use."
+      ],
+      "keyIdea": "Confirm a newly placed nasogastric tube before putting anything through it. If the approved aspirate pH check cannot be completed, use radiographic confirmation under the placement protocol.",
+      "rationales": [
+        "The air insufflation test cannot reliably distinguish gastric from airway placement.",
+        "A misplaced tube can cause no immediate symptoms. Water must also be withheld until placement is confirmed.",
+        "When gastric aspirate pH cannot be checked, X-ray is the accepted confirmation method under this protocol. It must be interpreted and documented before use.",
+        "External length helps detect movement after placement but does not establish where the tube tip is initially."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 176, Q1182",
+      "clinicalReferences": [
+        {
+          "label": "NHS England: Confirming initial placement of nasogastric tubes",
+          "url": "https://www.england.nhs.uk/2013/12/psa-ng-tube/"
+        }
+      ],
+      "reference": "https://www.england.nhs.uk/2013/12/psa-ng-tube/"
+    },
+    {
+      "id": "nf-1642",
+      "number": 1642,
+      "title": "Question 1642",
+      "topic": "medical",
+      "question": [
+        "On the first day after a mastectomy, the surgical plan allows gentle hand and wrist movement but limits shoulder elevation. Which exercise should the nurse reinforce?",
+        [
+          "Repeated overhead reaching with the operated-side arm",
+          "Wall climbing to increase shoulder elevation immediately",
+          "Holding the fingers tightly closed and keeping the wrist still throughout the day",
+          "Gently opening and closing the hand and moving the wrist on the operated side"
+        ],
+        3,
+        "These movements maintain mobility within the current restrictions."
+      ],
+      "keyIdea": "Early arm exercises after breast surgery depend on the operation and the care team's instructions. Gentle hand and wrist movements can begin when approved, with shoulder exercises added as restrictions are lifted.",
+      "rationales": [
+        "Overhead reaching exceeds the stated shoulder restriction.",
+        "This exercise should wait until the surgical or rehabilitation team clears that degree of shoulder movement.",
+        "Keeping the permitted joints still does not support hand and wrist mobility.",
+        "These movements maintain mobility within the current restrictions."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, p. 14, Q67",
+      "clinicalReferences": [
+        {
+          "label": "American Cancer Society: Exercising after breast cancer surgery",
+          "url": "https://www.cancer.org/cancer/types/breast-cancer/treatment/surgery-for-breast-cancer/exercises-after-breast-cancer-surgery.html"
+        }
+      ],
+      "reference": "https://www.cancer.org/cancer/types/breast-cancer/treatment/surgery-for-breast-cancer/exercises-after-breast-cancer-surgery.html"
+    },
+    {
+      "id": "nf-1643",
+      "number": 1643,
+      "title": "Question 1643",
+      "topic": "nutrition",
+      "question": [
+        "A malnourished adult is recovering from major abdominal surgery. The team has confirmed that the gastrointestinal tract cannot be used safely for nutrition during the recovery period. What explains the decision to consider parenteral nutrition?",
+        [
+          "It is the standard route after every major abdominal operation.",
+          "It can provide nutrients intravenously when oral or enteral nutrition is not feasible.",
+          "It is the preferred route whenever a patient has difficulty swallowing, even if the gut can safely be used.",
+          "It is limited to use during the first 24 hours after surgery."
+        ],
+        1,
+        "When the gastrointestinal tract is unsafe or unavailable for feeding, parenteral nutrition can provide nutrition without using it."
+      ],
+      "keyIdea": "Route selection depends on how safely and adequately the gastrointestinal tract can be used. Parenteral nutrition can support a person at nutritional risk when oral and enteral routes cannot meet their needs.",
+      "rationales": [
+        "The route depends on gastrointestinal function, safety and the ability to meet nutritional needs.",
+        "When the gastrointestinal tract is unsafe or unavailable for feeding, parenteral nutrition can provide nutrition without using it.",
+        "Swallowing difficulty alone does not rule out enteral feeding.",
+        "The duration depends on the clinical plan and when adequate oral or enteral intake becomes feasible."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 158, Q1059",
+      "clinicalReferences": [
+        {
+          "label": "NICE CG32: Indications for parenteral nutrition",
+          "url": "https://www.nice.org.uk/guidance/cg32/resources/guidance-nutrition-support-in-adults-pdf-975383198917#page=31"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg32/resources/guidance-nutrition-support-in-adults-pdf-975383198917#page=31"
+    },
+    {
+      "id": "nf-1644",
+      "number": 1644,
+      "title": "Question 1644",
+      "topic": "nutrition",
+      "question": [
+        "An adult is starting central parenteral nutrition through a multilumen catheter. A free lumen is available and hospital policy reserves a lumen for parenteral nutrition. How should the nurse set up the infusion?",
+        [
+          "Use the lumen that is already running several intermittent medications.",
+          "Connect the nutrition bag to the side port of another infusion without checking compatibility.",
+          "Label the free lumen for parenteral nutrition and connect the prescribed infusion to that lumen.",
+          "Rotate the infusion through a different lumen after every medication dose."
+        ],
+        2,
+        "A dedicated lumen separates parenteral nutrition from routine medication administration and follows the catheter plan."
+      ],
+      "keyIdea": "When a dedicated central catheter lumen is available and specified for parenteral nutrition, label and use it according to the infusion plan. Check medication and line compatibility before any exception.",
+      "rationales": [
+        "Unplanned sharing can introduce compatibility risks and interruptions. Use the available dedicated lumen.",
+        "Connecting lines without verification can cause incompatibility and disrupt delivery.",
+        "A dedicated lumen separates parenteral nutrition from routine medication administration and follows the catheter plan.",
+        "Routine reconnection is unnecessary and creates additional catheter handling."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 88, Q426",
+      "clinicalReferences": [
+        {
+          "label": "NICE CG32: Parenteral nutrition and dedicated catheter access",
+          "url": "https://www.nice.org.uk/guidance/cg32/resources/guidance-nutrition-support-in-adults-pdf-975383198917#page=31"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg32/resources/guidance-nutrition-support-in-adults-pdf-975383198917#page=31"
+    },
+    {
+      "id": "nf-1645",
+      "number": 1645,
+      "title": "Question 1645",
+      "topic": "community",
+      "question": [
+        "A patient recovering from an allogeneic stem cell transplant is in a Protective Environment room. A visitor wants to bring a potted plant. What should the nurse tell the visitor?",
+        [
+          "Leave the plant outside the patient’s room and choose a non-plant gift.",
+          "Put the plant beside the air supply vent so the room filter can protect the patient.",
+          "Cover the soil with plastic, then leave the plant at the bedside.",
+          "Replace the potted plant with dried flowers."
+        ],
+        0,
+        "The Protective Environment excludes potted plants and flowers to reduce exposure to environmental organisms such as molds."
+      ],
+      "keyIdea": "A Protective Environment for eligible transplant patients limits exposure to environmental fungi. Keep potted plants and fresh or dried flowers out of the room.",
+      "rationales": [
+        "The Protective Environment excludes potted plants and flowers to reduce exposure to environmental organisms such as molds.",
+        "Filtered supply air does not remove the source introduced by bringing the plant into the room.",
+        "Covering the soil does not make a potted plant suitable for the Protective Environment.",
+        "Dried flowers are also excluded from the Protective Environment."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 85, Q411",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Components of a Protective Environment",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-5.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-table-5.html"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
