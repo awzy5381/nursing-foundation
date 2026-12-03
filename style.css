@@ -251,7 +251,7 @@ html[dir=rtl] .subject-lesson-copy,html[dir=rtl] .reader-context-copy{text-align
 @media(max-width:560px) and (orientation:portrait){
  header{position:static;backdrop-filter:none;padding:10px 16px 6px}
  .brand small{display:none}
- header nav{position:fixed;left:0;right:0;bottom:0;z-index:20;width:auto;gap:2px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:#fffffff2;border:0;border-top:1px solid #dbe8e5;border-radius:0;box-shadow:0 -4px 18px #183b3b14;justify-content:space-around}
+ header nav{position:fixed;left:0;right:0;bottom:0;z-index:20;width:auto;gap:2px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:#fff;border:0;border-top:1px solid #dbe8e5;border-radius:0;box-shadow:0 -4px 18px #183b3b14;justify-content:space-around}
  header nav button{flex:1;flex-direction:column;gap:3px;min-height:50px;padding:6px 4px;font-size:.76rem;border-radius:12px}
  header nav button::before{width:20px;height:20px}
  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
@@ -282,3 +282,9 @@ html[dir=rtl] .subject-lesson-copy,html[dir=rtl] .reader-context-copy{text-align
 .curriculum-details p {
   margin-block: 0.75rem 0;
   overflow-wrap: anywhere;
+}
+@media(max-width:560px) and (orientation:portrait){
+ .question-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:.75rem}
+ .question-tools .question-tool{font-size:.78rem;padding:.4rem .25rem;line-height:1.2;text-align:center;display:flex;align-items:center;justify-content:center}
+ .lesson>.card>.question-tools button+button{margin-top:0}
+}
