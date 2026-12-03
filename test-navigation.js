@@ -156,6 +156,12 @@ for(const [stage,group,count] of [['y2','bls',12],['y4','acls',20]]){
 }
 console.log('PASS: BLS and ACLS maps, all 32 cases, explanations, review return and missed-question retry');
 
+check("startQuiz(['resus-adult-1'],'resuscitation')");
+assert.ok(!walk(main).some(n=>n.className==='answer-distinction'));
+click(check("resuscitationBank[0].question[1][resuscitationBank[0].question[2]]"));
+assert.ok(walk(main).some(n=>n.textContent==='What would change the answer?'));
+assert.ok(walk(main).find(n=>n.className==='option-rationales').open);
+console.log('PASS: decision comparison and rationales visible after answering');
 check("changeStage('y1')");check("openLesson('cells')");click('← Year lessons');assert.equal(check('current'),null);assert.equal(check('expandedGroup'),'body');assert.equal(focused.id,'lesson-row-cells');console.log('PASS: returning to year lessons restores the original lesson focus');
 
  // Search never crosses the selected year, and opening a result retains progress.
