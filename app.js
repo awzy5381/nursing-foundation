@@ -316,12 +316,23 @@ function startRelated(items){if(relatedOrigin||!items.length)return;const origin
 function resumeRelated(){if(!relatedOrigin)return;const s=relatedOrigin;relatedOrigin=null;quizIds=s.ids;quizIndex=s.index;quizMode=s.mode;selected=s.selected;sessionCorrect=s.score;sessionMissed=s.missed;optionKey=s.optionKey;optionOrder=s.optionOrder;hintKey=s.hintKey;reportKey=s.reportKey;render();main.focus();}
 function toggleFlag(id){if(state.flagged.includes(id))state.flagged=state.flagged.filter(x=>x!==id);else state.flagged.push(id);save();render();document.getElementById('flag-question')?.focus();}
 function reportPanel(item){const box=add(el('section',undefined,'question-report'),el('h3','Report a question'),el('p','Choose the issue to open an email to support. Add details and send it from your email app. Do not include patient information.','meta'));for(const reason of ['Incorrect answer or explanation','Missing or unclear information','Reference or citation problem','Other issue']){const link=el('a',reason,'report-option');link.href='mailto:iculearningplatform@gmail.com?subject='+encodeURIComponent('Nursing Foundation — question '+item.id)+'&body='+encodeURIComponent('Question ID: '+item.id+'\nIssue: '+reason+'\n\nDetails: ');box.append(link);}return box;}
-const snleSourceFiles=['بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf','شرح المذكرات بدون الأجوبة.pdf','EKG Interpretation Cheat sheet .pdf','بدون الأجوبة EMS 1.pdf','بدون الأجوبة EMS 2.pdf','تجميعات سعيد بدون الأجوبة.pdf','New Questions 2022 2023 2024.docx','EMS.docx','HAAD Questions 2018.docx','Nursing Questions.docx',"Medication Calculation SNLE.pdf","Evidence based practice (EBP) _ SNLE Flow🩵.pdf","الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf","3-2MATERNITY,SNLE_KSA.pdf","أهم الصور متكررة باختبار up_data.pdf","2-2MANAGEMENT,SNLE_KSA.pdf","3-3NEONATES,SNLE_KSA.pdf","3-4PEDIATRIC,SNLE_KSA.pdf","7-2INFECTION CONTROL,SNLE_KSA.pdf"];
-let snleAcknowledged=false;try{snleAcknowledged=sessionStorage.getItem('nursing-snle-source-ack-v1')==='yes';}catch{}
+// The first six source files have abbreviated titles in the original bank entries.
+const snleOriginalSourceFiles=[
+ 'بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf','شرح المذكرات بدون الأجوبة.pdf',
+ 'EKG Interpretation Cheat sheet .pdf','بدون الأجوبة EMS 1.pdf',
+ 'بدون الأجوبة EMS 2.pdf','تجميعات سعيد بدون الأجوبة.pdf'
+];
+const snleCitedSourceFiles=importedBank.flatMap(item=>(item.pdfSource||'').split(';')
+ .map(source=>source.trim().match(/^(.+?\.(?:pdf|docx))(?=,|$)/i)?.[1])
+ .filter(Boolean));
+const snleSourceFiles=[...new Set([...snleOriginalSourceFiles,...snleCitedSourceFiles])];
+const snleSourceAcknowledgement=JSON.stringify(snleSourceFiles);
+let snleAcknowledged=false;
+try{snleAcknowledged=sessionStorage.getItem('nursing-snle-source-ack-v1')===snleSourceAcknowledgement;}catch{}
 function snleSourceNotice(){
  const notice=add(el('section',undefined,'snle-source-notice'),el('h3','About these practice questions'),el('p','This independent study bank uses the following study files as source material. Questions were developed, reworded and reorganized from these materials, with explanations and clinical references added. It is not an official SCFHS question bank and does not claim to reproduce the actual licensing exam.'),el('p','Source files (names only):'));
  const names=el('ul',undefined,'snle-source-files');for(const name of snleSourceFiles){const item=el('li',name,undefined,false);item.dir='auto';names.append(item);}notice.append(names,el('p','Additional source: Leadership practice questions supplied as text.'),el('p','If you have additional study files that you have permission to share, please send them to the following email address:'));
- const email=el('a','iculearningplatform@gmail.com',undefined,false);email.href='mailto:iculearningplatform@gmail.com';email.setAttribute('dir','ltr');notice.append(email,btn('I understand — continue to SNLE',()=>{snleAcknowledged=true;try{sessionStorage.setItem('nursing-snle-source-ack-v1','yes');}catch{}render();document.getElementById('snle-bank')?.focus();},'primary snle-ack'));return notice;
+ const email=el('a','iculearningplatform@gmail.com',undefined,false);email.href='mailto:iculearningplatform@gmail.com';email.setAttribute('dir','ltr');notice.append(email,btn('I understand — continue to SNLE',()=>{snleAcknowledged=true;try{sessionStorage.setItem('nursing-snle-source-ack-v1',snleSourceAcknowledgement);}catch{}render();document.getElementById('snle-bank')?.focus();},'primary snle-ack'));return notice;
 }
 // Independent study categories based on each item's primary clinical reference.
 const snleTopics=[
