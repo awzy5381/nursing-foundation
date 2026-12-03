@@ -233,11 +233,14 @@ console.log('PASS: sourced pictures in all anatomy lessons, unique image URLs, c
 // Recreate a fresh VM so the application initializes against the imported bank.
 const fullMain=new Element('main');const fullNav=['learn','practice','progress'].map(v=>{const n=new Element('button');n.dataset.view=v;return n;});const fullStorage=new Map();
 const full=vm.createContext({document:{querySelector:()=>fullMain,querySelectorAll:()=>fullNav,createElement:t=>new Element(t),getElementById:id=>walk(fullMain).find(n=>n.id===id)},localStorage:{getItem:k=>fullStorage.get(k)||null,setItem:(k,v)=>fullStorage.set(k,v)},window:{confirm:()=>true}});
-for(const file of ['content.js',...Array.from({length:7},(_,i)=>'question-bank/part-'+(i+1)+'.js'),'curriculum.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),full,{filename:file});
+for(const file of ['content.js',...Array.from({length:8},(_,i)=>'question-bank/part-'+(i+1)+'.js'),'curriculum.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),full,{filename:file});
 const run=expr=>vm.runInContext(expr,full);
 const tap=label=>{const n=walk(fullMain).find(x=>x.tagName==='button'&&x.textContent===label);assert.ok(n,'Missing button '+label);n.click();};
 tap('Year 1 · Foundations');fullNav[1].click();assert.ok(walk(fullMain).some(n=>n.textContent==='SNLE — Saudi Nursing License Exam'));
-run("startQuiz(['nf-1','nf-2'],'imported-bank')");assert.equal(run('importedBank.length'),1366);
+run("startQuiz(['nf-1','nf-2'],'imported-bank')");assert.equal(run('importedBank.length'),1387);
+assert.equal(run("snlePool('leadership','all').filter(q=>q.number>=1367).length"),16);
+assert.equal(run("snlePool('community','all').filter(q=>q.number>=1367).length"),2);
+assert.ok(run("snlePool('fundamentals','all').some(q=>q.id==='nf-1369')"));
 tap('Flag question');assert.ok(run("state.flagged.includes('nf-1')"));assert.ok(JSON.parse(fullStorage.get('nursing-foundation-v1')).flagged.includes('nf-1'));
 tap('Show hint');assert.ok(walk(fullMain).some(n=>n.tagName==='mark'));assert.equal(run('selected'),null);assert.ok(!walk(fullMain).some(n=>n.id==='feedback'));
 tap('Hide hint');assert.ok(!walk(fullMain).some(n=>n.tagName==='mark'));

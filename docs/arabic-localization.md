@@ -1,8 +1,8 @@
 
 ## Arabic localization
 - English is the default; the Arabic/English switch persists independently of learning progress.
-- Arabic interface and all 201 lesson titles are available. All 201 lesson bodies are translated, including BLS, ACLS and resuscitation teamwork. An explicit English fallback remains available for future untranslated additions. Medical illustrations and linked resources may still be English.
-- **All 1,697 practice questions, choices, individual rationales, case stories, and references remain English. General concept explanations (keyIdea) have separate Arabic translations; the original is retained. Coverage: 1,697 questions: 1,366 imported, 201 lesson, 81 revision, 24 clinical scenario and 25 original dedicated bank questions. All general explanations have an Arabic translation; English originals remain accessible. Untranslated explanations explicitly fall back to English.** Hints highlight the unchanged English question. No edits to content.js or question-bank/part-*.js.
+- Arabic interface and all 205 lesson titles are available. All 205 lesson bodies are translated, including BLS, ACLS and resuscitation teamwork. An explicit English fallback remains available for future untranslated additions. Medical illustrations and linked resources may still be English.
+- **All 1,722 practice questions, choices, individual rationales, case stories, and references remain English. General concept explanations (keyIdea) have separate Arabic translations; the original is retained. Coverage: 1,722 questions: 1,387 imported, 205 lesson, 81 revision, 24 clinical scenario and 25 original dedicated bank questions. All general explanations have an Arabic translation; English originals remain accessible. Untranslated explanations explicitly fall back to English.** Hints highlight the unchanged English question.
 - Arabic translations are draft educational translations, not independent clinical approval.
 - No third-party translation requests or services.
 

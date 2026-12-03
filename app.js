@@ -239,7 +239,7 @@ const snleSourceFiles=['بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf','شر�
 let snleAcknowledged=false;try{snleAcknowledged=sessionStorage.getItem('nursing-snle-source-ack-v1')==='yes';}catch{}
 function snleSourceNotice(){
  const notice=add(el('section',undefined,'snle-source-notice'),el('h3','About these practice questions'),el('p','This independent study bank uses the following study files as source material. Questions were developed, reworded and reorganized from these materials, with explanations and clinical references added. It is not an official SCFHS question bank and does not claim to reproduce the actual licensing exam.'),el('p','Source files (names only):'));
- const names=el('ul',undefined,'snle-source-files');for(const name of snleSourceFiles){const item=el('li',name,undefined,false);item.dir='auto';names.append(item);}notice.append(names,el('p','If you have additional study files that you have permission to share, please send them to the following email address:'));
+ const names=el('ul',undefined,'snle-source-files');for(const name of snleSourceFiles){const item=el('li',name,undefined,false);item.dir='auto';names.append(item);}notice.append(names,el('p','Additional source: Leadership practice questions supplied as text.'),el('p','If you have additional study files that you have permission to share, please send them to the following email address:'));
  const email=el('a','iculearningplatform@gmail.com',undefined,false);email.href='mailto:iculearningplatform@gmail.com';email.setAttribute('dir','ltr');notice.append(email,btn('I understand — continue to SNLE',()=>{snleAcknowledged=true;try{sessionStorage.setItem('nursing-snle-source-ack-v1','yes');}catch{}render();document.getElementById('snle-bank')?.focus();},'primary snle-ack'));return notice;
 }
 // Independent study categories based on each item's primary clinical reference.
@@ -260,6 +260,7 @@ const snleTopics=[
  ['assessment','Assessment and diagnostic tests']
 ];
 function snleTopic(q){
+ if(q.topic)return q.topic;
  const label=(q.clinicalReferences?.[0]?.label||'').toLowerCase();
  const rules=[
  ['leadership',/scope of practice|nursing ethics|nmc code|midwifery council code|teamstepps|leadership|delegation|clinical audit|model for improvement|study designs|randomized clinical trial|reporting patient safety|decision support|checklists|conflict management|incident command|after action review|code of medical ethics|performance indicator/],
