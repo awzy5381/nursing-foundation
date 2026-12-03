@@ -2664,6 +2664,838 @@
         }
       ],
       "reference": "https://www.ncbi.nlm.nih.gov/books/NBK542179/"
+    },
+    {
+      "id": "nf-1471",
+      "number": 1471,
+      "title": "Question 1471",
+      "topic": "pharmacology",
+      "question": [
+        "A training prescription specifies 180 mg, and the stock vial contains 0.6 g in 12 mL. What volume contains the prescribed dose?",
+        [
+          "0.36 mL",
+          "3.6 mL",
+          "6 mL",
+          "30 mL"
+        ],
+        1,
+        "Convert 0.6 g to 600 mg. The concentration is 50 mg/mL, so 180 mg divided by 50 mg/mL gives 3.6 mL."
+      ],
+      "keyIdea": "Convert the mass units to match before calculating volume. Divide the prescribed amount in milligrams by the concentration in milligrams per milliliter.",
+      "rationales": [
+        "This volume would contain only 18 mg at the stated concentration.",
+        "Convert 0.6 g to 600 mg. The concentration is 50 mg/mL, so 180 mg divided by 50 mg/mL gives 3.6 mL.",
+        "Six milliliters contains 300 mg, which is half the vial contents.",
+        "Thirty milliliters at this concentration would contain 1,500 mg."
+      ],
+      "pdfSource": "Medication Calculation SNLE.pdf, p. 3",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Pharmacology for Nurses: Dosage calculations",
+          "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+        }
+      ],
+      "reference": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+    },
+    {
+      "id": "nf-1472",
+      "number": 1472,
+      "title": "Question 1472",
+      "topic": "pharmacology",
+      "question": [
+        "A simulation bag contains 30 mg in a final volume of 250 mL. The verified order is 24 mcg/min. What pump rate delivers this dose?",
+        [
+          "5 mL/h",
+          "2 mL/h",
+          "120 mL/h",
+          "12 mL/h"
+        ],
+        3,
+        "The bag contains 120 mcg/mL. The ordered rate is 1,440 mcg/h. Dividing the hourly dose by the concentration gives 12 mL/h."
+      ],
+      "keyIdea": "Write both the dose and concentration in the same mass unit. Convert the minute-based dose to an hourly dose before calculating the pump rate.",
+      "rationales": [
+        "At 120 mcg/mL, 5 mL/h delivers 10 mcg/min.",
+        "At this concentration, 2 mL/h delivers 4 mcg/min.",
+        "At this concentration, 120 mL/h would deliver 240 mcg/min.",
+        "The bag contains 120 mcg/mL. The ordered rate is 1,440 mcg/h. Dividing the hourly dose by the concentration gives 12 mL/h."
+      ],
+      "pdfSource": "Medication Calculation SNLE.pdf, p. 4",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Pharmacology for Nurses: Dosage calculations",
+          "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+        }
+      ],
+      "reference": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+    },
+    {
+      "id": "nf-1473",
+      "number": 1473,
+      "title": "Question 1473",
+      "topic": "pharmacology",
+      "question": [
+        "In a simulation, a patient weighing 60 kg has an infusion order of 4 mcg/kg/min. The prepared solution contains 120 mg in a final volume of 250 mL. What pump rate is required?",
+        [
+          "30 mL/h",
+          "0.5 mL/h",
+          "2 mL/h",
+          "60 mL/h"
+        ],
+        0,
+        "The order is 240 mcg/min or 14,400 mcg/h. Dividing by the concentration of 480 mcg/mL gives 30 mL/h."
+      ],
+      "keyIdea": "For a weight-based infusion, multiply by the weight and by 60 minutes per hour. Divide the resulting hourly amount by the prepared concentration.",
+      "rationales": [
+        "The order is 240 mcg/min or 14,400 mcg/h. Dividing by the concentration of 480 mcg/mL gives 30 mL/h.",
+        "Dividing 240 mcg/min by the concentration gives 0.5 mL/min. The pump setting is expressed in mL/h.",
+        "This rate delivers 960 mcg/h, which is 16 mcg/min for the entire patient.",
+        "This rate delivers twice the prescribed mass per hour."
+      ],
+      "pdfSource": "Medication Calculation SNLE.pdf, p. 4",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Pharmacology for Nurses: Dosage calculations",
+          "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+        }
+      ],
+      "reference": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+    },
+    {
+      "id": "nf-1474",
+      "number": 1474,
+      "title": "Question 1474",
+      "topic": "pharmacology",
+      "question": [
+        "A prescribed gravity infusion is 600 mL over 5 hours. The tubing delivers 15 drops/mL. What rate is appropriate for this calculation exercise?",
+        [
+          "15 drops/min",
+          "120 drops/min",
+          "30 drops/min",
+          "9,000 drops/min"
+        ],
+        2,
+        "Multiply 600 mL by 15 drops/mL and divide by 300 minutes to get 30 drops/min."
+      ],
+      "keyIdea": "A gravity infusion calculation uses the drop factor printed on the tubing. Divide the total number of drops by the prescribed infusion time in minutes.",
+      "rationales": [
+        "Fifteen is the tubing drop factor in drops per milliliter, distinct from the flow rate.",
+        "Dividing volume by hours gives 120 mL/h. Convert volume to drops and hours to minutes.",
+        "Multiply 600 mL by 15 drops/mL and divide by 300 minutes to get 30 drops/min.",
+        "The product of volume and drop factor gives the total number of drops. Divide it by the duration in minutes."
+      ],
+      "pdfSource": "Medication Calculation SNLE.pdf, p. 5",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Pharmacology for Nurses: Dosage calculations",
+          "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+        }
+      ],
+      "reference": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+    },
+    {
+      "id": "nf-1475",
+      "number": 1475,
+      "title": "Question 1475",
+      "topic": "pharmacology",
+      "question": [
+        "A training order specifies 750 mL to infuse over 6 hours. What rate should be entered on a pump that accepts mL/h?",
+        [
+          "75 mL/h",
+          "125 mL/h",
+          "250 mL/h",
+          "4,500 mL/h"
+        ],
+        1,
+        "Divide the ordered 750 mL by 6 hours to obtain 125 mL/h."
+      ],
+      "keyIdea": "When the pump setting is in mL/h and the total volume and time are supplied, divide the specified volume in mL by the duration in hours.",
+      "rationales": [
+        "At 75 mL/h only 450 mL would be infused in six hours.",
+        "Divide the ordered 750 mL by 6 hours to obtain 125 mL/h.",
+        "At 250 mL/h the total would be delivered in three hours.",
+        "Multiplication gives the wrong units for an hourly flow rate. Divide the volume by the time."
+      ],
+      "pdfSource": "Medication Calculation SNLE.pdf, p. 5",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Pharmacology for Nurses: Dosage calculations",
+          "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+        }
+      ],
+      "reference": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+    },
+    {
+      "id": "nf-1476",
+      "number": 1476,
+      "title": "Question 1476",
+      "topic": "leadership",
+      "question": [
+        "A team publishes eligibility criteria, searches multiple databases, appraises each included study and synthesizes the results in words. Which study method best fits this work?",
+        [
+          "Cross-sectional survey",
+          "Case series",
+          "Randomized controlled trial",
+          "Systematic review"
+        ],
+        3,
+        "Explicit eligibility, a reproducible search, critical appraisal and synthesis characterize a systematic review."
+      ],
+      "keyIdea": "A systematic review uses explicit methods to find, select and appraise evidence for a focused question. Its synthesis can be narrative.",
+      "rationales": [
+        "A cross-sectional survey collects observations at a point or period in time.",
+        "A case series describes a group of individual cases.",
+        "A randomized controlled trial allocates participants to study groups by chance.",
+        "Explicit eligibility, a reproducible search, critical appraisal and synthesis characterize a systematic review."
+      ],
+      "pdfSource": "Evidence based practice (EBP) _ SNLE Flow🩵.pdf, pp. 2–3",
+      "clinicalReferences": [
+        {
+          "label": "Cochrane Handbook for Systematic Reviews of Interventions",
+          "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current"
+        }
+      ],
+      "reference": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current"
+    },
+    {
+      "id": "nf-1477",
+      "number": 1477,
+      "title": "Question 1477",
+      "topic": "leadership",
+      "question": [
+        "After a systematic search, reviewers pool effect estimates from six sufficiently comparable trials to produce one summary estimate. What is the pooling step called?",
+        [
+          "Meta-analysis",
+          "Narrative synthesis",
+          "Risk-of-bias assessment",
+          "Sensitivity analysis"
+        ],
+        0,
+        "Meta-analysis statistically combines results across studies into a summary estimate."
+      ],
+      "keyIdea": "A systematic review is the overall method for identifying and assessing evidence. Meta-analysis is the statistical pooling step when combining eligible results is appropriate.",
+      "rationales": [
+        "Meta-analysis statistically combines results across studies into a summary estimate.",
+        "Narrative synthesis describes and compares findings in words without calculating a pooled estimate.",
+        "Risk-of-bias assessment evaluates potential systematic errors in an individual study or result.",
+        "Sensitivity analysis examines how results change when assumptions or analytic choices change."
+      ],
+      "pdfSource": "Evidence based practice (EBP) _ SNLE Flow🩵.pdf, p. 2",
+      "clinicalReferences": [
+        {
+          "label": "Cochrane Handbook: Analysing data and undertaking meta-analyses",
+          "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10"
+        }
+      ],
+      "reference": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10"
+    },
+    {
+      "id": "nf-1478",
+      "number": 1478,
+      "title": "Question 1478",
+      "topic": "leadership",
+      "question": [
+        "In adults recovering from abdominal surgery, a team compares scheduled assisted walking with usual mobility care to reduce the time to independent walking. Which part is the C in PICO?",
+        [
+          "Adults recovering from abdominal surgery",
+          "Scheduled assisted walking",
+          "Usual mobility care",
+          "Time to independent walking"
+        ],
+        2,
+        "Usual mobility care is the comparator against which the intervention is evaluated."
+      ],
+      "keyIdea": "In PICO, C describes what the intervention is compared with. The comparator can be usual care or another clearly defined approach.",
+      "rationales": [
+        "These patients are the population, represented by P.",
+        "The strategy being assessed is the intervention, represented by I.",
+        "Usual mobility care is the comparator against which the intervention is evaluated.",
+        "This is the outcome, represented by O."
+      ],
+      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, p. 9",
+      "clinicalReferences": [
+        {
+          "label": "Cochrane Handbook: Determining the scope and questions",
+          "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-02"
+        }
+      ],
+      "reference": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-02"
+    },
+    {
+      "id": "nf-1479",
+      "number": 1479,
+      "title": "Question 1479",
+      "topic": "leadership",
+      "question": [
+        "A survey collects no names, identifiers or indirect identifying details. The team keeps no code or records that can link responses to individuals. Which term describes the responses?",
+        [
+          "Linked coded responses",
+          "Anonymous responses",
+          "Identifiable responses with restricted access",
+          "Randomized responses"
+        ],
+        1,
+        "The responses are collected without a means of linking an answer to an individual."
+      ],
+      "keyIdea": "Confidentiality concerns how identifiable information is protected. Anonymity means the information cannot be linked to the participant by the research team.",
+      "rationales": [
+        "Coded responses can be linked back through a key, even if access to that key is restricted.",
+        "The responses are collected without a means of linking an answer to an individual.",
+        "Restricting access protects identifiable data. In this survey, the responses have no link to individual identities.",
+        "The description concerns whether answers can be linked to people. It gives no random assignment procedure."
+      ],
+      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, pp. 12–13",
+      "clinicalReferences": [
+        {
+          "label": "HHS Office for Human Research Protections: Research involving coded private information",
+          "url": "https://www.hhs.gov/ohrp/regulations-and-policy/guidance/research-involving-coded-private-information/index.html"
+        }
+      ],
+      "reference": "https://www.hhs.gov/ohrp/regulations-and-policy/guidance/research-involving-coded-private-information/index.html"
+    },
+    {
+      "id": "nf-1480",
+      "number": 1480,
+      "title": "Question 1480",
+      "topic": "leadership",
+      "question": [
+        "A prespecified analysis uses a significance level of 0.05. The primary comparison returns p = 0.03. What conclusion is supported by this result alone?",
+        [
+          "There is a 3% probability that the null hypothesis is true.",
+          "The treatment effect is large enough to change clinical practice.",
+          "The same result has a 97% chance of recurring in a replication.",
+          "The result meets the prespecified statistical significance threshold."
+        ],
+        3,
+        "The reported p-value is below 0.05. This establishes the threshold comparison under the stated analysis."
+      ],
+      "keyIdea": "Compare the p-value with the prespecified threshold. Use the effect estimate, its uncertainty and the clinical context to judge the importance of the finding.",
+      "rationales": [
+        "A p-value does not give the probability that the null hypothesis is true.",
+        "Clinical importance depends on effect size, uncertainty and context.",
+        "This p-value does not estimate the probability of replication.",
+        "The reported p-value is below 0.05. This establishes the threshold comparison under the stated analysis."
+      ],
+      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, p. 13",
+      "clinicalReferences": [
+        {
+          "label": "American Statistical Association statement on p-values",
+          "url": "https://www.amstat.org/asa/files/pdfs/P-ValueStatement.pdf"
+        }
+      ],
+      "reference": "https://www.amstat.org/asa/files/pdfs/P-ValueStatement.pdf"
+    },
+    {
+      "id": "nf-1481",
+      "number": 1481,
+      "title": "Question 1481",
+      "topic": "leadership",
+      "question": [
+        "A study assigns patients to structured discharge teaching or standard teaching. Investigators score each patient's ability to explain the care plan the next day. What is the dependent variable?",
+        [
+          "The next-day score for explaining the care plan",
+          "Assignment to structured or standard teaching",
+          "The patients enrolled after meeting the eligibility criteria",
+          "The staff member delivering the teaching"
+        ],
+        0,
+        "The score is the measured outcome that may vary with the teaching strategy."
+      ],
+      "keyIdea": "The dependent variable is the measured outcome. The independent variable is the exposure or intervention being studied.",
+      "rationales": [
+        "The score is the measured outcome that may vary with the teaching strategy.",
+        "The teaching strategy is the independent variable assigned by the investigators.",
+        "The enrolled patients form the study sample.",
+        "The educator is a feature of intervention delivery. The outcome described is the patient's score."
+      ],
+      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, pp. 10–11",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Psychology: Independent and dependent variables",
+          "url": "https://openstax.org/books/psychology/pages/2-3-analyzing-findings"
+        }
+      ],
+      "reference": "https://openstax.org/books/psychology/pages/2-3-analyzing-findings"
+    },
+    {
+      "id": "nf-1482",
+      "number": 1482,
+      "title": "Question 1482",
+      "topic": "leadership",
+      "question": [
+        "A study recruits several home-care nurses and asks each enrolled nurse to share the study invitation with eligible colleagues, who may then contact the study team. Which sampling strategy is this?",
+        [
+          "Stratified random sampling",
+          "Simple random sampling",
+          "Snowball sampling",
+          "Systematic sampling"
+        ],
+        2,
+        "Current participants help recruit further participants through their networks."
+      ],
+      "keyIdea": "Snowball sampling expands recruitment through participant referrals. It can reach groups that lack a convenient sampling frame and can overrepresent connected networks.",
+      "rationales": [
+        "Stratified sampling uses random selection within predefined groups.",
+        "Simple random sampling selects participants by chance from an eligible sampling frame.",
+        "Current participants help recruit further participants through their networks.",
+        "Systematic sampling selects people at a fixed interval from an ordered frame, usually after a random start."
+      ],
+      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, p. 11",
+      "clinicalReferences": [
+        {
+          "label": "Queen’s University Research Ethics Board: Snowball sampling recruitment guidelines",
+          "url": "https://www.queensu.ca/vpr/sites/vprwww/files/uploaded_files/Ethics/GREB-Resources/Snowball%20Sampling%20Recruitment%20Guidelines%20Final%202019MAR18.pdf"
+        }
+      ],
+      "reference": "https://www.queensu.ca/vpr/sites/vprwww/files/uploaded_files/Ethics/GREB-Resources/Snowball%20Sampling%20Recruitment%20Guidelines%20Final%202019MAR18.pdf"
+    },
+    {
+      "id": "nf-1483",
+      "number": 1483,
+      "title": "Question 1483",
+      "topic": "leadership",
+      "question": [
+        "A scale gives 72.0 kg on every repeat measurement of a calibrated 70.0 kg test load. Which conclusion best describes this scale under the stated conditions?",
+        [
+          "Accurate and repeatable",
+          "Repeatable but inaccurate",
+          "Accurate but poorly repeatable",
+          "The results provide no information about repeatability."
+        ],
+        1,
+        "Repeated readings agree with one another and consistently differ from the known load."
+      ],
+      "keyIdea": "Repeated agreement indicates reliability under the same conditions. Agreement with an appropriate reference helps establish the validity or accuracy of the measurement.",
+      "rationales": [
+        "The repeated results are consistent, but their distance from the reference shows a systematic offset.",
+        "Repeated readings agree with one another and consistently differ from the known load.",
+        "Accuracy would require results close to the reference. Poor repeatability would produce inconsistent readings.",
+        "Several consistent readings provide evidence of repeatability under the test conditions."
+      ],
+      "pdfSource": "الإدارة والبحث بالمختصر المفيد هدية Master Review.pdf, p. 12",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Psychology: Reliability and validity",
+          "url": "https://openstax.org/books/psychology/pages/2-3-analyzing-findings"
+        }
+      ],
+      "reference": "https://openstax.org/books/psychology/pages/2-3-analyzing-findings"
+    },
+    {
+      "id": "nf-1484",
+      "number": 1484,
+      "title": "Question 1484",
+      "topic": "maternity",
+      "question": [
+        "A patient reports missed periods and breast tenderness. Which additional finding is classified as a positive sign of pregnancy?",
+        [
+          "Persistent nausea on waking",
+          "An enlarged uterus on examination",
+          "A positive urine hCG result",
+          "An embryo with cardiac activity seen on ultrasound"
+        ],
+        3,
+        "Direct visualization of an embryo with cardiac activity is a positive sign of pregnancy."
+      ],
+      "keyIdea": "Presumptive signs are symptoms reported by the patient. Probable signs are objective clues. Positive signs provide direct evidence of the embryo or fetus.",
+      "rationales": [
+        "Nausea is a symptom reported by the patient and is a presumptive sign.",
+        "Uterine enlargement is a probable sign and can have other causes.",
+        "A positive hCG test is traditionally classified as a probable sign.",
+        "Direct visualization of an embryo with cardiac activity is a positive sign of pregnancy."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, pp. 6 and 29, Q28 and Q152",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Maternal Newborn Nursing: Physiologic changes due to pregnancy",
+          "url": "https://openstax.org/books/maternal-newborn-nursing/pages/10-1-physiologic-changes-due-to-pregnancy"
+        }
+      ],
+      "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/10-1-physiologic-changes-due-to-pregnancy"
+    },
+    {
+      "id": "nf-1485",
+      "number": 1485,
+      "title": "Question 1485",
+      "topic": "maternity",
+      "question": [
+        "At routine follow-up for a singleton pregnancy, successive symphysis-to-fundus measurements fall progressively below the expected growth trend. The patient is not already receiving regular growth scans. What should the nurse anticipate?",
+        [
+          "An ultrasound assessment of fetal growth and well-being",
+          "A diagnosis of fetal growth restriction based on the tape measurements alone",
+          "A change in the estimated due date based on the most recent tape measurement",
+          "No assessment until labor begins"
+        ],
+        0,
+        "A concerning fundal height trend can indicate a need for ultrasound assessment of growth and well-being."
+      ],
+      "keyIdea": "Plot serial fundal height measurements on the appropriate chart. A small or slowing measurement may prompt ultrasound assessment, with urgency guided by additional findings.",
+      "rationales": [
+        "A concerning fundal height trend can indicate a need for ultrasound assessment of growth and well-being.",
+        "Fundal height is a screening measure. Diagnostic assessment requires additional information.",
+        "A later fundal height measurement does not replace established pregnancy dating.",
+        "A concerning growth trend can be assessed during antenatal care."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, p. 24, Q126",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG201: Monitoring fetal growth and wellbeing",
+          "url": "https://www.nice.org.uk/guidance/ng201/chapter/Recommendations#monitoring-fetal-growth-and-wellbeing"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng201/chapter/Recommendations#monitoring-fetal-growth-and-wellbeing"
+    },
+    {
+      "id": "nf-1486",
+      "number": 1486,
+      "title": "Question 1486",
+      "topic": "maternity",
+      "question": [
+        "Using the NICHD three-tier system during labor, how is a fetal heart tracing with absent baseline variability and recurrent late decelerations classified?",
+        [
+          "Category II",
+          "Category I",
+          "Category III",
+          "The category cannot be assigned without fetal accelerations."
+        ],
+        2,
+        "Absent variability combined with recurrent late decelerations meets the NICHD definition of Category III."
+      ],
+      "keyIdea": "In the NICHD system, absent baseline variability together with recurrent late or variable decelerations, or with bradycardia, qualifies as Category III. A sinusoidal pattern is another Category III finding.",
+      "rationales": [
+        "Category II includes tracings that meet neither Category I nor Category III criteria. The stated combination meets Category III criteria.",
+        "Category I requires moderate baseline variability and absence of late and variable decelerations.",
+        "Absent variability combined with recurrent late decelerations meets the NICHD definition of Category III.",
+        "The stated combination is sufficient to assign Category III. Accelerations are not required for this classification."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, pp. 33–36, Q171–174",
+      "clinicalReferences": [
+        {
+          "label": "ACOG Clinical Practice Guideline No. 10: Intrapartum fetal heart rate monitoring",
+          "url": "https://doi.org/10.1097/AOG.0000000000006049"
+        }
+      ],
+      "reference": "https://doi.org/10.1097/AOG.0000000000006049"
+    },
+    {
+      "id": "nf-1487",
+      "number": 1487,
+      "title": "Question 1487",
+      "topic": "maternity",
+      "question": [
+        "A placental pathology report describes villi invading into the myometrium without reaching the uterine serosa. Which term best fits this depth in the traditional placenta accreta spectrum terminology?",
+        [
+          "Placenta percreta",
+          "Placenta increta",
+          "Placenta accreta, in the narrow subtype sense",
+          "Placenta previa"
+        ],
+        1,
+        "Increta describes invasion into the myometrium without full penetration through the wall."
+      ],
+      "keyIdea": "Placenta accreta spectrum describes abnormal placental attachment and invasion. The traditional subtypes distinguish attachment to the myometrium from invasion into or through it.",
+      "rationales": [
+        "Percreta describes involvement reaching through the uterine wall to the serosa or beyond.",
+        "Increta describes invasion into the myometrium without full penetration through the wall.",
+        "The narrower accreta subtype describes abnormal attachment to the myometrium without invasion into its muscle.",
+        "Previa describes the placental relationship to the internal cervical opening, rather than depth of attachment."
+      ],
+      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, pp. 7–8",
+      "clinicalReferences": [
+        {
+          "label": "ACOG and SMFM: Placenta accreta spectrum",
+          "url": "https://publications.smfm.org/publications/266-acog-smfm-obstetric-care-consensus-7-placenta-accreta/"
+        }
+      ],
+      "reference": "https://publications.smfm.org/publications/266-acog-smfm-obstetric-care-consensus-7-placenta-accreta/"
+    },
+    {
+      "id": "nf-1488",
+      "number": 1488,
+      "title": "Question 1488",
+      "topic": "fundamentals",
+      "question": [
+        "A sacral pressure injury has full-thickness skin loss with visible subcutaneous fat. Its depth is visible, and no fascia, muscle, tendon or bone is exposed or directly palpable. How should it be staged?",
+        [
+          "Stage 4 pressure injury",
+          "Stage 2 pressure injury",
+          "Unstageable pressure injury",
+          "Stage 3 pressure injury"
+        ],
+        3,
+        "Visible subcutaneous fat with full-thickness skin loss and no exposed or directly palpable deeper structures fits Stage 3."
+      ],
+      "keyIdea": "Stage 3 is full-thickness skin loss. Subcutaneous fat may be visible, and exposed or directly palpable deep supporting structures indicate Stage 4.",
+      "rationales": [
+        "Stage 4 involves exposed or directly palpable deep structures such as fascia, muscle, tendon or bone.",
+        "Stage 2 has partial-thickness skin loss with exposed dermis. Visible subcutaneous fat indicates deeper loss.",
+        "Unstageable applies when obscuring material prevents determination of the depth.",
+        "Visible subcutaneous fat with full-thickness skin loss and no exposed or directly palpable deeper structures fits Stage 3."
+      ],
+      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, p. 3, Q3",
+      "clinicalReferences": [
+        {
+          "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
+          "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+        }
+      ],
+      "reference": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+    },
+    {
+      "id": "nf-1489",
+      "number": 1489,
+      "title": "Question 1489",
+      "topic": "fundamentals",
+      "question": [
+        "A pressure injury over the sacrum has full-thickness skin and tissue loss with exposed muscle. The wound bed is visible. What stage should the nurse document?",
+        [
+          "Stage 4 pressure injury",
+          "Stage 3 pressure injury",
+          "Stage 2 pressure injury",
+          "Unstageable pressure injury"
+        ],
+        0,
+        "Exposed muscle in a pressure wound with full-thickness skin and tissue loss defines Stage 4."
+      ],
+      "keyIdea": "Stage 4 pressure injury has full-thickness skin and tissue loss with deep structures exposed or directly palpable. The defining feature is tissue involvement rather than wound diameter.",
+      "rationales": [
+        "Exposed muscle in a pressure wound with full-thickness skin and tissue loss defines Stage 4.",
+        "Subcutaneous fat can be visible in Stage 3. Exposed muscle establishes greater tissue loss.",
+        "The exposed tissue in Stage 2 is dermis rather than muscle.",
+        "The wound has a visible finding that establishes Stage 4, so its depth is stageable."
+      ],
+      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, p. 3, Q4",
+      "clinicalReferences": [
+        {
+          "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
+          "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+        }
+      ],
+      "reference": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+    },
+    {
+      "id": "nf-1490",
+      "number": 1490,
+      "title": "Question 1490",
+      "topic": "fundamentals",
+      "question": [
+        "A pressure-related wound has full-thickness tissue loss. Slough and eschar cover the entire wound bed, so its extent cannot be confirmed. How should it be documented at this assessment?",
+        [
+          "Stage 3 pressure injury",
+          "Stage 4 pressure injury",
+          "Unstageable pressure injury",
+          "Deep tissue pressure injury"
+        ],
+        2,
+        "The extent of tissue loss cannot be confirmed because slough and eschar obscure the wound bed."
+      ],
+      "keyIdea": "Use unstageable when slough or eschar prevents confirmation of the extent of full-thickness damage. This classification alone does not determine whether debridement is appropriate.",
+      "rationales": [
+        "The obscured bed prevents confirming whether the wound meets Stage 3 or Stage 4 criteria.",
+        "The obscured bed prevents confirming exposure or direct palpation of deeper structures.",
+        "The extent of tissue loss cannot be confirmed because slough and eschar obscure the wound bed.",
+        "Deep tissue pressure injury is characterized by deep discoloration or a dark wound bed or blister, rather than this obscured full-thickness wound."
+      ],
+      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, pp. 3–4, Q5 and Q10",
+      "clinicalReferences": [
+        {
+          "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
+          "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+        }
+      ],
+      "reference": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+    },
+    {
+      "id": "nf-1491",
+      "number": 1491,
+      "title": "Question 1491",
+      "topic": "fundamentals",
+      "question": [
+        "After prolonged pressure on an area of the buttock, assessment finds persistent localized maroon discoloration that does not blanch. The skin is intact and the assessment attributes the finding to pressure and shear. What type of injury fits?",
+        [
+          "Stage 2 pressure injury",
+          "Deep tissue pressure injury",
+          "Stage 3 pressure injury",
+          "Unstageable pressure injury"
+        ],
+        1,
+        "Persistent nonblanching maroon discoloration in this pressure-and-shear context is a characteristic finding."
+      ],
+      "keyIdea": "Assess color and blanching together with the pressure history and skin integrity. Persistent deep red, maroon or purple discoloration can signal deep tissue pressure injury.",
+      "rationales": [
+        "Stage 2 involves partial-thickness skin loss with exposed dermis or a serum-filled blister. Persistent maroon discoloration points toward deeper injury.",
+        "Persistent nonblanching maroon discoloration in this pressure-and-shear context is a characteristic finding.",
+        "Stage 3 involves open, full-thickness skin loss. The skin described here is intact.",
+        "An unstageable injury has full-thickness loss with the extent obscured, such as by slough or eschar."
+      ],
+      "pdfSource": "أهم الصور متكررة باختبار up_data.pdf, p. 3, Q6",
+      "clinicalReferences": [
+        {
+          "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
+          "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+        }
+      ],
+      "reference": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+    },
+    {
+      "id": "nf-1492",
+      "number": 1492,
+      "title": "Question 1492",
+      "topic": "leadership",
+      "question": [
+        "A nurse manager has records showing that individual staff members performed at markedly different levels. On the appraisal forms, the manager places everyone at the midpoint of the rating scale. Which rating error is illustrated?",
+        [
+          "Halo effect",
+          "Leniency error",
+          "Recency bias",
+          "Central tendency error"
+        ],
+        3,
+        "The manager compresses all ratings toward the middle despite evidence that actual performance varies."
+      ],
+      "keyIdea": "Central tendency error occurs when a reviewer clusters ratings near the middle of a scale. Comparing documented behavior with defined criteria helps preserve meaningful differences.",
+      "rationales": [
+        "A halo effect occurs when a favorable impression of one characteristic influences ratings on unrelated characteristics.",
+        "Leniency occurs when a rater consistently scores people higher than the evidence supports.",
+        "Recency bias gives disproportionate weight to recent events in the review period.",
+        "The manager compresses all ratings toward the middle despite evidence that actual performance varies."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, p. 2, Q8",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Organizational Behavior: Performance appraisal systems",
+          "url": "https://openstax.org/books/organizational-behavior/pages/8-1-performance-appraisal-systems"
+        }
+      ],
+      "reference": "https://openstax.org/books/organizational-behavior/pages/8-1-performance-appraisal-systems"
+    },
+    {
+      "id": "nf-1493",
+      "number": 1493,
+      "title": "Question 1493",
+      "topic": "leadership",
+      "question": [
+        "A ward team wants to improve handovers, but a confusing workflow keeps staff from meeting the agreed target. Under path-goal theory, which action should the nurse manager take?",
+        [
+          "Clarify the steps and remove workflow barriers that prevent staff from reaching the target.",
+          "Leave the barriers in place and allow the group to develop its own approach without support.",
+          "Choose a single management style and use it regardless of the team's needs.",
+          "Assume motivation depends entirely on the leader's personal charisma."
+        ],
+        0,
+        "Path-goal leadership helps staff identify a workable route to the goal and removes obstacles."
+      ],
+      "keyIdea": "Path-goal leadership adapts direction and support to the task and staff. The leader clarifies expectations and helps remove barriers to reaching the goal.",
+      "rationales": [
+        "Path-goal leadership helps staff identify a workable route to the goal and removes obstacles.",
+        "This approach leaves the obstacle unresolved despite the manager being able to help.",
+        "Path-goal theory adapts leader behavior to staff needs and the work environment.",
+        "Path-goal theory focuses on actions that make the route to the goal clearer and easier to follow."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, p. 8, Q30",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Principles of Management: Situational approaches to leadership",
+          "url": "https://openstax.org/books/principles-management/pages/13-6-situational-contingency-approaches-to-leadership"
+        }
+      ],
+      "reference": "https://openstax.org/books/principles-management/pages/13-6-situational-contingency-approaches-to-leadership"
+    },
+    {
+      "id": "nf-1494",
+      "number": 1494,
+      "title": "Question 1494",
+      "topic": "maternity",
+      "question": [
+        "A preterm newborn requires transfer to the neonatal intensive care unit. The neonatal team determines the infant needs active thermal support throughout the transfer. Which equipment should be prepared?",
+        [
+          "An open bassinet warmed only before departure",
+          "A standard infant examination table",
+          "A prewarmed neonatal transport incubator with temperature monitoring",
+          "A phototherapy unit mounted over an open cot"
+        ],
+        2,
+        "A prepared transport incubator provides a controlled warm environment while the team monitors the infant."
+      ],
+      "keyIdea": "Plan temperature control before moving a vulnerable newborn. A prepared transport incubator and ongoing monitoring support thermal stability during transfer.",
+      "rationales": [
+        "A warmed bassinet alone does not provide active temperature control during the transfer.",
+        "An examination table is intended as a stationary assessment surface.",
+        "A prepared transport incubator provides a controlled warm environment while the team monitors the infant.",
+        "Phototherapy is used for specific bilirubin indications. It does not provide the required transport setup."
+      ],
+      "pdfSource": "3-3NEONATES,SNLE_KSA.pdf, p. 1, Q2",
+      "clinicalReferences": [
+        {
+          "label": "East of England Neonatal Network: Thermoregulation guideline",
+          "url": "https://www.eoeneonatalpccsicnetwork.nhs.uk/wp-content/uploads/2021/10/Thermoregulation-guideline-final-2022-1.pdf#page=17"
+        }
+      ],
+      "reference": "https://www.eoeneonatalpccsicnetwork.nhs.uk/wp-content/uploads/2021/10/Thermoregulation-guideline-final-2022-1.pdf#page=17"
+    },
+    {
+      "id": "nf-1495",
+      "number": 1495,
+      "title": "Question 1495",
+      "topic": "pediatric",
+      "question": [
+        "A child has migratory joint symptoms several weeks after a sore throat. During evaluation for acute rheumatic fever, what can a rising antistreptolysin O titer help establish?",
+        [
+          "Current bloodstream infection with group A streptococcus",
+          "Evidence of a preceding group A streptococcal infection",
+          "Confirmation of rheumatic carditis on its own",
+          "The antibiotic susceptibility of the organism"
+        ],
+        1,
+        "A rising ASO titer supports recent streptococcal infection in the appropriate clinical context."
+      ],
+      "keyIdea": "ASO serology can support evidence of a preceding group A streptococcal infection. Acute rheumatic fever is evaluated using the clinical picture and applicable diagnostic criteria.",
+      "rationales": [
+        "ASO detects an antibody response rather than bacteria in the bloodstream.",
+        "A rising ASO titer supports recent streptococcal infection in the appropriate clinical context.",
+        "Carditis requires evaluation using clinical findings and appropriate cardiac testing.",
+        "Susceptibility testing requires a different laboratory method. An antibody level does not measure susceptibility."
+      ],
+      "pdfSource": "3-4PEDIATRIC,SNLE_KSA.pdf, p. 2",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Clinical guidance for acute rheumatic fever",
+          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html"
+    },
+    {
+      "id": "nf-1496",
+      "number": 1496,
+      "title": "Question 1496",
+      "topic": "community",
+      "question": [
+        "During an outbreak investigation, a person has a known exposure on Tuesday and first attributable symptoms on Saturday. What is the name for the interval between exposure and onset of those symptoms?",
+        [
+          "Infectious period",
+          "Prodromal period",
+          "Convalescent period",
+          "Incubation period"
+        ],
+        3,
+        "Incubation runs from exposure or infection to the onset of symptoms."
+      ],
+      "keyIdea": "Incubation measures time to symptoms. The infectious period measures when transmission is possible and can overlap with the time before symptoms appear.",
+      "rationales": [
+        "The infectious period is the time during which a person can transmit the agent to others.",
+        "The prodromal period refers to early symptoms before the characteristic features of an illness.",
+        "Convalescence is the recovery period after the acute illness.",
+        "Incubation runs from exposure or infection to the onset of symptoms."
+      ],
+      "pdfSource": "7-2INFECTION CONTROL,SNLE_KSA.pdf, pp. 4 and 6, Q20",
+      "clinicalReferences": [
+        {
+          "label": "Saudi Ministry of Health: Healthcare-associated outbreak management manual",
+          "url": "https://www.moh.gov.sa/Ministry/Rules/Documents/Healthcare-Associated-Outbreak-Management-Manual.pdf#page=8"
+        }
+      ],
+      "reference": "https://www.moh.gov.sa/Ministry/Rules/Documents/Healthcare-Associated-Outbreak-Management-Manual.pdf#page=8"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);

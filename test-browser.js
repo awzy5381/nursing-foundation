@@ -69,7 +69,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Open SNLE question bank');
   await visible(heading(page,'SNLE — Saudi Nursing License Exam'),'standalone SNLE');
   await visible(heading(page,'About these practice questions'),'source acknowledgement before entering SNLE');
-  eq(await page.locator('.snle-source-files li').count(),10,'ten source filenames');
+  eq(await page.locator('.snle-source-files li').count(),19,'source filenames');
   eq(await page.locator('.snle-source-files a').count(),0,'no links to source files');
   eq(await page.locator('.bank-search-input').count(),0,'questions inaccessible before acknowledgement');
   await visible(page.getByRole('link',{name:'iculearningplatform@gmail.com'}),'submission email');
@@ -79,9 +79,9 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('#snle-mode input:checked').getAttribute('value'),'unanswered','unanswered-only default');
   await page.locator('#snle-topic').selectOption('pediatric');
   await page.locator('#snle-count').fill('200');
-  assert.ok((await page.locator('.snle-availability').textContent()).includes('110 in this session'),'topic caps session to available questions');checks++;
+  assert.ok((await page.locator('.snle-availability').textContent()).includes('111 in this session'),'topic caps session to available questions');checks++;
   await page.locator('#snle-topic').selectOption('all');
-  await visible(page.getByText('1470 matching questions available · 200 in this session',{exact:true}),'200-question session available');
+  await visible(page.getByText('1496 matching questions available · 200 in this session',{exact:true}),'200-question session available');
   await page.locator('#snle-count').fill('25');
 
 
@@ -174,15 +174,15 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Exit practice');
   // Arabic question-bank regression: Arabic digits, untouched stem/options and translated general idea.
   await page.locator('#language-switch').click();
-  const arabicImported=require('./question-bank/part-9.js')[0];
-  await page.getByRole('searchbox',{name:'البحث في بنك أسئلة التمريض'}).fill('١٣٨٨');
+  const arabicImported=require('./question-bank/part-9.js').at(-1);
+  await page.getByRole('searchbox',{name:'البحث في بنك أسئلة التمريض'}).fill(arabicImported.number.toLocaleString('ar-SA',{useGrouping:false}));
   await click(page,'بحث');
   page.once('dialog',dialog=>dialog.dismiss());
-  await click(page,'Q1388 · '+arabicImported.question[0]);
+  await click(page,'Q'+arabicImported.number+' · '+arabicImported.question[0]);
   const keptSession=await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).snleSession.ids);
   eq(JSON.stringify(keptSession),JSON.stringify(weakSession.ids),'declining replacement preserves the saved session');
   page.once('dialog',dialog=>dialog.accept());
-  await click(page,'Q1388 · '+arabicImported.question[0]);
+  await click(page,'Q'+arabicImported.number+' · '+arabicImported.question[0]);
   eq(await page.locator('.quiz-card h1').getAttribute('dir'),'ltr','Arabic bank English stem direction');
   await click(page,'عرض التلميح');
   assert.ok(await page.locator('mark.question-clue').count()>0,'Arabic mode hint highlights original English');checks++;
