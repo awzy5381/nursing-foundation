@@ -84,9 +84,9 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('#snle-mode input:checked').getAttribute('value'),'unanswered','unanswered-only default');
   await page.locator('#snle-topic').selectOption('pediatric');
   await page.locator('#snle-count').fill('200');
-  assert.ok((await page.locator('.snle-availability').textContent()).includes('116 in this session'),'topic caps session to available questions');checks++;
+  assert.ok((await page.locator('.snle-availability').textContent()).includes('117 in this session'),'topic caps session to available questions');checks++;
   await page.locator('#snle-topic').selectOption('all');
-  await visible(page.getByText('1556 matching questions available · 200 in this session',{exact:true}),'200-question session available');
+  await visible(page.getByText('1568 matching questions available · 200 in this session',{exact:true}),'200-question session available');
   await page.locator('#snle-count').fill('25');
 
 

@@ -5416,6 +5416,390 @@
         }
       ],
       "reference": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+    },
+    {
+      "id": "nf-1557",
+      "number": 1557,
+      "title": "Question 1557",
+      "topic": "leadership",
+      "question": [
+        "A nurse notices that a temperature was entered on the wrong line of a paper observation chart. The chart is still in use. Which correction preserves a clear record?",
+        [
+          "Erase the entry, then rewrite it on the correct line.",
+          "Draw one line through the error so it remains readable, then correct and authenticate it according to policy.",
+          "Cover the error with correction fluid and initial the corrected number.",
+          "Tear out the chart page and copy the remaining entries onto a new page."
+        ],
+        1,
+        "A traceable correction preserves the original and identifies the corrected information, author and time according to local documentation policy."
+      ],
+      "keyIdea": "A paper-record correction should leave the original text legible and identify the correction according to policy. Use the approved amendment function in an electronic record.",
+      "rationales": [
+        "Erasing removes the original entry and prevents the reader from seeing what changed.",
+        "A traceable correction preserves the original and identifies the corrected information, author and time according to local documentation policy.",
+        "Initials alone do not restore the original entry once it is obscured.",
+        "Replacing the whole page compromises the record and its audit trail."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, p. 13, Q53",
+      "clinicalReferences": [
+        {
+          "label": "North Carolina Board of Nursing: Quality nursing documentation",
+          "url": "https://www.ncbon.com/sites/default/files/documents/2024-01/Winter-2021.pdf#page=9"
+        }
+      ],
+      "reference": "https://www.ncbon.com/sites/default/files/documents/2024-01/Winter-2021.pdf#page=9"
+    },
+    {
+      "id": "nf-1558",
+      "number": 1558,
+      "title": "Question 1558",
+      "topic": "leadership",
+      "question": [
+        "A ward team uses SWOT analysis to plan a service improvement. Its own inventory shows that several staff members lack training on the equipment already available on the ward. How should the team classify this finding?",
+        [
+          "External threat",
+          "External opportunity",
+          "Internal weakness",
+          "Internal strength"
+        ],
+        2,
+        "A training gap in the ward's own staff is an internal limitation that could hinder implementation."
+      ],
+      "keyIdea": "SWOT distinguishes internal strengths and weaknesses from external opportunities and threats. Classifying a gap helps the team choose actions within its control.",
+      "rationales": [
+        "An external threat originates outside the team or organization, such as a new regulatory barrier.",
+        "An opportunity is a favorable external development, such as the availability of a new partner.",
+        "A training gap in the ward's own staff is an internal limitation that could hinder implementation.",
+        "The existing equipment could be a strength. The stated finding is that staff lack training to use it."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, p. 13, Q54",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Principles of Management: SWOT for strategic analysis",
+          "url": "https://openstax.org/books/principles-management/pages/8-2-using-swot-for-strategic-analysis"
+        }
+      ],
+      "reference": "https://openstax.org/books/principles-management/pages/8-2-using-swot-for-strategic-analysis"
+    },
+    {
+      "id": "nf-1559",
+      "number": 1559,
+      "title": "Question 1559",
+      "topic": "leadership",
+      "question": [
+        "A ward leader meets individually with nurses to listen to their concerns, removes barriers to their work and arranges mentoring to help them develop. Which leadership approach is most directly illustrated by the focus on staff growth and needs?",
+        [
+          "Transactional leadership",
+          "Autocratic leadership",
+          "Laissez-faire leadership",
+          "Servant leadership"
+        ],
+        3,
+        "Servant leadership emphasizes serving others, listening to their needs and supporting their development."
+      ],
+      "keyIdea": "Servant leaders help staff grow by listening, offering support and removing barriers. They remain accountable for the team's work.",
+      "rationales": [
+        "Transactional leadership emphasizes exchanges such as performance expectations, rewards and consequences.",
+        "Autocratic leadership concentrates decisions in the leader and provides limited opportunity for staff participation.",
+        "Laissez-faire leadership involves limited leader involvement. This leader actively listens, mentors and removes barriers.",
+        "Servant leadership emphasizes serving others, listening to their needs and supporting their development."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, p. 7, Q29",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Principles of Management: Servant leadership",
+          "url": "https://assets.openstax.org/oscms-prodcms/media/documents/PrinciplesofManagement-OP_mGBMvoU.pdf#page=144"
+        }
+      ],
+      "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/PrinciplesofManagement-OP_mGBMvoU.pdf#page=144"
+    },
+    {
+      "id": "nf-1560",
+      "number": 1560,
+      "title": "Question 1560",
+      "topic": "leadership",
+      "question": [
+        "As part of a manager's performance review, staff nurses complete an anonymous questionnaire about how that manager handles feedback and scheduling. Which source of appraisal data is represented?",
+        [
+          "Upward appraisal from direct reports",
+          "Peer appraisal",
+          "Self-appraisal",
+          "Customer appraisal"
+        ],
+        0,
+        "The people providing feedback report to the person being evaluated."
+      ],
+      "keyIdea": "A multisource appraisal can include feedback from supervisors, peers and direct reports. Feedback from direct reports is upward appraisal.",
+      "rationales": [
+        "The people providing feedback report to the person being evaluated.",
+        "Peer appraisal comes from colleagues at a comparable organizational level.",
+        "Self-appraisal is the manager's assessment of their own performance.",
+        "Customer appraisal draws on people receiving a service. The respondents here are employees reporting to the manager."
+      ],
+      "pdfSource": "2-2MANAGEMENT,SNLE_KSA.pdf, p. 12, Q50",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax Organizational Behavior: Performance appraisal systems",
+          "url": "https://openstax.org/books/organizational-behavior/pages/8-1-performance-appraisal-systems"
+        }
+      ],
+      "reference": "https://openstax.org/books/organizational-behavior/pages/8-1-performance-appraisal-systems"
+    },
+    {
+      "id": "nf-1561",
+      "number": 1561,
+      "title": "Question 1561",
+      "topic": "pharmacology",
+      "question": [
+        "A patient taking maintenance lithium has a stable serum lithium concentration. Which additional planned blood test specifically monitors a recognized long-term effect on the thyroid?",
+        [
+          "Serum troponin",
+          "Thyroid-stimulating hormone, with additional thyroid testing as indicated.",
+          "Hemoglobin A1c",
+          "Serum amylase"
+        ],
+        1,
+        "Lithium can alter thyroid function and cause hypothyroidism. Scheduled thyroid testing is needed even when lithium concentrations are stable."
+      ],
+      "keyIdea": "Lithium monitoring includes thyroid function alongside drug levels and other safety checks. A stable lithium concentration does not exclude a change in thyroid function.",
+      "rationales": [
+        "Troponin is used in the evaluation of myocardial injury and does not monitor thyroid function.",
+        "Lithium can alter thyroid function and cause hypothyroidism. Scheduled thyroid testing is needed even when lithium concentrations are stable.",
+        "Hemoglobin A1c reflects average blood glucose over time and does not assess thyroid function.",
+        "Amylase is not used to monitor the thyroid effects of lithium."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 3, Q3",
+      "clinicalReferences": [
+        {
+          "label": "DailyMed: Lithium carbonate prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c320bff-b4d5-42f2-b2b5-238564fe9589"
+        }
+      ],
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c320bff-b4d5-42f2-b2b5-238564fe9589"
+    },
+    {
+      "id": "nf-1562",
+      "number": 1562,
+      "title": "Question 1562",
+      "topic": "emergency",
+      "question": [
+        "A patient is being assessed after a significant aspirin overdose. PaCO₂ is 22 mmHg and HCO₃⁻ is 14 mmol/L, with pH 7.43. For HCO₃⁻ of 14, expected PaCO₂ in simple metabolic acidosis is 27–31 mmHg. What does this pattern suggest?",
+        [
+          "Normal acid–base balance because the pH is within the reference range.",
+          "Metabolic acidosis with the expected respiratory compensation.",
+          "Metabolic acidosis with a concurrent respiratory alkalosis.",
+          "Respiratory acidosis with renal compensation."
+        ],
+        2,
+        "The low bicarbonate indicates a metabolic acidifying process. PaCO₂ is lower than compensation alone would predict, supporting an additional respiratory alkalosis."
+      ],
+      "keyIdea": "Salicylate toxicity can produce both respiratory alkalosis and metabolic acidosis. A near-normal pH can conceal this mixed disturbance.",
+      "rationales": [
+        "Two primary processes can pull pH in opposite directions. The low bicarbonate and carbon dioxide still need interpretation.",
+        "The actual PaCO₂ is below the expected compensatory range.",
+        "The low bicarbonate indicates a metabolic acidifying process. PaCO₂ is lower than compensation alone would predict, supporting an additional respiratory alkalosis.",
+        "Respiratory acidosis would involve a primary rise in PaCO₂, not the marked fall shown."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 9, Q1",
+      "clinicalReferences": [
+        {
+          "label": "American College of Medical Toxicology: Management priorities in salicylate toxicity",
+          "url": "https://www.acmt.net/wp-content/uploads/2022/06/PRS_130313_Management-Priorities-in-Salicylate-Toxicity.pdf#page=2"
+        }
+      ],
+      "reference": "https://www.acmt.net/wp-content/uploads/2022/06/PRS_130313_Management-Priorities-in-Salicylate-Toxicity.pdf#page=2"
+    },
+    {
+      "id": "nf-1563",
+      "number": 1563,
+      "title": "Question 1563",
+      "topic": "pharmacology",
+      "question": [
+        "An adult in palliative care is about to start a regular strong opioid for pain. There are no signs of bowel obstruction or another contraindication to laxatives. Which step should the nurse include in the plan?",
+        [
+          "Wait until the patient has gone several days without a bowel movement before discussing prevention.",
+          "Restrict fluids to reduce opioid absorption.",
+          "Tell the patient constipation will reliably resolve when they adjust to the opioid.",
+          "Confirm a preventive bowel regimen and monitor bowel function after treatment starts."
+        ],
+        3,
+        "A regular laxative regimen is usually advised at the start of strong opioids in palliative care unless contraindicated, with follow-up tailored to the patient."
+      ],
+      "keyIdea": "Discuss constipation prevention and follow-up when starting regular strong opioids. Choose the bowel regimen with the prescriber based on risks, symptoms and contraindications.",
+      "rationales": [
+        "Constipation is common with regular strong opioids. Preventive planning should begin when treatment starts.",
+        "Fluid restriction does not prevent opioid-related constipation and could worsen it if there is no independent indication.",
+        "Constipation can persist during opioid treatment and often requires active management.",
+        "A regular laxative regimen is usually advised at the start of strong opioids in palliative care unless contraindicated, with follow-up tailored to the patient."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 17, Q3",
+      "clinicalReferences": [
+        {
+          "label": "NICE CG140: Strong opioids in palliative care and constipation",
+          "url": "https://www.nice.org.uk/guidance/cg140/chapter/Recommendations#constipation"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg140/chapter/Recommendations#constipation"
+    },
+    {
+      "id": "nf-1564",
+      "number": 1564,
+      "title": "Question 1564",
+      "topic": "mental",
+      "question": [
+        "A hospitalized patient develops moderate alcohol withdrawal after abruptly stopping heavy alcohol use. The clinical team is using a supervised withdrawal protocol. Which medication class is generally first-line to reduce withdrawal severity and the risk of seizures?",
+        [
+          "Benzodiazepines",
+          "Opioid antagonists",
+          "Nonsteroidal anti-inflammatory drugs",
+          "Selective serotonin reuptake inhibitors"
+        ],
+        0,
+        "Benzodiazepines are first-line for most patients with moderate alcohol withdrawal and help protect against seizures and delirium. Treatment requires clinical monitoring."
+      ],
+      "keyIdea": "Moderate alcohol withdrawal needs supervised assessment and treatment. Benzodiazepines are commonly used first-line, with the regimen individualized to the patient and the approved protocol.",
+      "rationales": [
+        "Benzodiazepines are first-line for most patients with moderate alcohol withdrawal and help protect against seizures and delirium. Treatment requires clinical monitoring.",
+        "An opioid antagonist addresses opioid effects in specific settings. It does not treat acute alcohol withdrawal.",
+        "These medicines can relieve some types of pain but do not control the mechanisms of alcohol withdrawal or prevent its seizures.",
+        "Antidepressants have other indications and do not provide acute control of alcohol withdrawal."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 6, Q1",
+      "clinicalReferences": [
+        {
+          "label": "American Society of Addiction Medicine: Alcohol withdrawal management",
+          "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf"
+        }
+      ],
+      "reference": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf"
+    },
+    {
+      "id": "nf-1565",
+      "number": 1565,
+      "title": "Question 1565",
+      "topic": "emergency",
+      "question": [
+        "During supervised bag-mask ventilation, a trainee considers an oropharyngeal airway as an adjunct for an adult. Which finding makes this device unsuitable?",
+        [
+          "The tongue tends to obstruct the pharynx when jaw support is relaxed.",
+          "The patient has an intact gag reflex.",
+          "The adult is deeply unresponsive with no gag reflex.",
+          "The adult needs ongoing jaw support during bag-mask ventilation."
+        ],
+        1,
+        "An oropharyngeal airway in a patient with an intact gag reflex can provoke gagging or vomiting."
+      ],
+      "keyIdea": "An oropharyngeal airway can support ventilation in a deeply unresponsive patient without a gag reflex. An intact gag reflex is a contraindication.",
+      "rationales": [
+        "Loss of pharyngeal tone can be a reason to consider an airway adjunct in an appropriately unresponsive patient.",
+        "An oropharyngeal airway in a patient with an intact gag reflex can provoke gagging or vomiting.",
+        "An absent gag reflex can make an oropharyngeal airway an appropriate adjunct when other conditions are suitable.",
+        "A need for jaw support does not preclude use of an oropharyngeal adjunct when the patient has no gag reflex."
+      ],
+      "pdfSource": "صور (1).pdf, p. 8, Q17",
+      "clinicalReferences": [
+        {
+          "label": "American Heart Association: Adult basic life support and airway adjuncts",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+        }
+      ],
+      "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+    },
+    {
+      "id": "nf-1566",
+      "number": 1566,
+      "title": "Question 1566",
+      "topic": "pediatric",
+      "question": [
+        "A neonatal unit uses the NEMU method to estimate how much of a nasogastric tube to insert. Which landmarks match this method?",
+        [
+          "Nose to earlobe to the xiphoid tip only",
+          "Nose straight to the umbilicus without measuring via the ear",
+          "Nose to earlobe, then to the midpoint between the xiphoid and umbilicus.",
+          "Nose to chin, then to the lower border of the sternum."
+        ],
+        2,
+        "NEMU estimates insertion length using the nose, ear and midpoint to umbilicus landmarks."
+      ],
+      "keyIdea": "NEMU estimates insertion length. Clinicians must still confirm actual tube position by the approved neonatal method before using it.",
+      "rationales": [
+        "This is the shorter NEX measurement, not the NEMU method specified in the question.",
+        "This omits the earlobe landmark used in NEMU.",
+        "NEMU estimates insertion length using the nose, ear and midpoint to umbilicus landmarks.",
+        "These landmarks do not follow the NEMU method specified by the neonatal unit."
+      ],
+      "pdfSource": "صور (1).pdf, p. 10, Q20",
+      "clinicalReferences": [
+        {
+          "label": "UC Davis Health: Neonatal stabilization and NEMU measurement",
+          "url": "https://health.ucdavis.edu/media-resources/pediatrics/documents/pdfs/clinical-guidelines/nicu-quick-references-stabilization-procedures.pdf#page=3"
+        }
+      ],
+      "reference": "https://health.ucdavis.edu/media-resources/pediatrics/documents/pdfs/clinical-guidelines/nicu-quick-references-stabilization-procedures.pdf#page=3"
+    },
+    {
+      "id": "nf-1567",
+      "number": 1567,
+      "title": "Question 1567",
+      "topic": "pharmacology",
+      "question": [
+        "Before a scheduled IV mannitol infusion, the chart documents established anuria due to severe kidney disease. Which nursing action is appropriate?",
+        [
+          "Give the infusion and see whether urine output increases afterward.",
+          "Begin the infusion at a slower rate without discussing the order.",
+          "Increase the IV fluid rate so the medicine will be excreted more quickly.",
+          "Pause administration and contact the prescriber promptly to clarify the order."
+        ],
+        3,
+        "Established anuria requires the prescription to be reviewed before IV mannitol is given."
+      ],
+      "keyIdea": "Check renal status and urine output before administering IV mannitol. Established anuria is a contraindication and warrants contacting the prescriber.",
+      "rationales": [
+        "Established anuria is a contraindication to mannitol. The order needs review before administration.",
+        "A slower rate does not resolve a contraindication or authorize the nurse to change the order independently.",
+        "Additional fluid does not correct established anuria and can increase the risk of fluid overload.",
+        "Established anuria requires the prescription to be reviewed before IV mannitol is given."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 15, Q1",
+      "clinicalReferences": [
+        {
+          "label": "FDA: Mannitol injection contraindications and prescribing information",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/016269s055lbl.pdf"
+        }
+      ],
+      "reference": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/016269s055lbl.pdf"
+    },
+    {
+      "id": "nf-1568",
+      "number": 1568,
+      "title": "Question 1568",
+      "topic": "pharmacology",
+      "question": [
+        "A fertility specialist prescribes clomiphene for a patient whose infertility evaluation identified ovulatory dysfunction. Which effect should the nurse describe as the reason for the prescription?",
+        [
+          "Promote ovulation.",
+          "Suppress ovulation as contraception.",
+          "Prevent implantation.",
+          "Treat an existing ectopic pregnancy."
+        ],
+        0,
+        "Clomiphene is used to induce ovulation in selected patients with ovulatory dysfunction who wish to become pregnant."
+      ],
+      "keyIdea": "Clomiphene is one option for ovulation induction in selected patients. The fertility team chooses and monitors treatment according to the cause of infertility and individual risks.",
+      "rationales": [
+        "Clomiphene is used to induce ovulation in selected patients with ovulatory dysfunction who wish to become pregnant.",
+        "Suppressing ovulation would work against the purpose of this treatment.",
+        "The intended effect is to support ovulation and the possibility of pregnancy.",
+        "Clomiphene is used before conception for selected ovulatory disorders, not to treat an ectopic pregnancy."
+      ],
+      "pdfSource": "اهم الادوية في اختبار الهيئة.pdf (2).pdf, p. 22, Q2",
+      "clinicalReferences": [
+        {
+          "label": "FDA: Clomid prescribing information",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/016131Orig1s028.pdf#page=10"
+        }
+      ],
+      "reference": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/016131Orig1s028.pdf#page=10"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
