@@ -91,6 +91,33 @@ async function testView(browser,engine,viewport,base){
   const standaloneQuestion=require('./question-bank/part-1.js')[0];
   await click(page,'Q1 · '+standaloneQuestion.question[0]);
   await visible(heading(page,standaloneQuestion.question[0]),'SNLE question before year selection');
+  const originalOrder=await page.locator('.answer').allTextContents();
+  await click(page,'Flag question');
+  await click(page,standaloneQuestion.question[1][(standaloneQuestion.question[2]+1)%4]);
+  await page.reload({waitUntil:'load'});
+  await click(page,'Open SNLE question bank');
+  await click(page,'Continue my session');
+  await visible(heading(page,standaloneQuestion.question[0]),'resumed at the saved question');
+  eq(JSON.stringify(await page.locator('.answer').allTextContents()),JSON.stringify(originalOrder),'saved choice order');
+  eq(await page.locator('.answer[aria-pressed="true"]').count(),1,'saved selected answer');
+  eq(await page.locator('#flag-question').getAttribute('aria-pressed'),'true','saved flag');
+  await visible(page.getByText('Not quite.',{exact:true}),'saved feedback');
+  await click(page,'Flagged ✓');
+  await click(page,'Finish practice');
+  await click(page,'Back to practice');
+  eq(await page.getByRole('button',{name:'Continue my session',exact:true}).count(),0,'finished session is cleared');
+  await visible(page.getByText('0 of 1 answered correctly',{exact:true}),'topic accuracy shows sample size');
+  await click(page,'Practice 10 questions from my weak topics');
+  const weakSession=await page.evaluate(()=>({
+   ids:quizIds,
+   topicMatches:quizIds.every(id=>snleTopicById.get(id)===snleTopicById.get('nf-1')),
+   fresh:quizIds.filter(id=>typeof state.practiceAnswers[id]!=='boolean').length
+  }));
+  eq(weakSession.ids.length,10,'weak-topic batch size');
+  eq(new Set(weakSession.ids).size,10,'weak-topic batch has unique items');
+  eq(weakSession.ids.includes('nf-1'),true,'weak-topic batch includes a missed question');
+  eq(weakSession.topicMatches,true,'weak-topic batch stays in the weak topic');
+  eq(weakSession.fresh,9,'weak-topic batch mixes missed and new questions');
   await click(page,'Exit practice');
   await click(page,'Choose your nursing year');
   await visible(heading(page,'Choose your nursing year'),'return to year picker');
@@ -137,6 +164,11 @@ async function testView(browser,engine,viewport,base){
   const arabicImported=require('./question-bank/part-9.js')[0];
   await page.getByRole('searchbox',{name:'البحث في بنك أسئلة التمريض'}).fill('١٣٨٨');
   await click(page,'بحث');
+  page.once('dialog',dialog=>dialog.dismiss());
+  await click(page,'Q1388 · '+arabicImported.question[0]);
+  const keptSession=await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).snleSession.ids);
+  eq(JSON.stringify(keptSession),JSON.stringify(weakSession.ids),'declining replacement preserves the saved session');
+  page.once('dialog',dialog=>dialog.accept());
   await click(page,'Q1388 · '+arabicImported.question[0]);
   eq(await page.locator('.quiz-card h1').getAttribute('dir'),'ltr','Arabic bank English stem direction');
   await click(page,'عرض التلميح');
@@ -149,7 +181,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,arabicImported.question[1][arabicImported.question[2]]);
   await visible(page.getByText(require('./question-ideas-ar/part-16.js')[arabicImported.id],{exact:true}),'Arabic bank explanation');
   await layout(page,tag+' Arabic bank feedback');
-  await click(page,'الخروج من التدريب');
+  await click(page,'إنهاء التدريب');
   await page.reload({waitUntil:'load'});
   eq(await page.locator('html').getAttribute('dir'),'rtl','Arabic language survives reload');
   await page.locator('#language-switch').click();
