@@ -113,9 +113,10 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('.answer[aria-pressed="true"]').count(),1,'saved selected answer');
   eq(await page.locator('#flag-question').getAttribute('aria-pressed'),'true','saved flag');
   await visible(page.getByText('Not quite.',{exact:true}),'saved feedback');
-  eq(await page.locator('.option-rationales').getAttribute('open'),null,'rationales collapsed by default');
+  eq(await page.locator('.option-rationales li:visible').count(),4,'all rationales shown after answering');
   await page.locator('.option-rationales summary').click();
-  eq(await page.locator('.option-rationales li:visible').count(),4,'all rationales available on demand');
+  eq(await page.locator('.option-rationales li:visible').count(),0,'rationales can be collapsed');
+  await page.locator('.option-rationales summary').click();
   await page.locator('.general-idea summary').click();
   await visible(page.locator('.general-idea-ar'),'Arabic explanation available in English mode');
   await click(page,'Review lesson · Hand hygiene');
@@ -228,6 +229,8 @@ async function testView(browser,engine,viewport,base){
   const mastery=learningItems.find(q=>q.question[0]===visibleQuestion);
   assert.equal(mastery.pathway,'adult');
   await click(page,mastery.question[1][mastery.question[2]]);
+  const comparison=require('./content.js').answerDistinctions[mastery.id];
+  await visible(page.getByText(comparison[1],{exact:true}),'Arabic comparison after answering');
   await visible(page.getByText(mastery.keyIdeaAr,{exact:true}),'Arabic resuscitation explanation');
   await page.locator('#language-switch').click();
   await click(page,'Exit practice');
