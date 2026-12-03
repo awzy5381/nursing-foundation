@@ -359,9 +359,27 @@ const snleSourceAcknowledgement=JSON.stringify(snleSourceFiles);
 let snleAcknowledged=false;
 try{snleAcknowledged=sessionStorage.getItem('nursing-snle-source-ack-v1')===snleSourceAcknowledgement;}catch{}
 function snleSourceNotice(){
- const notice=add(el('section',undefined,'snle-source-notice'),el('h3','About these practice questions'),el('p','This independent study bank uses the following study files as source material. Questions were developed, reworded and reorganized from these materials, with explanations and clinical references added. It is not an official SCFHS question bank and does not claim to reproduce the actual licensing exam.'),el('p','Source files (names only):'));
- const names=el('ul',undefined,'snle-source-files');for(const name of snleSourceFiles){const item=el('li',name,undefined,false);item.dir='auto';names.append(item);}notice.append(names,el('p','Additional source: Leadership practice questions supplied as text.'),el('p','If you have additional study files that you have permission to share, please send them to the following email address:'));
- const email=el('a','iculearningplatform@gmail.com',undefined,false);email.href='mailto:iculearningplatform@gmail.com';email.setAttribute('dir','ltr');notice.append(email,btn('I understand — continue to SNLE',()=>{snleAcknowledged=true;try{sessionStorage.setItem('nursing-snle-source-ack-v1',snleSourceAcknowledgement);}catch{}render();document.getElementById('snle-bank')?.focus();},'primary snle-ack'));return notice;
+ const notice=add(el('section',undefined,'snle-source-notice'),
+  el('h3','About these practice questions'),
+  el('p','Nursing Foundation is an independent study resource. This practice bank is not an official SCFHS question bank and does not reproduce the licensing exam.'),
+  el('p','We used the study materials below to write, reword and reorganize practice questions by topic. We added answer explanations, English and Arabic explanations of the main concepts, and clinical references.'));
+ const count=snleSourceFiles.length;
+ const label=i18n.ar()?'عرض أسماء ملفات الدراسة ('+count+')':'View study filenames ('+count+')';
+ const files=add(el('details',undefined,'snle-source-details'),el('summary',label,undefined,false));
+ const names=el('ul',undefined,'snle-source-files');
+ for(const name of snleSourceFiles)names.append(add(el('li'),el('bdi',name,undefined,false)));
+ files.append(names,el('p','Leadership practice questions were also supplied as text.','meta'));
+ notice.append(files,el('p','Have another study file we can use? If you have permission to share it, email it to us.'));
+ const email=el('a','iculearningplatform@gmail.com',undefined,false);
+ email.href='mailto:iculearningplatform@gmail.com';
+ email.setAttribute('dir','ltr');
+ notice.append(email,btn('I understand — continue to SNLE',()=>{
+  snleAcknowledged=true;
+  try{sessionStorage.setItem('nursing-snle-source-ack-v1',snleSourceAcknowledgement);}catch{}
+  render();
+  document.getElementById('snle-bank')?.focus();
+ },'primary snle-ack'));
+ return notice;
 }
 // Independent study categories based on each item's primary clinical reference.
 const snleTopics=[

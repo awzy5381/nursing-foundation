@@ -69,6 +69,10 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Open SNLE question bank');
   await visible(heading(page,'SNLE — Saudi Nursing License Exam'),'standalone SNLE');
   await visible(heading(page,'About these practice questions'),'source acknowledgement before entering SNLE');
+  const sourceDisclosure=page.locator('.snle-source-details summary');
+  await visible(sourceDisclosure,'source count and disclosure');
+  assert.match(await sourceDisclosure.textContent(),/View study filenames \(31\)/);
+  await sourceDisclosure.click();
   const listedSourceFiles=await page.locator('.snle-source-files li').allTextContents();
   eq(new Set(listedSourceFiles).size,listedSourceFiles.length,'distinct source filenames');
   const namedSourceFiles=new Set([...require('./question-bank/part-8.js'),...require('./question-bank/part-9.js')]
@@ -76,6 +80,8 @@ async function testView(browser,engine,viewport,base){
   eq(listedSourceFiles.length,namedSourceFiles.size+6,'all cited files and six original files are listed');
   for(const source of namedSourceFiles)assert.ok(listedSourceFiles.includes(source),'missing disclaimer filename: '+source);
   eq(await page.locator('.snle-source-files a').count(),0,'no links to source files');
+  await visible(page.getByText('Leadership practice questions were also supplied as text.',{exact:true}),'text source attribution');
+  eq(await page.locator('.snle-source-notice a').count(),1,'submission email is the only link');
   eq(await page.locator('.bank-search-input').count(),0,'questions inaccessible before acknowledgement');
   await visible(page.getByRole('link',{name:'iculearningplatform@gmail.com'}),'submission email');
   await click(page,'I understand — continue to SNLE');

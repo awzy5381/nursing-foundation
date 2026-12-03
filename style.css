@@ -224,7 +224,11 @@ html[dir=rtl] .subject-lesson-copy,html[dir=rtl] .reader-context-copy{text-align
 /* SNLE source acknowledgement: accessible, stacked in both directions. */
 .snle-source-notice{margin:1rem 0 0;padding:clamp(.85rem,2.5vw,1.3rem);background:#fcfefd;border:1px solid #c8dfd6;border-radius:14px;line-height:1.7;min-width:0}
 .snle-source-notice h3{font-size:1.1rem;color:#17594e;margin:0 0 .65rem}
-.snle-source-files{padding-inline-start:1.4rem;margin:.5rem 0 1rem}
+.snle-source-details{border:1px solid #c8dfd6;border-radius:10px;margin:1rem 0;background:#f1f8f4}
+.snle-source-details summary{cursor:pointer;padding:.65rem .8rem;color:var(--green);font-weight:700}
+.snle-source-details[open] summary{border-block-end:1px solid #dce6e0}
+.snle-source-details>p{margin:.4rem .8rem .75rem}
+.snle-source-files{padding-inline-start:2.15rem;padding-inline-end:.8rem;margin:.5rem 0 1rem}
 .snle-source-files li{margin:.3rem 0;overflow-wrap:break-word;text-align:start}
 .snle-source-notice a{display:inline-block;color:#17594e;font-weight:650;max-width:100%;overflow-wrap:anywhere}
 .snle-source-notice .snle-ack{display:block;width:100%;margin-top:1rem;text-align:center;min-height:48px}
