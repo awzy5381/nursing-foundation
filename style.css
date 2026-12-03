@@ -299,3 +299,10 @@ html[dir=rtl] .subject-lesson-copy,html[dir=rtl] .reader-context-copy{text-align
 .snle-choice .snle-choice-option:has(input:focus-visible){outline:3px solid #c27b18;outline-offset:2px}
 @media(max-width:600px){.snle-choice{grid-template-columns:minmax(0,1fr)}}
 
+
+.snle-study-actions{display:grid;gap:.75rem;margin-block:1rem}
+.snle-study-card{display:grid;gap:.6rem;min-width:0;padding:1rem;border:1px solid #c8dfd6;border-radius:14px;background:#fcfefd}
+.snle-study-card h3,.snle-study-card p{margin:0}
+.snle-study-card button{width:100%;min-height:44px;text-align:center}
+.snle-weak-results{display:grid;gap:.5rem;margin:0;padding-inline-start:1.2rem}
+.snle-weak-results .meta{display:block}

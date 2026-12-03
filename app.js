@@ -9,7 +9,25 @@ let view='learn',current=null,quizIndex=0,selected=null,quizIds=[],quizMode='les
 const importedBank=Array.isArray(globalThis.nursingImportedBank)?globalThis.nursingImportedBank:[];
 const allPracticeItems=[...lessons,...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview,...questionBank,...importedBank];
 const practiceById=new Map(allPracticeItems.map(q=>[q.id,q]));
-try{const saved=JSON.parse(localStorage.getItem(key));state.flagged=Array.isArray(saved?.flagged)?[...new Set(saved.flagged.filter(id=>practiceById.has(id)))]:[];state.practiceAnswers=Object.fromEntries(Object.entries(saved?.practiceAnswers||{}).filter(([id,v])=>practiceById.has(id)&&typeof v==='boolean'));}catch{state.flagged=[];state.practiceAnswers={};}
+const snleById=new Map(importedBank.map(q=>[q.id,q]));
+const snleSessionLimit=200;
+function readSnleSession(session){
+ if(!Array.isArray(session?.ids)||!session.ids.length||session.ids.length>snleSessionLimit||
+   new Set(session.ids).size!==session.ids.length||session.ids.some(id=>!snleById.has(id)))return null;
+ const {ids,index,selected,score,missed,order,hint}=session;
+ if(!Number.isInteger(index)||index<0||index>=ids.length)return null;
+ const [,options,correct]=snleById.get(ids[index]).question;
+ if(selected!==null&&(!Number.isInteger(selected)||selected<0||selected>=options.length))return null;
+ if(!Array.isArray(order)||order.length!==options.length||new Set(order).size!==order.length||
+   order.some(i=>!Number.isInteger(i)||i<0||i>=options.length))return null;
+ if(!Array.isArray(missed)||new Set(missed).size!==missed.length||!Number.isInteger(score)||score<0||
+   missed.some(id=>!ids.slice(0,index).includes(id)&&!(id===ids[index]&&selected!==null&&selected!==correct))||
+   missed.includes(ids[index])!==(selected!==null&&selected!==correct)||
+   score+missed.length!==index+Number(selected!==null))return null;
+ return {ids,index,selected,score,missed,order,hint:hint===true};
+}
+
+try{const saved=JSON.parse(localStorage.getItem(key));state.flagged=Array.isArray(saved?.flagged)?[...new Set(saved.flagged.filter(id=>practiceById.has(id)))]:[];state.practiceAnswers=Object.fromEntries(Object.entries(saved?.practiceAnswers||{}).filter(([id,v])=>practiceById.has(id)&&typeof v==='boolean'));state.snleSession=readSnleSession(saved?.snleSession);}catch{state.flagged=[];state.practiceAnswers={};}
 let hintKey='',reportKey='',relatedOrigin=null;
 function save(){try{localStorage.setItem(key,JSON.stringify(state));storageAvailable=true;}catch{storageAvailable=false;}}
 const i18n=globalThis.NursingI18n||{tr:x=>x,ar:()=>false,set:()=>{},lessonTitle:x=>x.title,lessonData:()=>null,digits:String};
@@ -170,7 +188,43 @@ function expandedLesson(lesson){
  return sections;
 }
 function showLesson(){const l=lessons.find(x=>x.id===current);if(!l){current=null;showLearn();return;}const article=el('article',undefined,'lesson');const body=lessonText(l);article.append(quizReturn?btn('← Back to practice question',resumeQuiz,'back'):btn('← Year lessons',()=>{const id=l.id;expandedGroup=l.group;change('learn',false);const row=document.getElementById('lesson-row-'+id);if(row)row.focus();else main.focus();},'back'),el('p',activeStage().name.toUpperCase()+' · '+(subjectsForStage(state.stage).find(g=>g.id===l.group)?.name||'').toUpperCase()+(curriculum[l.id]?'':' · 3 MIN'),'eyebrow'),el('h1',lt(l)),el('p',body.intro,undefined,false),add(el('section',undefined,'card key-points'),el('h2',curriculum[l.id]?'Quick Revision':'3 things to remember'),list(body.points)),add(el('section',undefined,'card lesson-example'),el('h2','Example'),el('p',body.example,undefined,false)),add(el('section',undefined,'card lesson-example'),el('h2','Apply it'),el('p',body.application,undefined,false)),add(el('aside',undefined,'note'),el('strong','Safety first'),el('span',body.safety,undefined,false)));const notice=lessonNotice(l);if(notice)article.insertBefore(notice,article.children[3]);if(i18n.ar()&&!i18n.lessonData(l)){for(const section of Array.from(article.children).slice(4)){if(section.tagName?.toLowerCase()==='p'){section.setAttribute('lang','en');section.setAttribute('dir','ltr');}}}if(simpleTerms[l.id])article.insertBefore(add(el('aside',undefined,'word-help'),el('strong','Simple meaning: '+simpleTerms[l.id][0]),el('p',simpleTerms[l.id][1])),article.children[4]);if(shouldShowGenerated(l.id)&&localVisualPreview())article.insertBefore(makeGeneratedVisual(l),article.children[4]);else if(educationalMedia[l.id])article.insertBefore(makeEducationalVisual(l),article.children[4]);else if(diagrams[l.id])article.insertBefore(makeDiagram(diagrams[l.id]),article.children[4]);const subject=subjectsForStage(state.stage).find(g=>g.id===l.group);if(subject)article.insertBefore(readerContext(l,subject),article.children[1]);if(curriculum[l.id])article.append(expandedLesson(curriculum[l.id]));const ref=el('a','Further reading');ref.href=sources[l.source];ref.target='_blank';ref.rel='noopener noreferrer';article.append(add(el('p',undefined,'meta'),ref));const ordered=subjectsForStage(state.stage).flatMap(s=>s.lessons);const next=ordered[ordered.indexOf(l)+1];if(!quizReturn&&next){article.append(add(el('aside',undefined,'next-lesson'),el('span','Up next','eyebrow'),el('strong',lt(next)),el('p','Continue when you feel ready.','meta')));}if(quizReturn){article.append(add(el('div',undefined,'actions'),btn('Return to practice question',resumeQuiz,'primary')));}else{article.append(add(el('div',undefined,'actions'),btn(state.done.includes(l.id)?'✓ Completed · continue':'Done · continue',()=>{if(!state.done.includes(l.id))state.done.push(l.id);save();if(next)openLesson(next.id);else change('learn');},'primary'),btn('Try a question',()=>startQuiz([l.id]))));}main.append(article);}
-function startQuiz(ids=lessonsForStage(state.stage).map(l=>l.id),mode='lesson'){relatedOrigin=null;quizMode=mode;optionKey='';hintKey='';reportKey='';quizIds=ids;quizIndex=0;selected=null;sessionCorrect=0;sessionMissed=[];change('practice');}
+function saveSnleSession(){
+ if(quizMode!=='imported-bank')return;
+ if(quizIndex>=quizIds.length){
+  state.snleSession=null;
+ }else{
+  const id=quizIds[quizIndex], questionKey=quizMode+':'+quizIndex+':'+id;
+  state.snleSession={ids:[...quizIds],index:quizIndex,selected,score:sessionCorrect,missed:[...sessionMissed],
+   order:[...orderFor(questionKey,snleById.get(id).question[1].length)],hint:hintKey===questionKey};
+ }
+ save();
+}
+function continueSnle(){
+ const saved=state.snleSession;
+ if(!saved||!snleAcknowledged)return;
+ relatedOrigin=null;
+ quizReturn=null;
+ quizMode='imported-bank';
+ quizIds=[...saved.ids];
+ quizIndex=saved.index;
+ selected=saved.selected;
+ sessionCorrect=saved.score;
+ sessionMissed=[...saved.missed];
+ optionKey=quizMode+':'+quizIndex+':'+quizIds[quizIndex];
+ optionOrder=[...saved.order];
+ hintKey=saved.hint?optionKey:'';
+ reportKey='';
+ view='practice';
+ current=null;
+ render();
+ main.focus();
+}
+function startQuiz(ids=lessonsForStage(state.stage).map(l=>l.id),mode='lesson'){
+ if(mode==='imported-bank'&&state.snleSession&&!window.confirm(tr('Replace your saved SNLE session?')))return;
+ relatedOrigin=null;quizMode=mode;optionKey='';hintKey='';reportKey='';quizIds=ids;quizIndex=0;selected=null;sessionCorrect=0;sessionMissed=[];
+ saveSnleSession();
+ change('practice');
+}
 function practiceHome(){relatedOrigin=null;quizIds=[];optionKey='';hintKey='';reportKey='';quizIndex=0;selected=null;sessionCorrect=0;sessionMissed=[];quizMode='lesson';change('practice');}
 function shuffledIds(ls,size){const ids=ls.map(l=>l.id);for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]];}return ids.slice(0,size);}
 const revisionModes={y1:['Anatomy review','14 extra questions based on your anatomy lessons.','Review anatomy',()=>anatomyReview,'revision'],y2:['Year 2 review','20 extra questions on medicines, common conditions and lab tests.','Review Year 2',()=>clinicalReview,'clinical-review'],y3:['Year 3 review','20 extra questions on nursing specialties.','Review Year 3',()=>specialtyReview,'specialty-review'],y4:['Year 4 review','15 extra questions on placement and safe decisions.','Review Year 4',()=>readinessReview,'readiness-review'],grad:['New nurse review','12 extra questions on everyday ward care.','Review first shifts',()=>newNurseReview,'new-nurse-review']};
@@ -284,6 +338,48 @@ let snleConfig={topic:'all',mode:'unanswered',count:25};
 function snlePool(topic,mode,base=importedBank){
  return base.filter(q=>(topic==='all'||snleTopicById.get(q.id)===topic)&&(mode==='all'||(mode==='unanswered'&&typeof state.practiceAnswers[q.id]!=='boolean')||(mode==='incorrect'&&state.practiceAnswers[q.id]===false)||(mode==='flagged'&&state.flagged.includes(q.id))));
 }
+function snleWeakTopics(){
+ return snleTopics.slice(1).map(([topic,label])=>{
+  const attempted=snlePool(topic,'all').filter(q=>typeof state.practiceAnswers[q.id]==='boolean');
+  const correct=attempted.filter(q=>state.practiceAnswers[q.id]).length;
+  return {topic,label,attempted:attempted.length,correct};
+ }).filter(row=>row.correct<row.attempted)
+   .sort((a,b)=>a.correct/a.attempted-b.correct/b.attempted||b.attempted-a.attempted)
+   .slice(0,3);
+}
+function snleWeakQuiz(topics){
+ const topicIds=new Set(topics.map(({topic})=>topic));
+ const pool=importedBank.filter(q=>topicIds.has(snleTopicById.get(q.id)));
+ const missed=shuffledIds(snlePool('all','incorrect',pool),10);
+ const fresh=shuffledIds(snlePool('all','unanswered',pool),10);
+ const review=missed.slice(0,5);
+ const unseen=fresh.slice(0,10-review.length);
+ return [...review,...unseen,...missed.slice(review.length)].slice(0,10);
+}
+function snleStudyActions(){
+ const section=el('section',undefined,'snle-study-actions');
+ if(state.snleSession){
+  const {index,ids}=state.snleSession;
+  const resume=add(el('section',undefined,'snle-study-card'),el('h3','Your saved session'),
+   el('p','Resume at question '+(index+1)+' of '+ids.length,'meta'),
+   btn('Continue my session',continueSnle,'primary'));
+  section.append(resume);
+ }
+ const topics=snleWeakTopics();
+ const weak=add(el('section',undefined,'snle-study-card'),el('h3','Weak topics'));
+ if(!topics.length){
+  weak.append(el('p','Topics with missed questions will appear here after you practice.','meta'));
+ }else{
+  const results=el('ul',undefined,'snle-weak-results');
+  for(const {label,correct,attempted} of topics){
+   results.append(add(el('li'),el('span',label),el('span',correct+' of '+attempted+' answered correctly','meta')));
+  }
+  const ids=snleWeakQuiz(topics);
+  weak.append(results,btn('Practice '+ids.length+' questions from my weak topics',()=>startQuiz(ids,'imported-bank'),state.snleSession?'':'primary'));
+ }
+ section.append(weak);
+ return section;
+}
 function snleSelect(id,label,options,value){
  const control=el('select');control.id=id;for(const [key,name] of options){const option=el('option',name);option.value=key;control.append(option);}control.value=value;const caption=el('label',label);caption.setAttribute('for',id);return {control,field:add(el('div',undefined,'snle-field'),caption,control)};
 }
@@ -311,7 +407,7 @@ function expandedBankPanel(){
  const about=btn('Source files and acknowledgement',()=>{snleAcknowledged=false;try{sessionStorage.removeItem('nursing-snle-source-ack-v1');}catch{}render();document.getElementById('snle-bank')?.focus();},'snle-about');panel.append(about);
  const attempted=importedBank.filter(q=>typeof state.practiceAnswers[q.id]==='boolean');const missed=attempted.filter(q=>state.practiceAnswers[q.id]===false);const unseen=importedBank.filter(q=>typeof state.practiceAnswers[q.id]!=='boolean');
  panel.append(el('p',attempted.length+' / '+importedBank.length+' attempted · '+missed.length+' to revisit','meta'),meter(attempted.length,Math.max(1,importedBank.length),'Question bank progress'));
- if(importedBank.length)panel.append(snleExamBuilder());
+ if(importedBank.length)panel.append(snleStudyActions(),snleExamBuilder());
  if(state.flagged.length)panel.append(btn('Review flagged questions ('+state.flagged.length+')',()=>startQuiz(state.flagged.slice(0,200),'all-practice')));
  if(importedBank.length){const input=el('input',undefined,'bank-search-input');input.type='search';input.placeholder=tr('Search topic or question number');input.setAttribute('aria-label',tr('Search nursing question bank'));const results=el('div',undefined,'bank-search-results');const run=()=>{const value=i18n.digits(input.value||'').trim().toLowerCase();if(!value){results.replaceChildren(el('p','Enter a keyword or question number.','meta'));return;}const numeric=value.match(/^(?:(?:q(?:uestion)?|السؤال|سؤال)\s*)?#?(\d+)$/);const found=importedBank.filter(q=>numeric?q.number===Number(numeric[1]):(q.question[0]+' '+q.keyIdea).toLowerCase().includes(value));results.replaceChildren(el('p',found.length+' matching questions','meta'));if(found.length)results.append(btn('Practice matching questions',()=>{const pool=snlePool('all',snleConfig.mode,found);if(pool.length)startQuiz(shuffledIds(pool,Math.min(snleConfig.count,200)),'imported-bank');else results.append(el('p','No questions match the selected question mode.','meta'));},'primary'));for(const q of found.slice(0,5))results.append(englishBtn('Q'+q.number+' · '+q.question[0],()=>startQuiz([q.id],'imported-bank'),'bank-search-result'));};input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault?.();run();}});panel.append(add(el('div',undefined,'bank-search'),input,btn('Search',run)),results);}
  panel.append(el('p','Flags and question-bank progress are saved on this device. Question reports are sent only when you send the email.','meta'));return panel;
@@ -357,12 +453,12 @@ function showQuiz(){
  const flag=btn(state.flagged.includes(l.id)?'Flagged ✓':'Flag question',()=>toggleFlag(l.id),'question-tool');flag.id='flag-question';flag.setAttribute('aria-pressed',String(state.flagged.includes(l.id)));
  const report=btn('Report question',()=>{reportKey=reportKey===qkey?'':qkey;render();document.getElementById('report-question')?.focus();},'question-tool');report.id='report-question';report.setAttribute('aria-expanded',String(reportKey===qkey));
  const tools=add(el('div',undefined,'question-tools'),flag,report);
- if(selected===null){const hint=btn(hintKey===qkey?'Hide hint':'Show hint',()=>{hintKey=hintKey===qkey?'':qkey;render();document.getElementById('hint-question')?.focus();},'question-tool hint-tool');hint.id='hint-question';hint.setAttribute('aria-pressed',String(hintKey===qkey));tools.append(hint);}
+ if(selected===null){const hint=btn(hintKey===qkey?'Hide hint':'Show hint',()=>{hintKey=hintKey===qkey?'':qkey;saveSnleSession();render();document.getElementById('hint-question')?.focus();},'question-tool hint-tool');hint.id='hint-question';hint.setAttribute('aria-pressed',String(hintKey===qkey));tools.append(hint);}
  if(i18n.ar())card.append(el('p','Questions, answer choices and individual rationales remain in English. General concepts are available in Arabic.','language-notice'));card.append(tools,questionHeading(l,hintKey===qkey),el('p','Choose the best answer.','answer-instruction'));
  if(hintKey===qkey&&selected===null)card.append(el('p','Focus on the highlighted clues in the question.','hint-note'));
  if(reportKey===qkey)card.append(reportPanel(l));
- orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>{const opt=opts[i];const b=englishBtn(opt,()=>{if(selected!==null)return;selected=i;if(i===correct)sessionCorrect++;else sessionMissed.push(l.id);if(quizMode==='lesson')state.answers[l.id]=i===correct;state.practiceAnswers[l.id]=i===correct;save();render();document.getElementById('feedback')?.focus();},'answer');b.setAttribute('aria-pressed',String(selected===i));if(selected!==null){b.disabled=true;if(i===correct){b.className+=' answer-correct';b.setAttribute('aria-label',opt+' — correct answer');}else if(i===selected){b.className+=' answer-incorrect';b.setAttribute('aria-label',opt+' — your answer, incorrect');}}card.append(b);});
- if(selected!==null){const feedback=add(el('div',undefined,'feedback'+(selected===correct?'':' wrong')),el('strong',selected===correct?'Correct!':'Not quite.'),englishEl('p','Answer: '+opts[correct]+'. '+explanation));feedback.id='feedback';feedback.tabIndex=-1;feedback.setAttribute('role','status');if(l.keyIdea&&Array.isArray(l.rationales)){feedback.append(el('h3','Understand the question'),generalIdea(l),el('h3','Why each option is correct or incorrect'));const reasons=el('ul');orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>reasons.append(add(el('li'),englishEl('strong',(i===correct?'Correct: ':'Incorrect: ')+opts[i]),englishEl('p',l.rationales[i]))));feedback.append(reasons);}card.append(feedback);if(l.reference)card.append(questionReference(l));else{const linkedLesson=lessons.find(x=>x.id===(quizMode==='lesson'?l.id:l.lesson));const linkedReference=linkedLesson&&sources[linkedLesson.source];if(linkedReference){const reading=questionReference({reference:linkedReference});card.append(add(el('div'),el('span','Linked lesson reading','meta'),reading));}}if(!relatedOrigin){const related=similarQuestions(l);if(related.length){const section=add(el('section',undefined,'similar-questions'),el('h3','Similar questions'),el('p','Practice another question testing a related concept.','meta'));for(const item of related)section.append(englishBtn((item.number?'Q'+item.number+' · ':'')+item.question[0],()=>startRelated([item]),'similar-question'));section.append(btn('Practice all '+related.length+' similar questions',()=>startRelated(related),'similar-all'));card.append(section);}}const actions=el('div',undefined,'actions');const lessonId=quizMode==='lesson'?l.id:(l.lesson|| (lessons.some(x=>x.id===l.id)?l.id:null));if(lessonId)actions.append(btn('Review lesson',()=>reviewQuizLesson(lessonId)));if(relatedOrigin)actions.append(btn('Return to original question',resumeRelated));actions.append(btn(quizIndex===quizIds.length-1?'Finish practice':'Next question →',()=>{quizIndex++;selected=null;hintKey='';reportKey='';render();main.focus();},'primary'));card.append(actions);}
+ orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>{const opt=opts[i];const b=englishBtn(opt,()=>{if(selected!==null)return;selected=i;if(i===correct)sessionCorrect++;else sessionMissed.push(l.id);if(quizMode==='lesson')state.answers[l.id]=i===correct;state.practiceAnswers[l.id]=i===correct;if(quizMode==='imported-bank')saveSnleSession();else save();render();document.getElementById('feedback')?.focus();},'answer');b.setAttribute('aria-pressed',String(selected===i));if(selected!==null){b.disabled=true;if(i===correct){b.className+=' answer-correct';b.setAttribute('aria-label',opt+' — correct answer');}else if(i===selected){b.className+=' answer-incorrect';b.setAttribute('aria-label',opt+' — your answer, incorrect');}}card.append(b);});
+ if(selected!==null){const feedback=add(el('div',undefined,'feedback'+(selected===correct?'':' wrong')),el('strong',selected===correct?'Correct!':'Not quite.'),englishEl('p','Answer: '+opts[correct]+'. '+explanation));feedback.id='feedback';feedback.tabIndex=-1;feedback.setAttribute('role','status');if(l.keyIdea&&Array.isArray(l.rationales)){feedback.append(el('h3','Understand the question'),generalIdea(l),el('h3','Why each option is correct or incorrect'));const reasons=el('ul');orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>reasons.append(add(el('li'),englishEl('strong',(i===correct?'Correct: ':'Incorrect: ')+opts[i]),englishEl('p',l.rationales[i]))));feedback.append(reasons);}card.append(feedback);if(l.reference)card.append(questionReference(l));else{const linkedLesson=lessons.find(x=>x.id===(quizMode==='lesson'?l.id:l.lesson));const linkedReference=linkedLesson&&sources[linkedLesson.source];if(linkedReference){const reading=questionReference({reference:linkedReference});card.append(add(el('div'),el('span','Linked lesson reading','meta'),reading));}}if(!relatedOrigin){const related=similarQuestions(l);if(related.length){const section=add(el('section',undefined,'similar-questions'),el('h3','Similar questions'),el('p','Practice another question testing a related concept.','meta'));for(const item of related)section.append(englishBtn((item.number?'Q'+item.number+' · ':'')+item.question[0],()=>startRelated([item]),'similar-question'));section.append(btn('Practice all '+related.length+' similar questions',()=>startRelated(related),'similar-all'));card.append(section);}}const actions=el('div',undefined,'actions');const lessonId=quizMode==='lesson'?l.id:(l.lesson|| (lessons.some(x=>x.id===l.id)?l.id:null));if(lessonId)actions.append(btn('Review lesson',()=>reviewQuizLesson(lessonId)));if(relatedOrigin)actions.append(btn('Return to original question',resumeRelated));actions.append(btn(quizIndex===quizIds.length-1?'Finish practice':'Next question →',()=>{quizIndex++;selected=null;hintKey='';reportKey='';saveSnleSession();render();main.focus();},'primary'));card.append(actions);}
  wrap.append(relatedOrigin?btn('Return to original question',resumeRelated,'exit-practice'):btn('Exit practice',practiceHome,'exit-practice'));
 }
 function showProgress(){const ls=lessonsForStage(state.stage);const completed=ls.filter(l=>state.done.includes(l.id)).length,answered=ls.filter(l=>typeof state.answers[l.id]==='boolean').length,correct=ls.filter(l=>state.answers[l.id]===true).length;main.append(stageHeader(),title('Your progress',storageAvailable?'Progress for your selected year. Saved on this device only.':'Progress for your selected year. Saving is currently unavailable.'));const grid=el('div',undefined,'grid progress-overview');for(const [value,label,kind,ratio] of [[completed+'/'+ls.length,'Lessons completed','care',completed/ls.length],[answered+'/'+ls.length,'Questions attempted','clipboard',answered/ls.length],[answered?Math.round(correct/answered*100)+'%':'—','Most recent answer accuracy','pulse',answered?correct/answered:0]]){const icon=el('span',undefined,'subject-mark');icon.dataset.symbol=kind;icon.setAttribute('aria-hidden','true');const card=el('article',undefined,'card stat-card');grid.append(add(card,icon,el('div',value,'stat'),el('p',label),meter(Math.round(ratio*100),100,label)));}main.append(grid,sectionHeading('Progress by subject','Every completed lesson counts.'));for(const g of subjectsForStage(state.stage)){const count=g.lessons.filter(l=>state.done.includes(l.id)).length;const p=el('progress');p.max=g.lessons.length;p.value=count;p.setAttribute('aria-label',g.name);main.append(add(el('section',undefined,'card progress-subject'),add(el('div',undefined,'progress-subject-title'),subjectMark(g.id),el('h2',g.name)),p,el('p',count+' of '+g.lessons.length+' lessons complete','meta')));}main.append(add(el('div',undefined,'actions'),btn('Keep learning',()=>change('learn'),'primary'),btn('Reset this year',()=>{if(window.confirm(tr('Clear progress for this year only?'))){const ids=new Set(ls.map(l=>l.id));state.done=state.done.filter(id=>!ids.has(id));for(const id of ids)delete state.answers[id];save();render();main.focus();}}))); }
