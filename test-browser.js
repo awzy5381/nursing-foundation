@@ -86,7 +86,7 @@ async function testView(browser,engine,viewport,base){
   await page.locator('#snle-count').fill('200');
   assert.ok((await page.locator('.snle-availability').textContent()).includes('118 in this session'),'topic caps session to available questions');checks++;
   await page.locator('#snle-topic').selectOption('all');
-  await visible(page.getByText('1588 matching questions available · 200 in this session',{exact:true}),'200-question session available');
+  await visible(page.getByText('1595 matching questions available · 200 in this session',{exact:true}),'200-question session available');
   await page.locator('#snle-count').fill('25');
 
 

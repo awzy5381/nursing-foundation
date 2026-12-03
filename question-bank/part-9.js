@@ -6440,6 +6440,230 @@
         }
       ],
       "reference": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis"
+    },
+    {
+      "id": "nf-1589",
+      "number": 1589,
+      "title": "Question 1589",
+      "topic": "maternity",
+      "question": [
+        "An RhD-negative pregnant patient asks why an indirect antiglobulin test is included in prenatal blood work. What does this test screen for?",
+        [
+          "The fetus's RhD type directly.",
+          "Maternal antibodies directed against red blood cell antigens.",
+          "Antibodies already attached to the newborn's red cells.",
+          "The patient's ability to form a clot."
+        ],
+        1,
+        "The indirect antiglobulin test detects circulating red cell antibodies. Clinically significant antibodies may cross the placenta and affect fetal red cells."
+      ],
+      "keyIdea": "A prenatal antibody screen checks for maternal red cell antibodies. A positive screen requires identification of the antibody and follow-up based on its clinical significance.",
+      "rationales": [
+        "The maternal antibody screen examines the patient's serum. Fetal RhD typing requires a separate method.",
+        "The indirect antiglobulin test detects circulating red cell antibodies. Clinically significant antibodies may cross the placenta and affect fetal red cells.",
+        "The direct antiglobulin test detects antibodies or complement attached to red cells. This prenatal screen detects circulating antibodies.",
+        "Clotting tests evaluate different components of blood and do not detect red cell antibodies."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 64, Q381",
+      "clinicalReferences": [
+        {
+          "label": "Nova Scotia Health: Guideline for perinatal antibody screening",
+          "url": "https://rcp.nshealth.ca/sites/default/files/rh/Guideline%20for%20Perinatal%20Antibody%20Screening%20FINAL_Jun2026.pdf"
+        }
+      ],
+      "reference": "https://rcp.nshealth.ca/sites/default/files/rh/Guideline%20for%20Perinatal%20Antibody%20Screening%20FINAL_Jun2026.pdf"
+    },
+    {
+      "id": "nf-1590",
+      "number": 1590,
+      "title": "Question 1590",
+      "topic": "maternity",
+      "question": [
+        "An unsensitized RhD-negative patient has just delivered an RhD-positive infant and is prescribed postpartum Rh immune globulin. What is its main preventive purpose?",
+        [
+          "To change the newborn's RhD blood type.",
+          "To treat established hemolysis in the newborn.",
+          "To reduce the chance that the patient forms their own anti-D antibodies.",
+          "To reverse any anti-D sensitization that already occurred."
+        ],
+        2,
+        "Rh immune globulin reduces maternal sensitization after exposure to RhD-positive red cells, helping protect future RhD-positive pregnancies."
+      ],
+      "keyIdea": "Rh immune globulin is preventive. Confirm maternal sensitization status and newborn RhD type, and follow the postpartum prophylaxis protocol.",
+      "rationales": [
+        "Rh immune globulin does not alter inherited blood group antigens.",
+        "This maternal injection prevents sensitization. Affected newborns require separate assessment and treatment.",
+        "Rh immune globulin reduces maternal sensitization after exposure to RhD-positive red cells, helping protect future RhD-positive pregnancies.",
+        "Prophylaxis does not reverse established maternal alloimmunization."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 69, Q412",
+      "clinicalReferences": [
+        {
+          "label": "Nova Scotia Health: Postpartum Rh immune globulin",
+          "url": "https://rcp.nshealth.ca/sites/default/files/rh/Guideline%20for%20Perinatal%20Antibody%20Screening%20FINAL_Jun2026.pdf#page=2"
+        }
+      ],
+      "reference": "https://rcp.nshealth.ca/sites/default/files/rh/Guideline%20for%20Perinatal%20Antibody%20Screening%20FINAL_Jun2026.pdf#page=2"
+    },
+    {
+      "id": "nf-1591",
+      "number": 1591,
+      "title": "Question 1591",
+      "topic": "maternity",
+      "question": [
+        "Before planned rupture of membranes during labor, which finding should the nurse promptly flag to the obstetric team because it increases the risk of cord prolapse?",
+        [
+          "A cephalic presenting part firmly engaged in the pelvis.",
+          "A maternal temperature within the usual range.",
+          "Regular contractions with a stable fetal heart rate.",
+          "A high, mobile presenting part that is not well applied to the cervix."
+        ],
+        3,
+        "Space below an unengaged presenting part can allow the cord to descend when membranes rupture."
+      ],
+      "keyIdea": "A high or mobile presenting part increases cord prolapse risk when membranes rupture. Communicate the finding before planned amniotomy.",
+      "rationales": [
+        "An engaged presenting part is more likely to fill the pelvic inlet than a high, mobile one.",
+        "Normal temperature does not identify a mechanical risk for the cord to descend.",
+        "The contraction pattern and reassuring tracing do not remove the need to assess fetal station before the procedure.",
+        "Space below an unengaged presenting part can allow the cord to descend when membranes rupture."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 47, Q267",
+      "clinicalReferences": [
+        {
+          "label": "RCOG Green-top Guideline No. 50: Umbilical cord prolapse",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/umbilical-cord-prolapse-green-top-guideline-no-50/"
+        }
+      ],
+      "reference": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/umbilical-cord-prolapse-green-top-guideline-no-50/"
+    },
+    {
+      "id": "nf-1592",
+      "number": 1592,
+      "title": "Question 1592",
+      "topic": "respiratory",
+      "question": [
+        "A patient is scheduled for aspiration of a pleural effusion. A colleague proposes marking a fixed intercostal space from a textbook without bedside imaging. What site-selection approach should the nurse expect?",
+        [
+          "The trained clinician uses thoracic ultrasound to identify a safe fluid pocket in the planned procedure position.",
+          "The same intercostal space is used for every pleural effusion.",
+          "The site is selected from the area of loudest breath sounds alone.",
+          "The site is selected by the patient based on where drainage feels most likely."
+        ],
+        0,
+        "Ultrasound identifies the effusion and nearby structures so the clinician can select a safer site for aspiration."
+      ],
+      "keyIdea": "Thoracic ultrasound guides site selection for pleural fluid aspiration. Confirm the procedure position with the clinician, because a change in position can change the accessible fluid pocket.",
+      "rationales": [
+        "Ultrasound identifies the effusion and nearby structures so the clinician can select a safer site for aspiration.",
+        "Effusion size and location vary. A fixed site may miss fluid or place adjacent structures at risk.",
+        "Auscultation supports clinical assessment but cannot reliably define a safe needle path.",
+        "Symptoms do not give enough anatomical information to choose a safe site."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 169, Q1137",
+      "clinicalReferences": [
+        {
+          "label": "British Thoracic Society: Clinical statement on pleural procedures",
+          "url": "https://www.brit-thoracic.org.uk/document-library/clinical-statements/pleural-procedures/bts-clinical-statement-on-pleural-procedures/#page=2"
+        }
+      ],
+      "reference": "https://www.brit-thoracic.org.uk/document-library/clinical-statements/pleural-procedures/bts-clinical-statement-on-pleural-procedures/#page=2"
+    },
+    {
+      "id": "nf-1593",
+      "number": 1593,
+      "title": "Question 1593",
+      "topic": "nutrition",
+      "question": [
+        "A prescribed parenteral nutrition bag is ready to start. Which setup best supports delivery at the ordered rate?",
+        [
+          "Adjust a gravity clamp once and estimate the delivered volume at the end of the shift.",
+          "Use the approved electronic infusion pump programmed to the prescribed rate.",
+          "Run the bag faster initially so the remaining volume can be given slowly.",
+          "Increase the rate to make up for any time lost during transport."
+        ],
+        1,
+        "The pump supports controlled delivery. Check the order, pump settings and required monitoring before starting."
+      ],
+      "keyIdea": "Parenteral nutrition is administered at the prescribed rate using approved infusion equipment. Manage interruptions according to local policy and the prescriber's plan.",
+      "rationales": [
+        "Gravity flow can vary, and a later volume check does not control the infusion rate.",
+        "The pump supports controlled delivery. Check the order, pump settings and required monitoring before starting.",
+        "Changing the rate without authorization can cause metabolic or fluid complications.",
+        "An interruption should be reported and managed under the nutrition protocol rather than by an independent catch-up rate."
+      ],
+      "pdfSource": "تجميعات_سعيد_New_Questions_2022_2023_2024✅.pdf, p. 88, Q426–Q427",
+      "clinicalReferences": [
+        {
+          "label": "ASPEN: Parenteral nutrition safety consensus recommendations",
+          "url": "https://aspenjournals.onlinelibrary.wiley.com/doi/full/10.1177/0148607113511992"
+        }
+      ],
+      "reference": "https://aspenjournals.onlinelibrary.wiley.com/doi/full/10.1177/0148607113511992"
+    },
+    {
+      "id": "nf-1594",
+      "number": 1594,
+      "title": "Question 1594",
+      "topic": "nutrition",
+      "question": [
+        "A severely malnourished adult with minimal intake for more than a week starts parenteral nutrition cautiously under specialist supervision. Which new laboratory change should raise concern for refeeding syndrome?",
+        [
+          "A stable serum sodium concentration.",
+          "An unchanged hemoglobin concentration.",
+          "A marked fall in serum phosphate.",
+          "A stable serum creatinine concentration."
+        ],
+        2,
+        "Carbohydrate delivery can drive phosphate into cells. A rapid decline after restarting nutrition is an important warning sign."
+      ],
+      "keyIdea": "High-risk patients need a monitored nutrition plan when intake restarts. Follow closely for falling phosphate, potassium or magnesium according to the prescribed protocol.",
+      "rationales": [
+        "A stable sodium result does not signal the characteristic electrolyte shifts associated with refeeding.",
+        "An unchanged hemoglobin does not identify a metabolic response to restarting nutrition.",
+        "Carbohydrate delivery can drive phosphate into cells. A rapid decline after restarting nutrition is an important warning sign.",
+        "Stable creatinine does not rule out or identify the electrolyte shifts associated with refeeding."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 201, Q1384",
+      "clinicalReferences": [
+        {
+          "label": "NICE CG32: Nutrition support and refeeding risk",
+          "url": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+    },
+    {
+      "id": "nf-1595",
+      "number": 1595,
+      "title": "Question 1595",
+      "topic": "emergency",
+      "question": [
+        "After a head injury, an adult becomes less responsive. The nurse observes a widening pulse pressure, a falling heart rate and irregular breathing. Which interpretation requires immediate escalation?",
+        [
+          "An expected physiologic response to sleeping.",
+          "Simple dehydration as the best explanation for all findings.",
+          "Normal adaptation to stable pain control.",
+          "Cushing response associated with critically raised intracranial pressure."
+        ],
+        3,
+        "Widening pulse pressure, bradycardia and irregular respirations are a late warning pattern of raised intracranial pressure."
+      ],
+      "keyIdea": "The Cushing response is a late warning sign in severe intracranial hypertension. Escalate neurologic deterioration promptly without waiting for every element of the triad.",
+      "rationales": [
+        "Irregular breathing and declining consciousness with these circulatory changes are emergency signs.",
+        "Dehydration can affect blood pressure and pulse, but it does not explain this combination after head injury as well as rising intracranial pressure.",
+        "The pattern is a sign of severe neurologic deterioration, rather than expected analgesic adjustment.",
+        "Widening pulse pressure, bradycardia and irregular respirations are a late warning pattern of raised intracranial pressure."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 83",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Cushing reflex",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK549801/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK549801/"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
