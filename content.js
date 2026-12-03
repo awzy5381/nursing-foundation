@@ -1284,6 +1284,138 @@ const remainingLessonQuestionReview={
  ]
 };
 for(const item of lessons){const entry=remainingLessonQuestionReview[item.id];if(!entry)continue;const [idea,...wrong]=entry;const [,options,correct,explanation]=item.question;let index=0;item.keyIdea=idea;item.rationales=options.map((_,i)=>i===correct?explanation:wrong[index++]);}
+Object.assign(sources, {
+  "adpie": "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process",
+  "nursing-diagnosis": "https://www.ncbi.nlm.nih.gov/sites/books/NBK610818/",
+  "care-planning": "https://openstax.org/books/fundamentals-nursing/pages/13-4-focus-of-the-planning-phase",
+  "health-history": "https://openstax.org/books/fundamentals-nursing/pages/12-3-collection-of-assessment-data"
+});
+lessons.push(...[
+  {
+    "id": "adpie",
+    "group": "basics",
+    "title": "The nursing process (ADPIE)",
+    "intro": "ADPIE organizes nursing care from assessment through evaluation. It helps explain why an intervention is chosen and how its effect will be checked.",
+    "points": [
+      "Assessment gathers reported and observed data.",
+      "Nursing diagnosis identifies a patient response supported by the assessment.",
+      "Planning sets an outcome, implementation delivers the agreed care, and evaluation compares the response with the outcome."
+    ],
+    "example": "A mobility plan is revised after the patient develops dizziness.",
+    "safety": "During acute deterioration, summon help and address immediate threats according to your training.",
+    "application": "Name the steps used when you notice, address and reassess a patient’s problem.",
+    "source": "adpie",
+    "question": [
+      "After assisting a patient to a chair, which action is evaluation?",
+      [
+        "Compare the patient’s tolerance with the planned outcome",
+        "Write down the planned transfer before attempting it",
+        "Ask for the baseline mobility history before planning"
+      ],
+      0,
+      "Evaluation compares the observed response with the expected outcome."
+    ],
+    "keyIdea": "Evaluation compares actual response with the planned outcome and guides revision.",
+    "rationales": [
+      "Evaluation compares the observed response with the expected outcome.",
+      "Writing the plan belongs to planning.",
+      "Gathering the mobility history belongs to assessment."
+    ]
+  },
+  {
+    "id": "nursing-diagnosis",
+    "group": "basics",
+    "title": "Nursing diagnoses and clinical cues",
+    "intro": "Nursing diagnosis connects assessment cues to a patient response that nursing care can address.",
+    "points": [
+      "Group symptoms and observations that may share a cause.",
+      "A current problem is supported by signs or symptoms.",
+      "A risk diagnosis identifies vulnerability supported by risk factors."
+    ],
+    "example": "Weakness, an unsteady gait and a recent fall support concern about further falls.",
+    "safety": "Escalate new symptoms that could indicate acute illness before completing routine documentation.",
+    "application": "Explain why a medical diagnosis alone cannot establish the patient’s nursing priorities.",
+    "source": "nursing-diagnosis",
+    "question": [
+      "Which finding supports a risk of falling without claiming a fall has already occurred?",
+      [
+        "The patient was found on the floor and may be injured",
+        "The patient becomes unsteady when turning",
+        "The patient is already being treated for a fracture from a fall"
+      ],
+      1,
+      "Unsteadiness is a risk factor and does not establish that a fall has occurred."
+    ],
+    "keyIdea": "A risk diagnosis describes vulnerability supported by risk factors.",
+    "rationales": [
+      "Finding the patient on the floor requires evaluation of a possible existing injury.",
+      "Unsteadiness is a risk factor and does not establish that a fall has occurred.",
+      "A fracture already sustained in a fall is an existing injury."
+    ]
+  },
+  {
+    "id": "care-planning",
+    "group": "basics",
+    "title": "Writing and evaluating a nursing care plan",
+    "intro": "A nursing care plan connects each priority problem with an outcome, interventions and a way to assess progress.",
+    "points": [
+      "Write an outcome that describes what the patient will achieve.",
+      "Choose interventions suited to the patient and the care setting.",
+      "Reassess using the same measure agreed during planning."
+    ],
+    "example": "A patient and nurse agree to practise a safe bed-to-chair transfer this shift.",
+    "safety": "Update the plan when new observations make the original intervention unsafe.",
+    "application": "Choose one goal the next nurse can evaluate without guessing what it means.",
+    "source": "care-planning",
+    "question": [
+      "Which entry is a measurable patient outcome?",
+      [
+        "Help the patient transfer whenever possible",
+        "Assess the patient for signs of dizziness",
+        "By the end of the shift the patient will transfer to the chair with one-person assistance and no dizziness"
+      ],
+      2,
+      "The outcome specifies the activity, assistance, timeframe and a symptom to check."
+    ],
+    "keyIdea": "A measurable outcome describes a patient result a clinician can observe within a defined timeframe.",
+    "rationales": [
+      "Helping the patient transfer is an intervention and has no clear target in this wording.",
+      "Checking for dizziness is an assessment that can help measure the outcome.",
+      "The outcome specifies the activity, assistance, timeframe and a symptom to check."
+    ]
+  },
+  {
+    "id": "health-history",
+    "group": "basics",
+    "title": "Taking a focused health history",
+    "intro": "A focused history explores the patient’s concern and gathers the information needed for the next clinical decision.",
+    "points": [
+      "Ask the patient to describe their main concern in their own words.",
+      "Clarify onset, associated symptoms and what changes the problem.",
+      "Record the source and verify discrepancies where possible."
+    ],
+    "example": "For new dizziness, ask when it began and what the patient was doing.",
+    "safety": "Urgent symptoms take priority over completing the interview.",
+    "application": "Compare the reported symptoms with observations and identify what still needs checking.",
+    "source": "health-history",
+    "question": [
+      "Which note clearly distinguishes a reported symptom from an observation?",
+      [
+        "Patient reports dizziness on standing and grips the bed rail during the transfer",
+        "Patient is dizzy because of dehydration",
+        "Patient has poor effort and is probably anxious"
+      ],
+      0,
+      "The note identifies the patient’s report and separately describes an observed action."
+    ],
+    "keyIdea": "Document what the patient says and what you observe as separate pieces of evidence.",
+    "rationales": [
+      "The note identifies the patient’s report and separately describes an observed action.",
+      "The cause is assumed without supporting assessment.",
+      "The note uses judgment and speculation instead of observable details."
+    ]
+  }
+]);
 const stages=[{"id":"y1","name":"Year 1","title":"Foundations","desc":"Understand the body, basic care and infection prevention.","subjects":[["body","Anatomy and physiology"],["basics","Nursing fundamentals"],["infection","Infection prevention"],["comfort","Daily care"],["skills","Basic skills"]]},{"id":"y2","name":"Year 2","title":"Clinical foundations","desc":"Understand observations, common diseases, medicines and tests.","subjects":[["assessment2","Patient observations"],["conditions","Common conditions"],["medication","Medication basics"],["labs","Laboratory tests"],["skills","Clinical skills"],["nutrition2","Nutrition"],["bls","Basic life support (BLS)"]]},{"id":"y3","name":"Year 3","title":"Clinical nursing","desc":"Explore the main areas of nursing practice.","subjects":[["surgical","Medical-surgical nursing"],["pediatric","Children's nursing"],["maternity","Maternity and newborn care"],["mental","Mental health"],["community","Community nursing"],["older","Older adult care"]]},{"id":"y4","name":"Year 4","title":"Preparing for practice","desc":"Recognize emergencies and prepare for placements and exams.","subjects":[["emergency","Recognizing emergencies"],["shift","Preparing for practice"],["acls","ACLS introduction"]]},{"id":"grad","name":"New nurse","title":"Your first year","desc":"Build safe working habits and confidence on the ward.","subjects":[["shift","Your first shifts"],["medication","Medication reconciliation"],["codepractice","Resuscitation team practice"]]}];
 const groupStages={"body":"y1","basics":"y1","infection":"y1","comfort":"y1","skills":"y2","assessment2":"y2","conditions":"y2","medication":"y2","labs":"y2","nutrition2":"y2","surgical":"y3","pediatric":"y3","maternity":"y3","mental":"y3","community":"y3","older":"y3","emergency":"y4","shift":"grad","bls":"y2","acls":"y4","codepractice":"grad"};
 const stageOverrides={"vitals":"y1","pain":"y1","mobility":"y1","oralcare":"y1","pressure":"y1","communication":"y4","placement":"y4","priorities":"y4","reflection":"y4","studyplan":"y4","prioritization":"y4","handoverpractice":"y4","examrevision":"y4","medrecon":"grad","clinicalnotes":"y4","skillcheck":"y4","examquestions":"y4"};
