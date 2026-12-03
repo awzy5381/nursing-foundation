@@ -76,7 +76,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,'I understand — continue to SNLE');
   await visible(heading(page,'Build your SNLE practice session'),'SNLE session builder');
   eq(await page.locator('#snle-count').getAttribute('max'),'200','maximum 200 questions');
-  eq(await page.locator('#snle-mode').inputValue(),'unanswered','unanswered-only default');
+  eq(await page.locator('#snle-mode input:checked').getAttribute('value'),'unanswered','unanswered-only default');
   await page.locator('#snle-topic').selectOption('pediatric');
   await page.locator('#snle-count').fill('200');
   assert.ok((await page.locator('.snle-availability').textContent()).includes('106 in this session'),'topic caps session to available questions');checks++;

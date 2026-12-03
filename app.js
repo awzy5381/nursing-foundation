@@ -286,11 +286,17 @@ function snlePool(topic,mode,base=importedBank){
 function snleSelect(id,label,options,value){
  const control=el('select');control.id=id;for(const [key,name] of options){const option=el('option',name);option.value=key;control.append(option);}control.value=value;const caption=el('label',label);caption.setAttribute('for',id);return {control,field:add(el('div',undefined,'snle-field'),caption,control)};
 }
+function snleChoice(id,label,options,value){
+ let current=value;const control=el('fieldset',undefined,'snle-choice');control.id=id;control.append(el('legend',label));
+ for(const [key,name] of options){const row=el('label',undefined,'snle-choice-option');const radio=el('input');radio.type='radio';radio.name=id;radio.value=key;radio.checked=key===value;radio.addEventListener('change',()=>{current=key;});row.append(radio,el('span',name));control.append(row);}
+ Object.defineProperty(control,'value',{get:()=>current});
+ return {control,field:add(el('div',undefined,'snle-field snle-field-wide'),control)};
+}
 function snleExamBuilder(){
  const box=add(el('section',undefined,'snle-builder'),el('h3','Build your SNLE practice session'));
  const topics=snleTopics.map(([key,label])=>[key,label+' ('+snlePool(key,'all').length+')']);
  const topic=snleSelect('snle-topic','Topic',topics,snleConfig.topic);
- const mode=snleSelect('snle-mode','Question selection',[['unanswered','Unanswered only (no repeats)'],['all','All questions — randomized'],['incorrect','Previously incorrect questions'],['flagged','Flagged questions']],snleConfig.mode);
+ const mode=snleChoice('snle-mode','Question selection',[['unanswered','Unanswered only (no repeats)'],['all','All questions — randomized'],['incorrect','Previously incorrect questions'],['flagged','Flagged questions']],snleConfig.mode);
  const count=el('input');count.id='snle-count';count.type='number';count.min='1';count.max='200';count.step='1';count.value=String(snleConfig.count);count.inputMode='numeric';const countLabel=el('label','Number of questions (1–200)');countLabel.setAttribute('for',count.id);
  const status=el('p',undefined,'snle-availability');status.setAttribute('role','status');const launch=btn('Start practice',()=>{const pool=snlePool(snleConfig.topic,snleConfig.mode);const n=Math.min(200,Math.max(1,Math.floor(Number(i18n.digits(count.value))||1)),pool.length);if(n>0)startQuiz(shuffledIds(pool,n),'imported-bank');},'primary snle-start');
  const update=()=>{snleConfig.topic=topic.control.value;snleConfig.mode=mode.control.value;const value=Math.floor(Number(i18n.digits(count.value)));if(Number.isFinite(value)&&value>=1&&value<=200)snleConfig.count=value;const available=snlePool(snleConfig.topic,snleConfig.mode).length;const actual=Math.min(available,200,Math.max(1,Number.isFinite(value)?value:1));status.textContent=tr(available+' matching questions available · '+actual+' in this session');launch.disabled=!available||!Number.isFinite(value)||value<1||value>200;};
