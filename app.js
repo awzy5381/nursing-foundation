@@ -126,7 +126,7 @@ function makeEducationalVisual(l){
  if(item.note)caption.append(el('p',item.note,'meta'));else if(['photograph','equipment'].includes(item.kind))caption.append(el('p','Recognition only; not a complete procedure or treatment guide.','meta'));
  const failure=el('p','Image could not load. Use the original image link below.','image-load-warning');failure.hidden=true;failure.setAttribute('role','status');
  let attemptedRemote=false;
- img.addEventListener('error',()=>{if(!attemptedRemote){attemptedRemote=true;img.src=item.src;return;}img.hidden=true;failure.hidden=false;});
+ img.addEventListener('error',()=>{if(!attemptedRemote){attemptedRemote=true;img.src=item.src;return;}img.hidden=true;zoom.hidden=true;failure.hidden=false;});
  img.addEventListener('load',()=>{failure.hidden=true;img.hidden=false;});
  const zoom=el('button',undefined,'image-zoom');zoom.type='button';zoom.setAttribute('aria-label','Enlarge picture');zoom.setAttribute('aria-expanded','false');zoom.append(img);
  zoom.addEventListener('click',()=>{const open=fig.classList.toggle('image-expanded');zoom.setAttribute('aria-expanded',String(open));zoom.setAttribute('aria-label',open?'Shrink picture':'Enlarge picture');});
