@@ -79,7 +79,7 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('#snle-mode').inputValue(),'unanswered','unanswered-only default');
   await page.locator('#snle-topic').selectOption('pediatric');
   await page.locator('#snle-count').fill('200');
-  assert.ok((await page.locator('.snle-availability').textContent()).includes('106 in this session'),'topic caps session to available questions');checks++;
+  assert.ok((await page.locator('.snle-availability').textContent()).includes('107 in this session'),'topic caps session to available questions');checks++;
   await page.locator('#snle-topic').selectOption('all');
   await visible(page.getByText('1387 matching questions available · 200 in this session',{exact:true}),'200-question session available');
   await page.locator('#snle-count').fill('25');
@@ -134,10 +134,10 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Exit practice');
   // Arabic question-bank regression: Arabic digits, untouched stem/options and translated general idea.
   await page.locator('#language-switch').click();
-  const arabicImported=require('./question-bank/part-1.js')[0];
-  await page.getByRole('searchbox',{name:'البحث في بنك أسئلة التمريض'}).fill('١');
+  const arabicImported=require('./question-bank/part-8.js')[0];
+  await page.getByRole('searchbox',{name:'البحث في بنك أسئلة التمريض'}).fill('١٣٦٧');
   await click(page,'بحث');
-  await click(page,'Q1 · '+arabicImported.question[0]);
+  await click(page,'Q1367 · '+arabicImported.question[0]);
   eq(await page.locator('.quiz-card h1').getAttribute('dir'),'ltr','Arabic bank English stem direction');
   await click(page,'عرض التلميح');
   assert.ok(await page.locator('mark.question-clue').count()>0,'Arabic mode hint highlights original English');checks++;
@@ -147,7 +147,7 @@ async function testView(browser,engine,viewport,base){
   const arabicChoices=await page.locator('.answer').allTextContents();
   eq(JSON.stringify(arabicChoices.slice().sort()),JSON.stringify(arabicImported.question[1].slice().sort()),'Arabic mode answer choices unchanged');
   await click(page,arabicImported.question[1][arabicImported.question[2]]);
-  await visible(page.getByText(require('./question-ideas-ar/part-01.js')['nf-1'],{exact:true}),'Arabic bank explanation');
+  await visible(page.getByText(require('./question-ideas-ar/part-15.js')[arabicImported.id],{exact:true}),'Arabic bank explanation');
   await layout(page,tag+' Arabic bank feedback');
   await click(page,'الخروج من التدريب');
   await page.reload({waitUntil:'load'});
