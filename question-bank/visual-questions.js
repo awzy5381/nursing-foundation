@@ -4243,6 +4243,126 @@
         "alt": "Clinical image for this question",
         "description": "From left to right, the diagram shows chest wall, a thin lining, the pleural space, a second thin layer marked X, and lung tissue. X lies directly against the lung surface."
       }
+    },
+    {
+      "id": "nf-1794",
+      "number": 1794,
+      "title": "Question 1794",
+      "topic": "medical",
+      "question": [
+        "Which pattern is more characteristic of untreated ulcerative colitis?",
+        [
+          "Panel A",
+          "Panel B",
+          "Both panels equally",
+          "Neither panel"
+        ],
+        0,
+        "Untreated ulcerative colitis typically begins in the rectum and extends proximally through the colon in a continuous pattern."
+      ],
+      "keyIdea": "Untreated ulcerative colitis typically begins in the rectum and extends proximally through the colon in a continuous pattern.",
+      "keyIdeaAr": "يبدأ التهاب القولون التقرحي غير المعالج عادةً من المستقيم ويمتد بصورة متصلة نحو أجزاء أعلى من القولون. أما المناطق الملتهبة المتقطعة فتُشاهد أكثر في داء كرون.",
+      "rationales": [
+        "Untreated ulcerative colitis typically begins in the rectum and extends proximally through the colon in a continuous pattern.",
+        "Separated inflamed areas with intervening unaffected bowel are skip lesions, a pattern more characteristic of Crohn disease.",
+        "The continuous rectum-first pattern in A is more characteristic of untreated ulcerative colitis than the discontinuous pattern in B.",
+        "Panel A depicts a classic distribution of untreated ulcerative colitis."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, pp. 31, 33",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Differentiating Crohn disease and ulcerative colitis",
+          "url": "https://www.merckmanuals.com/professional/multimedia/table/differentiating-crohn-disease-and-ulcerative-colitis"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/multimedia/table/differentiating-crohn-disease-and-ulcerative-colitis",
+      "image": {
+        "src": "assets/question-visuals/colon-inflammation-patterns.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "In A, inflammation is continuous from the rectum into the colon. In B, separate inflamed segments are separated by unaffected bowel, with the rectum spared."
+      }
+    },
+    {
+      "id": "nf-1795",
+      "number": 1795,
+      "title": "Question 1795",
+      "topic": "medical",
+      "question": [
+        "What type of hemodialysis access is marked X?",
+        [
+          "Arteriovenous fistula",
+          "Arteriovenous graft",
+          "Tunneled central venous catheter",
+          "Peritoneal dialysis catheter"
+        ],
+        0,
+        "A surgically created AV fistula directly connects a native artery to a native vein, increasing blood flow through the vein for hemodialysis access."
+      ],
+      "keyIdea": "A surgically created AV fistula directly connects a native artery to a native vein, increasing blood flow through the vein for hemodialysis access.",
+      "keyIdeaAr": "يصل الناسور الشرياني الوريدي شريانًا بوريد من أوعية المريض مباشرةً، مما يزيد تدفق الدم عبر الوريد لاستخدامه في غسيل الكلى الدموي.",
+      "rationales": [
+        "A surgically created AV fistula directly connects a native artery to a native vein, increasing blood flow through the vein for hemodialysis access.",
+        "An AV graft connects the artery and vein using an intervening artificial conduit.",
+        "A tunneled dialysis catheter enters a central vein and does not form an artery-to-vein connection in the forearm.",
+        "This catheter enters the abdominal cavity and does not connect blood vessels."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 41",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Hemodialysis and vascular access",
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis",
+      "image": {
+        "src": "assets/question-visuals/forearm-native-vessel-connection.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "An artery and a vein in the forearm are connected directly at X. Both are the patient’s own vessels, with no separate graft segment."
+      }
+    },
+    {
+      "id": "nf-1796",
+      "number": 1796,
+      "title": "Question 1796",
+      "topic": "medical",
+      "question": [
+        "Which treatment and phase does this setup show?",
+        [
+          "Peritoneal dialysis fill phase",
+          "Peritoneal dialysis dwell phase",
+          "Peritoneal dialysis drain phase",
+          "Hemodialysis treatment"
+        ],
+        0,
+        "During the fill phase, fresh dialysis solution enters the peritoneal cavity through the abdominal catheter."
+      ],
+      "keyIdea": "During the fill phase, fresh dialysis solution enters the peritoneal cavity through the abdominal catheter.",
+      "keyIdeaAr": "في مرحلة الملء من الغسيل البريتوني يدخل محلول الغسيل إلى التجويف البريتوني عبر القسطرة. يبقى المحلول خلال مرحلة المكوث ثم يخرج في مرحلة التصريف.",
+      "rationales": [
+        "During the fill phase, fresh dialysis solution enters the peritoneal cavity through the abdominal catheter.",
+        "During the dwell phase, the solution remains in the abdomen. The arrow in this diagram shows fresh solution flowing into the abdomen.",
+        "During draining, used solution flows out of the abdomen into a drainage bag, the opposite direction to the arrow.",
+        "Hemodialysis circulates the patient’s blood through an external dialyzer using vascular access."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 42",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Peritoneal dialysis",
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/peritoneal-dialysis"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/peritoneal-dialysis",
+      "image": {
+        "src": "assets/question-visuals/dialysate-abdominal-catheter.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "Fresh dialysis solution flows from a bag through a catheter into the abdominal cavity. The arrow points toward the patient."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
