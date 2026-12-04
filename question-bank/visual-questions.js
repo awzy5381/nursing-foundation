@@ -3483,6 +3483,406 @@
         "alt": "Clinical image for this question",
         "description": "A soft chest band and adjustable fabric straps connect to foot stirrups on both legs. The infant’s hips are held flexed and apart."
       }
+    },
+    {
+      "id": "nf-1775",
+      "number": 1775,
+      "title": "Question 1775",
+      "topic": "cardiac",
+      "question": [
+        "Under the 2025 AHA/ACC adult guideline, which category does this office reading fall into?",
+        [
+          "Stage 2 hypertension range",
+          "Stage 1 hypertension range",
+          "Elevated blood pressure range",
+          "Normal range"
+        ],
+        0,
+        "The systolic value is at least 140 mmHg, so this reading falls in the higher category. One reading alone does not establish the diagnosis."
+      ],
+      "keyIdea": "The systolic value is at least 140 mmHg, so this reading falls in the higher category. One reading alone does not establish the diagnosis.",
+      "keyIdeaAr": "تُصنّف هذه القراءة حسب الفئة الأعلى للمكوّنين. الضغط الانقباضي ١٤٦ يقع في مجال المرحلة الثانية وفق هذا الدليل.",
+      "rationales": [
+        "The systolic value is at least 140 mmHg, so this reading falls in the higher category. One reading alone does not establish the diagnosis.",
+        "The diastolic value fits stage 1, but the higher systolic category takes precedence.",
+        "This category requires a systolic value of 120–129 and a diastolic value below 80 mmHg.",
+        "Both values would need to be below the normal cutoffs."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 16, Q63",
+      "clinicalReferences": [
+        {
+          "label": "AHA and ACC: 2025 adult blood pressure guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356"
+        }
+      ],
+      "reference": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356",
+      "image": {
+        "src": "assets/question-visuals/bp-office-reading.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The display shows 146 mmHg systolic and 86 mmHg diastolic."
+      }
+    },
+    {
+      "id": "nf-1776",
+      "number": 1776,
+      "title": "Question 1776",
+      "topic": "leadership",
+      "question": [
+        "Which Blake–Mouton leadership style corresponds to point X on the grid?",
+        [
+          "Team leadership",
+          "Country-club management",
+          "Authority–compliance management",
+          "Impoverished management"
+        ],
+        0,
+        "The 9,9 position represents high concern for people and production."
+      ],
+      "keyIdea": "The 9,9 position represents high concern for people and production.",
+      "keyIdeaAr": "يمثل الموقع ٩،٩ اهتمامًا مرتفعًا بالأفراد والإنتاج، وهو نمط قيادة الفريق.",
+      "rationales": [
+        "The 9,9 position represents high concern for people and production.",
+        "This style emphasizes people more than production.",
+        "This style emphasizes production more than people.",
+        "This style rates low on both axes."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 83, Q383",
+      "clinicalReferences": [
+        {
+          "label": "APA: Blake–Mouton managerial grid",
+          "url": "https://dictionary.apa.org/blake-mouton-managerial-grid"
+        }
+      ],
+      "reference": "https://dictionary.apa.org/blake-mouton-managerial-grid",
+      "image": {
+        "src": "assets/question-visuals/leadership-grid-marker.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "X lies at 9 on the concern-for-production axis and 9 on the concern-for-people axis."
+      }
+    },
+    {
+      "id": "nf-1777",
+      "number": 1777,
+      "title": "Question 1777",
+      "topic": "assessment",
+      "question": [
+        "Which examination sign is demonstrated by this involuntary response?",
+        [
+          "Brudzinski sign",
+          "Kernig sign",
+          "Babinski sign",
+          "Romberg sign"
+        ],
+        0,
+        "Involuntary hip and knee flexion with passive neck flexion is the Brudzinski response."
+      ],
+      "keyIdea": "Involuntary hip and knee flexion with passive neck flexion is the Brudzinski response.",
+      "keyIdeaAr": "علامة برودزينسكي هي ثني الوركين والركبتين لا إراديًا عند ثني الرقبة سلبيًا.",
+      "rationales": [
+        "Involuntary hip and knee flexion with passive neck flexion is the Brudzinski response.",
+        "Kernig testing looks for pain or resistance during knee extension with the hip flexed.",
+        "A Babinski response involves great toe extension after plantar stimulation.",
+        "Romberg testing assesses standing balance."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 211, Q970",
+      "clinicalReferences": [
+        {
+          "label": "NHS Education for Scotland: Examination for signs of meningism",
+          "url": "https://www.cpdconnect.nhs.scot/media/2792/paeds-emergencies-appendices.pdf"
+        }
+      ],
+      "reference": "https://www.cpdconnect.nhs.scot/media/2792/paeds-emergencies-appendices.pdf",
+      "image": {
+        "src": "assets/question-visuals/meningeal-flexion-response.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "While the patient lies supine, passive neck flexion triggers involuntary flexion of both hips and knees."
+      }
+    },
+    {
+      "id": "nf-1778",
+      "number": 1778,
+      "title": "Question 1778",
+      "topic": "pediatric",
+      "question": [
+        "Which spinal defect best matches the anatomy shown in the diagram?",
+        [
+          "Spina bifida occulta",
+          "Meningocele",
+          "Myelomeningocele",
+          "Scoliosis"
+        ],
+        0,
+        "A vertebral gap without a protruding sac is consistent with spina bifida occulta."
+      ],
+      "keyIdea": "A vertebral gap without a protruding sac is consistent with spina bifida occulta.",
+      "keyIdeaAr": "السنسنة المشقوقة الخفية تظهر كفجوة عظمية دون كيس بارز مع بقاء الجلد سليمًا.",
+      "rationales": [
+        "A vertebral gap without a protruding sac is consistent with spina bifida occulta.",
+        "A meningocele involves a protruding sac containing meninges.",
+        "A myelomeningocele involves protruding neural tissue and meninges.",
+        "Scoliosis describes lateral curvature rather than the posterior bony gap shown here."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, pp. 220–221, Q1005",
+      "clinicalReferences": [
+        {
+          "label": "CDC: About spina bifida",
+          "url": "https://www.cdc.gov/spina-bifida/about/index.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/spina-bifida/about/index.html",
+      "image": {
+        "src": "assets/question-visuals/spine-closed-bony-gap.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The posterior vertebral elements have a gap. The overlying skin is intact and no sac protrudes through the gap."
+      }
+    },
+    {
+      "id": "nf-1779",
+      "number": 1779,
+      "title": "Question 1779",
+      "topic": "pediatric",
+      "question": [
+        "What abnormal connection does X mark in this infant airway diagram?",
+        [
+          "A distal tracheoesophageal fistula",
+          "An isolated esophageal atresia with no fistula",
+          "A proximal tracheoesophageal fistula",
+          "A patent ductus arteriosus"
+        ],
+        0,
+        "The illustrated channel joins the trachea to the distal esophagus below the blind upper pouch."
+      ],
+      "keyIdea": "The illustrated channel joins the trachea to the distal esophagus below the blind upper pouch.",
+      "keyIdeaAr": "يشير X إلى ناسور يصل الرغامى بالجزء البعيد من المريء أسفل الجيب العلوي المغلق.",
+      "rationales": [
+        "The illustrated channel joins the trachea to the distal esophagus below the blind upper pouch.",
+        "This would lack the airway-to-esophagus channel at X.",
+        "A proximal fistula would connect the upper pouch to the airway.",
+        "This is a vascular connection rather than a connection between the airway and esophagus."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 223, Q1016",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Esophageal atresia and tracheoesophageal fistula",
+          "url": "https://archive.cdc.gov/www_cdc_gov/ncbddd/birthdefects/surveillancemanual/quick-reference-handbook/oesophageal-atresia-tracheo-fesophageal-fistula.html"
+        }
+      ],
+      "reference": "https://archive.cdc.gov/www_cdc_gov/ncbddd/birthdefects/surveillancemanual/quick-reference-handbook/oesophageal-atresia-tracheo-fesophageal-fistula.html",
+      "image": {
+        "src": "assets/question-visuals/distal-airway-connection.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The upper esophagus ends blindly. X marks a channel from the trachea to the lower esophagus."
+      }
+    },
+    {
+      "id": "nf-1780",
+      "number": 1780,
+      "title": "Question 1780",
+      "topic": "assessment",
+      "question": [
+        "What finding does the arrow indicate during the forward-bend screen?",
+        [
+          "Asymmetric rib prominence",
+          "Symmetric rib elevation",
+          "An exaggerated lumbar curve viewed from the side",
+          "Equal shoulder height while upright"
+        ],
+        0,
+        "A rib prominence during forward bending can suggest trunk rotation and warrants assessment rather than establishing a diagnosis by itself."
+      ],
+      "keyIdea": "A rib prominence during forward bending can suggest trunk rotation and warrants assessment rather than establishing a diagnosis by itself.",
+      "keyIdeaAr": "بروز الأضلاع في جهة واحدة عند الانحناء للأمام قد يشير إلى دوران الجذع ويستدعي التقييم.",
+      "rationales": [
+        "A rib prominence during forward bending can suggest trunk rotation and warrants assessment rather than establishing a diagnosis by itself.",
+        "The silhouette shows unequal height on the two sides.",
+        "The diagram is a posterior view focused on rib cage asymmetry.",
+        "The patient is bending forward, and the arrow points to the rib contour."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 89, item 815",
+      "clinicalReferences": [
+        {
+          "label": "Scoliosis Research Society: Scoliosis",
+          "url": "https://etext.srs.org/patients-and-families/conditions-and-treatments/parents/scoliosis"
+        }
+      ],
+      "reference": "https://etext.srs.org/patients-and-families/conditions-and-treatments/parents/scoliosis",
+      "image": {
+        "src": "assets/question-visuals/forward-bend-rib-asymmetry.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "A posterior view during forward bending shows one side of the rib cage standing higher than the other."
+      }
+    },
+    {
+      "id": "nf-1781",
+      "number": 1781,
+      "title": "Question 1781",
+      "topic": "pediatric",
+      "question": [
+        "Which examination maneuver is associated with the reduction shown by the sequence?",
+        [
+          "Ortolani maneuver",
+          "Barlow maneuver",
+          "Galeazzi assessment",
+          "Trendelenburg assessment"
+        ],
+        0,
+        "Ortolani detects reduction of a displaced femoral head into the acetabulum."
+      ],
+      "keyIdea": "Ortolani detects reduction of a displaced femoral head into the acetabulum.",
+      "keyIdeaAr": "تُظهر مناورة أورتولاني عودة رأس عظم الفخذ المزاح إلى الحُق أثناء فحص المختص.",
+      "rationales": [
+        "Ortolani detects reduction of a displaced femoral head into the acetabulum.",
+        "Barlow assesses instability of a hip that starts reduced, the opposite direction from the illustrated sequence.",
+        "Galeazzi compares knee height with the hips and knees flexed.",
+        "Trendelenburg assesses pelvic drop during single-leg stance."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 92, item 830",
+      "clinicalReferences": [
+        {
+          "label": "AAP: Evaluation and referral for developmental dysplasia of the hip",
+          "url": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52541/Evaluation-and-Referral-for-Developmental"
+        }
+      ],
+      "reference": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52541/Evaluation-and-Referral-for-Developmental",
+      "image": {
+        "src": "assets/question-visuals/infant-hip-reduction-sequence.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "A shows the femoral head outside the socket. B shows it seated in the socket after gentle abduction during a clinician’s exam."
+      }
+    },
+    {
+      "id": "nf-1782",
+      "number": 1782,
+      "title": "Question 1782",
+      "topic": "maternity",
+      "question": [
+        "Which description best fits this newborn stool sequence?",
+        [
+          "Meconium followed by transitional stool",
+          "Transitional stool followed by meconium",
+          "Two examples of mature yellow milk stool",
+          "Two examples of pale acholic stool"
+        ],
+        0,
+        "The first dark stool is consistent with meconium. Green-brown stool during increasing intake can represent transition."
+      ],
+      "keyIdea": "The first dark stool is consistent with meconium. Green-brown stool during increasing intake can represent transition.",
+      "keyIdeaAr": "يظهر العقي أولًا بلون داكن ثم قد يصبح البراز أخضر أو بنيًا خلال المرحلة الانتقالية مع ازدياد تناول الحليب.",
+      "rationales": [
+        "The first dark stool is consistent with meconium. Green-brown stool during increasing intake can represent transition.",
+        "This reverses the expected chronological sequence.",
+        "The swatches show dark and green-brown stool, not mature yellow stool.",
+        "Neither swatch is pale, gray-white, or clay colored."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 133, Q1152",
+      "clinicalReferences": [
+        {
+          "label": "AAP: First office visit, 3–5 days",
+          "url": "https://www.aap.org/en/patient-care/newborn-infant-and-early-childhood-nutrition/newborn-and-infant-health-assessment-and-promotion/first-office-visit-3-5-days/"
+        }
+      ],
+      "reference": "https://www.aap.org/en/patient-care/newborn-infant-and-early-childhood-nutrition/newborn-and-infant-health-assessment-and-promotion/first-office-visit-3-5-days/",
+      "image": {
+        "src": "assets/question-visuals/newborn-stool-swatch-pair.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "A is the first stool after birth and appears near-black. B appears green-brown on day 3 as milk intake increases."
+      }
+    },
+    {
+      "id": "nf-1783",
+      "number": 1783,
+      "title": "Question 1783",
+      "topic": "assessment",
+      "question": [
+        "Which sign is illustrated by the hand response during cuff inflation?",
+        [
+          "Trousseau sign",
+          "Chvostek sign",
+          "Brudzinski sign",
+          "Babinski sign"
+        ],
+        0,
+        "Cuff-associated carpal spasm is the Trousseau response and can occur with latent tetany."
+      ],
+      "keyIdea": "Cuff-associated carpal spasm is the Trousseau response and can occur with latent tetany.",
+      "keyIdeaAr": "التشنج الرسغي مع نفخ كفة الضغط هو علامة تروسو وقد يظهر مع التكزز الكامن.",
+      "rationales": [
+        "Cuff-associated carpal spasm is the Trousseau response and can occur with latent tetany.",
+        "Chvostek sign is a facial twitch elicited by tapping over the facial nerve.",
+        "Brudzinski sign is hip and knee flexion triggered by passive neck flexion.",
+        "Babinski sign is a plantar reflex involving extension of the great toe."
+      ],
+      "pdfSource": "شرح المذكرات بدون الأجوبة.pdf, p. 19, item 80",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Hypocalcemia",
+          "url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia",
+      "image": {
+        "src": "assets/question-visuals/cuff-associated-carpal-spasm.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "An upper-arm pressure cuff is inflated and the same hand develops carpal spasm with wrist flexion."
+      }
+    },
+    {
+      "id": "nf-1784",
+      "number": 1784,
+      "title": "Question 1784",
+      "topic": "assessment",
+      "question": [
+        "Which sign is illustrated by the facial response to the tap?",
+        [
+          "Chvostek sign",
+          "Trousseau sign",
+          "Kernig sign",
+          "Romberg sign"
+        ],
+        0,
+        "Tapping over the facial nerve can produce an ipsilateral facial twitch, the Chvostek response."
+      ],
+      "keyIdea": "Tapping over the facial nerve can produce an ipsilateral facial twitch, the Chvostek response.",
+      "keyIdeaAr": "ترتبط علامة شفوستك بارتعاش عضلات الوجه في جهة الطرق فوق مسار العصب الوجهي.",
+      "rationales": [
+        "Tapping over the facial nerve can produce an ipsilateral facial twitch, the Chvostek response.",
+        "Trousseau sign involves carpal spasm in response to cuff inflation.",
+        "Kernig sign is assessed by extending the knee with the hip flexed.",
+        "Romberg testing evaluates standing balance."
+      ],
+      "pdfSource": "شرح المذكرات بدون الأجوبة.pdf, p. 19, item 81",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Hypocalcemia",
+          "url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia",
+      "image": {
+        "src": "assets/question-visuals/facial-tap-twitch-response.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The examiner taps just in front of the ear and the facial muscles twitch on that same side."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
