@@ -637,8 +637,17 @@ function showAnswerFeedback(card,item,qkey){
  feedback.tabIndex=-1;
  feedback.setAttribute('role','status');
  if(item.keyIdea)feedback.append(el('h3','Understand the question'),generalIdea(item));
+ const distinction=answerDistinctions[item.id];
+ if(distinction){
+  const [english,arabic]=distinction;
+  const note=el('p',i18n.ar()?arabic:english,undefined,false);
+  note.setAttribute('lang',i18n.ar()?'ar':'en');
+  const heading=el('h3',i18n.ar()?'ما الذي قد يغيّر الإجابة؟':'What would change the answer?',undefined,false);
+  feedback.append(add(el('section',undefined,'answer-distinction'),heading,note));
+ }
  if(Array.isArray(item.rationales)){
   const details=add(el('details',undefined,'option-rationales'),el('summary','Why each option?'));
+  details.open=true;
   const reasons=el('ul');
   for(const i of orderFor(qkey,options.length)){
    reasons.append(add(el('li'),englishEl('strong',(i===correct?'Correct: ':'Incorrect: ')+options[i]),englishEl('p',item.rationales[i])));

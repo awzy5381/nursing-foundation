@@ -189,6 +189,7 @@ html[data-theme=dark] .snle-study-card{border:1px solid #547468;background:#131a
 html[data-theme=dark] .resus-pathway{background:#131313;border:1px solid #5f8376}
 html[data-theme=dark] .resus-pathway[open] summary{background:#212e28}
 html[data-theme=dark] .resus-step{background:#18211c}
+html[data-theme=dark] .answer-distinction{background:#131313}
 /* Hand-written overrides (scripts/dark-theme-overrides.css) */
 html[data-theme=dark]{color-scheme:dark}
 html[data-theme=dark] button.primary,html[data-theme=dark] .primary{background:#1f7d6c;border-color:#1f7d6c;color:#f6fbf9;box-shadow:none}

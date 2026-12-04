@@ -5,7 +5,7 @@ for(const [stage,id,count] of [['y2','bls',9],['y4','acls',8],['grad','codepract
 console.log('PASS: new resuscitation modules and six cases');
 
 
-const {questionBank,questionBankForStage,resuscitationPathways,resuscitationBank}=require('./content.js');
+const {questionBank,questionBankForStage,resuscitationPathways,resuscitationBank,answerDistinctions}=require('./content.js');
 assert.equal(questionBank.length,25);
 assert.equal(new Set(questionBank.map(item=>item.id)).size,25);
 for(const stage of stages){
@@ -73,6 +73,14 @@ const generalIdeasAr={...require('./question-ideas-ar/anatomy.js'),...require('.
 Object.assign(generalIdeasAr,Object.fromEntries(resuscitationBank.map(q=>[q.id,q.keyIdeaAr])));
 assert.equal(Object.keys(generalIdeasAr).length,2054);
 const allIdeaItems=new Map([...allPractice,...importedBank].map(q=>[q.id,q]));
+assert.equal(Object.keys(answerDistinctions).length,300);
+for(const item of resuscitationBank)assert.ok(answerDistinctions[item.id],item.id+' missing decision comparison');
+for(const item of importedBank.filter(item=>item.number>=1420))assert.ok(answerDistinctions[item.id],item.id+' missing decision comparison');
+for(const [id,[english,arabic]] of Object.entries(answerDistinctions)){
+ assert.ok(allIdeaItems.has(id),id+' comparison must belong to a question');
+ assert.ok(english.length>25&&/\p{Script=Arabic}/u.test(arabic),id+' needs both comparison languages');
+}
+
 for(const [id,idea] of Object.entries(generalIdeasAr)){assert.ok(allIdeaItems.get(id)?.keyIdea,id+' missing English original');assert.ok(/\p{Script=Arabic}/u.test(idea),id+' missing Arabic text');}
 console.log('PASS: Arabic general explanations have matching original English question IDs');
 
