@@ -3163,6 +3163,326 @@
         "alt": "Clinical image for this question",
         "description": "A bowel cross-section shows alternating concentric rings, representing one segment of bowel telescoped inside another."
       }
+    },
+    {
+      "id": "nf-1767",
+      "number": 1767,
+      "title": "Question 1767",
+      "topic": "respiratory",
+      "question": [
+        "Which primary acid–base disturbance is shown in the arterial blood gas panel?",
+        [
+          "Metabolic alkalosis",
+          "Respiratory alkalosis",
+          "Metabolic acidosis",
+          "Respiratory acidosis"
+        ],
+        0,
+        "The pH and bicarbonate are elevated. The higher PaCO₂ is consistent with respiratory compensation."
+      ],
+      "keyIdea": "The pH and bicarbonate are elevated. The higher PaCO₂ is consistent with respiratory compensation.",
+      "keyIdeaAr": "ارتفاع الرقم الهيدروجيني والبيكربونات يدعم القلاء الاستقلابي. ارتفاع ثاني أكسيد الكربون هنا يتوافق مع التعويض التنفسي.",
+      "rationales": [
+        "The pH and bicarbonate are elevated. The higher PaCO₂ is consistent with respiratory compensation.",
+        "A primary respiratory alkalosis has a low PaCO₂, which is not present here.",
+        "A primary metabolic acidosis lowers bicarbonate.",
+        "A primary rise in PaCO₂ lowers pH. It does not explain the alkalemia in this pattern."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 55, Q249",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Primary changes in acid-base disorders",
+          "url": "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders",
+      "image": {
+        "src": "assets/question-visuals/abg-alkalosis-values.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The panel shows pH 7.50, PaCO₂ 48 mmHg and HCO₃⁻ 36 mmol/L."
+      }
+    },
+    {
+      "id": "nf-1768",
+      "number": 1768,
+      "title": "Question 1768",
+      "topic": "cardiac",
+      "question": [
+        "Which electrical event is represented by the small deflection marked X on this simulated ECG?",
+        [
+          "Atrial depolarization",
+          "Ventricular depolarization",
+          "Ventricular repolarization",
+          "Ventricular mechanical ejection"
+        ],
+        0,
+        "The P wave is the small early deflection and represents atrial depolarization."
+      ],
+      "keyIdea": "The P wave is the small early deflection and represents atrial depolarization.",
+      "keyIdeaAr": "الموجة الصغيرة التي تسبق مركب QRS هي موجة P وتمثل إزالة استقطاب الأذينين.",
+      "rationales": [
+        "The P wave is the small early deflection and represents atrial depolarization.",
+        "Ventricular depolarization is represented by the QRS complex.",
+        "Ventricular repolarization is primarily represented by the T wave after the QRS.",
+        "ECG waves represent electrical activity rather than directly recording mechanical blood flow."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 202, Q938",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Electrocardiography",
+          "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography",
+      "image": {
+        "src": "assets/question-visuals/ecg-first-deflection.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Simulated ECG tracing",
+        "description": "X points to the small rounded deflection before the tall narrow QRS complex. A later broad wave follows the QRS."
+      }
+    },
+    {
+      "id": "nf-1769",
+      "number": 1769,
+      "title": "Question 1769",
+      "topic": "assessment",
+      "question": [
+        "Assuming all three components are testable, what is the Glasgow Coma Scale total for the responses shown?",
+        [
+          "14",
+          "15",
+          "13",
+          "12"
+        ],
+        0,
+        "Eye opening to sound is E3, oriented speech is V5, and obeying commands is M6. The total is 14."
+      ],
+      "keyIdea": "Eye opening to sound is E3, oriented speech is V5, and obeying commands is M6. The total is 14.",
+      "keyIdeaAr": "فتح العينين للصوت يساوي ٣، والتوجه الكامل في الاستجابة اللفظية يساوي ٥، وتنفيذ الأوامر يساوي ٦. المجموع ١٤.",
+      "rationales": [
+        "Eye opening to sound is E3, oriented speech is V5, and obeying commands is M6. The total is 14.",
+        "A score of 15 would require spontaneous eye opening in addition to the verbal and motor responses shown.",
+        "Eye opening to voice receives 3 points rather than 2.",
+        "The patient is oriented and follows commands, so neither of those components is reduced."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 209, Q964",
+      "clinicalReferences": [
+        {
+          "label": "Glasgow Coma Scale: Structured assessment",
+          "url": "https://www.glasgowcomascale.org/"
+        }
+      ],
+      "reference": "https://www.glasgowcomascale.org/",
+      "image": {
+        "src": "assets/question-visuals/gcs-observation-panel.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The patient opens their eyes to voice, is oriented to person, place and time, and follows a two-step command."
+      }
+    },
+    {
+      "id": "nf-1770",
+      "number": 1770,
+      "title": "Question 1770",
+      "topic": "pediatric",
+      "question": [
+        "Which panel shows the anatomy expected in infantile hypertrophic pyloric stenosis?",
+        [
+          "Panel B",
+          "Panel A",
+          "Both panels show the same degree of narrowing",
+          "Neither panel shows the gastric outlet"
+        ],
+        0,
+        "Hypertrophy of pyloric muscle narrows the pyloric channel and obstructs the gastric outlet."
+      ],
+      "keyIdea": "Hypertrophy of pyloric muscle narrows the pyloric channel and obstructs the gastric outlet.",
+      "keyIdeaAr": "يؤدي تضخم العضلة البوابية إلى تضيق قناة البواب وإعاقة خروج محتويات المعدة نحو الاثني عشر.",
+      "rationales": [
+        "Hypertrophy of pyloric muscle narrows the pyloric channel and obstructs the gastric outlet.",
+        "Panel A shows an open channel without the marked thickening shown in B.",
+        "The outlet passage in B is narrower than in A.",
+        "Each panel shows the junction between the stomach and proximal duodenum."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 216, Q990",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Pyloric stenosis",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK555931/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK555931/",
+      "image": {
+        "src": "assets/question-visuals/pyloric-outlet-comparison.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "Panel A has a patent gastric outlet. Panel B shows thicker muscle around the outlet and a much narrower passage into the duodenum."
+      }
+    },
+    {
+      "id": "nf-1771",
+      "number": 1771,
+      "title": "Question 1771",
+      "topic": "pediatric",
+      "question": [
+        "Which disorder is explained by the absence of ganglion cells in the distal bowel segment shown?",
+        [
+          "Hirschsprung disease",
+          "Intussusception",
+          "Pyloric stenosis",
+          "Appendicitis"
+        ],
+        0,
+        "Congenital absence of enteric ganglion cells in an affected distal segment impairs passage of stool."
+      ],
+      "keyIdea": "Congenital absence of enteric ganglion cells in an affected distal segment impairs passage of stool.",
+      "keyIdeaAr": "في داء هيرشسبرونغ تغيب الخلايا العقدية المعوية من جزء بعيد من الأمعاء، مما يعيق مرور البراز.",
+      "rationales": [
+        "Congenital absence of enteric ganglion cells in an affected distal segment impairs passage of stool.",
+        "Intussusception is telescoping of one bowel segment into another.",
+        "Pyloric stenosis obstructs the stomach outlet rather than involving distal colonic ganglion cells.",
+        "Appendicitis involves inflammation of the appendix rather than the illustrated absence of enteric ganglion cells."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 226, Q1025",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Definition and facts for Hirschsprung disease",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease/definition-facts"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease/definition-facts",
+      "image": {
+        "src": "assets/question-visuals/colon-ganglion-distribution.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "Dots represent ganglion cells along the more proximal colon. The highlighted distal segment ending at the rectum has no dots."
+      }
+    },
+    {
+      "id": "nf-1772",
+      "number": 1772,
+      "title": "Question 1772",
+      "topic": "assessment",
+      "question": [
+        "Which condition best matches this recurring digit color change during cold exposure and subsequent rewarming?",
+        [
+          "Raynaud phenomenon",
+          "Cellulitis",
+          "Digital clubbing",
+          "Jaundice"
+        ],
+        0,
+        "Reversible, cold-triggered color change reflects episodic narrowing of the digital blood vessels."
+      ],
+      "keyIdea": "Reversible, cold-triggered color change reflects episodic narrowing of the digital blood vessels.",
+      "keyIdeaAr": "ظاهرة رينو تسبب تغيرًا عابرًا في لون الأصابع مع التعرض للبرد أو التوتر. قد تعود الأصابع إلى اللون الأحمر مع التدفئة.",
+      "rationales": [
+        "Reversible, cold-triggered color change reflects episodic narrowing of the digital blood vessels.",
+        "Cellulitis typically produces persistent local warmth and redness rather than transient cold-triggered changes.",
+        "Clubbing changes nail and fingertip shape rather than producing an episodic sequence of color changes.",
+        "Jaundice produces yellow discoloration rather than this digit-specific sequence."
+      ],
+      "pdfSource": "شرح المذكرات بدون الأجوبة.pdf, p. 213, Q1474",
+      "clinicalReferences": [
+        {
+          "label": "Mayo Clinic: Raynaud disease",
+          "url": "https://www.mayoclinic.org/diseases-conditions/raynauds-disease/multimedia/raynauds-disease/img-20005860"
+        }
+      ],
+      "reference": "https://www.mayoclinic.org/diseases-conditions/raynauds-disease/multimedia/raynauds-disease/img-20005860",
+      "image": {
+        "src": "assets/question-visuals/digits-cold-color-series.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The same fingertips become pale in the cold, then bluish, and redden during rewarming."
+      }
+    },
+    {
+      "id": "nf-1773",
+      "number": 1773,
+      "title": "Question 1773",
+      "topic": "respiratory",
+      "question": [
+        "Which oxygen delivery device is illustrated by the mask with an air-entrainment adapter?",
+        [
+          "Venturi mask",
+          "Non-rebreather mask",
+          "Nasal cannula",
+          "Bag-valve mask"
+        ],
+        0,
+        "A Venturi adapter mixes oxygen with entrained room air to deliver a specified concentration when used as directed."
+      ],
+      "keyIdea": "A Venturi adapter mixes oxygen with entrained room air to deliver a specified concentration when used as directed.",
+      "keyIdeaAr": "يخلط قناع فنتوري الأكسجين بهواء الغرفة عبر محوّل خاص لتقديم تركيز محدد عند استخدامه وفق التعليمات.",
+      "rationales": [
+        "A Venturi adapter mixes oxygen with entrained room air to deliver a specified concentration when used as directed.",
+        "A non-rebreather uses a reservoir bag and one-way valve arrangement.",
+        "A nasal cannula uses small prongs in the nostrils rather than a face mask.",
+        "A bag-valve mask uses a squeezable ventilation bag."
+      ],
+      "pdfSource": "شرح المذكرات بدون الأجوبة.pdf, p. 214, Q1480",
+      "clinicalReferences": [
+        {
+          "label": "British Thoracic Society: Guideline for oxygen use",
+          "url": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+        }
+      ],
+      "reference": "https://thorax.bmj.com/content/72/Suppl_1/ii1",
+      "image": {
+        "src": "assets/question-visuals/oxygen-air-entrainment-mask.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "A face mask connects to oxygen tubing through an adapter with side ports that entrain room air. There is no reservoir bag."
+      }
+    },
+    {
+      "id": "nf-1774",
+      "number": 1774,
+      "title": "Question 1774",
+      "topic": "pediatric",
+      "question": [
+        "Which orthopedic device is illustrated on this infant?",
+        [
+          "Pavlik harness",
+          "Hip spica cast",
+          "Skeletal traction",
+          "Cervical collar"
+        ],
+        0,
+        "A Pavlik harness uses soft straps and stirrups to support the infant's hips in flexion and abduction under specialist supervision."
+      ],
+      "keyIdea": "A Pavlik harness uses soft straps and stirrups to support the infant's hips in flexion and abduction under specialist supervision.",
+      "keyIdeaAr": "حزام بافليك جهاز لين يدعم وركي الرضيع في وضع الثني والتبعيد وفق ضبط الفريق المختص.",
+      "rationales": [
+        "A Pavlik harness uses soft straps and stirrups to support the infant's hips in flexion and abduction under specialist supervision.",
+        "A spica cast is rigid and does not use the pictured soft straps and stirrups.",
+        "Skeletal traction applies a line of pull through a pin, rope and weight system.",
+        "A cervical collar supports the neck rather than the hips."
+      ],
+      "pdfSource": "شرح المذكرات بدون الأجوبة.pdf, p. 218, Q1503",
+      "clinicalReferences": [
+        {
+          "label": "Saudi Ministry of Health: Guide to developmental dysplasia of the hip",
+          "url": "https://www.moh.gov.sa/Documents/Guide-DDH.pdf"
+        }
+      ],
+      "reference": "https://www.moh.gov.sa/Documents/Guide-DDH.pdf",
+      "image": {
+        "src": "assets/question-visuals/infant-soft-hip-harness.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "A soft chest band and adjustable fabric straps connect to foot stirrups on both legs. The infant’s hips are held flexed and apart."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
