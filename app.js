@@ -333,6 +333,34 @@ function cueRanges(item){
  const chosen=candidates.sort((x,y)=>y.score-x.score||x.start-y.start).slice(0,Math.min(3,Math.max(1,Math.ceil(matches.length/9)))).sort((x,y)=>x.start-y.start);
  return chosen;
 }
+function questionFigure(image){
+ const figure=el('figure',undefined,'question-figure');
+ const visual=el('img');
+ visual.alt=image.alt;
+ visual.decoding='async';
+ visual.width=image.width;
+ visual.height=image.height;
+ const zoom=el('a',undefined,'question-figure-link');
+ zoom.href=image.src;
+ zoom.target='_blank';
+ zoom.rel='noopener';
+ zoom.setAttribute('aria-label',tr('Open question image in a new tab'));
+ const unavailable=el('p','Question image unavailable. Use the image description below.','meta');
+ unavailable.hidden=true;
+ visual.addEventListener('error',()=>{zoom.hidden=true;unavailable.hidden=false;description.open=true;});
+ zoom.append(visual);
+ const description=add(el('details',undefined,'question-figure-description'),el('summary','Image description'),englishEl('p',image.description));
+ figure.append(zoom,unavailable,description);
+ if(image.credit){
+  const credit=el('a',image.credit,undefined,false);
+  credit.href=image.creditUrl;
+  credit.target='_blank';
+  credit.rel='noopener';
+  figure.append(add(el('figcaption',undefined,'question-figure-credit'),credit));
+ }
+ visual.src=image.src;
+ return figure;
+}
 function questionHeading(item,showHint){const stem=item.question[0];const h=englishEl('h1',showHint?undefined:stem);if(!showHint)return h;let cursor=0;for(const x of cueRanges(item)){if(x.start>cursor)h.append(englishEl('span',stem.slice(cursor,x.start)));h.append(englishEl('mark',stem.slice(x.start,x.end),'question-clue'));cursor=x.end;}if(cursor<stem.length)h.append(englishEl('span',stem.slice(cursor)));return h;}
 const relatedTokens=new Map(allPracticeItems.map(q=>[q.id,new Set(clueWords(q.question[0]+' '+(q.keyIdea||'')))]));
 function similarQuestions(item,limit=3){
@@ -419,7 +447,7 @@ function snleTopic(q){
  return 'medical';
 }
 const snleTopicById=new Map(importedBank.map(q=>[q.id,snleTopic(q)]));
-let snleConfig={topic:'all',mode:'unanswered',count:25};
+let snleConfig={topic:'all',mode:'unanswered',count:25,visualOnly:false};
 function snlePool(topic,mode,base=importedBank){
  return base.filter(q=>(topic==='all'||snleTopicById.get(q.id)===topic)&&(mode==='all'||(mode==='unanswered'&&typeof state.practiceAnswers[q.id]!=='boolean')||(mode==='incorrect'&&state.practiceAnswers[q.id]===false)||(mode==='flagged'&&state.flagged.includes(q.id))));
 }
@@ -479,12 +507,15 @@ function snleExamBuilder(){
  const topics=snleTopics.map(([key,label])=>[key,label+' ('+snlePool(key,'all').length+')']);
  const topic=snleSelect('snle-topic','Topic',topics,snleConfig.topic);
  const mode=snleChoice('snle-mode','Question selection',[['unanswered','Unanswered only (no repeats)'],['all','All questions — randomized'],['incorrect','Previously incorrect questions'],['flagged','Flagged questions']],snleConfig.mode);
+ const visualOnly=el('input');visualOnly.type='checkbox';visualOnly.id='snle-visual-only';visualOnly.checked=snleConfig.visualOnly;
+ const visualLabel=add(el('label',undefined,'snle-visual-only'),visualOnly,el('span','Picture questions only'));
+ const selectedPool=()=>snlePool(snleConfig.topic,snleConfig.mode).filter(q=>!snleConfig.visualOnly||q.image);
  const count=el('input');count.id='snle-count';count.type='number';count.min='1';count.max='200';count.step='1';count.value=String(snleConfig.count);count.inputMode='numeric';const countLabel=el('label','Number of questions (1–200)');countLabel.setAttribute('for',count.id);
- const status=el('p',undefined,'snle-availability');status.setAttribute('role','status');const launch=btn('Start practice',()=>{const pool=snlePool(snleConfig.topic,snleConfig.mode);const n=Math.min(200,Math.max(1,Math.floor(Number(i18n.digits(count.value))||1)),pool.length);if(n>0)startQuiz(shuffledIds(pool,n),'imported-bank');},'primary snle-start');
- const update=()=>{snleConfig.topic=topic.control.value;snleConfig.mode=mode.control.value;const value=Math.floor(Number(i18n.digits(count.value)));if(Number.isFinite(value)&&value>=1&&value<=200)snleConfig.count=value;const available=snlePool(snleConfig.topic,snleConfig.mode).length;const actual=Math.min(available,200,Math.max(1,Number.isFinite(value)?value:1));status.textContent=tr(available+' matching questions available · '+actual+' in this session');launch.disabled=!available||!Number.isFinite(value)||value<1||value>200;};
- topic.control.addEventListener('change',update);mode.control.addEventListener('change',update);count.addEventListener('input',update);
+ const status=el('p',undefined,'snle-availability');status.setAttribute('role','status');const launch=btn('Start practice',()=>{const pool=selectedPool();const n=Math.min(200,Math.max(1,Math.floor(Number(i18n.digits(count.value))||1)),pool.length);if(n>0)startQuiz(shuffledIds(pool,n),'imported-bank');},'primary snle-start');
+ const update=()=>{snleConfig.topic=topic.control.value;snleConfig.mode=mode.control.value;snleConfig.visualOnly=visualOnly.checked;const value=Math.floor(Number(i18n.digits(count.value)));if(Number.isFinite(value)&&value>=1&&value<=200)snleConfig.count=value;const available=selectedPool().length;const actual=Math.min(available,200,Math.max(1,Number.isFinite(value)?value:1));status.textContent=tr(available+' matching questions available · '+actual+' in this session');launch.disabled=!available||!Number.isFinite(value)||value<1||value>200;};
+ topic.control.addEventListener('change',update);mode.control.addEventListener('change',update);visualOnly.addEventListener('change',update);count.addEventListener('input',update);
  const presets=el('div',undefined,'snle-presets');for(const n of [10,25,50,100,150,200])presets.append(btn(String(n),()=>{count.value=String(n);update();},'snle-preset'));
- box.append(add(el('div',undefined,'snle-builder-fields'),topic.field,mode.field,add(el('div',undefined,'snle-field'),countLabel,count)),presets,status,el('p','Unanswered mode excludes previously answered questions. If fewer questions remain, the session is shortened; answered questions are never added automatically.','meta'),launch);update();return box;
+ box.append(add(el('div',undefined,'snle-builder-fields'),topic.field,mode.field,add(el('div',undefined,'snle-field'),countLabel,count)),visualLabel,presets,status,el('p','Unanswered mode excludes previously answered questions. If fewer questions remain, the session is shortened; answered questions are never added automatically.','meta'),launch);update();return box;
 }
 function expandedBankPanel(){
  const panel=add(el('section',undefined,'card expanded-bank snle-bank'),el('p','SNLE exam preparation','eyebrow'),el('h2','SNLE — Saudi Nursing License Exam'),el('p',importedBank.length+' practice questions · Available to every nursing year','snle-count'),el('p','Independent exam preparation; not official SCFHS exam questions.','meta'));panel.id='snle-bank';panel.tabIndex=-1;
@@ -628,7 +659,7 @@ function showAnswerFeedback(card,item,qkey){
  feedback.tabIndex=-1;
  feedback.setAttribute('role','status');
  if(item.keyIdea)feedback.append(el('h3','Understand the question'),generalIdea(item));
- const distinction=answerDistinctions[item.id];
+ const distinction=item.answerDistinction??answerDistinctions[item.id];
  if(distinction){
   const [english,arabic]=distinction;
   const note=el('p',i18n.ar()?arabic:english,undefined,false);
@@ -687,7 +718,9 @@ function showQuiz(){
  const report=btn('Report question',()=>{reportKey=reportKey===qkey?'':qkey;render();document.getElementById('report-question')?.focus();},'question-tool');report.id='report-question';report.setAttribute('aria-expanded',String(reportKey===qkey));
  const tools=add(el('div',undefined,'question-tools'),flag,report);
  if(selected===null){const hint=btn(hintKey===qkey?'Hide hint':'Show hint',()=>{hintKey=hintKey===qkey?'':qkey;saveSnleSession();render();document.getElementById('hint-question')?.focus();},'question-tool hint-tool');hint.id='hint-question';hint.setAttribute('aria-pressed',String(hintKey===qkey));tools.append(hint);}
- if(i18n.ar())card.append(el('p','Questions, answer choices and individual rationales remain in English. General concepts are available in Arabic.','language-notice'));card.append(tools,questionHeading(l,hintKey===qkey),el('p','Choose the best answer.','answer-instruction'));
+ if(i18n.ar())card.append(el('p','Questions, answer choices and individual rationales remain in English. General concepts are available in Arabic.','language-notice'));card.append(tools,questionHeading(l,hintKey===qkey));
+ if(l.image)card.append(questionFigure(l.image));
+ card.append(el('p','Choose the best answer.','answer-instruction'));
  if(hintKey===qkey&&selected===null)card.append(el('p','Focus on the highlighted clues in the question.','hint-note'));
  if(reportKey===qkey)card.append(reportPanel(l));
  orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>{const opt=opts[i];const b=englishBtn(opt,()=>{if(selected!==null)return;selected=i;if(i===correct)sessionCorrect++;else sessionMissed.push(l.id);if(quizMode==='lesson')state.answers[l.id]=i===correct;state.practiceAnswers[l.id]=i===correct;if(quizMode==='imported-bank')saveSnleSession();else save();render();document.getElementById('feedback')?.focus();},'answer');b.setAttribute('aria-pressed',String(selected===i));if(selected!==null){b.disabled=true;if(i===correct){b.className+=' answer-correct';b.setAttribute('aria-label',opt+' — correct answer');}else if(i===selected){b.className+=' answer-incorrect';b.setAttribute('aria-label',opt+' — your answer, incorrect');}}card.append(b);});

@@ -337,3 +337,43 @@ html[dir=rtl] .subject-lesson-copy,html[dir=rtl] .reader-context-copy{text-align
 .answer-distinction{border-inline-start:3px solid #38816e;border-radius:8px;background:#fff;padding:.7rem .85rem;margin-block:.75rem;overflow-wrap:anywhere}
 .answer-distinction h3{margin:0 0 .3rem}
 .answer-distinction p{margin:0}
+
+.question-figure {
+ margin: 1rem 0;
+ border: 1px solid var(--line, #dce5e1);
+ border-radius: .8rem;
+ background: #fff;
+ padding: .65rem;
+}
+.question-figure-link {
+ display: block;
+ width: fit-content;
+ max-width: 100%;
+ margin-inline: auto;
+}
+.question-figure-link[hidden] { display: none; }
+.question-figure img {
+ display: block;
+ max-width: 100%;
+ width: auto;
+ height: auto;
+ max-height: 30rem;
+ object-fit: contain;
+ margin-inline: auto;
+}
+.question-figure-description {
+ margin-block-start: .55rem;
+ color: #25534b;
+ font-size: .9rem;
+}
+.question-figure-description > summary { cursor: pointer; }
+.snle-visual-only {
+ display: flex;
+ align-items: center;
+ gap: .5rem;
+ margin-block: .7rem;
+ width: fit-content;
+ cursor: pointer;
+}
+
+.question-figure-credit { margin-block-start: .5rem; font-size: .8rem; }
