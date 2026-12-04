@@ -3883,6 +3883,246 @@
         "alt": "Clinical image for this question",
         "description": "The examiner taps just in front of the ear and the facial muscles twitch on that same side."
       }
+    },
+    {
+      "id": "nf-1785",
+      "number": 1785,
+      "title": "Question 1785",
+      "topic": "medical",
+      "question": [
+        "Which device follows the drainage path marked X?",
+        [
+          "Percutaneous nephrostomy tube",
+          "Indwelling urethral catheter",
+          "Suprapubic catheter",
+          "Internal ureteral stent"
+        ],
+        0,
+        "A nephrostomy drains urine directly from the kidney into an external bag through a catheter placed through the skin."
+      ],
+      "keyIdea": "A nephrostomy drains urine directly from the kidney into an external bag through a catheter placed through the skin.",
+      "keyIdeaAr": "يُصرّف أنبوب فغر الكلية البول مباشرةً من الكلية إلى كيس خارجي عبر الجلد.",
+      "rationales": [
+        "A nephrostomy drains urine directly from the kidney into an external bag through a catheter placed through the skin.",
+        "A urethral catheter enters the bladder through the urethra and drains urine from the bladder.",
+        "A suprapubic catheter enters the bladder through the lower abdominal wall.",
+        "An internal ureteral stent keeps the passage from the kidney to the bladder open and typically has no external bag."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, pp. 44–45, Q202–205",
+      "clinicalReferences": [
+        {
+          "label": "University Hospital Southampton: Caring for nephrostomy tubes",
+          "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Digestionandurinaryhealth/Caring-for-your-nephrostomy-tubes-1042-PIL.pdf"
+        }
+      ],
+      "reference": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Digestionandurinaryhealth/Caring-for-your-nephrostomy-tubes-1042-PIL.pdf",
+      "image": {
+        "src": "assets/question-visuals/kidney-external-drain.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The diagram shows a tube that enters one kidney directly and runs to an external collection bag without passing through the bladder."
+      }
+    },
+    {
+      "id": "nf-1786",
+      "number": 1786,
+      "title": "Question 1786",
+      "topic": "fundamentals",
+      "question": [
+        "Which precaution uses the room airflow pattern shown as an engineering control?",
+        [
+          "Airborne precautions",
+          "Droplet precautions",
+          "Contact precautions",
+          "Protective environment"
+        ],
+        0,
+        "An airborne infection isolation room uses negative pressure relative to adjacent areas so air moves into the room. This limits movement of potentially infectious air toward the hallway."
+      ],
+      "keyIdea": "An airborne infection isolation room uses negative pressure relative to adjacent areas so air moves into the room. This limits movement of potentially infectious air toward the hallway.",
+      "keyIdeaAr": "يدخل الهواء من الممر إلى غرفة العزل ذات الضغط السلبي. يساعد ذلك في الحد من خروج الهواء الملوث إلى الممر ضمن احتياطات الانتقال عبر الهواء.",
+      "rationales": [
+        "An airborne infection isolation room uses negative pressure relative to adjacent areas so air moves into the room. This limits movement of potentially infectious air toward the hallway.",
+        "Routine droplet precautions do not require a negative-pressure isolation room.",
+        "Contact precautions focus on preventing spread through direct contact or contaminated surfaces and equipment.",
+        "A protective environment uses positive pressure relative to the corridor to reduce exposure to airborne contaminants entering the room."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 61, Q277–279",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Isolation precautions glossary",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/glossary.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/glossary.html",
+      "image": {
+        "src": "assets/question-visuals/isolation-inward-airflow.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The patient room has lower pressure than the hallway. Arrows point from the hallway under the door and into the patient room."
+      }
+    },
+    {
+      "id": "nf-1787",
+      "number": 1787,
+      "title": "Question 1787",
+      "topic": "maternity",
+      "question": [
+        "What is the 5-minute Apgar score for the newborn whose observations are shown?",
+        [
+          "9",
+          "10",
+          "8",
+          "7"
+        ],
+        0,
+        "Appearance scores 1 for a pink trunk with blue extremities. Pulse, reflex response, activity, and respiration each score 2. The total is 9."
+      ],
+      "keyIdea": "Appearance scores 1 for a pink trunk with blue extremities. Pulse, reflex response, activity, and respiration each score 2. The total is 9.",
+      "keyIdeaAr": "لون الجذع الوردي مع زرقة الأطراف يعطي نقطة واحدة. النبض والاستجابة للمثير والحركة والتنفس تعطي نقطتين لكل بند، فيكون المجموع تسع نقاط.",
+      "rationales": [
+        "Appearance scores 1 for a pink trunk with blue extremities. Pulse, reflex response, activity, and respiration each score 2. The total is 9.",
+        "A score of 10 would require 2 points for appearance, including pink extremities.",
+        "Only appearance loses a point in this panel. The cough with stimulation and strong cry each earn 2 points.",
+        "A total of 7 would require three fewer points than the maximum. The pictured observations reduce the score by one point."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 206, Q953–954",
+      "clinicalReferences": [
+        {
+          "label": "AAP and ACOG: The Apgar score",
+          "url": "https://publications.aap.org/pediatrics/article-pdf/136/4/819/1060316/peds_2015-2651.pdf"
+        }
+      ],
+      "reference": "https://publications.aap.org/pediatrics/article-pdf/136/4/819/1060316/peds_2015-2651.pdf",
+      "image": {
+        "src": "assets/question-visuals/five-minute-newborn-observations.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "At 5 minutes the newborn has a pink trunk with blue hands and feet, a heart rate of 132 beats per minute, a cough with stimulation, active movement, and a strong cry."
+      }
+    },
+    {
+      "id": "nf-1788",
+      "number": 1788,
+      "title": "Question 1788",
+      "topic": "respiratory",
+      "question": [
+        "Which component does X identify on the chest drainage unit?",
+        [
+          "Water-seal chamber",
+          "Collection chamber",
+          "Suction-control chamber",
+          "Pleural space"
+        ],
+        0,
+        "The water seal acts as a one-way barrier that lets air leave the pleural space and helps prevent air from flowing back toward the patient."
+      ],
+      "keyIdea": "The water seal acts as a one-way barrier that lets air leave the pleural space and helps prevent air from flowing back toward the patient.",
+      "keyIdeaAr": "حجرة الختم المائي تعمل كصمام أحادي الاتجاه يسمح بخروج الهواء ويحد من رجوعه نحو الحيز الجنبي.",
+      "rationales": [
+        "The water seal acts as a one-way barrier that lets air leave the pleural space and helps prevent air from flowing back toward the patient.",
+        "The collection chamber receives drainage from the patient and is the first chamber shown.",
+        "The suction-control chamber is the third chamber shown. It regulates applied suction when used.",
+        "The pleural space lies inside the chest. X is a component of the external drainage system."
+      ],
+      "pdfSource": "Chest tube SNLE .pdf, p. 2",
+      "clinicalReferences": [
+        {
+          "label": "Open RN: Manage chest tube drainage systems",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK594490/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK594490/",
+      "image": {
+        "src": "assets/question-visuals/chest-drain-middle-chamber.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "X points to the fluid-filled middle chamber, between the collection chamber and suction control. The line from the collection chamber ends below the water level in the chamber marked X."
+      }
+    },
+    {
+      "id": "nf-1789",
+      "number": 1789,
+      "title": "Question 1789",
+      "topic": "pharmacology",
+      "question": [
+        "Which intramuscular injection site is identified by the marked lateral hip landmarks?",
+        [
+          "Ventrogluteal site",
+          "Dorsogluteal site",
+          "Vastus lateralis site",
+          "Deltoid site"
+        ],
+        0,
+        "The marked region lies over the lateral gluteal muscles and is located using the greater trochanter, anterior superior iliac spine, and iliac crest."
+      ],
+      "keyIdea": "The marked region lies over the lateral gluteal muscles and is located using the greater trochanter, anterior superior iliac spine, and iliac crest.",
+      "keyIdeaAr": "تقع المنطقة البطنية الألوية على الجانب الوحشي للورك، وتُحدّد بالمدور الكبير والشوكة الحرقفية الأمامية العلوية والعرف الحرقفي.",
+      "rationales": [
+        "The marked region lies over the lateral gluteal muscles and is located using the greater trochanter, anterior superior iliac spine, and iliac crest.",
+        "The dorsogluteal site is in the posterior buttock, whereas the pictured landmarks define a lateral hip site.",
+        "The vastus lateralis site is on the anterolateral thigh below the region marked here.",
+        "The deltoid site is in the upper arm and is identified using shoulder landmarks."
+      ],
+      "pdfSource": "Medication administration SNLE.pdf, pp. 12–13",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Drug administration routes",
+          "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration"
+        }
+      ],
+      "reference": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+      "image": {
+        "src": "assets/question-visuals/lateral-hip-landmarks.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "X lies within a triangle on the lateral hip. The diagram labels the anterior superior iliac spine, iliac crest, and greater trochanter around it."
+      }
+    },
+    {
+      "id": "nf-1790",
+      "number": 1790,
+      "title": "Question 1790",
+      "topic": "fundamentals",
+      "question": [
+        "Which position is illustrated by the placement of the patient’s legs and trunk?",
+        [
+          "Left Sims position",
+          "Supine position",
+          "Prone position",
+          "Lithotomy position"
+        ],
+        0,
+        "Left Sims positions the patient on the left side with the upper leg flexed forward over the lower leg and the trunk partly turned forward."
+      ],
+      "keyIdea": "Left Sims positions the patient on the left side with the upper leg flexed forward over the lower leg and the trunk partly turned forward.",
+      "keyIdeaAr": "في وضعية سيمز اليسرى يستلقي المريض على جانبه الأيسر ويثني الورك والركبة اليمنى للأمام فوق الساق السفلى مع دوران الجذع قليلًا للأمام.",
+      "rationales": [
+        "Left Sims positions the patient on the left side with the upper leg flexed forward over the lower leg and the trunk partly turned forward.",
+        "A supine patient lies flat on the back with the face upward.",
+        "A prone patient lies face down rather than resting primarily on one side with the upper leg advanced.",
+        "Lithotomy positions the patient on the back with both hips and knees flexed and the legs supported apart."
+      ],
+      "pdfSource": "Patient position SNLE 1.pdf, pp. 7–8; Positioning,SNLE_KSA (2).pdf, p. 10",
+      "clinicalReferences": [
+        {
+          "label": "Open RN: Administration of enteral medications",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK593215/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593215/",
+      "image": {
+        "src": "assets/question-visuals/side-lying-upper-leg-forward.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The patient rests on the left side with the trunk partly turned toward the bed. The upper right hip and knee are flexed forward over the more extended left leg."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
