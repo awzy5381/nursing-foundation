@@ -4523,6 +4523,166 @@
         "alt": "Clinical image for this question",
         "description": "X points to a diamond-shaped gap near the forehead where four skull bones meet. A smaller triangular gap lies nearer the back of the head."
       }
+    },
+    {
+      "id": "nf-1801",
+      "number": 1801,
+      "title": "Question 1801",
+      "topic": "pediatric",
+      "question": [
+        "Which anatomical finding is shown by these two views of a newborn?",
+        [
+          "Cleft lip with cleft palate",
+          "Isolated cleft lip",
+          "Isolated cleft palate",
+          "Bifid uvula alone"
+        ],
+        0,
+        "The upper lip has an opening, and the palate also has an opening. Either can occur separately, but both structures are involved here."
+      ],
+      "keyIdea": "The upper lip has an opening, and the palate also has an opening. Either can occur separately, but both structures are involved here.",
+      "keyIdeaAr": "تُظهر الصورتان فتحة في الشفة العليا وفتحة في سقف الفم، ولذلك توجد شفة مشقوقة مع شق في الحنك.",
+      "rationales": [
+        "The upper lip has an opening, and the palate also has an opening. Either can occur separately, but both structures are involved here.",
+        "An isolated cleft lip would explain the lip gap but would leave the palate intact.",
+        "An isolated cleft palate would explain the opening in the roof of the mouth but would leave the lip intact.",
+        "A bifid uvula is a split uvula. The two views show wider defects of the upper lip and palate."
+      ],
+      "pdfSource": "Pediatric 2.pdf, pp. 2–3",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Cleft lip and cleft palate",
+          "url": "https://www.cdc.gov/birth-defects/about/cleft-lip-cleft-palate.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/birth-defects/about/cleft-lip-cleft-palate.html",
+      "image": {
+        "src": "assets/question-visuals/newborn-lip-and-palate-views.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "In the front view, the arrow points to a gap in one side of the upper lip. In the mouth view, the arrow points to a separate view of an opening in the roof of the mouth."
+      }
+    },
+    {
+      "id": "nf-1802",
+      "number": 1802,
+      "title": "Question 1802",
+      "topic": "pediatric",
+      "question": [
+        "Which mechanism best explains the poorly expanded alveoli in the preterm newborn illustration?",
+        [
+          "Low surfactant raises alveolar surface tension",
+          "Low surfactant lowers alveolar surface tension",
+          "Upper airway obstruction from a blocked trachea",
+          "Air accumulation in the pleural space"
+        ],
+        0,
+        "In a preterm infant, insufficient surfactant increases alveolar surface tension, making alveoli more likely to collapse at end expiration."
+      ],
+      "keyIdea": "In a preterm infant, insufficient surfactant increases alveolar surface tension, making alveoli more likely to collapse at end expiration.",
+      "keyIdeaAr": "نقص المادة الخافضة للتوتر السطحي عند الخديج يزيد التوتر السطحي داخل الحويصلات الهوائية، فيجعلها أكثر عرضة للانخماص في نهاية الزفير.",
+      "rationales": [
+        "In a preterm infant, insufficient surfactant increases alveolar surface tension, making alveoli more likely to collapse at end expiration.",
+        "This reverses the mechanism. Surfactant lowers surface tension, so too little surfactant allows tension to rise.",
+        "The diagram shows open conducting airways. The depicted change is at the alveoli.",
+        "Pleural air can compress the lung, but the diagram shows a comparison of alveolar expansion and does not depict pleural air."
+      ],
+      "pdfSource": "Pediatric 2.pdf, p. 7",
+      "clinicalReferences": [
+        {
+          "label": "NHLBI: Newborn respiratory distress syndrome",
+          "url": "https://www.nhlbi.nih.gov/health/respiratory-distress-syndrome"
+        }
+      ],
+      "reference": "https://www.nhlbi.nih.gov/health/respiratory-distress-syndrome",
+      "image": {
+        "src": "assets/question-visuals/preterm-alveolar-expansion.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The diagram compares open alveoli with flattened, poorly expanded alveoli at the end of expiration. The larger airways are shown as open in both panels."
+      }
+    },
+    {
+      "id": "nf-1803",
+      "number": 1803,
+      "title": "Question 1803",
+      "topic": "pediatric",
+      "question": [
+        "Which newborn scalp finding is most consistent with the layer and boundary shown?",
+        [
+          "Cephalohematoma",
+          "Caput succedaneum",
+          "Subgaleal hemorrhage",
+          "Cranial molding"
+        ],
+        0,
+        "A cephalohematoma is a subperiosteal blood collection. It is bounded by the sutures of the involved skull bone."
+      ],
+      "keyIdea": "A cephalohematoma is a subperiosteal blood collection. It is bounded by the sutures of the involved skull bone.",
+      "keyIdeaAr": "الورم الدموي الرأسي تجمع دم تحت السمحاق فوق عظم من عظام الجمجمة، تحدّه الدروز المحيطة بذلك العظم.",
+      "rationales": [
+        "A cephalohematoma is a subperiosteal blood collection. It is bounded by the sutures of the involved skull bone.",
+        "Caput is superficial scalp edema and can extend across sutures. The pictured collection is beneath the periosteum.",
+        "Subgaleal blood collects in a different tissue plane and can spread across sutures.",
+        "Molding changes the shape of the head as skull bones overlap. The illustration shows a localized fluid collection over a bone."
+      ],
+      "pdfSource": "Pediatric 2.pdf, p. 18",
+      "clinicalReferences": [
+        {
+          "label": "Stanford Newborn Nursery: Head examination",
+          "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/head.html"
+        }
+      ],
+      "reference": "https://med.stanford.edu/newborns/professional-education/photo-gallery/head.html",
+      "image": {
+        "src": "assets/question-visuals/newborn-scalp-collection-layers.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The collection lies between a skull bone and its periosteum on one side. It stops at the cranial suture."
+      }
+    },
+    {
+      "id": "nf-1804",
+      "number": 1804,
+      "title": "Question 1804",
+      "topic": "pediatric",
+      "question": [
+        "Which congenital heart defect is represented by the four structural changes in the diagram?",
+        [
+          "Tetralogy of Fallot",
+          "Isolated ventricular septal defect",
+          "Patent ductus arteriosus",
+          "Transposition of the great arteries"
+        ],
+        0,
+        "Tetralogy of Fallot combines right ventricular outflow obstruction, right ventricular hypertrophy, an overriding aorta, and a ventricular septal defect."
+      ],
+      "keyIdea": "Tetralogy of Fallot combines right ventricular outflow obstruction, right ventricular hypertrophy, an overriding aorta, and a ventricular septal defect.",
+      "keyIdeaAr": "تجمع رباعية فالو بين تضيق مخرج البطين الأيمن وتضخمه وتراكب الشريان الأبهر فوق الحاجز ووجود عيب في الحاجز بين البطينين.",
+      "rationales": [
+        "Tetralogy of Fallot combines right ventricular outflow obstruction, right ventricular hypertrophy, an overriding aorta, and a ventricular septal defect.",
+        "An isolated septal defect explains the ventricular gap alone. The figure shows three associated abnormalities.",
+        "Patent ductus arteriosus is a persistent vessel between the aorta and pulmonary artery. It does not account for the four changes shown.",
+        "Transposition is defined by the aorta arising from the right ventricle and the pulmonary artery from the left ventricle. The illustrated combination matches a different defect."
+      ],
+      "pdfSource": "Pediatric 2.pdf, p. 22",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Tetralogy of Fallot",
+          "url": "https://www.cdc.gov/heart-defects/about/tetralogy-of-fallot.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/heart-defects/about/tetralogy-of-fallot.html",
+      "image": {
+        "src": "assets/question-visuals/four-defect-heart-schematic.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The diagram marks a narrowed right ventricular outflow toward the pulmonary artery, a thickened right ventricular wall, an aorta positioned over the septum, and a gap in the ventricular septum."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
