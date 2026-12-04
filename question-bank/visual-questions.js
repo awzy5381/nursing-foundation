@@ -4123,6 +4123,126 @@
         "alt": "Clinical image for this question",
         "description": "The patient rests on the left side with the trunk partly turned toward the bed. The upper right hip and knee are flexed forward over the more extended left leg."
       }
+    },
+    {
+      "id": "nf-1791",
+      "number": 1791,
+      "title": "Question 1791",
+      "topic": "pharmacology",
+      "question": [
+        "The nurse gently draws the lower eyelid down before giving prescribed eye drops. Which structure is marked X?",
+        [
+          "Lower conjunctival sac",
+          "Cornea",
+          "Lower punctum",
+          "Lower eyelash margin"
+        ],
+        0,
+        "Drawing down the lower lid exposes the lower conjunctival sac, where routine prescribed eye drops are instilled without touching the dropper tip to the eye or lid."
+      ],
+      "keyIdea": "Drawing down the lower lid exposes the lower conjunctival sac, where routine prescribed eye drops are instilled without touching the dropper tip to the eye or lid.",
+      "keyIdeaAr": "يُكشف كيس الملتحمة السفلي بسحب الجفن السفلي برفق. توضع القطرات في هذا الجيب مع تجنب ملامسة طرف القطارة للعين أو الجفن.",
+      "rationales": [
+        "Drawing down the lower lid exposes the lower conjunctival sac, where routine prescribed eye drops are instilled without touching the dropper tip to the eye or lid.",
+        "The cornea is the clear central surface over the iris and pupil. X points into the pocket below it.",
+        "The lower punctum is a small tear drainage opening near the inner corner of the eyelid.",
+        "The eyelashes are on the lid edge. X points inside the pocket behind that edge."
+      ],
+      "pdfSource": "Medication administration SNLE.pdf, p. 22",
+      "clinicalReferences": [
+        {
+          "label": "Open RN: Administration of medications via other routes",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK596720/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596720/",
+      "image": {
+        "src": "assets/question-visuals/eye-lower-lid-pocket.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The eye is open and the lower eyelid is drawn downward. X points into the pocket between the inner lower lid and the eye below the iris."
+      }
+    },
+    {
+      "id": "nf-1792",
+      "number": 1792,
+      "title": "Question 1792",
+      "topic": "pharmacology",
+      "question": [
+        "Which panel shows the direction of pinna traction for prescribed ear drops in a 2-year-old child?",
+        [
+          "Panel B only",
+          "Panel A only",
+          "Both panels",
+          "Neither panel"
+        ],
+        0,
+        "For a child younger than 3 years, the pinna is drawn gently down and back to help open the ear canal."
+      ],
+      "keyIdea": "For a child younger than 3 years, the pinna is drawn gently down and back to help open the ear canal.",
+      "keyIdeaAr": "عند إعطاء قطرات الأذن لطفل عمره أقل من ثلاث سنوات، يُسحب صيوان الأذن برفق إلى الأسفل والخلف. عند البالغ يُسحب إلى الأعلى والخلف.",
+      "rationales": [
+        "For a child younger than 3 years, the pinna is drawn gently down and back to help open the ear canal.",
+        "The upward and backward pull is used for adults. The pictured patient in the question is 2 years old.",
+        "Both panels show a backward pull, but the vertical direction differs by age.",
+        "Panel B shows the downward and backward direction used in children under 3."
+      ],
+      "pdfSource": "Medication administration SNLE.pdf, p. 23",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: How to use ear drops",
+          "url": "https://medlineplus.gov/druginfo/meds/a601169.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/druginfo/meds/a601169.html",
+      "image": {
+        "src": "assets/question-visuals/ear-pinna-traction-pair.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "Both faces point left. Panel A shows a pull upward and backward. Panel B shows a pull downward and backward."
+      }
+    },
+    {
+      "id": "nf-1793",
+      "number": 1793,
+      "title": "Question 1793",
+      "topic": "respiratory",
+      "question": [
+        "Which structure is marked X on the chest cross-section?",
+        [
+          "Visceral pleura",
+          "Parietal pleura",
+          "Pleural space",
+          "Lung parenchyma"
+        ],
+        0,
+        "The visceral pleura covers the lung. X is the membrane directly adjacent to lung tissue."
+      ],
+      "keyIdea": "The visceral pleura covers the lung. X is the membrane directly adjacent to lung tissue.",
+      "keyIdeaAr": "يغطي غشاء الجنب الحشوي سطح الرئة، بينما يبطن غشاء الجنب الجداري جدار الصدر. يقع الحيز الجنبي بين الطبقتين.",
+      "rationales": [
+        "The visceral pleura covers the lung. X is the membrane directly adjacent to lung tissue.",
+        "The parietal pleura lines the inside of the chest wall on the other side of the pleural space.",
+        "The pleural space is the potential space between the two pleural layers. X points to a layer bordering it.",
+        "Lung parenchyma is the tissue beneath the membrane marked X."
+      ],
+      "pdfSource": "Chest tube SNLE .pdf, p. 1",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: The lungs and pleura",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs"
+        }
+      ],
+      "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "image": {
+        "src": "assets/question-visuals/pleural-layer-cross-section.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "From left to right, the diagram shows chest wall, a thin lining, the pleural space, a second thin layer marked X, and lung tissue. X lies directly against the lung surface."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
