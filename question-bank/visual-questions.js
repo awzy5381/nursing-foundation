@@ -1,0 +1,2650 @@
+'use strict';
+(function(){
+  // Source adaptations use separate IDs so saved answers and sessions retain their meaning.
+  const items = [
+    {
+      "id": "nf-1688",
+      "number": 1688,
+      "title": "Question 1688",
+      "topic": "cardiac",
+      "question": [
+        "Which rhythm is shown on this six-second lead II strip?",
+        [
+          "Normal sinus rhythm",
+          "Sinus bradycardia",
+          "Atrial fibrillation",
+          "Ventricular tachycardia"
+        ],
+        0,
+        "A regular rate of 60 to 100 per minute and one consistent P wave before each QRS support sinus rhythm."
+      ],
+      "keyIdea": "A regular rate of 60 to 100 per minute and one consistent P wave before each QRS support sinus rhythm.",
+      "keyIdeaAr": "يُرجّح النظم الجيبي الطبيعي عندما يسبق كل مركّب موجة أذينية ثابتة ويكون المعدل بين 60 و100 في الدقيقة.",
+      "rationales": [
+        "A regular rate of 60 to 100 per minute and one consistent P wave before each QRS support sinus rhythm.",
+        "The rate on this strip is above 60 per minute.",
+        "The intervals are regular and discrete P waves are visible.",
+        "The complexes are narrow and the rhythm is not fast."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 197, Q917; ملف غيث ، مع شرح إسلام.pdf, p. 174, Q1172; صور (1).pdf, p. 15",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-sinus.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "Seven to eight evenly spaced narrow complexes. Each is preceded by a similar small upright wave at a fixed interval."
+      }
+    },
+    {
+      "id": "nf-1689",
+      "number": 1689,
+      "title": "Question 1689",
+      "topic": "cardiac",
+      "question": [
+        "Which rhythm best matches the strip?",
+        [
+          "Sinus bradycardia",
+          "Normal sinus rhythm",
+          "Atrial flutter",
+          "Ventricular fibrillation"
+        ],
+        0,
+        "The rate is below 60 per minute and sinus P waves conduct to each QRS."
+      ],
+      "keyIdea": "The rate is below 60 per minute and sinus P waves conduct to each QRS.",
+      "keyIdeaAr": "بطء القلب الجيبي هو نظم جيبي منتظم بمعدل أقل من 60 في الدقيقة لدى البالغ.",
+      "rationales": [
+        "The rate is below 60 per minute and sinus P waves conduct to each QRS.",
+        "The sinus origin fits, but the adult rate is below the normal range.",
+        "There is no continuous organized flutter-wave pattern between complexes.",
+        "Organized P waves and QRS complexes are visible."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 197, Q918",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-brady.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "Four evenly spaced narrow complexes over six seconds. A similar small upright wave precedes each complex at a fixed interval."
+      }
+    },
+    {
+      "id": "nf-1690",
+      "number": 1690,
+      "title": "Question 1690",
+      "topic": "cardiac",
+      "question": [
+        "Which description best fits this monitor strip?",
+        [
+          "Sinus tachycardia",
+          "Normal sinus rhythm",
+          "Ventricular tachycardia",
+          "Atrial fibrillation"
+        ],
+        0,
+        "There are sinus P waves before each narrow QRS and a rate above 100 per minute."
+      ],
+      "keyIdea": "There are sinus P waves before each narrow QRS and a rate above 100 per minute.",
+      "keyIdeaAr": "تسرّع القلب الجيبي يحافظ على موجة جيبية قبل كل مركّب مع زيادة المعدل عن 100 في الدقيقة عند البالغ.",
+      "rationales": [
+        "There are sinus P waves before each narrow QRS and a rate above 100 per minute.",
+        "The adult rate is greater than 100 per minute.",
+        "This strip has narrow QRS complexes with a consistent preceding P wave.",
+        "An evenly spaced rhythm with discrete P waves does not fit fibrillation."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, pp. 197–198, Q917–924; ECG- AMANI BAHARI.pdf, p. 6",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-tachy.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "Twelve to thirteen evenly spaced narrow complexes over six seconds. A similar small upright wave precedes each QRS."
+      }
+    },
+    {
+      "id": "nf-1691",
+      "number": 1691,
+      "title": "Question 1691",
+      "topic": "cardiac",
+      "question": [
+        "What is the best description of this tachycardia?",
+        [
+          "Regular narrow-complex tachycardia",
+          "Atrial fibrillation with rapid response",
+          "Ventricular fibrillation",
+          "Sinus bradycardia"
+        ],
+        0,
+        "The narrow, regularly spaced complexes describe the strip. A single lead does not prove the mechanism."
+      ],
+      "keyIdea": "The narrow, regularly spaced complexes describe the strip. A single lead does not prove the mechanism.",
+      "keyIdeaAr": "انتظام المركّبات الضيقة مع ارتفاع المعدل يصف شريط التخطيط. تحديد الآلية يحتاج إلى معلومات إضافية.",
+      "rationales": [
+        "The narrow, regularly spaced complexes describe the strip. A single lead does not prove the mechanism.",
+        "Atrial fibrillation has irregular ventricular timing in the usual setting.",
+        "The QRS complexes are consistently identifiable.",
+        "The rhythm is fast and the P waves are not clearly separate."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, pp. 197–198 and 201, Q919, Q924 and Q933; صور (1).pdf, pp. 5–7",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-svt.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "A rapid, highly regular rhythm with narrow QRS complexes spaced about a third of a second apart and no clear separate P waves."
+      }
+    },
+    {
+      "id": "nf-1692",
+      "number": 1692,
+      "title": "Question 1692",
+      "topic": "cardiac",
+      "question": [
+        "Which rhythm best fits these findings?",
+        [
+          "Atrial fibrillation",
+          "Atrial flutter with fixed conduction",
+          "Sinus rhythm with one premature beat",
+          "Ventricular fibrillation"
+        ],
+        0,
+        "Irregular ventricular timing without consistent P waves is characteristic."
+      ],
+      "keyIdea": "Irregular ventricular timing without consistent P waves is characteristic.",
+      "keyIdeaAr": "يدعم عدم انتظام المسافات بين المركّبات وغياب موجات أذينية واضحة تشخيص الرجفان الأذيني.",
+      "rationales": [
+        "Irregular ventricular timing without consistent P waves is characteristic.",
+        "Fixed conduction usually yields regularly spaced ventricular complexes.",
+        "Irregular timing persists across the entire strip and consistent P waves are absent.",
+        "There are recognizable narrow QRS complexes throughout."
+      ],
+      "pdfSource": "صور (1).pdf, p. 6, Q11; RN. ZAHRA ACTIVITIES.pdf, p. 198, Q922–923",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-af.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "Narrow QRS complexes have repeatedly unequal intervals and no distinct consistent P waves. The baseline has fine irregular activity."
+      }
+    },
+    {
+      "id": "nf-1693",
+      "number": 1693,
+      "title": "Question 1693",
+      "topic": "cardiac",
+      "question": [
+        "Which rhythm fits the repeating atrial activity in this strip?",
+        [
+          "Atrial flutter",
+          "Atrial fibrillation",
+          "Sinus rhythm",
+          "Ventricular tachycardia"
+        ],
+        0,
+        "The regular sawtooth atrial activity distinguishes flutter."
+      ],
+      "keyIdea": "The regular sawtooth atrial activity distinguishes flutter.",
+      "keyIdeaAr": "تساعد موجات المنشار الأذينية المنتظمة على التمييز بين الرفرفة والرجفان الأذيني.",
+      "rationales": [
+        "The regular sawtooth atrial activity distinguishes flutter.",
+        "Fibrillatory baseline activity lacks a regular repeating sawtooth shape.",
+        "Sinus rhythm has individual P waves with an intervening baseline rather than continuous flutter waves.",
+        "The prominent finding is organized atrial activity with narrow ventricular complexes."
+      ],
+      "pdfSource": "صور (1).pdf, p. 7, Q14; RN. ZAHRA ACTIVITIES.pdf, p. 198, Q922–923",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-flutter.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "The narrow ventricular complexes are regularly spaced. Identical small sawtooth waves repeat between them."
+      }
+    },
+    {
+      "id": "nf-1694",
+      "number": 1694,
+      "title": "Question 1694",
+      "topic": "cardiac",
+      "question": [
+        "Which rhythm best fits this adult monitor trace?",
+        [
+          "Monomorphic ventricular tachycardia",
+          "Ventricular fibrillation",
+          "Sinus bradycardia",
+          "Atrial fibrillation"
+        ],
+        0,
+        "A regular wide-complex tachycardia with uniform morphology is consistent with monomorphic VT."
+      ],
+      "keyIdea": "A regular wide-complex tachycardia with uniform morphology is consistent with monomorphic VT.",
+      "keyIdeaAr": "تسرّع واسع المركّبات ومنتظم مع شكل متشابه يدعم تسرّع البطين أحادي الشكل. وجود النبض يحدده فحص المريض.",
+      "rationales": [
+        "A regular wide-complex tachycardia with uniform morphology is consistent with monomorphic VT.",
+        "There are repeated organized complexes of similar shape.",
+        "This rhythm is rapid and the complexes are broad.",
+        "The interval between these complexes is regular."
+      ],
+      "pdfSource": "صور (1).pdf, p. 5, Q10 and p. 15; RN. ZAHRA ACTIVITIES.pdf, p. 197, Q920; ملف غيث ، مع شرح إسلام.pdf, p. 105, Q658",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-vt.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "A fast regular run of broad, similar complexes with no consistently visible preceding P waves."
+      }
+    },
+    {
+      "id": "nf-1695",
+      "number": 1695,
+      "title": "Question 1695",
+      "topic": "emergency",
+      "question": [
+        "A patient is unresponsive and pulseless. Which rhythm is shown?",
+        [
+          "Ventricular fibrillation",
+          "Asystole",
+          "Pulseless electrical activity",
+          "Monomorphic ventricular tachycardia"
+        ],
+        0,
+        "Chaotic electrical activity without organized QRS complexes fits VF in a pulseless patient."
+      ],
+      "keyIdea": "Chaotic electrical activity without organized QRS complexes fits VF in a pulseless patient.",
+      "keyIdeaAr": "الرجفان البطيني نشاط كهربائي فوضوي دون مركّبات منظمة. يُفسَّر الشريط مع حالة المريض ووجود النبض.",
+      "rationales": [
+        "Chaotic electrical activity without organized QRS complexes fits VF in a pulseless patient.",
+        "The trace shows substantial disorganized electrical activity instead of a near-flat baseline.",
+        "PEA has organized electrical complexes despite the absence of a pulse.",
+        "There are no regular repeating wide complexes."
+      ],
+      "pdfSource": "صور (1).pdf, p. 6, Q12 and p. 15; ملف غيث ، مع شرح إسلام.pdf, p. 9, Q20; RN. ZAHRA ACTIVITIES.pdf, p. 198, Q921",
+      "clinicalReferences": [
+        {
+          "label": "American Heart Association: Adult advanced life support",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+        }
+      ],
+      "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+      "image": {
+        "src": "assets/question-visuals/ecg-vf.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "The trace is chaotic with variable amplitude and no identifiable repeating P, QRS, or T waves."
+      }
+    },
+    {
+      "id": "nf-1696",
+      "number": 1696,
+      "title": "Question 1696",
+      "topic": "cardiac",
+      "question": [
+        "Which finding interrupts the underlying rhythm?",
+        [
+          "Premature ventricular complex",
+          "Premature atrial complex",
+          "Ventricular tachycardia",
+          "Atrial flutter"
+        ],
+        0,
+        "An early wide complex without an immediately preceding P wave fits a ventricular premature beat."
+      ],
+      "keyIdea": "An early wide complex without an immediately preceding P wave fits a ventricular premature beat.",
+      "keyIdeaAr": "المركّب البطيني المبكر يظهر قبل موعد النبضة المتوقعة ويكون عريضًا دون موجة أذينية تسبقه عادةً.",
+      "rationales": [
+        "An early wide complex without an immediately preceding P wave fits a ventricular premature beat.",
+        "A premature atrial beat usually has an early altered P wave and a narrow QRS unless conduction is aberrant.",
+        "Only one early wide beat is present, not a sustained sequence.",
+        "The baseline lacks continuous organized flutter waves."
+      ],
+      "pdfSource": "صور (1).pdf, p. 6, Q13; New Questions 2022 2023 2024.docx, Q534; بدون الأجوبة EMS 1.pdf, p. 49, Q455",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-pvc.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "A series of evenly spaced narrow complexes is interrupted by one early, clearly wider complex without a preceding P wave, followed by a pause."
+      }
+    },
+    {
+      "id": "nf-1697",
+      "number": 1697,
+      "title": "Question 1697",
+      "topic": "emergency",
+      "question": [
+        "After confirming a pulseless patient and checking the lead connections and another lead, which rhythm fits this trace?",
+        [
+          "Asystole",
+          "Ventricular fibrillation",
+          "Sinus bradycardia",
+          "Pulseless ventricular tachycardia"
+        ],
+        0,
+        "A verified near-flat trace without ventricular electrical activity fits asystole."
+      ],
+      "keyIdea": "A verified near-flat trace without ventricular electrical activity fits asystole.",
+      "keyIdeaAr": "يدعم غياب النشاط البطيني بعد التحقق من الأقطاب والاشتقاقات تشخيص توقف النشاط الكهربائي.",
+      "rationales": [
+        "A verified near-flat trace without ventricular electrical activity fits asystole.",
+        "VF typically retains irregular oscillations that should be assessed in more than one lead if uncertain.",
+        "Even a slow sinus rhythm has distinct complexes.",
+        "Pulseless VT still shows organized rapid wide complexes."
+      ],
+      "pdfSource": "ECG- AMANI BAHARI.pdf, p. 8; ملف غيث ، مع شرح إسلام.pdf, p. 9, CPR review",
+      "clinicalReferences": [
+        {
+          "label": "American Heart Association: Adult advanced life support",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+        }
+      ],
+      "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+      "image": {
+        "src": "assets/question-visuals/ecg-flat.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "A nearly flat six-second recording without discernible P waves or QRS complexes."
+      }
+    },
+    {
+      "id": "nf-1698",
+      "number": 1698,
+      "title": "Question 1698",
+      "topic": "maternity",
+      "question": [
+        "Which category best fits this intrapartum tracing?",
+        [
+          "Category I",
+          "Category II",
+          "Category III",
+          "Uninterpretable"
+        ],
+        0,
+        "The baseline and variability are normal and there are no late or variable decelerations."
+      ],
+      "keyIdea": "The baseline and variability are normal and there are no late or variable decelerations.",
+      "keyIdeaAr": "خط أساس طبيعي مع تذبذب متوسط ودون تباطؤات متأخرة أو متغيرة يوافق الفئة الأولى.",
+      "rationales": [
+        "The baseline and variability are normal and there are no late or variable decelerations.",
+        "There is no indeterminate feature in the displayed interval.",
+        "There is no absent variability paired with concerning features, or sinusoidal pattern.",
+        "Both channels and the time relationship are visible."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, pp. 33–36; RN. ZAHRA ACTIVITIES.pdf, pp. 204–205",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-normal.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "Baseline about 140 beats per minute, visible moderate variability, and no drops with or after the three contractions."
+      }
+    },
+    {
+      "id": "nf-1699",
+      "number": 1699,
+      "title": "Question 1699",
+      "topic": "maternity",
+      "question": [
+        "How are the brief gradual fetal heart rate decreases classified?",
+        [
+          "Early decelerations",
+          "Late decelerations",
+          "Variable decelerations",
+          "Prolonged decelerations"
+        ],
+        0,
+        "The fetal heart rate change mirrors the contraction and its nadir coincides with the peak."
+      ],
+      "keyIdea": "The fetal heart rate change mirrors the contraction and its nadir coincides with the peak.",
+      "keyIdeaAr": "يتزامن قاع التباطؤ المبكر عادةً مع ذروة التقلص وتكون العودة نحو خط الأساس مع انتهائه.",
+      "rationales": [
+        "The fetal heart rate change mirrors the contraction and its nadir coincides with the peak.",
+        "The nadir would follow the contraction peak and recovery would be delayed.",
+        "They are abrupt and need not mirror the contraction.",
+        "The individual dips shown are brief, separate events."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 204, Q946",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-early.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "The fetal rate falls gradually for each contraction and returns as the contraction ends. The nadir coincides with the contraction peak."
+      }
+    },
+    {
+      "id": "nf-1700",
+      "number": 1700,
+      "title": "Question 1700",
+      "topic": "maternity",
+      "question": [
+        "Moderate variability is still present. Which category best fits the repeated changes in this tracing?",
+        [
+          "Category II",
+          "Category I",
+          "Category III",
+          "Unclassifiable"
+        ],
+        0,
+        "Recurrent late decelerations with preserved moderate variability are indeterminate."
+      ],
+      "keyIdea": "Recurrent late decelerations with preserved moderate variability are indeterminate.",
+      "keyIdeaAr": "التباطؤات المتأخرة المتكررة مع بقاء التذبذب المتوسط تندرج ضمن الفئة الثانية.",
+      "rationales": [
+        "Recurrent late decelerations with preserved moderate variability are indeterminate.",
+        "Recurrent late decelerations exclude Category I.",
+        "The tracing retains variability between decelerations.",
+        "The two channels show the timing and the baseline is assessable."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, p. 35, Q174; RN. ZAHRA ACTIVITIES.pdf, p. 205, Q952",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-late.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "Three gradual rate decreases have their nadirs after the contraction peaks. Variability between the decreases is moderate."
+      }
+    },
+    {
+      "id": "nf-1701",
+      "number": 1701,
+      "title": "Question 1701",
+      "topic": "maternity",
+      "question": [
+        "Which category best fits the tracing when this pattern persists?",
+        [
+          "Category III",
+          "Category I",
+          "Category II",
+          "Early decelerations with normal variability"
+        ],
+        0,
+        "Absent baseline variability together with recurrent late decelerations meets Category III criteria."
+      ],
+      "keyIdea": "Absent baseline variability together with recurrent late decelerations meets Category III criteria.",
+      "keyIdeaAr": "اجتماع غياب التذبذب الأساسي مع التباطؤات المتأخرة المتكررة يوافق الفئة الثالثة.",
+      "rationales": [
+        "Absent baseline variability together with recurrent late decelerations meets Category III criteria.",
+        "Late decelerations and absent variability are outside Category I.",
+        "The combination of recurrent late decelerations and absent variability meets Category III criteria.",
+        "The nadirs lag behind the peaks and the baseline lacks appreciable variability."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, pp. 33–36, Q171–174; بدون الأجوبة EMS 1.pdf, pp. 67–68, Q628–631",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-late-flat.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "Three gradual fetal rate decreases have nadirs after contraction peaks. The baseline between them is essentially flat."
+      }
+    },
+    {
+      "id": "nf-1702",
+      "number": 1702,
+      "title": "Question 1702",
+      "topic": "maternity",
+      "question": [
+        "Which timing pattern is shown in the fetal heart rate trace?",
+        [
+          "Variable decelerations",
+          "Early decelerations",
+          "Late decelerations",
+          "Accelerations"
+        ],
+        0,
+        "The rapid fall and recovery and varying timing are characteristic."
+      ],
+      "keyIdea": "The rapid fall and recovery and varying timing are characteristic.",
+      "keyIdeaAr": "التباطؤات المتغيرة تبدأ بشكل مفاجئ وقد يختلف توقيتها وعمقها بالنسبة للتقلصات.",
+      "rationales": [
+        "The rapid fall and recovery and varying timing are characteristic.",
+        "Early dips are gradual and mirror contractions.",
+        "Late dips are gradual and lag behind contraction peaks.",
+        "The trace moves downward from baseline during these events."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 204, Q947; اهم_الصور_متكررة_باختبار_up_data.pdf, pp. 12 and 17",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-variable.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "Three abrupt, V-shaped decreases with different depths and a variable relationship to contraction peaks. The baseline returns between decreases."
+      }
+    },
+    {
+      "id": "nf-1703",
+      "number": 1703,
+      "title": "Question 1703",
+      "topic": "maternity",
+      "question": [
+        "Which category fits the traced combination of changes?",
+        [
+          "Category III",
+          "Category II",
+          "Category I",
+          "Normal early decelerations"
+        ],
+        0,
+        "Recurrent variable decelerations plus absent baseline variability meet Category III criteria."
+      ],
+      "keyIdea": "Recurrent variable decelerations plus absent baseline variability meet Category III criteria.",
+      "keyIdeaAr": "تَكرار التباطؤ المتغير مع غياب تذبذب خط الأساس يوافق الفئة الثالثة، بينما وجود التذبذب يغيّر التصنيف.",
+      "rationales": [
+        "Recurrent variable decelerations plus absent baseline variability meet Category III criteria.",
+        "The same decelerations with preserved baseline variability would change the category.",
+        "Recurrent variable decelerations are not part of a normal Category I tracing.",
+        "The changes are abrupt and baseline variability is absent."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, pp. 33–36, Q171–174; RN. ZAHRA ACTIVITIES.pdf, pp. 204–205",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-variable-flat.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "Abrupt V-shaped dips recur. Between them the fetal baseline has no visible fluctuations."
+      }
+    },
+    {
+      "id": "nf-1704",
+      "number": 1704,
+      "title": "Question 1704",
+      "topic": "maternity",
+      "question": [
+        "If this baseline persists for ten minutes, which category applies?",
+        [
+          "Category III",
+          "Category II",
+          "Category I",
+          "Normal baseline with accelerations"
+        ],
+        0,
+        "Bradycardia together with absent variability meets Category III criteria."
+      ],
+      "keyIdea": "Bradycardia together with absent variability meets Category III criteria.",
+      "keyIdeaAr": "بطء معدل القلب الجنيني المستمر مع غياب التذبذب الأساسي يحقق معايير الفئة الثالثة.",
+      "rationales": [
+        "Bradycardia together with absent variability meets Category III criteria.",
+        "Bradycardia with retained variability would be classified differently.",
+        "The baseline is below the expected range and variability is absent.",
+        "The rate remains below the normal range and has no discrete accelerations."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 204, Q948; بدون الأجوبة EMS 1.pdf, p. 68",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-brady-flat.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "The fetal rate remains near 94 beats per minute with essentially no baseline variability; contractions are shown below."
+      }
+    },
+    {
+      "id": "nf-1705",
+      "number": 1705,
+      "title": "Question 1705",
+      "topic": "maternity",
+      "question": [
+        "The tracing remains like this for ten minutes. Which category applies?",
+        [
+          "Category II",
+          "Category I",
+          "Category III",
+          "Normal baseline with brief variable decelerations"
+        ],
+        0,
+        "Bradycardia with preserved variability and no Category III feature is indeterminate."
+      ],
+      "keyIdea": "Bradycardia with preserved variability and no Category III feature is indeterminate.",
+      "keyIdeaAr": "وجود تذبذب متوسط مع بطء خط الأساس يفرّق هذه الصورة عن البطء المصحوب بانعدام التذبذب.",
+      "rationales": [
+        "Bradycardia with preserved variability and no Category III feature is indeterminate.",
+        "The baseline is below 110 beats per minute.",
+        "The baseline still has moderate variability and the strip is not sinusoidal.",
+        "The baseline itself is slow and there are no discrete drops."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 204, Q948; بدون الأجوبة EMS 1.pdf, p. 68, CTG comparison",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-brady.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "The fetal rate stays near 94 beats per minute with visible moderate variability and no recurrent decelerations."
+      }
+    },
+    {
+      "id": "nf-1706",
+      "number": 1706,
+      "title": "Question 1706",
+      "topic": "maternity",
+      "question": [
+        "If this smooth wave persists for more than 20 minutes, which pattern should be recognized?",
+        [
+          "Sinusoidal pattern",
+          "Recurrent early decelerations",
+          "Moderate variability",
+          "Prolonged deceleration"
+        ],
+        0,
+        "Persistence of smooth regular oscillation without ordinary variability is characteristic."
+      ],
+      "keyIdea": "Persistence of smooth regular oscillation without ordinary variability is characteristic.",
+      "keyIdeaAr": "الموجة الجيبية الحقيقية ناعمة ومنتظمة ومستمرة وتختلف عن التذبذب الطبيعي غير المنتظم.",
+      "rationales": [
+        "Persistence of smooth regular oscillation without ordinary variability is characteristic.",
+        "The waves are not synchronized to the contraction channel.",
+        "Ordinary variability is irregular, unlike these repeated smooth cycles.",
+        "The trace oscillates around a baseline rather than showing a sustained drop below it."
+      ],
+      "pdfSource": "3-2MATERNITY,SNLE_KSA.pdf, pp. 33–36, CTG teaching figures",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-sinusoid.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "The upper channel has approximately three smooth, identical rounded cycles per minute without ordinary beat-to-beat variability or contraction-linked timing."
+      }
+    },
+    {
+      "id": "nf-1707",
+      "number": 1707,
+      "title": "Question 1707",
+      "topic": "maternity",
+      "question": [
+        "Assuming the displayed fetal baseline persists, how should it be described?",
+        [
+          "Fetal tachycardia",
+          "Fetal bradycardia",
+          "Repeated accelerations from a normal baseline",
+          "Normal baseline"
+        ],
+        0,
+        "A sustained baseline above 160 beats per minute is tachycardia."
+      ],
+      "keyIdea": "A sustained baseline above 160 beats per minute is tachycardia.",
+      "keyIdeaAr": "استمرار خط أساس أعلى من 160 نبضة في الدقيقة يدل على تسرّع القلب الجنيني.",
+      "rationales": [
+        "A sustained baseline above 160 beats per minute is tachycardia.",
+        "Bradycardia has a baseline below 110 beats per minute.",
+        "The baseline itself is elevated throughout the shown interval.",
+        "The fetal baseline is above the usual upper limit."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, pp. 204–205, CTG classification set",
+      "clinicalReferences": [
+        {
+          "label": "ACOG: Intrapartum fetal heart rate monitoring",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40966736/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/40966736/",
+      "image": {
+        "src": "assets/question-visuals/ctg-tachy.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated fetal heart rate and uterine activity tracing",
+        "description": "The fetal baseline stays around 168 beats per minute with visible variability and no discrete decelerations."
+      }
+    },
+    {
+      "id": "nf-1708",
+      "number": 1708,
+      "title": "Question 1708",
+      "topic": "fundamentals",
+      "question": [
+        "The discolored area persists with gentle pressure, and the surface is intact. What is the stage?",
+        [
+          "Stage 1 pressure injury",
+          "Stage 2 pressure injury",
+          "Stage 3 pressure injury",
+          "Stage 4 pressure injury"
+        ],
+        0,
+        "Intact skin with persistent nonblanching color change is consistent with Stage 1 in this scenario."
+      ],
+      "keyIdea": "Intact skin with persistent nonblanching color change is consistent with Stage 1 in this scenario.",
+      "keyIdeaAr": "تتميز المرحلة الأولى بجلد سليم مع تغير لون موضعي لا يزول بالضغط. قارن الجلد المجاور ولا تعتمد على اللون وحده.",
+      "rationales": [
+        "Intact skin with persistent nonblanching color change is consistent with Stage 1 in this scenario.",
+        "Stage 2 exposes the dermis or may appear as a serum-filled blister.",
+        "Stage 3 involves full-thickness skin loss.",
+        "Stage 4 includes exposed or directly palpable deeper structures."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 1, Q191; بدون الأجوبة EMS 1.pdf, p. 16, Q150",
+      "clinicalReferences": [
+        {
+          "label": "CMS: Pressure injury stages and definitions",
+          "url": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf"
+        }
+      ],
+      "reference": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf",
+      "image": {
+        "src": "assets/question-visuals/pressure-1.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A skin cross-section shows intact surface layers with a localized band of red discoloration and no open wound."
+      }
+    },
+    {
+      "id": "nf-1709",
+      "number": 1709,
+      "title": "Question 1709",
+      "topic": "fundamentals",
+      "question": [
+        "This pressure-related lesion has a viable pink base. What is the stage?",
+        [
+          "Stage 2 pressure injury",
+          "Stage 1 pressure injury",
+          "Stage 3 pressure injury",
+          "Unstageable pressure injury"
+        ],
+        0,
+        "Partial-thickness skin loss with exposed dermis and no visible fat fits Stage 2."
+      ],
+      "keyIdea": "Partial-thickness skin loss with exposed dermis and no visible fat fits Stage 2.",
+      "keyIdeaAr": "فقدان الجلد الجزئي مع ظهور الأدمة دون دهون مرئية يوافق المرحلة الثانية.",
+      "rationales": [
+        "Partial-thickness skin loss with exposed dermis and no visible fat fits Stage 2.",
+        "The skin is open in this case.",
+        "The wound stops within the dermis and does not show fat.",
+        "The shallow base and depth can both be assessed."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 1, Q192",
+      "clinicalReferences": [
+        {
+          "label": "CMS: Pressure injury stages and definitions",
+          "url": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf"
+        }
+      ],
+      "reference": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf",
+      "image": {
+        "src": "assets/question-visuals/pressure-2.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The skin surface has a shallow opening extending into the dermis. No fat or muscle is visible."
+      }
+    },
+    {
+      "id": "nf-1710",
+      "number": 1710,
+      "title": "Question 1710",
+      "topic": "fundamentals",
+      "question": [
+        "The illustrated pressure injury has no exposed or palpable fascia, tendon, muscle, or bone. What is the stage?",
+        [
+          "Stage 3 pressure injury",
+          "Stage 2 pressure injury",
+          "Stage 4 pressure injury",
+          "Unstageable pressure injury"
+        ],
+        0,
+        "Full-thickness skin loss with visible fat and no exposed deeper structure fits Stage 3."
+      ],
+      "keyIdea": "Full-thickness skin loss with visible fat and no exposed deeper structure fits Stage 3.",
+      "keyIdeaAr": "تصل إصابة المرحلة الثالثة إلى الدهون تحت الجلد مع غياب انكشاف العضلات أو الأوتار أو العظم.",
+      "rationales": [
+        "Full-thickness skin loss with visible fat and no exposed deeper structure fits Stage 3.",
+        "Subcutaneous fat is visible, so the loss extends beyond the dermis.",
+        "No deeper supporting structure is exposed or palpable.",
+        "The deepest visible layer can be identified."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 2, Q193; صور (1).pdf, p. 3, Q6",
+      "clinicalReferences": [
+        {
+          "label": "CMS: Pressure injury stages and definitions",
+          "url": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf"
+        }
+      ],
+      "reference": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf",
+      "image": {
+        "src": "assets/question-visuals/pressure-3.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The open wound passes through the full dermis and yellow lobules are visible in the base. It stops above the muscle layer."
+      }
+    },
+    {
+      "id": "nf-1711",
+      "number": 1711,
+      "title": "Question 1711",
+      "topic": "fundamentals",
+      "question": [
+        "Which stage fits this pressure injury if the pale structure at the base is confirmed to be bone?",
+        [
+          "Stage 4 pressure injury",
+          "Stage 3 pressure injury",
+          "Unstageable pressure injury",
+          "Deep tissue pressure injury"
+        ],
+        0,
+        "Exposed bone in a full-thickness pressure injury establishes Stage 4."
+      ],
+      "keyIdea": "Exposed bone in a full-thickness pressure injury establishes Stage 4.",
+      "keyIdeaAr": "يدل ظهور العظم أو نسيج عميق مماثل في إصابة ضغط كاملة السماكة على المرحلة الرابعة.",
+      "rationales": [
+        "Exposed bone in a full-thickness pressure injury establishes Stage 4.",
+        "Exposed bone extends past the defining limits of Stage 3.",
+        "The base is visible and the exposed structure determines the depth.",
+        "This is an open full-thickness wound with identified exposed bone."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 2, Q194",
+      "clinicalReferences": [
+        {
+          "label": "CMS: Pressure injury stages and definitions",
+          "url": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf"
+        }
+      ],
+      "reference": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf",
+      "image": {
+        "src": "assets/question-visuals/pressure-4.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A deep depression crosses the skin, fat, and muscle layers. A firm pale structure continuous with the bottom layer is visible at the base."
+      }
+    },
+    {
+      "id": "nf-1712",
+      "number": 1712,
+      "title": "Question 1712",
+      "topic": "fundamentals",
+      "question": [
+        "Which wound description matches the layers shown in the diagram?",
+        [
+          "Shallow partial-thickness loss with a pink dermal base",
+          "Intact skin with nonblanching discoloration",
+          "Full-thickness loss with exposed bone",
+          "Depth obscured by eschar"
+        ],
+        0,
+        "The figure shows a shallow defect with exposed dermis."
+      ],
+      "keyIdea": "The figure shows a shallow defect with exposed dermis.",
+      "keyIdeaAr": "صف العمق والأنسجة المرئية في التوثيق. لا تضف لون إفراز أو قياسًا لم يقدمه السؤال.",
+      "rationales": [
+        "The figure shows a shallow defect with exposed dermis.",
+        "The epidermal surface is interrupted.",
+        "The defect is superficial and the lowest layers remain covered.",
+        "The wound bed and depth are visible."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 11, wound documentation question",
+      "clinicalReferences": [
+        {
+          "label": "CMS: Pressure injury stages and definitions",
+          "url": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf"
+        }
+      ],
+      "reference": "https://www.cms.gov/files/document/pocket-guidepressure-ulcers-and-injuries-stages-and-definitions.pdf",
+      "image": {
+        "src": "assets/question-visuals/pressure-2.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "Only the surface and part of the next layer are missing. The base is pink, with no visible deeper structures."
+      }
+    },
+    {
+      "id": "nf-1713",
+      "number": 1713,
+      "title": "Question 1713",
+      "topic": "medical",
+      "question": [
+        "Which hormone group is most directly associated with the terminal hair pattern shown?",
+        [
+          "Androgens",
+          "Insulin alone",
+          "Thyroid hormone",
+          "Progesterone"
+        ],
+        0,
+        "Androgen excess or increased sensitivity can produce terminal hair in an androgen-dependent distribution."
+      ],
+      "keyIdea": "Androgen excess or increased sensitivity can produce terminal hair in an androgen-dependent distribution.",
+      "keyIdeaAr": "نمو شعر خشن في مناطق تعتمد على الأندروجينات قد يحدث بسبب زيادة الأندروجينات أو زيادة حساسية بصيلات الشعر لها.",
+      "rationales": [
+        "Androgen excess or increased sensitivity can produce terminal hair in an androgen-dependent distribution.",
+        "Insulin resistance may be associated with some underlying disorders, but insulin does not directly name the hormone group that drives this hair pattern.",
+        "Thyroid disease affects hair quality and growth but is not the direct driver of male-pattern terminal hair.",
+        "Progesterone is not the usual direct driver of this distribution."
+      ],
+      "pdfSource": "صور (1).pdf, p. 1, Q1",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Excessive or unwanted hair in women",
+          "url": "https://medlineplus.gov/ency/article/007622.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/007622.htm",
+      "image": {
+        "src": "assets/question-visuals/hirsutism.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The schematic shows coarse hair along the chin and upper lip of an adult woman."
+      }
+    },
+    {
+      "id": "nf-1714",
+      "number": 1714,
+      "title": "Question 1714",
+      "topic": "medical",
+      "question": [
+        "Which labeled line shows the traditional right subcostal incision for open gallbladder access?",
+        [
+          "Line A",
+          "Line B",
+          "Line C",
+          "Line D"
+        ],
+        0,
+        "This line runs parallel to the right costal margin, the classic right subcostal access."
+      ],
+      "keyIdea": "This line runs parallel to the right costal margin, the classic right subcostal access.",
+      "keyIdeaAr": "يقع الشق التقليدي تحت الحافة الضلعية اليمنى وبموازاتها للوصول إلى المرارة.",
+      "rationales": [
+        "This line runs parallel to the right costal margin, the classic right subcostal access.",
+        "This is an upper midline approach.",
+        "This depicts a right lower quadrant incision.",
+        "This is a low transverse incision, far below the right subcostal area."
+      ],
+      "pdfSource": "صور (1).pdf, p. 2, Q3",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Surgical access incisions",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK541018/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK541018/",
+      "image": {
+        "src": "assets/question-visuals/abdominal-incisions.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A is below the right costal margin, B is upper midline, C is oblique in the right lower quadrant, and D is low transverse."
+      }
+    },
+    {
+      "id": "nf-1715",
+      "number": 1715,
+      "title": "Question 1715",
+      "topic": "medical",
+      "question": [
+        "Which diagram line represents an upper midline incision that can provide open access to the stomach?",
+        [
+          "Line B",
+          "Line A",
+          "Line C",
+          "Line D"
+        ],
+        0,
+        "An upper midline incision gives broad upper abdominal access, including access to the stomach."
+      ],
+      "keyIdea": "An upper midline incision gives broad upper abdominal access, including access to the stomach.",
+      "keyIdeaAr": "يوفر الشق المتوسط العلوي وصولًا واسعًا إلى أعلى البطن. قد يختلف الشق باختلاف العملية وطريقة الجراح.",
+      "rationales": [
+        "An upper midline incision gives broad upper abdominal access, including access to the stomach.",
+        "This is a right subcostal incision with more targeted right upper abdominal exposure.",
+        "The right lower quadrant is away from the target upper abdominal exposure.",
+        "The low transverse incision is used for lower abdominal or pelvic access."
+      ],
+      "pdfSource": "صور (1).pdf, p. 2, Q4",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Surgical access incisions",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK541018/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK541018/",
+      "image": {
+        "src": "assets/question-visuals/abdominal-incisions.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A is below the right costal margin, B is vertical in the midline above the umbilicus, C is oblique in the right lower quadrant, and D is low transverse."
+      }
+    },
+    {
+      "id": "nf-1716",
+      "number": 1716,
+      "title": "Question 1716",
+      "topic": "medical",
+      "question": [
+        "Which line represents a traditional McBurney incision for open appendectomy?",
+        [
+          "Line C",
+          "Line A",
+          "Line B",
+          "Line D"
+        ],
+        0,
+        "A traditional McBurney incision is oblique in the right lower quadrant."
+      ],
+      "keyIdea": "A traditional McBurney incision is oblique in the right lower quadrant.",
+      "keyIdeaAr": "يقع شق ماكبيرني التقليدي بشكل مائل في الربع السفلي الأيمن من بطن المريض.",
+      "rationales": [
+        "A traditional McBurney incision is oblique in the right lower quadrant.",
+        "The subcostal line is much higher than the usual appendectomy site.",
+        "The midline line does not represent the classic McBurney approach.",
+        "The low transverse line crosses the midline and is not the classic right-sided oblique approach."
+      ],
+      "pdfSource": "صور (1).pdf, p. 3, Q5",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Surgical access incisions",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK541018/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK541018/",
+      "image": {
+        "src": "assets/question-visuals/abdominal-incisions.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A is right subcostal, B is upper midline, C is oblique in the patient's lower right quadrant, and D is low transverse."
+      }
+    },
+    {
+      "id": "nf-1717",
+      "number": 1717,
+      "title": "Question 1717",
+      "topic": "assessment",
+      "question": [
+        "When sensory changes extend down the lateral forearm to the thumb, which root level is most likely involved on a standard dermatome map?",
+        [
+          "C6",
+          "C8",
+          "T3",
+          "L5"
+        ],
+        0,
+        "The thumb and lateral forearm are standard C6 sensory landmarks."
+      ],
+      "keyIdea": "The thumb and lateral forearm are standard C6 sensory landmarks.",
+      "keyIdeaAr": "يرتبط الإبهام والساعد الوحشي غالبًا بالجذر العنقي السادس مع وجود تداخل بين القطاعات الجلدية.",
+      "rationales": [
+        "The thumb and lateral forearm are standard C6 sensory landmarks.",
+        "The little finger and ulnar hand are more typical C8 landmarks.",
+        "A thoracic root at this level supplies the upper trunk rather than the thumb.",
+        "The L5 dermatome is in the lower limb."
+      ],
+      "pdfSource": "صور (1).pdf, p. 4, Q7",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Anatomy and physiology",
+          "url": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+        }
+      ],
+      "reference": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "image": {
+        "src": "assets/question-visuals/dermatome.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The colored lateral forearm band continues toward the radial side of the hand and thumb."
+      }
+    },
+    {
+      "id": "nf-1718",
+      "number": 1718,
+      "title": "Question 1718",
+      "topic": "assessment",
+      "question": [
+        "In a patient who also reports photosensitivity and joint pain, what condition is classically associated with the displayed rash distribution?",
+        [
+          "Systemic lupus erythematosus",
+          "Molluscum contagiosum",
+          "Psoriasis",
+          "Atopic dermatitis"
+        ],
+        0,
+        "The malar distribution with photosensitivity and joint symptoms raises suspicion for SLE and calls for clinical assessment."
+      ],
+      "keyIdea": "The malar distribution with photosensitivity and joint symptoms raises suspicion for SLE and calls for clinical assessment.",
+      "keyIdeaAr": "قد يوجّه طفح الخدين وجسر الأنف مع حساسية الضوء وألم المفاصل إلى الذئبة، ولا تكفي الصورة للتشخيص.",
+      "rationales": [
+        "The malar distribution with photosensitivity and joint symptoms raises suspicion for SLE and calls for clinical assessment.",
+        "Molluscum typically produces discrete dome-shaped papules with central dimpling.",
+        "Typical psoriasis produces scaly plaques rather than this combination of findings.",
+        "Eczema may affect the face, but the stated distribution plus systemic clues makes SLE more fitting."
+      ],
+      "pdfSource": "صور (1).pdf, p. 4, Q8",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Lupus",
+          "url": "https://medlineplus.gov/lupus.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/lupus.html",
+      "image": {
+        "src": "assets/question-visuals/facial-rash.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A band of redness extends across the bridge of the nose and both cheeks."
+      }
+    },
+    {
+      "id": "nf-1719",
+      "number": 1719,
+      "title": "Question 1719",
+      "topic": "assessment",
+      "question": [
+        "Which physical finding is shown on this side view of a fingertip?",
+        [
+          "Digital clubbing",
+          "Central cyanosis",
+          "Koilonychia",
+          "Splinter hemorrhage"
+        ],
+        0,
+        "The rounded distal digit and loss of the normal nail-fold angle support clubbing."
+      ],
+      "keyIdea": "The rounded distal digit and loss of the normal nail-fold angle support clubbing.",
+      "keyIdeaAr": "تعجّر الأصابع يغيّر شكل طرف الإصبع وزاوية الظفر. يُبحث بعد ملاحظته عن السبب بدل افتراض مرض واحد.",
+      "rationales": [
+        "The rounded distal digit and loss of the normal nail-fold angle support clubbing.",
+        "Cyanosis is a color finding that is best assessed at sites such as the lips and tongue.",
+        "Spoon nails are concave rather than more convex.",
+        "Splinter hemorrhages are linear marks under the nail rather than enlargement of the digit."
+      ],
+      "pdfSource": "صور (1).pdf, p. 5, Q9",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Clubbing of the fingers or toes",
+          "url": "https://medlineplus.gov/ency/article/003282.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/003282.htm",
+      "image": {
+        "src": "assets/question-visuals/clubbing.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The distal fingertip is rounded and bulbous. The nail curves more than usual and the normal angle at the proximal nail fold is lost."
+      }
+    },
+    {
+      "id": "nf-1720",
+      "number": 1720,
+      "title": "Question 1720",
+      "topic": "assessment",
+      "question": [
+        "Which movement is shown by the fingers moving away from the middle finger?",
+        [
+          "Abduction",
+          "Adduction",
+          "Flexion",
+          "Opposition"
+        ],
+        0,
+        "For the fingers, abduction is movement away from the axial line through the middle finger."
+      ],
+      "keyIdea": "For the fingers, abduction is movement away from the axial line through the middle finger.",
+      "keyIdeaAr": "يبتعد الإصبع عن الخط المار بالإصبع الأوسط في حركة التبعيد ويقترب منه في التقريب.",
+      "rationales": [
+        "For the fingers, abduction is movement away from the axial line through the middle finger.",
+        "Adduction brings the digits toward that line.",
+        "Flexion bends the digit at the joint rather than spreading it sideways.",
+        "Opposition refers to bringing the thumb across to meet another digit."
+      ],
+      "pdfSource": "صور (1).pdf, p. 7, Q15",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Anatomy and physiology",
+          "url": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+        }
+      ],
+      "reference": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "image": {
+        "src": "assets/question-visuals/hand-motion.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The arrows show the fingers fanning away from the middle digit."
+      }
+    },
+    {
+      "id": "nf-1721",
+      "number": 1721,
+      "title": "Question 1721",
+      "topic": "emergency",
+      "question": [
+        "Which airway adjunct is shown?",
+        [
+          "Nasopharyngeal airway",
+          "Oropharyngeal airway",
+          "Endotracheal tube",
+          "Oxygen nasal cannula"
+        ],
+        0,
+        "A flexible tube with a flanged end is consistent with a nasopharyngeal airway."
+      ],
+      "keyIdea": "A flexible tube with a flanged end is consistent with a nasopharyngeal airway.",
+      "keyIdeaAr": "المجرى الأنفي البلعومي أنبوب مرن ذو حافة خارجية، بينما يمر المجرى الفموي عبر الفم فوق اللسان.",
+      "rationales": [
+        "A flexible tube with a flanged end is consistent with a nasopharyngeal airway.",
+        "An oropharyngeal airway is usually rigid and shaped to pass over the tongue.",
+        "An endotracheal tube usually has a connector and is intended to pass into the trachea.",
+        "A cannula has two short nasal prongs instead of a single long airway tube."
+      ],
+      "pdfSource": "صور (1).pdf, p. 8, Q17 and p. 9, Q19",
+      "clinicalReferences": [
+        {
+          "label": "Scandinavian Society of Anaesthesiology and Intensive Care Medicine: Airway management guideline",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5089575/"
+        }
+      ],
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5089575/",
+      "image": {
+        "src": "assets/question-visuals/airway-device.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "Several curved, hollow, flexible tubes of different lengths have flanges at one end and an open beveled tip at the other."
+      }
+    },
+    {
+      "id": "nf-1722",
+      "number": 1722,
+      "title": "Question 1722",
+      "topic": "medical",
+      "question": [
+        "Which interpretation is supported by this chart alone?",
+        [
+          "Ileocolitis is more frequent than ileitis in the displayed data",
+          "Ileitis is the most frequent group shown",
+          "The three distributions occur equally often",
+          "The graph establishes world prevalence"
+        ],
+        0,
+        "The mixed small-bowel and colon bar is higher than the isolated ileal bar."
+      ],
+      "keyIdea": "The mixed small-bowel and colon bar is higher than the isolated ileal bar.",
+      "keyIdeaAr": "قارن ارتفاع الأعمدة داخل البيانات المعروضة. لا تعمّم النتيجة على جميع المرضى دون معرفة العينة.",
+      "rationales": [
+        "The mixed small-bowel and colon bar is higher than the isolated ileal bar.",
+        "Its bar is the lowest of the three.",
+        "Their bar heights are different.",
+        "It gives a comparison in the displayed data without establishing global prevalence."
+      ],
+      "pdfSource": "صور (1).pdf, p. 10, Q21",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Principles of epidemiology",
+          "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html"
+        }
+      ],
+      "reference": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html",
+      "image": {
+        "src": "assets/question-visuals/bowel-chart.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Chart with data for this question",
+        "description": "Three bars represent Crohn disease distributions. The mixed small-bowel and colon bar is tallest and the isolated ileal bar is lowest."
+      }
+    },
+    {
+      "id": "nf-1723",
+      "number": 1723,
+      "title": "Question 1723",
+      "topic": "medical",
+      "question": [
+        "At which structure does the diagram show stomach contents moving back into the esophagus?",
+        [
+          "Lower esophageal sphincter",
+          "Pyloric sphincter",
+          "Ileocecal valve",
+          "Upper esophageal sphincter"
+        ],
+        0,
+        "The reflux shown crosses the junction normally guarded by the lower esophageal sphincter."
+      ],
+      "keyIdea": "The reflux shown crosses the junction normally guarded by the lower esophageal sphincter.",
+      "keyIdeaAr": "يُظهر الشكل رجوع محتوى المعدة عبر اتصالها بالمريء. البواب يقع عند مخرج المعدة إلى الاثني عشر.",
+      "rationales": [
+        "The reflux shown crosses the junction normally guarded by the lower esophageal sphincter.",
+        "The pylorus is the outlet from the stomach into the duodenum.",
+        "This valve lies between the terminal ileum and cecum.",
+        "The entry point shown is the lower junction, near the stomach."
+      ],
+      "pdfSource": "صور (1).pdf, p. 11, Q22; ملف غيث ، مع شرح إسلام.pdf, p. 147, Q978",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Symptoms and causes of GER and GERD",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes",
+      "image": {
+        "src": "assets/question-visuals/reflux.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "Stomach contents travel up from the top of the stomach through its junction with the esophagus."
+      }
+    },
+    {
+      "id": "nf-1724",
+      "number": 1724,
+      "title": "Question 1724",
+      "topic": "medical",
+      "question": [
+        "How does output from the transverse colostomy shown generally compare with output from the left-sided colostomy?",
+        [
+          "It is generally less formed",
+          "It is always solid",
+          "The site has no relationship to consistency",
+          "It is urine"
+        ],
+        0,
+        "Output from a more proximal colostomy generally has had less time for water absorption."
+      ],
+      "keyIdea": "Output from a more proximal colostomy generally has had less time for water absorption.",
+      "keyIdeaAr": "يكون الخرج عادةً أقل تماسكًا كلما كان موضع فغر القولون أقرب لبداية القولون، مع اختلاف القوام من شخص لآخر.",
+      "rationales": [
+        "Output from a more proximal colostomy generally has had less time for water absorption.",
+        "Form depends on the colonic segment and individual intake and transit.",
+        "Remaining colonic length influences how much water is absorbed.",
+        "A colostomy diverts stool rather than urine."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q358–359; بدون الأجوبة EMS 1.pdf, p. 183, Q1612; ملف غيث ، مع شرح إسلام.pdf, p. 143, Q946",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Types of bowel ostomy surgery",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/ostomy-surgery-bowel/types"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/ostomy-surgery-bowel/types",
+      "image": {
+        "src": "assets/question-visuals/colostomy.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The diagram shows a transverse opening higher in the colon and a left-sided opening farther downstream."
+      }
+    },
+    {
+      "id": "nf-1725",
+      "number": 1725,
+      "title": "Question 1725",
+      "topic": "medical",
+      "question": [
+        "Which type of stoma is represented by point D?",
+        [
+          "Ileostomy",
+          "Transverse colostomy",
+          "Left colostomy",
+          "Right colostomy"
+        ],
+        0,
+        "An ileostomy is formed from the ileum, the distal small intestine."
+      ],
+      "keyIdea": "An ileostomy is formed from the ileum, the distal small intestine.",
+      "keyIdeaAr": "يُنشأ فغر اللفائفي من الأمعاء الدقيقة، بينما يُنشأ فغر القولون من الأمعاء الغليظة.",
+      "rationales": [
+        "An ileostomy is formed from the ileum, the distal small intestine.",
+        "A transverse colostomy is formed from the transverse colon.",
+        "The left colostomy uses distal colon, not ileum.",
+        "The colostomy uses the right colon even when the abdominal opening is near a possible ileostomy site."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 180, Q1580; ملف غيث ، مع شرح إسلام.pdf, p. 180, Q1212",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Types of bowel ostomy surgery",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/ostomy-surgery-bowel/types"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/ostomy-surgery-bowel/types",
+      "image": {
+        "src": "assets/question-visuals/colostomy.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The figure shows openings in the right, transverse, and left colon and a fourth opening in the distal small bowel."
+      }
+    },
+    {
+      "id": "nf-1726",
+      "number": 1726,
+      "title": "Question 1726",
+      "topic": "assessment",
+      "question": [
+        "Which portion of the small intestine follows the stomach at the highlighted area?",
+        [
+          "Duodenum",
+          "Jejunum",
+          "Terminal ileum",
+          "Esophagus"
+        ],
+        0,
+        "The duodenum begins just beyond the pylorus."
+      ],
+      "keyIdea": "The duodenum begins just beyond the pylorus.",
+      "keyIdeaAr": "الاثنا عشر هو الجزء الأول من الأمعاء الدقيقة بعد البواب، ثم يأتي الصائم.",
+      "rationales": [
+        "The duodenum begins just beyond the pylorus.",
+        "The jejunum follows the duodenum farther downstream.",
+        "The terminal ileum is the end of the small bowel before the cecum.",
+        "The esophagus enters the upper stomach rather than leaving it at the pylorus."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 180, Q1581; اهم_الصور_متكررة_باختبار_up_data.pdf, p. 16, Q302",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Symptoms and causes of GER and GERD",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes",
+      "image": {
+        "src": "assets/question-visuals/stomach-area.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A green arrow points to the first curved segment immediately beyond the stomach outlet."
+      }
+    },
+    {
+      "id": "nf-1727",
+      "number": 1727,
+      "title": "Question 1727",
+      "topic": "pharmacology",
+      "question": [
+        "Which needle path ends in the intended tissue for a routine subcutaneous insulin injection?",
+        [
+          "Path B",
+          "Path A",
+          "Path C",
+          "Either path A or C"
+        ],
+        0,
+        "Subcutaneous insulin goes into the layer beneath the dermis and above the muscle."
+      ],
+      "keyIdea": "Subcutaneous insulin goes into the layer beneath the dermis and above the muscle.",
+      "keyIdeaAr": "تُعطى حقنة الأنسولين تحت الجلد في طبقة الدهون. تتأثر التقنية بطول الإبرة والجهاز والتعليمات.",
+      "rationales": [
+        "Subcutaneous insulin goes into the layer beneath the dermis and above the muscle.",
+        "The tip shown in muscle is an intramuscular placement.",
+        "The shallow tip remains in the skin rather than entering the subcutaneous layer.",
+        "Neither shown endpoint is the subcutaneous layer."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 125, Q1085",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Dosing and medication calculations",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+      "image": {
+        "src": "assets/question-visuals/injection-paths.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "Path A extends into muscle, B ends in the fat layer under the dermis, and C ends in the superficial skin."
+      }
+    },
+    {
+      "id": "nf-1728",
+      "number": 1728,
+      "title": "Question 1728",
+      "topic": "emergency",
+      "question": [
+        "Which labeled site is the best match for adult chest-compression hand placement?",
+        [
+          "Site C",
+          "Site A",
+          "Site B",
+          "Site D"
+        ],
+        0,
+        "Place the heel of the hand at the center of the chest on the lower half of the sternum for adult compressions."
+      ],
+      "keyIdea": "Place the heel of the hand at the center of the chest on the lower half of the sternum for adult compressions.",
+      "keyIdeaAr": "في إنعاش البالغ يوضع كعب اليد في مركز الصدر على النصف السفلي من عظم القص.",
+      "rationales": [
+        "Place the heel of the hand at the center of the chest on the lower half of the sternum for adult compressions.",
+        "This point is too high on the chest for the recommended position.",
+        "The upper-central location does not match the lower half of the sternum.",
+        "Adult compressions are centered on the sternum rather than on the lateral ribs."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q482; اهم_الصور_متكررة_باختبار_up_data.pdf, p. 13",
+      "clinicalReferences": [
+        {
+          "label": "American Heart Association: Adult basic life support",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+        }
+      ],
+      "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+      "image": {
+        "src": "assets/question-visuals/compression-sites.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A and B are higher on the central chest. C is on the lower half of the sternum, and D lies off the midline."
+      }
+    },
+    {
+      "id": "nf-1729",
+      "number": 1729,
+      "title": "Question 1729",
+      "topic": "maternity",
+      "question": [
+        "When the leading bony presenting part aligns with the marked ischial spines, what station is documented?",
+        [
+          "0 station",
+          "−2 station",
+          "+2 station",
+          "Full cervical dilation"
+        ],
+        0,
+        "The level of the maternal ischial spines is the zero reference for fetal station."
+      ],
+      "keyIdea": "The level of the maternal ischial spines is the zero reference for fetal station.",
+      "keyIdeaAr": "محاذاة الجزء العظمي المتقدم للأشواك الإسكية تعني المحطة صفر. الرقم السالب فوقها والموجب أسفلها.",
+      "rationales": [
+        "The level of the maternal ischial spines is the zero reference for fetal station.",
+        "A negative station is above the spines.",
+        "A positive station is below the spines toward delivery.",
+        "Station measures descent relative to the spines rather than cervical dilation."
+      ],
+      "pdfSource": "MATERNITY SNLE_NURSING.pdf, p. 19",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Maternal-newborn nursing",
+          "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+        }
+      ],
+      "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+      "image": {
+        "src": "assets/question-visuals/fetal-station.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "Two dots identify the paired ischial spines. They lie level with the middle reference line between the upper and lower lines."
+      }
+    },
+    {
+      "id": "nf-1730",
+      "number": 1730,
+      "title": "Question 1730",
+      "topic": "assessment",
+      "question": [
+        "Which letter identifies the superficial vein on the medial side of the arm?",
+        [
+          "B",
+          "A",
+          "C",
+          "The deep artery"
+        ],
+        0,
+        "The basilic vein runs along the medial side of the upper limb."
+      ],
+      "keyIdea": "The basilic vein runs along the medial side of the upper limb.",
+      "keyIdeaAr": "يسير الوريد البازيلي إنسيًا، بينما يسير الوريد الرأسي وحشيًا. قد يختلف شكل الأوردة السطحية بين الأشخاص.",
+      "rationales": [
+        "The basilic vein runs along the medial side of the upper limb.",
+        "The lateral superficial vein corresponds to the cephalic course.",
+        "The short connecting vein across the front of the elbow is a median cubital pattern.",
+        "The question asks for the labeled medial superficial vein."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 144, Q949 and inset Q331",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Circulatory pathways",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+        }
+      ],
+      "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "image": {
+        "src": "assets/question-visuals/arm-veins.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A is on the lateral side of the arm, B is on the medial side, and C crosses the front of the elbow toward the medial vein."
+      }
+    },
+    {
+      "id": "nf-1731",
+      "number": 1731,
+      "title": "Question 1731",
+      "topic": "maternity",
+      "question": [
+        "Which placental location is depicted?",
+        [
+          "Placenta previa",
+          "Low-lying placenta without coverage",
+          "Placental abruption",
+          "Placenta accreta spectrum"
+        ],
+        0,
+        "The placental tissue covers the internal cervical opening."
+      ],
+      "keyIdea": "The placental tissue covers the internal cervical opening.",
+      "keyIdeaAr": "تغطي المشيمة المنزاحة الفوهة الداخلية لعنق الرحم. المشيمة المنخفضة تكون قرب الفوهة دون تغطيتها.",
+      "rationales": [
+        "The placental tissue covers the internal cervical opening.",
+        "A low-lying placenta is near the opening but does not cover it.",
+        "This drawing does not show a prematurely detached placenta or a retroplacental collection.",
+        "The drawing describes location relative to the cervix rather than depth of invasion into the uterine wall."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, pp. 4–5 and 15",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Placenta previa",
+          "url": "https://medlineplus.gov/ency/article/000900.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/000900.htm",
+      "image": {
+        "src": "assets/question-visuals/placental-location.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "Placental tissue spans directly across the internal cervical opening."
+      }
+    },
+    {
+      "id": "nf-1732",
+      "number": 1732,
+      "title": "Question 1732",
+      "topic": "respiratory",
+      "question": [
+        "Which radiographic observation can raise concern for pulmonary TB in a patient with compatible symptoms?",
+        [
+          "Upper-lung cavitary abnormality",
+          "Enlarged cardiac silhouette",
+          "Isolated pleural fluid",
+          "A normal film confirms active TB"
+        ],
+        0,
+        "Upper-lung cavitation can suggest pulmonary TB in context. Microbiologic testing is needed for confirmation."
+      ],
+      "keyIdea": "Upper-lung cavitation can suggest pulmonary TB in context. Microbiologic testing is needed for confirmation.",
+      "keyIdeaAr": "قد ترفع التجاويف في أعلى الرئتين الاشتباه بالسل حسب السياق، لكن الأشعة لا تؤكد الإصابة وحدها.",
+      "rationales": [
+        "Upper-lung cavitation can suggest pulmonary TB in context. Microbiologic testing is needed for confirmation.",
+        "An enlarged heart is not the cavitary finding being highlighted.",
+        "Pleural fluid typically collects in dependent regions and does not describe the upper-zone cavity.",
+        "A normal radiograph does not establish active disease."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 16, Q219",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Laboratory and clinical diagnosis of tuberculosis",
+          "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+      "image": {
+        "src": "assets/question-visuals/chest-xray.webp",
+        "width": 500,
+        "height": 490,
+        "alt": "Frontal chest radiograph for this question",
+        "description": "An arrow on the frontal film points to a dark, rounded lucency in the right upper lung.",
+        "credit": "CDC, Division of Tuberculosis Elimination",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:TB_CXR.jpg"
+      }
+    },
+    {
+      "id": "nf-1733",
+      "number": 1733,
+      "title": "Question 1733",
+      "topic": "maternity",
+      "question": [
+        "Using this illustrative chart, where would a birth weight of 1,000 g at 24 weeks plot?",
+        [
+          "Above the 90th percentile curve",
+          "Between the 50th and 90th percentile curves",
+          "Between the 10th and 50th percentile curves",
+          "Below the 10th percentile curve"
+        ],
+        0,
+        "A point at 1,000 g lies above all three curves shown at 24 weeks."
+      ],
+      "keyIdea": "A point at 1,000 g lies above all three curves shown at 24 weeks.",
+      "keyIdeaAr": "اقرأ عمر الحمل على المحور الأفقي والوزن على الرأسي، ثم قارن النقطة بالمنحنيات المرسومة. هذا الرسم مخصص للتمرين.",
+      "rationales": [
+        "A point at 1,000 g lies above all three curves shown at 24 weeks.",
+        "At this gestation the 90th curve is below the stated weight.",
+        "Both of these curves are well below 1,000 g at 24 weeks.",
+        "The point is higher than the 10th percentile curve at this gestational age."
+      ],
+      "pdfSource": "New Questions 2022 2023 2024.docx, Q314; اهم_الصور_متكررة_باختبار_up_data.pdf, pp. 10–11 and 14",
+      "clinicalReferences": [
+        {
+          "label": "University of Calgary: Preterm growth guidance",
+          "url": "https://cumming.ucalgary.ca/research/neonatal-growth/growth/consensus-guidelines"
+        }
+      ],
+      "reference": "https://cumming.ucalgary.ca/research/neonatal-growth/growth/consensus-guidelines",
+      "image": {
+        "src": "assets/question-visuals/growth.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Chart with data for this question",
+        "description": "At 24 weeks, the displayed 10th, 50th, and 90th curves are near 410 g, 590 g, and 790 g respectively."
+      }
+    },
+    {
+      "id": "nf-1734",
+      "number": 1734,
+      "title": "Question 1734",
+      "topic": "maternity",
+      "question": [
+        "Using this illustrative chart, how does a weight of 1,000 g compare with the 10th percentile at 30 weeks?",
+        [
+          "It is below the 10th percentile curve",
+          "It is between the 10th and 50th curves",
+          "It falls directly on the 50th curve",
+          "It is above the 90th curve"
+        ],
+        0,
+        "At 30 weeks the plotted 10th percentile is higher than 1,000 g."
+      ],
+      "keyIdea": "At 30 weeks the plotted 10th percentile is higher than 1,000 g.",
+      "keyIdeaAr": "تتغير النسبة المئوية لوزن ثابت عندما يتغير عمر الحمل، لذا اقرأ العمود الموافق لعمر الطفل أولًا.",
+      "rationales": [
+        "At 30 weeks the plotted 10th percentile is higher than 1,000 g.",
+        "The stated weight is below the lower boundary of this interval.",
+        "The middle curve is substantially higher at 30 weeks.",
+        "The upper curve is higher than the stated weight."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 175, Q1521; RN. ZAHRA ACTIVITIES.pdf, p. 167, Q776",
+      "clinicalReferences": [
+        {
+          "label": "University of Calgary: Preterm growth guidance",
+          "url": "https://cumming.ucalgary.ca/research/neonatal-growth/growth/consensus-guidelines"
+        }
+      ],
+      "reference": "https://cumming.ucalgary.ca/research/neonatal-growth/growth/consensus-guidelines",
+      "image": {
+        "src": "assets/question-visuals/growth.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Chart with data for this question",
+        "description": "At 30 weeks the 10th percentile curve is near 1,360 g. The other curves are higher."
+      }
+    },
+    {
+      "id": "nf-1735",
+      "number": 1735,
+      "title": "Question 1735",
+      "topic": "maternity",
+      "question": [
+        "On this illustrative chart, where does 2,000 g at 32 weeks fall?",
+        [
+          "Between the 10th and 50th percentile curves",
+          "Below the 10th percentile curve",
+          "Between the 50th and 90th curves",
+          "Above the 90th percentile curve"
+        ],
+        0,
+        "At 32 weeks the point sits above the lower curve and below the middle one."
+      ],
+      "keyIdea": "At 32 weeks the point sits above the lower curve and below the middle one.",
+      "keyIdeaAr": "يُقارن الوزن بخطوط النسبة المئوية عند العمر الصحيح. استخدم مخططًا سريريًا معتمدًا عند تقييم رضيع حقيقي.",
+      "rationales": [
+        "At 32 weeks the point sits above the lower curve and below the middle one.",
+        "The point is higher than 1,800 g at 32 weeks.",
+        "Both boundary curves are above 2,000 g at this age.",
+        "The point lies well below the top curve."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 175, Q1522–1523; RN. ZAHRA ACTIVITIES.pdf, p. 168, Q777–778",
+      "clinicalReferences": [
+        {
+          "label": "University of Calgary: Preterm growth guidance",
+          "url": "https://cumming.ucalgary.ca/research/neonatal-growth/growth/consensus-guidelines"
+        }
+      ],
+      "reference": "https://cumming.ucalgary.ca/research/neonatal-growth/growth/consensus-guidelines",
+      "image": {
+        "src": "assets/question-visuals/growth.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Chart with data for this question",
+        "description": "At 32 weeks the three displayed curves are about 1,800 g, 2,200 g, and 2,480 g from bottom to top."
+      }
+    },
+    {
+      "id": "nf-1736",
+      "number": 1736,
+      "title": "Question 1736",
+      "topic": "community",
+      "question": [
+        "Which statement is supported by the displayed training data?",
+        [
+          "Higher coverage coincides with fewer deaths",
+          "Coverage and deaths both rise",
+          "Coverage is constant while deaths fall",
+          "Deaths stay constant while coverage rises"
+        ],
+        0,
+        "The plotted series move in opposite directions over these years. A graph by itself does not establish causality."
+      ],
+      "keyIdea": "The plotted series move in opposite directions over these years. A graph by itself does not establish causality.",
+      "keyIdeaAr": "يظهر الرسم ارتباطًا زمنيًا عكسيًا. لا يثبت وحده أن التغير في أحد المتغيرين سبب التغير في الآخر.",
+      "rationales": [
+        "The plotted series move in opposite directions over these years. A graph by itself does not establish causality.",
+        "The bars decrease rather than increase.",
+        "The line for coverage moves upward.",
+        "The heights of the death bars change throughout the period."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, pp. 10 and 15",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Principles of epidemiology",
+          "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html"
+        }
+      ],
+      "reference": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html",
+      "image": {
+        "src": "assets/question-visuals/vaccination.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Chart with data for this question",
+        "description": "Across five years, the line for vaccination coverage rises, while the bars for deaths fall."
+      }
+    },
+    {
+      "id": "nf-1737",
+      "number": 1737,
+      "title": "Question 1737",
+      "topic": "community",
+      "question": [
+        "In this graph, which condition has the highest percentage for boys?",
+        [
+          "Asthma",
+          "ADHD",
+          "Other chronic illness",
+          "The chart shows all three at the same percentage"
+        ],
+        0,
+        "The boys' bar for asthma is taller than their ADHD or other chronic illness bars."
+      ],
+      "keyIdea": "The boys' bar for asthma is taller than their ADHD or other chronic illness bars.",
+      "keyIdeaAr": "اقرأ مفتاح الألوان وحدد الفئة أولًا، ثم قارن أعمدة الفئة نفسها.",
+      "rationales": [
+        "The boys' bar for asthma is taller than their ADHD or other chronic illness bars.",
+        "The boys’ ADHD bar is shorter than their asthma bar.",
+        "This is the shortest of the three teal bars.",
+        "The three teal bars have visibly different heights."
+      ],
+      "pdfSource": "صور (1).pdf, p. 16, first bar-chart question",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Principles of epidemiology",
+          "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html"
+        }
+      ],
+      "reference": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html",
+      "image": {
+        "src": "assets/question-visuals/chronic-chart.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Chart with data for this question",
+        "description": "The teal bars represent boys. Among ADHD, asthma, and other chronic illness, the central bar is the tallest teal bar."
+      }
+    },
+    {
+      "id": "nf-1738",
+      "number": 1738,
+      "title": "Question 1738",
+      "topic": "pharmacology",
+      "question": [
+        "The practice solution concentration is 2 mg per mL. How much medication is in the displayed volume?",
+        [
+          "1.5 mg",
+          "0.75 mg",
+          "2 mg",
+          "2.5 mg"
+        ],
+        0,
+        "Multiplying 0.75 mL by 2 mg per mL gives 1.5 mg."
+      ],
+      "keyIdea": "Multiplying 0.75 mL by 2 mg per mL gives 1.5 mg.",
+      "keyIdeaAr": "اضرب الحجم المقروء بالملليلتر في التركيز بوحدة ملغ لكل ملليلتر. تبقى وحدة الناتج ملغ.",
+      "rationales": [
+        "Multiplying 0.75 mL by 2 mg per mL gives 1.5 mg.",
+        "This copies the numerical volume without converting it to mass.",
+        "That would be contained in 1 mL of this solution.",
+        "That would require 1.25 mL, more than the displayed volume."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 111, Q518; ملف غيث ، مع شرح إسلام.pdf, p. 30, Q152",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Dosing and medication calculations",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+      "image": {
+        "src": "assets/question-visuals/syringe-075.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The leading edge of the stopper is on the 0.75 mL graduation."
+      }
+    },
+    {
+      "id": "nf-1739",
+      "number": 1739,
+      "title": "Question 1739",
+      "topic": "pharmacology",
+      "question": [
+        "The practice solution concentration is 2 mg per mL. How much medication is shown in this syringe?",
+        [
+          "1 mg",
+          "0.5 mg",
+          "2 mg",
+          "4 mg"
+        ],
+        0,
+        "Half a milliliter multiplied by 2 mg per mL gives 1 mg."
+      ],
+      "keyIdea": "Half a milliliter multiplied by 2 mg per mL gives 1 mg.",
+      "keyIdeaAr": "اقرأ طرف السدادة الأقرب إلى رأس الحقنة، ثم استخدم العلاقة بين الحجم والتركيز لحساب كمية الدواء.",
+      "rationales": [
+        "Half a milliliter multiplied by 2 mg per mL gives 1 mg.",
+        "This is the numerical volume with the wrong unit and no concentration conversion.",
+        "That amount corresponds to a full milliliter.",
+        "That amount would require 2 mL of the same concentration."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 112, Q519; ملف غيث ، مع شرح إسلام.pdf, p. 30, Q153",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Dosing and medication calculations",
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing"
+        }
+      ],
+      "reference": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+      "image": {
+        "src": "assets/question-visuals/syringe-050.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The leading edge of the stopper aligns with the 0.5 mL graduation."
+      }
+    },
+    {
+      "id": "nf-1740",
+      "number": 1740,
+      "title": "Question 1740",
+      "topic": "cardiac",
+      "question": [
+        "Which region corresponds to the predominant ST elevation in this illustrative 12-lead tracing?",
+        [
+          "Anterior or anteroseptal region",
+          "Inferior region",
+          "Isolated high lateral region",
+          "Isolated posterior region"
+        ],
+        0,
+        "Predominant elevation in contiguous anterior precordial leads supports an anterior or anteroseptal pattern."
+      ],
+      "keyIdea": "Predominant elevation in contiguous anterior precordial leads supports an anterior or anteroseptal pattern.",
+      "keyIdeaAr": "تشير تغيرات المقطع ST في الاشتقاقات الصدرية الأمامية المتجاورة إلى نمط أمامي. اربط التخطيط بالأعراض وبقية الاشتقاقات.",
+      "rationales": [
+        "Predominant elevation in contiguous anterior precordial leads supports an anterior or anteroseptal pattern.",
+        "An inferior pattern is generally assessed in leads II, III, and aVF.",
+        "High lateral findings are assessed mainly in leads I and aVL.",
+        "A posterior pattern typically needs posterior leads or assessment of reciprocal anterior changes."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 199, Q1374; شرح المذكرات بدون الأجوبة.pdf, p. 199",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-precordial.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Simulated ECG tracing",
+        "description": "The ST segments are elevated in contiguous leads V2 through V4, with no similar pattern in II, III, and aVF."
+      }
+    },
+    {
+      "id": "nf-1741",
+      "number": 1741,
+      "title": "Question 1741",
+      "topic": "pediatric",
+      "question": [
+        "Which panel shows the response that helps a newborn find a nipple when the cheek is touched?",
+        [
+          "Panel B",
+          "Panel A",
+          "Panel C",
+          "Panel D"
+        ],
+        0,
+        "Turning toward a touch near the cheek or mouth is the rooting reflex."
+      ],
+      "keyIdea": "Turning toward a touch near the cheek or mouth is the rooting reflex.",
+      "keyIdeaAr": "يدير الرضيع رأسه باتجاه لمس الخد عند منعكس البحث عن الحلمة. حركة الذراعين ترتبط بمنعكس مختلف.",
+      "rationales": [
+        "Turning toward a touch near the cheek or mouth is the rooting reflex.",
+        "A hand response does not direct the infant toward a feeding stimulus.",
+        "The bilateral arm response depicts a startle-type movement.",
+        "A toe response follows stimulation of the foot, not the cheek."
+      ],
+      "pdfSource": "صور (1).pdf, p. 9, Q18",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Infant reflexes",
+          "url": "https://medlineplus.gov/ency/article/003292.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/003292.htm",
+      "image": {
+        "src": "assets/question-visuals/infant-responses.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A shows movement of the hand, B shows the cheek being touched and the head turning toward that side, C shows both arms opening, and D shows a toe response."
+      }
+    },
+    {
+      "id": "nf-1742",
+      "number": 1742,
+      "title": "Question 1742",
+      "topic": "fundamentals",
+      "question": [
+        "What position is illustrated for preparing a patient for lumbar puncture?",
+        [
+          "Lateral decubitus with knees flexed",
+          "Prone with legs extended",
+          "Supine with arms overhead",
+          "Upright seated"
+        ],
+        0,
+        "This position flexes the lumbar spine and improves access between spinous processes."
+      ],
+      "keyIdea": "This position flexes the lumbar spine and improves access between spinous processes.",
+      "keyIdeaAr": "وضعية الاستلقاء الجانبي مع ثني الركبتين تُساعد على فتح المسافات بين الفقرات القطنية.",
+      "rationales": [
+        "This position flexes the lumbar spine and improves access between spinous processes.",
+        "The patient is on the side and the legs are flexed.",
+        "The back is not against the table in the image.",
+        "A seated approach can also be used in some cases, but the figure shows a side-lying patient."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 13, lumbar puncture question",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: How to do lumbar puncture",
+          "url": "https://www.msdmanuals.com/professional/neurologic-disorders/how-to-do-lumbar-puncture/how-to-do-lumbar-puncture"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/neurologic-disorders/how-to-do-lumbar-puncture/how-to-do-lumbar-puncture",
+      "image": {
+        "src": "assets/question-visuals/lumbar-flexion.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The patient lies on one side with hips and knees flexed and the back rounded."
+      }
+    },
+    {
+      "id": "nf-1743",
+      "number": 1743,
+      "title": "Question 1743",
+      "topic": "respiratory",
+      "question": [
+        "Which position term best describes the torso in the drainage illustration?",
+        [
+          "Prone",
+          "Supine",
+          "High Fowler position",
+          "Lateral decubitus"
+        ],
+        0,
+        "The front of the torso faces downward toward the mattress."
+      ],
+      "keyIdea": "The front of the torso faces downward toward the mattress.",
+      "keyIdeaAr": "في الوضعية البطنية يواجه الصدر والبطن السطح. تُختار أوضاع التصريف والعلاج بحسب تقييم المريض واستطبابه.",
+      "rationales": [
+        "The front of the torso faces downward toward the mattress.",
+        "Supine places the back toward the bed and the face upward.",
+        "High Fowler elevates the torso toward an upright seated position.",
+        "In a lateral position, one side of the torso faces the mattress."
+      ],
+      "pdfSource": "صور (1).pdf, p. 11, Q23",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Clinical nursing skills",
+          "url": "https://openstax.org/details/books/clinical-nursing-skills"
+        }
+      ],
+      "reference": "https://openstax.org/details/books/clinical-nursing-skills",
+      "image": {
+        "src": "assets/question-visuals/drainage-position.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The patient has the chest and abdomen facing the bed, with supports under parts of the body."
+      }
+    },
+    {
+      "id": "nf-1744",
+      "number": 1744,
+      "title": "Question 1744",
+      "topic": "fundamentals",
+      "question": [
+        "What action does the person at the head perform during the coordinated maneuver shown?",
+        [
+          "Maintains head and neck alignment",
+          "Rotates the neck independently",
+          "Lifts only the patient's lower legs",
+          "Checks the hip for isolated abduction"
+        ],
+        0,
+        "The rescuer at the head helps keep the head aligned and coordinates movement with the team."
+      ],
+      "keyIdea": "The rescuer at the head helps keep the head aligned and coordinates movement with the team.",
+      "keyIdeaAr": "في النقل المنسّق يعمل الفريق على تحريك الجسم كوحدة واحدة مع الحفاظ على محاذاة الرأس والعنق حسب خطة الرعاية.",
+      "rationales": [
+        "The rescuer at the head helps keep the head aligned and coordinates movement with the team.",
+        "Independent neck rotation defeats the purpose of coordinated alignment.",
+        "Another person is positioned near the legs for that role.",
+        "The head-end role is maintaining head and neck control."
+      ],
+      "pdfSource": "صور (1).pdf, p. 14, transfer-position prompt",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Clinical nursing skills",
+          "url": "https://openstax.org/details/books/clinical-nursing-skills"
+        }
+      ],
+      "reference": "https://openstax.org/details/books/clinical-nursing-skills",
+      "image": {
+        "src": "assets/question-visuals/transfer-position.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "Several people maintain contact at the shoulders, hips, and legs. A separate rescuer supports both sides of the head."
+      }
+    },
+    {
+      "id": "nf-1745",
+      "number": 1745,
+      "title": "Question 1745",
+      "topic": "assessment",
+      "question": [
+        "Which term best describes the circumscribed lesion with material inside a capsule shown here?",
+        [
+          "Cyst",
+          "Macule",
+          "Vesicle",
+          "Scale"
+        ],
+        0,
+        "A circumscribed lesion with a sac or capsule containing material is consistent with a cyst."
+      ],
+      "keyIdea": "A circumscribed lesion with a sac or capsule containing material is consistent with a cyst.",
+      "keyIdeaAr": "تُميّز طبيعة المحتوى ووجود الجدار الكيسة عن البقعة المسطحة أو الحويصلة السطحية.",
+      "rationales": [
+        "A circumscribed lesion with a sac or capsule containing material is consistent with a cyst.",
+        "A macule is a flat change in skin color without a distinct subcutaneous capsule.",
+        "A vesicle is a small superficial fluid-filled lesion.",
+        "Scale consists of flakes of the outer skin rather than a deeper encapsulated lesion."
+      ],
+      "pdfSource": "RN. ZAHRA ACTIVITIES.pdf, p. 6, Q16; ملف غيث ، مع شرح إسلام.pdf, p. 117, Q734",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Description of skin lesions",
+          "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/description-of-skin-lesions"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/description-of-skin-lesions",
+      "image": {
+        "src": "assets/question-visuals/skin-lesion.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A rounded, enclosed structure is visible under the skin surface, with pale material and a distinct wall."
+      }
+    },
+    {
+      "id": "nf-1746",
+      "number": 1746,
+      "title": "Question 1746",
+      "topic": "medical",
+      "question": [
+        "The operative note specifies reconstruction of the tympanic membrane together with repair of the middle-ear sound-conducting structures. What is the broader procedure called?",
+        [
+          "Tympanoplasty",
+          "Myringoplasty",
+          "Myringotomy",
+          "Otoscopy"
+        ],
+        0,
+        "Tympanoplasty may repair the tympanic membrane and reconstruct the middle-ear sound-conducting mechanism."
+      ],
+      "keyIdea": "Tympanoplasty may repair the tympanic membrane and reconstruct the middle-ear sound-conducting mechanism.",
+      "keyIdeaAr": "يفيد وصف العملية في التمييز بين ترميم الغشاء وحده وترميم الغشاء مع تراكيب الأذن الوسطى. الصورة وحدها قد لا تكفي.",
+      "rationales": [
+        "Tympanoplasty may repair the tympanic membrane and reconstruct the middle-ear sound-conducting mechanism.",
+        "This term refers to repair of the tympanic membrane alone.",
+        "This creates a small opening in the membrane rather than reconstructing the middle ear.",
+        "Otoscopy is inspection of the ear rather than surgical reconstruction."
+      ],
+      "pdfSource": "اهم_الصور_متكررة_باختبار_up_data.pdf, p. 9; بدون الأجوبة EMS 1.pdf, p. 138, Q1191; RN. ZAHRA ACTIVITIES.pdf, p. 5, Q14",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Tympanoplasty",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK565863/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK565863/",
+      "image": {
+        "src": "assets/question-visuals/ear-procedure.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A schematic shows the angled membrane at the end of the external ear canal and the small linked bones in the middle ear."
+      }
+    },
+    {
+      "id": "nf-1747",
+      "number": 1747,
+      "title": "Question 1747",
+      "topic": "medical",
+      "question": [
+        "Which structure contains the focal dilation in this abdominal diagram?",
+        [
+          "Abdominal aorta",
+          "Thoracic aorta",
+          "Femoral artery",
+          "Inferior vena cava"
+        ],
+        0,
+        "The dilated central artery below the renal branches is the abdominal aorta."
+      ],
+      "keyIdea": "The dilated central artery below the renal branches is the abdominal aorta.",
+      "keyIdeaAr": "يقع التوسع الموضح في الأبهر البطني أسفل الشرايين الكلوية وقبل تفرعه إلى الشرايين الحرقفية.",
+      "rationales": [
+        "The dilated central artery below the renal branches is the abdominal aorta.",
+        "The abnormal segment is below the diaphragm in the abdomen.",
+        "Femoral arteries are downstream in the upper thighs.",
+        "The highlighted vessel is arterial and supplies the bifurcation toward the legs."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 180, Q1582",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Abdominal aortic aneurysm",
+          "url": "https://medlineplus.gov/ency/article/000162.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/000162.htm",
+      "image": {
+        "src": "assets/question-visuals/aortic-illustration.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The central artery descends between the kidneys and divides toward the legs. The bulge lies on it below the renal arteries."
+      }
+    },
+    {
+      "id": "nf-1748",
+      "number": 1748,
+      "title": "Question 1748",
+      "topic": "mental",
+      "question": [
+        "In which panel does the removal of an unpleasant stimulus increase the behavior that preceded it?",
+        [
+          "Panel B",
+          "Panel A",
+          "Panel C",
+          "Panel D"
+        ],
+        0,
+        "If fastening the belt becomes more likely, removing the aversive tone reinforces the action."
+      ],
+      "keyIdea": "If fastening the belt becomes more likely, removing the aversive tone reinforces the action.",
+      "keyIdeaAr": "التعزيز السلبي يزيد تكرار السلوك بإزالة شيء مزعج. العقاب يهدف إلى خفض تكرار السلوك.",
+      "rationales": [
+        "If fastening the belt becomes more likely, removing the aversive tone reinforces the action.",
+        "A reward is added, which illustrates positive reinforcement if the behavior increases.",
+        "An unwanted task is added to decrease a behavior, an example of positive punishment.",
+        "A privilege is removed to decrease a behavior, an example of negative punishment."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 137, Q896",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Operant conditioning",
+          "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+        }
+      ],
+      "reference": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+      "image": {
+        "src": "assets/question-visuals/behavior-grid.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A adds a bonus after a task; B turns off a warning tone after a seat belt is fastened; C adds work after interrupting; D removes a privilege after rule-breaking."
+      }
+    },
+    {
+      "id": "nf-1749",
+      "number": 1749,
+      "title": "Question 1749",
+      "topic": "emergency",
+      "question": [
+        "In a patient being assessed for diabetic ketoacidosis, which pair of observations should be escalated first?",
+        [
+          "C and E",
+          "A and B",
+          "B and D",
+          "A and D"
+        ],
+        0,
+        "Volume depletion and a new rhythm change with a potassium abnormality are immediate physiologic risks."
+      ],
+      "keyIdea": "Volume depletion and a new rhythm change with a potassium abnormality are immediate physiologic risks.",
+      "keyIdeaAr": "في الحالة الحادة يُقدَّم تقييم نقص السوائل واضطراب النظم المرتبط بالبوتاسيوم على خطة التثقيف.",
+      "rationales": [
+        "Volume depletion and a new rhythm change with a potassium abnormality are immediate physiologic risks.",
+        "Education and anxiety deserve attention after immediate threats have been assessed.",
+        "Anxiety and learning needs do not account for the immediate circulatory and rhythm risks.",
+        "Both are teaching needs that can be addressed after acute assessment."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 150, Q995; شرح المذكرات بدون الأجوبة.pdf, p. 150",
+      "clinicalReferences": [
+        {
+          "label": "American Diabetes Association: Hyperglycemic crises in adults with diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39052901/"
+        }
+      ],
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/39052901/",
+      "image": {
+        "src": "assets/question-visuals/priority-observations.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "A requests meal advice; B is anxious; C has dry mucosa and orthostatic symptoms; D needs diabetes education; E has a new irregular rhythm and an abnormal potassium result."
+      }
+    },
+    {
+      "id": "nf-1750",
+      "number": 1750,
+      "title": "Question 1750",
+      "topic": "cardiac",
+      "question": [
+        "Which conduction finding is shown?",
+        [
+          "First-degree AV block",
+          "Mobitz I second-degree AV block",
+          "Mobitz II second-degree AV block",
+          "Complete AV block"
+        ],
+        0,
+        "The PR interval is prolonged and every atrial impulse still conducts to the ventricles."
+      ],
+      "keyIdea": "The PR interval is prolonged and every atrial impulse still conducts to the ventricles.",
+      "keyIdeaAr": "في الحصار الأذيني البطيني من الدرجة الأولى تطول فترة PR مع استمرار توصيل كل موجة أذينية.",
+      "rationales": [
+        "The PR interval is prolonged and every atrial impulse still conducts to the ventricles.",
+        "There is no progressive change in PR interval or dropped complex.",
+        "There are no nonconducted P waves.",
+        "A stable relationship still exists between every P wave and its QRS."
+      ],
+      "pdfSource": "ECG- AMANI BAHARI.pdf, p. 8, first-degree worked example; عرض تقديمي (2) 2.pdf, p. 12",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-block-first.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "Every P wave is followed by a narrow QRS. The PR interval is consistently about 0.28 seconds."
+      }
+    },
+    {
+      "id": "nf-1751",
+      "number": 1751,
+      "title": "Question 1751",
+      "topic": "cardiac",
+      "question": [
+        "Which type of AV block fits the repeating sequence in this trace?",
+        [
+          "Second-degree AV block, Mobitz I",
+          "First-degree AV block",
+          "Second-degree AV block, Mobitz II",
+          "Complete AV block"
+        ],
+        0,
+        "Progressive PR lengthening before a dropped QRS with subsequent resetting describes Wenckebach conduction."
+      ],
+      "keyIdea": "Progressive PR lengthening before a dropped QRS with subsequent resetting describes Wenckebach conduction.",
+      "keyIdeaAr": "يطول زمن PR تدريجيًا قبل سقوط مركب بطيني في موبتز الأول، ثم تبدأ السلسلة من جديد.",
+      "rationales": [
+        "Progressive PR lengthening before a dropped QRS with subsequent resetting describes Wenckebach conduction.",
+        "In first-degree block every P wave still conducts.",
+        "The preceding PR intervals change progressively in this figure.",
+        "Within each conducted group there is a consistent sequence rather than complete dissociation."
+      ],
+      "pdfSource": "ECG- AMANI BAHARI.pdf, p. 8, Mobitz I worked example; عرض تقديمي (2) 2.pdf, p. 13",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-block-wenckebach.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "The PR interval gets longer over consecutive conducted beats. Then a P wave occurs without a QRS and the next PR is shorter."
+      }
+    },
+    {
+      "id": "nf-1752",
+      "number": 1752,
+      "title": "Question 1752",
+      "topic": "cardiac",
+      "question": [
+        "Which AV conduction pattern is illustrated?",
+        [
+          "Second-degree AV block, Mobitz II",
+          "Second-degree AV block, Mobitz I",
+          "First-degree AV block",
+          "Complete AV block"
+        ],
+        0,
+        "An intermittently nonconducted P wave with constant PR intervals on conducted beats fits Mobitz II in this example."
+      ],
+      "keyIdea": "An intermittently nonconducted P wave with constant PR intervals on conducted beats fits Mobitz II in this example.",
+      "keyIdeaAr": "في موبتز الثاني قد تسقط مركبات بطينية بشكل متقطع رغم ثبات PR في الضربات الموصّلة.",
+      "rationales": [
+        "An intermittently nonconducted P wave with constant PR intervals on conducted beats fits Mobitz II in this example.",
+        "Mobitz I typically shows progressive PR lengthening before the dropped beat.",
+        "First-degree block does not drop a ventricular complex.",
+        "Several P waves clearly conduct with a fixed PR interval."
+      ],
+      "pdfSource": "ECG- AMANI BAHARI.pdf, p. 8, Mobitz II worked example; عرض تقديمي (2) 2.pdf, p. 14",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-block-mobitz2.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "P waves appear regularly. Conducted beats have the same PR interval, with occasional isolated P waves followed by no QRS."
+      }
+    },
+    {
+      "id": "nf-1753",
+      "number": 1753,
+      "title": "Question 1753",
+      "topic": "cardiac",
+      "question": [
+        "Which conduction disturbance best fits the relationship between the atrial and ventricular rhythms?",
+        [
+          "Third-degree AV block",
+          "First-degree AV block",
+          "Atrial fibrillation",
+          "Second-degree AV block, Mobitz I"
+        ],
+        0,
+        "Independent atrial and slower ventricular rhythms with no evidence of conduction support complete AV block."
+      ],
+      "keyIdea": "Independent atrial and slower ventricular rhythms with no evidence of conduction support complete AV block.",
+      "keyIdeaAr": "في الحصار الكامل يتكرر النشاط الأذيني والبطيني بشكل مستقل ولا توجد علاقة ثابتة بين موجات P ومركبات QRS.",
+      "rationales": [
+        "Independent atrial and slower ventricular rhythms with no evidence of conduction support complete AV block.",
+        "A fixed prolonged PR interval would link each P wave to its corresponding QRS.",
+        "The trace has discrete regular P waves rather than disorganized atrial activity.",
+        "Conducted groups with PR progression are absent."
+      ],
+      "pdfSource": "ECG- AMANI BAHARI.pdf, p. 8, complete heart block worked example; عرض تقديمي (2) 2.pdf, p. 15",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Interpretation of abnormal ECGs",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/multimedia/table/interpretation-of-abnormal-ecgs",
+      "image": {
+        "src": "assets/question-visuals/ecg-block-complete.webp",
+        "width": 1050,
+        "height": 300,
+        "alt": "Simulated ECG tracing",
+        "description": "The atrial waves are regularly spaced and faster than the QRS complexes. The QRS complexes are also evenly spaced, with no fixed relationship to the P waves."
+      }
+    }
+  ];
+  if(typeof module!=='undefined'&&module.exports)module.exports=items;
+  else globalThis.nursingImportedBank=(globalThis.nursingImportedBank||[]).concat(items);
+})();
