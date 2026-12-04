@@ -4683,6 +4683,126 @@
         "alt": "Clinical image for this question",
         "description": "The diagram marks a narrowed right ventricular outflow toward the pulmonary artery, a thickened right ventricular wall, an aorta positioned over the septum, and a gap in the ventricular septum."
       }
+    },
+    {
+      "id": "nf-1805",
+      "number": 1805,
+      "title": "Question 1805",
+      "topic": "pediatric",
+      "question": [
+        "What is the purpose of the item marked X during overhead phototherapy for neonatal jaundice?",
+        [
+          "Shield the eyes from the treatment light",
+          "Block phototherapy from reaching all exposed skin",
+          "Replace follow-up bilirubin measurements",
+          "Keep the infant’s temperature in range without checks"
+        ],
+        0,
+        "Properly fitted eye protection shields the infant’s eyes during overhead phototherapy. Routine eye care is also needed during treatment."
+      ],
+      "keyIdea": "Properly fitted eye protection shields the infant’s eyes during overhead phototherapy. Routine eye care is also needed during treatment.",
+      "keyIdeaAr": "يُستخدم غطاء العينين لحمايتهما من ضوء العلاج الضوئي العلوي، مع تقديم العناية المعتادة للعينين أثناء العلاج.",
+      "rationales": [
+        "Properly fitted eye protection shields the infant’s eyes during overhead phototherapy. Routine eye care is also needed during treatment.",
+        "Phototherapy needs light to reach the skin. The cover is intended for the eyes.",
+        "Eye protection is a safety measure and does not indicate how bilirubin is changing.",
+        "The cover protects the eyes. Temperature monitoring is a separate aspect of phototherapy care."
+      ],
+      "pdfSource": "Pediatric 2.pdf, pp. 9–10",
+      "clinicalReferences": [
+        {
+          "label": "NICE: Jaundice in newborn babies under 28 days",
+          "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+      "image": {
+        "src": "assets/question-visuals/newborn-phototherapy-eye-cover.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The figure shows a newborn under an overhead phototherapy lamp. The arrow at X points to an opaque cover worn over the eyes."
+      }
+    },
+    {
+      "id": "nf-1806",
+      "number": 1806,
+      "title": "Question 1806",
+      "topic": "pediatric",
+      "question": [
+        "How can the red cells shown in panel B contribute to a vaso-occlusive episode?",
+        [
+          "They become less flexible and can obstruct small vessels",
+          "They become more flexible and pass through small vessels more readily",
+          "They produce additional platelets inside the vessels",
+          "They enlarge the vessel opening and increase downstream blood flow"
+        ],
+        0,
+        "Sickled cells can become rigid and sticky. This impedes passage through small vessels and can reduce tissue perfusion."
+      ],
+      "keyIdea": "Sickled cells can become rigid and sticky. This impedes passage through small vessels and can reduce tissue perfusion.",
+      "keyIdeaAr": "تفقد الكريات الحمراء المنجلية جزءًا من مرونتها وقد تلتصق داخل الأوعية الصغيرة وتعيق تدفق الدم إلى الأنسجة.",
+      "rationales": [
+        "Sickled cells can become rigid and sticky. This impedes passage through small vessels and can reduce tissue perfusion.",
+        "Sickling reduces cell flexibility, which makes passage through small vessels harder.",
+        "Platelets come from megakaryocytes. A change in red cell shape does not produce platelets.",
+        "The sickled cells can impair downstream blood flow by obstructing small vessels."
+      ],
+      "pdfSource": "Pediatric 2.pdf, p. 12",
+      "clinicalReferences": [
+        {
+          "label": "CDC: About sickle cell disease",
+          "url": "https://www.cdc.gov/sickle-cell/about/index.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/sickle-cell/about/index.html",
+      "image": {
+        "src": "assets/question-visuals/red-cell-shapes-comparison.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "Panel A shows round red cells with pale centers. Panel B shows elongated red cells with a curved crescent shape and pointed ends."
+      }
+    },
+    {
+      "id": "nf-1807",
+      "number": 1807,
+      "title": "Question 1807",
+      "topic": "assessment",
+      "question": [
+        "Which structure is marked X during the oral examination?",
+        [
+          "Palatine tonsil",
+          "Uvula",
+          "Pharyngeal tonsil",
+          "Lingual tonsil"
+        ],
+        0,
+        "The palatine tonsils are paired lymphoid structures on the lateral sides of the oropharynx and can be seen during an oral examination."
+      ],
+      "keyIdea": "The palatine tonsils are paired lymphoid structures on the lateral sides of the oropharynx and can be seen during an oral examination.",
+      "keyIdeaAr": "اللوزتان الحنكيتان نسيج لمفاوي مزدوج على جانبي البلعوم الفموي. تتدلى اللهاة في الخط الأوسط بينهما.",
+      "rationales": [
+        "The palatine tonsils are paired lymphoid structures on the lateral sides of the oropharynx and can be seen during an oral examination.",
+        "The uvula hangs from the soft palate in the midline, away from the arrow.",
+        "The pharyngeal tonsil, or adenoid, is in the nasopharynx above the soft palate.",
+        "Lingual tonsillar tissue is at the base of the tongue rather than on the lateral wall indicated by X."
+      ],
+      "pdfSource": "Pediatric 2.pdf, p. 25",
+      "clinicalReferences": [
+        {
+          "label": "OpenStax: Anatomy of the lymphatic and immune systems",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+        }
+      ],
+      "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "image": {
+        "src": "assets/question-visuals/oral-exam-palatine-tonsils.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The arrow points to one of the paired rounded tissues on the sides of the oropharynx. The uvula hangs in the midline between them."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
