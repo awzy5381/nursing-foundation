@@ -4363,6 +4363,166 @@
         "alt": "Clinical image for this question",
         "description": "Fresh dialysis solution flows from a bag through a catheter into the abdominal cavity. The arrow points toward the patient."
       }
+    },
+    {
+      "id": "nf-1797",
+      "number": 1797,
+      "title": "Question 1797",
+      "topic": "assessment",
+      "question": [
+        "Which burn depth is represented by the shaded injury in this skin cross-section?",
+        [
+          "Full-thickness burn",
+          "Superficial burn",
+          "Superficial partial-thickness burn",
+          "Deep partial-thickness burn"
+        ],
+        0,
+        "The injury destroys the epidermis and the full depth of the dermis. Extension into subcutaneous tissue is unnecessary for this classification."
+      ],
+      "keyIdea": "The injury destroys the epidermis and the full depth of the dermis. Extension into subcutaneous tissue is unnecessary for this classification.",
+      "keyIdeaAr": "يصيب الحرق كامل السماكة البشرة وكامل الأدمة. قد يصل إلى الأنسجة الأعمق، لكن وصوله إليها ليس شرطًا لهذا التصنيف.",
+      "rationales": [
+        "The injury destroys the epidermis and the full depth of the dermis. Extension into subcutaneous tissue is unnecessary for this classification.",
+        "A superficial burn involves the epidermis only.",
+        "A superficial partial-thickness burn involves the epidermis and upper dermis while sparing deeper dermis.",
+        "A deep partial-thickness burn reaches deep dermis but leaves some dermis intact."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 55",
+      "clinicalReferences": [
+        {
+          "label": "American Burn Association: Burn depth and referral guidance",
+          "url": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral"
+        }
+      ],
+      "reference": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral",
+      "image": {
+        "src": "assets/question-visuals/burn-skin-layer-depth.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The shaded injury crosses the epidermis and extends through the entire dermis. It stops at the top of the subcutaneous fat layer."
+      }
+    },
+    {
+      "id": "nf-1798",
+      "number": 1798,
+      "title": "Question 1798",
+      "topic": "medical",
+      "question": [
+        "Which fracture classification is demonstrated by the connection shown in the cross-section?",
+        [
+          "Open fracture",
+          "Closed fracture",
+          "Joint dislocation",
+          "Soft-tissue contusion without fracture"
+        ],
+        0,
+        "The wound communicates with the fracture. The injury is open even when no bone is visible at the skin surface."
+      ],
+      "keyIdea": "The wound communicates with the fracture. The injury is open even when no bone is visible at the skin surface.",
+      "keyIdeaAr": "يُعد الكسر مفتوحًا عند وجود جرح يتصل بموضع الكسر، حتى لو لم يظهر العظم خارج الجلد.",
+      "rationales": [
+        "The wound communicates with the fracture. The injury is open even when no bone is visible at the skin surface.",
+        "In a closed fracture there is no wound communicating with the fracture site.",
+        "A dislocation involves loss of alignment between joint surfaces. This figure shows a break in the shaft of a bone.",
+        "A contusion alone would lack the illustrated break in the bone and its connection to the wound."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 73",
+      "clinicalReferences": [
+        {
+          "label": "AAOS OrthoInfo: Open fractures",
+          "url": "https://www.orthoinfo.org/diseases--conditions/broken-bones/open-fractures/"
+        }
+      ],
+      "reference": "https://www.orthoinfo.org/diseases--conditions/broken-bones/open-fractures/",
+      "image": {
+        "src": "assets/question-visuals/fracture-communicating-wound.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The sketch shows a broken lower-leg bone beneath the skin. A wound channel runs from a break in the skin to the fracture, while the bone fragments stay below the skin surface."
+      }
+    },
+    {
+      "id": "nf-1799",
+      "number": 1799,
+      "title": "Question 1799",
+      "topic": "assessment",
+      "question": [
+        "Which finding can the nurse document from the static pupil comparison shown?",
+        [
+          "Anisocoria",
+          "Bilateral miosis",
+          "Bilateral mydriasis",
+          "Absent pupillary light reflexes"
+        ],
+        0,
+        "Anisocoria describes unequal pupil diameters. The image shows a size difference but does not establish its cause or the pupils’ response to light."
+      ],
+      "keyIdea": "Anisocoria describes unequal pupil diameters. The image shows a size difference but does not establish its cause or the pupils’ response to light.",
+      "keyIdeaAr": "يعني تفاوت الحدقتين اختلاف قطر الحدقة بين العينين. لا تكفي الصورة الثابتة لتحديد السبب أو تقييم الاستجابة للضوء.",
+      "rationales": [
+        "Anisocoria describes unequal pupil diameters. The image shows a size difference but does not establish its cause or the pupils’ response to light.",
+        "Bilateral miosis describes small pupils on both sides. The illustration shows a clear difference between the two pupils.",
+        "Bilateral mydriasis describes dilation of both pupils. Only one pupil is clearly larger in the illustration.",
+        "A static image cannot establish whether either pupil constricts when illuminated."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, pp. 84–85",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Anisocoria",
+          "url": "https://www.merckmanuals.com/professional/eye-disorders/symptoms-of-ophthalmologic-disorders/anisocoria"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/professional/eye-disorders/symptoms-of-ophthalmologic-disorders/anisocoria",
+      "image": {
+        "src": "assets/question-visuals/pupil-size-comparison.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "In the same room lighting, the left pupil is visibly larger than the right. The illustration does not show a light stimulus or a change over time."
+      }
+    },
+    {
+      "id": "nf-1800",
+      "number": 1800,
+      "title": "Question 1800",
+      "topic": "pediatric",
+      "question": [
+        "Which structure is indicated by X in the overhead view of the newborn skull?",
+        [
+          "Anterior fontanelle",
+          "Posterior fontanelle",
+          "Sagittal suture",
+          "Lambdoid suture"
+        ],
+        0,
+        "The anterior fontanelle is the diamond-shaped junction of the two frontal bones and the two parietal bones."
+      ],
+      "keyIdea": "The anterior fontanelle is the diamond-shaped junction of the two frontal bones and the two parietal bones.",
+      "keyIdeaAr": "اليافوخ الأمامي فجوة على شكل معين عند التقاء عظمتَي الجبهة وعظمتَي الجداري. اليافوخ الخلفي أصغر ويقع قرب مؤخرة الرأس.",
+      "rationales": [
+        "The anterior fontanelle is the diamond-shaped junction of the two frontal bones and the two parietal bones.",
+        "The posterior fontanelle is the smaller opening near the back of the head, typically triangular.",
+        "The sagittal suture runs along the midline between the parietal bones. X points to the wider opening at a suture junction.",
+        "The lambdoid suture joins the parietal bones to the occipital bone at the back of the skull."
+      ],
+      "pdfSource": "NCLEX Flash Notes by NURSING.com.pdf, p. 111",
+      "clinicalReferences": [
+        {
+          "label": "Stanford Medicine Children’s Health: Anatomy of a newborn skull",
+          "url": "https://www.stanfordchildrens.org/en/topic/default?id=anatomy-of-a-newborn-babys-skull-90-P01840"
+        }
+      ],
+      "reference": "https://www.stanfordchildrens.org/en/topic/default?id=anatomy-of-a-newborn-babys-skull-90-P01840",
+      "image": {
+        "src": "assets/question-visuals/newborn-skull-fontanelle.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "X points to a diamond-shaped gap near the forehead where four skull bones meet. A smaller triangular gap lies nearer the back of the head."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
