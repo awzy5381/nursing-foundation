@@ -2643,6 +2643,526 @@
         "alt": "Simulated ECG tracing",
         "description": "The atrial waves are regularly spaced and faster than the QRS complexes. The QRS complexes are also evenly spaced, with no fixed relationship to the P waves."
       }
+    },
+    {
+      "id": "nf-1754",
+      "number": 1754,
+      "title": "Question 1754",
+      "topic": "pediatric",
+      "question": [
+        "Which common newborn skin finding is shown around the nose?",
+        [
+          "Milia",
+          "Congenital dermal melanocytosis",
+          "Nevus simplex",
+          "Infantile hemangioma"
+        ],
+        0,
+        "Tiny cream-white papules on the newborn nose are typical of milia and usually fade spontaneously."
+      ],
+      "keyIdea": "Tiny cream-white papules on the newborn nose are typical of milia and usually fade spontaneously.",
+      "keyIdeaAr": "الدخينات حطاطات صغيرة بيضاء أو كريمية تظهر كثيرًا حول أنف حديث الولادة وتميل إلى الاختفاء تلقائيًا.",
+      "rationales": [
+        "Tiny cream-white papules on the newborn nose are typical of milia and usually fade spontaneously.",
+        "This usually presents as a flat blue-gray patch, often on the lower back or buttocks.",
+        "This is a flat pink or red vascular marking rather than multiple white papules.",
+        "A hemangioma is a vascular lesion rather than scattered tiny white papules."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 78, Q475; شرح المذكرات بدون الأجوبة.pdf, p. 78",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Common newborn skin markings",
+          "url": "https://www.merckmanuals.com/home/children-s-health-issues/general-problems-in-newborns/common-birthmarks-and-minor-skin-markings-in-newborns"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/home/children-s-health-issues/general-problems-in-newborns/common-birthmarks-and-minor-skin-markings-in-newborns",
+      "image": {
+        "src": "assets/question-visuals/newborn-nasal-papules.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The face has scattered pinpoint, raised, cream-white papules concentrated around the nose without surrounding redness."
+      }
+    },
+    {
+      "id": "nf-1755",
+      "number": 1755,
+      "title": "Question 1755",
+      "topic": "pediatric",
+      "question": [
+        "Which benign birthmark best fits this flat, unchanged blue-gray patch documented over the sacrum on the initial newborn exam?",
+        [
+          "Congenital dermal melanocytosis",
+          "Milia",
+          "Nevus simplex",
+          "Infantile hemangioma"
+        ],
+        0,
+        "The flat blue-gray appearance and sacral location are characteristic. Document its appearance and location at the newborn exam."
+      ],
+      "keyIdea": "The flat blue-gray appearance and sacral location are characteristic. Document its appearance and location at the newborn exam.",
+      "keyIdeaAr": "التصبغ الجلدي الخلقي قد يظهر كبقعة مسطحة زرقاء رمادية فوق العجز. يوثّق شكلها وموقعها في فحص المولود.",
+      "rationales": [
+        "The flat blue-gray appearance and sacral location are characteristic. Document its appearance and location at the newborn exam.",
+        "Milia are tiny raised white papules, usually on the face.",
+        "This is typically a flat pink or red mark.",
+        "This is a vascular lesion that commonly becomes raised or changes as it grows."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 78, Q476; شرح المذكرات بدون الأجوبة.pdf, p. 78",
+      "clinicalReferences": [
+        {
+          "label": "Merck Manual: Common newborn skin markings",
+          "url": "https://www.merckmanuals.com/home/children-s-health-issues/general-problems-in-newborns/common-birthmarks-and-minor-skin-markings-in-newborns"
+        }
+      ],
+      "reference": "https://www.merckmanuals.com/home/children-s-health-issues/general-problems-in-newborns/common-birthmarks-and-minor-skin-markings-in-newborns",
+      "image": {
+        "src": "assets/question-visuals/newborn-sacral-patch.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "An irregular, flat blue-gray patch spans the lower back above the upper buttocks. No raised mass is depicted."
+      }
+    },
+    {
+      "id": "nf-1756",
+      "number": 1756,
+      "title": "Question 1756",
+      "topic": "pediatric",
+      "question": [
+        "In a child with unrepaired cyanotic tetralogy of Fallot, what does the fingertip finding shown most strongly suggest?",
+        [
+          "A chronic effect associated with cyanotic heart disease",
+          "A brief, isolated fall in oxygen saturation",
+          "Reduced perfusion caused by an acutely tight bandage",
+          "An acute nail-bed infection"
+        ],
+        0,
+        "Clubbing can accompany longstanding cyanotic congenital heart disease. The image alone does not establish the cause."
+      ],
+      "keyIdea": "Clubbing can accompany longstanding cyanotic congenital heart disease. The image alone does not establish the cause.",
+      "keyIdeaAr": "قد يرافق تعجّر الأصابع مرض القلب الخلقي المزرق المزمن. لا يحدد شكل الإصبع وحده السبب.",
+      "rationales": [
+        "Clubbing can accompany longstanding cyanotic congenital heart disease. The image alone does not establish the cause.",
+        "A short episode does not explain the chronic change in fingertip shape.",
+        "Acute compression can alter color or perfusion without causing clubbing.",
+        "Infection is more likely to produce localized pain, redness or swelling than the illustrated shape."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 108, Q677",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Clubbing of the fingers or toes",
+          "url": "https://medlineplus.gov/ency/article/003282.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/003282.htm",
+      "image": {
+        "src": "assets/question-visuals/clubbing.webp",
+        "width": 1050,
+        "height": 520,
+        "alt": "Clinical image for this question",
+        "description": "The distal fingertip has a rounded, enlarged contour and an increased angle where the nail meets its base."
+      }
+    },
+    {
+      "id": "nf-1757",
+      "number": 1757,
+      "title": "Question 1757",
+      "topic": "fundamentals",
+      "question": [
+        "Which setup finding should the nurse address because it prevents the prescribed traction from acting continuously?",
+        [
+          "The weight rests on the floor",
+          "The rope passes over a pulley",
+          "The pull is directed along the limb",
+          "The setup has a suspended rope"
+        ],
+        0,
+        "Prescribed traction weights should hang freely. Check the setup and alignment against the order and unit protocol."
+      ],
+      "keyIdea": "Prescribed traction weights should hang freely. Check the setup and alignment against the order and unit protocol.",
+      "keyIdeaAr": "يجب أن يبقى ثقل الشد معلقًا بحرية وفق الوصفة. ملامسته للأرض تعيق استمرار قوة الشد المطلوبة.",
+      "rationales": [
+        "Prescribed traction weights should hang freely. Check the setup and alignment against the order and unit protocol.",
+        "A pulley changes the direction of the line of pull and can be part of a correctly configured setup.",
+        "Alignment with the prescribed line of pull is generally intended.",
+        "The issue is the weight contacting the floor, rather than the presence of the rope."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 111, Q696; اهم_الصور_متكررة_باختبار_up_data.pdf, p. 14, Q238",
+      "clinicalReferences": [
+        {
+          "label": "Open RN: Musculoskeletal system alterations",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK613072/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK613072/",
+      "image": {
+        "src": "assets/question-visuals/traction-weight-floor.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "A rope passes over a pulley at the foot of the bed, but the attached rectangular weight rests on the floor."
+      }
+    },
+    {
+      "id": "nf-1758",
+      "number": 1758,
+      "title": "Question 1758",
+      "topic": "pediatric",
+      "question": [
+        "A child who can understand a faces pain scale points to a choice as shown. Whose rating should the nurse record?",
+        [
+          "The choice selected by the child",
+          "The rating that best matches the child's visible facial expression",
+          "The rating chosen by the caregiver instead",
+          "A score inferred from the child's pulse alone"
+        ],
+        0,
+        "A faces pain scale is a self-report tool when the child can understand and use it."
+      ],
+      "keyIdea": "A faces pain scale is a self-report tool when the child can understand and use it.",
+      "keyIdeaAr": "مقياس الوجوه أداة للتقرير الذاتي عندما يستطيع الطفل فهمها. يسجل الممرض اختيار الطفل بدل تخمينه من تعبير وجهه.",
+      "rationales": [
+        "A faces pain scale is a self-report tool when the child can understand and use it.",
+        "The nurse should ask how the child feels rather than match the child's expression to a face.",
+        "Caregiver observations can supplement the child's report but do not replace it in this situation.",
+        "Physiologic changes may have many causes and do not directly quantify self-reported pain."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 169, Q1139",
+      "clinicalReferences": [
+        {
+          "label": "IASP: Faces Pain Scale–Revised",
+          "url": "https://www.iasp-pain.org/resources/faces-pain-scale-revised/"
+        }
+      ],
+      "reference": "https://www.iasp-pain.org/resources/faces-pain-scale-revised/",
+      "image": {
+        "src": "assets/question-visuals/child-selects-pain-score.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The child points to a choice on a bedside pain rating card while the nurse observes."
+      }
+    },
+    {
+      "id": "nf-1759",
+      "number": 1759,
+      "title": "Question 1759",
+      "topic": "cardiac",
+      "question": [
+        "Which marker identifies the usual site for auscultating an adult apical pulse?",
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        0,
+        "The usual adult apical site is the fifth intercostal space at the patient's left midclavicular line."
+      ],
+      "keyIdea": "The usual adult apical site is the fifth intercostal space at the patient's left midclavicular line.",
+      "keyIdeaAr": "يُسمع النبض القِمّي للبالغ عادةً عند المسافة الوربية الخامسة على الخط المنصف للترقوة اليسرى.",
+      "rationales": [
+        "The usual adult apical site is the fifth intercostal space at the patient's left midclavicular line.",
+        "B is on the patient's right rather than the left.",
+        "C is higher than the expected adult landmark.",
+        "D is at the sternum rather than on the left midclavicular line."
+      ],
+      "pdfSource": "شرح المذكرات بدون الأجوبة.pdf, pp. 176–177, Q1187",
+      "clinicalReferences": [
+        {
+          "label": "Toronto Metropolitan University: Apical pulse assessment",
+          "url": "https://pressbooks.library.torontomu.ca/assessmentnursingmain/chapter/apical-pulse/"
+        }
+      ],
+      "reference": "https://pressbooks.library.torontomu.ca/assessmentnursingmain/chapter/apical-pulse/",
+      "image": {
+        "src": "assets/question-visuals/apical-chest-landmarks.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "In a front view, A is at the left midclavicular line in the fifth intercostal space. B mirrors it on the right. C is higher on the left. D is on the midline."
+      }
+    },
+    {
+      "id": "nf-1760",
+      "number": 1760,
+      "title": "Question 1760",
+      "topic": "fundamentals",
+      "question": [
+        "Which phase of wound healing is most closely associated with the newly formed red, pebbled tissue shown in this wound bed?",
+        [
+          "Proliferation",
+          "Hemostasis",
+          "Inflammation",
+          "Remodeling"
+        ],
+        0,
+        "Granulation tissue formation is a characteristic event in the proliferative phase."
+      ],
+      "keyIdea": "Granulation tissue formation is a characteristic event in the proliferative phase.",
+      "keyIdeaAr": "يتشكل النسيج الحبيبي في مرحلة التكاثر ويساهم في ملء قاع الجرح.",
+      "rationales": [
+        "Granulation tissue formation is a characteristic event in the proliferative phase.",
+        "Hemostasis is the early control of bleeding through platelet plug and clot formation.",
+        "The inflammatory phase involves early immune cell recruitment and clearance of debris.",
+        "Remodeling reorganizes and strengthens the scar after initial tissue formation."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 184, Q1238",
+      "clinicalReferences": [
+        {
+          "label": "NCBI Bookshelf: Physiology of wound healing",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK535406/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK535406/",
+      "image": {
+        "src": "assets/question-visuals/wound-granulation-bed.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "A wound cross-section shows a red, pebbled layer of new tissue filling part of the wound bed."
+      }
+    },
+    {
+      "id": "nf-1761",
+      "number": 1761,
+      "title": "Question 1761",
+      "topic": "assessment",
+      "question": [
+        "Which bedside hearing test uses the tuning-fork placement shown and asks which ear hears the sound more loudly?",
+        [
+          "Weber test",
+          "Rinne test",
+          "Whispered voice test",
+          "Otoscopy"
+        ],
+        0,
+        "Weber uses midline placement to assess lateralization of sound."
+      ],
+      "keyIdea": "Weber uses midline placement to assess lateralization of sound.",
+      "keyIdeaAr": "في اختبار ويبر توضع قاعدة الشوكة الرنانة على خط منتصف الرأس ويُسأل المريض في أي أذن يسمع الصوت أعلى.",
+      "rationales": [
+        "Weber uses midline placement to assess lateralization of sound.",
+        "Rinne compares bone conduction at the mastoid with air conduction beside the ear canal.",
+        "The whispered voice screen does not use a tuning fork at the head midline.",
+        "Otoscopy examines the ear canal and tympanic membrane using an otoscope."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 185, Q1245; شرح المذكرات بدون الأجوبة.pdf, p. 185",
+      "clinicalReferences": [
+        {
+          "label": "MSD Manual: Hearing loss and tuning fork tests",
+          "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/hearing-loss/hearing-loss"
+        }
+      ],
+      "reference": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/hearing-loss/hearing-loss",
+      "image": {
+        "src": "assets/question-visuals/tuning-fork-midline.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The base of a tuning fork contacts the center of the forehead, at the midline."
+      }
+    },
+    {
+      "id": "nf-1762",
+      "number": 1762,
+      "title": "Question 1762",
+      "topic": "assessment",
+      "question": [
+        "Which spinal curvature pattern is suggested by this posterior view?",
+        [
+          "Scoliosis",
+          "Kyphosis",
+          "Lordosis",
+          "Normal symmetric alignment"
+        ],
+        0,
+        "A lateral curve and asymmetry on the posterior view can suggest scoliosis and warrant assessment."
+      ],
+      "keyIdea": "A lateral curve and asymmetry on the posterior view can suggest scoliosis and warrant assessment.",
+      "keyIdeaAr": "يُشتبه في الجنف عند ملاحظة انحناء جانبي للعمود الفقري وعدم تماثل الكتفين من الخلف.",
+      "rationales": [
+        "A lateral curve and asymmetry on the posterior view can suggest scoliosis and warrant assessment.",
+        "Kyphosis describes posterior rounding assessed primarily from the side.",
+        "Lordosis describes an inward curve assessed from the side.",
+        "The diagram shows a visible lateral curve and unequal shoulder levels."
+      ],
+      "pdfSource": "ملف غيث ، مع شرح إسلام.pdf, p. 214, Q1482; شرح المذكرات بدون الأجوبة.pdf, p. 214",
+      "clinicalReferences": [
+        {
+          "label": "Scoliosis Research Society: Scoliosis",
+          "url": "https://etext.srs.org/patients-and-families/conditions-and-treatments/parents/scoliosis"
+        }
+      ],
+      "reference": "https://etext.srs.org/patients-and-families/conditions-and-treatments/parents/scoliosis",
+      "image": {
+        "src": "assets/question-visuals/spine-posterior-curvature.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "From behind, the spine curves sideways and the shoulder levels are asymmetric."
+      }
+    },
+    {
+      "id": "nf-1763",
+      "number": 1763,
+      "title": "Question 1763",
+      "topic": "maternity",
+      "question": [
+        "Which type of cord insertion is shown in this placental diagram?",
+        [
+          "Velamentous cord insertion",
+          "Marginal cord insertion",
+          "Central cord insertion",
+          "Succenturiate placenta"
+        ],
+        0,
+        "With velamentous insertion the cord attaches to the membranes and exposed vessels run toward the placental disc."
+      ],
+      "keyIdea": "With velamentous insertion the cord attaches to the membranes and exposed vessels run toward the placental disc.",
+      "keyIdeaAr": "في الارتكاز الغشائي يتصل الحبل بالأغشية، ثم تسير أوعيته داخلها وصولًا إلى القرص المشيمي.",
+      "rationales": [
+        "With velamentous insertion the cord attaches to the membranes and exposed vessels run toward the placental disc.",
+        "A marginal insertion enters the placental disc at or near its edge rather than ending in the membranes.",
+        "A central insertion attaches directly near the center of the placental disc.",
+        "This refers to an accessory placental lobe, which is not illustrated here."
+      ],
+      "pdfSource": "بدون الأجوبة EMS 1.pdf, p. 167, Q1421",
+      "clinicalReferences": [
+        {
+          "label": "Cleveland Clinic: Velamentous cord insertion",
+          "url": "https://my.clevelandclinic.org/health/diseases/24111-velamentous-cord-insertion"
+        }
+      ],
+      "reference": "https://my.clevelandclinic.org/health/diseases/24111-velamentous-cord-insertion",
+      "image": {
+        "src": "assets/question-visuals/placenta-cord-membranes.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "The umbilical cord ends in the membranes outside the placental disc. Individual vessels travel through the membranes before reaching the disc."
+      }
+    },
+    {
+      "id": "nf-1764",
+      "number": 1764,
+      "title": "Question 1764",
+      "topic": "pediatric",
+      "question": [
+        "Which panel best matches severe wasting without bilateral pitting oedema?",
+        [
+          "Panel A",
+          "Panel B",
+          "Both panels demonstrate wasting without oedema",
+          "Neither panel shows a nutritional assessment finding"
+        ],
+        0,
+        "Severe wasting without oedema is the pattern historically called marasmus. Severity requires appropriate anthropometric assessment."
+      ],
+      "keyIdea": "Severe wasting without oedema is the pattern historically called marasmus. Severity requires appropriate anthropometric assessment.",
+      "keyIdeaAr": "الهزال الشديد دون وذمة انطباعية ثنائية يختلف عن النمط الوذمي. يتطلب تقييم الشدة قياسات مناسبة.",
+      "rationales": [
+        "Severe wasting without oedema is the pattern historically called marasmus. Severity requires appropriate anthropometric assessment.",
+        "Bilateral pitting oedema is the distinguishing feature in panel B.",
+        "Panel B explicitly shows oedema in both feet.",
+        "Marked wasting and bilateral pitting oedema are both relevant findings."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 28, Q119",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Identification of severe acute malnutrition",
+          "url": "https://www.who.int/tools/elena/interventions/sam-identification"
+        }
+      ],
+      "reference": "https://www.who.int/tools/elena/interventions/sam-identification",
+      "image": {
+        "src": "assets/question-visuals/nutrition-wasting-oedema.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "Panel A shows a child with marked muscle and fat loss and no swollen feet. Panel B shows bilateral pitting swelling of the feet."
+      }
+    },
+    {
+      "id": "nf-1765",
+      "number": 1765,
+      "title": "Question 1765",
+      "topic": "pediatric",
+      "question": [
+        "Which illustrated finding supports an oedematous form of acute malnutrition once other causes of swelling have been considered?",
+        [
+          "Bilateral pitting oedema in panel B",
+          "Marked wasting alone in panel A",
+          "A single swollen foot",
+          "Skin color by itself"
+        ],
+        0,
+        "Bilateral pitting oedema is a defining sign of nutritional oedema after other causes are assessed."
+      ],
+      "keyIdea": "Bilateral pitting oedema is a defining sign of nutritional oedema after other causes are assessed.",
+      "keyIdeaAr": "الوذمة الانطباعية في القدمين تدعم تشخيص الوذمة التغذوية بعد تقييم الأسباب الأخرى للتورم.",
+      "rationales": [
+        "Bilateral pitting oedema is a defining sign of nutritional oedema after other causes are assessed.",
+        "Wasting alone does not identify the oedematous form.",
+        "Unilateral swelling does not match bilateral nutritional oedema.",
+        "Skin color alone is not sufficient to identify nutritional oedema."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 28, Q120",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Identification of severe acute malnutrition",
+          "url": "https://www.who.int/tools/elena/interventions/sam-identification"
+        }
+      ],
+      "reference": "https://www.who.int/tools/elena/interventions/sam-identification",
+      "image": {
+        "src": "assets/question-visuals/nutrition-wasting-oedema.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "Panel A shows marked wasting without foot swelling. Panel B shows pitting swelling in both feet."
+      }
+    },
+    {
+      "id": "nf-1766",
+      "number": 1766,
+      "title": "Question 1766",
+      "topic": "pediatric",
+      "question": [
+        "A child has intermittent severe abdominal pain. Which condition is suggested by the bowel target pattern in this ultrasound-style schematic?",
+        [
+          "Intussusception",
+          "Pyloric stenosis",
+          "Appendicitis",
+          "Hirschsprung disease"
+        ],
+        0,
+        "A bowel-within-bowel pattern appears as concentric rings on transverse ultrasound and supports intussusception in this clinical setting."
+      ],
+      "keyIdea": "A bowel-within-bowel pattern appears as concentric rings on transverse ultrasound and supports intussusception in this clinical setting.",
+      "keyIdeaAr": "تُظهر علامة الهدف حلقات متراكزة بسبب انغلاف جزء من الأمعاء داخل جزء آخر، وتدعم الاشتباه بالانغلاف المعوي.",
+      "rationales": [
+        "A bowel-within-bowel pattern appears as concentric rings on transverse ultrasound and supports intussusception in this clinical setting.",
+        "Pyloric stenosis affects the gastric outlet and typically presents in early infancy with nonbilious vomiting.",
+        "An inflamed appendix is usually assessed as a blind-ending, noncompressible tubular structure rather than telescoped bowel.",
+        "This involves absent enteric ganglion cells and is not diagnosed from this bowel target pattern."
+      ],
+      "pdfSource": "بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf, p. 218, Q999",
+      "clinicalReferences": [
+        {
+          "label": "Royal Children’s Hospital: Intussusception guideline",
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception/"
+        }
+      ],
+      "reference": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception/",
+      "image": {
+        "src": "assets/question-visuals/bowel-target-pattern.webp",
+        "width": 960,
+        "height": 510,
+        "alt": "Clinical image for this question",
+        "description": "A bowel cross-section shows alternating concentric rings, representing one segment of bowel telescoped inside another."
+      }
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;
