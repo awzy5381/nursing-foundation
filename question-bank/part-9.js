@@ -3257,7 +3257,7 @@
       3,
       "Visible subcutaneous fat with full-thickness skin loss and no exposed or directly palpable deeper structures fits Stage 3."
     ],
-    "keyIdea": "Stage 3 is full-thickness skin loss. Subcutaneous fat may be visible, and exposed or directly palpable deep supporting structures indicate Stage 4.",
+    "keyIdea": "Stage 3 means full-thickness skin loss, potentially with visible fat, but without exposed or directly palpable fascia, muscle, tendon, ligament, cartilage or bone. Stage 2 involves partial-thickness skin loss with exposed dermis, not visible fat. If deeper structures are exposed or palpable, consider Stage 4; if tissue obscures the extent, document unstageable injury.",
     "rationales": [
       "Stage 4 involves exposed or directly palpable deep structures such as fascia, muscle, tendon or bone.",
       "Stage 2 has partial-thickness skin loss with exposed dermis. Visible subcutaneous fat indicates deeper loss.",
@@ -3269,6 +3269,10 @@
       {
         "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
         "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+      },
+      {
+        "label": "Merck Manual pressure injuries",
+        "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
       }
     ],
     "reference": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
@@ -3289,7 +3293,7 @@
       0,
       "Exposed muscle in a pressure wound with full-thickness skin and tissue loss defines Stage 4."
     ],
-    "keyIdea": "Stage 4 pressure injury has full-thickness skin and tissue loss with deep structures exposed or directly palpable. The defining feature is tissue involvement rather than wound diameter.",
+    "keyIdea": "Stage 4 involves full-thickness skin and tissue loss with exposed or directly palpable deep supporting structures, such as muscle, tendon or bone. A large Stage 3 wound is not automatically Stage 4. Classify by the structures involved, not the wound's surface area, and do not reverse the original stage as the injury heals.",
     "rationales": [
       "Exposed muscle in a pressure wound with full-thickness skin and tissue loss defines Stage 4.",
       "Subcutaneous fat can be visible in Stage 3. Exposed muscle establishes greater tissue loss.",
@@ -3301,6 +3305,10 @@
       {
         "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
         "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+      },
+      {
+        "label": "Merck Manual pressure injuries",
+        "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
       }
     ],
     "reference": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
@@ -3321,7 +3329,7 @@
       2,
       "The extent of tissue loss cannot be confirmed because slough and eschar obscure the wound bed."
     ],
-    "keyIdea": "Use unstageable when slough or eschar prevents confirmation of the extent of full-thickness damage. This classification alone does not determine whether debridement is appropriate.",
+    "keyIdea": "When slough or eschar hides the extent of full-thickness damage, classify the injury as unstageable rather than guessing Stage 3 or 4. If clinically appropriate debridement reveals the depth, the stage may then be determined. Dry, adherent, intact stable eschar on a heel or ischemic limb is an important exception: it should not routinely be softened or removed.",
     "rationales": [
       "The obscured bed prevents confirming whether the wound meets Stage 3 or Stage 4 criteria.",
       "The obscured bed prevents confirming exposure or direct palpation of deeper structures.",
@@ -3333,6 +3341,10 @@
       {
         "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
         "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+      },
+      {
+        "label": "OpenStax pressure injury",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/28-3-pressure-injury"
       }
     ],
     "reference": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
@@ -3353,7 +3365,7 @@
       1,
       "Persistent nonblanching maroon discoloration in this pressure-and-shear context is a characteristic finding."
     ],
-    "keyIdea": "Assess color and blanching together with the pressure history and skin integrity. Persistent deep red, maroon or purple discoloration can signal deep tissue pressure injury.",
+    "keyIdea": "Deep tissue pressure injury may present with persistent deep red, maroon or purple discoloration, or a blood-filled blister. Stage 1 is intact skin with nonblanchable erythema rather than this characteristic deep discoloration. Deep tissue injury can evolve despite an initially intact surface. Offload pressure and reassess; distinguish pressure injury from bruising or other causes of discoloration.",
     "rationales": [
       "Stage 2 involves partial-thickness skin loss with exposed dermis or a serum-filled blister. Persistent maroon discoloration points toward deeper injury.",
       "Persistent nonblanching maroon discoloration in this pressure-and-shear context is a characteristic finding.",
@@ -3365,6 +3377,10 @@
       {
         "label": "VA/DoD clinical practice guideline: Pressure injuries and NPIAP stages",
         "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
+      },
+      {
+        "label": "Merck Manual pressure injuries",
+        "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
       }
     ],
     "reference": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf#page=126"
@@ -4061,7 +4077,7 @@
       1,
       "Droplet Precautions are indicated for pharyngeal diphtheria in addition to Standard Precautions."
     ],
-    "keyIdea": "Precautions for diphtheria depend on the site of disease. Under CDC guidance, pharyngeal disease requires Droplet Precautions and cutaneous disease requires Contact Precautions, in addition to Standard Precautions.",
+    "keyIdea": "For suspected pharyngeal diphtheria, add Droplet Precautions to Standard Precautions. Cutaneous diphtheria instead requires Contact Precautions. Notify infection prevention and follow the public-health pathway; suspected disease should not await laboratory confirmation before appropriate precautions and urgent clinical review.",
     "rationales": [
       "CDC classifies pharyngeal diphtheria under Droplet Precautions for routine care.",
       "Droplet Precautions are indicated for pharyngeal diphtheria in addition to Standard Precautions.",
@@ -5053,7 +5069,7 @@
       0,
       "Expected PaCO₂ is 24–28 mmHg. The actual PaCO₂ of 38 mmHg is higher than expected, indicating an additional respiratory acidifying process."
     ],
-    "keyIdea": "Judge respiratory compensation against the expected response for the measured bicarbonate. A PaCO₂ above that range suggests a concurrent respiratory acidosis.",
+    "keyIdea": "The low pH and bicarbonate indicate metabolic acidosis. Winter's formula gives 1.5 × 12 + 8 = 26 mmHg, with an expected range of 24–28. The observed PaCO₂ of 38 is too high for appropriate compensation, even though it lies within the usual reference range. This identifies an additional respiratory acidosis; below the expected range would suggest concurrent respiratory alkalosis.",
     "rationales": [
       "Expected PaCO₂ is 24–28 mmHg. The actual PaCO₂ of 38 mmHg is higher than expected, indicating an additional respiratory acidifying process.",
       "The PaCO₂ is outside the expected compensatory range, even if it is within a usual laboratory reference interval.",
@@ -5085,7 +5101,7 @@
       1,
       "Immediate help and oxygenation are priorities. With a patent upper airway, the plan may direct oxygen to the face and stoma while trained responders secure the airway."
     ],
-    "keyIdea": "In tracheostomy displacement, prioritize oxygenation and summon trained help. A newly formed tract can make unassisted reinsertion unsafe, so follow the bedside airway plan.",
+    "keyIdea": "A displaced new tracheostomy is an airway emergency. Call trained airway responders immediately and provide oxygen according to the emergency plan; with a patent upper airway, oxygen may be applied to both the face and stoma. Blind reinsertion in an immature tract risks creating a false passage. A total laryngectomy is different because the stoma is the only airway to the lungs.",
     "rationales": [
       "A fresh tract can be difficult to identify. Blind replacement can create a false passage and delay oxygenation.",
       "Immediate help and oxygenation are priorities. With a patent upper airway, the plan may direct oxygen to the face and stoma while trained responders secure the airway.",
@@ -5097,6 +5113,10 @@
       {
         "label": "NSW Agency for Clinical Innovation: Emergency tracheostomy management with a patent upper airway",
         "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0003/685308/ACI-Emergency-tracheostomy-management-patent-upper-airway-plan.pdf#page=1"
+      },
+      {
+        "label": "Anesthesia Patient Safety Foundation emergency tracheostomy management",
+        "url": "https://www.apsf.org/article/keeping-patients-safe-during-emergency-tracheostomy-management/"
       }
     ],
     "reference": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0003/685308/ACI-Emergency-tracheostomy-management-patent-upper-airway-plan.pdf#page=1"
@@ -5213,7 +5233,7 @@
       1,
       "Disseminated zoster warrants both Airborne and Contact Precautions because of the possible transmission routes."
     ],
-    "keyIdea": "Distinguish disseminated herpes zoster from localized disease when selecting precautions. Under CDC guidance, disseminated disease requires both airborne and contact measures.",
+    "keyIdea": "Disseminated zoster requires Airborne and Contact Precautions in addition to Standard Precautions. Localized zoster in an immunocompromised patient also requires airborne and contact measures until dissemination is excluded. In an immunocompetent patient with localized lesions that can be covered, Standard Precautions are generally sufficient under CDC guidance until lesions dry and crust.",
     "rationales": [
       "This is insufficient for disseminated herpes zoster.",
       "Disseminated zoster warrants both Airborne and Contact Precautions because of the possible transmission routes.",
@@ -5277,7 +5297,7 @@
       3,
       "Calculate 2 × 75 × 24 to obtain 3,600 mL. This is an initial estimate, with actual therapy adjusted by the burn team."
     ],
-    "keyIdea": "A burn fluid formula gives a starting estimate. Use the burn size and factor supplied by the protocol, and adjust clinical therapy according to the patient's response and burn-team guidance.",
+    "keyIdea": "Using the specified factor, the estimate is 2 × 75 × 24 = 3,600 mL in 24 hours. Use 24 as the percentage number, not 0.24. Superficial erythema alone is not counted in resuscitation TBSA. Different protocols use different starting factors, and actual fluid therapy is adjusted by the burn team to the clinical response rather than fixed by the arithmetic.",
     "rationales": [
       "This uses only 1 mL per kg per percentage point instead of the stated factor of 2.",
       "This uses a burn size of 20% rather than the stated 24%.",
@@ -5629,7 +5649,7 @@
       2,
       "The low bicarbonate indicates a metabolic acidifying process. PaCO₂ is lower than compensation alone would predict, supporting an additional respiratory alkalosis."
     ],
-    "keyIdea": "Salicylate toxicity can produce both respiratory alkalosis and metabolic acidosis. A near-normal pH can conceal this mixed disturbance.",
+    "keyIdea": "Winter's formula gives 1.5 × 14 + 8 = 29 mmHg, with a range of 27–31. The actual PaCO₂ of 22 is lower, so a respiratory alkalosis accompanies metabolic acidosis. Salicylates can stimulate ventilation and produce metabolic acid accumulation. A pH of 7.43 does not mean the acid-base state is normal; opposing primary disorders can partly offset one another.",
     "rationales": [
       "Two primary processes can pull pH in opposite directions. The low bicarbonate and carbon dioxide still need interpretation.",
       "The actual PaCO₂ is below the expected compensatory range.",
@@ -5953,7 +5973,7 @@
       0,
       "Positive pressure directs air outward through leaks or openings. Filtration of supply air lowers exposure to airborne environmental particles."
     ],
-    "keyIdea": "A Protective Environment for eligible transplant patients uses filtered supply air and positive pressure. An airborne infection isolation room uses negative pressure for containment.",
+    "keyIdea": "A Protective Environment uses positive pressure and appropriately filtered supply air to reduce exposure of selected highly immunocompromised patients to environmental particles. An airborne infection isolation room instead uses negative pressure to reduce escape of contaminated air. Room pressure is selected for the clinical purpose; patients needing both protective and airborne isolation require specialist infection-control planning.",
     "rationales": [
       "Positive pressure directs air outward through leaks or openings. Filtration of supply air lowers exposure to airborne environmental particles.",
       "Negative pressure draws air inward and is used for containment in an airborne infection isolation room.",
@@ -6017,7 +6037,7 @@
       2,
       "Pulmonary edema with increased blood pressure, elevated venous pressure and positive fluid balance favors circulatory overload."
     ],
-    "keyIdea": "Acute breathlessness after transfusion warrants prompt assessment. Signs of circulatory overload help distinguish TACO from other reactions that can also cause respiratory distress.",
+    "keyIdea": "TACO causes pulmonary edema associated with circulatory overload; hypertension, raised jugular venous pressure and positive fluid balance support it. TRALI causes acute hypoxemic lung injury without hydrostatic overload as the main explanation. The two can overlap. For any suspected acute transfusion reaction, stop the transfusion, assess breathing and circulation, obtain urgent help and notify the transfusion service; do not assume a diagnosis from one sign.",
     "rationales": [
       "A mild allergic reaction typically presents with features such as urticaria or itching and does not explain the circulatory overload.",
       "Fever and chills are typical. The prominent findings here are respiratory compromise and volume overload.",
@@ -6029,6 +6049,10 @@
       {
         "label": "AABB: Transfusion-associated circulatory overload",
         "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02-revised.pdf#page=15"
+      },
+      {
+        "label": "Australian Red Cross Lifeblood TACO",
+        "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/TACO"
       }
     ],
     "reference": "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02-revised.pdf#page=15"
