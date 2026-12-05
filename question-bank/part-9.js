@@ -9219,12 +9219,12 @@
           "Take it only on days when your mood feels worse."
         ],
         1,
-        "Antidepressant benefits build gradually. Follow-up allows the team to review response and tolerability."
+        "Antidepressant effects often emerge gradually over several weeks. Continue the prescribed regimen and attend the planned early review to assess response, tolerability and safety. Seek prompt clinical advice for new or worsening suicidal thoughts, agitation or other concerning effects; do not independently stop or increase the dose."
       ],
       "keyIdea": "Antidepressant benefits usually develop gradually. Reinforce regular dosing and planned follow-up, and advise the patient to contact the treating team promptly if symptoms worsen.",
       "rationales": [
         "Five days is too soon to judge the full effect. Changes should be discussed with the prescriber.",
-        "Antidepressant benefits build gradually. Follow-up allows the team to review response and tolerability.",
+        "Antidepressant effects often emerge gradually over several weeks. Continue the prescribed regimen and attend the planned early review to assess response, tolerability and safety. Seek prompt clinical advice for new or worsening suicidal thoughts, agitation or other concerning effects; do not independently stop or increase the dose.",
         "Taking an extra dose can increase adverse effects without producing immediate mood improvement.",
         "A prescribed daily SSRI is intended for consistent dosing rather than as-needed use."
       ],
@@ -9233,6 +9233,10 @@
         {
           "label": "NHS: Treatment for depression in adults",
           "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/"
+        },
+        {
+          "label": "NICE NG222 depression in adults",
+          "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
         }
       ],
       "reference": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/"
