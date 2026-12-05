@@ -73,8 +73,8 @@ const generalIdeasAr={...require('./question-ideas-ar/anatomy.js'),...require('.
 Object.assign(generalIdeasAr,Object.fromEntries(resuscitationBank.map(q=>[q.id,q.keyIdeaAr])));
 assert.equal(Object.keys(generalIdeasAr).length,2054);
 const allIdeaItems=new Map([...allPractice,...importedBank].map(q=>[q.id,q]));
-assert.equal(Object.keys(answerDistinctions).length,1763);
-for(const item of [...resuscitationBank,...scenarios,...anatomyReview,...clinicalReview.slice(0,6)])assert.ok(answerDistinctions[item.id],item.id+' missing decision comparison');
+assert.equal(Object.keys(answerDistinctions).length,1824);
+for(const item of [...resuscitationBank,...scenarios,...anatomyReview,...clinicalReview,...specialtyReview,...readinessReview,...newNurseReview])assert.ok(answerDistinctions[item.id],item.id+' missing decision comparison');
 for(const item of importedBank)assert.ok(answerDistinctions[item.id],item.id+' missing decision comparison');
 for(const [id,[english,arabic]] of Object.entries(answerDistinctions)){
  assert.ok(allIdeaItems.has(id),id+' comparison must belong to a question');
