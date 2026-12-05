@@ -65,6 +65,9 @@ console.log('PASS: all 367 website practice items have concept teaching, correct
 const importedBank=Array.from({length:9},(_,i)=>require('./question-bank/part-'+(i+1)+'.js')).flat();
 assert.equal(importedBank.length,1687);
 assert.equal(new Set(importedBank.map(q=>q.id)).size,1687);
+// Prevent exact repeated imported stems, including whitespace and case variants.
+const normalizedImportedStems=importedBank.map(q=>q.question[0].normalize('NFKC').trim().replace(/\s+/g,' ').toLowerCase());
+assert.equal(new Set(normalizedImportedStems).size,importedBank.length,'Duplicate imported question stems');
 for(const [i,q] of importedBank.entries()){const [stem,choices,correct,rationale]=q.question;assert.equal(q.id,'nf-'+(i+1));assert.equal(q.number,i+1);assert.ok(stem.endsWith('?'),q.id);assert.equal(choices.length,4);assert.equal(new Set(choices).size,4);assert.ok(correct>=0&&correct<4);assert.ok(q.keyIdea&&q.pdfSource,q.id);assert.equal(q.rationales.length,4);assert.equal(q.rationales[correct],rationale);assert.ok(q.rationales.every(x=>typeof x==='string'&&x.trim()),q.id);assert.ok(q.clinicalReferences.every(r=>r.url.startsWith('https://'))&&q.clinicalReferences.length,q.id);}
 assert.equal(new Set([...allPractice,...importedBank].map(q=>q.id)).size,2054);
 console.log('PASS: 1687 imported questions; all 2054 practice IDs are distinct; source, concept, answer and rationale structure preserved');
