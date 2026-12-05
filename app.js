@@ -119,7 +119,11 @@ function readerContext(l,subject){const index=subject.lessons.findIndex(item=>it
 
 function change(v,focus=true){quizReturn=null;view=v;current=null;selected=null;render();if(focus)main.focus();}
 let lastScrollKey='';
-function resetScrollOnNavigate(){const key=[view,current,state.stage,quizIndex,relatedOrigin?1:0].join('|');if(key===lastScrollKey)return;lastScrollKey=key;try{if(typeof window!=='undefined'&&typeof window.scrollTo==='function')window.scrollTo(0,0);}catch{}}
+function canGoBackInApp(){return !!((view==='learn'&&current)||(view==='practice'&&quizIds.length)||view!=='learn'||expandedGroup);}
+function goBackInApp(){if(view==='learn'&&current){if(quizReturn){resumeQuiz();return true;}const l=lessons.find(x=>x.id===current);if(l)expandedGroup=l.group;change('learn');return true;}if(view==='practice'&&quizIds.length){if(relatedOrigin)resumeRelated();else practiceHome();return true;}if(view!=='learn'){change('learn');return true;}if(expandedGroup){expandedGroup=null;render();return true;}return false;}
+let lastBackState=null;function reportBackState(){const can=canGoBackInApp();if(can===lastBackState)return;lastBackState=can;try{if(typeof window!=='undefined'&&window.ReactNativeWebView&&typeof window.ReactNativeWebView.postMessage==='function')window.ReactNativeWebView.postMessage(JSON.stringify({canBack:can}));}catch{}}
+if(typeof window!=='undefined')window.nfGoBack=goBackInApp;
+function resetScrollOnNavigate(){reportBackState();const key=[view,current,state.stage,quizIndex,relatedOrigin?1:0].join('|');if(key===lastScrollKey)return;lastScrollKey=key;try{if(typeof window!=='undefined'&&typeof window.scrollTo==='function')window.scrollTo(0,0);}catch{}}
 function render(){resetScrollOnNavigate();localizeHeader();main.replaceChildren();if(!storageAvailable){const warning=el('p','Progress cannot be saved on this device right now. You can keep learning, but changes may be lost when you close or reload the page.','storage-warning');warning.setAttribute('role','status');main.append(warning);}document.querySelectorAll('nav button').forEach(b=>{if((state.stage||view==='practice')&&b.dataset.view===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});if(view==='learn'&&current){showLesson();return;}if(!state.stage){if(view==='practice')showQuiz();else showStagePicker();return;}if(view==='learn')showLearn();else if(view==='practice')showQuiz();else showProgress();}
 let expandedGroup=null;
 function activeStage(){return stages.find(s=>s.id===state.stage);}
