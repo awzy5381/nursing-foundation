@@ -6685,7 +6685,7 @@
       2,
       "Carbohydrate delivery can drive phosphate into cells. A rapid decline after restarting nutrition is an important warning sign."
     ],
-    "keyIdea": "High-risk patients need a monitored nutrition plan when intake restarts. Follow closely for falling phosphate, potassium or magnesium according to the prescribed protocol.",
+    "keyIdea": "Refeeding syndrome can follow oral, enteral or parenteral nutrition after prolonged inadequate intake. Renewed carbohydrate metabolism increases insulin activity and promotes intracellular shifts of phosphate, potassium and magnesium. Falling phosphate is a key warning sign, but fluid overload and thiamine deficiency also matter. High-risk patients need gradual feeding, prescribed supplementation and close clinical and biochemical monitoring.",
     "rationales": [
       "A stable sodium result does not signal the characteristic electrolyte shifts associated with refeeding.",
       "An unchanged hemoglobin does not identify a metabolic response to restarting nutrition.",
@@ -7389,7 +7389,7 @@
       3,
       "The vaccine begins active immunity and the immune globulin provides passive protection. Both are indicated within 12 hours for this exposure."
     ],
-    "keyIdea": "A positive maternal HBsAg result identifies an infant who needs both active and passive protection promptly after birth. The vaccine and immune globulin are given in separate limbs.",
+    "keyIdea": "For an infant born to an HBsAg-positive mother, CDC guidance specifies single-antigen hepatitis B vaccine plus HBIG within 12 hours of birth at separate injection sites. The vaccine induces active immunity; HBIG provides immediate passive antibodies. Neither replaces the need to complete the vaccine series and arrange postvaccination serologic testing under the perinatal follow-up plan.",
     "rationales": [
       "The vaccine provides active protection. An exposed infant also needs hepatitis B immune globulin for immediate passive protection.",
       "Immune globulin offers temporary protection. The vaccine is needed to begin active immunity.",
@@ -7401,6 +7401,10 @@
       {
         "label": "CDC: Management of perinatally hepatitis B-exposed infants",
         "url": "https://www.cdc.gov/hepatitis-b/media/pdfs/2025/03/HepB-Provider-tipsheet-508.pdf#page=1"
+      },
+      {
+        "label": "CDC perinatal hepatitis B",
+        "url": "https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/vaccine-administration.html"
       }
     ],
     "reference": "https://www.cdc.gov/hepatitis-b/media/pdfs/2025/03/HepB-Provider-tipsheet-508.pdf#page=1"
@@ -8381,7 +8385,7 @@
       1,
       "Unprotected contact with respiratory secretions during airway management is a qualifying exposure. Prophylaxis is recommended even for vaccinated personnel."
     ],
-    "keyIdea": "Direct, unprotected contact with respiratory secretions from an infectious meningococcal case requires prompt occupational health assessment. Prior vaccination does not replace indicated prophylaxis.",
+    "keyIdea": "Unprotected direct exposure to respiratory secretions, such as during airway management, can warrant meningococcal chemoprophylaxis regardless of vaccination status. Routine contact without exposure to secretions does not generally require it. Report promptly so occupational health can assess the exposure and arrange time-sensitive prophylaxis if indicated.",
     "rationales": [
       "Vaccination does not eliminate the indication to assess direct, unprotected exposure for prophylaxis.",
       "Unprotected contact with respiratory secretions during airway management is a qualifying exposure. Prophylaxis is recommended even for vaccinated personnel.",
@@ -8957,7 +8961,7 @@
       2,
       "175 mL divided by seven hours and 70 kg is about 0.36 mL/kg/hour. This falls below 0.5 mL/kg/hour for more than six hours."
     ],
-    "keyIdea": "Measure urine output as mL per kg per hour when assessing possible acute kidney injury. Under NICE guidance, less than 0.5 mL/kg/hour for more than six hours is an adult detection criterion.",
+    "keyIdea": "Calculate urine output as 175 ÷ 7 ÷ 70 = approximately 0.36 mL/kg/h. NICE identifies output below 0.5 mL/kg/h for more than six hours in adults as an AKI detection criterion. Check measurement accuracy, catheter patency, volume status and creatinine trends, and escalate promptly; oliguria is not automatically proof of dehydration or an indication for unassessed fluid administration.",
     "rationales": [
       "The 2.5 mL/kg figure is for all seven hours combined and must be divided by seven to give an hourly average.",
       "Low urine output warrants prompt assessment but does not show that impairment is irreversible or establish its cause.",
@@ -8969,6 +8973,10 @@
       {
         "label": "NICE NG148: Detecting acute kidney injury",
         "url": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621#page=14"
+      },
+      {
+        "label": "NICE acute kidney injury recommendations",
+        "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
       }
     ],
     "reference": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621#page=14"
@@ -8989,7 +8997,7 @@
       0,
       "Intravenous calcium counteracts the effect of hyperkalemia on cardiac excitability. It does not lower the potassium concentration."
     ],
-    "keyIdea": "In severe hyperkalemia with ECG changes, intravenous calcium can protect the heart rapidly. Treatments that shift or remove potassium are still needed because calcium does not reduce serum potassium.",
+    "keyIdea": "IV calcium is used in severe hyperkalemia with ECG toxicity to stabilize cardiac electrical activity; it does not reduce serum potassium. Insulin with glucose can temporarily shift potassium into cells, while potassium removal requires other measures such as dialysis when indicated. Continue ECG and laboratory monitoring because the protective effect of calcium is temporary.",
     "rationales": [
       "Intravenous calcium counteracts the effect of hyperkalemia on cardiac excitability. It does not lower the potassium concentration.",
       "Insulin is used for intracellular potassium shift. This is not the mechanism of intravenous calcium.",
@@ -9001,6 +9009,10 @@
       {
         "label": "UK Kidney Association: Management of hyperkalemia in adults",
         "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf#page=77"
+      },
+      {
+        "label": "UK Kidney Association hyperkalemia in hospital",
+        "url": "https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-4-ii-hyperkalaemia-in-hospital-16-1-16-6/"
       }
     ],
     "reference": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf#page=77"
@@ -9021,7 +9033,7 @@
       0,
       "An ABO-incompatible red-cell transfusion can cause rapid hemolysis. Flank pain, hypotension and dark urine are warning signs."
     ],
-    "keyIdea": "Fever, flank pain, hypotension and dark urine during a red-cell transfusion raise concern for acute hemolysis. Activate the suspected transfusion-reaction pathway and communicate any possible compatibility error.",
+    "keyIdea": "Acute hemolytic transfusion reactions can result from incompatible red cells and may cause fever, pain, hypotension, hemoglobinuria and shock. Fever alone can also occur in other reactions, including bacterial contamination. Stop the transfusion immediately, do not restart the implicated unit, assess ABCs and notify the transfusion service; follow policy for compatibility rechecks, specimens and the blood bag.",
     "rationales": [
       "An ABO-incompatible red-cell transfusion can cause rapid hemolysis. Flank pain, hypotension and dark urine are warning signs.",
       "A mild allergic reaction typically causes itching or isolated hives. It does not explain this pattern of shock and possible hemoglobinuria.",
@@ -9033,6 +9045,10 @@
       {
         "label": "European Commission and ISBT: Acute hemolytic transfusion reaction",
         "url": "https://health.ec.europa.eu/document/download/ca7b4156-6b55-4768-9c06-4ce59e77d69b_en?filename=btco_2025_blood_common-approach_en.pdf#page=25"
+      },
+      {
+        "label": "Lifeblood acute haemolytic reactions",
+        "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions"
       }
     ],
     "reference": "https://health.ec.europa.eu/document/download/ca7b4156-6b55-4768-9c06-4ce59e77d69b_en?filename=btco_2025_blood_common-approach_en.pdf#page=25"
@@ -9053,7 +9069,7 @@
       1,
       "Acute hypoxemia and bilateral pulmonary edema within six hours of transfusion, without a primarily circulatory explanation, should prompt evaluation for this reaction."
     ],
-    "keyIdea": "Acute hypoxemia and bilateral pulmonary edema soon after transfusion require urgent assessment. Evidence of circulatory overload helps distinguish a volume-related reaction from possible transfusion-related acute lung injury.",
+    "keyIdea": "TRALI causes acute hypoxemia and bilateral pulmonary edema during or within six hours of transfusion when circulatory overload is not the main explanation. TACO is hydrostatic edema related to volume or circulatory overload, often with raised blood pressure and venous congestion. Both require immediate cessation of the transfusion and urgent assessment; treatment differs, so do not assume every post-transfusion pulmonary edema requires diuresis.",
     "rationales": [
       "Pulmonary edema can occur with overload, but the assessment does not support a circulatory or cardiac-pressure cause in this case.",
       "Acute hypoxemia and bilateral pulmonary edema within six hours of transfusion, without a primarily circulatory explanation, should prompt evaluation for this reaction.",
@@ -9065,6 +9081,10 @@
       {
         "label": "Australian Red Cross Lifeblood: Management of suspected transfusion reactions",
         "url": "https://prod2.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      },
+      {
+        "label": "Lifeblood TRALI",
+        "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/TRALI"
       }
     ],
     "reference": "https://prod2.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
@@ -9473,7 +9493,7 @@
       0,
       "NICE recommends titrating emergency oxygen to this range during an acute COPD exacerbation. Obtain blood gases as indicated and follow the plan as results become available."
     ],
-    "keyIdea": "In an acute COPD exacerbation, treat hypoxemia with controlled oxygen and reassess. NICE uses an initial saturation target of 88%–92%; adjust to the individualized plan when available.",
+    "keyIdea": "In acute COPD exacerbation, NICE recommends controlled emergency oxygen targeting 88–92% unless an individualized target applies. Do not withhold needed oxygen because of COPD. Pulse oximetry does not measure carbon dioxide or pH; blood gas assessment helps identify hypercapnic respiratory failure and guide ongoing oxygen or ventilatory support.",
     "rationales": [
       "NICE recommends titrating emergency oxygen to this range during an acute COPD exacerbation. Obtain blood gases as indicated and follow the plan as results become available.",
       "This range is below the recommended initial target and may leave significant hypoxemia uncorrected.",
@@ -9485,6 +9505,10 @@
       {
         "label": "NICE QS10: Emergency oxygen during a COPD exacerbation",
         "url": "https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adultspdf-2098478592709#page=24"
+      },
+      {
+        "label": "Australian COPD clinical care standard",
+        "url": "https://www.safetyandquality.gov.au/clinical-care-standards/chronic-obstructive-pulmonary-disease"
       }
     ],
     "reference": "https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adultspdf-2098478592709#page=24"
