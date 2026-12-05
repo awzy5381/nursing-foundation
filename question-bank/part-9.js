@@ -5815,12 +5815,12 @@
           "Thyroid storm"
         ],
         1,
-        "An acute cortisol deficit can cause severe hypotension and systemic deterioration. Inability to absorb replacement medicine increases concern."
+        "Vomiting can prevent absorption of glucocorticoid replacement and precipitate life-threatening adrenal crisis. Activate emergency care and anticipate immediate parenteral hydrocortisone, isotonic IV fluid resuscitation and monitoring according to the emergency protocol; do not wait for confirmatory testing."
       ],
       "keyIdea": "Suspect adrenal crisis when a patient with adrenal insufficiency develops acute illness and circulatory instability. Escalate immediately and follow the emergency treatment pathway.",
       "rationales": [
         "Vomiting can be a trigger, but persistent hypotension in a patient with adrenal insufficiency requires emergency assessment for crisis.",
-        "An acute cortisol deficit can cause severe hypotension and systemic deterioration. Inability to absorb replacement medicine increases concern.",
+        "Vomiting can prevent absorption of glucocorticoid replacement and precipitate life-threatening adrenal crisis. Activate emergency care and anticipate immediate parenteral hydrocortisone, isotonic IV fluid resuscitation and monitoring according to the emergency protocol; do not wait for confirmatory testing.",
         "This is an acute deterioration with circulatory compromise, rather than a stable baseline finding.",
         "The history of adrenal insufficiency, missed replacement and hypotension points to adrenal crisis in this vignette."
       ],
@@ -6423,11 +6423,11 @@
           "Romberg sign."
         ],
         0,
-        "Involuntary hip and knee flexion during passive neck flexion is the classic description of Brudzinski sign."
+        "Involuntary hip and knee flexion during passive neck flexion describes Brudzinski sign. It suggests meningeal irritation but is not diagnostic, and its absence cannot exclude meningitis. Urgent assessment depends on the entire clinical presentation."
       ],
       "keyIdea": "Brudzinski sign can suggest meningeal irritation. Its absence does not rule out meningitis, so urgent assessment should be based on the entire presentation.",
       "rationales": [
-        "Involuntary hip and knee flexion during passive neck flexion is the classic description of Brudzinski sign.",
+        "Involuntary hip and knee flexion during passive neck flexion describes Brudzinski sign. It suggests meningeal irritation but is not diagnostic, and its absence cannot exclude meningitis. Urgent assessment depends on the entire clinical presentation.",
         "Kernig sign involves pain or resistance during attempted knee extension with the hip flexed.",
         "Babinski sign is an abnormal plantar response elicited at the sole of the foot.",
         "Romberg testing assesses balance and does not involve passive neck flexion."
@@ -6437,6 +6437,10 @@
         {
           "label": "MSD Manual Professional Edition: Overview of meningitis",
           "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis"
+        },
+        {
+          "label": "NICE NG240 meningitis recognition and management",
+          "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations"
         }
       ],
       "reference": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis"
