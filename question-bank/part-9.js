@@ -3831,12 +3831,12 @@
           "Craniosynostosis"
         ],
         1,
-        "A decreasing superficial area of edema present at birth can cross suture lines because it is not limited by the periosteum."
+        "A superficial, decreasing swelling present at birth that crosses sutures is consistent with caput succedaneum. Crossing sutures alone does not distinguish caput from subgaleal hemorrhage. Diffuse or enlarging fluctuant swelling, pallor or circulatory deterioration requires immediate neonatal assessment."
       ],
       "keyIdea": "Caput succedaneum is superficial scalp edema and can cross a suture. Progressive diffuse swelling or signs of circulatory compromise warrant urgent assessment for bleeding.",
       "rationales": [
         "A cephalohematoma is beneath the periosteum and is bounded by the sutures of one bone.",
-        "A decreasing superficial area of edema present at birth can cross suture lines because it is not limited by the periosteum.",
+        "A superficial, decreasing swelling present at birth that crosses sutures is consistent with caput succedaneum. Crossing sutures alone does not distinguish caput from subgaleal hemorrhage. Diffuse or enlarging fluctuant swelling, pallor or circulatory deterioration requires immediate neonatal assessment.",
         "Subgaleal hemorrhage is a concern with diffuse or progressive fluctuant swelling and requires urgent assessment. The localized, decreasing edema fits caput.",
         "Craniosynostosis involves early fusion of a cranial suture and can change head shape. It does not present as transient superficial edema."
       ],
@@ -3845,6 +3845,10 @@
         {
           "label": "Stanford Medicine Newborn Nursery: Newborn exam",
           "url": "https://med.stanford.edu/newborns/clinical-rotations/students/students-newborn-exam.html"
+        },
+        {
+          "label": "Stanford Medicine Newborn Nursery: scalp findings",
+          "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/head.html"
         }
       ],
       "reference": "https://med.stanford.edu/newborns/clinical-rotations/students/students-newborn-exam.html"
@@ -5719,13 +5723,13 @@
           "Nose to chin, then to the lower border of the sternum."
         ],
         2,
-        "NEMU estimates insertion length using the nose, ear and midpoint to umbilicus landmarks."
+        "NEMU measures from the nose to the earlobe and then to the midpoint between xiphoid and umbilicus to estimate insertion length. It does not confirm gastric placement. Before feeding or administering medicine, verify tube position using the approved neonatal placement-confirmation protocol; do not use auscultation of injected air."
       ],
       "keyIdea": "NEMU estimates insertion length. Clinicians must still confirm actual tube position by the approved neonatal method before using it.",
       "rationales": [
         "This is the shorter NEX measurement, not the NEMU method specified in the question.",
         "This omits the earlobe landmark used in NEMU.",
-        "NEMU estimates insertion length using the nose, ear and midpoint to umbilicus landmarks.",
+        "NEMU measures from the nose to the earlobe and then to the midpoint between xiphoid and umbilicus to estimate insertion length. It does not confirm gastric placement. Before feeding or administering medicine, verify tube position using the approved neonatal placement-confirmation protocol; do not use auscultation of injected air.",
         "These landmarks do not follow the NEMU method specified by the neonatal unit."
       ],
       "pdfSource": "صور (1).pdf, p. 10, Q20",
@@ -5733,6 +5737,10 @@
         {
           "label": "UC Davis Health: Neonatal stabilization and NEMU measurement",
           "url": "https://health.ucdavis.edu/media-resources/pediatrics/documents/pdfs/clinical-guidelines/nicu-quick-references-stabilization-procedures.pdf#page=3"
+        },
+        {
+          "label": "Starship neonatal enteral feeding: tube position confirmation",
+          "url": "https://www.starship.org.nz/guidelines/enteral-feeding-of-the-neonate/"
         }
       ],
       "reference": "https://health.ucdavis.edu/media-resources/pediatrics/documents/pdfs/clinical-guidelines/nicu-quick-references-stabilization-procedures.pdf#page=3"
