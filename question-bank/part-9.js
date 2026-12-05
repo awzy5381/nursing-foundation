@@ -3831,12 +3831,12 @@
           "Craniosynostosis"
         ],
         1,
-        "A decreasing superficial area of edema present at birth can cross suture lines because it is not limited by the periosteum."
+        "A superficial, decreasing swelling present at birth that crosses sutures is consistent with caput succedaneum. Crossing sutures alone does not distinguish caput from subgaleal hemorrhage. Diffuse or enlarging fluctuant swelling, pallor or circulatory deterioration requires immediate neonatal assessment."
       ],
       "keyIdea": "Caput succedaneum is superficial scalp edema and can cross a suture. Progressive diffuse swelling or signs of circulatory compromise warrant urgent assessment for bleeding.",
       "rationales": [
         "A cephalohematoma is beneath the periosteum and is bounded by the sutures of one bone.",
-        "A decreasing superficial area of edema present at birth can cross suture lines because it is not limited by the periosteum.",
+        "A superficial, decreasing swelling present at birth that crosses sutures is consistent with caput succedaneum. Crossing sutures alone does not distinguish caput from subgaleal hemorrhage. Diffuse or enlarging fluctuant swelling, pallor or circulatory deterioration requires immediate neonatal assessment.",
         "Subgaleal hemorrhage is a concern with diffuse or progressive fluctuant swelling and requires urgent assessment. The localized, decreasing edema fits caput.",
         "Craniosynostosis involves early fusion of a cranial suture and can change head shape. It does not present as transient superficial edema."
       ],
@@ -3845,6 +3845,10 @@
         {
           "label": "Stanford Medicine Newborn Nursery: Newborn exam",
           "url": "https://med.stanford.edu/newborns/clinical-rotations/students/students-newborn-exam.html"
+        },
+        {
+          "label": "Stanford Medicine Newborn Nursery: scalp findings",
+          "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/head.html"
         }
       ],
       "reference": "https://med.stanford.edu/newborns/clinical-rotations/students/students-newborn-exam.html"
@@ -5719,13 +5723,13 @@
           "Nose to chin, then to the lower border of the sternum."
         ],
         2,
-        "NEMU estimates insertion length using the nose, ear and midpoint to umbilicus landmarks."
+        "NEMU measures from the nose to the earlobe and then to the midpoint between xiphoid and umbilicus to estimate insertion length. It does not confirm gastric placement. Before feeding or administering medicine, verify tube position using the approved neonatal placement-confirmation protocol; do not use auscultation of injected air."
       ],
       "keyIdea": "NEMU estimates insertion length. Clinicians must still confirm actual tube position by the approved neonatal method before using it.",
       "rationales": [
         "This is the shorter NEX measurement, not the NEMU method specified in the question.",
         "This omits the earlobe landmark used in NEMU.",
-        "NEMU estimates insertion length using the nose, ear and midpoint to umbilicus landmarks.",
+        "NEMU measures from the nose to the earlobe and then to the midpoint between xiphoid and umbilicus to estimate insertion length. It does not confirm gastric placement. Before feeding or administering medicine, verify tube position using the approved neonatal placement-confirmation protocol; do not use auscultation of injected air.",
         "These landmarks do not follow the NEMU method specified by the neonatal unit."
       ],
       "pdfSource": "صور (1).pdf, p. 10, Q20",
@@ -5733,6 +5737,10 @@
         {
           "label": "UC Davis Health: Neonatal stabilization and NEMU measurement",
           "url": "https://health.ucdavis.edu/media-resources/pediatrics/documents/pdfs/clinical-guidelines/nicu-quick-references-stabilization-procedures.pdf#page=3"
+        },
+        {
+          "label": "Starship neonatal enteral feeding: tube position confirmation",
+          "url": "https://www.starship.org.nz/guidelines/enteral-feeding-of-the-neonate/"
         }
       ],
       "reference": "https://health.ucdavis.edu/media-resources/pediatrics/documents/pdfs/clinical-guidelines/nicu-quick-references-stabilization-procedures.pdf#page=3"
@@ -5815,12 +5823,12 @@
           "Thyroid storm"
         ],
         1,
-        "An acute cortisol deficit can cause severe hypotension and systemic deterioration. Inability to absorb replacement medicine increases concern."
+        "Vomiting can prevent absorption of glucocorticoid replacement and precipitate life-threatening adrenal crisis. Activate emergency care and anticipate immediate parenteral hydrocortisone, isotonic IV fluid resuscitation and monitoring according to the emergency protocol; do not wait for confirmatory testing."
       ],
       "keyIdea": "Suspect adrenal crisis when a patient with adrenal insufficiency develops acute illness and circulatory instability. Escalate immediately and follow the emergency treatment pathway.",
       "rationales": [
         "Vomiting can be a trigger, but persistent hypotension in a patient with adrenal insufficiency requires emergency assessment for crisis.",
-        "An acute cortisol deficit can cause severe hypotension and systemic deterioration. Inability to absorb replacement medicine increases concern.",
+        "Vomiting can prevent absorption of glucocorticoid replacement and precipitate life-threatening adrenal crisis. Activate emergency care and anticipate immediate parenteral hydrocortisone, isotonic IV fluid resuscitation and monitoring according to the emergency protocol; do not wait for confirmatory testing.",
         "This is an acute deterioration with circulatory compromise, rather than a stable baseline finding.",
         "The history of adrenal insufficiency, missed replacement and hypotension points to adrenal crisis in this vignette."
       ],
@@ -6423,11 +6431,11 @@
           "Romberg sign."
         ],
         0,
-        "Involuntary hip and knee flexion during passive neck flexion is the classic description of Brudzinski sign."
+        "Involuntary hip and knee flexion during passive neck flexion describes Brudzinski sign. It suggests meningeal irritation but is not diagnostic, and its absence cannot exclude meningitis. Urgent assessment depends on the entire clinical presentation."
       ],
       "keyIdea": "Brudzinski sign can suggest meningeal irritation. Its absence does not rule out meningitis, so urgent assessment should be based on the entire presentation.",
       "rationales": [
-        "Involuntary hip and knee flexion during passive neck flexion is the classic description of Brudzinski sign.",
+        "Involuntary hip and knee flexion during passive neck flexion describes Brudzinski sign. It suggests meningeal irritation but is not diagnostic, and its absence cannot exclude meningitis. Urgent assessment depends on the entire clinical presentation.",
         "Kernig sign involves pain or resistance during attempted knee extension with the hip flexed.",
         "Babinski sign is an abnormal plantar response elicited at the sole of the foot.",
         "Romberg testing assesses balance and does not involve passive neck flexion."
@@ -6437,6 +6445,10 @@
         {
           "label": "MSD Manual Professional Edition: Overview of meningitis",
           "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis"
+        },
+        {
+          "label": "NICE NG240 meningitis recognition and management",
+          "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations"
         }
       ],
       "reference": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis"
@@ -9207,12 +9219,12 @@
           "Take it only on days when your mood feels worse."
         ],
         1,
-        "Antidepressant benefits build gradually. Follow-up allows the team to review response and tolerability."
+        "Antidepressant effects often emerge gradually over several weeks. Continue the prescribed regimen and attend the planned early review to assess response, tolerability and safety. Seek prompt clinical advice for new or worsening suicidal thoughts, agitation or other concerning effects; do not independently stop or increase the dose."
       ],
       "keyIdea": "Antidepressant benefits usually develop gradually. Reinforce regular dosing and planned follow-up, and advise the patient to contact the treating team promptly if symptoms worsen.",
       "rationales": [
         "Five days is too soon to judge the full effect. Changes should be discussed with the prescriber.",
-        "Antidepressant benefits build gradually. Follow-up allows the team to review response and tolerability.",
+        "Antidepressant effects often emerge gradually over several weeks. Continue the prescribed regimen and attend the planned early review to assess response, tolerability and safety. Seek prompt clinical advice for new or worsening suicidal thoughts, agitation or other concerning effects; do not independently stop or increase the dose.",
         "Taking an extra dose can increase adverse effects without producing immediate mood improvement.",
         "A prescribed daily SSRI is intended for consistent dosing rather than as-needed use."
       ],
@@ -9221,6 +9233,10 @@
         {
           "label": "NHS: Treatment for depression in adults",
           "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/"
+        },
+        {
+          "label": "NICE NG222 depression in adults",
+          "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
         }
       ],
       "reference": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/"
