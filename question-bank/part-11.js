@@ -27464,6 +27464,376 @@ const items=[
       "Stable suspected ectopic pregnancy requires timely specialist evaluation; instability changes the priority to resuscitation and urgent definitive treatment.",
       "يتطلب الاشتباه بحمل خارج الرحم لدى مريضة مستقرة تقييماً اختصاصياً سريعاً؛ ويجعل عدم الاستقرار الأولوية للإنعاش والعلاج النهائي العاجل."
     ]
+  },
+  {
+    "id": "nf-2790",
+    "number": 2790,
+    "title": "Question 2790",
+    "topic": "maternity",
+    "question": [
+      "At 33 weeks, a pregnant patient notices that her baby is moving less than usual. Which statement indicates correct understanding of fetal movement teaching?",
+      [
+        "Wait until the next routine appointment",
+        "Contact maternity services immediately for assessment",
+        "Use a home Doppler to rule out fetal compromise",
+        "Assume reduced movement is normal near term"
+      ],
+      1,
+      "A change from the usual movement pattern warrants prompt assessment."
+    ],
+    "keyIdea": "Know the baby's usual movement pattern and promptly report a reduction or change.",
+    "keyIdeaAr": "تعرّفي على نمط حركة الجنين المعتاد وأبلغي فوراً عن نقص الحركة أو تغير نمطها.",
+    "rationales": [
+      "Assessment should not be delayed.",
+      "A change from the usual movement pattern warrants prompt assessment.",
+      "A home Doppler cannot establish fetal wellbeing.",
+      "Movement patterns can change, but a reduction should not be dismissed."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1041 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Your baby's movements",
+        "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+    "answerDistinction": [
+      "Regular movement is reassuring but does not exclude all complications. A reduced or changed pattern warrants assessment even if a previous assessment was normal.",
+      "الحركة المنتظمة مطمئنة لكنها لا تستبعد جميع المضاعفات. ويستدعي نقص الحركة أو تغيرها التقييم حتى لو كان التقييم السابق طبيعياً."
+    ]
+  },
+  {
+    "id": "nf-2791",
+    "number": 2791,
+    "title": "Question 2791",
+    "topic": "maternity",
+    "question": [
+      "A patient has specialist-confirmed complete molar pregnancy and is suitable for uterine evacuation. Which intervention should the nurse anticipate?",
+      [
+        "Routine observation until term",
+        "Ovulation induction",
+        "Specialist-planned evacuation of molar tissue",
+        "Routine cervical screening alone"
+      ],
+      2,
+      "Evacuation is a common treatment for confirmed molar pregnancy."
+    ],
+    "keyIdea": "Treatment removes abnormal trophoblastic tissue; serial hCG surveillance is required afterward.",
+    "keyIdeaAr": "يزيل العلاج نسيج الأرومة الغاذية غير الطبيعي، وتلزم متابعة هرمون hCG المتسلسلة بعده.",
+    "rationales": [
+      "A complete mole is not a viable pregnancy.",
+      "Ovulation induction does not treat existing molar tissue.",
+      "Evacuation is a common treatment for confirmed molar pregnancy.",
+      "Cervical screening is unrelated to treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1050 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Molar pregnancy",
+        "url": "https://www.nhs.uk/conditions/molar-pregnancy/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/molar-pregnancy/",
+    "answerDistinction": [
+      "If the question asks what to do after evacuation, the priority is specialist hCG surveillance and follow-up, not repeating evacuation automatically.",
+      "إذا سأل السؤال عما بعد الإفراغ، فالأولوية لمتابعة hCG لدى الاختصاصي وليس تكرار الإفراغ تلقائياً."
+    ]
+  },
+  {
+    "id": "nf-2792",
+    "number": 2792,
+    "title": "Question 2792",
+    "topic": "maternity",
+    "question": [
+      "At 34 weeks, a patient has a blood pressure of 140/111 mmHg and a negative urine protein dipstick. What is the nurse's priority?",
+      [
+        "Promptly confirm the severe-range diastolic pressure and activate urgent obstetric assessment",
+        "Reassure her that preeclampsia is excluded",
+        "Arrange follow-up next month",
+        "Recommend salt restriction alone"
+      ],
+      0,
+      "Diastolic pressure at or above 110 mmHg is severe-range and requires urgent action."
+    ],
+    "keyIdea": "Severe systolic OR diastolic hypertension in pregnancy requires urgent assessment and treatment when confirmed.",
+    "keyIdeaAr": "يستلزم ارتفاع الضغط الانقباضي أو الانبساطي إلى المجال الشديد أثناء الحمل تقييماً عاجلاً وعلاجاً عند تأكيده.",
+    "rationales": [
+      "Diastolic pressure at or above 110 mmHg is severe-range and requires urgent action.",
+      "Preeclampsia can occur without proteinuria.",
+      "Delayed review risks maternal and fetal complications.",
+      "Dietary advice cannot manage acute severe hypertension."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1052 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG133: Hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+    "answerDistinction": [
+      "New nonsevere hypertension after 20 weeks without proteinuria or organ dysfunction may represent gestational hypertension; severe pressure changes the urgency and management irrespective of dipstick findings.",
+      "قد يمثل ارتفاع الضغط غير الشديد بعد الأسبوع العشرين دون بروتينية أو خلل أعضاء ارتفاع ضغط حملي؛ أما الضغط الشديد فيغير درجة الاستعجال والتدبير بغض النظر عن نتيجة شريط البول."
+    ]
+  },
+  {
+    "id": "nf-2793",
+    "number": 2793,
+    "title": "Question 2793",
+    "topic": "maternity",
+    "question": [
+      "Which term describes premature separation of a normally implanted placenta from the uterine wall before birth?",
+      [
+        "Placenta previa",
+        "Placenta accreta",
+        "Cord prolapse",
+        "Placental abruption"
+      ],
+      3,
+      "Abruption is premature placental separation."
+    ],
+    "keyIdea": "Abruption may cause pain, uterine tenderness, bleeding and fetal compromise; bleeding can be concealed.",
+    "keyIdeaAr": "قد يسبب انفصال المشيمة ألماً وإيلام الرحم ونزفاً وتأثر الجنين؛ وقد يكون النزف مخفياً.",
+    "rationales": [
+      "Previa describes placental location near or over the cervical opening.",
+      "Accreta spectrum involves abnormal placental adherence or invasion.",
+      "Cord prolapse involves the umbilical cord descending ahead of or alongside the presenting part.",
+      "Abruption is premature placental separation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1063 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Placental abruption",
+        "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae",
+    "answerDistinction": [
+      "Painless bleeding suggests previa as a differential, but symptoms alone do not establish a diagnosis. Significant antepartum bleeding requires urgent assessment.",
+      "يشير النزف غير المؤلم إلى احتمال المشيمة المنزاحة، لكن الأعراض وحدها لا تثبت التشخيص. ويستلزم النزف المهم قبل الولادة تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2794",
+    "number": 2794,
+    "title": "Question 2794",
+    "topic": "maternity",
+    "question": [
+      "A patient with a previous cesarean birth is discussing a planned vaginal birth with her obstetric team. Which specific serious risk should be included in counseling?",
+      [
+        "Uterine scar rupture",
+        "Inevitable infertility",
+        "Guaranteed neonatal infection",
+        "Mandatory hysterectomy in every case"
+      ],
+      0,
+      "Uterine rupture is an uncommon but serious risk of labor after cesarean."
+    ],
+    "keyIdea": "Birth after cesarean requires individualized assessment of the prior uterine incision, obstetric history and emergency care availability.",
+    "keyIdeaAr": "تستلزم الولادة بعد القيصرية تقييماً فردياً لشق الرحم السابق والتاريخ التوليدي وتوفر الرعاية الطارئة.",
+    "rationales": [
+      "Uterine rupture is an uncommon but serious risk of labor after cesarean.",
+      "Infertility is not inevitable.",
+      "Neonatal infection is not guaranteed.",
+      "Hysterectomy is not routinely required."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1064 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCOG: Birth options after previous caesarean birth",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/birth-options-after-previous-caesarean-birth/"
+      }
+    ],
+    "reference": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/birth-options-after-previous-caesarean-birth/",
+    "answerDistinction": [
+      "A prior classical uterine incision or previous rupture may make planned vaginal birth inappropriate; a prior low transverse incision may permit it in selected patients.",
+      "قد يجعل الشق الرحمي الكلاسيكي السابق أو التمزق السابق الولادة المهبلية المخططة غير مناسبة؛ وقد يسمح الشق العرضي السفلي بها لدى مريضات مختارات."
+    ]
+  },
+  {
+    "id": "nf-2795",
+    "number": 2795,
+    "title": "Question 2795",
+    "topic": "maternity",
+    "question": [
+      "A stable patient is recovering after an uncomplicated cesarean birth. Which discharge teaching is appropriate?",
+      [
+        "Remain on strict bed rest until the incision heals",
+        "Take prescribed analgesia, mobilize gently as advised and keep the incision clean and dry",
+        "Ignore fever if the incision looks normal",
+        "Perform heavy lifting immediately"
+      ],
+      1,
+      "Pain control, safe mobilization and wound care support recovery."
+    ],
+    "keyIdea": "Postcesarean nursing education includes pain management, safe movement, wound care and warning signs.",
+    "keyIdeaAr": "يشمل التثقيف بعد القيصرية تدبير الألم والحركة الآمنة والعناية بالجرح وعلامات الإنذار.",
+    "rationales": [
+      "Prolonged immobility increases thromboembolic risk.",
+      "Pain control, safe mobilization and wound care support recovery.",
+      "Fever requires assessment for infection and other complications.",
+      "Heavy lifting may interfere with recovery."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1065 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Caesarean recovery",
+        "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/recovery/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/tests-and-treatments/caesarean-section/recovery/",
+    "answerDistinction": [
+      "If heavy bleeding, chest pain, dyspnea, fever or worsening wound symptoms develop, seek urgent or prompt clinical assessment as appropriate rather than relying on routine home care.",
+      "إذا ظهر نزف غزير أو ألم صدري أو ضيق نفس أو حمى أو تدهورت أعراض الجرح، فيلزم التقييم السريري العاجل أو السريع بحسب الحالة بدلاً من الاكتفاء بالرعاية المنزلية."
+    ]
+  },
+  {
+    "id": "nf-2796",
+    "number": 2796,
+    "title": "Question 2796",
+    "topic": "maternity",
+    "question": [
+      "During labor, the nurse notices meconium-stained amniotic fluid. What is the most appropriate interpretation?",
+      [
+        "It proves severe fetal hypoxia",
+        "It always requires immediate cesarean delivery",
+        "It is a risk finding that warrants assessment of the fetal heart rate and overall clinical context",
+        "It is always harmless and can be ignored"
+      ],
+      2,
+      "Meconium warrants consideration of fetal wellbeing and appropriate monitoring."
+    ],
+    "keyIdea": "Meconium can occur without hypoxia but may be associated with fetal compromise; assess the tracing and other risk factors.",
+    "keyIdeaAr": "قد يظهر العقي دون نقص الأكسجة لكنه قد يرتبط بتأثر الجنين؛ لذا يجب تقييم تخطيط القلب وعوامل الخطر الأخرى.",
+    "rationales": [
+      "Meconium alone does not establish hypoxia.",
+      "Delivery decisions depend on the clinical assessment.",
+      "Meconium warrants consideration of fetal wellbeing and appropriate monitoring.",
+      "It should not be ignored."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1068 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG229: Fetal monitoring in labour",
+        "url": "https://www.nice.org.uk/guidance/ng229/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng229/chapter/recommendations",
+    "answerDistinction": [
+      "An abnormal fetal heart rate or acute obstetric event changes the urgency. After birth, ineffective breathing requires neonatal resuscitation rather than routine suction solely for meconium.",
+      "يغير اضطراب قلب الجنين أو الحدث التوليدي الحاد درجة الاستعجال. وبعد الولادة يستلزم التنفس غير الفعال إنعاش الوليد لا الشفط الروتيني لمجرد وجود العقي."
+    ]
+  },
+  {
+    "id": "nf-2797",
+    "number": 2797,
+    "title": "Question 2797",
+    "topic": "maternity",
+    "question": [
+      "At 15 weeks' gestation a patient's repeated systolic blood pressure is above 200 mmHg. Which nursing response is appropriate?",
+      [
+        "Wait until 20 weeks to assess the pressure",
+        "Treat this as severe hypertension requiring immediate escalation and evaluate for chronic or secondary hypertension",
+        "Assume this is normal in early pregnancy",
+        "Diagnose gestational hypertension solely from gestational age"
+      ],
+      1,
+      "Hypertension before 20 weeks suggests pre-existing hypertension, but immediate management is essential."
+    ],
+    "keyIdea": "Timing helps classify pregnancy hypertension, but severe blood pressure always requires urgent action.",
+    "keyIdeaAr": "يساعد توقيت ظهور ارتفاع الضغط في تصنيفه أثناء الحمل، لكن ارتفاعه الشديد يستدعي التدخل العاجل دائماً.",
+    "rationales": [
+      "Severe hypertension requires urgent action at any gestation.",
+      "Hypertension before 20 weeks suggests pre-existing hypertension, but immediate management is essential.",
+      "This degree of elevation is not physiological.",
+      "Gestational hypertension typically begins after 20 weeks."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1080 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG133: Hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+    "answerDistinction": [
+      "Hypertension developing after 20 weeks may be gestational hypertension or preeclampsia; clinical and laboratory findings distinguish them. Severe readings must not wait for classification.",
+      "قد يكون ارتفاع الضغط بعد الأسبوع العشرين حملياً أو من مقدمات الارتعاج؛ وتفرق النتائج السريرية والمخبرية بينهما. ولا يجوز تأخير تدبير الضغط الشديد لحين التصنيف."
+    ]
+  },
+  {
+    "id": "nf-2798",
+    "number": 2798,
+    "title": "Question 2798",
+    "topic": "maternity",
+    "question": [
+      "A premenopausal patient has incidentally identified benign-appearing uterine fibroids and no symptoms. Which management approach is generally appropriate?",
+      [
+        "Emergency hysterectomy",
+        "Chemotherapy",
+        "Mandatory surgery regardless of findings",
+        "Observation with individualized clinical follow-up"
+      ],
+      3,
+      "Asymptomatic fibroids often require no active treatment."
+    ],
+    "keyIdea": "Fibroid treatment depends on symptoms, reproductive goals and clinical features, not diagnosis alone.",
+    "keyIdeaAr": "يعتمد علاج الأورام الليفية على الأعراض والأهداف الإنجابية والخصائص السريرية وليس التشخيص وحده.",
+    "rationales": [
+      "Surgery is not automatically indicated.",
+      "Chemotherapy is not a treatment for ordinary benign fibroids.",
+      "Treatment depends on symptoms, findings and patient preferences.",
+      "Asymptomatic fibroids often require no active treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1082 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Fibroids",
+        "url": "https://www.nhs.uk/conditions/fibroids/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/fibroids/",
+    "answerDistinction": [
+      "Heavy bleeding, anemia, pressure symptoms or concerning imaging changes warrant evaluation and possible treatment; asymptomatic findings do not automatically require intervention.",
+      "يستدعي النزف الغزير أو فقر الدم أو أعراض الضغط أو التغيرات المقلقة بالتصوير التقييم وربما العلاج؛ ولا تستوجب الموجودات دون أعراض التدخل تلقائياً."
+    ]
+  },
+  {
+    "id": "nf-2799",
+    "number": 2799,
+    "title": "Question 2799",
+    "topic": "maternity",
+    "question": [
+      "A breastfeeding mother asks when the lactational amenorrhea method (LAM) provides effective contraceptive protection. Which combination is required?",
+      [
+        "Less than six months postpartum, no return of menses, and fully or nearly fully breastfeeding",
+        "Any breastfeeding regardless of infant age",
+        "No menses even if breastfeeding has stopped",
+        "Breastfeeding once a day after menstruation resumes"
+      ],
+      0,
+      "All three LAM criteria must be met."
+    ],
+    "keyIdea": "LAM requires all three criteria; offer suitable alternative contraception when any criterion no longer applies.",
+    "keyIdeaAr": "تتطلب طريقة انقطاع الطمث الإرضاعي تحقق الشروط الثلاثة؛ ويجب عرض وسيلة بديلة مناسبة عند عدم تحقق أي شرط.",
+    "rationales": [
+      "All three LAM criteria must be met.",
+      "Breastfeeding alone does not ensure protection.",
+      "Amenorrhea alone is insufficient.",
+      "Infrequent feeding and resumed menses do not meet LAM criteria."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1086 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Lactational amenorrhea method",
+        "url": "https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html",
+    "answerDistinction": [
+      "Ovulation can precede the first postpartum period. LAM also does not prevent sexually transmitted infections.",
+      "قد تحدث الإباضة قبل أول دورة بعد الولادة، كما لا تحمي هذه الطريقة من العدوى المنقولة جنسياً."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
