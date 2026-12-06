@@ -30239,6 +30239,561 @@ const items=[
       "Physiotherapy often emphasizes mobility and movement, while speech and language therapy addresses communication and swallowing; roles overlap within a coordinated plan.",
       "يركز العلاج الطبيعي غالباً على الحركة والتنقل، ويعالج علاج النطق واللغة التواصل والبلع؛ وتتداخل الأدوار ضمن خطة منسقة."
     ]
+  },
+  {
+    "id": "nf-2865",
+    "number": 2865,
+    "title": "Question 2865",
+    "topic": "medical",
+    "question": [
+      "An adult with a chronic T4 spinal cord injury develops sudden severe hypertension, pounding headache and facial flushing. The spine is stable. What immediate action is appropriate while calling for help?",
+      [
+        "Lie the patient flat",
+        "Sit the patient upright, lower the legs if possible, and monitor blood pressure closely",
+        "Encourage vigorous exercise",
+        "Wait until the next routine observations"
+      ],
+      1,
+      "Upright positioning reduces blood pressure while urgent evaluation proceeds."
+    ],
+    "keyIdea": "Autonomic dysreflexia is a potentially dangerous hypertensive response to a stimulus below the spinal injury, commonly bladder distension.",
+    "keyIdeaAr": "فرط المنعكسات اللاإرادي استجابة خطيرة قد ترفع ضغط الدم بسبب محفز أسفل إصابة الحبل الشوكي، ومن أشيع الأسباب امتلاء المثانة.",
+    "rationales": [
+      "Lying flat may worsen the hypertension.",
+      "Upright positioning reduces blood pressure while urgent evaluation proceeds.",
+      "Exercise is not an emergency treatment.",
+      "Autonomic dysreflexia requires immediate action."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1385 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Spinal Cord Consortium: Autonomic dysreflexia",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152175/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152175/",
+    "answerDistinction": [
+      "After positioning, promptly check catheter patency and other triggers; persistent severe hypertension needs urgent protocol-directed treatment.",
+      "بعد تعديل الوضعية، افحص سالكية القسطرة والمحفزات الأخرى سريعاً؛ ويتطلب استمرار ارتفاع الضغط الشديد علاجاً عاجلاً وفق البروتوكول."
+    ]
+  },
+  {
+    "id": "nf-2866",
+    "number": 2866,
+    "title": "Question 2866",
+    "topic": "medical",
+    "question": [
+      "Following a head injury, a child develops clear nasal drainage suspicious for cerebrospinal fluid. Which action is most appropriate?",
+      [
+        "Use a bedside glucose strip to rule out a CSF leak",
+        "Insert a nasal pack deeply to stop the drainage",
+        "Urgently notify the trauma team and follow the prescribed diagnostic pathway for possible CSF leakage",
+        "Reassure the family that clear drainage excludes serious injury"
+      ],
+      2,
+      "A possible skull-base fracture or CSF leak warrants urgent evaluation."
+    ],
+    "keyIdea": "Possible traumatic CSF rhinorrhea requires urgent assessment; beta-2 transferrin testing of drainage can help confirm a cranial leak.",
+    "keyIdeaAr": "يتطلب احتمال تسرب السائل الدماغي الشوكي من الأنف بعد إصابة الرأس تقييماً عاجلاً؛ وقد يساعد فحص بيتا-2 ترانسفيرين في تأكيد التسرب.",
+    "rationales": [
+      "Glucose testing is unreliable for diagnosing a cranial CSF leak.",
+      "Blind nasal instrumentation may be unsafe after suspected skull-base injury.",
+      "A possible skull-base fracture or CSF leak warrants urgent evaluation.",
+      "Clear drainage can be a sign of significant injury."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1387 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ARUP Consult: CSF leak",
+        "url": "https://arupconsult.com/content/csf-leak-beta-2-transferrin"
+      }
+    ],
+    "reference": "https://arupconsult.com/content/csf-leak-beta-2-transferrin",
+    "answerDistinction": [
+      "Beta-2 transferrin testing does not replace emergency trauma assessment or indicated imaging; a negative result does not exclude every leak.",
+      "لا يغني فحص بيتا-2 ترانسفيرين عن تقييم الإصابات العاجل أو التصوير اللازم، ولا تستبعد النتيجة السلبية كل حالات التسرب."
+    ]
+  },
+  {
+    "id": "nf-2867",
+    "number": 2867,
+    "title": "Question 2867",
+    "topic": "maternity",
+    "question": [
+      "A healthy newborn has a flat blue-gray patch over the sacrum documented at birth. There is no swelling or tenderness. Which benign finding is most consistent with this appearance?",
+      [
+        "Congenital dermal melanocytosis",
+        "An infected umbilical stump",
+        "Neonatal jaundice",
+        "A pressure injury from prolonged immobilization"
+      ],
+      0,
+      "Congenital dermal melanocytosis commonly appears blue-gray over the lower back or buttocks."
+    ],
+    "keyIdea": "Congenital dermal melanocytosis is a benign pigmented birthmark; document its location and appearance to help distinguish it from bruising.",
+    "keyIdeaAr": "كثرة الخلايا الميلانينية الجلدية الخلقية وحمة صبغية حميدة؛ وثّق موقعها ومظهرها للمساعدة على تمييزها عن الكدمات.",
+    "rationales": [
+      "Congenital dermal melanocytosis commonly appears blue-gray over the lower back or buttocks.",
+      "Umbilical infection affects the cord area.",
+      "Jaundice causes yellow discoloration.",
+      "Pressure injuries have a different history and assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1396 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Birthmarks",
+        "url": "https://www.nhs.uk/Conditions/Birthmarks/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/Conditions/Birthmarks/",
+    "answerDistinction": [
+      "A newly appearing or unexplained bruise requires clinical assessment rather than assuming it is a birthmark.",
+      "تحتاج الكدمة حديثة الظهور أو غير المفسرة إلى تقييم سريري بدلاً من افتراض أنها وحمة."
+    ]
+  },
+  {
+    "id": "nf-2868",
+    "number": 2868,
+    "title": "Question 2868",
+    "topic": "maternity",
+    "question": [
+      "Two days after circumcision, a well newborn has a thin yellow film at the healing site without spreading redness, active bleeding or difficulty urinating. How should the nurse interpret this finding?",
+      [
+        "Definite bacterial infection",
+        "Normal healing tissue can have a thin yellow coating",
+        "An indication to scrub the site vigorously",
+        "Evidence of urinary obstruction"
+      ],
+      1,
+      "A yellow film can be part of normal healing."
+    ],
+    "keyIdea": "A thin yellow film may be normal after circumcision; assess the overall wound and the infant's condition.",
+    "keyIdeaAr": "قد تكون الطبقة الصفراء الرقيقة طبيعية بعد الختان؛ قيّم الجرح وحالة الرضيع بصورة شاملة.",
+    "rationales": [
+      "A thin coating alone does not establish infection.",
+      "A yellow film can be part of normal healing.",
+      "Scrubbing can disrupt healing tissue.",
+      "Normal urination argues against obstruction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1397 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Alberta Health: Infant circumcision aftercare",
+        "url": "https://myhealth.alberta.ca/health/AfterCareInformation/pages/conditions.aspx?hwid=ud3796"
+      }
+    ],
+    "reference": "https://myhealth.alberta.ca/health/AfterCareInformation/pages/conditions.aspx?hwid=ud3796",
+    "answerDistinction": [
+      "Spreading redness, fever, pus, persistent bleeding or inability to urinate requires prompt clinical assessment.",
+      "يستلزم الاحمرار المنتشر أو الحمى أو القيح أو النزف المستمر أو عدم القدرة على التبول تقييماً سريرياً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2869",
+    "number": 2869,
+    "title": "Question 2869",
+    "topic": "maternity",
+    "question": [
+      "The neonatal team decides that a preterm infant with a symptomatic patent ductus arteriosus needs pharmacologic closure. Which NSAID is generally preferred when appropriate?",
+      [
+        "Ibuprofen",
+        "Aspirin",
+        "Warfarin",
+        "Furosemide"
+      ],
+      0,
+      "Ibuprofen is generally preferred for pharmacologic PDA closure when indicated."
+    ],
+    "keyIdea": "Ibuprofen and indomethacin can promote ductal closure, but treatment is individualized and not all preterm PDAs need closure.",
+    "keyIdeaAr": "قد يساعد الإيبوبروفين والإندوميثاسين على إغلاق القناة الشريانية، لكن العلاج فردي ولا تحتاج كل قناة مفتوحة لدى الخدج إلى الإغلاق.",
+    "rationales": [
+      "Ibuprofen is generally preferred for pharmacologic PDA closure when indicated.",
+      "Aspirin is not standard therapy for neonatal PDA closure.",
+      "Warfarin is an anticoagulant, not a closure treatment.",
+      "Furosemide does not pharmacologically close the ductus."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1400 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Canadian Paediatric Society: PDA in preterm infants",
+        "url": "https://cps.ca/en/documents/position/patent-ductus-arteriosus"
+      }
+    ],
+    "reference": "https://cps.ca/en/documents/position/patent-ductus-arteriosus",
+    "answerDistinction": [
+      "Indomethacin is another option; acetaminophen may be considered in selected infants. Renal function, bleeding risk and other contraindications affect selection.",
+      "الإندوميثاسين خيار آخر، وقد يُستخدم الباراسيتامول في حالات مختارة. تؤثر وظائف الكلى وخطر النزف وموانع الاستعمال في اختيار العلاج."
+    ]
+  },
+  {
+    "id": "nf-2870",
+    "number": 2870,
+    "title": "Question 2870",
+    "topic": "maternity",
+    "question": [
+      "A mother breastfeeds her newborn at night and is becoming sleepy. Which advice best reduces sleep-related suffocation risk?",
+      [
+        "Leave the infant sleeping on the adult bed after feeding",
+        "Place the infant prone on a pillow",
+        "Return the infant to a separate, firm, flat sleep surface on their back before the caregiver sleeps",
+        "Use an inclined sleeper next to the bed"
+      ],
+      2,
+      "A separate flat surface with supine positioning is recommended."
+    ],
+    "keyIdea": "An awake caregiver may use a comfortable breastfeeding position, but sleeping infants need a separate, flat, firm surface and supine positioning.",
+    "keyIdeaAr": "يمكن لمقدم الرعاية المستيقظ اختيار وضعية رضاعة مريحة، لكن الرضيع النائم يحتاج إلى سطح منفصل ومستوٍ وصلب ووضعية الاستلقاء على الظهر.",
+    "rationales": [
+      "An adult bed is not a recommended infant sleep surface.",
+      "Prone sleeping and pillows increase risk.",
+      "A separate flat surface with supine positioning is recommended.",
+      "Inclined sleep surfaces are unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1402 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Safe infant sleep recommendations",
+        "url": "https://doi.org/10.1542/peds.2022-057990"
+      }
+    ],
+    "reference": "https://doi.org/10.1542/peds.2022-057990",
+    "answerDistinction": [
+      "If the caregiver falls asleep while feeding in bed, return the infant to their own sleep space as soon as the caregiver wakes; avoid feeding on sofas when sleepy.",
+      "إذا نام مقدم الرعاية أثناء الرضاعة في السرير، فأعد الرضيع إلى مكان نومه الخاص فور الاستيقاظ؛ وتجنب الرضاعة على الأريكة عند النعاس."
+    ]
+  },
+  {
+    "id": "nf-2871",
+    "number": 2871,
+    "title": "Question 2871",
+    "topic": "maternity",
+    "question": [
+      "Under the US HRSA newborn screening schedule, when is routine heel-prick blood spot screening generally collected in a healthy term newborn?",
+      [
+        "Immediately at conception",
+        "Between 24 and 48 hours after birth",
+        "At six months only",
+        "Only after clinical symptoms appear"
+      ],
+      1,
+      "HRSA recommends the routine 24–48-hour window."
+    ],
+    "keyIdea": "Newborn blood spot screening includes metabolic disorders such as phenylketonuria; early detection supports timely intervention.",
+    "keyIdeaAr": "يتضمن فحص بقعة دم حديثي الولادة اضطرابات استقلابية مثل بيلة الفينيل كيتون؛ ويساعد الكشف المبكر على التدخل في الوقت المناسب.",
+    "rationales": [
+      "Screening is performed after birth.",
+      "HRSA recommends the routine 24–48-hour window.",
+      "Waiting six months can delay detection.",
+      "Screening aims to identify conditions before symptoms develop."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1403 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "HRSA: Newborn screening process",
+        "url": "https://newbornscreening.hrsa.gov/newborn-screening-process"
+      }
+    ],
+    "reference": "https://newbornscreening.hrsa.gov/newborn-screening-process",
+    "answerDistinction": [
+      "Timing and repeat-sampling rules vary by national program, early discharge, prematurity and transfusion; follow the applicable local protocol.",
+      "يختلف توقيت الفحص وإعادته حسب البرنامج الوطني والخروج المبكر والخداج ونقل الدم؛ اتبع البروتوكول المحلي المعمول به."
+    ]
+  },
+  {
+    "id": "nf-2872",
+    "number": 2872,
+    "title": "Question 2872",
+    "topic": "maternity",
+    "question": [
+      "A newborn delivered after shoulder dystocia has noticeably reduced spontaneous movement of one arm. Which complication should the neonatal team assess for?",
+      [
+        "Neonatal brachial plexus palsy",
+        "Isolated congenital cataract",
+        "Physiologic jaundice as the cause of arm weakness",
+        "Umbilical hernia"
+      ],
+      0,
+      "Shoulder dystocia is a recognized risk factor for brachial plexus injury."
+    ],
+    "keyIdea": "Neonatal brachial plexus injury can present with asymmetric upper-limb movement after a difficult birth.",
+    "keyIdeaAr": "قد تظهر إصابة الضفيرة العضدية لدى حديث الولادة على شكل عدم تماثل حركة الطرفين العلويين بعد ولادة عسيرة.",
+    "rationales": [
+      "Shoulder dystocia is a recognized risk factor for brachial plexus injury.",
+      "Cataracts do not explain focal arm weakness.",
+      "Physiologic jaundice does not cause isolated arm weakness.",
+      "An umbilical hernia does not explain this finding."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1408 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Canadian Paediatric Society: Neonatal brachial plexus palsy",
+        "url": "https://cps.ca/en/documents/position/neonatal-brachial-plexus-palsy"
+      }
+    ],
+    "reference": "https://cps.ca/en/documents/position/neonatal-brachial-plexus-palsy",
+    "answerDistinction": [
+      "Clavicle or humeral fracture can also reduce movement because of pain; perform a focused assessment rather than assuming every asymmetric arm is nerve injury.",
+      "قد يقلل كسر الترقوة أو العضد الحركة بسبب الألم؛ أجرِ تقييماً مركزاً بدلاً من افتراض أن كل عدم تماثل سببه إصابة عصبية."
+    ]
+  },
+  {
+    "id": "nf-2873",
+    "number": 2873,
+    "title": "Question 2873",
+    "topic": "maternity",
+    "question": [
+      "A newborn develops gonococcal ophthalmia neonatorum. Which complication can occur without prompt treatment?",
+      [
+        "Permanent visual impairment or blindness",
+        "Physiologic weight loss",
+        "Uncomplicated umbilical separation",
+        "Normal closure of the fontanelle"
+      ],
+      0,
+      "Severe gonococcal eye infection can damage the cornea and cause blindness."
+    ],
+    "keyIdea": "Gonococcal ophthalmia is an urgent neonatal infection because of the risk of rapid corneal damage.",
+    "keyIdeaAr": "الرمد السيلاني عند حديثي الولادة عدوى عاجلة بسبب خطر التلف السريع للقرنية.",
+    "rationales": [
+      "Severe gonococcal eye infection can damage the cornea and cause blindness.",
+      "Normal weight changes are unrelated.",
+      "Cord separation is unrelated.",
+      "Fontanelle closure is unrelated."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1410 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Gonococcal infections among neonates",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm"
+      }
+    ],
+    "reference": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm",
+    "answerDistinction": [
+      "Other causes of neonatal conjunctivitis need appropriate testing and treatment; ocular prophylaxis does not replace treatment of established infection.",
+      "تحتاج الأسباب الأخرى لالتهاب ملتحمة حديثي الولادة إلى الفحوص والعلاج الملائمين؛ ولا تغني الوقاية العينية عن علاج العدوى القائمة."
+    ]
+  },
+  {
+    "id": "nf-2874",
+    "number": 2874,
+    "title": "Question 2874",
+    "topic": "maternity",
+    "question": [
+      "A preterm infant develops new abdominal distension, feeding intolerance and bloody stool. Which condition requires urgent evaluation?",
+      [
+        "Normal feeding adaptation only",
+        "Necrotizing enterocolitis",
+        "Uncomplicated cradle cap",
+        "Physiologic peripheral cyanosis"
+      ],
+      1,
+      "These are recognized findings of NEC."
+    ],
+    "keyIdea": "NEC can cause intestinal inflammation and necrosis, particularly in preterm infants; early recognition is essential.",
+    "keyIdeaAr": "قد يسبب التهاب الأمعاء والقولون الناخر التهاباً ونخراً معوياً، خاصة لدى الخدج؛ والكشف المبكر ضروري.",
+    "rationales": [
+      "The combination of gastrointestinal findings is concerning.",
+      "These are recognized findings of NEC.",
+      "Cradle cap does not cause bowel symptoms.",
+      "Peripheral cyanosis does not account for these findings."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1418 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Necrotizing enterocolitis",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/necrotizing-enterocolitis"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/necrotizing-enterocolitis",
+    "answerDistinction": [
+      "Suspected NEC requires prompt neonatal escalation and cessation of enteral feeding under the emergency care pathway; no single symptom is diagnostic.",
+      "يستلزم الاشتباه في المرض تصعيداً سريعاً لفريق حديثي الولادة وإيقاف التغذية المعوية وفق مسار الرعاية العاجل؛ ولا يكفي عرض واحد للتشخيص."
+    ]
+  },
+  {
+    "id": "nf-2875",
+    "number": 2875,
+    "title": "Question 2875",
+    "topic": "maternity",
+    "question": [
+      "For a healthy term infant with effective breastfeeding and appropriate growth, which general feeding recommendation aligns with WHO guidance?",
+      [
+        "Offer plain water daily from birth",
+        "Introduce complementary foods at one month",
+        "Exclusively breastfeed for about six months, then introduce appropriate complementary foods while continuing breastfeeding",
+        "Stop breast milk at six weeks"
+      ],
+      2,
+      "WHO recommends exclusive breastfeeding for the first six months."
+    ],
+    "keyIdea": "Exclusive breastfeeding supports growth and health during the first six months; complementary feeding is introduced around six months.",
+    "keyIdeaAr": "تدعم الرضاعة الطبيعية الحصرية النمو والصحة خلال الأشهر الستة الأولى، وتبدأ الأغذية التكميلية عند نحو ستة أشهر.",
+    "rationales": [
+      "Routine additional water is not recommended for exclusively breastfed young infants.",
+      "One month is too early for routine complementary feeding.",
+      "WHO recommends exclusive breastfeeding for the first six months.",
+      "There is no routine need to stop at six weeks."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1419 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Infant and young child feeding",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding/"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding/",
+    "answerDistinction": [
+      "Prescribed vitamin or mineral supplements may still be needed; poor growth, inadequate intake or medical conditions require an individualized feeding plan.",
+      "قد تبقى المكملات الموصوفة من الفيتامينات أو المعادن ضرورية؛ ويتطلب ضعف النمو أو عدم كفاية المدخول أو الحالات الطبية خطة تغذية فردية."
+    ]
+  },
+  {
+    "id": "nf-2876",
+    "number": 2876,
+    "title": "Question 2876",
+    "topic": "maternity",
+    "question": [
+      "A thriving infant occasionally spits up small amounts of milk and has no red-flag symptoms. Which sleep-position advice is appropriate?",
+      [
+        "Raise the head of the crib",
+        "Use a wedge to keep the infant on the side",
+        "Place the infant flat on their back on a firm sleep surface",
+        "Place the infant prone for all naps"
+      ],
+      2,
+      "Supine sleeping on a flat surface remains recommended even with reflux."
+    ],
+    "keyIdea": "Uncomplicated infant reflux does not change the standard safe-sleep recommendation.",
+    "keyIdeaAr": "لا يغير الارتجاع غير المصحوب بمضاعفات لدى الرضع توصيات النوم الآمن المعتادة.",
+    "rationales": [
+      "An inclined sleep surface is not recommended.",
+      "Wedges and side sleeping can increase sleep-related risk.",
+      "Supine sleeping on a flat surface remains recommended even with reflux.",
+      "Prone sleeping increases sleep-related risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1422 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Safe infant sleep",
+        "url": "https://doi.org/10.1542/peds.2022-057990"
+      }
+    ],
+    "reference": "https://doi.org/10.1542/peds.2022-057990",
+    "answerDistinction": [
+      "Bilious or bloody vomiting, poor growth, respiratory distress or forceful recurrent vomiting warrants medical assessment instead of reassurance alone.",
+      "يتطلب القيء الصفراوي أو الدموي أو ضعف النمو أو الضيق التنفسي أو القيء القذفي المتكرر تقييماً طبياً بدلاً من الاكتفاء بالطمأنة."
+    ]
+  },
+  {
+    "id": "nf-2877",
+    "number": 2877,
+    "title": "Question 2877",
+    "topic": "maternity",
+    "question": [
+      "A neonate required extensive small-intestinal resection for necrotizing enterocolitis. Which long-term complication is the team particularly concerned about?",
+      [
+        "Short bowel syndrome with impaired nutrient absorption",
+        "Congenital color blindness",
+        "Increased intestinal absorptive surface",
+        "Physiologic cord separation"
+      ],
+      0,
+      "Loss of substantial functional bowel can lead to intestinal failure and malabsorption."
+    ],
+    "keyIdea": "Short bowel syndrome is a recognized complication after extensive intestinal resection for NEC.",
+    "keyIdeaAr": "متلازمة الأمعاء القصيرة من المضاعفات المعروفة بعد استئصال جزء كبير من الأمعاء بسبب التهاب الأمعاء والقولون الناخر.",
+    "rationales": [
+      "Loss of substantial functional bowel can lead to intestinal failure and malabsorption.",
+      "Color blindness is unrelated.",
+      "Resection reduces rather than increases absorptive surface.",
+      "Cord separation is unrelated."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1426 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Necrotizing enterocolitis",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/necrotizing-enterocolitis"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/necrotizing-enterocolitis",
+    "answerDistinction": [
+      "Risk depends on remaining bowel length and function; it is not inevitable after every NEC operation.",
+      "يعتمد الخطر على طول الأمعاء المتبقية ووظيفتها؛ ولا تحدث المتلازمة بالضرورة بعد كل عملية."
+    ]
+  },
+  {
+    "id": "nf-2878",
+    "number": 2878,
+    "title": "Question 2878",
+    "topic": "maternity",
+    "question": [
+      "A healthy term newborn is 48 hours old and has lost 5% of birth weight. Feeding assessment, hydration and output are reassuring. What is the appropriate nursing approach?",
+      [
+        "Diagnose severe dehydration based on weight alone",
+        "Support ongoing feeding and monitor weight, intake and output",
+        "Withhold all feeds until birth weight returns",
+        "Start plain water supplementation routinely"
+      ],
+      1,
+      "Early weight loss may be physiologic when the overall assessment is reassuring."
+    ],
+    "keyIdea": "Newborn weight trends must be interpreted with age, feeding effectiveness, hydration, output and clinical condition.",
+    "keyIdeaAr": "يجب تفسير تغير وزن حديث الولادة مع العمر وكفاءة التغذية والإماهة والإخراج والحالة السريرية.",
+    "rationales": [
+      "Five percent loss alone does not establish severe dehydration.",
+      "Early weight loss may be physiologic when the overall assessment is reassuring.",
+      "Withholding feeds can worsen intake.",
+      "Routine plain water is inappropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1428 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: First office visit 3–5 days",
+        "url": "https://www.aap.org/en/patient-care/newborn-infant-and-early-childhood-nutrition/newborn-and-infant-health-assessment-and-promotion/first-office-visit-3-5-days/"
+      }
+    ],
+    "reference": "https://www.aap.org/en/patient-care/newborn-infant-and-early-childhood-nutrition/newborn-and-infant-health-assessment-and-promotion/first-office-visit-3-5-days/",
+    "answerDistinction": [
+      "Loss exceeding 10% of birth weight requires further evaluation; poor intake, dehydration or jaundice may require assessment even with a smaller loss.",
+      "يتطلب فقدان أكثر من 10% من وزن الولادة تقييماً إضافياً؛ وقد يستدعي ضعف المدخول أو الجفاف أو اليرقان التقييم حتى مع فقدان أقل."
+    ]
+  },
+  {
+    "id": "nf-2879",
+    "number": 2879,
+    "title": "Question 2879",
+    "topic": "maternity",
+    "question": [
+      "A newborn has confirmed congenital cytomegalovirus infection and passes the initial hearing screen. Which follow-up should the nurse reinforce?",
+      [
+        "No further hearing assessment is needed",
+        "Regular hearing follow-up according to the specialist plan",
+        "Avoid all routine developmental assessment",
+        "Repeat hearing tests only in adulthood"
+      ],
+      1,
+      "Regular follow-up can identify delayed or progressive hearing loss."
+    ],
+    "keyIdea": "Congenital CMV can cause delayed-onset or progressive hearing loss even when the newborn hearing screen is normal.",
+    "keyIdeaAr": "قد تسبب عدوى الفيروس المضخم للخلايا الخلقية فقدان سمع متأخراً أو مترقياً حتى عندما يكون فحص السمع الأولي طبيعياً.",
+    "rationales": [
+      "Hearing loss may develop later.",
+      "Regular follow-up can identify delayed or progressive hearing loss.",
+      "Developmental surveillance remains important.",
+      "Waiting until adulthood may delay intervention."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1429 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Congenital CMV and hearing loss",
+        "url": "https://www.cdc.gov/cytomegalovirus/congenital-infection/hearing-loss.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/cytomegalovirus/congenital-infection/hearing-loss.html",
+    "answerDistinction": [
+      "Other congenital infections may have different follow-up requirements; tailor surveillance to the diagnosis and specialist recommendations.",
+      "قد تتطلب العدوى الخلقية الأخرى متابعة مختلفة؛ خصص المراقبة وفق التشخيص وتوصيات الفريق المختص."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
