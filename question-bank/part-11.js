@@ -34785,6 +34785,310 @@ const items=[
       "Comfort measures do not substitute for prescribed analgesia or evaluation of persistent pain, bleeding or difficulty urinating.",
       "لا تحل وسائل الراحة محل تسكين الألم الموصوف أو تقييم الألم المستمر أو النزف أو صعوبة التبول."
     ]
+  },
+  {
+    "id": "nf-2987",
+    "number": 2987,
+    "title": "Question 2987",
+    "topic": "maternity",
+    "question": [
+      "A parent of a healthy term newborn asks whether a full bath is necessary every day. Which advice is appropriate?",
+      [
+        "A full bath is compulsory twice daily",
+        "Two or three baths weekly may be sufficient, with gentle cleaning as needed between baths",
+        "Avoid all washing until six months",
+        "Scrub the skin daily with antiseptic"
+      ],
+      1,
+      "A flexible bathing schedule with routine hygiene is appropriate."
+    ],
+    "keyIdea": "A healthy newborn does not need a full daily bath. Adjust frequency to skin condition, family preference and clinical advice.",
+    "keyIdeaAr": "لا يحتاج حديث الولادة السليم إلى حمام كامل يومياً. عدّل عدد مرات الاستحمام حسب حالة الجلد وتفضيل الأسرة والإرشادات السريرية.",
+    "rationales": [
+      "Frequent baths are not mandatory.",
+      "A flexible bathing schedule with routine hygiene is appropriate.",
+      "Routine gentle cleaning is still necessary.",
+      "Routine antiseptic scrubbing can irritate delicate skin."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1436 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Bathing your baby",
+        "url": "https://www.nhs.uk/best-start-in-life/baby/baby-basics/caring-for-your-baby/bathing-your-baby/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/best-start-in-life/baby/baby-basics/caring-for-your-baby/bathing-your-baby/",
+    "answerDistinction": [
+      "The first bath after birth has separate timing and thermal precautions. Never leave an infant unattended in water.",
+      "للحمام الأول بعد الولادة توقيت واحتياطات حرارية خاصة. لا تترك الرضيع وحده في الماء مطلقاً."
+    ]
+  },
+  {
+    "id": "nf-2988",
+    "number": 2988,
+    "title": "Question 2988",
+    "topic": "maternity",
+    "question": [
+      "A newborn has poor feeding and fewer wet diapers than expected. How should the nurse assess possible dehydration?",
+      [
+        "Use abdominal skin turgor as the only criterion",
+        "Exclude dehydration if the skin appears normal",
+        "Assess feeding, weight trend, urine output, mucous membranes and overall perfusion",
+        "Wait until the next routine visit regardless of symptoms"
+      ],
+      2,
+      "Multiple findings and the weight trend guide assessment."
+    ],
+    "keyIdea": "Assess neonatal hydration using multiple findings, not skin turgor alone. Consider the age-specific expected weight and urine trends.",
+    "keyIdeaAr": "قيّم إماهة حديث الولادة باستخدام عدة مؤشرات وليس مرونة الجلد وحدها. راع تغير الوزن وإدرار البول المتوقعين حسب العمر.",
+    "rationales": [
+      "Skin turgor alone is insufficient.",
+      "Normal-appearing skin does not rule out dehydration.",
+      "Multiple findings and the weight trend guide assessment.",
+      "Reduced feeding and output warrant timely assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1438 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Clinical correlates of dehydration",
+        "url": "https://www.merckmanuals.com/en-ca/professional/multimedia/table/clinical-correlates-of-dehydration"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/en-ca/professional/multimedia/table/clinical-correlates-of-dehydration",
+    "answerDistinction": [
+      "An unwell or lethargic newborn or one with poor perfusion needs urgent evaluation; significant dehydration may occur without striking skin changes.",
+      "يحتاج حديث الولادة المعتل أو الخامل أو ضعيف التروية إلى تقييم عاجل؛ فقد يحدث جفاف مهم دون تغيرات جلدية واضحة."
+    ]
+  },
+  {
+    "id": "nf-2989",
+    "number": 2989,
+    "title": "Question 2989",
+    "topic": "maternity",
+    "question": [
+      "Which activity is appropriate for visual interaction with an awake, comfortable newborn?",
+      [
+        "Hold a caregiver's face about 20–30 cm away during calm interaction",
+        "Use a bright flashing light close to the eyes",
+        "Force the newborn to track distant small print",
+        "Avoid all face-to-face contact until three months"
+      ],
+      0,
+      "Newborns see nearby faces relatively well."
+    ],
+    "keyIdea": "Newborns focus best at short distances; nearby faces and simple visual patterns are appropriate for calm interaction.",
+    "keyIdeaAr": "يركز حديث الولادة بصورة أفضل على المسافات القصيرة؛ وتناسب الوجوه القريبة والأنماط البصرية البسيطة التفاعل الهادئ.",
+    "rationales": [
+      "Newborns see nearby faces relatively well.",
+      "Intense flashing light is unnecessary.",
+      "Newborn visual acuity is immature.",
+      "Gentle face-to-face interaction is appropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1439 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Newborn behavior and senses",
+        "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/How-Your-Newborn-Behaves.aspx"
+      }
+    ],
+    "reference": "https://www.healthychildren.org/English/ages-stages/baby/Pages/How-Your-Newborn-Behaves.aspx",
+    "answerDistinction": [
+      "Visual interaction is not a treatment for impaired vision. Abnormal red reflex or other suspected visual problems need clinical assessment.",
+      "التفاعل البصري ليس علاجاً لضعف البصر. يستلزم منعكس العين الأحمر غير الطبيعي أو الاشتباه بمشكلات بصرية أخرى تقييماً سريرياً."
+    ]
+  },
+  {
+    "id": "nf-2990",
+    "number": 2990,
+    "title": "Question 2990",
+    "topic": "maternity",
+    "question": [
+      "Which statement correctly describes fetal lung and liver function before birth?",
+      [
+        "Both organs are entirely inactive",
+        "The fetal lungs provide all oxygen directly from air",
+        "The fetal liver has no metabolic or hematologic functions",
+        "Placental gas exchange supplies oxygen while lungs develop and the fetal liver performs important functions"
+      ],
+      3,
+      "This distinguishes placental gas exchange from organ development and function."
+    ],
+    "keyIdea": "The fetal lungs are not ventilated with air, but they develop actively. The liver contributes to fetal physiology, including erythropoietin production.",
+    "keyIdeaAr": "لا تُهوّى رئتا الجنين بالهواء لكنهما تنموان بنشاط. ويسهم الكبد في وظائف الجنين ومنها إنتاج الإريثروبويتين.",
+    "rationales": [
+      "Both organs develop and have physiological roles.",
+      "The placenta provides gas exchange before birth.",
+      "The fetal liver has important functions including roles in blood cell production.",
+      "This distinguishes placental gas exchange from organ development and function."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1441 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Perinatal physiology",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/perinatal-physiology/perinatal-physiology"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/perinatal-physiology/perinatal-physiology",
+    "answerDistinction": [
+      "Fetal circulation bypasses much pulmonary blood flow; this is not equivalent to nonfunctioning organs.",
+      "تتجاوز الدورة الدموية الجنينية جزءاً كبيراً من تدفق الدم الرئوي، وهذا لا يعني أن الأعضاء عديمة الوظيفة."
+    ]
+  },
+  {
+    "id": "nf-2991",
+    "number": 2991,
+    "title": "Question 2991",
+    "topic": "maternity",
+    "question": [
+      "A healthy term newborn has been assessed and has a bilirubin pattern consistent with physiologic jaundice. When is jaundice commonly most noticeable during the early postnatal period?",
+      [
+        "Only during the first hour after birth",
+        "Around the third to fifth day",
+        "Only after five weeks of age",
+        "Always at exactly 24 hours"
+      ],
+      1,
+      "Physiologic jaundice often peaks during the first several days."
+    ],
+    "keyIdea": "Physiologic jaundice in term newborns generally becomes apparent after 24 hours and is often most noticeable around days three to five.",
+    "keyIdeaAr": "يظهر اليرقان الفيزيولوجي لدى حديثي الولادة مكتملي الحمل عادة بعد 24 ساعة ويكون أوضح غالباً بين اليوم الثالث والخامس.",
+    "rationales": [
+      "Jaundice in the first 24 hours requires urgent assessment.",
+      "Physiologic jaundice often peaks during the first several days.",
+      "This is not the typical early physiologic pattern.",
+      "Timing varies between infants."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1447 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Jaundice in babies",
+        "url": "https://www.nhs.uk/conditions/jaundice-in-babies/"
+      },
+      {
+        "label": "Cambridge University Hospitals: Jaundice in newborn babies",
+        "url": "https://www.cuh.nhs.uk/patient-information/jaundice-in-newborn-babies-/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/jaundice-in-babies/",
+    "answerDistinction": [
+      "Timing alone cannot establish that jaundice is physiologic. Use bilirubin measurement, age in hours, gestation and risk factors; early or prolonged jaundice needs appropriate assessment.",
+      "لا يكفي التوقيت وحده لإثبات أن اليرقان فيزيولوجي. استخدم قياس البيليروبين والعمر بالساعات وعمر الحمل وعوامل الخطر؛ ويحتاج اليرقان المبكر أو المطول إلى تقييم مناسب."
+    ]
+  },
+  {
+    "id": "nf-2992",
+    "number": 2992,
+    "title": "Question 2992",
+    "topic": "maternity",
+    "question": [
+      "A nurse demonstrates gentle face washing for a healthy newborn. Which technique is appropriate when cleaning around the eyes?",
+      [
+        "Clean both eyes using the same piece of cotton",
+        "Wipe from the outer corner toward the nose with soap",
+        "Use a fresh piece of clean damp cotton for each eye and wipe gently from the nose outward",
+        "Apply antiseptic into each eye"
+      ],
+      2,
+      "Gentle cleaning from the inner corner outward with separate material is appropriate."
+    ],
+    "keyIdea": "During routine newborn washing, gently clean around the eyes and face first, using clean water and separate material for each eye.",
+    "keyIdeaAr": "عند غسل حديث الولادة روتينياً نظف محيط العينين والوجه أولاً بلطف باستخدام ماء نظيف وقطعة منفصلة لكل عين.",
+    "rationales": [
+      "Separate clean material reduces transfer between eyes.",
+      "Soap and the stated direction are inappropriate for routine eye cleaning.",
+      "Gentle cleaning from the inner corner outward with separate material is appropriate.",
+      "Routine antiseptic instillation is inappropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1451 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Washing and bathing your baby",
+        "url": "https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/",
+    "answerDistinction": [
+      "Purulent discharge, redness or swelling may indicate infection and requires assessment rather than routine cleaning alone.",
+      "قد تشير الإفرازات القيحية أو الاحمرار أو التورم إلى عدوى وتتطلب تقييماً بدلاً من الاكتفاء بالتنظيف الروتيني."
+    ]
+  },
+  {
+    "id": "nf-2993",
+    "number": 2993,
+    "title": "Question 2993",
+    "topic": "maternity",
+    "question": [
+      "A newborn is crying but has reassuring breathing, temperature and examination findings. The nurse has checked feeding needs and diaper comfort. Which intervention is appropriate?",
+      [
+        "Shake the newborn gently to stop crying",
+        "Ignore all continued crying",
+        "Give an unprescribed sedative",
+        "Hold and gently rock the newborn while observing the response"
+      ],
+      3,
+      "Gentle soothing is appropriate when immediate concerns have been assessed."
+    ],
+    "keyIdea": "Respond to crying with assessment of needs and safe comfort measures. Persistent unusual crying may be a sign of illness.",
+    "keyIdeaAr": "استجب للبكاء بتقييم الاحتياجات وتقديم وسائل راحة آمنة. قد يدل البكاء غير المعتاد المستمر على مرض.",
+    "rationales": [
+      "Never shake an infant.",
+      "Continued or unusual crying needs reassessment.",
+      "Unprescribed sedation is unsafe.",
+      "Gentle soothing is appropriate when immediate concerns have been assessed."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1464 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Soothing a crying baby",
+        "url": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+    "answerDistinction": [
+      "If crying is inconsolable or accompanied by fever, poor feeding, lethargy or breathing difficulty, seek prompt medical assessment. An overwhelmed caregiver can place the baby safely in the cot and take a brief break.",
+      "إذا تعذر تهدئة البكاء أو ترافق مع الحمى أو ضعف الرضاعة أو الخمول أو صعوبة التنفس فاطلب تقييماً طبياً سريعاً. يمكن لمقدم الرعاية المرهق وضع الرضيع بأمان في سريره وأخذ استراحة قصيرة."
+    ]
+  },
+  {
+    "id": "nf-2994",
+    "number": 2994,
+    "title": "Question 2994",
+    "topic": "maternity",
+    "question": [
+      "A seven-day-old newborn feels unusually warm. Which initial nursing action is appropriate?",
+      [
+        "Measure the temperature using an appropriate technique, assess clinical status and arrange urgent review if fever is confirmed or illness is suspected",
+        "Assume the temperature is due to blankets and discharge without assessment",
+        "Give an unprescribed antipyretic before checking the temperature",
+        "Use an ice bath"
+      ],
+      0,
+      "Objective temperature assessment and clinical evaluation guide urgent management."
+    ],
+    "keyIdea": "Confirm temperature and assess the newborn promptly. A temperature of 38°C or higher in an infant under three months requires urgent medical assessment.",
+    "keyIdeaAr": "أكد درجة الحرارة وقيّم حديث الولادة سريعاً. تستدعي حرارة 38 درجة مئوية أو أكثر لدى رضيع دون ثلاثة أشهر تقييماً طبياً عاجلاً.",
+    "rationales": [
+      "Objective temperature assessment and clinical evaluation guide urgent management.",
+      "Environmental overheating is possible but cannot be assumed.",
+      "Medication must not delay evaluation of a potentially serious neonatal illness.",
+      "Aggressive cooling is inappropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1467 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Taking a baby's temperature",
+        "url": "https://www.nhs.uk/baby/health/how-to-take-your-babys-temperature/"
+      },
+      {
+        "label": "NICE NG194: Postnatal care",
+        "url": "https://www.nice.org.uk/guidance/ng194/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/health/how-to-take-your-babys-temperature/",
+    "answerDistinction": [
+      "Assess environmental factors without assuming they explain the temperature. An unwell newborn requires urgent evaluation even without fever.",
+      "قيّم العوامل البيئية دون افتراض أنها تفسر الحرارة. يحتاج حديث الولادة المعتل إلى تقييم عاجل حتى دون حمى."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
