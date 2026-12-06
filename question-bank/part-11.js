@@ -34333,6 +34333,154 @@ const items=[
       "Do not generalize this interaction to all statins or drugs. Check the specific product information; report unexplained muscle pain, weakness or dark urine promptly.",
       "لا تعمم هذا التداخل على جميع أدوية الستاتين أو الأدوية الأخرى. تحقق من معلومات المستحضر المحدد وأبلغ سريعاً عن ألم عضلي أو ضعف أو بول داكن غير مفسر."
     ]
+  },
+  {
+    "id": "nf-2975",
+    "number": 2975,
+    "title": "Question 2975",
+    "topic": "medical",
+    "question": [
+      "An adult has an ischemic stroke caused by a clot that formed at an atherosclerotic plaque in a cerebral artery. Which mechanism is described?",
+      [
+        "Cerebral arterial thrombosis",
+        "Subarachnoid hemorrhage",
+        "Cardiac embolism traveling from the atrium",
+        "Rupture of a cerebral aneurysm"
+      ],
+      0,
+      "A clot forms locally at the diseased arterial site."
+    ],
+    "keyIdea": "Local arterial thrombosis can occur at an atherosclerotic plaque and obstruct cerebral blood flow.",
+    "keyIdeaAr": "قد تتشكل خثرة موضعية عند لويحة تصلب الشرايين وتسد تدفق الدم إلى الدماغ.",
+    "rationales": [
+      "A clot forms locally at the diseased arterial site.",
+      "Subarachnoid hemorrhage is bleeding into the subarachnoid space.",
+      "A cardiac embolus originates in the heart and travels to the brain.",
+      "A ruptured aneurysm causes bleeding rather than local arterial thrombosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1348 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "American Stroke Association: Ischemic stroke",
+        "url": "https://www.stroke.org/en/about-stroke/types-of-stroke/ischemic-stroke-clots"
+      }
+    ],
+    "reference": "https://www.stroke.org/en/about-stroke/types-of-stroke/ischemic-stroke-clots",
+    "answerDistinction": [
+      "If the clot originates elsewhere and travels to the brain, the mechanism is embolism. Not all ischemic strokes are caused by large-artery atherosclerosis.",
+      "إذا تشكلت الخثرة في مكان آخر وانتقلت إلى الدماغ فالآلية صمية. لا تنتج جميع السكتات الإقفارية عن تصلب الشرايين الكبيرة."
+    ]
+  },
+  {
+    "id": "nf-2976",
+    "number": 2976,
+    "title": "Question 2976",
+    "topic": "medical",
+    "question": [
+      "During a home visit, a nurse finds an adult who was previously alert but suddenly became disoriented. Which action takes priority?",
+      [
+        "Wait for the next scheduled home visit",
+        "Arrange emergency medical assessment and check immediate safety, vital signs and glucose if feasible without delaying help",
+        "Ask only about recent medication changes",
+        "Assume the patient is developing dementia"
+      ],
+      1,
+      "Sudden confusion requires urgent assessment for potentially reversible or life-threatening conditions."
+    ],
+    "keyIdea": "Sudden confusion may reflect stroke, hypoglycemia, infection or another acute illness. Escalate urgently rather than attributing it to medication or aging.",
+    "keyIdeaAr": "قد يعكس الارتباك المفاجئ سكتة دماغية أو نقص سكر الدم أو عدوى أو مرضاً حاداً آخر. اطلب تقييماً عاجلاً بدلاً من نسبته إلى الدواء أو التقدم في العمر.",
+    "rationales": [
+      "Waiting may delay treatment of a serious acute cause.",
+      "Sudden confusion requires urgent assessment for potentially reversible or life-threatening conditions.",
+      "Medication history is useful but does not replace emergency assessment.",
+      "Dementia usually has a more gradual course; an acute change needs evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1353 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Sudden confusion",
+        "url": "https://www.nhs.uk/symptoms/confusion/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/symptoms/confusion/",
+    "answerDistinction": [
+      "Review medications and baseline cognition while arranging help. New focal neurological deficits require a stroke emergency response; do not delay for history taking.",
+      "راجع الأدوية والحالة الإدراكية المعتادة بالتزامن مع طلب المساعدة. تستدعي العلامات العصبية البؤرية الجديدة استجابة طارئة للسكتة دون تأخير لأخذ التاريخ المرضي."
+    ]
+  },
+  {
+    "id": "nf-2977",
+    "number": 2977,
+    "title": "Question 2977",
+    "topic": "medical",
+    "question": [
+      "A patient is scheduled for a test that records electrical responses from the brain to a visual stimulus to assess optic nerve and post-retinal visual pathway function. Which test is planned?",
+      [
+        "Electromyography",
+        "Pure-tone audiometry",
+        "Visual evoked potentials (VEP)",
+        "Routine spirometry"
+      ],
+      2,
+      "VEP records visual stimulus-evoked brain responses."
+    ],
+    "keyIdea": "Visual evoked potentials assess conduction along the visual pathway, including the optic nerve.",
+    "keyIdeaAr": "تقيّم الجهود البصرية المحرَّضة التوصيل عبر المسار البصري بما فيه العصب البصري.",
+    "rationales": [
+      "Electromyography assesses muscle electrical activity.",
+      "Audiometry assesses hearing.",
+      "VEP records visual stimulus-evoked brain responses.",
+      "Spirometry measures lung function."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1352 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ISCEV standard for clinical VEP (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12436483/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12436483/",
+    "answerDistinction": [
+      "Electroretinography primarily assesses retinal function; VEP assesses responses along the visual pathway to the brain. Interpret results with the clinical and ophthalmic findings.",
+      "يقيس تخطيط كهربائية الشبكية وظيفة الشبكية أساساً، أما الجهود البصرية المحرَّضة فتقيّم استجابة المسار البصري إلى الدماغ. تُفسر النتائج مع الموجودات السريرية والعينية."
+    ]
+  },
+  {
+    "id": "nf-2978",
+    "number": 2978,
+    "title": "Question 2978",
+    "topic": "medical",
+    "question": [
+      "Which finding is not expected in a normal adult cerebrospinal fluid sample collected without blood contamination?",
+      [
+        "Glucose",
+        "A small amount of protein",
+        "A very low mononuclear white cell count",
+        "Red blood cells"
+      ],
+      3,
+      "Red blood cells are not expected in normal uncontaminated CSF."
+    ],
+    "keyIdea": "Normal adult CSF contains glucose, low protein and usually zero to five white cells per microliter, but no red cells.",
+    "keyIdeaAr": "يحتوي السائل الدماغي الشوكي الطبيعي لدى البالغ على الغلوكوز وكمية قليلة من البروتين وعادة صفر إلى خمس كريات بيضاء لكل ميكرولتر، دون كريات حمراء.",
+    "rationales": [
+      "Glucose is normally present in CSF.",
+      "CSF normally contains a low concentration of protein.",
+      "A small number of mononuclear white cells can be normal.",
+      "Red blood cells are not expected in normal uncontaminated CSF."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1375 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: CSF collection",
+        "url": "https://medlineplus.gov/ency/article/003428.htm"
+      }
+    ],
+    "reference": "https://medlineplus.gov/ency/article/003428.htm",
+    "answerDistinction": [
+      "Red cells may result from a traumatic lumbar puncture or intracranial bleeding. Do not diagnose the cause from the red cell count alone; interpret with the clinical findings and laboratory results.",
+      "قد تنتج الكريات الحمراء عن بزل قطني رضّي أو نزف داخل القحف. لا تحدد السبب من عدد الكريات الحمراء وحده بل اربطه بالموجودات السريرية والمخبرية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
