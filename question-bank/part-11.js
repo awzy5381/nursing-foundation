@@ -33273,6 +33273,561 @@ const items=[
       "An infected obstructed collecting system requires urgent drainage and infection management rather than routine immediate definitive stone fragmentation.",
       "يتطلب انسداد الجهاز الجامع المصحوب بعدوى تصريفاً عاجلاً وعلاج العدوى بدلاً من التفتيت النهائي الروتيني الفوري."
     ]
+  },
+  {
+    "id": "nf-2947",
+    "number": 2947,
+    "title": "Question 2947",
+    "topic": "medical",
+    "question": [
+      "An adult with impaired kidney function has a markedly elevated serum magnesium concentration. Which findings should the nurse monitor especially closely?",
+      [
+        "Hair loss and nail color",
+        "Deep tendon reflexes, respiratory rate, blood pressure and cardiac rhythm",
+        "Visual acuity only",
+        "Bowel sounds alone"
+      ],
+      1,
+      "Excess magnesium can depress neuromuscular function, respiration and cardiovascular function."
+    ],
+    "keyIdea": "Hypermagnesemia can cause reduced reflexes, hypotension, respiratory depression and cardiac conduction abnormalities.",
+    "keyIdeaAr": "قد يسبب فرط مغنيسيوم الدم نقص المنعكسات وانخفاض الضغط وتثبيط التنفس واضطرابات التوصيل القلبي.",
+    "rationales": [
+      "Hair and nail changes are not the immediate toxicity concern.",
+      "Excess magnesium can depress neuromuscular function, respiration and cardiovascular function.",
+      "Visual acuity alone does not assess magnesium toxicity.",
+      "Bowel assessment alone would miss life-threatening effects."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1733 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Hypermagnesemia",
+        "url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypermagnesemia"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypermagnesemia",
+    "answerDistinction": [
+      "Unlike hypomagnesemia, severe excess magnesium often depresses reflexes. Respiratory depression or hemodynamic instability requires urgent escalation.",
+      "بخلاف نقص المغنيسيوم، غالباً ما يثبط فرط المغنيسيوم الشديد المنعكسات. يستلزم تثبيط التنفس أو عدم استقرار الدورة الدموية تصعيداً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2948",
+    "number": 2948,
+    "title": "Question 2948",
+    "topic": "medical",
+    "question": [
+      "Before an adult's first hemodialysis session, which baseline assessment is most useful for identifying immediate fluid and hemodynamic risks?",
+      [
+        "Hair and nail examination only",
+        "A routine dietary questionnaire instead of vital signs",
+        "Blood pressure, heart rate, respiratory status, weight and signs of fluid overload",
+        "Visual acuity alone"
+      ],
+      2,
+      "Baseline vital signs, weight and fluid status help identify risk and guide prescribed dialysis."
+    ],
+    "keyIdea": "Assess baseline volume status and vital signs before hemodialysis and communicate abnormalities to the dialysis team.",
+    "keyIdeaAr": "قيّم حالة السوائل والعلامات الحيوية قبل الغسيل الدموي وأبلغ فريق الغسيل بأي خلل.",
+    "rationales": [
+      "This does not assess hemodynamic risk.",
+      "Dietary history does not replace baseline observations.",
+      "Baseline vital signs, weight and fluid status help identify risk and guide prescribed dialysis.",
+      "Vision assessment does not establish fluid or circulatory status."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1737 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK: Hemodialysis",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis",
+    "answerDistinction": [
+      "Severe breathlessness, hypotension or altered consciousness requires immediate assessment rather than proceeding routinely. Baseline neurologic findings also matter during initial dialysis.",
+      "تستلزم صعوبة التنفس الشديدة أو انخفاض الضغط أو تغير الوعي تقييماً فورياً بدلاً من المتابعة الروتينية. وتهم الحالة العصبية الأساسية أيضاً عند بدء الغسيل."
+    ]
+  },
+  {
+    "id": "nf-2949",
+    "number": 2949,
+    "title": "Question 2949",
+    "topic": "medical",
+    "question": [
+      "A child develops periorbital edema and hypertension after a recent streptococcal infection. Which urine appearance can support suspected nephritic syndrome?",
+      [
+        "Tea- or cola-colored urine",
+        "Milky urine is always present",
+        "Bright green urine",
+        "Completely colorless urine is diagnostic"
+      ],
+      0,
+      "Glomerular hematuria can produce tea- or cola-colored urine."
+    ],
+    "keyIdea": "Nephritic syndrome involves glomerular inflammation, commonly with hematuria and sometimes hypertension, edema and reduced filtration.",
+    "keyIdeaAr": "تتضمن المتلازمة الالتهابية الكلوية التهاب الكبيبات وغالباً بيلة دموية، وقد تترافق مع ارتفاع الضغط والوذمة وانخفاض الترشيح.",
+    "rationales": [
+      "Glomerular hematuria can produce tea- or cola-colored urine.",
+      "Milky urine is not a defining nephritic feature.",
+      "Green urine is not characteristic of nephritic syndrome.",
+      "Colorless urine is not diagnostic."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1739 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Hematuria",
+        "url": "https://www.merckmanuals.com/professional/nephrology/symptoms-of-nephrologic-disorders/hematuria"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/nephrology/symptoms-of-nephrologic-disorders/hematuria",
+    "answerDistinction": [
+      "Nephrotic syndrome is characterized by heavy proteinuria rather than hematuria as its defining feature. Dark urine alone cannot establish a diagnosis.",
+      "تتميز المتلازمة النفروزية بالبيلة البروتينية الشديدة لا البيلة الدموية كعلامة أساسية. لا يكفي لون البول الداكن وحده للتشخيص."
+    ]
+  },
+  {
+    "id": "nf-2950",
+    "number": 2950,
+    "title": "Question 2950",
+    "topic": "medical",
+    "question": [
+      "Which pain pattern is most typical of acute ureteral colic due to a stone?",
+      [
+        "Painless generalized swelling",
+        "Mild constant itching over the abdomen",
+        "Isolated chronic shoulder stiffness",
+        "Severe flank pain that may come in waves and radiate toward the groin"
+      ],
+      3,
+      "Ureteral obstruction can cause severe fluctuating flank pain radiating toward the groin."
+    ],
+    "keyIdea": "Ureteral colic is commonly severe, fluctuating pain related to urinary tract obstruction.",
+    "keyIdeaAr": "المغص الحالبي ألم شديد متذبذب غالباً يرتبط بانسداد المسالك البولية.",
+    "rationales": [
+      "Swelling without pain is not typical of ureteral colic.",
+      "Itching is not the characteristic pain pattern.",
+      "Shoulder stiffness does not suggest a ureteral stone.",
+      "Ureteral obstruction can cause severe fluctuating flank pain radiating toward the groin."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1740 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK: Kidney stone symptoms",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes",
+    "answerDistinction": [
+      "Fever, chills, anuria or systemic illness with suspected obstruction requires urgent evaluation; pain alone does not establish a stone diagnosis.",
+      "تستلزم الحمى أو القشعريرة أو انقطاع البول أو المرض الجهازي مع اشتباه الانسداد تقييماً عاجلاً؛ ولا يكفي الألم وحده لتشخيص الحصاة."
+    ]
+  },
+  {
+    "id": "nf-2951",
+    "number": 2951,
+    "title": "Question 2951",
+    "topic": "nutrition",
+    "question": [
+      "A stable adult on maintenance hemodialysis is reviewing a prescribed renal meal plan. Which principle is appropriate?",
+      [
+        "Avoid all protein indefinitely",
+        "Eat adequate protein while individualizing sodium, potassium, phosphorus and fluid intake",
+        "Eat unlimited high-potassium foods regardless of laboratory results",
+        "Use salt substitutes containing potassium without checking the label"
+      ],
+      1,
+      "Protein intake and electrolyte and fluid limits should be planned with the renal dietitian."
+    ],
+    "keyIdea": "Dialysis nutrition differs from some nondialysis CKD diets because adequate protein is important alongside individualized electrolyte and fluid management.",
+    "keyIdeaAr": "تختلف تغذية مرضى الغسيل عن بعض حميات القصور الكلوي قبل الغسيل لأن توفير البروتين الكافي مهم مع ضبط الشوارد والسوائل بصورة فردية.",
+    "rationales": [
+      "Hemodialysis patients generally need adequate protein.",
+      "Protein intake and electrolyte and fluid limits should be planned with the renal dietitian.",
+      "Hyperkalemia may be dangerous; potassium advice depends on laboratory results.",
+      "Potassium-containing salt substitutes may increase potassium intake."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1748 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK: Eating and nutrition for hemodialysis",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis/eating-nutrition"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis/eating-nutrition",
+    "answerDistinction": [
+      "Nondialysis CKD may require a different protein target. Foods such as chicken and fish may fit the plan depending on portions, processing and laboratory results.",
+      "قد يتطلب القصور الكلوي قبل الغسيل هدفاً مختلفاً للبروتين. يمكن أن يناسب الدجاج والسمك الخطة حسب الكمية والتصنيع ونتائج التحاليل."
+    ]
+  },
+  {
+    "id": "nf-2952",
+    "number": 2952,
+    "title": "Question 2952",
+    "topic": "fundamentals",
+    "question": [
+      "A catheter drainage bag contains 50 mL at 20:00 and 100 mL at 22:00. The bag was not emptied and no urine was lost between readings. What urine volume was produced during the two-hour interval?",
+      [
+        "150 mL",
+        "100 mL",
+        "50 mL",
+        "25 mL"
+      ],
+      2,
+      "Subtract the starting volume from the final volume: 100 − 50 = 50 mL."
+    ],
+    "keyIdea": "For cumulative readings without intervening emptying, interval output equals the final volume minus the starting volume.",
+    "keyIdeaAr": "عند استخدام قراءات تراكمية دون تفريغ الكيس، يساوي إدرار الفترة الحجم النهائي مطروحاً منه الحجم الابتدائي.",
+    "rationales": [
+      "Adding cumulative readings double-counts the starting volume.",
+      "The final total includes urine present before 20:00.",
+      "Subtract the starting volume from the final volume: 100 − 50 = 50 mL.",
+      "25 mL is the hourly average, not the two-hour total."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1749 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG148: Urine output monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "answerDistinction": [
+      "If asked for the hourly average, divide 50 mL by two hours to obtain 25 mL/hour. Weight and duration are needed to interpret oliguria criteria.",
+      "إذا طُلب المتوسط في الساعة، اقسم 50 مل على ساعتين لتحصل على 25 مل/ساعة. يلزم معرفة الوزن والمدة لتفسير معايير قلة البول."
+    ]
+  },
+  {
+    "id": "nf-2953",
+    "number": 2953,
+    "title": "Question 2953",
+    "topic": "respiratory",
+    "question": [
+      "An intubated adult meets the Berlin diagnostic criteria for ARDS, has PEEP of 8 cm H₂O and a PaO₂/FiO₂ ratio of 150 mmHg. How is oxygenation severity classified under the Berlin definition?",
+      [
+        "Moderate ARDS",
+        "Mild ARDS",
+        "Severe ARDS",
+        "Normal oxygenation"
+      ],
+      0,
+      "The moderate range is greater than 100 through 200 mmHg with the required positive pressure."
+    ],
+    "keyIdea": "For Berlin ARDS in this ventilated setting, P/F 150 lies in the moderate category.",
+    "keyIdeaAr": "وفق تعريف برلين لدى هذا المريض الخاضع للتهوية، تقع نسبة الأكسجة 150 ضمن الفئة المتوسطة.",
+    "rationales": [
+      "The moderate range is greater than 100 through 200 mmHg with the required positive pressure.",
+      "Mild ARDS is greater than 200 through 300 mmHg.",
+      "Severe ARDS is 100 mmHg or below.",
+      "A ratio of 150 is substantially impaired."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1759 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ARDS Definition Task Force: Berlin definition",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22797452/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/22797452/",
+    "answerDistinction": [
+      "A ratio of 90 would indicate severe ARDS and 250 mild ARDS if all relevant criteria are met. The P/F ratio alone does not diagnose ARDS; newer global criteria also address nonintubated patients.",
+      "تشير نسبة 90 إلى المتلازمة الشديدة و250 إلى الخفيفة إذا تحققت المعايير الأخرى. لا تكفي نسبة الأكسجة وحدها للتشخيص؛ ويشمل التعريف العالمي الأحدث أيضاً المرضى غير المنببين."
+    ]
+  },
+  {
+    "id": "nf-2954",
+    "number": 2954,
+    "title": "Question 2954",
+    "topic": "respiratory",
+    "question": [
+      "During respiratory assessment, the nurse observes repeated cycles of progressively deeper breathing, then progressively shallower breathing, followed by apnea. What is this pattern called?",
+      [
+        "Kussmaul respiration",
+        "Normal eupnea",
+        "Isolated tachypnea",
+        "Cheyne–Stokes respiration"
+      ],
+      3,
+      "Cheyne–Stokes breathing consists of waxing and waning ventilation with apneic pauses."
+    ],
+    "keyIdea": "Cheyne–Stokes respiration is a repeating crescendo–decrescendo ventilatory pattern interrupted by apnea.",
+    "keyIdeaAr": "تنفس تشاين ستوكس نمط متكرر يتزايد ثم يتناقص فيه عمق التهوية تتخلله فترات انقطاع التنفس.",
+    "rationales": [
+      "Kussmaul breathing is sustained deep breathing rather than cyclic waxing and waning with apnea.",
+      "Normal breathing does not have this recurring apnea pattern.",
+      "Tachypnea describes an increased rate, not the specific cycle.",
+      "Cheyne–Stokes breathing consists of waxing and waning ventilation with apneic pauses."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1760 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Central sleep apnea",
+        "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/sleep-apnea/central-sleep-apnea-csa"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pulmonary-disorders/sleep-apnea/central-sleep-apnea-csa",
+    "answerDistinction": [
+      "Sustained deep breathing in metabolic acidosis suggests Kussmaul respiration. New apnea or altered consciousness requires prompt assessment regardless of the pattern name.",
+      "يشير التنفس العميق المستمر في الحماض الاستقلابي إلى تنفس كوسماول. ويستلزم انقطاع النفس الجديد أو تغير الوعي تقييماً سريعاً مهما كان اسم النمط."
+    ]
+  },
+  {
+    "id": "nf-2955",
+    "number": 2955,
+    "title": "Question 2955",
+    "topic": "respiratory",
+    "question": [
+      "An adult has several weeks of cough, weight loss and night sweats. A chest radiograph shows upper-lobe cavitation. Which diagnosis should the nurse recognize as an important possibility requiring infection-control precautions and further testing?",
+      [
+        "Uncomplicated seasonal allergic rhinitis",
+        "Pulmonary tuberculosis",
+        "Isolated iron-deficiency anemia",
+        "Simple tension headache"
+      ],
+      1,
+      "The symptom and imaging combination raises concern for pulmonary TB."
+    ],
+    "keyIdea": "Chronic constitutional symptoms and upper-lobe cavitation raise suspicion for pulmonary TB but require microbiological evaluation.",
+    "keyIdeaAr": "تثير الأعراض العامة المزمنة والتجاويف في الفص العلوي اشتباه السل الرئوي، لكنها تتطلب تقييماً ميكروبيولوجياً.",
+    "rationales": [
+      "Allergic rhinitis does not explain cavitary lung lesions.",
+      "The symptom and imaging combination raises concern for pulmonary TB.",
+      "Iron deficiency does not explain cavitation.",
+      "Tension headache does not explain pulmonary findings."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1762 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Clinical and laboratory diagnosis of TB",
+        "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+    "answerDistinction": [
+      "Cavitation can have other causes, including bacterial or fungal infection and malignancy. Use airborne precautions when infectious pulmonary TB is suspected; imaging alone does not confirm TB.",
+      "قد تنجم التجاويف عن أسباب أخرى مثل العدوى البكتيرية أو الفطرية والأورام. استخدم احتياطات الانتقال الهوائي عند الاشتباه بالسل الرئوي المعدي؛ لا يؤكد التصوير وحده التشخيص."
+    ]
+  },
+  {
+    "id": "nf-2956",
+    "number": 2956,
+    "title": "Question 2956",
+    "topic": "respiratory",
+    "question": [
+      "A child with cystic fibrosis has recurrent pulmonary infections. Which underlying respiratory abnormality contributes most directly to this problem?",
+      [
+        "Excessively thin secretions with increased clearance",
+        "Absent red blood cells in the lungs",
+        "Thick, sticky secretions that impair airway clearance",
+        "Complete absence of airway mucus"
+      ],
+      2,
+      "Abnormal ion and water transport results in dehydrated mucus and impaired clearance."
+    ],
+    "keyIdea": "CFTR dysfunction contributes to thick airway secretions, impaired clearance and recurrent infection.",
+    "keyIdeaAr": "يسهم خلل بروتين CFTR في زيادة سماكة إفرازات المجرى الهوائي وضعف تصريفها وتكرر العدوى.",
+    "rationales": [
+      "CF causes impaired rather than enhanced mucus clearance.",
+      "Red blood cell absence is not the primary CF airway mechanism.",
+      "Abnormal ion and water transport results in dehydrated mucus and impaired clearance.",
+      "CF involves abnormal thick mucus rather than absent mucus."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1767 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS England: Cystic fibrosis toolkit",
+        "url": "https://www.england.nhs.uk/long-read/rightcare-cystic-fibrosis-toolkit/"
+      }
+    ],
+    "reference": "https://www.england.nhs.uk/long-read/rightcare-cystic-fibrosis-toolkit/",
+    "answerDistinction": [
+      "Pancreatic insufficiency is another manifestation and may require enzymes with meals; airway infections require a separate respiratory treatment plan.",
+      "قصور البنكرياس مظهر آخر وقد يتطلب إنزيمات مع الوجبات؛ أما عدوى المجرى الهوائي فتحتاج خطة علاج تنفسية منفصلة."
+    ]
+  },
+  {
+    "id": "nf-2957",
+    "number": 2957,
+    "title": "Question 2957",
+    "topic": "respiratory",
+    "question": [
+      "During a preoperative interview, an adult reports loud habitual snoring, witnessed pauses in breathing during sleep and daytime sleepiness. Which condition should the nurse flag for anesthetic assessment?",
+      [
+        "Obstructive sleep apnea",
+        "Acute appendicitis",
+        "Nephrotic syndrome",
+        "Uncomplicated ankle sprain"
+      ],
+      0,
+      "These symptoms raise suspicion of obstructive sleep apnea and are relevant to perioperative risk."
+    ],
+    "keyIdea": "Snoring, observed apneas and daytime sleepiness are important clues to OSA and should be communicated during preoperative assessment.",
+    "keyIdeaAr": "الشخير وانقطاع النفس الملحوظ والنعاس النهاري دلائل مهمة على انقطاع النفس الانسدادي أثناء النوم ويجب إبلاغها في تقييم ما قبل الجراحة.",
+    "rationales": [
+      "These symptoms raise suspicion of obstructive sleep apnea and are relevant to perioperative risk.",
+      "Appendicitis does not explain the sleep symptoms.",
+      "Nephrotic syndrome is not the typical explanation for witnessed apnea.",
+      "An ankle sprain does not explain this pattern."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1777 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG202: OSAHS",
+        "url": "https://www.nice.org.uk/guidance/NG202/chapter/1-obstructive-sleep-apnoeahypopnoea-syndrome"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/NG202/chapter/1-obstructive-sleep-apnoeahypopnoea-syndrome",
+    "answerDistinction": [
+      "Symptoms suggest but do not confirm OSA. Formal assessment and appropriate sleep testing may be needed; anesthetic planning depends on individual risk.",
+      "تشير الأعراض إلى المرض لكنها لا تؤكده. قد يلزم تقييم رسمي وفحص نوم مناسب؛ وتعتمد خطة التخدير على الخطر الفردي."
+    ]
+  },
+  {
+    "id": "nf-2958",
+    "number": 2958,
+    "title": "Question 2958",
+    "topic": "respiratory",
+    "question": [
+      "A patient with a pleural drain has new swelling around the insertion site that crackles on palpation. Which term describes air in the subcutaneous tissues?",
+      [
+        "Pleural effusion",
+        "Pitting edema",
+        "Hemothorax",
+        "Subcutaneous emphysema"
+      ],
+      3,
+      "Subcutaneous air may produce palpable crepitus."
+    ],
+    "keyIdea": "Subcutaneous emphysema describes air in tissue beneath the skin; new or increasing crepitus after drain insertion requires assessment.",
+    "keyIdeaAr": "النفاخ تحت الجلد هو وجود الهواء في الأنسجة تحت الجلد؛ ويستلزم ظهور الفرقعة أو زيادتها بعد إدخال المصرف تقييماً.",
+    "rationales": [
+      "Pleural effusion is fluid in the pleural space.",
+      "Pitting edema is interstitial fluid producing an indentation.",
+      "Hemothorax is blood in the pleural cavity.",
+      "Subcutaneous air may produce palpable crepitus."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1783 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "BTS: Clinical statement on pleural procedures",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+      }
+    ],
+    "reference": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+    "answerDistinction": [
+      "A small stable area may be monitored under the care plan, but rapid spread, respiratory compromise or suspected drain malfunction needs urgent escalation.",
+      "قد تُراقب منطقة صغيرة مستقرة وفق خطة الرعاية، لكن الانتشار السريع أو تدهور التنفس أو اشتباه خلل المصرف يستلزم تصعيداً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2959",
+    "number": 2959,
+    "title": "Question 2959",
+    "topic": "respiratory",
+    "question": [
+      "After prescribed inhaled salbutamol, an adult with asthma develops a new rapid heart rate. Which nursing action is appropriate?",
+      [
+        "Assume all tachycardia is harmless without assessment",
+        "Assess symptoms, heart rate and rhythm, respiratory response and clinical stability; escalate persistent or concerning findings",
+        "Give additional salbutamol solely to lower the heart rate",
+        "Stop all asthma treatment permanently"
+      ],
+      1,
+      "Assessment distinguishes a transient effect from serious problems requiring intervention."
+    ],
+    "keyIdea": "Beta₂ agonists such as salbutamol can cause tachycardia; interpret it with the patient's overall condition and response to treatment.",
+    "keyIdeaAr": "قد تسبب ناهضات بيتا 2 مثل السالبوتامول تسرع القلب؛ فسّر ذلك مع الحالة العامة للمريض والاستجابة للعلاج.",
+    "rationales": [
+      "Tachycardia may be medication-related but also signal deterioration or arrhythmia.",
+      "Assessment distinguishes a transient effect from serious problems requiring intervention.",
+      "Salbutamol can increase heart rate rather than lower it.",
+      "Permanent discontinuation without clinical review is inappropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1790 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Salbutamol side effects",
+        "url": "https://www.nhs.uk/medicines/salbutamol-inhaler/side-effects-of-salbutamol-inhalers/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/medicines/salbutamol-inhaler/side-effects-of-salbutamol-inhalers/",
+    "answerDistinction": [
+      "A brief mild increase may resolve, but sustained irregular tachycardia, chest pain, hypotension or worsening breathing requires prompt assessment. Repeated high doses may also lower potassium.",
+      "قد يزول ارتفاع بسيط عابر، لكن التسرع المستمر غير المنتظم أو ألم الصدر أو انخفاض الضغط أو تدهور التنفس يستلزم تقييماً سريعاً. وقد تخفض الجرعات العالية المتكررة البوتاسيوم."
+    ]
+  },
+  {
+    "id": "nf-2960",
+    "number": 2960,
+    "title": "Question 2960",
+    "topic": "respiratory",
+    "question": [
+      "A child with well-controlled asthma wants to join classmates in recreational cycling. What should the nurse teach the family?",
+      [
+        "Avoid all physical activity indefinitely",
+        "Participate without an asthma action plan even if exercise causes symptoms",
+        "Encourage regular activity with the prescribed asthma plan and seek review if symptoms limit exercise",
+        "Take unprescribed extra medication before every activity"
+      ],
+      2,
+      "Encourage activity with appropriate symptom management and follow-up."
+    ],
+    "keyIdea": "Children with controlled asthma should generally be encouraged to stay active with an individualized management plan.",
+    "keyIdeaAr": "يُشجَّع الأطفال المصابون بالربو المضبوط عموماً على النشاط البدني مع خطة تدبير فردية.",
+    "rationales": [
+      "Regular physical activity is beneficial when asthma is appropriately managed.",
+      "The child should have a safe, individualized action plan.",
+      "Encourage activity with appropriate symptom management and follow-up.",
+      "Medication use should follow the prescribed plan."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1795 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Asthma",
+        "url": "https://www.nhs.uk/conditions/asthma/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/asthma/",
+    "answerDistinction": [
+      "During an acute exacerbation, stop activity and follow the emergency action plan. Recurrent exercise symptoms warrant reassessment of asthma control.",
+      "أوقف النشاط أثناء النوبة الحادة واتبع خطة الطوارئ. تستدعي الأعراض المتكررة مع التمرين إعادة تقييم السيطرة على الربو."
+    ]
+  },
+  {
+    "id": "nf-2961",
+    "number": 2961,
+    "title": "Question 2961",
+    "topic": "respiratory",
+    "question": [
+      "A patient with a pleural drain for pneumothorax has an accidental disconnection between the drain and collection system. What is the priority nursing response?",
+      [
+        "Assess breathing immediately, summon assistance and promptly restore an appropriate sterile closed drainage system according to the local emergency procedure",
+        "Leave the patient unattended while waiting for routine rounds",
+        "Keep the drain clamped indefinitely even with an ongoing air leak",
+        "Push the existing chest tube farther into the chest"
+      ],
+      0,
+      "Patient assessment and rapid restoration of safe drainage are priorities; the method depends on equipment and protocol."
+    ],
+    "keyIdea": "Accidental disconnection is a drainage-system emergency requiring immediate patient assessment, assistance and restoration of a safe one-way drainage system.",
+    "keyIdeaAr": "يعد انفصال المصرف العرضي حالة طارئة تتطلب تقييماً فورياً للمريض وطلب المساعدة وإعادة نظام تصريف آمن أحادي الاتجاه.",
+    "rationales": [
+      "Patient assessment and rapid restoration of safe drainage are priorities; the method depends on equipment and protocol.",
+      "Delay can allow deterioration and air entry.",
+      "Prolonged clamping can precipitate tension pneumothorax, especially with an air leak or positive pressure ventilation.",
+      "Blind advancement of a drain is unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1798 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NSW Agency for Clinical Innovation: Pleural drain troubleshooting",
+        "url": "https://aci.health.nsw.gov.au/networks/respiratory/resources/pleural-drains-in-adults/section-3-management/trouble-shooting"
+      }
+    ],
+    "reference": "https://aci.health.nsw.gov.au/networks/respiratory/resources/pleural-drains-in-adults/section-3-management/trouble-shooting",
+    "answerDistinction": [
+      "A drain disconnected from its system differs from a drain pulled out of the chest. Do not blindly reinsert a dislodged drain; follow the emergency protocol and urgently escalate respiratory deterioration.",
+      "يختلف انفصال المصرف عن جهاز التصريف عن خروجه من الصدر. لا تعد إدخال المصرف المنزوع عشوائياً؛ اتبع بروتوكول الطوارئ وصعّد فوراً عند تدهور التنفس."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
