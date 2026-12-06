@@ -23912,6 +23912,1153 @@ const items=[
       "If the anomaly has a known nongenetic cause, counseling and preventive planning may differ; diagnostic review is still useful.",
       "إذا كان للتشوه سبب غير وراثي معروف فقد تختلف المشورة والتخطيط الوقائي؛ وتظل مراجعة التشخيص مفيدة."
     ]
+  },
+  {
+    "id": "nf-2694",
+    "number": 2694,
+    "title": "Question 2694",
+    "topic": "maternity",
+    "question": [
+      "A pregnant inpatient recently experienced significant vaginal bleeding and has not yet been cleared for independent ambulation. She asks to use the bathroom. What should the nurse do?",
+      [
+        "Allow unassisted walking without assessment",
+        "Prescribe strict bed rest for the remainder of pregnancy",
+        "Reassess bleeding, vital signs and mobility safety, and provide assisted toileting or a bedpan as indicated",
+        "Restrict all fluids to prevent urination"
+      ],
+      2,
+      "Reassessment and appropriate assistance reduce the risk of falls or collapse."
+    ],
+    "keyIdea": "Individualize activity after bleeding according to stability, obstetric assessment and instructions.",
+    "keyIdeaAr": "خصص النشاط بعد النزف وفق الاستقرار والتقييم التوليدي والتعليمات.",
+    "rationales": [
+      "Unassisted walking may be unsafe after blood loss.",
+      "Prolonged routine bed rest has potential harms and is not universally indicated.",
+      "Reassessment and appropriate assistance reduce the risk of falls or collapse.",
+      "Fluid restriction does not address mobility safety."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 885 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Ongoing heavy bleeding or instability requires emergency management rather than routine toileting.",
+      "يتطلب النزف الشديد المستمر أو عدم الاستقرار تدبيراً طارئاً بدلاً من المساعدة الروتينية على استخدام المرحاض."
+    ]
+  },
+  {
+    "id": "nf-2695",
+    "number": 2695,
+    "title": "Question 2695",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient with low BMI, nutritional difficulties and distress about an unintended pregnancy asks about her options. What is the appropriate initial nursing response?",
+      [
+        "Dismiss the concerns because the patient already has children",
+        "Make a reproductive decision on the patient's behalf",
+        "Promise a procedure without assessing clinical or legal eligibility",
+        "Provide nonjudgmental support, assess immediate medical and psychosocial needs and facilitate appropriate counseling"
+      ],
+      3,
+      "Supportive assessment respects the patient's needs and informs appropriate referral."
+    ],
+    "keyIdea": "Assess nutritional status, emotional safety and patient preferences while arranging appropriate care.",
+    "keyIdeaAr": "قيّم الحالة الغذائية والسلامة النفسية وتفضيلات المريضة مع ترتيب الرعاية المناسبة.",
+    "rationales": [
+      "Previous pregnancies do not invalidate distress.",
+      "The nurse should not substitute personal choices.",
+      "Procedural eligibility requires appropriate clinical and legal assessment.",
+      "Supportive assessment respects the patient's needs and informs appropriate referral."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 886 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Severe malnutrition, dehydration, acute bleeding or a safety crisis requires urgent assessment alongside counseling.",
+      "يتطلب سوء التغذية الشديد أو الجفاف أو النزف الحاد أو أزمة السلامة تقييماً عاجلاً إلى جانب المشورة."
+    ]
+  },
+  {
+    "id": "nf-2696",
+    "number": 2696,
+    "title": "Question 2696",
+    "topic": "maternity",
+    "question": [
+      "Which food choice should a pregnant patient avoid because of the risk of foodborne infection such as listeriosis?",
+      [
+        "Soft cheese made with unpasteurized milk",
+        "Pasteurized milk stored safely",
+        "Thoroughly cooked eggs",
+        "Washed fruit prepared hygienically"
+      ],
+      0,
+      "Unpasteurized dairy can transmit Listeria and other pathogens."
+    ],
+    "keyIdea": "Food safety in pregnancy includes avoiding unpasteurized products and using appropriate cooking and storage.",
+    "keyIdeaAr": "تشمل سلامة الغذاء في الحمل تجنب المنتجات غير المبسترة والطهي والتخزين المناسبين.",
+    "rationales": [
+      "Unpasteurized dairy can transmit Listeria and other pathogens.",
+      "Pasteurization reduces microbial risk.",
+      "Thorough cooking reduces infection risk.",
+      "Appropriate washing and handling reduce risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 887 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC Listeria prevention",
+        "url": "https://www.cdc.gov/listeria/prevention/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/listeria/prevention/index.html",
+    "answerDistinction": [
+      "Even pasteurized products can become contaminated; follow specific recalls and safe handling recommendations.",
+      "حتى المنتجات المبسترة قد تتلوث؛ اتبع إرشادات الاستدعاء والتعامل الآمن المحددة."
+    ]
+  },
+  {
+    "id": "nf-2697",
+    "number": 2697,
+    "title": "Question 2697",
+    "topic": "maternity",
+    "question": [
+      "A patient with mild early-pregnancy nausea tolerates fluids and has no dehydration or concerning symptoms. Which dietary measure may help?",
+      [
+        "Fast for the entire day",
+        "Eat small frequent meals and try a dry cracker before rising if tolerated",
+        "Eat large greasy meals immediately on waking",
+        "Avoid all oral fluids"
+      ],
+      1,
+      "Small meals and tolerated bland foods may reduce nausea."
+    ],
+    "keyIdea": "Individualize dietary measures and offer appropriate treatment when symptoms persist.",
+    "keyIdeaAr": "خصص التدابير الغذائية وقدم العلاج المناسب عند استمرار الأعراض.",
+    "rationales": [
+      "Prolonged fasting may worsen symptoms.",
+      "Small meals and tolerated bland foods may reduce nausea.",
+      "Greasy large meals may aggravate nausea.",
+      "Avoiding fluids risks dehydration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 888 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCOG Green-top Guideline 69",
+        "url": "https://doi.org/10.1111/1471-0528.17739"
+      }
+    ],
+    "reference": "https://doi.org/10.1111/1471-0528.17739",
+    "answerDistinction": [
+      "Inability to retain fluids, dehydration or significant functional impairment requires clinical review for more severe nausea and vomiting.",
+      "يتطلب تعذر الاحتفاظ بالسوائل أو الجفاف أو تأثر الأداء بشكل ملحوظ مراجعة سريرية للغثيان والقيء الأشد."
+    ]
+  },
+  {
+    "id": "nf-2698",
+    "number": 2698,
+    "title": "Question 2698",
+    "topic": "maternity",
+    "question": [
+      "Which estimated fetal weight is broadly consistent with an average-sized fetus around 32 weeks of gestation?",
+      [
+        "Approximately 200 g",
+        "Approximately 5 kg",
+        "Approximately 1.7–2.0 kg",
+        "Exactly 1.6 kg in every normal pregnancy"
+      ],
+      2,
+      "Fetal weight around this gestation is generally in this approximate range, depending on the growth standard."
+    ],
+    "keyIdea": "Interpret ultrasound-estimated weight using gestational-age-specific percentiles and serial growth when indicated.",
+    "keyIdeaAr": "فسر الوزن الجنيني المقدر بالتصوير باستخدام المئينات الخاصة بعمر الحمل والنمو المتسلسل عند الحاجة.",
+    "rationales": [
+      "Two hundred grams is typical of a much earlier gestation.",
+      "Five kilograms is far above expected average weight at 32 weeks.",
+      "Fetal weight around this gestation is generally in this approximate range, depending on the growth standard.",
+      "Normal fetal weight varies."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 889 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "A weight below the tenth percentile may raise concern for small-for-gestational-age status; growth restriction requires further clinical interpretation.",
+      "قد يثير الوزن دون المئين العاشر القلق بشأن صغر الحجم بالنسبة لعمر الحمل؛ ويتطلب تقييد النمو تفسيراً سريرياً إضافياً."
+    ]
+  },
+  {
+    "id": "nf-2699",
+    "number": 2699,
+    "title": "Question 2699",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient fears recurrence of a congenital anomaly that affected her older child. Which response is appropriate?",
+      [
+        "Guarantee the current fetus is unaffected",
+        "Assume the anomaly will recur in every pregnancy",
+        "Discourage all questions about prenatal testing",
+        "Acknowledge the concern and facilitate genetic counseling and individualized prenatal screening or diagnostic discussion"
+      ],
+      3,
+      "Genetic and obstetric assessment can clarify recurrence risks and testing options."
+    ],
+    "keyIdea": "Review previous diagnostic findings and support informed decisions about available testing.",
+    "keyIdeaAr": "راجع النتائج التشخيصية السابقة وادعم القرارات المستنيرة بشأن الفحوص المتاحة.",
+    "rationales": [
+      "Recurrence cannot be excluded without appropriate evaluation.",
+      "Risk depends on the underlying diagnosis.",
+      "Informed questions should be encouraged.",
+      "Genetic and obstetric assessment can clarify recurrence risks and testing options."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 890 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Screening estimates risk; diagnostic testing may establish specific conditions but has its own indications and limitations.",
+      "يقدر الفحص المسحي الخطر؛ وقد تثبت الفحوص التشخيصية حالات محددة لكن لها استطباباتها وحدودها."
+    ]
+  },
+  {
+    "id": "nf-2700",
+    "number": 2700,
+    "title": "Question 2700",
+    "topic": "maternity",
+    "question": [
+      "During early pregnancy, increased pelvic vascularity produces bluish-purple discoloration of the cervix and vaginal mucosa. What is this finding called?",
+      [
+        "Chadwick sign",
+        "Goodell sign",
+        "Hegar sign",
+        "Braxton Hicks contractions"
+      ],
+      0,
+      "Chadwick sign describes bluish-purple discoloration from increased vascularity."
+    ],
+    "keyIdea": "Chadwick sign is a probable rather than definitive sign of pregnancy.",
+    "keyIdeaAr": "علامة تشادويك علامة مرجحة للحمل وليست مؤكدة له.",
+    "rationales": [
+      "Chadwick sign describes bluish-purple discoloration from increased vascularity.",
+      "Goodell sign describes cervical softening.",
+      "Hegar sign describes softening of the lower uterine segment.",
+      "Braxton Hicks are intermittent uterine contractions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 891 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Ultrasound visualization of an embryo or fetus can provide definitive evidence of pregnancy; physical signs alone cannot establish viability.",
+      "يمكن أن يقدم التصوير بالموجات فوق الصوتية للجنين دليلاً مؤكداً على الحمل؛ ولا تثبت العلامات الجسدية وحدها الحيوية."
+    ]
+  },
+  {
+    "id": "nf-2701",
+    "number": 2701,
+    "title": "Question 2701",
+    "topic": "maternity",
+    "question": [
+      "A patient in active labor develops new severe abdominal pain and an abnormal fetal heart rate tracing. What is the nurse's appropriate response?",
+      [
+        "Wait for the next routine physician round",
+        "Initiate immediate maternal and fetal assessment and activate urgent obstetric assistance",
+        "Contact an unrelated outpatient service",
+        "Continue routine labor coaching without reassessment"
+      ],
+      1,
+      "New concerning maternal and fetal findings warrant urgent obstetric evaluation."
+    ],
+    "keyIdea": "Escalate labor complications promptly while carrying out authorized immediate safety measures.",
+    "keyIdeaAr": "صعّد مضاعفات المخاض سريعاً أثناء تنفيذ تدابير السلامة الفورية المخولة.",
+    "rationales": [
+      "Routine rounds may delay time-sensitive care.",
+      "New concerning maternal and fetal findings warrant urgent obstetric evaluation.",
+      "The maternity emergency team is appropriate.",
+      "Coaching alone does not address potential compromise."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 892 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "The specific response depends on maternal stability, uterine activity and fetal tracing; emergencies may require a multidisciplinary response.",
+      "تعتمد الاستجابة المحددة على استقرار الأم ونشاط الرحم والتخطيط الجنيني؛ وقد تتطلب الطوارئ استجابة متعددة التخصصات."
+    ]
+  },
+  {
+    "id": "nf-2702",
+    "number": 2702,
+    "title": "Question 2702",
+    "topic": "maternity",
+    "question": [
+      "Which statement about external condoms is most relevant to patient education?",
+      [
+        "Condoms provide complete protection against every STI",
+        "Use two external condoms simultaneously for better protection",
+        "Correct and consistent use reduces pregnancy risk and transmission of many sexually transmitted infections",
+        "Condoms require a hormonal prescription"
+      ],
+      2,
+      "Condoms are a barrier method and reduce many STI risks when used correctly."
+    ],
+    "keyIdea": "Use a new condom for each sexual act and compatible lubricant according to product instructions.",
+    "keyIdeaAr": "استخدم واقياً جديداً لكل ممارسة ومزلقاً متوافقاً وفق تعليمات المنتج.",
+    "rationales": [
+      "Infections transmitted through uncovered skin can still spread.",
+      "Using two together may increase friction and breakage.",
+      "Condoms are a barrier method and reduce many STI risks when used correctly.",
+      "Condoms do not contain contraceptive hormones or require hormonal prescribing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 894 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Other contraceptive methods may have higher pregnancy-prevention effectiveness but do not necessarily protect against STIs.",
+      "قد تكون وسائل منع الحمل الأخرى أكثر فعالية لمنع الحمل لكنها لا تحمي بالضرورة من العدوى المنقولة جنسياً."
+    ]
+  },
+  {
+    "id": "nf-2703",
+    "number": 2703,
+    "title": "Question 2703",
+    "topic": "maternity",
+    "question": [
+      "Which finding supports normal uterine involution after birth?",
+      [
+        "The uterus enlarges progressively with heavy bleeding",
+        "A persistently boggy uterus with worsening tachycardia",
+        "The fundus remains at its immediate postpartum height for several weeks",
+        "The firm uterine fundus progressively descends and becomes nonpalpable abdominally over approximately two weeks"
+      ],
+      3,
+      "Progressive reduction in uterine size is expected during involution."
+    ],
+    "keyIdea": "Assess fundal position, tone, bleeding and symptoms together rather than relying on height alone.",
+    "keyIdeaAr": "قيّم موضع قاع الرحم وتوتره والنزف والأعراض معاً بدلاً من الاعتماد على الارتفاع وحده.",
+    "rationales": [
+      "Enlargement with bleeding may indicate a complication.",
+      "Boggy tone and tachycardia raise concern for hemorrhage.",
+      "Failure to descend may suggest subinvolution or another problem.",
+      "Progressive reduction in uterine size is expected during involution."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 895 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "A distended bladder can temporarily elevate or displace the fundus; reassess after safe bladder emptying.",
+      "قد ترفع المثانة الممتلئة قاع الرحم مؤقتاً أو تزيحه؛ أعد التقييم بعد إفراغ المثانة بأمان."
+    ]
+  },
+  {
+    "id": "nf-2704",
+    "number": 2704,
+    "title": "Question 2704",
+    "topic": "maternity",
+    "question": [
+      "A 60-year-old patient reports new vaginal bleeding four years after menopause. Which condition is particularly important to exclude through appropriate evaluation?",
+      [
+        "Endometrial cancer",
+        "Normal cyclic menstruation",
+        "Physiological ovulation bleeding by default",
+        "Normal postpartum lochia"
+      ],
+      0,
+      "Postmenopausal bleeding requires evaluation to exclude endometrial malignancy, although benign causes are common."
+    ],
+    "keyIdea": "Postmenopausal bleeding is a warning symptom, not a diagnosis of cancer.",
+    "keyIdeaAr": "النزف بعد سن اليأس عرض إنذاري وليس تشخيصاً للسرطان.",
+    "rationales": [
+      "Postmenopausal bleeding requires evaluation to exclude endometrial malignancy, although benign causes are common.",
+      "Routine menstruation has ceased after menopause.",
+      "Ovulation should not be assumed.",
+      "Lochia follows childbirth, not menopause."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 896 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Atrophy and polyps are possible benign causes; persistent or recurrent bleeding still needs appropriate evaluation.",
+      "الضمور والسلائل أسباب حميدة محتملة؛ ويظل النزف المستمر أو المتكرر بحاجة إلى تقييم مناسب."
+    ]
+  },
+  {
+    "id": "nf-2705",
+    "number": 2705,
+    "title": "Question 2705",
+    "topic": "maternity",
+    "question": [
+      "A patient at 39 weeks reports rupture of membranes before contractions begin. What should the nurse assess promptly?",
+      [
+        "Perform repeated digital vaginal examinations regardless of indication",
+        "Maternal vital signs, fluid characteristics, fetal movements and fetal heart rate, with further monitoring based on risk",
+        "Wait for contractions without checking fetal wellbeing",
+        "Assume immediate cesarean is mandatory for all cases"
+      ],
+      1,
+      "Initial assessment identifies complications and guides term membrane-rupture management."
+    ],
+    "keyIdea": "Assess fetal status and maternal infection or obstetric risk; continuous CTG is not automatically required for every low-risk case.",
+    "keyIdeaAr": "قيّم حالة الجنين وخطر عدوى الأم أو الخطورة التوليدية؛ لا يلزم التخطيط المستمر تلقائياً لكل حالة منخفضة الخطورة.",
+    "rationales": [
+      "Unnecessary examinations may increase infection risk.",
+      "Initial assessment identifies complications and guides term membrane-rupture management.",
+      "Fetal and maternal assessment should not be delayed.",
+      "Management is individualized."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 901 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "Known GBS risk, abnormal fetal heart rate, fever or cord prolapse changes management urgency.",
+      "تغير خطورة المكورات العقدية من المجموعة ب أو نبض الجنين غير الطبيعي أو الحمى أو تدلي الحبل السري درجة إلحاح التدبير."
+    ]
+  },
+  {
+    "id": "nf-2706",
+    "number": 2706,
+    "title": "Question 2706",
+    "topic": "maternity",
+    "question": [
+      "Which topic is especially appropriate for a childbirth preparation session for patients approaching term?",
+      [
+        "Only the history of obstetric instruments",
+        "Instructions to remain at home despite heavy bleeding",
+        "Labor signs, pain-relief options, when to contact maternity services and birth preferences",
+        "A guarantee that every labor will be painless"
+      ],
+      2,
+      "Practical preparation helps patients make informed choices and seek timely care."
+    ],
+    "keyIdea": "Discuss pharmacological and nonpharmacological options, informed consent and warning signs.",
+    "keyIdeaAr": "ناقش الخيارات الدوائية وغير الدوائية والموافقة المستنيرة وعلامات الإنذار.",
+    "rationales": [
+      "Historical details do not address immediate learning needs.",
+      "Heavy bleeding requires urgent assessment.",
+      "Practical preparation helps patients make informed choices and seek timely care.",
+      "Pain experiences vary."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 902 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "For high-risk patients, teaching should also address individualized monitoring and delivery plans.",
+      "للمريضات عاليات الخطورة ينبغي أن يتناول التثقيف أيضاً خطط المراقبة والولادة الفردية."
+    ]
+  },
+  {
+    "id": "nf-2707",
+    "number": 2707,
+    "title": "Question 2707",
+    "topic": "maternity",
+    "question": [
+      "A patient with type 1 diabetes has just delivered the placenta. How do insulin requirements generally change immediately postpartum?",
+      [
+        "They invariably double",
+        "All insulin must be permanently discontinued",
+        "They remain identical to the late-pregnancy dose in every patient",
+        "They decrease substantially and require individualized adjustment with glucose monitoring"
+      ],
+      3,
+      "Placental hormone withdrawal rapidly reduces pregnancy-related insulin resistance."
+    ],
+    "keyIdea": "Use the prescribed postpartum insulin plan and frequent glucose checks to guide adjustment.",
+    "keyIdeaAr": "استخدم خطة الإنسولين الموصوفة بعد الولادة وفحوص الغلوكوز المتكررة لتوجيه التعديل.",
+    "rationales": [
+      "A universal increase is incorrect.",
+      "Type 1 diabetes requires ongoing insulin.",
+      "Late pregnancy doses may cause postpartum hypoglycemia.",
+      "Placental hormone withdrawal rapidly reduces pregnancy-related insulin resistance."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 903 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA Standards of Care 2026: diabetes in pregnancy",
+        "url": "https://doi.org/10.2337/dc26-s015"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s015",
+    "answerDistinction": [
+      "Gestational diabetes is different: glucose-lowering treatment is often stopped after birth with appropriate follow-up, whereas type 1 diabetes requires insulin.",
+      "سكري الحمل مختلف؛ غالباً يوقف العلاج الخافض للغلوكوز بعد الولادة مع المتابعة المناسبة بينما يتطلب السكري من النوع الأول الإنسولين."
+    ]
+  },
+  {
+    "id": "nf-2708",
+    "number": 2708,
+    "title": "Question 2708",
+    "topic": "maternity",
+    "question": [
+      "What does anovulation mean?",
+      [
+        "Failure to release an oocyte during a menstrual cycle",
+        "Fertilization of two oocytes",
+        "Implantation outside the uterus",
+        "Excessive menstrual bleeding by definition"
+      ],
+      0,
+      "Anovulation is the absence of ovulation."
+    ],
+    "keyIdea": "Anovulation can contribute to irregular bleeding and infertility.",
+    "keyIdeaAr": "قد يساهم انعدام الإباضة في النزف غير المنتظم والعقم.",
+    "rationales": [
+      "Anovulation is the absence of ovulation.",
+      "Twin conception is not anovulation.",
+      "Extrauterine implantation is ectopic pregnancy.",
+      "Bleeding patterns may vary with anovulation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 904 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Amenorrhea is absence of menstruation; ovulatory dysfunction can occur with or without amenorrhea.",
+      "انقطاع الطمث غياب الحيض؛ وقد يحدث اضطراب الإباضة مع انقطاع الطمث أو دونه."
+    ]
+  },
+  {
+    "id": "nf-2709",
+    "number": 2709,
+    "title": "Question 2709",
+    "topic": "maternity",
+    "question": [
+      "A patient reports chronic pelvic pain, severe dysmenorrhea and deep dyspareunia that worsen around menstruation. Which condition should be considered?",
+      [
+        "Uncomplicated common cold",
+        "Endometriosis",
+        "Isolated acute appendicitis as the only explanation",
+        "Physiological menopause in every case"
+      ],
+      1,
+      "Cyclic pelvic pain, dysmenorrhea and deep dyspareunia are recognized endometriosis symptoms."
+    ],
+    "keyIdea": "Symptoms can suggest endometriosis but require appropriate evaluation and consideration of alternatives.",
+    "keyIdeaAr": "قد تشير الأعراض إلى الانتباذ البطاني الرحمي لكنها تتطلب تقييماً مناسباً ومراعاة البدائل.",
+    "rationales": [
+      "A respiratory infection does not explain the pattern.",
+      "Cyclic pelvic pain, dysmenorrhea and deep dyspareunia are recognized endometriosis symptoms.",
+      "Appendicitis usually has an acute rather than recurrent cyclic presentation.",
+      "Menopause does not explain every such presentation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 905 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Acute severe pain, fever or pregnancy possibility warrants assessment for other urgent conditions.",
+      "يستدعي الألم الحاد الشديد أو الحمى أو احتمال الحمل تقييم حالات عاجلة أخرى."
+    ]
+  },
+  {
+    "id": "nf-2710",
+    "number": 2710,
+    "title": "Question 2710",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient who smokes asks whether quitting after the first trimester is still beneficial. Which advice is correct?",
+      [
+        "There is no benefit after the first trimester",
+        "Smoking protects against all fetal growth problems",
+        "Stopping smoking at any stage is beneficial; offer practical cessation support",
+        "Recommend continued smoking until birth to avoid withdrawal"
+      ],
+      2,
+      "Cessation during pregnancy reduces ongoing exposure and associated risks."
+    ],
+    "keyIdea": "Encourage cessation without stigma and offer evidence-based support appropriate to pregnancy.",
+    "keyIdeaAr": "شجع الإقلاع دون وصم وقدم دعماً مبنياً على الدليل ومناسباً للحمل.",
+    "rationales": [
+      "Benefits are not limited to early pregnancy.",
+      "Smoking is associated with adverse fetal growth and other complications.",
+      "Cessation during pregnancy reduces ongoing exposure and associated risks.",
+      "Continued smoking maintains harmful exposure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 906 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC smoking and pregnancy",
+        "url": "https://www.cdc.gov/tobacco/campaign/tips/diseases/pregnancy.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tobacco/campaign/tips/diseases/pregnancy.html",
+    "answerDistinction": [
+      "The suitability of cessation medications is individualized; coordinate with the maternity team rather than assuming every product is appropriate.",
+      "تخصص ملاءمة أدوية الإقلاع؛ نسق مع فريق الأمومة بدلاً من افتراض ملاءمة كل منتج."
+    ]
+  },
+  {
+    "id": "nf-2711",
+    "number": 2711,
+    "title": "Question 2711",
+    "topic": "maternity",
+    "question": [
+      "A couple begins infertility assessment. Which investigation is an important early component of evaluating the male partner?",
+      [
+        "Routine testicular surgery before assessment",
+        "Maternal pelvic surgery before any male evaluation",
+        "A fetal ultrasound before conception",
+        "Semen analysis"
+      ],
+      3,
+      "Semen analysis is a standard initial assessment of male reproductive factors."
+    ],
+    "keyIdea": "Infertility evaluation generally includes both partners concurrently when applicable.",
+    "keyIdeaAr": "يشمل تقييم العقم عادة كلا الشريكين بالتوازي عند انطباق ذلك.",
+    "rationales": [
+      "Surgery is not a routine first investigation.",
+      "Evaluation of both partners should proceed appropriately rather than delaying male assessment.",
+      "There is no fetus to assess before conception.",
+      "Semen analysis is a standard initial assessment of male reproductive factors."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 908 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ASRM fertility evaluation",
+        "url": "https://www.asrm.org/topics/topics-index/infertility/"
+      }
+    ],
+    "reference": "https://www.asrm.org/topics/topics-index/infertility/",
+    "answerDistinction": [
+      "Abnormal semen results may require repeat testing and specialist evaluation; female ovulation and reproductive tract assessment are also important.",
+      "قد تتطلب نتائج السائل المنوي غير الطبيعية إعادة الفحص وتقييماً متخصصاً؛ كما يهم تقييم الإباضة والجهاز التناسلي لدى المرأة."
+    ]
+  },
+  {
+    "id": "nf-2712",
+    "number": 2712,
+    "title": "Question 2712",
+    "topic": "maternity",
+    "question": [
+      "A 16-year-old adolescent reports never having had a menstrual period. What is the appropriate descriptive term?",
+      [
+        "Primary amenorrhea",
+        "Secondary amenorrhea",
+        "Dysmenorrhea",
+        "Menorrhagia"
+      ],
+      0,
+      "Primary amenorrhea describes absence of menarche by the relevant assessment threshold."
+    ],
+    "keyIdea": "Absence of menarche by age 15 generally warrants evaluation; assess development and clinical history.",
+    "keyIdeaAr": "يستدعي غياب بدء الحيض حتى عمر 15 سنة التقييم عادة؛ قيّم التطور والتاريخ السريري.",
+    "rationales": [
+      "Primary amenorrhea describes absence of menarche by the relevant assessment threshold.",
+      "Secondary amenorrhea occurs after menstruation has previously begun.",
+      "Dysmenorrhea is painful menstruation.",
+      "Menorrhagia refers to excessive menstrual bleeding."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 909 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Earlier evaluation may be needed when pubertal development is absent or other concerning symptoms are present.",
+      "قد يلزم تقييم أبكر عند غياب التطور البلوغي أو وجود أعراض أخرى مقلقة."
+    ]
+  },
+  {
+    "id": "nf-2713",
+    "number": 2713,
+    "title": "Question 2713",
+    "topic": "maternity",
+    "question": [
+      "On postpartum day two a mother appears persistently withdrawn and declines feeding or interacting with her newborn. What is the best nursing response?",
+      [
+        "Assume the behavior is always the normal taking-in phase",
+        "Assess mood, physical recovery, safety and support needs rather than assigning a normal adaptation phase automatically",
+        "Force immediate breastfeeding without consent",
+        "Diagnose postpartum psychosis solely from refusal to breastfeed"
+      ],
+      1,
+      "A holistic assessment distinguishes normal recovery from physical or mental health concerns."
+    ],
+    "keyIdea": "Assess symptoms, duration, functioning and thoughts of harm when indicated, and arrange appropriate support.",
+    "keyIdeaAr": "قيّم الأعراض ومدتها والأداء وأفكار الإيذاء عند الحاجة ورتب الدعم المناسب.",
+    "rationales": [
+      "The adaptation model cannot exclude illness.",
+      "A holistic assessment distinguishes normal recovery from physical or mental health concerns.",
+      "Feeding support should respect consent and clinical needs.",
+      "Refusal alone does not establish psychosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 911 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Confusion, hallucinations, severe agitation or thoughts of harming self or infant require urgent safety and specialist assessment.",
+      "يتطلب الارتباك أو الهلوسة أو الهياج الشديد أو أفكار إيذاء النفس أو الرضيع تقييماً عاجلاً للسلامة وتقييماً متخصصاً."
+    ]
+  },
+  {
+    "id": "nf-2714",
+    "number": 2714,
+    "title": "Question 2714",
+    "topic": "maternity",
+    "question": [
+      "A laboring patient wants substantial analgesia while remaining conscious. Which regional technique is commonly used?",
+      [
+        "General anesthesia",
+        "Local skin cooling as the only intervention",
+        "Epidural analgesia",
+        "Routine deep sedation to unconsciousness"
+      ],
+      2,
+      "Epidural analgesia can reduce labor pain while allowing consciousness."
+    ],
+    "keyIdea": "Discuss epidural benefits, limitations and monitoring requirements with the anesthesia team.",
+    "keyIdeaAr": "ناقش فوائد التسكين فوق الجافية وحدوده ومتطلبات المراقبة مع فريق التخدير.",
+    "rationales": [
+      "General anesthesia typically produces unconsciousness.",
+      "Cooling alone is not equivalent to regional analgesia.",
+      "Epidural analgesia can reduce labor pain while allowing consciousness.",
+      "Deep sedation is not routine labor analgesia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 912 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "Contraindications such as certain coagulation disorders or infection may require alternative analgesia.",
+      "قد تتطلب موانع مثل بعض اضطرابات التخثر أو العدوى تسكيناً بديلاً."
+    ]
+  },
+  {
+    "id": "nf-2715",
+    "number": 2715,
+    "title": "Question 2715",
+    "topic": "maternity",
+    "question": [
+      "What approximate increase in total maternal blood volume is commonly expected during a normal singleton pregnancy?",
+      [
+        "About 5%",
+        "A decrease of 50%",
+        "Exactly 100% in every pregnancy",
+        "About 40–50%"
+      ],
+      3,
+      "Total blood volume commonly expands by roughly 40–50%, with individual variation."
+    ],
+    "keyIdea": "Plasma volume rises more than red cell mass, contributing to physiological hemodilution.",
+    "keyIdeaAr": "يزداد حجم البلازما أكثر من كتلة الكريات الحمراء مما يساهم في التخفيف الدموي الفيزيولوجي.",
+    "rationales": [
+      "Five percent substantially understates typical expansion.",
+      "Volume generally increases.",
+      "A universal doubling is not expected.",
+      "Total blood volume commonly expands by roughly 40–50%, with individual variation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 913 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "The percentages differ for plasma volume and red cell mass; anemia still requires appropriate evaluation.",
+      "تختلف النسب بين حجم البلازما وكتلة الكريات الحمراء؛ ويظل فقر الدم بحاجة إلى تقييم مناسب."
+    ]
+  },
+  {
+    "id": "nf-2716",
+    "number": 2716,
+    "title": "Question 2716",
+    "topic": "maternity",
+    "question": [
+      "A postpartum mother says she does not feel ready to interact with her newborn and appears distressed. Which nursing intervention is appropriate?",
+      [
+        "Explore her feelings without judgment, assess safety and mood, offer practical support and encourage voluntary contact when appropriate",
+        "Force skin-to-skin contact despite distress",
+        "Label the mother as neglectful without assessment",
+        "Leave the infant's feeding and safety needs unaddressed"
+      ],
+      0,
+      "Individualized support addresses possible physical, emotional and social factors."
+    ],
+    "keyIdea": "Bonding experiences vary; support the parent and infant while evaluating significant distress.",
+    "keyIdeaAr": "تختلف تجارب الترابط؛ ادعم الوالد والرضيع مع تقييم الضيق الملحوظ.",
+    "rationales": [
+      "Individualized support addresses possible physical, emotional and social factors.",
+      "Forced contact can worsen distress.",
+      "Unsupported labels are stigmatizing.",
+      "Infant care and safety must be ensured."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 916 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Any immediate risk to the mother or infant requires urgent protection and specialist assessment.",
+      "يتطلب أي خطر فوري على الأم أو الرضيع حماية عاجلة وتقييماً متخصصاً."
+    ]
+  },
+  {
+    "id": "nf-2717",
+    "number": 2717,
+    "title": "Question 2717",
+    "topic": "maternity",
+    "question": [
+      "Why may a lateral maternal position be helpful when fetal heart rate abnormalities occur during labor?",
+      [
+        "It directly increases fetal hemoglobin concentration within seconds",
+        "It can reduce aortocaval compression and improve maternal circulation and uteroplacental perfusion",
+        "It permanently eliminates all umbilical cord problems",
+        "It guarantees normal fetal monitoring regardless of the cause"
+      ],
+      1,
+      "Avoiding supine compression can improve venous return and perfusion."
+    ],
+    "keyIdea": "Repositioning is one component of assessing and correcting reversible causes of abnormal fetal heart rate.",
+    "keyIdeaAr": "تغيير الوضعية أحد عناصر تقييم وتصحيح الأسباب القابلة للعكس لاضطراب نبض الجنين.",
+    "rationales": [
+      "Position change does not immediately increase hemoglobin concentration.",
+      "Avoiding supine compression can improve venous return and perfusion.",
+      "Cord-related problems may persist.",
+      "Response depends on the cause."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 917 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "Persistent abnormalities need escalation and possible additional intervention rather than repeated positioning alone.",
+      "تتطلب الاضطرابات المستمرة تصعيداً وربما تدخلاً إضافياً بدلاً من تكرار تغيير الوضعية وحده."
+    ]
+  },
+  {
+    "id": "nf-2718",
+    "number": 2718,
+    "title": "Question 2718",
+    "topic": "maternity",
+    "question": [
+      "Under the WHO routine eight-contact antenatal schedule, how many scheduled contacts should normally have occurred by 28 weeks if the patient enrolled on time?",
+      [
+        "One contact only",
+        "Five contacts by 20 weeks",
+        "Three contacts, around 12, 20 and 26 weeks",
+        "All eight contacts by 28 weeks"
+      ],
+      2,
+      "The first three WHO contacts are scheduled by approximately 26 weeks."
+    ],
+    "keyIdea": "WHO schedules further routine contacts around 30, 34, 36, 38 and 40 weeks.",
+    "keyIdeaAr": "تحدد منظمة الصحة العالمية اتصالات روتينية إضافية نحو الأسابيع 30 و34 و36 و38 و40.",
+    "rationales": [
+      "The schedule includes more than one contact by 28 weeks.",
+      "Five are not routinely scheduled by 20 weeks.",
+      "The first three WHO contacts are scheduled by approximately 26 weeks.",
+      "The remaining contacts extend into late pregnancy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 918 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO antenatal contact schedule",
+        "url": "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience"
+      }
+    ],
+    "reference": "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience",
+    "answerDistinction": [
+      "Additional risk-based visits or local schedules may change the actual number of contacts.",
+      "قد تغير الزيارات الإضافية المبنية على الخطورة أو الجداول المحلية العدد الفعلي للاتصالات."
+    ]
+  },
+  {
+    "id": "nf-2719",
+    "number": 2719,
+    "title": "Question 2719",
+    "topic": "maternity",
+    "question": [
+      "Which reproductive effect can result from sufficiently high ionizing radiation exposure to the testes?",
+      [
+        "Guaranteed improvement in sperm production",
+        "Permanent protection from reproductive disease",
+        "Immediate production of additional reproductive organs",
+        "Impaired sperm production and possible infertility"
+      ],
+      3,
+      "Ionizing radiation can damage germ cells and impair spermatogenesis at sufficient doses."
+    ],
+    "keyIdea": "Reproductive effects depend on absorbed dose, exposure pattern and tissue sensitivity.",
+    "keyIdeaAr": "تعتمد الآثار الإنجابية على الجرعة الممتصة ونمط التعرض وحساسية الأنسجة.",
+    "rationales": [
+      "Radiation does not reliably improve fertility.",
+      "Exposure does not provide universal protection.",
+      "It does not create new reproductive organs.",
+      "Ionizing radiation can damage germ cells and impair spermatogenesis at sufficient doses."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 919 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Routine work with appropriate radiation protection is not equivalent to excessive gonadal exposure; occupational assessment is individualized.",
+      "العمل الروتيني مع الوقاية الإشعاعية المناسبة لا يعادل التعرض المفرط للغدد التناسلية؛ ويخصص التقييم المهني."
+    ]
+  },
+  {
+    "id": "nf-2720",
+    "number": 2720,
+    "title": "Question 2720",
+    "topic": "maternity",
+    "question": [
+      "A patient in late pregnancy reports early fullness and heartburn after meals. Which physiological change can contribute?",
+      [
+        "Pressure from the enlarged uterus and reduced lower esophageal sphincter tone",
+        "Increased gastric capacity in every pregnancy",
+        "Complete absence of gastric acid",
+        "Obligatory intestinal obstruction"
+      ],
+      0,
+      "Uterine pressure and hormonal effects can promote reflux and early satiety."
+    ],
+    "keyIdea": "Small meals and avoiding immediate recumbency after eating may help uncomplicated reflux symptoms.",
+    "keyIdeaAr": "قد تساعد الوجبات الصغيرة وتجنب الاستلقاء مباشرة بعد الأكل في أعراض الارتجاع غير المعقدة.",
+    "rationales": [
+      "Uterine pressure and hormonal effects can promote reflux and early satiety.",
+      "The enlarging uterus may limit comfortable meal volume.",
+      "Gastric acid is still present.",
+      "Obstruction is not an expected physiological change."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 921 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Persistent vomiting, severe upper abdominal pain or inability to tolerate fluids requires assessment rather than reassurance alone.",
+      "يتطلب القيء المستمر أو ألم أعلى البطن الشديد أو عدم تحمل السوائل تقييماً بدلاً من الطمأنة وحدها."
+    ]
+  },
+  {
+    "id": "nf-2721",
+    "number": 2721,
+    "title": "Question 2721",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient experiences an occasional calf cramp at night without swelling or redness. Which immediate comfort measure may help?",
+      [
+        "Forcefully massage a swollen painful calf without assessment",
+        "Gently stretch the calf by dorsiflexing the foot",
+        "Remain completely immobile for days",
+        "Take high-dose supplements without clinical advice"
+      ],
+      1,
+      "Gentle calf stretching can relieve a typical muscle cramp."
+    ],
+    "keyIdea": "Distinguish ordinary cramps from symptoms of venous thromboembolism.",
+    "keyIdeaAr": "فرّق بين التشنجات العادية وأعراض الانصمام الخثاري الوريدي.",
+    "rationales": [
+      "A swollen painful calf may indicate thrombosis and needs assessment.",
+      "Gentle calf stretching can relieve a typical muscle cramp.",
+      "Prolonged immobility may increase thrombosis risk.",
+      "Supplement use should be assessed individually."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 922 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Unilateral swelling, warmth or persistent pain warrants prompt assessment; sudden breathlessness or chest pain requires emergency evaluation.",
+      "يستدعي التورم أحادي الجانب أو الدفء أو الألم المستمر تقييماً سريعاً؛ ويتطلب ضيق التنفس المفاجئ أو ألم الصدر تقييماً طارئاً."
+    ]
+  },
+  {
+    "id": "nf-2722",
+    "number": 2722,
+    "title": "Question 2722",
+    "topic": "maternity",
+    "question": [
+      "Which discussion is appropriate at an initial early-pregnancy antenatal appointment?",
+      [
+        "Discuss only the final delivery date and omit follow-up",
+        "Delay all prenatal education until labor",
+        "Explain the individualized contact schedule, routine assessments, preventive care and warning signs",
+        "Guarantee that no further assessment will be necessary"
+      ],
+      2,
+      "Early antenatal counseling supports informed participation in ongoing care."
+    ],
+    "keyIdea": "Early contacts include risk assessment, education and a plan for follow-up.",
+    "keyIdeaAr": "تشمل الاتصالات المبكرة تقييم الخطورة والتثقيف وخطة المتابعة.",
+    "rationales": [
+      "A due date alone does not address prenatal needs.",
+      "Preventive counseling should begin early.",
+      "Early antenatal counseling supports informed participation in ongoing care.",
+      "Pregnancy requires continuing assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 924 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO antenatal contact schedule",
+        "url": "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience"
+      }
+    ],
+    "reference": "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience",
+    "answerDistinction": [
+      "High-risk findings may require additional investigations or specialist visits beyond a routine schedule.",
+      "قد تتطلب النتائج عالية الخطورة فحوصاً إضافية أو زيارات متخصصة تتجاوز الجدول الروتيني."
+    ]
+  },
+  {
+    "id": "nf-2723",
+    "number": 2723,
+    "title": "Question 2723",
+    "topic": "maternity",
+    "question": [
+      "Which approach is appropriate when assessing possible preeclampsia in a pregnant patient with any skin tone?",
+      [
+        "Use skin color alone to diagnose preeclampsia",
+        "Exclude preeclampsia when visible swelling is absent",
+        "Assume every patient with dark skin has severe edema",
+        "Measure blood pressure accurately and assess symptoms, relevant laboratory findings and edema using inspection and palpation as appropriate"
+      ],
+      3,
+      "Preeclampsia assessment relies on objective blood pressure and clinical findings, not skin tone alone."
+    ],
+    "keyIdea": "Use objective assessment and recognize that visual signs may be less apparent on some skin tones.",
+    "keyIdeaAr": "استخدم التقييم الموضوعي وأدرك أن العلامات المرئية قد تكون أقل وضوحاً في بعض درجات البشرة.",
+    "rationales": [
+      "Skin color cannot establish the diagnosis.",
+      "Edema is not required for diagnosis.",
+      "Skin tone does not determine whether edema is present.",
+      "Preeclampsia assessment relies on objective blood pressure and clinical findings, not skin tone alone."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 925 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Hypertension with severe headache, visual changes, organ dysfunction or other concerning findings requires prompt obstetric assessment.",
+      "يتطلب ارتفاع الضغط مع صداع شديد أو تغيرات بصرية أو خلل الأعضاء أو نتائج مقلقة أخرى تقييماً توليدياً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2724",
+    "number": 2724,
+    "title": "Question 2724",
+    "topic": "maternity",
+    "question": [
+      "A patient has severe nausea and vomiting beginning early in pregnancy, cannot eat or drink normally and is unable to perform usual daily activities. Which interpretation is most appropriate?",
+      [
+        "Assess for hyperemesis gravidarum even if weight loss has not yet exceeded 5%",
+        "Exclude hyperemesis until exactly 10% of body weight is lost",
+        "Diagnose ordinary mild nausea regardless of functional impairment",
+        "Require ketonuria in every case before assessment"
+      ],
+      0,
+      "Contemporary assessment considers severity, oral intake and functional impairment; a fixed weight-loss threshold is not required."
+    ],
+    "keyIdea": "Weight loss, dehydration and electrolyte abnormalities may be complications rather than mandatory diagnostic prerequisites.",
+    "keyIdeaAr": "قد يكون نقص الوزن والجفاف واضطراب الشوارد مضاعفات لا شروطاً تشخيصية إلزامية.",
+    "rationales": [
+      "Contemporary assessment considers severity, oral intake and functional impairment; a fixed weight-loss threshold is not required.",
+      "Waiting for severe weight loss may delay treatment.",
+      "The described impairment is not mild.",
+      "Ketonuria is not required for diagnosis or severity assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 927 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCOG Green-top Guideline 69",
+        "url": "https://doi.org/10.1111/1471-0528.17739"
+      }
+    ],
+    "reference": "https://doi.org/10.1111/1471-0528.17739",
+    "answerDistinction": [
+      "Severe dehydration, electrolyte disturbance or inability to retain oral treatment may warrant urgent inpatient or ambulatory medical management.",
+      "قد يتطلب الجفاف الشديد أو اضطراب الشوارد أو تعذر الاحتفاظ بالعلاج الفموي تدبيراً طبياً عاجلاً في المستشفى أو الرعاية النهارية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
