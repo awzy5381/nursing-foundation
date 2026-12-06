@@ -26761,6 +26761,191 @@ const items=[
       "If an intrauterine pregnancy was never confirmed, an empty uterus does not exclude ectopic pregnancy.",
       "إذا لم يؤكد حمل داخل الرحم سابقاً فإن الرحم الفارغ لا يستبعد الحمل خارج الرحم."
     ]
+  },
+  {
+    "id": "nf-2771",
+    "number": 2771,
+    "title": "Question 2771",
+    "topic": "cardiac",
+    "question": [
+      "An adult with atherosclerotic risk factors develops reproducible calf aching when walking that resolves within several minutes of rest. Which condition is most consistent with this pattern?",
+      [
+        "Peripheral arterial disease",
+        "Acute deep vein thrombosis",
+        "Cellulitis",
+        "Acute compartment syndrome"
+      ],
+      0,
+      "Exertional symptoms relieved by rest are characteristic of arterial claudication."
+    ],
+    "keyIdea": "Claudication reflects an inadequate arterial blood supply when muscle oxygen demand rises during exercise.",
+    "keyIdeaAr": "يحدث العرج المتقطع عندما لا يكفي تدفق الدم الشرياني لتلبية زيادة حاجة العضلات إلى الأكسجين أثناء المشي.",
+    "rationales": [
+      "Exertional symptoms relieved by rest are characteristic of arterial claudication.",
+      "DVT usually produces more persistent symptoms and may cause unilateral swelling.",
+      "Cellulitis typically causes localized warmth, erythema and tenderness.",
+      "Acute compartment syndrome causes severe progressive pain and is a surgical emergency."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 33 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "2024 AHA/ACC lower-extremity PAD guideline",
+        "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251"
+      }
+    ],
+    "reference": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251",
+    "answerDistinction": [
+      "If the foot suddenly becomes cold, painful and pulseless at rest, suspect acute limb ischemia and escalate urgently rather than treating it as stable claudication.",
+      "إذا أصبحت القدم فجأة باردة ومؤلمة وعديمة النبض أثناء الراحة، فاشتبِه بنقص التروية الحاد للطرف واطلب التدخل العاجل."
+    ]
+  },
+  {
+    "id": "nf-2772",
+    "number": 2772,
+    "title": "Question 2772",
+    "topic": "fundamentals",
+    "question": [
+      "A bedbound adult needs an accurate weight. No bed scale is available, but the documented moving-and-handling plan permits a full-body sling transfer. Which equipment is appropriate?",
+      [
+        "Standing bathroom scale",
+        "Approved hoist with a compatible calibrated weighing attachment",
+        "Unassisted standing scale transfer",
+        "Estimate the weight from the patient's height"
+      ],
+      1,
+      "A compatible weighing attachment enables measurement during a properly assessed hoist transfer by trained staff."
+    ],
+    "keyIdea": "Choose weighing equipment based on mobility, safety assessment and the manufacturer's instructions; ensure the sling and scale are compatible.",
+    "keyIdeaAr": "اختر وسيلة قياس الوزن وفق قدرة المريض على الحركة وتقييم السلامة وتعليمات الشركة المصنّعة، مع التأكد من توافق الحمالة والميزان.",
+    "rationales": [
+      "A standing scale is inappropriate if the person cannot bear weight safely.",
+      "A compatible weighing attachment enables measurement during a properly assessed hoist transfer by trained staff.",
+      "An unassisted transfer creates an avoidable fall risk.",
+      "Height alone does not provide an accurate measured body weight."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 281 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MHRA 2026 patient hoists and slings safety alert",
+        "url": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-patient-hoists-and-slings-all-types-risk-of-death-and-serious-harm-from-falls-natpsa-slash-2026-slash-005-slash-mhra"
+      }
+    ],
+    "reference": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-patient-hoists-and-slings-all-types-risk-of-death-and-serious-harm-from-falls-natpsa-slash-2026-slash-005-slash-mhra",
+    "answerDistinction": [
+      "If moving the patient is contraindicated, use an appropriate in-bed weighing system when available; do not hoist solely to obtain a weight.",
+      "إذا كان تحريك المريض ممنوعاً فاستخدم نظام وزن مناسباً داخل السرير عند توفره، ولا ترفع المريض لمجرد قياس الوزن."
+    ]
+  },
+  {
+    "id": "nf-2773",
+    "number": 2773,
+    "title": "Question 2773",
+    "topic": "fundamentals",
+    "question": [
+      "An adult's confirmed core temperature is 41.5°C during an acute febrile illness. Which description and nursing response are most appropriate?",
+      [
+        "Normal temperature variation; reassess tomorrow",
+        "Mild hypothermia; apply warming blankets",
+        "Extreme fever (hyperpyrexia); urgently assess and escalate",
+        "Low-grade fever; no assessment needed"
+      ],
+      2,
+      "Extreme elevation around or above 41°C can cause harm and warrants urgent evaluation and treatment."
+    ],
+    "keyIdea": "Extreme temperature elevation is dangerous; assess vital signs, mental status and potential causes promptly.",
+    "keyIdeaAr": "الارتفاع الشديد في درجة الحرارة خطر ويستلزم التقييم السريع للعلامات الحيوية والوعي والأسباب المحتملة.",
+    "rationales": [
+      "This temperature is dangerously elevated, not normal.",
+      "Hypothermia refers to abnormally low core temperature.",
+      "Extreme elevation around or above 41°C can cause harm and warrants urgent evaluation and treatment.",
+      "This is far beyond a low-grade fever."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 314 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MSD Manual Professional: Fever",
+        "url": "https://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever"
+      }
+    ],
+    "reference": "https://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+    "answerDistinction": [
+      "If marked hyperthermia occurs after heat exposure with altered mental status, suspect heat stroke; rapid active cooling and emergency management are priorities.",
+      "إذا حدث فرط الحرارة بعد التعرض للحر مع اضطراب الوعي، فاشتبِه بضربة الحرارة وأعطِ الأولوية للتبريد النشط السريع والتدبير الإسعافي."
+    ]
+  },
+  {
+    "id": "nf-2774",
+    "number": 2774,
+    "title": "Question 2774",
+    "topic": "nutrition",
+    "question": [
+      "A stable adult receiving nasogastric feeding develops loose stools and abdominal discomfort after the feed was inadvertently delivered faster than prescribed. What is the most appropriate nursing action?",
+      [
+        "Increase the feeding rate further",
+        "Dilute the formula with unprescribed water",
+        "Assume the feeding formula is the only possible cause",
+        "Review the prescribed rate, correct the administration error and assess other causes"
+      ],
+      3,
+      "Correcting the rate and assessing tolerance and other causes supports safe enteral nutrition."
+    ],
+    "keyIdea": "Administer enteral nutrition at the prescribed rate and investigate intolerance rather than assuming every episode of diarrhea is caused by the formula.",
+    "keyIdeaAr": "أعطِ التغذية المعوية بالمعدل الموصوف وقيّم أسباب عدم التحمل بدلاً من افتراض أن كل إسهال ناتج عن تركيبة التغذية.",
+    "rationales": [
+      "Increasing the rate may worsen intolerance.",
+      "Unprescribed dilution changes the nutrition regimen and may introduce contamination.",
+      "Medicines, infection and other causes can contribute to diarrhea.",
+      "Correcting the rate and assessing tolerance and other causes supports safe enteral nutrition."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 428 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS RDaSH enteral tube feeding adults policy",
+        "url": "https://www.rdash.nhs.uk/policies/enteral-tube-feeding-adults-policy/"
+      }
+    ],
+    "reference": "https://www.rdash.nhs.uk/policies/enteral-tube-feeding-adults-policy/",
+    "answerDistinction": [
+      "If there is vomiting with suspected aspiration, significant abdominal pain or instability, stop the feed and obtain urgent clinical assessment rather than simply adjusting the rate.",
+      "إذا حدث قيء مع اشتباه بالاستنشاق الرئوي أو ألم بطني شديد أو عدم استقرار، فأوقف التغذية واطلب تقييماً عاجلاً بدلاً من مجرد تعديل المعدل."
+    ]
+  },
+  {
+    "id": "nf-2775",
+    "number": 2775,
+    "title": "Question 2775",
+    "topic": "maternity",
+    "question": [
+      "A mother with bacteriologically confirmed pulmonary tuberculosis has a well newborn. Under WHO guidance, what advice should the nurse provide about breastfeeding while the specialist team arranges maternal treatment and newborn assessment?",
+      [
+        "Continue breastfeeding with appropriate infection-control precautions and neonatal evaluation",
+        "Permanently prohibit all breast milk",
+        "Allow breastfeeding but omit neonatal TB assessment",
+        "Automatically give the infant adult-dose TB treatment"
+      ],
+      0,
+      "WHO supports continued breastfeeding with maternal masking near the infant and appropriate neonatal evaluation and preventive management."
+    ],
+    "keyIdea": "TB exposure is primarily airborne; maternal treatment, infection control and infant evaluation are essential even when breastfeeding continues.",
+    "keyIdeaAr": "ينتقل السل الرئوي أساساً عبر الهواء؛ لذا يبقى علاج الأم واحتياطات العدوى وتقييم الرضيع ضرورياً حتى مع استمرار الرضاعة الطبيعية.",
+    "rationales": [
+      "WHO supports continued breastfeeding with maternal masking near the infant and appropriate neonatal evaluation and preventive management.",
+      "Pulmonary TB alone does not routinely require permanent cessation of breast milk.",
+      "Exposed newborns require evaluation for TB disease and appropriate preventive care.",
+      "Neonatal medication regimens must be selected and dosed by the specialist team."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 467 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO TB Knowledge Sharing: management of asymptomatic neonates of mothers with TB",
+        "url": "https://tbksp.who.int/en/node/2090"
+      }
+    ],
+    "reference": "https://tbksp.who.int/en/node/2090",
+    "answerDistinction": [
+      "If the mother has drug-resistant TB or the infant is symptomatic, obtain specialist advice for individualized infection control and treatment; follow local public health guidance.",
+      "إذا كانت الأم مصابة بسل مقاوم للأدوية أو ظهرت أعراض على الرضيع، فاطلب رأي الاختصاصي لتحديد الاحتياطات والعلاج المناسبين واتبع إرشادات الصحة العامة المحلية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
