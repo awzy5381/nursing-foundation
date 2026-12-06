@@ -26946,6 +26946,117 @@ const items=[
       "If the mother has drug-resistant TB or the infant is symptomatic, obtain specialist advice for individualized infection control and treatment; follow local public health guidance.",
       "إذا كانت الأم مصابة بسل مقاوم للأدوية أو ظهرت أعراض على الرضيع، فاطلب رأي الاختصاصي لتحديد الاحتياطات والعلاج المناسبين واتبع إرشادات الصحة العامة المحلية."
     ]
+  },
+  {
+    "id": "nf-2776",
+    "number": 2776,
+    "title": "Question 2776",
+    "topic": "emergency",
+    "question": [
+      "Smoke is entering a hospital room. A nonambulatory patient inside is in immediate danger, while ambulatory patients in the adjacent protected compartment are safe. Which action should the nurse prioritize if it is safe to do so?",
+      [
+        "Evacuate the ambulatory patients in the protected compartment first",
+        "Remove the patient in immediate danger with appropriate assistance and activate the emergency response",
+        "Collect the patient records before moving anyone",
+        "Attempt to fight the fire before removing the patient"
+      ],
+      1,
+      "Rescue from immediate danger, when safe, is the first priority; mobilize help and follow the facility fire plan."
+    ],
+    "keyIdea": "Fire evacuation priorities depend on immediate danger, the evacuation plan and available safe assistance; ambulatory patients are not always first.",
+    "keyIdeaAr": "تعتمد أولوية الإخلاء على الخطر المباشر وخطة المنشأة والمساعدة الآمنة المتاحة؛ ولا يكون القادرون على المشي دائماً أول من يُخلى.",
+    "rationales": [
+      "Mobility alone does not override immediate exposure to fire or smoke.",
+      "Rescue from immediate danger, when safe, is the first priority; mobilize help and follow the facility fire plan.",
+      "Records must not delay life safety actions.",
+      "Only trained staff should attempt safe extinguishment, and it must not delay rescue or alarm activation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 216 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "UCLA Health fire response procedures",
+        "url": "https://www.uclahealth.org/safety/fire-safety/fire-response"
+      }
+    ],
+    "reference": "https://www.uclahealth.org/safety/fire-safety/fire-response",
+    "answerDistinction": [
+      "If no patient is in immediate danger and a planned evacuation has been ordered, follow the facility's designated sequence and route. If rescue would expose staff to unsafe smoke or flames, withdraw and summon emergency responders.",
+      "إذا لم يكن أي مريض في خطر مباشر وصدر أمر بإخلاء منظم، فاتبع ترتيب الإخلاء ومساره المعتمدين. وإذا كان الإنقاذ سيعرّض العاملين لدخان أو لهب غير آمن، فابتعد واطلب فرق الطوارئ."
+    ]
+  },
+  {
+    "id": "nf-2777",
+    "number": 2777,
+    "title": "Question 2777",
+    "topic": "fundamentals",
+    "question": [
+      "An alert adult has been cleared for oral feeding and requires full assistance. The patient is sitting upright and the swallowing plan specifies ordinary assisted feeding. Where should the nursing assistant position themselves?",
+      [
+        "Stand above the patient and offer food from overhead",
+        "Sit behind the patient's chair",
+        "Sit facing the patient at approximately eye level",
+        "Stand at the doorway while giving verbal instructions"
+      ],
+      2,
+      "Face-to-face eye-level positioning supports observation, communication and safe feeding."
+    ],
+    "keyIdea": "Distinguish patient positioning (upright when appropriate) from caregiver positioning (at eye level). Follow the individual swallowing plan, allow time for each mouthful and observe for difficulty.",
+    "keyIdeaAr": "فرّق بين وضعية المريض (الجلوس منتصباً عندما يكون ذلك مناسباً) ووضعية مقدم الرعاية (عند مستوى العين). اتبع خطة البلع الفردية وأعطِ وقتاً لكل لقمة وراقب علامات صعوبة البلع.",
+    "rationales": [
+      "Feeding from above may encourage an unfavorable head position and limits observation.",
+      "The patient cannot easily see the food or caregiver from behind.",
+      "Face-to-face eye-level positioning supports observation, communication and safe feeding.",
+      "The caregiver needs to be close enough to assist and observe swallowing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 285 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Leeds Community Healthcare NHS safer eating and drinking strategies",
+        "url": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/adults-speech-and-language-therapy-2/i-work-in-a-care-home/e-learning-toolkit-and-resources-for-swallowing-difficulties/eating-and-drinking-strategies/"
+      }
+    ],
+    "reference": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/adults-speech-and-language-therapy-2/i-work-in-a-care-home/e-learning-toolkit-and-resources-for-swallowing-difficulties/eating-and-drinking-strategies/",
+    "answerDistinction": [
+      "If the person becomes drowsy, develops new coughing or a wet voice during feeding, pause oral intake and seek assessment rather than relying on position alone. Use specialist-directed positioning or texture modifications when prescribed.",
+      "إذا أصبح المريض ناعساً أو ظهر سعال جديد أو تغير الصوت أثناء الإطعام، أوقف تناول الطعام عن طريق الفم مؤقتاً واطلب التقييم بدلاً من الاعتماد على الوضعية وحدها. اتبع وضعية البلع وقوام الطعام المحددين من الاختصاصي."
+    ]
+  },
+  {
+    "id": "nf-2778",
+    "number": 2778,
+    "title": "Question 2778",
+    "topic": "fundamentals",
+    "question": [
+      "A fire alarm has already been activated on a hospital ward. Staff have safely removed everyone in immediate danger and the fire plan directs them to contain smoke before moving to a protected area. Which action is appropriate?",
+      [
+        "Prop open the fire doors",
+        "Close relevant doors if safe and keep evacuation routes clear",
+        "Use the elevator to investigate the affected floor",
+        "Silence the alarm without authorization"
+      ],
+      1,
+      "Closing doors helps limit smoke spread; follow the facility evacuation plan without compromising escape."
+    ],
+    "keyIdea": "In the RACE framework, containment follows rescue and alarm activation when safe; closing doors is not always the first action at an active fire.",
+    "keyIdeaAr": "في إطار RACE تأتي مرحلة الاحتواء بعد الإنقاذ وتفعيل الإنذار عندما يكون ذلك آمناً؛ وإغلاق الأبواب ليس دائماً الإجراء الأول عند نشوب حريق.",
+    "rationales": [
+      "Open doors permit smoke to spread between compartments.",
+      "Closing doors helps limit smoke spread; follow the facility evacuation plan without compromising escape.",
+      "Use the designated safe route and do not use ordinary elevators during fire evacuation.",
+      "Alarm systems must remain available to coordinate the response."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 381 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "UCLA Health fire response procedures",
+        "url": "https://www.uclahealth.org/safety/fire-safety/fire-response"
+      }
+    ],
+    "reference": "https://www.uclahealth.org/safety/fire-safety/fire-response",
+    "answerDistinction": [
+      "If someone is in immediate danger, safe rescue takes priority. If the alarm has not been activated, alert the emergency response system promptly. If smoke prevents safe containment, withdraw and follow emergency instructions.",
+      "إذا كان شخص في خطر مباشر، تكون الأولوية للإنقاذ الآمن. وإذا لم يُفعّل الإنذار، فعّل نظام الطوارئ بسرعة. وإذا منع الدخان الاحتواء الآمن، فابتعد واتبع تعليمات الطوارئ."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
