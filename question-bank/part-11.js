@@ -6650,6 +6650,1227 @@ const items=[
       "Tachycardia, cool clammy skin and bleeding support hypovolemia. Mixed shock is possible; do not rely on pulse pattern alone.",
       "يدعم تسرع القلب وبرودة الجلد وتعرقه والنزف نقص الحجم. قد تحدث صدمة مختلطة؛ لا تعتمد على نمط النبض وحده."
     ]
+  },
+  {
+    "id": "nf-2228",
+    "number": 2228,
+    "title": "Question 2228",
+    "topic": "medical",
+    "question": [
+      "A 16-year-old has primary amenorrhea, short stature, webbed neck, limited breast development and elevated FSH. Which diagnosis is most consistent?",
+      [
+        "Hyperprolactinemia alone",
+        "Turner syndrome",
+        "Functional hypothalamic amenorrhea",
+        "Confirmed pregnancy"
+      ],
+      1,
+      "Gonadal dysgenesis with characteristic physical findings supports Turner syndrome."
+    ],
+    "keyIdea": "Amenorrhea alone does not diagnose Turner syndrome; additional features were added to support the recalled answer. Chromosome analysis can confirm it.",
+    "keyIdeaAr": "انقطاع الطمث وحده لا يشخص تيرنر؛ أضيفت علامات داعمة للجواب المسترجع ويمكن تأكيده بتحليل الصبغيات.",
+    "rationales": [
+      "Hyperprolactinemia does not explain the characteristic phenotype.",
+      "Gonadal dysgenesis with characteristic physical findings supports Turner syndrome.",
+      "Hypothalamic suppression usually produces low or inappropriately normal FSH.",
+      "Pregnancy should be excluded when appropriate but is not established by these findings."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 241 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ASRM amenorrhea evaluation 2024",
+        "url": "https://prod.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/"
+      }
+    ],
+    "reference": "https://prod.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/",
+    "answerDistinction": [
+      "Low FSH and estradiol in energy deficiency favor hypothalamic dysfunction; normal breasts with an absent uterus require a different diagnostic pathway.",
+      "انخفاض FSH والإستراديول مع نقص الطاقة يرجح خللاً وطائياً؛ نمو الثدي الطبيعي مع غياب الرحم يحتاج مساراً تشخيصياً مختلفاً."
+    ]
+  },
+  {
+    "id": "nf-2229",
+    "number": 2229,
+    "title": "Question 2229",
+    "topic": "medical",
+    "question": [
+      "Which physical pattern is characteristic of chronic cortisol excess?",
+      [
+        "Rounded face and truncal adiposity",
+        "Weight loss and generalized hyperpigmentation",
+        "Exophthalmos and tremor",
+        "Cold intolerance and bradycardia"
+      ],
+      0,
+      "Cortisol excess can redistribute fat to the face and trunk."
+    ],
+    "keyIdea": "Cushing syndrome reflects glucocorticoid excess; proximal weakness, bruising and wide purple striae may also occur.",
+    "keyIdeaAr": "تعكس متلازمة كوشينغ فرط القشرانيات السكرية؛ وقد يظهر ضعف العضلات القريبة والتكدم والخطوط الأرجوانية العريضة.",
+    "rationales": [
+      "Cortisol excess can redistribute fat to the face and trunk.",
+      "These can suggest primary adrenal insufficiency.",
+      "These can suggest hyperthyroidism.",
+      "These can suggest hypothyroidism."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 242 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK Cushing syndrome",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome",
+    "answerDistinction": [
+      "Cortisol deficiency with hypotension and hyperpigmentation suggests primary adrenal insufficiency. Cushing disease specifically means pituitary ACTH excess.",
+      "نقص الكورتيزول مع هبوط الضغط وفرط التصبغ يوحي بقصور الكظر الأولي. مرض كوشينغ يعني تحديداً فرط ACTH النخامي."
+    ]
+  },
+  {
+    "id": "nf-2230",
+    "number": 2230,
+    "title": "Question 2230",
+    "topic": "medical",
+    "question": [
+      "When should an adult take a prescribed standard morning levothyroxine tablet to optimize absorption?",
+      [
+        "With calcium at breakfast",
+        "Only when fatigue occurs",
+        "Double the dose whenever taken with food",
+        "On an empty stomach 30–60 minutes before breakfast"
+      ],
+      3,
+      "Fasting administration supports consistent absorption."
+    ],
+    "keyIdea": "Consistent timing and separation from interfering medicines promote stable thyroid hormone levels.",
+    "keyIdeaAr": "يساعد ثبات التوقيت والفصل عن الأدوية المتداخلة في استقرار هرمون الدرق.",
+    "rationales": [
+      "Calcium can reduce absorption.",
+      "Replacement requires consistent dosing.",
+      "Dose changes require clinician direction.",
+      "Fasting administration supports consistent absorption."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 244 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ATA thyroid hormone treatment",
+        "url": "https://www.thyroid.org/thyroid-hormone-treatment/"
+      }
+    ],
+    "reference": "https://www.thyroid.org/thyroid-hormone-treatment/",
+    "answerDistinction": [
+      "A consistent bedtime regimen away from meals may be an alternative. Calcium and iron generally require separation from levothyroxine.",
+      "قد يكون التناول المنتظم قبل النوم بعيداً عن الطعام بديلاً. يحتاج الكالسيوم والحديد عادة إلى الفصل عن الليفوثيروكسين."
+    ]
+  },
+  {
+    "id": "nf-2231",
+    "number": 2231,
+    "title": "Question 2231",
+    "topic": "medical",
+    "question": [
+      "Which vaccine is routinely recommended each season for eligible adults with diabetes to reduce influenza complications?",
+      [
+        "Annual full HPV series",
+        "Annual full hepatitis B primary series",
+        "Influenza vaccine",
+        "Annual BCG"
+      ],
+      2,
+      "Diabetes increases the risk of severe influenza; seasonal vaccination is recommended."
+    ],
+    "keyIdea": "Other indicated vaccines also matter; the recalled answer does not establish a universal vaccine priority.",
+    "keyIdeaAr": "اللقاحات الأخرى المستطبة مهمة أيضاً؛ لا يثبت الجواب المسترجع أولوية لقاح واحد في جميع الحالات.",
+    "rationales": [
+      "HPV follows a defined dose schedule.",
+      "Hepatitis B primary vaccination is not routinely repeated yearly.",
+      "Diabetes increases the risk of severe influenza; seasonal vaccination is recommended.",
+      "BCG is not routinely repeated annually."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 245 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC influenza and diabetes",
+        "url": "https://www.cdc.gov/flu/highrisk/diabetes.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/flu/highrisk/diabetes.html",
+    "answerDistinction": [
+      "Pneumococcal and hepatitis B vaccine eligibility depends on age, risk, previous doses and local guidance.",
+      "تعتمد أهلية لقاح المكورات الرئوية والتهاب الكبد B على العمر والخطر والجرعات السابقة والإرشادات المحلية."
+    ]
+  },
+  {
+    "id": "nf-2232",
+    "number": 2232,
+    "title": "Question 2232",
+    "topic": "medical",
+    "question": [
+      "An alert adult has glucose 30 mg/dL and can swallow safely. What is the immediate nursing action under a hypoglycemia protocol?",
+      [
+        "Encourage exercise",
+        "Give fast-acting oral glucose and recheck after 15 minutes",
+        "Notify the clinician but wait without treating",
+        "Give correction insulin"
+      ],
+      1,
+      "Prompt glucose treatment is necessary when swallowing is safe."
+    ],
+    "keyIdea": "The recalled answer is notification alone; urgent glucose treatment must not be delayed. Level 3 hypoglycemia is defined by need for assistance, not a glucose number.",
+    "keyIdeaAr": "الجواب المسترجع هو الإبلاغ وحده؛ لا يجوز تأخير علاج نقص السكر. يحدد المستوى الثالث بالحاجة للمساعدة لا برقم السكر.",
+    "rationales": [
+      "Exercise may worsen hypoglycemia.",
+      "Prompt glucose treatment is necessary when swallowing is safe.",
+      "Notification must not delay treatment.",
+      "Insulin would lower glucose further."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 246 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 hypoglycemia",
+        "url": "https://doi.org/10.2337/dc26-s006"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s006",
+    "answerDistinction": [
+      "If swallowing is unsafe, avoid oral intake and use IV glucose or glucagon as appropriate under emergency protocol. Re-treat persistent hypoglycemia.",
+      "إذا كان البلع غير آمن فتجنب الفم واستخدم الغلوكوز الوريدي أو الغلوكاغون وفق بروتوكول الطوارئ. كرر العلاج إذا استمر النقص."
+    ]
+  },
+  {
+    "id": "nf-2233",
+    "number": 2233,
+    "title": "Question 2233",
+    "topic": "medical",
+    "question": [
+      "A patient has permanent primary hypothyroidism after total thyroidectomy. How long is replacement usually necessary?",
+      [
+        "Lifelong with periodic reassessment",
+        "Until the wound heals",
+        "Exactly two weeks",
+        "Only on symptomatic days"
+      ],
+      0,
+      "A permanently absent thyroid cannot provide sufficient hormone."
+    ],
+    "keyIdea": "Permanent hypothyroidism generally requires lifelong replacement with laboratory-guided dose adjustments.",
+    "keyIdeaAr": "يتطلب قصور الدرق الدائم عادة علاجاً تعويضياً مدى الحياة مع تعديل الجرعة وفق التحاليل.",
+    "rationales": [
+      "A permanently absent thyroid cannot provide sufficient hormone.",
+      "Wound healing does not restore hormone production.",
+      "Two weeks is inadequate for permanent loss.",
+      "Replacement must be consistent."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 247 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ATA thyroid hormone treatment",
+        "url": "https://www.thyroid.org/thyroid-hormone-treatment/"
+      }
+    ],
+    "reference": "https://www.thyroid.org/thyroid-hormone-treatment/",
+    "answerDistinction": [
+      "Transient thyroiditis or another reversible cause may allow supervised withdrawal; do not stop permanent replacement independently.",
+      "قد يسمح التهاب الدرق العابر أو سبب قابل للعكس بإيقاف العلاج تحت الإشراف؛ لا توقف التعويض الدائم ذاتياً."
+    ]
+  },
+  {
+    "id": "nf-2234",
+    "number": 2234,
+    "title": "Question 2234",
+    "topic": "medical",
+    "question": [
+      "Which hormone primarily promotes breast ductal growth during typical female puberty?",
+      [
+        "Insulin",
+        "Aldosterone",
+        "Parathyroid hormone",
+        "Estrogen"
+      ],
+      3,
+      "Estrogen promotes pubertal ductal growth."
+    ],
+    "keyIdea": "Breast development depends on coordinated hormone action; estrogen is central to ductal growth.",
+    "keyIdeaAr": "يعتمد نمو الثدي على عمل هرموني منسق؛ الإستروجين أساسي لنمو القنوات.",
+    "rationales": [
+      "Insulin regulates glucose metabolism.",
+      "Aldosterone regulates sodium and potassium.",
+      "PTH regulates calcium.",
+      "Estrogen promotes pubertal ductal growth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 248 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax reproductive anatomy and physiology",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction",
+    "answerDistinction": [
+      "Progesterone supports lobuloalveolar development, prolactin milk production, and oxytocin milk ejection.",
+      "يدعم البروجستيرون نمو الفصيصات والأسناخ، والبرولاكتين إنتاج الحليب، والأوكسيتوسين قذفه."
+    ]
+  },
+  {
+    "id": "nf-2235",
+    "number": 2235,
+    "title": "Question 2235",
+    "topic": "medical",
+    "question": [
+      "During typical XY fetal development, which hormone promotes Wolffian duct differentiation into male internal reproductive structures?",
+      [
+        "Oxytocin",
+        "Prolactin",
+        "Testosterone",
+        "Progesterone"
+      ],
+      2,
+      "Fetal testicular testosterone supports Wolffian duct differentiation."
+    ],
+    "keyIdea": "Chromosomal sex is established at fertilization; testosterone contributes to later sexual differentiation rather than determining chromosomal sex as stated in the recall.",
+    "keyIdeaAr": "يتحدد الجنس الصبغي عند الإخصاب؛ ويسهم التستوستيرون في التمايز الجنسي اللاحق لا في تحديد الجنس الصبغي كما في الاسترجاع.",
+    "rationales": [
+      "Oxytocin promotes contraction and milk ejection.",
+      "Prolactin supports milk production.",
+      "Fetal testicular testosterone supports Wolffian duct differentiation.",
+      "Progesterone supports pregnancy rather than this androgen-dependent process."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 249 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax reproductive anatomy and physiology",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction",
+    "answerDistinction": [
+      "Dihydrotestosterone is particularly important for typical male external genital development; anti-Müllerian hormone promotes Müllerian duct regression.",
+      "الديهدروتستوستيرون مهم خاصة لتطور الأعضاء الخارجية الذكرية النموذجية؛ ويسبب الهرمون المضاد لمولر تراجع قنوات مولر."
+    ]
+  },
+  {
+    "id": "nf-2236",
+    "number": 2236,
+    "title": "Question 2236",
+    "topic": "medical",
+    "question": [
+      "Which electrolyte pattern is characteristic of untreated primary adrenal insufficiency with aldosterone deficiency?",
+      [
+        "Elevated troponin as the defining finding",
+        "Hyponatremia and hyperkalemia",
+        "Hypernatremia and hypokalemia",
+        "Isolated hypercalcemia as the defining pattern"
+      ],
+      1,
+      "Aldosterone deficiency causes sodium loss and potassium retention."
+    ],
+    "keyIdea": "Monitor electrolytes, glucose and hemodynamics in adrenal insufficiency.",
+    "keyIdeaAr": "راقب الشوارد والسكر والدورة الدموية في قصور الكظر.",
+    "rationales": [
+      "Troponin is not a diagnostic marker of adrenal insufficiency.",
+      "Aldosterone deficiency causes sodium loss and potassium retention.",
+      "This reverses the expected pattern.",
+      "Calcium abnormalities may occur but are not the characteristic pair."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 250 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Endocrine Society primary adrenal insufficiency",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+      }
+    ],
+    "reference": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+    "answerDistinction": [
+      "Secondary adrenal insufficiency usually preserves aldosterone, making hyperkalemia less typical. Suspected crisis requires urgent treatment.",
+      "يحافظ القصور الكظري الثانوي عادة على الألدوستيرون، لذا يقل شيوع فرط البوتاسيوم. الأزمة المشتبهة تحتاج علاجاً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2237",
+    "number": 2237,
+    "title": "Question 2237",
+    "topic": "medical",
+    "question": [
+      "A critically ill adult without diagnosed diabetes develops hyperglycemia. Which explanation is plausible?",
+      [
+        "Stress-induced hyperglycemia",
+        "Critical illness always causes hypoglycemia",
+        "A single high result proves permanent type 1 diabetes",
+        "Infection cannot affect glucose"
+      ],
+      0,
+      "Counterregulatory hormones and inflammation increase glucose production and insulin resistance."
+    ],
+    "keyIdea": "Stress hyperglycemia can be transient, but previously unrecognized diabetes is also possible.",
+    "keyIdeaAr": "قد يكون فرط سكر الشدة عابراً، لكن السكري غير المشخص سابقاً ممكن أيضاً.",
+    "rationales": [
+      "Counterregulatory hormones and inflammation increase glucose production and insulin resistance.",
+      "Illness can produce either high or low glucose.",
+      "One result cannot establish diabetes type or permanence.",
+      "Infection can substantially alter glycemia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 251 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 hospital diabetes",
+        "url": "https://doi.org/10.2337/dc26-s016"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s016",
+    "answerDistinction": [
+      "Elevated HbA1c may indicate pre-existing dysglycemia. Glucocorticoids and enteral nutrition may also contribute.",
+      "قد يشير HbA1c المرتفع إلى اضطراب سكر سابق. قد تسهم القشرانيات السكرية والتغذية المعوية أيضاً."
+    ]
+  },
+  {
+    "id": "nf-2238",
+    "number": 2238,
+    "title": "Question 2238",
+    "topic": "medical",
+    "question": [
+      "Which hormone promotes secretory transformation of the estrogen-primed endometrium and supports breast lobuloalveolar development?",
+      [
+        "Aldosterone",
+        "TSH",
+        "ADH",
+        "Progesterone"
+      ],
+      3,
+      "Progesterone acts on both reproductive tissues."
+    ],
+    "keyIdea": "Progesterone prepares reproductive tissues for pregnancy following estrogen priming.",
+    "keyIdeaAr": "يهيئ البروجستيرون الأنسجة التناسلية للحمل بعد تهيئتها بالإستروجين.",
+    "rationales": [
+      "Aldosterone regulates renal electrolytes.",
+      "TSH stimulates thyroid hormone synthesis.",
+      "ADH regulates water balance.",
+      "Progesterone acts on both reproductive tissues."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 252 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax reproductive anatomy and physiology",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction",
+    "answerDistinction": [
+      "Estrogen promotes endometrial proliferation and breast ductal growth; prolactin and oxytocin have different lactation roles.",
+      "يعزز الإستروجين تكاثر بطانة الرحم ونمو القنوات؛ وللبرولاكتين والأوكسيتوسين أدوار مختلفة في الرضاعة."
+    ]
+  },
+  {
+    "id": "nf-2239",
+    "number": 2239,
+    "title": "Question 2239",
+    "topic": "medical",
+    "question": [
+      "A newly diagnosed adult with type 2 diabetes feels overwhelmed about food choices. Which nursing response is best?",
+      [
+        "Eliminate all carbohydrates permanently",
+        "Dismiss the concern",
+        "Arrange individualized nutrition therapy with a registered dietitian",
+        "Give a rigid plan without assessing preferences"
+      ],
+      2,
+      "A dietitian can tailor nutrition therapy to individual needs and resources."
+    ],
+    "keyIdea": "Nutrition therapy should be individualized and practical, considering culture, preferences, finances and treatment.",
+    "keyIdeaAr": "ينبغي تخصيص العلاج الغذائي عملياً مع مراعاة الثقافة والتفضيلات والموارد والعلاج.",
+    "rationales": [
+      "Universal carbohydrate elimination is not recommended.",
+      "Supportive communication is important.",
+      "A dietitian can tailor nutrition therapy to individual needs and resources.",
+      "Rigid plans may not be feasible."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 253 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 health behaviors",
+        "url": "https://doi.org/10.2337/dc26-s005"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s005",
+    "answerDistinction": [
+      "Treat active hypoglycemia first. Kidney disease, pregnancy or insulin use may change nutritional and monitoring requirements.",
+      "عالج نقص السكر الفعلي أولاً. قد تغير أمراض الكلى أو الحمل أو الإنسولين متطلبات التغذية والمراقبة."
+    ]
+  },
+  {
+    "id": "nf-2240",
+    "number": 2240,
+    "title": "Question 2240",
+    "topic": "medical",
+    "question": [
+      "A woman taking levothyroxine has declining bone density and chronically suppressed TSH due to excessive replacement. Which factor may contribute?",
+      [
+        "Normal thyroid function proving a drug effect",
+        "Thyroid hormone over-replacement",
+        "All appropriately dosed replacement causes osteoporosis",
+        "Adequate calcium as the sole cause"
+      ],
+      1,
+      "Excess thyroid hormone can accelerate bone turnover."
+    ],
+    "keyIdea": "The recall attributes bone loss to synthetic thyroid hormone; excessive exposure is the important distinction.",
+    "keyIdeaAr": "ينسب الاسترجاع فقد العظم للهرمون الدرقي الصناعي؛ فرط التعويض هو الفرق المهم.",
+    "rationales": [
+      "Normal thyroid function would not establish excess exposure.",
+      "Excess thyroid hormone can accelerate bone turnover.",
+      "Appropriate replacement is not inherently a cause of osteoporosis.",
+      "Adequate calcium does not explain this scenario."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 254 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ATA thyroid hormone treatment",
+        "url": "https://www.thyroid.org/thyroid-hormone-treatment/"
+      }
+    ],
+    "reference": "https://www.thyroid.org/thyroid-hormone-treatment/",
+    "answerDistinction": [
+      "With TSH at an appropriate target, consider menopause, age, glucocorticoids and other risk factors rather than assuming levothyroxine caused bone loss.",
+      "إذا كان TSH ضمن الهدف المناسب فقيّم سن اليأس والعمر والقشرانيات السكرية وعوامل الخطر الأخرى بدلاً من افتراض أن الليفوثيروكسين سبب فقد العظم."
+    ]
+  },
+  {
+    "id": "nf-2241",
+    "number": 2241,
+    "title": "Question 2241",
+    "topic": "medical",
+    "question": [
+      "An adult with type 1 diabetes is admitted with metformin as the only glucose-lowering order and no basal insulin. What should the nurse do?",
+      [
+        "Urgently clarify the regimen and ensure essential insulin is not omitted",
+        "Accept metformin as an insulin substitute",
+        "Stop glucose monitoring",
+        "Give extra metformin to prevent DKA"
+      ],
+      0,
+      "Type 1 diabetes requires insulin; omission risks DKA."
+    ],
+    "keyIdea": "Metformin may occasionally be used as an adjunct but must never replace essential insulin in type 1 diabetes.",
+    "keyIdeaAr": "قد يستخدم الميتفورمين أحياناً مساعداً لكنه لا يحل محل الإنسولين الأساسي في السكري من النوع الأول.",
+    "rationales": [
+      "Type 1 diabetes requires insulin; omission risks DKA.",
+      "Metformin cannot replace essential insulin.",
+      "Monitoring remains necessary.",
+      "Metformin cannot prevent insulin-deficiency ketosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 255 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 Standards of Care",
+        "url": "https://professional.diabetes.org/standards-of-care"
+      }
+    ],
+    "reference": "https://professional.diabetes.org/standards-of-care",
+    "answerDistinction": [
+      "If metformin accompanies insulin, verify indication and renal suitability rather than assuming the order is always wrong.",
+      "إذا وصف الميتفورمين مع الإنسولين فتحقق من الاستطباب وملاءمة الكلى بدلاً من افتراض أن الأمر خطأ دائماً."
+    ]
+  },
+  {
+    "id": "nf-2242",
+    "number": 2242,
+    "title": "Question 2242",
+    "topic": "medical",
+    "question": [
+      "Which daily home-care activity best detects small injuries in a person with diabetes before they become serious?",
+      [
+        "Walk barefoot to test sensation",
+        "Wait until an injury causes pain",
+        "Cut calluses with sharp tools",
+        "Inspect the soles, tops and spaces between toes"
+      ],
+      3,
+      "Inspection detects injuries that may be painless because of neuropathy."
+    ],
+    "keyIdea": "Diabetic neuropathy and vascular disease can reduce injury awareness and healing.",
+    "keyIdeaAr": "قد يقلل اعتلال الأعصاب والأوعية السكري الإحساس بالإصابة والالتئام.",
+    "rationales": [
+      "Barefoot walking increases injury risk.",
+      "Neuropathy can mask pain.",
+      "Sharp self-treatment can injure skin.",
+      "Inspection detects injuries that may be painless because of neuropathy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 256 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 foot and eye care",
+        "url": "https://doi.org/10.2337/dc26-s012"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s012",
+    "answerDistinction": [
+      "If vision or mobility limits inspection, arrange help or use a mirror. New ulcers, redness or infection require prompt assessment.",
+      "إذا حد البصر أو الحركة من الفحص فرتب المساعدة أو استخدم مرآة. القرحة أو الاحمرار أو العدوى الجديدة تحتاج تقييماً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2243",
+    "number": 2243,
+    "title": "Question 2243",
+    "topic": "medical",
+    "question": [
+      "An adult with DKA has potassium 5.2 mmol/L before insulin despite osmotic diuresis. Which explanation is correct?",
+      [
+        "Insulin raises extracellular potassium",
+        "Potassium monitoring is unnecessary",
+        "Total body potassium may be depleted despite high serum potassium",
+        "High serum potassium proves excess total stores"
+      ],
+      2,
+      "Extracellular shifts can mask urinary losses; insulin shifts potassium into cells."
+    ],
+    "keyIdea": "DKA treatment requires serial potassium assessment and replacement according to protocol and renal function.",
+    "keyIdeaAr": "يتطلب علاج الحماض الكيتوني تقييماً متكرراً للبوتاسيوم وتعويضه حسب البروتوكول ووظيفة الكلى.",
+    "rationales": [
+      "Insulin usually lowers extracellular potassium.",
+      "Insulin treatment may precipitate hypokalemia.",
+      "Extracellular shifts can mask urinary losses; insulin shifts potassium into cells.",
+      "Serum concentration is not the same as total body stores."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 257 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "2024 adult hyperglycemic crises consensus",
+        "url": "https://link.springer.com/article/10.1007/s00125-024-06183-8"
+      }
+    ],
+    "reference": "https://link.springer.com/article/10.1007/s00125-024-06183-8",
+    "answerDistinction": [
+      "Under the 2024 adult consensus, potassium below 3.5 mmol/L requires replacement and delaying insulin until potassium exceeds 3.5. Follow the applicable protocol.",
+      "وفق توافق البالغين 2024، يستلزم البوتاسيوم دون 3.5 التعويض وتأجيل الإنسولين حتى يتجاوز 3.5 مليمول/لتر. اتبع البروتوكول المعتمد."
+    ]
+  },
+  {
+    "id": "nf-2244",
+    "number": 2244,
+    "title": "Question 2244",
+    "topic": "medical",
+    "question": [
+      "How do insulin requirements usually change immediately after placental delivery in a woman with type 1 diabetes?",
+      [
+        "Remain unchanged regardless of glucose",
+        "Decrease compared with late pregnancy",
+        "Always double",
+        "Permanently disappear"
+      ],
+      1,
+      "Removal of placental hormone effects reduces insulin resistance."
+    ],
+    "keyIdea": "Insulin needs can fall quickly postpartum; monitor hypoglycemia, especially during breastfeeding.",
+    "keyIdeaAr": "قد تنخفض احتياجات الإنسولين سريعاً بعد الولادة؛ راقب نقص السكر خاصة أثناء الرضاعة.",
+    "rationales": [
+      "Doses need postpartum reassessment.",
+      "Removal of placental hormone effects reduces insulin resistance.",
+      "Requirements commonly decrease.",
+      "Type 1 diabetes still requires insulin."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 258 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 pregnancy",
+        "url": "https://doi.org/10.2337/dc26-s015"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s015",
+    "answerDistinction": [
+      "Gestational diabetes may not require medication after delivery but needs postpartum testing. Type 1 diabetes still requires basal insulin.",
+      "قد لا يحتاج سكري الحمل أدوية بعد الولادة لكنه يحتاج فحص المتابعة. السكري من النوع الأول ما زال يحتاج الإنسولين الأساسي."
+    ]
+  },
+  {
+    "id": "nf-2245",
+    "number": 2245,
+    "title": "Question 2245",
+    "topic": "medical",
+    "question": [
+      "An adolescent cannot yet safely administer prescribed insulin independently. Which nursing intervention is appropriate?",
+      [
+        "Teach and assess caregiver skills while supporting gradual self-management",
+        "Omit insulin until independent",
+        "Require unsupervised injections immediately",
+        "Exclude caregivers from teaching"
+      ],
+      0,
+      "Competent caregivers can ensure treatment while the adolescent learns."
+    ],
+    "keyIdea": "Self-management responsibilities should match developmental readiness and family circumstances.",
+    "keyIdeaAr": "ينبغي أن تناسب مسؤوليات الرعاية الذاتية النضج وظروف الأسرة.",
+    "rationales": [
+      "Competent caregivers can ensure treatment while the adolescent learns.",
+      "Omission risks DKA.",
+      "Premature independence can be unsafe.",
+      "Caregiver participation can support safe treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 259 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 children and adolescents",
+        "url": "https://doi.org/10.2337/dc26-s014"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s014",
+    "answerDistinction": [
+      "If the adolescent demonstrates competency and readiness, progressively increase independence while retaining appropriate support.",
+      "إذا أثبت المراهق الكفاءة والاستعداد فزد الاستقلال تدريجياً مع الدعم المناسب."
+    ]
+  },
+  {
+    "id": "nf-2246",
+    "number": 2246,
+    "title": "Question 2246",
+    "topic": "medical",
+    "question": [
+      "A child with type 1 diabetes plans prolonged exercise. What should the nurse teach?",
+      [
+        "Always eat a large meal regardless of glucose",
+        "Skip all insulin for the day",
+        "Exercise despite symptomatic hypoglycemia",
+        "Check glucose and follow an individualized carbohydrate and insulin plan"
+      ],
+      3,
+      "Exercise plans depend on glucose, insulin, duration and intensity."
+    ],
+    "keyIdea": "The recalled advice to eat more before exercise must be individualized and glucose-guided.",
+    "keyIdeaAr": "تحتاج نصيحة الاسترجاع بتناول المزيد قبل التمرين إلى تخصيص وفق قياس السكر.",
+    "rationales": [
+      "A fixed meal is not appropriate in every situation.",
+      "Insulin omission can cause ketosis.",
+      "Low glucose must be treated.",
+      "Exercise plans depend on glucose, insulin, duration and intensity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 260 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 children and adolescents",
+        "url": "https://doi.org/10.2337/dc26-s014"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s014",
+    "answerDistinction": [
+      "Treat hypoglycemia before exercise. Marked hyperglycemia with elevated ketones may require postponing exercise and following the sick-day plan.",
+      "عالج نقص السكر قبل التمرين. قد يتطلب فرط السكر الشديد مع الكيتونات تأجيل النشاط واتباع خطة أيام المرض."
+    ]
+  },
+  {
+    "id": "nf-2247",
+    "number": 2247,
+    "title": "Question 2247",
+    "topic": "medical",
+    "question": [
+      "Which medication history raises concern for glucocorticoid-induced adrenal crisis?",
+      [
+        "Routine artificial tear use",
+        "Stopping a multivitamin",
+        "Abrupt withdrawal after prolonged systemic glucocorticoid use",
+        "Completing one acetaminophen dose"
+      ],
+      2,
+      "Prolonged glucocorticoids can suppress the HPA axis."
+    ],
+    "keyIdea": "When adrenal suppression is possible, steroid withdrawal should follow a clinician-directed taper and assessment.",
+    "keyIdeaAr": "عند احتمال تثبيط الكظر ينبغي إيقاف الستيرويد بخطة تخفيض وتقييم طبي.",
+    "rationales": [
+      "Artificial tears do not suppress the HPA axis.",
+      "Stopping vitamins does not cause this mechanism.",
+      "Prolonged glucocorticoids can suppress the HPA axis.",
+      "Acetaminophen does not cause this typical mechanism."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 262 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Endocrine Society glucocorticoid-induced adrenal insufficiency",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency"
+      }
+    ],
+    "reference": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency",
+    "answerDistinction": [
+      "Acute illness, vomiting or surgery may precipitate crisis in patients with adrenal insufficiency even without recent withdrawal.",
+      "قد يسبب المرض الحاد أو القيء أو الجراحة أزمة لدى المصاب بقصور الكظر حتى دون إيقاف حديث."
+    ]
+  },
+  {
+    "id": "nf-2248",
+    "number": 2248,
+    "title": "Question 2248",
+    "topic": "medical",
+    "question": [
+      "A hospitalized adult with diabetes has rising glucose after starting carbohydrate-containing enteral nutrition. Which explanation is plausible?",
+      [
+        "Hyperglycemia proves tube displacement",
+        "Feed carbohydrate can increase glucose and insulin needs",
+        "All feeds lower glucose",
+        "Nutrition never affects insulin requirements"
+      ],
+      1,
+      "Carbohydrate delivery can contribute to hyperglycemia."
+    ],
+    "keyIdea": "Coordinate glucose monitoring and insulin with the feeding schedule.",
+    "keyIdeaAr": "نسق مراقبة السكر والإنسولين مع جدول التغذية.",
+    "rationales": [
+      "Glucose does not determine tube position.",
+      "Carbohydrate delivery can contribute to hyperglycemia.",
+      "Enteral nutrition does not always lower glucose.",
+      "Feeding schedule affects insulin requirements."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 263 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 hospital diabetes",
+        "url": "https://doi.org/10.2337/dc26-s016"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s016",
+    "answerDistinction": [
+      "If feeds stop while nutritional insulin remains active, hypoglycemia may occur; follow the interruption protocol.",
+      "إذا توقفت التغذية مع بقاء الإنسولين الغذائي فعالاً فقد يحدث نقص السكر؛ اتبع بروتوكول انقطاع التغذية."
+    ]
+  },
+  {
+    "id": "nf-2249",
+    "number": 2249,
+    "title": "Question 2249",
+    "topic": "medical",
+    "question": [
+      "A patient with type 2 diabetes believes family history is irrelevant after diagnosis. Which response is accurate?",
+      [
+        "Family history reflects inherited susceptibility and is relevant to counseling and risk assessment",
+        "Family history guarantees identical complications",
+        "Diabetes has no inherited component",
+        "Inherited risk makes healthy behavior useless"
+      ],
+      0,
+      "Family history contributes to susceptibility and can guide family counseling."
+    ],
+    "keyIdea": "Family history describes predisposition but cannot determine an individual's outcome alone.",
+    "keyIdeaAr": "يصف التاريخ العائلي الاستعداد لكنه لا يحدد نتيجة الفرد وحده.",
+    "rationales": [
+      "Family history contributes to susceptibility and can guide family counseling.",
+      "Outcomes vary by individual.",
+      "Genetic and environmental factors both contribute.",
+      "Modifiable risk management remains beneficial."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 265 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 Standards of Care",
+        "url": "https://professional.diabetes.org/standards-of-care"
+      }
+    ],
+    "reference": "https://professional.diabetes.org/standards-of-care",
+    "answerDistinction": [
+      "Physical activity and nutrition are modifiable factors; family history itself is nonmodifiable.",
+      "النشاط والتغذية عوامل قابلة للتعديل؛ أما التاريخ العائلي نفسه فلا."
+    ]
+  },
+  {
+    "id": "nf-2250",
+    "number": 2250,
+    "title": "Question 2250",
+    "topic": "medical",
+    "question": [
+      "A stable patient with hyperthyroidism reports tremor, anxiety and poor sleep. Which supportive nursing measure is appropriate?",
+      [
+        "Encourage vigorous activity during palpitations",
+        "Increase stimulation",
+        "Stop antithyroid medication",
+        "Provide a quiet comfortable environment and rest periods"
+      ],
+      3,
+      "A calm environment can support rest and comfort."
+    ],
+    "keyIdea": "Environmental support improves comfort but does not correct thyroid hormone excess.",
+    "keyIdeaAr": "تحسن الرعاية البيئية الراحة لكنها لا تصحح فرط هرمون الدرق.",
+    "rationales": [
+      "Vigorous activity may worsen symptoms.",
+      "Excess stimulation may increase distress.",
+      "Medication changes require clinician direction.",
+      "A calm environment can support rest and comfort."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 266 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ATA childhood hyperthyroidism",
+        "url": "https://www.thyroid.org/hyperthyroidism-children-adolescents/"
+      }
+    ],
+    "reference": "https://www.thyroid.org/hyperthyroidism-children-adolescents/",
+    "answerDistinction": [
+      "High fever, severe tachycardia or altered consciousness raises concern for thyroid storm and requires emergency treatment.",
+      "الحمى الشديدة أو تسرع القلب الشديد أو اضطراب الوعي يثير احتمال العاصفة الدرقية ويحتاج علاجاً إسعافياً."
+    ]
+  },
+  {
+    "id": "nf-2251",
+    "number": 2251,
+    "title": "Question 2251",
+    "topic": "medical",
+    "question": [
+      "A stable adult reports persistent high glucose despite prescribed diabetes medication. What should the nurse assess before coordinating a change?",
+      [
+        "Double every dose independently",
+        "Stop monitoring",
+        "Glucose trends, medication use, nutrition, illness and adherence barriers",
+        "Assume intentional nonadherence"
+      ],
+      2,
+      "Assessment identifies contributors and supports safe treatment adjustment."
+    ],
+    "keyIdea": "Explore reasons for hyperglycemia and collaborate with the prescribing team.",
+    "keyIdeaAr": "استكشف أسباب فرط السكر وتعاون مع الفريق الواصف.",
+    "rationales": [
+      "Unsupervised dose increases may cause harm.",
+      "Monitoring remains essential.",
+      "Assessment identifies contributors and supports safe treatment adjustment.",
+      "Assumptions undermine patient-centered care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 267 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 hypoglycemia",
+        "url": "https://doi.org/10.2337/dc26-s006"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s006",
+    "answerDistinction": [
+      "Vomiting, dehydration, altered awareness or significant ketones require urgent assessment for a hyperglycemic crisis.",
+      "القيء أو الجفاف أو اضطراب الوعي أو الكيتونات المهمة تستلزم تقييم أزمة فرط السكر عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2252",
+    "number": 2252,
+    "title": "Question 2252",
+    "topic": "medical",
+    "question": [
+      "A patient with known diabetes has capillary glucose 300 mg/dL. What can be concluded from this result alone?",
+      [
+        "Confirmed HHS",
+        "Hyperglycemia",
+        "Hypoglycemia",
+        "Confirmed DKA"
+      ],
+      1,
+      "The value is elevated."
+    ],
+    "keyIdea": "A glucose reading identifies hyperglycemia but cannot independently establish a specific crisis.",
+    "keyIdeaAr": "تحدد قراءة السكر فرط السكر لكنها لا تثبت وحدها نوع الأزمة.",
+    "rationales": [
+      "HHS requires additional hyperosmolarity criteria.",
+      "The value is elevated.",
+      "Hypoglycemia is low glucose.",
+      "DKA requires additional ketosis and acidosis criteria."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 268 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "2024 adult hyperglycemic crises consensus",
+        "url": "https://link.springer.com/article/10.1007/s00125-024-06183-8"
+      }
+    ],
+    "reference": "https://link.springer.com/article/10.1007/s00125-024-06183-8",
+    "answerDistinction": [
+      "Ketosis with metabolic acidosis suggests DKA. Severe hyperglycemia with hyperosmolality and minimal ketosis suggests HHS.",
+      "الكيتونات مع الحماض الاستقلابي توحي بالحماض الكيتوني. فرط السكر الشديد مع فرط الأسمولية وقلة الكيتونات يوحي بمتلازمة فرط الأسمولية."
+    ]
+  },
+  {
+    "id": "nf-2253",
+    "number": 2253,
+    "title": "Question 2253",
+    "topic": "medical",
+    "question": [
+      "A child with Graves hyperthyroidism requires a drug to inhibit thyroid hormone synthesis. Which drug is generally preferred?",
+      [
+        "Methimazole",
+        "Levothyroxine alone",
+        "Fludrocortisone",
+        "Glucagon"
+      ],
+      0,
+      "Methimazole inhibits thyroid hormone synthesis and is generally preferred in children."
+    ],
+    "keyIdea": "Methimazole treats excessive thyroid hormone production; teach families about monitoring and adverse effects.",
+    "keyIdeaAr": "يعالج الميثيمازول فرط إنتاج هرمون الدرق؛ ثقف الأسرة حول المراقبة والآثار الجانبية.",
+    "rationales": [
+      "Methimazole inhibits thyroid hormone synthesis and is generally preferred in children.",
+      "Levothyroxine replaces thyroid hormone.",
+      "Fludrocortisone provides mineralocorticoid activity.",
+      "Glucagon raises blood glucose."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 270 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ATA childhood hyperthyroidism",
+        "url": "https://www.thyroid.org/hyperthyroidism-children-adolescents/"
+      }
+    ],
+    "reference": "https://www.thyroid.org/hyperthyroidism-children-adolescents/",
+    "answerDistinction": [
+      "Fever or sore throat while taking methimazole warrants urgent assessment for agranulocytosis. PTU is generally avoided in children due to severe liver injury risk.",
+      "الحمى أو ألم الحلق أثناء الميثيمازول يستلزم تقييماً عاجلاً لندرة المحببات. يتجنب PTU عادة لدى الأطفال لخطر أذية الكبد الشديدة."
+    ]
+  },
+  {
+    "id": "nf-2254",
+    "number": 2254,
+    "title": "Question 2254",
+    "topic": "medical",
+    "question": [
+      "A patient with adrenal insufficiency develops vomiting, hypotension and confusion. Adrenal crisis is suspected. What is the priority under emergency protocol?",
+      [
+        "Quiet room as sole treatment",
+        "Wait for cortisol results before treatment",
+        "Encourage strenuous activity",
+        "Urgent ABC assessment, parenteral hydrocortisone and IV fluids with escalation"
+      ],
+      3,
+      "Suspected crisis requires immediate glucocorticoid and fluid resuscitation."
+    ],
+    "keyIdea": "The recalled answer suggests a quiet environment; this cannot replace emergency treatment of adrenal crisis.",
+    "keyIdeaAr": "يقترح الاسترجاع بيئة هادئة؛ لا يمكنها أن تحل محل العلاج الإسعافي للأزمة الكظرية.",
+    "rationales": [
+      "A quiet environment cannot reverse shock.",
+      "Treatment should not wait for diagnostic confirmation.",
+      "Activity can worsen instability.",
+      "Suspected crisis requires immediate glucocorticoid and fluid resuscitation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 271 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Endocrine Society primary adrenal insufficiency",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+      }
+    ],
+    "reference": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+    "answerDistinction": [
+      "Stable adrenal insufficiency needs routine replacement and stress-dose education. Hypoglycemia during crisis also requires treatment.",
+      "يحتاج القصور الكظري المستقر علاجاً تعويضياً وتثقيفاً بجرعات الشدة. نقص السكر أثناء الأزمة يحتاج علاجاً أيضاً."
+    ]
+  },
+  {
+    "id": "nf-2255",
+    "number": 2255,
+    "title": "Question 2255",
+    "topic": "medical",
+    "question": [
+      "Following thyroidectomy, a patient develops new hoarseness without focal limb weakness. Which local postoperative complication is possible?",
+      [
+        "Appendicitis",
+        "A normal finding never requiring assessment",
+        "Recurrent laryngeal nerve dysfunction",
+        "Confirmed stroke based on hoarseness alone"
+      ],
+      2,
+      "Laryngeal nerve dysfunction can alter voice and threaten airway function."
+    ],
+    "keyIdea": "The recall says stroke, but difficulty speaking alone does not establish that diagnosis. Assess airway and neurologic findings.",
+    "keyIdeaAr": "يذكر الاسترجاع السكتة، لكن صعوبة الكلام وحدها لا تثبتها. قيّم مجرى الهواء والعلامات العصبية.",
+    "rationales": [
+      "Appendicitis does not explain the finding.",
+      "New postoperative voice change requires assessment.",
+      "Laryngeal nerve dysfunction can alter voice and threaten airway function.",
+      "Hoarseness alone does not establish stroke."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 273 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ATA childhood hyperthyroidism",
+        "url": "https://www.thyroid.org/hyperthyroidism-children-adolescents/"
+      }
+    ],
+    "reference": "https://www.thyroid.org/hyperthyroidism-children-adolescents/",
+    "answerDistinction": [
+      "Stridor or expanding neck swelling needs emergency airway response. New aphasia, facial droop or unilateral weakness warrants urgent stroke assessment.",
+      "الصرير أو تورم العنق المتزايد يحتاج استجابة طارئة لمجرى الهواء. الحبسة أو تدلي الوجه أو ضعف أحادي جديد يستلزم تقييم السكتة عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2256",
+    "number": 2256,
+    "title": "Question 2256",
+    "topic": "medical",
+    "question": [
+      "How should an adult with diabetes detect retinopathy before visual symptoms develop?",
+      [
+        "Use eye drops as a substitute for screening",
+        "Attend recommended retinal screening including dilated eye examination when indicated",
+        "Wait until severe visual impairment",
+        "Use glucose measurements instead of retinal examination"
+      ],
+      1,
+      "Retinal screening enables early detection and timely referral."
+    ],
+    "keyIdea": "Screening timing depends on diabetes type, duration, prior findings and pregnancy status.",
+    "keyIdeaAr": "يعتمد توقيت التحري على نوع السكري ومدته والنتائج السابقة والحمل.",
+    "rationales": [
+      "Eye drops do not replace screening.",
+      "Retinal screening enables early detection and timely referral.",
+      "Retinopathy may be asymptomatic until advanced.",
+      "Glucose measurements cannot visualize the retina."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 274 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 foot and eye care",
+        "url": "https://doi.org/10.2337/dc26-s012"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s012",
+    "answerDistinction": [
+      "ADA generally recommends initial eye examination at diagnosis of type 2 diabetes and within five years of type 1 onset in adults; follow-up is individualized.",
+      "توصي ADA عادة بالفحص الأول عند تشخيص النوع الثاني وخلال خمس سنوات من بدء النوع الأول لدى البالغين؛ المتابعة فردية."
+    ]
+  },
+  {
+    "id": "nf-2257",
+    "number": 2257,
+    "title": "Question 2257",
+    "topic": "medical",
+    "question": [
+      "Where is oxytocin synthesized and released into the circulation?",
+      [
+        "Hypothalamus; posterior pituitary release",
+        "Adrenal cortex; adrenal release",
+        "Anterior pituitary; thyroid release",
+        "Pancreas; posterior pituitary release"
+      ],
+      0,
+      "Hypothalamic neurons synthesize oxytocin and transport it to posterior pituitary terminals."
+    ],
+    "keyIdea": "The posterior pituitary releases hypothalamic hormones; oxytocin supports uterine contraction and milk ejection.",
+    "keyIdeaAr": "تفرز النخامى الخلفية هرمونات الوطاء؛ ويدعم الأوكسيتوسين تقلص الرحم وقذف الحليب.",
+    "rationales": [
+      "Hypothalamic neurons synthesize oxytocin and transport it to posterior pituitary terminals.",
+      "The adrenal cortex produces steroid hormones.",
+      "The anterior pituitary does not synthesize oxytocin.",
+      "The pancreas is not the synthesis site."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 275 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax pituitary and hypothalamus",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+      }
+    ],
+    "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+    "answerDistinction": [
+      "ADH is also synthesized in the hypothalamus and released posteriorly but regulates water balance. Prolactin comes from the anterior pituitary.",
+      "يصنع ADH أيضاً في الوطاء ويفرز خلفياً لكنه يضبط الماء. يأتي البرولاكتين من النخامى الأمامية."
+    ]
+  },
+  {
+    "id": "nf-2258",
+    "number": 2258,
+    "title": "Question 2258",
+    "topic": "medical",
+    "question": [
+      "A 51-year-old with menopausal symptoms has declining ovarian function. Which pituitary hormone generally rises due to reduced ovarian negative feedback?",
+      [
+        "Insulin",
+        "Oxytocin",
+        "Aldosterone",
+        "FSH"
+      ],
+      3,
+      "Reduced estradiol and inhibin feedback increases FSH."
+    ],
+    "keyIdea": "FSH tends to rise at menopause but fluctuates during perimenopause; typical presentations over age 45 do not routinely need FSH testing.",
+    "keyIdeaAr": "يميل FSH للارتفاع في سن اليأس لكنه يتذبذب في المرحلة الانتقالية؛ لا تحتاج الحالات النموذجية فوق 45 عاماً فحصه روتينياً.",
+    "rationales": [
+      "Insulin is not the relevant gonadotropin.",
+      "Oxytocin does not mediate this feedback.",
+      "Aldosterone regulates electrolyte balance.",
+      "Reduced estradiol and inhibin feedback increases FSH."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 276 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ASRM amenorrhea evaluation 2024",
+        "url": "https://prod.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/"
+      }
+    ],
+    "reference": "https://prod.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/",
+    "answerDistinction": [
+      "Low FSH with low estrogen may indicate hypothalamic or pituitary suppression. Premature symptoms require individualized evaluation.",
+      "قد يشير انخفاض FSH والإستروجين إلى تثبيط وطائي أو نخامي. الأعراض المبكرة تحتاج تقييماً فردياً."
+    ]
+  },
+  {
+    "id": "nf-2259",
+    "number": 2259,
+    "title": "Question 2259",
+    "topic": "medical",
+    "question": [
+      "A stable patient with diabetes and hypertension has glucose above 250 mg/dL and eGFR 16 mL/min/1.73 m². Which care plan is most appropriate?",
+      [
+        "Assume renal function is normal",
+        "Independently increase all diabetes medications",
+        "Assess metabolic status and coordinate glycemic management with prompt renal and medication-safety review",
+        "Rapidly lower HbA1c regardless of renal function"
+      ],
+      2,
+      "Advanced renal impairment changes treatment safety and glucose targets."
+    ],
+    "keyIdea": "The recall prioritizes glucose alone, but advanced kidney impairment also needs review and changes hypoglycemia risk.",
+    "keyIdeaAr": "يعطي الاسترجاع الأولوية للسكر وحده، لكن خلل الكلى المتقدم يحتاج مراجعة أيضاً ويغير خطر نقص السكر.",
+    "rationales": [
+      "An eGFR of 16 is severely reduced.",
+      "Medication adjustment requires individualized review.",
+      "Advanced renal impairment changes treatment safety and glucose targets.",
+      "Aggressive treatment without renal assessment risks harm."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 278 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ADA 2026 CKD",
+        "url": "https://doi.org/10.2337/dc26-s011"
+      }
+    ],
+    "reference": "https://doi.org/10.2337/dc26-s011",
+    "answerDistinction": [
+      "Acute hyperkalemia, pulmonary edema, severe acidosis or a hyperglycemic crisis may take immediate priority. Persistent eGFR 15–29 for at least three months is CKD G4.",
+      "قد يتقدم فرط البوتاسيوم الحاد أو الوذمة الرئوية أو الحماض الشديد أو أزمة فرط السكر. استمرار eGFR بين 15–29 لثلاثة أشهر على الأقل يصنف G4."
+    ]
+  },
+  {
+    "id": "nf-2260",
+    "number": 2260,
+    "title": "Question 2260",
+    "topic": "medical",
+    "question": [
+      "A patient with elevated LDL cholesterol and cortisol excess asks about nutrition. Which change generally supports cardiovascular risk reduction?",
+      [
+        "Eat mainly processed fatty meats",
+        "Replace saturated fats with unsaturated fats as part of a balanced diet",
+        "Ban every egg regardless of overall diet",
+        "Increase trans fats"
+      ],
+      1,
+      "Replacing saturated fat with unsaturated fat supports LDL reduction."
+    ],
+    "keyIdea": "The recall lists egg yolk and liver; contemporary counseling emphasizes saturated fat, fiber and overall dietary pattern.",
+    "keyIdeaAr": "يذكر الاسترجاع صفار البيض والكبد؛ يركز الإرشاد الحديث على الدهون المشبعة والألياف والنمط الغذائي الكلي.",
+    "rationales": [
+      "Processed fatty meats are not the preferred dietary pattern.",
+      "Replacing saturated fat with unsaturated fat supports LDL reduction.",
+      "A universal egg prohibition is not necessary.",
+      "Trans fats adversely affect lipid risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 279 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA saturated fats",
+        "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats"
+      }
+    ],
+    "reference": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats",
+    "answerDistinction": [
+      "Hypertension or fluid retention may require sodium advice; kidney disease or severe hypertriglyceridemia may alter individualized nutrition priorities.",
+      "قد يحتاج ارتفاع الضغط أو احتباس السوائل نصائح الصوديوم؛ وقد تغير أمراض الكلى أو فرط الدهون الثلاثية الشديد الأولويات الغذائية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
