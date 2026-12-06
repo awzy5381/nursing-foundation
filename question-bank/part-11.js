@@ -30794,6 +30794,376 @@ const items=[
       "Other congenital infections may have different follow-up requirements; tailor surveillance to the diagnosis and specialist recommendations.",
       "قد تتطلب العدوى الخلقية الأخرى متابعة مختلفة؛ خصص المراقبة وفق التشخيص وتوصيات الفريق المختص."
     ]
+  },
+  {
+    "id": "nf-2880",
+    "number": 2880,
+    "title": "Question 2880",
+    "topic": "maternity",
+    "question": [
+      "A breastfeeding mother wants to continue providing breast milk when she returns to work. Which teaching is most useful?",
+      [
+        "Stop breastfeeding before returning to work",
+        "Practice expressing milk, plan pumping breaks and arrange safe storage and transport",
+        "Dilute expressed milk with water",
+        "Express milk only when severe breast pain occurs"
+      ],
+      1,
+      "A practical expression and storage plan supports continued feeding."
+    ],
+    "keyIdea": "Planning expression, storage and caregiver feeding before returning to work can support continued breastfeeding.",
+    "keyIdeaAr": "يساعد التخطيط لشفط الحليب وتخزينه وإطعام الرضيع قبل العودة للعمل على استمرار الرضاعة الطبيعية.",
+    "rationales": [
+      "Returning to work does not require weaning.",
+      "A practical expression and storage plan supports continued feeding.",
+      "Dilution is unsafe and alters nutrition.",
+      "Regular milk removal helps maintain supply."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1433 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Breastfeeding and returning to work",
+        "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html",
+    "answerDistinction": [
+      "If breastfeeding or pumping is not feasible or desired, discuss safe alternative feeding without judgment; NICU storage rules may differ.",
+      "إذا تعذرت الرضاعة أو الشفط أو لم ترغب الأم بهما، ناقش البدائل الآمنة دون لوم؛ وقد تختلف قواعد التخزين في العناية المركزة لحديثي الولادة."
+    ]
+  },
+  {
+    "id": "nf-2881",
+    "number": 2881,
+    "title": "Question 2881",
+    "topic": "maternity",
+    "question": [
+      "A newborn has confirmed Down syndrome and no audible heart murmur. Which associated condition warrants specific assessment?",
+      [
+        "Congenital heart disease",
+        "Acquired osteoarthritis",
+        "Adult-onset cataract as the only concern",
+        "Appendicitis"
+      ],
+      0,
+      "Structural cardiac defects are common in Down syndrome."
+    ],
+    "keyIdea": "Down syndrome is associated with congenital cardiac abnormalities; the AAP recommends postnatal echocardiography.",
+    "keyIdeaAr": "ترتبط متلازمة داون بتشوهات قلبية خلقية؛ وتوصي الأكاديمية الأمريكية لطب الأطفال بتخطيط صدى القلب بعد الولادة.",
+    "rationales": [
+      "Structural cardiac defects are common in Down syndrome.",
+      "Osteoarthritis is not the relevant newborn screening concern.",
+      "Cardiac assessment remains indicated even without a murmur.",
+      "Appendicitis is not a characteristic associated congenital defect."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1435 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Health supervision in Down syndrome",
+        "url": "https://doi.org/10.1542/peds.2022-057010"
+      }
+    ],
+    "reference": "https://doi.org/10.1542/peds.2022-057010",
+    "answerDistinction": [
+      "A normal prenatal study or absence of a murmur does not replace recommended postnatal echocardiography. Cyanosis or respiratory distress requires urgent assessment.",
+      "لا تغني نتيجة الفحص الجنيني الطبيعية أو غياب النفخة عن تخطيط صدى القلب الموصى به بعد الولادة؛ ويستلزم الزراق أو الضيق التنفسي تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2882",
+    "number": 2882,
+    "title": "Question 2882",
+    "topic": "maternity",
+    "question": [
+      "A healthy term infant is exclusively breastfed. Under CDC and AAP recommendations, which daily supplement is routinely recommended beginning shortly after birth?",
+      [
+        "Vitamin C 1,000 mg",
+        "Vitamin D 400 IU",
+        "Routine high-dose vitamin A",
+        "No vitamin supplementation under any circumstances"
+      ],
+      1,
+      "Breast milk alone generally does not provide adequate vitamin D."
+    ],
+    "keyIdea": "Vitamin D supports bone mineralization; routine supplementation is recommended for breastfed and partially breastfed infants under these guidelines.",
+    "keyIdeaAr": "يدعم فيتامين د تمعدن العظام؛ وتوصي هذه الإرشادات بمكملاته روتينياً للرضع الذين يتلقون رضاعة طبيعية كاملة أو جزئية.",
+    "rationales": [
+      "This is not a routine neonatal dose or indication.",
+      "Breast milk alone generally does not provide adequate vitamin D.",
+      "Routine high-dose vitamin A is not this recommendation.",
+      "Exclusive breastfeeding does not remove vitamin D requirements."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1440 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Vitamin D and breastfeeding",
+        "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/vitamin-d.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/vitamin-d.html",
+    "answerDistinction": [
+      "Infants consuming sufficient vitamin-D-fortified formula may not require separate supplementation. Preterm or medically complex infants need individualized dosing.",
+      "قد لا يحتاج الرضع الذين يتناولون كمية كافية من الحليب الصناعي المدعم بفيتامين د إلى مكمل منفصل؛ ويحتاج الخدج أو المصابون بحالات معقدة إلى جرعات فردية."
+    ]
+  },
+  {
+    "id": "nf-2883",
+    "number": 2883,
+    "title": "Question 2883",
+    "topic": "maternity",
+    "question": [
+      "A well newborn has soft scalp edema present immediately after delivery that crosses suture lines. The clinical team confirms caput succedaneum. What course is expected?",
+      [
+        "Progressive expansion requiring drainage in all infants",
+        "Spontaneous resolution over the next few days",
+        "Permanent skull deformity",
+        "Immediate aspiration of the swelling"
+      ],
+      1,
+      "Uncomplicated caput usually resolves without specific treatment."
+    ],
+    "keyIdea": "Caput succedaneum is superficial scalp edema associated with birth pressure; uncomplicated cases typically resolve spontaneously.",
+    "keyIdeaAr": "الوذمة القحفية الولادية تورم سطحي في فروة الرأس نتيجة ضغط الولادة؛ وتزول الحالات غير المعقدة عادة تلقائياً.",
+    "rationales": [
+      "Progressive swelling warrants reassessment for another cause.",
+      "Uncomplicated caput usually resolves without specific treatment.",
+      "Caput is soft-tissue edema, not a permanent bony deformity.",
+      "Routine needle aspiration is not indicated."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1445 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Cleveland Clinic: Caput succedaneum",
+        "url": "https://my.clevelandclinic.org/health/articles/22230-caput-succedaneum"
+      }
+    ],
+    "reference": "https://my.clevelandclinic.org/health/articles/22230-caput-succedaneum",
+    "answerDistinction": [
+      "Rapidly enlarging diffuse swelling, pallor, tachycardia or poor perfusion raises concern for subgaleal hemorrhage and requires urgent assessment; cephalohematoma is limited by sutures.",
+      "يثير التورم المنتشر سريع التوسع مع الشحوب أو تسرع القلب أو ضعف التروية الاشتباه بنزف تحت السفاق ويستلزم تقييماً عاجلاً؛ أما الورم الدموي الرأسي فيحده درز الجمجمة."
+    ]
+  },
+  {
+    "id": "nf-2884",
+    "number": 2884,
+    "title": "Question 2884",
+    "topic": "maternity",
+    "question": [
+      "A stable term newborn has suboptimal intake jaundice. The team is assessing milk transfer and has arranged bilirubin follow-up. Which feeding advice is appropriate in the first days of life?",
+      [
+        "Breastfeed only once every 12 hours",
+        "Give plain water instead of milk",
+        "Offer frequent breastfeeding, generally 8–12 times in 24 hours, with feeding support",
+        "Stop all breastfeeding until jaundice resolves"
+      ],
+      2,
+      "Frequent effective feeding supports intake and bilirubin elimination."
+    ],
+    "keyIdea": "Suboptimal intake jaundice is associated with inadequate milk intake; feeding frequency and milk transfer both matter.",
+    "keyIdeaAr": "يرتبط يرقان نقص المدخول بعدم كفاية الحليب؛ ويهم كل من تكرار الرضاعة وانتقال الحليب بفعالية.",
+    "rationales": [
+      "This interval is too long for routine newborn feeding.",
+      "Plain water does not provide adequate nutrition and can be harmful.",
+      "Frequent effective feeding supports intake and bilirubin elimination.",
+      "Routine cessation of breastfeeding is not recommended."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1453 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Newborn jaundice",
+        "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/jaundice.aspx"
+      }
+    ],
+    "reference": "https://www.healthychildren.org/English/ages-stages/baby/Pages/jaundice.aspx",
+    "answerDistinction": [
+      "Jaundice in the first 24 hours needs urgent bilirubin measurement. Significant weight loss, dehydration or elevated bilirubin may require supplementation or phototherapy based on assessment.",
+      "يحتاج اليرقان في أول 24 ساعة إلى قياس عاجل للبيليروبين؛ وقد يتطلب فقدان الوزن الملحوظ أو الجفاف أو ارتفاع البيليروبين تغذية إضافية أو علاجاً ضوئياً وفق التقييم."
+    ]
+  },
+  {
+    "id": "nf-2885",
+    "number": 2885,
+    "title": "Question 2885",
+    "topic": "maternity",
+    "question": [
+      "The nurse is trained to obtain a routine neonatal capillary blood specimen using an age-appropriate heel lancet. Which puncture site is recommended?",
+      [
+        "Center of the posterior heel curvature",
+        "Medial or lateral plantar edge of the heel",
+        "Center of the arch",
+        "Directly over the ankle joint"
+      ],
+      1,
+      "The medial or lateral plantar heel is the recommended site."
+    ],
+    "keyIdea": "Correct heel-stick location and lancet depth reduce the risk of injury to the calcaneus and surrounding tissue.",
+    "keyIdeaAr": "يقلل اختيار موضع وخز الكعب وعمق المشرط المناسبين من خطر إصابة عظم العقب والأنسجة المحيطة.",
+    "rationales": [
+      "The posterior curvature increases risk of deeper injury.",
+      "The medial or lateral plantar heel is the recommended site.",
+      "The arch is not the standard safe heel-stick site.",
+      "The ankle joint is not a routine capillary puncture site."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1457 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "University of Iowa: NICU procedures",
+        "url": "https://uihc.org/childrens/educational-resources/procedures-nicu-handbook"
+      }
+    ],
+    "reference": "https://uihc.org/childrens/educational-resources/procedures-nicu-handbook",
+    "answerDistinction": [
+      "Poor perfusion or an unsuitable heel requires reassessment and an alternative collection plan; avoid excessive squeezing and follow the neonatal sampling protocol.",
+      "يستلزم ضعف التروية أو عدم ملاءمة الكعب إعادة التقييم ووضع خطة بديلة لأخذ العينة؛ وتجنب العصر المفرط واتبع بروتوكول أخذ عينات حديثي الولادة."
+    ]
+  },
+  {
+    "id": "nf-2886",
+    "number": 2886,
+    "title": "Question 2886",
+    "topic": "maternity",
+    "question": [
+      "A newborn develops respiratory distress, apnea and poor perfusion within hours of birth. Which organism is a recognized cause of early-onset neonatal sepsis?",
+      [
+        "Group B Streptococcus",
+        "Plasmodium as the usual cause",
+        "Dermatophytes as the usual cause",
+        "Normal skin flora as a reason to exclude sepsis"
+      ],
+      0,
+      "GBS is an important cause of early-onset neonatal infection."
+    ],
+    "keyIdea": "Group B Streptococcus may be transmitted around delivery and cause neonatal sepsis, pneumonia or meningitis.",
+    "keyIdeaAr": "قد تنتقل العقديات من المجموعة ب حول وقت الولادة وتسبب إنتاناً أو التهاب رئة أو التهاب سحايا لدى حديثي الولادة.",
+    "rationales": [
+      "GBS is an important cause of early-onset neonatal infection.",
+      "Malaria is not the usual cause in this scenario.",
+      "Dermatophytes generally cause superficial fungal infection.",
+      "Symptoms require urgent evaluation regardless of skin flora."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1459 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Group B Streptococcus",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/group-b-streptococcus-%28gbs%29"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/group-b-streptococcus-%28gbs%29",
+    "answerDistinction": [
+      "Other bacteria including E. coli also cause early-onset sepsis. Do not wait for organism confirmation before urgent protocol-directed evaluation and treatment.",
+      "تسبب جراثيم أخرى مثل الإشريكية القولونية الإنتان المبكر أيضاً؛ لا تنتظر تأكيد العامل الممرض قبل التقييم والعلاج العاجلين وفق البروتوكول."
+    ]
+  },
+  {
+    "id": "nf-2887",
+    "number": 2887,
+    "title": "Question 2887",
+    "topic": "maternity",
+    "question": [
+      "A term infant has respiratory distress after birth through meconium-stained amniotic fluid. Which imaging investigation can support the diagnosis of meconium aspiration syndrome?",
+      [
+        "Abdominal MRI",
+        "Chest radiography",
+        "Routine skull radiography",
+        "Renal ultrasound"
+      ],
+      1,
+      "Chest radiography helps evaluate the pulmonary changes."
+    ],
+    "keyIdea": "Meconium aspiration syndrome is assessed using the clinical history, respiratory findings and chest imaging.",
+    "keyIdeaAr": "تُقيّم متلازمة شفط العقي اعتماداً على تاريخ الولادة والعلامات التنفسية وتصوير الصدر.",
+    "rationales": [
+      "Abdominal MRI does not assess the typical lung findings.",
+      "Chest radiography helps evaluate the pulmonary changes.",
+      "Skull radiography does not assess aspiration-related lung disease.",
+      "Renal ultrasound is unrelated to the suspected pulmonary condition."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1463 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Meconium aspiration syndrome",
+        "url": "https://www.merckmanuals.com/en-ca/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/en-ca/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome",
+    "answerDistinction": [
+      "Respiratory stabilization takes priority over imaging in an unstable infant; infection and persistent pulmonary hypertension may require concurrent evaluation.",
+      "يتقدم تثبيت الحالة التنفسية على التصوير لدى الرضيع غير المستقر؛ وقد يلزم تقييم العدوى وفرط ضغط الدم الرئوي المستمر بالتزامن."
+    ]
+  },
+  {
+    "id": "nf-2888",
+    "number": 2888,
+    "title": "Question 2888",
+    "topic": "maternity",
+    "question": [
+      "A newborn in the NICU is lethargic with confirmed clinically significant hypoglycemia and cannot safely feed. Which prescribed treatment should the nurse prepare promptly?",
+      [
+        "Oral water",
+        "Delay treatment until the next scheduled feed",
+        "Intravenous dextrose according to the neonatal hypoglycemia protocol",
+        "Routine insulin"
+      ],
+      2,
+      "IV dextrose is appropriate for symptomatic infants who cannot safely feed."
+    ],
+    "keyIdea": "Symptomatic or persistent neonatal hypoglycemia requires urgent treatment and repeat glucose assessment.",
+    "keyIdeaAr": "يستلزم نقص سكر الدم العرضي أو المستمر لدى حديثي الولادة علاجاً عاجلاً وإعادة قياس الغلوكوز.",
+    "rationales": [
+      "Water does not correct hypoglycemia.",
+      "Symptomatic hypoglycemia requires urgent treatment.",
+      "IV dextrose is appropriate for symptomatic infants who cannot safely feed.",
+      "Insulin would worsen hypoglycemia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1473 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Canadian Paediatric Society: Neonatal hypoglycemia",
+        "url": "https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose"
+      }
+    ],
+    "reference": "https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose",
+    "answerDistinction": [
+      "A clinically well asymptomatic infant with a less severe low glucose level may receive feeding or dextrose gel under the applicable protocol. Persistent hypoglycemia needs investigation.",
+      "قد يتلقى الرضيع المستقر دون أعراض مع انخفاض أقل شدة تغذية أو هلام الدكستروز وفق البروتوكول؛ ويحتاج نقص السكر المستمر إلى استقصاء السبب."
+    ]
+  },
+  {
+    "id": "nf-2889",
+    "number": 2889,
+    "title": "Question 2889",
+    "topic": "maternity",
+    "question": [
+      "Parents are told that their newborn's blood spot screening result is within range. Which explanation is most accurate?",
+      [
+        "The infant can never develop any inherited disorder",
+        "The screening did not identify an abnormality for the screened condition, but it cannot exclude every disorder",
+        "All future medical follow-up is unnecessary",
+        "The result confirms the infant has the disease"
+      ],
+      1,
+      "A reassuring screening result reduces likelihood but is not an absolute exclusion."
+    ],
+    "keyIdea": "Newborn screening identifies infants who may need diagnostic assessment; screening is not the same as definitive diagnosis.",
+    "keyIdeaAr": "يحدد فحص حديثي الولادة الرضع الذين قد يحتاجون إلى تقييم تشخيصي؛ ولا يعادل الفحص التشخيص المؤكد.",
+    "rationales": [
+      "Screening cannot guarantee absence of all inherited disorders.",
+      "A reassuring screening result reduces likelihood but is not an absolute exclusion.",
+      "Routine follow-up and assessment of symptoms remain necessary.",
+      "An in-range result does not confirm disease."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1476 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "HRSA: Newborn screening results",
+        "url": "https://newbornscreening.hrsa.gov/newborn-screening-process/newborn-screening-results-and-follow"
+      }
+    ],
+    "reference": "https://newbornscreening.hrsa.gov/newborn-screening-process/newborn-screening-results-and-follow",
+    "answerDistinction": [
+      "An out-of-range result needs timely follow-up testing; symptoms or a strong family history may justify evaluation even after an in-range result.",
+      "تتطلب النتيجة خارج النطاق فحوص متابعة في الوقت المناسب؛ وقد تستدعي الأعراض أو التاريخ العائلي القوي التقييم حتى بعد نتيجة ضمن النطاق."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
