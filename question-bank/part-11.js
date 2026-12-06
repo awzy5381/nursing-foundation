@@ -15032,6 +15032,1042 @@ const items=[
       "If capacity is absent, an authorized surrogate or other lawful decision-making process may be needed.",
       "عند غياب الأهلية قد يلزم بديل مخول أو إجراء قانوني آخر لاتخاذ القرار."
     ]
+  },
+  {
+    "id": "nf-2454",
+    "number": 2454,
+    "title": "Question 2454",
+    "topic": "fundamentals",
+    "question": [
+      "Which nursing theorist developed the culture care diversity and universality theory associated with transcultural nursing?",
+      [
+        "Dorothea Orem",
+        "Virginia Henderson",
+        "Madeleine Leininger",
+        "Hildegard Peplau"
+      ],
+      2,
+      "Leininger developed culture care theory."
+    ],
+    "keyIdea": "Culturally congruent care considers the individual's beliefs, values and context rather than assuming preferences.",
+    "keyIdeaAr": "تراعي الرعاية المتوافقة ثقافياً معتقدات الفرد وقيمه وسياقه بدلاً من افتراض تفضيلاته.",
+    "rationales": [
+      "Orem developed self-care deficit theory.",
+      "Henderson described fundamental nursing needs.",
+      "Leininger developed culture care theory.",
+      "Peplau developed interpersonal relations theory."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 539 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the stem focuses on self-care deficits, Orem is the better answer; therapeutic interpersonal relationships point to Peplau.",
+      "إذا ركز السؤال على عجز العناية الذاتية فالإجابة أوريم؛ وتشير العلاقات العلاجية بين الأشخاص إلى بيبلاو."
+    ]
+  },
+  {
+    "id": "nf-2455",
+    "number": 2455,
+    "title": "Question 2455",
+    "topic": "fundamentals",
+    "question": [
+      "A patient suffers harm after a licensed clinician fails to meet the applicable professional standard of care, and the breach is established as a cause of the harm. Which legal concept best describes this situation?",
+      [
+        "Informed consent",
+        "A harmless near miss",
+        "Confidentiality alone",
+        "Professional negligence or malpractice"
+      ],
+      3,
+      "Malpractice is professional negligence involving the applicable legal elements."
+    ],
+    "keyIdea": "An adverse outcome or improper act alone does not establish legal liability; duty, breach, causation and harm generally matter.",
+    "keyIdeaAr": "لا تثبت النتيجة الضارة أو الفعل غير السليم وحده المسؤولية القانونية؛ تهم عادة عناصر الواجب والإخلال والسببية والضرر.",
+    "rationales": [
+      "Consent concerns authorization after appropriate disclosure.",
+      "A near miss does not reach the patient or cause the specified harm.",
+      "Confidentiality concerns information protection.",
+      "Malpractice is professional negligence involving the applicable legal elements."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 541 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "A near miss still warrants safety action and reporting, even if the elements of a malpractice claim are not established; local law governs liability.",
+      "تستلزم الواقعة الوشيكة تدخلاً وإبلاغاً حتى دون تحقق عناصر دعوى الخطأ المهني؛ يحكم القانون المحلي المسؤولية."
+    ]
+  },
+  {
+    "id": "nf-2456",
+    "number": 2456,
+    "title": "Question 2456",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse records sleep duration and burnout scores without assigning any intervention and examines the association between them. Which research design is this?",
+      [
+        "Correlational observational research",
+        "Randomized controlled trial",
+        "Experimental crossover trial",
+        "Case report of one patient"
+      ],
+      0,
+      "Correlational research examines associations without experimental manipulation."
+    ],
+    "keyIdea": "Correlation estimates association, not necessarily causation.",
+    "keyIdeaAr": "يقدر الارتباط العلاقة ولا يثبت السببية بالضرورة.",
+    "rationales": [
+      "Correlational research examines associations without experimental manipulation.",
+      "An RCT assigns an intervention by randomization.",
+      "A crossover trial changes assigned interventions over periods.",
+      "A single case does not describe the stated association analysis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 545 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/introductory-statistics-2e",
+    "answerDistinction": [
+      "Randomly assigning participants to sleep interventions would change the design to an experimental study.",
+      "يغير توزيع المشاركين عشوائياً على تدخلات النوم التصميم إلى دراسة تجريبية."
+    ]
+  },
+  {
+    "id": "nf-2457",
+    "number": 2457,
+    "title": "Question 2457",
+    "topic": "fundamentals",
+    "question": [
+      "Which statement about personal traits and effective nursing leadership is most accurate?",
+      [
+        "Effective leaders must be born with a single fixed personality",
+        "Some traits support leadership, but effectiveness also depends on skills, context and team needs",
+        "Leadership skills cannot be developed",
+        "One trait guarantees success in every situation"
+      ],
+      1,
+      "Leadership effectiveness involves individual qualities, learned skills and situational demands."
+    ],
+    "keyIdea": "Trait theories describe associated characteristics but do not fully explain leadership outcomes.",
+    "keyIdeaAr": "تصف نظريات السمات خصائص مرتبطة بالقيادة لكنها لا تفسر نتائج القيادة بالكامل.",
+    "rationales": [
+      "No single innate personality is required.",
+      "Leadership effectiveness involves individual qualities, learned skills and situational demands.",
+      "Leadership skills can be developed.",
+      "No trait guarantees universal effectiveness."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 546 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "Situational leadership emphasizes adapting the approach to the context and team readiness.",
+      "تركز القيادة الموقفية على تكييف الأسلوب مع السياق واستعداد الفريق."
+    ]
+  },
+  {
+    "id": "nf-2458",
+    "number": 2458,
+    "title": "Question 2458",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse believes an action is ethically appropriate but feels unable to act because of institutional constraints and experiences distress. Which concept best describes this experience?",
+      [
+        "Informed consent",
+        "Beneficence alone",
+        "Moral distress",
+        "Clinical competence"
+      ],
+      2,
+      "Moral distress can occur when constraints impede acting on one's ethical judgment."
+    ],
+    "keyIdea": "Moral distress does not justify violating a valid patient decision or resuscitation order; seek ethics support and clarify concerns.",
+    "keyIdeaAr": "لا يبرر الضيق الأخلاقي مخالفة قرار المريض الصحيح أو أمر الإنعاش؛ اطلب دعم الأخلاقيات ووضح المخاوف.",
+    "rationales": [
+      "Consent is an authorization process.",
+      "Beneficence is a principle of doing good.",
+      "Moral distress can occur when constraints impede acting on one's ethical judgment.",
+      "Competence describes ability to perform appropriately."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 547 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "When competing ethical principles make the right action uncertain, the issue may instead be an ethical dilemma.",
+      "عندما تجعل المبادئ الأخلاقية المتعارضة القرار الصحيح غير واضح فقد تكون المشكلة معضلة أخلاقية."
+    ]
+  },
+  {
+    "id": "nf-2459",
+    "number": 2459,
+    "title": "Question 2459",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse notices increasingly personal emotional involvement with a patient that is interfering with objective care. What is the appropriate professional response?",
+      [
+        "Encourage a secret personal relationship",
+        "Treat the patient's preferences as unimportant",
+        "Assume this establishes a recognized psychiatric diagnosis",
+        "Recognize a potential boundary crossing and seek supervision to restore therapeutic boundaries"
+      ],
+      3,
+      "Recognizing and managing boundary concerns protects the therapeutic relationship."
+    ],
+    "keyIdea": "The recall's Florence Nightingale syndrome label is not a formal diagnosis; focus on professional boundaries.",
+    "keyIdeaAr": "تسمية متلازمة فلورنس نايتنغيل الواردة في الاسترجاع ليست تشخيصاً رسمياً؛ ركز على الحدود المهنية.",
+    "rationales": [
+      "Secrecy increases boundary risk.",
+      "Patient preferences still matter.",
+      "A colloquial syndrome label does not establish a clinical diagnosis.",
+      "Recognizing and managing boundary concerns protects the therapeutic relationship."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 548 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "Empathy and appropriate therapeutic rapport are desirable; impairment of judgment or exploitation requires corrective action.",
+      "التعاطف والعلاقة العلاجية المناسبة مرغوبان؛ ويستلزم ضعف الحكم أو الاستغلال إجراءً تصحيحياً."
+    ]
+  },
+  {
+    "id": "nf-2460",
+    "number": 2460,
+    "title": "Question 2460",
+    "topic": "fundamentals",
+    "question": [
+      "A researcher copies another author's distinctive wording into a manuscript without quotation or attribution. What research-integrity violation is this?",
+      [
+        "Plagiarism",
+        "Randomization",
+        "Peer review",
+        "Data triangulation"
+      ],
+      0,
+      "Using another author's wording without proper attribution is plagiarism."
+    ],
+    "keyIdea": "Credit original ideas and wording; paraphrasing requires genuine rewriting and attribution.",
+    "keyIdeaAr": "انسب الأفكار والصياغات إلى مصادرها؛ تتطلب إعادة الصياغة كتابة حقيقية جديدة مع التوثيق.",
+    "rationales": [
+      "Using another author's wording without proper attribution is plagiarism.",
+      "Randomization concerns allocation or sampling.",
+      "Peer review evaluates scholarly work.",
+      "Triangulation uses multiple methods or sources."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 550 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "Fabrication means inventing data; falsification involves manipulating research materials or results.",
+      "الاختلاق يعني ابتكار بيانات غير موجودة؛ والتزوير يتضمن التلاعب بمواد البحث أو نتائجه."
+    ]
+  },
+  {
+    "id": "nf-2461",
+    "number": 2461,
+    "title": "Question 2461",
+    "topic": "fundamentals",
+    "question": [
+      "A researcher spends extended time observing and interviewing members of a cultural community to understand their shared practices and meanings. Which qualitative approach is most appropriate?",
+      [
+        "Randomized controlled trial",
+        "Ethnography",
+        "Meta-analysis of treatment effects",
+        "Laboratory experiment"
+      ],
+      1,
+      "Ethnography studies cultural groups and practices in context."
+    ],
+    "keyIdea": "Ethnography seeks a contextual understanding of shared culture.",
+    "keyIdeaAr": "يسعى البحث الإثنوغرافي إلى فهم الثقافة المشتركة ضمن سياقها.",
+    "rationales": [
+      "An RCT tests assigned interventions.",
+      "Ethnography studies cultural groups and practices in context.",
+      "Meta-analysis synthesizes quantitative results.",
+      "A laboratory experiment manipulates conditions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 552 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Phenomenology focuses on lived experiences; grounded theory aims to develop theory from data.",
+      "تركز الظاهراتية على الخبرات المعيشة؛ وتهدف النظرية المجذرة إلى تطوير نظرية من البيانات."
+    ]
+  },
+  {
+    "id": "nf-2462",
+    "number": 2462,
+    "title": "Question 2462",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse wants PubMed to retrieve articles using either of two synonymous terms, pressure injury and pressure ulcer. Which Boolean operator should combine them?",
+      [
+        "AND",
+        "NOT",
+        "OR",
+        "Neither operator is useful"
+      ],
+      2,
+      "OR retrieves records containing either term or both."
+    ],
+    "keyIdea": "Group synonyms with OR and combine distinct concept groups with AND.",
+    "keyIdeaAr": "اجمع المرادفات باستخدام OR واربط مجموعات المفاهيم المختلفة باستخدام AND.",
+    "rationales": [
+      "AND requires both terms.",
+      "NOT excludes records containing a term.",
+      "OR retrieves records containing either term or both.",
+      "Boolean operators help construct structured searches."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 553 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "PubMed user guide",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/help/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/help/",
+    "answerDistinction": [
+      "To require both a pressure-injury concept and a prevention concept, combine their respective groups using AND.",
+      "لاشتراط مفهوم إصابة الضغط ومفهوم الوقاية معاً اربط مجموعتيهما باستخدام AND."
+    ]
+  },
+  {
+    "id": "nf-2463",
+    "number": 2463,
+    "title": "Question 2463",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse manager wants to visualize how recorded inpatient lengths of stay are distributed across numerical intervals. Which quality tool is most appropriate?",
+      [
+        "Fishbone diagram",
+        "Organizational chart",
+        "Incident report narrative",
+        "Histogram"
+      ],
+      3,
+      "A histogram displays frequencies of quantitative values grouped into intervals."
+    ],
+    "keyIdea": "Histograms show distribution shape and variation rather than proving causes of falls.",
+    "keyIdeaAr": "تعرض المدرجات التكرارية شكل التوزيع والتباين ولا تثبت أسباب السقوط.",
+    "rationales": [
+      "A fishbone diagram organizes potential causes.",
+      "An organizational chart describes reporting relationships.",
+      "A narrative does not visualize a numerical distribution.",
+      "A histogram displays frequencies of quantitative values grouped into intervals."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 556 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/introductory-statistics-2e",
+    "answerDistinction": [
+      "For possible causes of falls use a fishbone diagram; for frequency-ranked categories use a Pareto chart.",
+      "لاستكشاف أسباب السقوط المحتملة استخدم مخطط عظم السمكة؛ ولترتيب الفئات حسب التكرار استخدم مخطط باريتو."
+    ]
+  },
+  {
+    "id": "nf-2464",
+    "number": 2464,
+    "title": "Question 2464",
+    "topic": "fundamentals",
+    "question": [
+      "A colleague reports increasing work-related stress. Which response provides appropriate supportive coping advice?",
+      [
+        "Encourage realistic goals, recognition of accomplishments and access to appropriate support",
+        "Tell the colleague to conceal all signs of stress",
+        "Recommend skipping rest breaks",
+        "Blame the colleague for workload problems"
+      ],
+      0,
+      "Recognition and support can help coping while workload concerns are addressed."
+    ],
+    "keyIdea": "Individual coping strategies complement, but cannot replace, organizational measures to address unsafe workload.",
+    "keyIdeaAr": "تكمل استراتيجيات التكيف الفردية التدابير التنظيمية لمعالجة عبء العمل غير الآمن ولا تستبدلها.",
+    "rationales": [
+      "Recognition and support can help coping while workload concerns are addressed.",
+      "Concealing distress may prevent support.",
+      "Skipping breaks can worsen fatigue.",
+      "Blame is not a constructive response."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 559 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "Persistent distress, impaired functioning or safety concerns warrant appropriate professional and workplace support.",
+      "يستدعي الضيق المستمر أو تأثر الأداء أو مخاوف السلامة دعماً مهنياً ووظيفياً مناسباً."
+    ]
+  },
+  {
+    "id": "nf-2465",
+    "number": 2465,
+    "title": "Question 2465",
+    "topic": "fundamentals",
+    "question": [
+      "A controlled-medication count reveals one missing morphine ampule. Which entry is appropriate in the incident report?",
+      [
+        "Name a suspected thief without evidence",
+        "Record the factual discrepancy, time, verification and actions taken according to policy",
+        "Change the count to match the expected inventory",
+        "Omit the discrepancy if no patient was harmed"
+      ],
+      1,
+      "Objective reporting supports reconciliation and investigation."
+    ],
+    "keyIdea": "Secure the stock and promptly notify designated personnel; follow controlled-medication reconciliation and reporting procedures.",
+    "keyIdeaAr": "أمّن المخزون وأبلغ المسؤولين فوراً؛ اتبع إجراءات تسوية الأدوية الخاضعة للرقابة والإبلاغ.",
+    "rationales": [
+      "Unsubstantiated accusations are inappropriate.",
+      "Objective reporting supports reconciliation and investigation.",
+      "Altering records conceals the discrepancy.",
+      "Controlled-drug discrepancies require action regardless of identified harm."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 560 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety event investigation",
+        "url": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events",
+    "answerDistinction": [
+      "If diversion is suspected, follow the designated investigation and regulatory reporting pathway rather than conducting an unauthorized personal investigation.",
+      "عند الاشتباه بالتحويل غير المشروع اتبع مسار التحقيق والإبلاغ التنظيمي المعتمد بدلاً من تحقيق شخصي غير مخول."
+    ]
+  },
+  {
+    "id": "nf-2466",
+    "number": 2466,
+    "title": "Question 2466",
+    "topic": "fundamentals",
+    "question": [
+      "An alert adult is able to give a reliable history. What is the primary source of subjective information about the patient's current symptoms?",
+      [
+        "An unrelated visitor",
+        "A generic nursing textbook",
+        "The patient",
+        "A previous patient's chart"
+      ],
+      2,
+      "The patient directly reports their own experiences."
+    ],
+    "keyIdea": "The health record is an important secondary source, but patient reports and current assessments must be integrated.",
+    "keyIdeaAr": "السجل الصحي مصدر ثانوي مهم، لكن يجب دمج إفادة المريض والتقييم الحالي.",
+    "rationales": [
+      "An unrelated visitor lacks firsthand information.",
+      "Textbooks provide general knowledge, not the individual history.",
+      "The patient directly reports their own experiences.",
+      "Another chart is irrelevant and confidential."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 561 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "When the patient cannot communicate reliably, authorized caregivers, records and objective examination may be necessary.",
+      "عندما يتعذر تواصل المريض بشكل موثوق قد يلزم الاستعانة بمقدمي الرعاية المخولين والسجلات والفحص الموضوعي."
+    ]
+  },
+  {
+    "id": "nf-2467",
+    "number": 2467,
+    "title": "Question 2467",
+    "topic": "fundamentals",
+    "question": [
+      "An intern begins sharing identifiable details of one child's case with another child's parent without authorization. What should the nurse do?",
+      [
+        "Allow the conversation to continue because both children are patients",
+        "Add further details",
+        "Post the incident on social media",
+        "Interrupt the disclosure respectfully and follow the confidentiality-breach procedure"
+      ],
+      3,
+      "Stopping unauthorized disclosure protects privacy and allows appropriate follow-up."
+    ],
+    "keyIdea": "Use minimum necessary information and report privacy incidents through approved channels.",
+    "keyIdeaAr": "استخدم الحد الأدنى اللازم من المعلومات وأبلغ عن حوادث الخصوصية عبر القنوات المعتمدة.",
+    "rationales": [
+      "Other patients' families are not automatically authorized recipients.",
+      "More information worsens the breach.",
+      "Public posting creates additional privacy risks.",
+      "Stopping unauthorized disclosure protects privacy and allows appropriate follow-up."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 562 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "Authorized care-team discussions in a private appropriate setting differ from unauthorized disclosure to unrelated people.",
+      "تختلف مناقشات فريق الرعاية المخول في مكان خاص مناسب عن الإفصاح غير المخول لأشخاص غير معنيين."
+    ]
+  },
+  {
+    "id": "nf-2468",
+    "number": 2468,
+    "title": "Question 2468",
+    "topic": "fundamentals",
+    "question": [
+      "A patient scheduled for laryngeal surgery says, 'I am afraid I will not be able to communicate afterward.' Which response is therapeutic?",
+      [
+        "It sounds frightening. We can explore communication methods and arrange specialist support before surgery.",
+        "You will definitely speak normally immediately.",
+        "Do not think about that.",
+        "Other patients have worse problems."
+      ],
+      0,
+      "Acknowledgment and realistic preparation address the concern without false reassurance."
+    ],
+    "keyIdea": "Preoperative speech-language assessment and individualized alternatives can support communication after surgery.",
+    "keyIdeaAr": "يساعد تقييم النطق واللغة قبل الجراحة والبدائل الفردية على التواصل بعدها.",
+    "rationales": [
+      "Acknowledgment and realistic preparation address the concern without false reassurance.",
+      "The outcome cannot be guaranteed.",
+      "Avoiding the concern blocks communication.",
+      "Comparisons minimize the patient's feelings."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 564 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "The options depend on the specific surgery; writing, communication aids or voice rehabilitation may be suitable.",
+      "تعتمد الخيارات على الجراحة المحددة؛ قد تناسب الكتابة أو وسائل التواصل المساعدة أو تأهيل الصوت."
+    ]
+  },
+  {
+    "id": "nf-2469",
+    "number": 2469,
+    "title": "Question 2469",
+    "topic": "fundamentals",
+    "question": [
+      "A patient prefers a traditional remedy and declines prescribed medication. What should the nurse do first?",
+      [
+        "Secretly administer the medication",
+        "Explore the patient's beliefs and reasons, assess remedy safety and discuss options with the care team",
+        "Approve every combination without reviewing interactions",
+        "Dismiss the patient's cultural beliefs"
+      ],
+      1,
+      "Respectful exploration supports informed decisions and identifies potential risks."
+    ],
+    "keyIdea": "Cultural respect does not require endorsing unsafe treatments; assess interactions and respect informed refusal.",
+    "keyIdeaAr": "لا يتطلب الاحترام الثقافي تأييد العلاجات غير الآمنة؛ قيّم التداخلات واحترم الرفض المستنير.",
+    "rationales": [
+      "Covert administration violates consent absent a lawful authorized exception.",
+      "Respectful exploration supports informed decisions and identifies potential risks.",
+      "Unreviewed combinations may cause harm.",
+      "Dismissing beliefs damages trust."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 565 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If capacity or immediate safety is in question, assess and follow applicable legal and clinical procedures.",
+      "إذا كانت الأهلية أو السلامة الفورية موضع شك فقيّم واتبع الإجراءات القانونية والسريرية المعمول بها."
+    ]
+  },
+  {
+    "id": "nf-2470",
+    "number": 2470,
+    "title": "Question 2470",
+    "topic": "fundamentals",
+    "question": [
+      "A manager identifies repeated lateness and incomplete documentation by a staff nurse. After addressing any immediate patient-safety risk, what should the manager do initially?",
+      [
+        "Publicly shame the nurse at handover",
+        "Assume a personal circumstance proves incompetence",
+        "Meet privately, describe the specific concerns and explore contributing factors",
+        "Ignore documentation gaps indefinitely"
+      ],
+      2,
+      "A private factual discussion supports fair assessment and corrective planning."
+    ],
+    "keyIdea": "Use objective performance evidence, supportive discussion and clear expectations.",
+    "keyIdeaAr": "استخدم أدلة أداء موضوعية ونقاشاً داعماً وتوقعات واضحة.",
+    "rationales": [
+      "Public humiliation is inappropriate.",
+      "Personal circumstances do not establish competence.",
+      "A private factual discussion supports fair assessment and corrective planning.",
+      "Documentation gaps may compromise safety."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 566 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "Serious immediate safety violations may require urgent escalation before routine performance coaching.",
+      "قد تتطلب مخالفات السلامة الخطيرة والفورية تصعيداً عاجلاً قبل التوجيه الروتيني للأداء."
+    ]
+  },
+  {
+    "id": "nf-2471",
+    "number": 2471,
+    "title": "Question 2471",
+    "topic": "fundamentals",
+    "question": [
+      "During preparation for left-knee surgery, the nurse notices the right knee has been prepared instead. No incision has been made. What is the priority?",
+      [
+        "Proceed because the preparation is complete",
+        "Independently change the surgical consent",
+        "Classify it as proven malpractice without assessing the facts",
+        "Stop the process and verify patient, procedure and site with the surgical team before proceeding"
+      ],
+      3,
+      "Stopping prevents wrong-site surgery and enables formal verification."
+    ],
+    "keyIdea": "Wrong-site preparation is a safety event or near miss requiring correction and reporting.",
+    "keyIdeaAr": "تحضير الموضع الخاطئ حادث سلامة أو واقعة وشيكة تتطلب التصحيح والإبلاغ.",
+    "rationales": [
+      "Continuing risks serious harm.",
+      "Consent cannot be changed independently.",
+      "The discrepancy alone does not establish every element of legal malpractice.",
+      "Stopping prevents wrong-site surgery and enables formal verification."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 567 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety event investigation",
+        "url": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events",
+    "answerDistinction": [
+      "If an incision has occurred at the wrong site, immediately address harm and follow serious-event disclosure and investigation procedures.",
+      "إذا حدث شق في الموضع الخاطئ فتعامل فوراً مع الضرر واتبع إجراءات الإفصاح والتحقيق في الحوادث الجسيمة."
+    ]
+  },
+  {
+    "id": "nf-2472",
+    "number": 2472,
+    "title": "Question 2472",
+    "topic": "fundamentals",
+    "question": [
+      "During a shift a physician asks a nurse to administer morphine to them for personal back pain without a valid patient-specific prescription or assessment. What is the professional response?",
+      [
+        "Decline unauthorized administration and direct the colleague to an appropriate clinical assessment",
+        "Give the drug as a professional courtesy",
+        "Document the dose under another patient's name",
+        "Remove the dose from controlled stock without recording it"
+      ],
+      0,
+      "Controlled medications require authorized assessment, orders and documentation."
+    ],
+    "keyIdea": "Professional boundaries and medication safety apply equally to healthcare colleagues.",
+    "keyIdeaAr": "تنطبق الحدود المهنية وسلامة الأدوية على الزملاء في الرعاية الصحية أيضاً.",
+    "rationales": [
+      "Controlled medications require authorized assessment, orders and documentation.",
+      "Courtesy does not authorize administration.",
+      "False documentation is unethical and unsafe.",
+      "Unrecorded removal breaches medication controls."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 568 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If the colleague has signs of an emergency, activate emergency care rather than providing an unauthorized personal dose.",
+      "إذا ظهرت على الزميل علامات طارئة ففعّل الرعاية الطارئة بدلاً من إعطاء جرعة شخصية غير مخولة."
+    ]
+  },
+  {
+    "id": "nf-2473",
+    "number": 2473,
+    "title": "Question 2473",
+    "topic": "fundamentals",
+    "question": [
+      "After femoral angioplasty a patient's leg becomes newly pale, cold and painful with a diminished distal pulse. The contacted clinician dismisses the concern. What should the nurse do?",
+      [
+        "Wait until morning rounds",
+        "State the concern for acute limb ischemia clearly and activate urgent escalation if the response is inadequate",
+        "Massage the affected leg",
+        "Apply direct heat and reassess the next day"
+      ],
+      1,
+      "New neurovascular compromise after arterial intervention can be limb-threatening and requires urgent evaluation."
+    ],
+    "keyIdea": "Use objective findings and structured assertive escalation when a limb or life is threatened.",
+    "keyIdeaAr": "استخدم نتائج موضوعية وتصعيداً حازماً منظماً عند تهديد الطرف أو الحياة.",
+    "rationales": [
+      "Delay risks tissue loss.",
+      "New neurovascular compromise after arterial intervention can be limb-threatening and requires urgent evaluation.",
+      "Massage does not treat arterial occlusion and may be harmful.",
+      "Direct heat may injure ischemic tissue and delays care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 569 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "If perfusion is unchanged and symptoms are minor, routine reassessment may be appropriate; new ischemic signs change urgency.",
+      "إذا لم تتغير التروية وكانت الأعراض طفيفة فقد يناسب التقييم الروتيني؛ تغير علامات نقص التروية الجديدة درجة الإلحاح."
+    ]
+  },
+  {
+    "id": "nf-2474",
+    "number": 2474,
+    "title": "Question 2474",
+    "topic": "fundamentals",
+    "question": [
+      "During a home visit, a nurse suspects intimate partner violence. Which approach is appropriate when the adult can be interviewed safely in private?",
+      [
+        "Ask the partner to answer all questions for the adult",
+        "Confront the suspected abuser in a way that increases danger",
+        "Ask empathetic direct questions about safety and violence and assess immediate risk",
+        "Promise secrecy regardless of mandatory reporting duties"
+      ],
+      2,
+      "Private trauma-informed inquiry helps identify risk and support safety planning."
+    ],
+    "keyIdea": "Prioritize privacy, immediate safety, autonomy and applicable safeguarding duties.",
+    "keyIdeaAr": "أعط الأولوية للخصوصية والسلامة الفورية والاستقلالية وواجبات الحماية المعمول بها.",
+    "rationales": [
+      "The partner's presence may prevent safe disclosure.",
+      "Confrontation can increase danger.",
+      "Private trauma-informed inquiry helps identify risk and support safety planning.",
+      "Confidentiality has defined legal and safety limits."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 570 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Suspected child abuse or imminent danger requires the applicable urgent safeguarding and reporting pathway.",
+      "يتطلب الاشتباه بإساءة معاملة الطفل أو الخطر الوشيك مسار الحماية والإبلاغ العاجل المعمول به."
+    ]
+  },
+  {
+    "id": "nf-2475",
+    "number": 2475,
+    "title": "Question 2475",
+    "topic": "fundamentals",
+    "question": [
+      "A patient complains that a nurse did not respond promptly, while the nurse reports caring for another emergency. After ensuring the patient's current needs are met, what should the charge nurse do?",
+      [
+        "Automatically blame the patient",
+        "Automatically dismiss the nurse without inquiry",
+        "Ignore the complaint because the unit was busy",
+        "Listen to both perspectives, verify the facts and identify an appropriate resolution"
+      ],
+      3,
+      "A fair fact-based review helps resolve the complaint and identify system issues."
+    ],
+    "keyIdea": "Patient concerns should be addressed promptly, objectively and respectfully.",
+    "keyIdeaAr": "يجب معالجة مخاوف المرضى بسرعة وموضوعية واحترام.",
+    "rationales": [
+      "Blaming the patient without inquiry is unfair.",
+      "Immediate blame without investigation is inappropriate.",
+      "Complaints can reveal safety and communication gaps.",
+      "A fair fact-based review helps resolve the complaint and identify system issues."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 571 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "An immediate unmet clinical need must be addressed before completing the complaint investigation.",
+      "يجب معالجة الحاجة السريرية الفورية غير الملباة قبل إكمال التحقيق في الشكوى."
+    ]
+  },
+  {
+    "id": "nf-2476",
+    "number": 2476,
+    "title": "Question 2476",
+    "topic": "fundamentals",
+    "question": [
+      "A physician criticizes a nurse in front of a patient after discovering a delayed medication. What is the nurse's most professional response?",
+      [
+        "Acknowledge the verified delay, assess safety and arrange appropriate corrective action, then address the communication privately",
+        "Argue loudly in front of the patient",
+        "Falsely claim the medication was given",
+        "Administer the medication immediately without checking whether it is still safe"
+      ],
+      0,
+      "Patient safety and accurate communication come first; disrespectful behavior can be addressed separately."
+    ],
+    "keyIdea": "Use respectful communication, factual disclosure and medication-error procedures when indicated.",
+    "keyIdeaAr": "استخدم التواصل المحترم والإفصاح الموضوعي وإجراءات أخطاء الأدوية عند الاستطباب.",
+    "rationales": [
+      "Patient safety and accurate communication come first; disrespectful behavior can be addressed separately.",
+      "Public arguments undermine trust.",
+      "False reporting creates risk.",
+      "The timing and current clinical appropriateness must be verified."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 573 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ TeamSTEPPS",
+        "url": "https://www.ahrq.gov/teamstepps-program/index.html"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/teamstepps-program/index.html",
+    "answerDistinction": [
+      "If there is uncertainty whether the drug was already given, verify administration before giving another dose.",
+      "إذا كان هناك شك في إعطاء الدواء سابقاً فتحقق من ذلك قبل إعطاء جرعة أخرى."
+    ]
+  },
+  {
+    "id": "nf-2477",
+    "number": 2477,
+    "title": "Question 2477",
+    "topic": "fundamentals",
+    "question": [
+      "A researcher asks whether an instrument measures what it is intended to measure. Which broad measurement property is being assessed?",
+      [
+        "Reliability alone",
+        "Validity",
+        "Statistical power",
+        "Random allocation"
+      ],
+      1,
+      "Validity concerns the appropriateness of interpretation for the intended measurement."
+    ],
+    "keyIdea": "Validity and reliability are related but distinct properties.",
+    "keyIdeaAr": "الصدق والثبات خاصيتان مرتبطتان لكنهما مختلفتان.",
+    "rationales": [
+      "Reliability concerns consistency.",
+      "Validity concerns the appropriateness of interpretation for the intended measurement.",
+      "Power concerns detecting an effect under assumptions.",
+      "Allocation is a study design procedure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 574 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the focus is whether repeated measurements under comparable conditions are consistent, reliability is the answer.",
+      "إذا كان التركيز على اتساق القياسات المتكررة في ظروف متقاربة فالإجابة الثبات."
+    ]
+  },
+  {
+    "id": "nf-2478",
+    "number": 2478,
+    "title": "Question 2478",
+    "topic": "fundamentals",
+    "question": [
+      "A patient does not share a language with the nurse and needs important treatment information. What is the most appropriate communication method?",
+      [
+        "Rely only on gestures for informed consent",
+        "Ask a young child to interpret complex medical information",
+        "Use a qualified medical interpreter and confirm understanding",
+        "Speak louder in the same language"
+      ],
+      2,
+      "Qualified interpretation supports accurate and confidential communication."
+    ],
+    "keyIdea": "Use plain language, speak directly to the patient and use teach-back with interpreter support.",
+    "keyIdeaAr": "استخدم لغة بسيطة وخاطب المريض مباشرة وتحقق من الفهم بأسلوب إعادة الشرح بدعم المترجم.",
+    "rationales": [
+      "Gestures alone are insufficient for complex consent.",
+      "Children should not routinely interpret sensitive or complex clinical information.",
+      "Qualified interpretation supports accurate and confidential communication.",
+      "Increasing volume does not resolve a language barrier."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 575 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "In an immediate emergency use available safe communication while arranging qualified interpretation; do not delay life-saving care solely for interpretation.",
+      "في الطوارئ الفورية استخدم التواصل الآمن المتاح مع ترتيب الترجمة المؤهلة؛ لا تؤخر إنقاذ الحياة بسبب الترجمة وحدها."
+    ]
+  },
+  {
+    "id": "nf-2479",
+    "number": 2479,
+    "title": "Question 2479",
+    "topic": "fundamentals",
+    "question": [
+      "An instrument is administered twice to stable participants under comparable conditions and yields closely similar scores. Which measurement property is supported?",
+      [
+        "Content validity alone",
+        "Causal inference",
+        "Selection bias",
+        "Test-retest reliability"
+      ],
+      3,
+      "Test-retest reliability measures consistency across repeated administrations."
+    ],
+    "keyIdea": "Repeated scores may be consistent even if the instrument measures the wrong construct.",
+    "keyIdeaAr": "قد تكون الدرجات المتكررة متسقة حتى إذا كانت الأداة تقيس مفهوماً خاطئاً.",
+    "rationales": [
+      "Content validity concerns coverage of the intended domain.",
+      "Consistency does not establish causality.",
+      "Selection bias concerns systematic differences in selection.",
+      "Test-retest reliability measures consistency across repeated administrations."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 576 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/introductory-statistics-2e",
+    "answerDistinction": [
+      "Agreement between different observers instead assesses interrater reliability.",
+      "يقيس الاتفاق بين مراقبين مختلفين الثبات بين المقيمين."
+    ]
+  },
+  {
+    "id": "nf-2480",
+    "number": 2480,
+    "title": "Question 2480",
+    "topic": "fundamentals",
+    "question": [
+      "Two nurses discuss identifiable patient information loudly in a public corridor where visitors can hear. What should a colleague do?",
+      [
+        "Promptly remind them to stop the public discussion and move any necessary care conversation to an appropriate private location",
+        "Join the conversation publicly",
+        "Take a video and share it online",
+        "Assume hospital corridors guarantee confidentiality"
+      ],
+      0,
+      "Moving necessary discussion to a private setting reduces unauthorized disclosure."
+    ],
+    "keyIdea": "Confidentiality applies to spoken communication as well as electronic and paper records.",
+    "keyIdeaAr": "تنطبق السرية على التواصل الشفهي وكذلك السجلات الإلكترونية والورقية.",
+    "rationales": [
+      "Moving necessary discussion to a private setting reduces unauthorized disclosure.",
+      "Joining worsens the disclosure.",
+      "Sharing a video compounds the breach.",
+      "Public corridors are not inherently private."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 577 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If the disclosure already occurred, follow institutional privacy incident procedures.",
+      "إذا وقع الإفصاح بالفعل فاتبع إجراءات حوادث الخصوصية المؤسسية."
+    ]
+  },
+  {
+    "id": "nf-2481",
+    "number": 2481,
+    "title": "Question 2481",
+    "topic": "fundamentals",
+    "question": [
+      "Which set of behaviors best characterizes an effective interprofessional healthcare team?",
+      [
+        "Competition, secrecy and unclear roles",
+        "Clear communication, coordination, collaboration and mutual accountability",
+        "Independent work with no shared goals",
+        "Rigid hierarchy that prevents safety concerns from being raised"
+      ],
+      1,
+      "These behaviors support coordinated safe teamwork."
+    ],
+    "keyIdea": "Effective team behaviors interact; there is no universal required sequence for these four terms.",
+    "keyIdeaAr": "تتفاعل سلوكيات الفريق الفعال؛ ولا يوجد ترتيب إلزامي عالمي لهذه المصطلحات الأربعة.",
+    "rationales": [
+      "Secrecy and role ambiguity undermine cooperation.",
+      "These behaviors support coordinated safe teamwork.",
+      "Shared goals are essential to teamwork.",
+      "Suppressing safety concerns increases risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 578 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ TeamSTEPPS",
+        "url": "https://www.ahrq.gov/teamstepps-program/index.html"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/teamstepps-program/index.html",
+    "answerDistinction": [
+      "During emergencies a designated leader may coordinate roles more explicitly, but closed-loop communication and safety speaking-up remain important.",
+      "في الطوارئ قد ينسق قائد محدد الأدوار بوضوح أكبر؛ ويظل التواصل المغلق الحلقة والتعبير عن مخاوف السلامة مهمين."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
