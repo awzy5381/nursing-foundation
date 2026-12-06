@@ -28833,6 +28833,450 @@ const items=[
       "Rapid-acting analogues generally begin sooner; intravenous regular insulin has a different onset and requires protocol-based monitoring. Follow the specific product and meal plan.",
       "تبدأ النظائر سريعة المفعول عادةً في وقت أبكر؛ ويختلف بدء مفعول الإنسولين العادي الوريدي ويحتاج إلى مراقبة وفق البروتوكول. اتبع تعليمات المستحضر وخطة الوجبات."
     ]
+  },
+  {
+    "id": "nf-2827",
+    "number": 2827,
+    "title": "Question 2827",
+    "topic": "mental",
+    "question": [
+      "An adolescent has persistent food restriction, significantly low weight for developmental stage, intense fear of weight gain and distorted body image. Which disorder should the nurse suspect?",
+      [
+        "Anorexia nervosa",
+        "Binge-eating disorder",
+        "Agoraphobia",
+        "Attention-deficit/hyperactivity disorder"
+      ],
+      0,
+      "The constellation is characteristic of anorexia nervosa."
+    ],
+    "keyIdea": "Restrictive eating with fear of weight gain warrants sensitive assessment of physical and psychological health.",
+    "keyIdeaAr": "يستدعي تقييد الطعام مع الخوف من زيادة الوزن تقييماً حساساً للصحة الجسدية والنفسية.",
+    "rationales": [
+      "The constellation is characteristic of anorexia nervosa.",
+      "Recurrent binge episodes are the defining feature of binge-eating disorder.",
+      "Agoraphobia involves fear of situations where escape or help may be difficult.",
+      "ADHD is characterized by inattention and/or hyperactivity-impulsivity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1218 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Eating disorders",
+        "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations",
+    "answerDistinction": [
+      "Severe bradycardia, hypotension, syncope or electrolyte abnormalities change the priority to urgent medical stabilization. Serious restrictive eating disorders can occur without low body weight.",
+      "يغير بطء القلب الشديد أو انخفاض الضغط أو الإغماء أو اضطراب الشوارد الأولوية إلى التثبيت الطبي العاجل. وقد تحدث اضطرابات أكل تقييدية خطيرة دون انخفاض الوزن."
+    ]
+  },
+  {
+    "id": "nf-2828",
+    "number": 2828,
+    "title": "Question 2828",
+    "topic": "mental",
+    "question": [
+      "An older adult with a painful infected wound is crying and repeatedly talking about wanting to die. What is the nurse's priority?",
+      [
+        "Assume this is a normal consequence of aging",
+        "Encourage distraction without further assessment",
+        "Ask directly about suicidal thoughts, assess immediate safety and promptly involve the clinical team",
+        "Document ineffective coping and wait until the next shift"
+      ],
+      2,
+      "Direct assessment and timely escalation address possible suicide risk."
+    ],
+    "keyIdea": "Take expressions of wanting to die seriously; assess safety alongside physical illness, pain, mood and support needs.",
+    "keyIdeaAr": "تعامل بجدية مع التعبير عن الرغبة في الموت؛ وقيّم السلامة إلى جانب المرض الجسدي والألم والمزاج والحاجة إلى الدعم.",
+    "rationales": [
+      "Expressions of wanting to die should not be dismissed.",
+      "Distraction alone does not address safety.",
+      "Direct assessment and timely escalation address possible suicide risk.",
+      "Documentation alone delays appropriate assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1219 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIMH: Suicide FAQ",
+        "url": "https://www.nimh.nih.gov/health/publications/suicide-faq"
+      }
+    ],
+    "reference": "https://www.nimh.nih.gov/health/publications/suicide-faq",
+    "answerDistinction": [
+      "If imminent danger is identified, ensure immediate safety and emergency assessment. If no immediate risk is identified, continue individualized assessment and follow-up.",
+      "عند وجود خطر وشيك، أمّن السلامة والتقييم الطارئ فوراً. وإذا لم يظهر خطر فوري، فاستمر في التقييم والمتابعة الفردية."
+    ]
+  },
+  {
+    "id": "nf-2829",
+    "number": 2829,
+    "title": "Question 2829",
+    "topic": "mental",
+    "question": [
+      "A patient with Alzheimer disease believes the bath water contains harmful objects and becomes frightened. Which response is appropriate?",
+      [
+        "Force the patient to bathe immediately",
+        "Insist that the belief is ridiculous",
+        "Confirm that the water contains dangerous objects",
+        "Acknowledge the fear, check actual safety and offer a less distressing washing alternative"
+      ],
+      3,
+      "Validation of feelings and a safe alternative can reduce distress."
+    ],
+    "keyIdea": "Respond to distress without arguing with or endorsing a delusion; consider reversible triggers.",
+    "keyIdeaAr": "استجب للضيق دون مجادلة الضلالة أو تأكيدها؛ وفكّر في المسببات القابلة للعلاج.",
+    "rationales": [
+      "Coercion can increase distress and risk.",
+      "Confrontation may worsen fear.",
+      "Do not reinforce an unverified false belief.",
+      "Validation of feelings and a safe alternative can reduce distress."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1223 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIA: Hallucinations, delusions and paranoia",
+        "url": "https://www.nia.nih.gov/health/alzheimers-and-hallucinations-delusions-and-paranoia"
+      }
+    ],
+    "reference": "https://www.nia.nih.gov/health/alzheimers-and-hallucinations-delusions-and-paranoia",
+    "answerDistinction": [
+      "Sudden new confusion or hallucinations require assessment for delirium, medication effects and illness rather than assuming progression of dementia.",
+      "يستلزم الارتباك أو الهلوسة الجديدة المفاجئة تقييم الهذيان وتأثيرات الأدوية والمرض بدلاً من افتراض تقدم الخرف."
+    ]
+  },
+  {
+    "id": "nf-2830",
+    "number": 2830,
+    "title": "Question 2830",
+    "topic": "mental",
+    "question": [
+      "An adult has five consecutive days of unusually elevated mood and increased energy, reduced need for sleep, increased talkativeness and goal-directed activity. Others notice a clear change, but there is no marked functional impairment, hospitalization or psychosis. Substance and medical causes are excluded. Which episode best fits?",
+      [
+        "Major depressive episode",
+        "Hypomanic episode",
+        "Manic episode with psychotic features",
+        "Delirium"
+      ],
+      1,
+      "The duration, change in function and absence of marked impairment fit hypomania."
+    ],
+    "keyIdea": "Hypomania involves a distinct change lasting at least four days without marked impairment, psychosis or necessary hospitalization.",
+    "keyIdeaAr": "يتضمن الهوس الخفيف تغيراً واضحاً يستمر أربعة أيام على الأقل دون اختلال وظيفي شديد أو ذهان أو ضرورة دخول المستشفى.",
+    "rationales": [
+      "The described syndrome is elevated rather than depressed mood.",
+      "The duration, change in function and absence of marked impairment fit hypomania.",
+      "Psychosis or marked impairment would indicate mania rather than hypomania.",
+      "Delirium involves disturbed attention and awareness."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1226 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "APA: Bipolar disorders",
+        "url": "https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders/"
+      }
+    ],
+    "reference": "https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders/",
+    "answerDistinction": [
+      "Marked impairment, psychosis or hospitalization for the mood episode changes the classification toward mania. Bipolar II additionally requires a major depressive episode and no manic episode.",
+      "يغير الاختلال الشديد أو الذهان أو الاستشفاء بسبب نوبة المزاج التصنيف نحو الهوس. ويتطلب الاضطراب ثنائي القطب من النوع الثاني أيضاً نوبة اكتئاب كبرى وعدم حدوث نوبة هوس."
+    ]
+  },
+  {
+    "id": "nf-2831",
+    "number": 2831,
+    "title": "Question 2831",
+    "topic": "mental",
+    "question": [
+      "Several patients await mental-health triage. Which patient requires the most immediate safety assessment?",
+      [
+        "A patient requesting routine sleep advice",
+        "A patient seeking a scheduled counseling appointment",
+        "A patient expressing current suicidal intent with a specific plan and access to means",
+        "A stable patient requesting a routine medication refill"
+      ],
+      2,
+      "Current intent, plan and access indicate urgent safety concerns."
+    ],
+    "keyIdea": "Current suicidal intent requires immediate clinical assessment and protection from harm.",
+    "keyIdeaAr": "تستلزم النية الانتحارية الحالية تقييماً سريرياً فورياً وحماية من الأذى.",
+    "rationales": [
+      "Routine advice is lower acuity in this comparison.",
+      "Scheduled counseling does not establish immediate danger.",
+      "Current intent, plan and access indicate urgent safety concerns.",
+      "A routine refill is lower acuity when the patient is stable."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1227 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIMH: Suicide FAQ",
+        "url": "https://www.nimh.nih.gov/health/publications/suicide-faq"
+      }
+    ],
+    "reference": "https://www.nimh.nih.gov/health/publications/suicide-faq",
+    "answerDistinction": [
+      "Medical instability, active self-harm or other immediate threats also require emergency response. Admission decisions follow comprehensive assessment and applicable law.",
+      "يستلزم عدم الاستقرار الطبي أو إيذاء النفس الجاري أو التهديدات الفورية الأخرى استجابة طارئة أيضاً. وتتبع قرارات الإدخال التقييم الشامل والقانون المعمول به."
+    ]
+  },
+  {
+    "id": "nf-2832",
+    "number": 2832,
+    "title": "Question 2832",
+    "topic": "mental",
+    "question": [
+      "Which finding is characteristic of a possible substance use disorder?",
+      [
+        "Any prescribed medication use",
+        "Continuing substance use despite significant harm to health, relationships or functioning",
+        "A single exposure without evidence of impairment",
+        "Having a family history without personal symptoms"
+      ],
+      1,
+      "Continued use despite harmful consequences is a recognized feature."
+    ],
+    "keyIdea": "Use nonjudgmental language and assess the pattern of impaired control, harm and functioning.",
+    "keyIdeaAr": "استخدم لغة خالية من الوصم وقيّم نمط ضعف السيطرة والضرر والوظيفة.",
+    "rationales": [
+      "Appropriate medication use alone does not establish a disorder.",
+      "Continued use despite harmful consequences is a recognized feature.",
+      "One exposure does not establish the diagnostic pattern.",
+      "Family history is a risk factor, not a diagnosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1230 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH: Substance use disorders",
+        "url": "https://health.nih.gov/health-topics-a-z/substance-use-disorder"
+      }
+    ],
+    "reference": "https://health.nih.gov/health-topics-a-z/substance-use-disorder",
+    "answerDistinction": [
+      "Tolerance or physical dependence during prescribed treatment does not by itself establish substance use disorder; diagnosis requires the full clinical criteria.",
+      "لا يثبت التحمل أو الاعتماد الجسدي أثناء العلاج الموصوف وحده اضطراب استخدام المواد؛ ويتطلب التشخيص المعايير السريرية الكاملة."
+    ]
+  },
+  {
+    "id": "nf-2833",
+    "number": 2833,
+    "title": "Question 2833",
+    "topic": "mental",
+    "question": [
+      "A patient with Alzheimer disease refuses a scheduled medication. The patient is medically stable. Which initial nursing response is appropriate?",
+      [
+        "Hide the medication in food without authorization",
+        "Force administration",
+        "Record the dose as administered",
+        "Explore the reason, explain simply, assess understanding and seek an appropriate care plan if refusal persists"
+      ],
+      3,
+      "Respectful exploration and assessment support safe decision-making."
+    ],
+    "keyIdea": "Dementia does not automatically remove decision-making capacity; assess the individual and the specific decision.",
+    "keyIdeaAr": "لا يلغي الخرف تلقائياً القدرة على اتخاذ القرار؛ قيّم الفرد والقرار المحدد.",
+    "rationales": [
+      "Covert administration requires a lawful, approved individualized process.",
+      "Coercion is not routine care.",
+      "False documentation is unsafe.",
+      "Respectful exploration and assessment support safe decision-making."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1232 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Government of New Brunswick: Communicating with someone living with dementia",
+        "url": "https://www.gnb.ca/en/topic/health-wellness/manage-health-disease/dementia/communicating.html"
+      }
+    ],
+    "reference": "https://www.gnb.ca/en/topic/health-wellness/manage-health-disease/dementia/communicating.html",
+    "answerDistinction": [
+      "Urgent medication refusal may require prompt clinical review; if capacity is lacking, follow the applicable legal and best-interest process rather than assuming permission to conceal medication.",
+      "قد يستلزم رفض الدواء العاجل مراجعة سريرية سريعة؛ وعند فقد القدرة اتبع الإجراءات القانونية ومصلحة المريض بدلاً من افتراض السماح بإخفاء الدواء."
+    ]
+  },
+  {
+    "id": "nf-2834",
+    "number": 2834,
+    "title": "Question 2834",
+    "topic": "mental",
+    "question": [
+      "During a teaching session a participant says everyone with mental illness is dangerous. What is the nurse's most appropriate response?",
+      [
+        "Mental illness alone does not establish dangerousness; assess individual behavior and circumstances without stigma",
+        "Agree that all patients with psychiatric diagnoses are violent",
+        "Recommend excluding everyone with mental illness from public spaces",
+        "State that violence can never occur in mental health settings"
+      ],
+      0,
+      "Risk assessment should be individualized and free of stigma."
+    ],
+    "keyIdea": "Distinguish psychiatric diagnosis from individual risk; use respectful, evidence-based assessment.",
+    "keyIdeaAr": "ميّز بين التشخيص النفسي والخطر الفردي؛ واستخدم تقييماً محترماً قائماً على الأدلة.",
+    "rationales": [
+      "Risk assessment should be individualized and free of stigma.",
+      "This is an inaccurate generalization.",
+      "Exclusion is discriminatory.",
+      "Risk can occur in any setting and must be assessed individually."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1233 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG10: Violence and aggression",
+        "url": "https://www.nice.org.uk/guidance/ng10/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng10/chapter/recommendations",
+    "answerDistinction": [
+      "Actual threatening behavior or imminent harm requires a safety response regardless of diagnosis.",
+      "يتطلب السلوك المهدد الفعلي أو الضرر الوشيك استجابة للسلامة بغض النظر عن التشخيص."
+    ]
+  },
+  {
+    "id": "nf-2835",
+    "number": 2835,
+    "title": "Question 2835",
+    "topic": "mental",
+    "question": [
+      "A young adult spends hours checking a perceived minor facial flaw that others barely notice, repeatedly seeks reassurance and avoids social activities because of distress. Which disorder should be considered?",
+      [
+        "Agoraphobia",
+        "Body dysmorphic disorder",
+        "Acute delirium",
+        "Bipolar mania"
+      ],
+      1,
+      "Appearance preoccupation with repetitive checking and impairment is characteristic."
+    ],
+    "keyIdea": "Body dysmorphic disorder involves distressing preoccupation with perceived appearance defects and repetitive behaviors.",
+    "keyIdeaAr": "يتضمن اضطراب تشوه صورة الجسم انشغالاً مؤلماً بعيوب مظهر متصورة وسلوكيات متكررة.",
+    "rationales": [
+      "Agoraphobia centers on difficulty escaping or obtaining help.",
+      "Appearance preoccupation with repetitive checking and impairment is characteristic.",
+      "Delirium involves acute disturbed attention and awareness.",
+      "Mania requires a distinct elevated or irritable mood and increased energy syndrome."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1239 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Body dysmorphic disorder",
+        "url": "https://www.nhs.uk/mental-health/conditions/body-dysmorphia/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/mental-health/conditions/body-dysmorphia/",
+    "answerDistinction": [
+      "If concern centers specifically on body fat or weight in the context of disordered eating, assess for an eating disorder rather than assuming BDD.",
+      "إذا تركز القلق على دهون الجسم أو الوزن ضمن اضطراب الأكل، فقيّم اضطراب الأكل بدلاً من افتراض اضطراب تشوه صورة الجسم."
+    ]
+  },
+  {
+    "id": "nf-2836",
+    "number": 2836,
+    "title": "Question 2836",
+    "topic": "mental",
+    "question": [
+      "A patient with schizophrenia appears to be responding to unheard voices and says, 'I will not do that.' Which initial nursing response is appropriate?",
+      [
+        "Agree that the voices are present",
+        "Ignore the behavior completely",
+        "Acknowledge the experience, ask calmly what the voices are saying and assess whether the patient feels unsafe or pressured to act",
+        "Argue until the patient admits the voices are imaginary"
+      ],
+      2,
+      "This assesses distress and safety while maintaining a reality-based approach."
+    ],
+    "keyIdea": "Assess hallucination content, distress and possible commands without endorsing the experience as external reality.",
+    "keyIdeaAr": "قيّم محتوى الهلوسة والضيق والأوامر المحتملة دون تأكيد التجربة كواقع خارجي.",
+    "rationales": [
+      "Do not reinforce a hallucination.",
+      "Possible command hallucinations require assessment.",
+      "This assesses distress and safety while maintaining a reality-based approach.",
+      "Confrontation can worsen distress."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1242 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Psychosis and schizophrenia",
+        "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+    "answerDistinction": [
+      "Commands to harm self or others, inability to maintain safety or escalating agitation require urgent assessment and a safety response.",
+      "تستلزم أوامر إيذاء النفس أو الآخرين أو تعذر الحفاظ على السلامة أو تصاعد الهياج تقييماً عاجلاً واستجابة للسلامة."
+    ]
+  },
+  {
+    "id": "nf-2837",
+    "number": 2837,
+    "title": "Question 2837",
+    "topic": "mental",
+    "question": [
+      "A patient with chronic psychosis tells the nurse they stopped taking an antipsychotic. Which initial approach best supports safe care?",
+      [
+        "Restart a higher dose independently",
+        "Explore the patient's reasons and side effects without judgment, assess current symptoms and coordinate with the prescriber",
+        "Threaten punishment",
+        "Assume nonadherence is intentional misconduct"
+      ],
+      1,
+      "Shared discussion and symptom assessment support an individualized plan."
+    ],
+    "keyIdea": "Explore barriers, adverse effects, beliefs and preferences; use shared decision-making and clinical follow-up.",
+    "keyIdeaAr": "استكشف العوائق والآثار الجانبية والمعتقدات والتفضيلات؛ واستخدم اتخاذ القرار المشترك والمتابعة السريرية.",
+    "rationales": [
+      "Restarting or increasing medication independently is unsafe.",
+      "Shared discussion and symptom assessment support an individualized plan.",
+      "Threats undermine therapeutic care.",
+      "Nonadherence has many possible causes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1244 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Psychosis and schizophrenia",
+        "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+    "answerDistinction": [
+      "Acute deterioration or immediate danger changes the priority to urgent assessment. Some drugs require retitration after interruptions, so verify the specific prescription before restarting.",
+      "يغير التدهور الحاد أو الخطر الفوري الأولوية إلى التقييم العاجل. وتتطلب بعض الأدوية معايرة تدريجية بعد الانقطاع، لذا تحقق من الوصفة قبل الاستئناف."
+    ]
+  },
+  {
+    "id": "nf-2838",
+    "number": 2838,
+    "title": "Question 2838",
+    "topic": "mental",
+    "question": [
+      "A patient avoids public transport and crowded shops because of fear that escaping or getting help would be difficult if severe anxiety occurred. Which condition is most consistent with this pattern?",
+      [
+        "Specific animal phobia",
+        "Body dysmorphic disorder",
+        "Obsessive-compulsive disorder",
+        "Agoraphobia"
+      ],
+      3,
+      "Fear of situations where escape or help may be difficult characterizes agoraphobia."
+    ],
+    "keyIdea": "Agoraphobia is not simply fear of open spaces; the feared difficulty of escape or obtaining help is central.",
+    "keyIdeaAr": "رهاب الساح ليس مجرد خوف من الأماكن المفتوحة؛ بل يتمحور حول الخوف من صعوبة الهروب أو الحصول على المساعدة.",
+    "rationales": [
+      "An animal phobia is focused on a specific animal.",
+      "BDD concerns perceived appearance defects.",
+      "OCD involves obsessions and/or compulsions.",
+      "Fear of situations where escape or help may be difficult characterizes agoraphobia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1248 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Agoraphobia",
+        "url": "https://www.nhs.uk/mental-health/conditions/agoraphobia/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/mental-health/conditions/agoraphobia/",
+    "answerDistinction": [
+      "Fear of negative evaluation suggests social anxiety. Unconsciousness or respiratory compromise requires medical assessment rather than attributing it to anxiety.",
+      "يشير الخوف من التقييم السلبي إلى القلق الاجتماعي. ويستلزم فقدان الوعي أو اضطراب التنفس تقييماً طبياً بدلاً من نسبته إلى القلق."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
