@@ -27205,6 +27205,265 @@ const items=[
       "If drooling, stridor, respiratory distress or inability to swallow develops, urgent airway and clinical assessment takes priority. Improvement does not mean the prescribed antibiotic course should be stopped early.",
       "إذا ظهر سيلان اللعاب أو الصرير أو ضيق النفس أو تعذر البلع، فالأولوية للتقييم العاجل لمجرى الهواء والحالة السريرية. ولا يعني التحسن إيقاف المضاد الحيوي الموصوف قبل إكمال مدته."
     ]
+  },
+  {
+    "id": "nf-2783",
+    "number": 2783,
+    "title": "Question 2783",
+    "topic": "maternity",
+    "question": [
+      "At approximately which gestational age is the uterine fundus normally at the umbilicus in a singleton pregnancy?",
+      [
+        "12 weeks",
+        "20 weeks",
+        "32 weeks",
+        "40 weeks"
+      ],
+      1,
+      "Around 20 weeks the fundus reaches the umbilicus."
+    ],
+    "keyIdea": "Fundal landmarks estimate gestational age approximately, not precisely.",
+    "keyIdeaAr": "تساعد معالم قاع الرحم في تقدير عمر الحمل تقريبياً وليس بدقة مطلقة.",
+    "rationales": [
+      "At 12 weeks it is usually near the symphysis pubis.",
+      "Around 20 weeks the fundus reaches the umbilicus.",
+      "At 32 weeks it is normally above the umbilicus.",
+      "At term it is generally much higher."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1012 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Obstetric evaluation",
+        "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/evaluation-of-the-obstetric-patient"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/evaluation-of-the-obstetric-patient",
+    "answerDistinction": [
+      "After about 20 weeks, fundal height in centimeters often approximates gestational weeks. Investigate discrepancies rather than automatically redating pregnancy.",
+      "بعد نحو 20 أسبوعاً يقارب ارتفاع قاع الرحم بالسنتيمتر عمر الحمل بالأسابيع؛ ويجب تقييم الاختلاف بدلاً من تغيير عمر الحمل تلقائياً."
+    ]
+  },
+  {
+    "id": "nf-2784",
+    "number": 2784,
+    "title": "Question 2784",
+    "topic": "maternity",
+    "question": [
+      "A postpartum patient asks how to clean the perineum after using the toilet. Which instruction is appropriate?",
+      [
+        "Use perfumed antiseptic internally",
+        "Wipe from back to front",
+        "Gently rinse externally with clean water and pat dry from front to back",
+        "Scrub the wound vigorously"
+      ],
+      2,
+      "Gentle cleaning and front-to-back drying reduce contamination."
+    ],
+    "keyIdea": "Perineal care includes handwashing, gentle cleansing and regular pad changes.",
+    "keyIdeaAr": "تشمل العناية بالعجان غسل اليدين والتنظيف اللطيف وتغيير الفوط بانتظام.",
+    "rationales": [
+      "Internal antiseptics may irritate tissue.",
+      "This can transfer fecal organisms.",
+      "Gentle cleaning and front-to-back drying reduce contamination.",
+      "Scrubbing may injure healing tissue."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1016 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Episiotomy and perineal tears",
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/episiotomy-and-perineal-tears/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/pregnancy/labour-and-birth/episiotomy-and-perineal-tears/",
+    "answerDistinction": [
+      "Increasing pain, fever, offensive discharge or wound separation requires clinical review.",
+      "يستلزم ازدياد الألم أو الحمى أو الإفرازات كريهة الرائحة أو انفصال الجرح تقييماً سريرياً."
+    ]
+  },
+  {
+    "id": "nf-2785",
+    "number": 2785,
+    "title": "Question 2785",
+    "topic": "maternity",
+    "question": [
+      "A breastfeeding parent reports nipple pain, prolonged feeds and a baby who frequently seems unsatisfied. What is the best initial nursing intervention?",
+      [
+        "Observe a feed, assess attachment and milk transfer, and arrange individualized feeding support",
+        "Enforce a fixed three-hour feeding schedule",
+        "Stop breastfeeding permanently",
+        "Apply alcohol to the nipples before feeds"
+      ],
+      0,
+      "Assessment addresses common causes of pain and ineffective feeding."
+    ],
+    "keyIdea": "Assess attachment, milk transfer, infant output and growth; support responsive feeding.",
+    "keyIdeaAr": "قيّم الالتقام وانتقال الحليب وإخراج الرضيع ونموه، وادعم الرضاعة حسب إشارات الجوع.",
+    "rationales": [
+      "Assessment addresses common causes of pain and ineffective feeding.",
+      "Rigid scheduling does not correct poor attachment.",
+      "Permanent cessation is not routinely necessary.",
+      "Alcohol can irritate skin."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1017 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Common breastfeeding problems",
+        "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/common-problems/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/common-problems/",
+    "answerDistinction": [
+      "Poor urine output, lethargy or inadequate weight gain requires prompt infant assessment and a safe feeding plan, not latch advice alone.",
+      "يستلزم قلة البول أو الخمول أو ضعف زيادة الوزن تقييماً سريعاً للرضيع وخطة تغذية آمنة وليس الاكتفاء بتعليم الالتقام."
+    ]
+  },
+  {
+    "id": "nf-2786",
+    "number": 2786,
+    "title": "Question 2786",
+    "topic": "maternity",
+    "question": [
+      "Which tissue normally produces human chorionic gonadotropin (hCG) in early pregnancy?",
+      [
+        "Maternal adrenal cortex",
+        "Anterior pituitary",
+        "Maternal thyroid",
+        "Placental trophoblast"
+      ],
+      3,
+      "Placental trophoblast, particularly syncytiotrophoblast, produces hCG."
+    ],
+    "keyIdea": "hCG supports the corpus luteum in early pregnancy and is detected by pregnancy tests.",
+    "keyIdeaAr": "يدعم هرمون hCG الجسم الأصفر في بداية الحمل وتكشفه اختبارات الحمل.",
+    "rationales": [
+      "The adrenal cortex produces steroid hormones.",
+      "The pituitary produces LH and FSH, not placental hCG.",
+      "The thyroid produces thyroid hormones.",
+      "Placental trophoblast, particularly syncytiotrophoblast, produces hCG."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1020 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Pregnancy test",
+        "url": "https://medlineplus.gov/lab-tests/pregnancy-test/"
+      }
+    ],
+    "reference": "https://medlineplus.gov/lab-tests/pregnancy-test/",
+    "answerDistinction": [
+      "An hCG result alone does not establish pregnancy location or viability; clinical assessment and ultrasound may be required.",
+      "لا تحدد نتيجة hCG وحدها مكان الحمل أو قابليته للاستمرار؛ وقد يلزم التقييم والتصوير بالموجات فوق الصوتية."
+    ]
+  },
+  {
+    "id": "nf-2787",
+    "number": 2787,
+    "title": "Question 2787",
+    "topic": "maternity",
+    "question": [
+      "Which finding can raise suspicion for a complete molar pregnancy in a patient with first-trimester bleeding?",
+      [
+        "Uterine size substantially greater than expected for gestational age",
+        "A normal-size uterus conclusively excludes trophoblastic disease",
+        "Mild ankle edema confirms the diagnosis",
+        "Normal temperature confirms the diagnosis"
+      ],
+      0,
+      "Excessive trophoblastic growth may enlarge the uterus."
+    ],
+    "keyIdea": "Disproportionate uterine enlargement may be a clue to molar pregnancy, not a definitive diagnosis.",
+    "keyIdeaAr": "قد يكون كبر الرحم بشكل غير متناسب علامة اشتباه بالحمل العنقودي وليس تشخيصاً مؤكداً.",
+    "rationales": [
+      "Excessive trophoblastic growth may enlarge the uterus.",
+      "Normal uterine size does not exclude a mole.",
+      "Edema is nonspecific.",
+      "Temperature does not establish the diagnosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1026 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Mayo Clinic: Molar pregnancy",
+        "url": "https://www.mayoclinic.org/diseases-conditions/molar-pregnancy/symptoms-causes/syc-20375175"
+      }
+    ],
+    "reference": "https://www.mayoclinic.org/diseases-conditions/molar-pregnancy/symptoms-causes/syc-20375175",
+    "answerDistinction": [
+      "Suspected mole requires ultrasound, quantitative hCG and specialist review. Heavy bleeding or instability requires emergency care.",
+      "يستلزم الاشتباه بالحمل العنقودي التصوير وقياس hCG الكمي وتقييم الاختصاصي؛ ويتطلب النزف الغزير أو عدم الاستقرار تدخلاً طارئاً."
+    ]
+  },
+  {
+    "id": "nf-2788",
+    "number": 2788,
+    "title": "Question 2788",
+    "topic": "maternity",
+    "question": [
+      "Which description correctly defines intracytoplasmic sperm injection (ICSI)?",
+      [
+        "Prepared sperm are placed in the uterus",
+        "One sperm is injected directly into the cytoplasm of an oocyte",
+        "An unfertilized egg is transferred to the uterus",
+        "Sperm and eggs are incubated together without injection"
+      ],
+      1,
+      "ICSI directly introduces one sperm into an oocyte."
+    ],
+    "keyIdea": "ICSI is a laboratory fertilization technique used within IVF and is not universally superior to conventional IVF.",
+    "keyIdeaAr": "الحقن المجهري تقنية إخصاب مخبرية ضمن الإخصاب خارج الجسم وليس أفضل من الإخصاب التقليدي في جميع الحالات.",
+    "rationales": [
+      "This describes intrauterine insemination.",
+      "ICSI directly introduces one sperm into an oocyte.",
+      "Embryo transfer follows fertilization.",
+      "This describes conventional IVF insemination."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1028 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "HFEA: ICSI",
+        "url": "https://www.hfea.gov.uk/treatments/explore-all-treatments/intracytoplasmic-sperm-injection-icsi/"
+      }
+    ],
+    "reference": "https://www.hfea.gov.uk/treatments/explore-all-treatments/intracytoplasmic-sperm-injection-icsi/",
+    "answerDistinction": [
+      "Sperm placed in the uterus describes IUI; sperm and eggs incubated together describes conventional IVF.",
+      "وضع الحيوانات المنوية داخل الرحم هو التلقيح داخل الرحم؛ أما حضنها مع البويضات دون حقن فهو الإخصاب التقليدي خارج الجسم."
+    ]
+  },
+  {
+    "id": "nf-2789",
+    "number": 2789,
+    "title": "Question 2789",
+    "topic": "maternity",
+    "question": [
+      "A patient with a positive pregnancy test has severe abdominal pain, vaginal bleeding, pallor and dizziness. Ruptured ectopic pregnancy is suspected. What is the nursing priority?",
+      [
+        "Provide routine discharge teaching",
+        "Wait for outpatient ultrasound",
+        "Assess ABCs and hemorrhagic shock, activate emergency help and prepare for urgent treatment",
+        "Ask the patient to walk independently"
+      ],
+      2,
+      "Possible internal hemorrhage requires immediate stabilization and escalation."
+    ],
+    "keyIdea": "Ruptured ectopic pregnancy can cause life-threatening internal hemorrhage even with little visible bleeding.",
+    "keyIdeaAr": "قد يسبب تمزق الحمل خارج الرحم نزفاً داخلياً مهدداً للحياة حتى مع قلة النزف الظاهر.",
+    "rationales": [
+      "Discharge teaching is inappropriate in this emergency.",
+      "Diagnostic testing must not delay urgent assessment.",
+      "Possible internal hemorrhage requires immediate stabilization and escalation.",
+      "Ambulation increases fall risk and delays care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1035 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Ectopic pregnancy timely referral",
+        "url": "https://www.nice.org.uk/guidance/qs69/chapter/Quality-statement-1-Timely-referral-to-early-pregnancy-assessment-services"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/qs69/chapter/Quality-statement-1-Timely-referral-to-early-pregnancy-assessment-services",
+    "answerDistinction": [
+      "Stable suspected ectopic pregnancy requires timely specialist evaluation; instability changes the priority to resuscitation and urgent definitive treatment.",
+      "يتطلب الاشتباه بحمل خارج الرحم لدى مريضة مستقرة تقييماً اختصاصياً سريعاً؛ ويجعل عدم الاستقرار الأولوية للإنعاش والعلاج النهائي العاجل."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
