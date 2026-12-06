@@ -3707,6 +3707,1597 @@ const items=[
       "If the denominator is the entire population rather than cases, the measure may be disease-specific mortality. If counting new cases, consider incidence.",
       "إذا كان المقام جميع السكان لا الحالات فقد يكون المقياس معدل الوفيات الخاص بالمرض. وإذا كان البسط الحالات الجديدة ففكر في الحدوث."
     ]
+  },
+  {
+    "id": "nf-2149",
+    "number": 2149,
+    "title": "Question 2149",
+    "topic": "community",
+    "question": [
+      "A couple's adult son and daughter have both moved into separate households. Which family life-cycle stage best fits?",
+      [
+        "Newly married couple without previous children",
+        "Empty nest stage",
+        "Family with infants",
+        "Family with preschool children"
+      ],
+      1,
+      "Both children have left the parental home."
+    ],
+    "keyIdea": "Family structure and life-cycle stage are different; the recall says nuclear family, so the revised question specifies the stage.",
+    "keyIdeaAr": "بنية الأسرة ومرحلة دورة حياتها مختلفتان؛ يذكر الاسترجاع الأسرة النووية لذا يحدد السؤال المعدل المرحلة.",
+    "rationales": [
+      "This couple has already raised children.",
+      "Both children have left the parental home.",
+      "No infants remain at home.",
+      "No preschool children remain at home."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 71 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice",
+    "answerDistinction": [
+      "If asked about parents and dependent children living together, nuclear family fits; a household with several generations may be extended.",
+      "إذا سأل عن الوالدين والأطفال المعالين معاً فالأسرة النووية مناسبة؛ وقد تكون الأسرة الممتدة عدة أجيال."
+    ]
+  },
+  {
+    "id": "nf-2150",
+    "number": 2150,
+    "title": "Question 2150",
+    "topic": "community",
+    "question": [
+      "Which health education topic is appropriate for elementary-school children who regularly cycle to school?",
+      [
+        "Properly fitted bicycle helmets and safe road behavior",
+        "IV infusion technique",
+        "Prenatal medication safety",
+        "Pressure injury prevention for bedbound adults"
+      ],
+      0,
+      "This addresses a relevant childhood injury risk."
+    ],
+    "keyIdea": "Select injury prevention according to developmental stage and actual exposures.",
+    "keyIdeaAr": "اختر الوقاية من الإصابات حسب المرحلة النمائية والتعرضات الفعلية.",
+    "rationales": [
+      "This addresses a relevant childhood injury risk.",
+      "IV infusion is not a general school safety skill.",
+      "Prenatal education targets a different group.",
+      "Pressure injuries are not the stated cycling risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 111 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHTSA bicycle safety",
+        "url": "https://www.nhtsa.gov/road-safety/bicycle-safety"
+      }
+    ],
+    "reference": "https://www.nhtsa.gov/road-safety/bicycle-safety",
+    "answerDistinction": [
+      "For children walking to school, pedestrian crossing safety may take priority; for toddlers, home hazards and supervision are important.",
+      "للأطفال الذين يمشون إلى المدرسة قد تتقدم سلامة عبور الطريق؛ وللصغار تهم مخاطر المنزل والإشراف."
+    ]
+  },
+  {
+    "id": "nf-2151",
+    "number": 2151,
+    "title": "Question 2151",
+    "topic": "community",
+    "question": [
+      "An asymptomatic household contact of a person with infectious pulmonary TB requests advice. What is appropriate?",
+      [
+        "Assume no infection because there are no symptoms",
+        "Start preventive therapy without assessing for active disease",
+        "Avoid testing after close exposure",
+        "Arrange TB contact assessment and appropriate testing"
+      ],
+      3,
+      "Close contacts need exposure assessment and testing according to the TB program."
+    ],
+    "keyIdea": "Contact investigation detects infection and disease and enables appropriate preventive care.",
+    "keyIdeaAr": "يكشف تقصي المخالطين العدوى والمرض ويتيح الرعاية الوقائية المناسبة.",
+    "rationales": [
+      "TB infection can be asymptomatic.",
+      "Active disease must be excluded before preventive therapy.",
+      "Close exposure warrants assessment.",
+      "Close contacts need exposure assessment and testing according to the TB program."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 112 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC TB prevention",
+        "url": "https://www.cdc.gov/tb/prevention/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/prevention/index.html",
+    "answerDistinction": [
+      "Cough, fever or weight loss requires prompt evaluation for active TB rather than routine latent-infection screening alone.",
+      "السعال أو الحمى أو نقص الوزن يتطلب تقييم السل النشط سريعاً لا التحري الروتيني للعدوى الكامنة وحده."
+    ]
+  },
+  {
+    "id": "nf-2152",
+    "number": 2152,
+    "title": "Question 2152",
+    "topic": "community",
+    "question": [
+      "For a hypothetical disease with almost universal death soon after diagnosis and stable annual incidence, how would disease-specific mortality usually compare with incidence?",
+      [
+        "Mortality must be ten times incidence",
+        "Mortality equals prevalence",
+        "Mortality would approach incidence",
+        "Mortality would always be zero"
+      ],
+      2,
+      "If almost every new case dies shortly afterward, annual deaths may approximate new cases."
+    ],
+    "keyIdea": "This approximation requires high fatality, short survival and relatively stable incidence; it is not a universal fact about cancer.",
+    "keyIdeaAr": "يتطلب هذا التقريب إماتة مرتفعة وبقاء قصيراً وحدوثاً مستقراً نسبياً؛ ولا ينطبق على كل السرطانات.",
+    "rationales": [
+      "A tenfold difference does not follow.",
+      "Prevalence measures existing disease, not deaths.",
+      "If almost every new case dies shortly afterward, annual deaths may approximate new cases.",
+      "This conflicts with the assumed fatality."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 113 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC field epidemiology",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html",
+    "answerDistinction": [
+      "Improved survival may lower mortality relative to incidence; rapidly changing incidence or long survival may cause a time lag.",
+      "قد يخفض تحسن البقاء الوفيات نسبة إلى الحدوث؛ وقد يؤدي تغير الحدوث أو طول البقاء إلى تأخر زمني."
+    ]
+  },
+  {
+    "id": "nf-2153",
+    "number": 2153,
+    "title": "Question 2153",
+    "topic": "community",
+    "question": [
+      "A crowded indoor community facility has poor ventilation and potential exposure to infectious pulmonary TB. Which environmental intervention directly reduces airborne particle concentration?",
+      [
+        "Rely exclusively on surface disinfection",
+        "Improve effective ventilation",
+        "Increase crowding",
+        "Close outdoor air inlets without alternative ventilation"
+      ],
+      1,
+      "Air exchange dilutes or removes infectious airborne particles."
+    ],
+    "keyIdea": "TB control combines early detection, effective treatment and appropriate environmental and respiratory protection.",
+    "keyIdeaAr": "تجمع مكافحة السل بين الكشف المبكر والعلاج الفعال والحماية البيئية والتنفسية المناسبة.",
+    "rationales": [
+      "Surface cleaning does not address airborne transmission alone.",
+      "Air exchange dilutes or removes infectious airborne particles.",
+      "Crowding may increase exposure.",
+      "Reduced ventilation may increase concentration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 117 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC TB prevention",
+        "url": "https://www.cdc.gov/tb/prevention/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/prevention/index.html",
+    "answerDistinction": [
+      "A suspected infectious patient in a healthcare facility also requires airborne precautions; ventilation alone does not replace treatment.",
+      "يحتاج المريض المشتبه بعدواه داخل المنشأة إلى احتياطات الانتقال الهوائي أيضاً؛ التهوية لا تحل محل العلاج."
+    ]
+  },
+  {
+    "id": "nf-2154",
+    "number": 2154,
+    "title": "Question 2154",
+    "topic": "community",
+    "question": [
+      "An infant develops a small healing lesion several weeks after BCG vaccination, leaving a scar. Which interpretation is appropriate?",
+      [
+        "A small local healing lesion and scar can be expected",
+        "Every scar confirms active TB",
+        "Every scar requires drainage",
+        "A delayed scar is anaphylaxis"
+      ],
+      0,
+      "A local reaction followed by healing and scarring is common."
+    ],
+    "keyIdea": "Expected local BCG reactions differ from complications such as substantial abscess or suppurative lymphadenitis.",
+    "keyIdeaAr": "تختلف تفاعلات BCG الموضعية المتوقعة عن مضاعفات مثل الخراج الكبير أو التهاب العقد اللمفاوية القيحي.",
+    "rationales": [
+      "A local reaction followed by healing and scarring is common.",
+      "A scar is not proof of active disease.",
+      "An uncomplicated scar does not require drainage.",
+      "Anaphylaxis is an acute systemic reaction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 120 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO tuberculosis vaccines",
+        "url": "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/tuberculosis"
+      }
+    ],
+    "reference": "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/tuberculosis",
+    "answerDistinction": [
+      "A persistent draining lesion, substantial abscess, lymph node swelling or systemic illness warrants assessment.",
+      "الآفة النازّة المستمرة أو الخراج الكبير أو تورم العقد أو المرض الجهازي يستوجب التقييم."
+    ]
+  },
+  {
+    "id": "nf-2155",
+    "number": 2155,
+    "title": "Question 2155",
+    "topic": "community",
+    "question": [
+      "A hospital sends a request to a home-health agency before the agency's intake assessment. What is this initial entry step?",
+      [
+        "Outcome evaluation",
+        "Termination",
+        "Discharge",
+        "Referral"
+      ],
+      3,
+      "Referral initiates access to the agency."
+    ],
+    "keyIdea": "Referral is an entry step for the service; assessment is the first clinical nursing-process step.",
+    "keyIdeaAr": "الإحالة خطوة لدخول الخدمة؛ أما التقييم فهو أول خطوة سريرية في العملية التمريضية.",
+    "rationales": [
+      "Evaluation reviews outcomes after interventions.",
+      "Termination concludes the relationship.",
+      "Discharge ends services.",
+      "Referral initiates access to the agency."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 128 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice",
+    "answerDistinction": [
+      "If the nurse has accepted the referral and begins collecting health information, assessment is correct.",
+      "إذا قَبِل الممرض الإحالة وبدأ جمع المعلومات الصحية فالتقييم صحيح."
+    ]
+  },
+  {
+    "id": "nf-2156",
+    "number": 2156,
+    "title": "Question 2156",
+    "topic": "community",
+    "question": [
+      "Before a routine home visit, the community nurse calls a stable patient. What is the appropriate purpose of this call?",
+      [
+        "Demand cancellation of all other appointments",
+        "Disclose the patient's condition to neighbors",
+        "Agree on a suitable time and confirm willingness and availability",
+        "Enter the home without permission"
+      ],
+      2,
+      "Mutual scheduling respects autonomy and facilitates the visit."
+    ],
+    "keyIdea": "Pre-visit contact coordinates logistics, expectations and changes in needs.",
+    "keyIdeaAr": "ينسق الاتصال قبل الزيارة الترتيبات والتوقعات والتغيرات في الاحتياجات.",
+    "rationales": [
+      "Scheduling should consider reasonable preferences.",
+      "Confidentiality must be respected.",
+      "Mutual scheduling respects autonomy and facilitates the visit.",
+      "Home access requires appropriate permission."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 129 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice",
+    "answerDistinction": [
+      "If the patient reports acute dyspnea during the call, urgent triage takes priority over routine scheduling.",
+      "إذا أبلغ المريض عن ضيق نفس حاد أثناء المكالمة فالفرز العاجل أولى من الجدولة."
+    ]
+  },
+  {
+    "id": "nf-2157",
+    "number": 2157,
+    "title": "Question 2157",
+    "topic": "community",
+    "question": [
+      "A cross-sectional survey aims to estimate diabetes burden in a rural community. Which data are most useful?",
+      [
+        "Staff meeting dates only",
+        "Existing cases, population denominator and relevant risk factors",
+        "Road names only",
+        "Hospital beds in an unrelated district only"
+      ],
+      1,
+      "Cases and population denominator estimate prevalence; risk factors describe relevant exposures."
+    ],
+    "keyIdea": "Cross-sectional surveys estimate existing disease and exposures at a defined time, not necessarily causality.",
+    "keyIdeaAr": "تقدر المسوح المقطعية المرض القائم والتعرضات في وقت محدد ولا تثبت السببية بالضرورة.",
+    "rationales": [
+      "Meeting dates do not measure diabetes.",
+      "Cases and population denominator estimate prevalence; risk factors describe relevant exposures.",
+      "Road names alone cannot estimate prevalence.",
+      "Unrelated bed capacity does not measure community disease burden."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 130 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC field epidemiology",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html",
+    "answerDistinction": [
+      "To measure incidence, identify new cases among an at-risk population over time.",
+      "لقياس الحدوث حدد الحالات الجديدة بين السكان المعرضين للخطر عبر الزمن."
+    ]
+  },
+  {
+    "id": "nf-2158",
+    "number": 2158,
+    "title": "Question 2158",
+    "topic": "community",
+    "question": [
+      "A mobility-impaired older adult has difficulty transferring into the shower. Which bathroom modification best reduces fall risk?",
+      [
+        "Secure grab bars and a nonslip bathing surface",
+        "Loose rugs by the shower",
+        "An unstable low stool",
+        "Removal of accessible lighting"
+      ],
+      0,
+      "Stable support and nonslip surfaces address transfer hazards."
+    ],
+    "keyIdea": "Assess the entire home and tailor modifications to the patient's mobility and transfer needs.",
+    "keyIdeaAr": "قيّم المنزل كاملاً وخصص التعديلات حسب حركة المريض واحتياجات النقل.",
+    "rationales": [
+      "Stable support and nonslip surfaces address transfer hazards.",
+      "Loose rugs increase tripping risk.",
+      "Unstable stools can cause falls.",
+      "Poor lighting increases hazards."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 132 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC falls prevention",
+        "url": "https://www.cdc.gov/falls/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/falls/",
+    "answerDistinction": [
+      "If stairs are the main hazard, railings and lighting may be higher priorities. Recent unexplained falls also warrant clinical assessment.",
+      "إذا كانت السلالم الخطر الرئيس فقد تتقدم الدرابزين والإضاءة. السقوط الحديث غير المفسر يستوجب تقييماً سريرياً أيضاً."
+    ]
+  },
+  {
+    "id": "nf-2159",
+    "number": 2159,
+    "title": "Question 2159",
+    "topic": "community",
+    "question": [
+      "A person with newly confirmed HIV requires ongoing care and psychosocial support. Which referral is most appropriate?",
+      [
+        "Routine dental cleaning alone",
+        "A single health lecture without follow-up",
+        "An unrelated surgical waiting list",
+        "Coordinated HIV clinical care with linkage to antiretroviral treatment and support"
+      ],
+      3,
+      "Specialized linkage supports timely ART and continuing medical and psychosocial care."
+    ],
+    "keyIdea": "HIV care includes confidential assessment, treatment, monitoring and supportive services.",
+    "keyIdeaAr": "تشمل رعاية HIV التقييم السري والعلاج والمتابعة والخدمات الداعمة.",
+    "rationales": [
+      "Dental services do not replace HIV care.",
+      "One lecture does not provide ongoing management.",
+      "Unrelated surgery does not address the diagnosis.",
+      "Specialized linkage supports timely ART and continuing medical and psychosocial care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 133 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC HIV testing and linkage",
+        "url": "https://www.cdc.gov/hivnexus/hcp/diagnosis-testing/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hivnexus/hcp/diagnosis-testing/index.html",
+    "answerDistinction": [
+      "Severe acute illness or possible opportunistic infection requires urgent clinical evaluation in addition to long-term linkage.",
+      "المرض الحاد الشديد أو العدوى الانتهازية المحتملة يحتاج تقييماً عاجلاً إضافة إلى الربط طويل الأمد."
+    ]
+  },
+  {
+    "id": "nf-2160",
+    "number": 2160,
+    "title": "Question 2160",
+    "topic": "community",
+    "question": [
+      "After an initial home assessment of a large family with limited resources, no immediate danger is identified. Which next step best supports continuity?",
+      [
+        "Schedule identical visits regardless of need",
+        "Require contraception before providing assistance",
+        "Agree on priority goals and arrange follow-up according to family needs",
+        "End all contact after one visit"
+      ],
+      2,
+      "Individualized follow-up allows reassessment and service coordination."
+    ],
+    "keyIdea": "Family-centered care tracks goals and adjusts support to changing needs.",
+    "keyIdeaAr": "تتابع الرعاية المتمحورة حول الأسرة الأهداف وتكيف الدعم حسب الاحتياجات المتغيرة.",
+    "rationales": [
+      "Visit frequency depends on needs.",
+      "Coercion violates autonomy.",
+      "Individualized follow-up allows reassessment and service coordination.",
+      "One visit may not resolve complex needs."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 134 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice",
+    "answerDistinction": [
+      "If immediate harm or severe illness is detected, activate urgent medical or safeguarding pathways rather than waiting for follow-up.",
+      "إذا اكتشف خطر فوري أو مرض شديد ففعّل مسارات الرعاية أو الحماية العاجلة بدلاً من انتظار المتابعة."
+    ]
+  },
+  {
+    "id": "nf-2161",
+    "number": 2161,
+    "title": "Question 2161",
+    "topic": "community",
+    "question": [
+      "A home-care nurse receives four calls. Which client requires the most urgent triage?",
+      [
+        "A stable patient requesting a supply refill",
+        "An older adult with new breathlessness at rest",
+        "A stable adult requesting a routine appointment change",
+        "A patient requesting old dietary instructions"
+      ],
+      1,
+      "New breathlessness at rest may indicate serious acute deterioration."
+    ],
+    "keyIdea": "Prioritize threatened airway, breathing or circulation; urgent home triage may require emergency services.",
+    "keyIdeaAr": "أعط الأولوية لتهديد مجرى الهواء أو التنفس أو الدورة الدموية؛ وقد يتطلب الفرز المنزلي خدمات الطوارئ.",
+    "rationales": [
+      "A stable supply request is nonurgent.",
+      "New breathlessness at rest may indicate serious acute deterioration.",
+      "Routine rescheduling is lower priority.",
+      "Previous instructions can wait."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 135 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "Severe dyspnea, chest pain, cyanosis or altered awareness warrants emergency escalation rather than a routine visit.",
+      "ضيق النفس الشديد أو ألم الصدر أو الزرقة أو اضطراب الوعي يستدعي التصعيد الإسعافي لا الزيارة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2162",
+    "number": 2162,
+    "title": "Question 2162",
+    "topic": "community",
+    "question": [
+      "During a first counseling appointment, a nurse establishes rapport, explains confidentiality and explores the client's goals. Which phase is described?",
+      [
+        "Initial or orientation phase",
+        "Action phase",
+        "Outcome evaluation",
+        "Termination"
+      ],
+      0,
+      "The first encounter establishes the relationship and identifies needs."
+    ],
+    "keyIdea": "Counseling starts with trust and exploration before choosing interventions.",
+    "keyIdeaAr": "يبدأ الإرشاد بالثقة والاستكشاف قبل اختيار التدخلات.",
+    "rationales": [
+      "The first encounter establishes the relationship and identifies needs.",
+      "Action involves implementing agreed interventions.",
+      "Evaluation reviews progress.",
+      "Termination concludes the relationship."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 136 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice",
+    "answerDistinction": [
+      "Implementation of an agreed plan is action; reviewing goal achievement is evaluation.",
+      "تنفيذ الخطة المتفق عليها هو العمل؛ ومراجعة تحقيق الأهداف هي التقييم."
+    ]
+  },
+  {
+    "id": "nf-2163",
+    "number": 2163,
+    "title": "Question 2163",
+    "topic": "community",
+    "question": [
+      "An average-risk adult with recurrent uncomplicated vaginal infections asks if she automatically needs an annual Pap test. What should the nurse explain?",
+      [
+        "Every adult requires annual Pap testing",
+        "Pap testing diagnoses every vaginal infection",
+        "A history of vaginitis excludes cervical screening",
+        "Screening intervals depend on age, method, history and guidelines; vaginitis alone does not mandate annual Pap testing"
+      ],
+      3,
+      "Cervical screening intervals are risk- and guideline-based."
+    ],
+    "keyIdea": "Cervical screening detects precancerous changes or high-risk HPV. The recall's annual answer is not universally supported.",
+    "keyIdeaAr": "يكشف تحري عنق الرحم التغيرات السابقة للسرطان أو HPV عالي الخطورة. الجواب السنوي في الاسترجاع ليس قاعدة عامة.",
+    "rationales": [
+      "Universal annual screening is not a modern recommendation.",
+      "Vaginal infection requires appropriate diagnostic testing.",
+      "Vaginitis does not eliminate screening eligibility.",
+      "Cervical screening intervals are risk- and guideline-based."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 140 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NCI cervical screening",
+        "url": "https://www.cancer.gov/types/cervical/screening"
+      }
+    ],
+    "reference": "https://www.cancer.gov/types/cervical/screening",
+    "answerDistinction": [
+      "Immunocompromise, prior high-grade lesions or abnormal results may change follow-up. Unexplained bleeding requires diagnostic assessment.",
+      "قد يغير نقص المناعة أو الآفات عالية الدرجة السابقة أو النتائج غير الطبيعية المتابعة. النزف غير المفسر يحتاج تقييماً تشخيصياً."
+    ]
+  },
+  {
+    "id": "nf-2164",
+    "number": 2164,
+    "title": "Question 2164",
+    "topic": "community",
+    "question": [
+      "An average-risk woman asks if formal monthly breast self-examination replaces recommended breast cancer screening. Which advice is appropriate?",
+      [
+        "Painless lumps never need assessment",
+        "Report changes only after pain develops",
+        "Know normal breast appearance and feel, report new changes and follow recommended screening",
+        "Monthly self-examination replaces mammography"
+      ],
+      2,
+      "Breast awareness and prompt reporting complement indicated screening."
+    ],
+    "keyIdea": "The recall proposes monthly BSE; breast awareness and guideline-based screening are not equivalent to formal monthly BSE as a proven screening test.",
+    "keyIdeaAr": "يقترح الاسترجاع الفحص الذاتي الشهري؛ الوعي بالثدي والتحري وفق الإرشادات لا يعادلان الفحص الذاتي الشهري كاختبار مثبت.",
+    "rationales": [
+      "Malignant lumps may be painless.",
+      "New suspicious changes require assessment even without pain.",
+      "Breast awareness and prompt reporting complement indicated screening.",
+      "Self-examination does not replace recommended imaging."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 141 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NCI breast cancer screening",
+        "url": "https://www.cancer.gov/types/breast/screening"
+      }
+    ],
+    "reference": "https://www.cancer.gov/types/breast/screening",
+    "answerDistinction": [
+      "A new lump, dimpling or concerning discharge warrants diagnostic evaluation. Inherited high risk may require individualized screening.",
+      "الكتلة الجديدة أو التنقر أو الإفراز المقلق يستلزم تقييماً تشخيصياً. قد يحتاج الخطر الوراثي المرتفع تحرياً فردياً."
+    ]
+  },
+  {
+    "id": "nf-2165",
+    "number": 2165,
+    "title": "Question 2165",
+    "topic": "community",
+    "question": [
+      "A nurse returns to a pregnant woman's home after an initial assessment to reassess maternal well-being and monitor care-plan progress. Which visit is this?",
+      [
+        "Termination without evaluation",
+        "Follow-up visit",
+        "Initial intake visit",
+        "Population survey"
+      ],
+      1,
+      "A return encounter after initial assessment monitors changes and progress."
+    ],
+    "keyIdea": "Follow-up visits reassess needs, reinforce education and coordinate ongoing care.",
+    "keyIdeaAr": "تعيد زيارات المتابعة تقييم الاحتياجات وتعزز التثقيف وتنسق الرعاية المستمرة.",
+    "rationales": [
+      "Care is continuing.",
+      "A return encounter after initial assessment monitors changes and progress.",
+      "Initial assessment has already taken place.",
+      "The encounter concerns one patient."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 143 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice",
+    "answerDistinction": [
+      "A first encounter is an initial visit. New severe headache or bleeding requires urgent triage rather than routine follow-up.",
+      "اللقاء الأول زيارة أولية. الصداع الشديد الجديد أو النزف يتطلب الفرز العاجل لا المتابعة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2166",
+    "number": 2166,
+    "title": "Question 2166",
+    "topic": "community",
+    "question": [
+      "Which epidemiologic term describes an agent's ability to establish infection in an exposed susceptible host?",
+      [
+        "Infectivity",
+        "Pathogenicity",
+        "Virulence",
+        "Case-fatality proportion"
+      ],
+      0,
+      "Infectivity describes establishment of infection."
+    ],
+    "keyIdea": "Differentiate acquisition of infection, clinical disease and severe outcomes.",
+    "keyIdeaAr": "ميّز اكتساب العدوى والمرض السريري والنتائج الشديدة.",
+    "rationales": [
+      "Infectivity describes establishment of infection.",
+      "Pathogenicity describes clinical illness among infected people.",
+      "Virulence concerns disease severity.",
+      "Case fatality describes deaths among cases."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 144 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC field epidemiology",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html",
+    "answerDistinction": [
+      "If asked about symptomatic disease among infected people, choose pathogenicity; if asked about disease severity, virulence is more relevant.",
+      "إذا سأل عن المرض المصحوب بأعراض بين المصابين فاختر الإمراضية؛ وإذا سأل عن الشدة فالضراوة أنسب."
+    ]
+  },
+  {
+    "id": "nf-2167",
+    "number": 2167,
+    "title": "Question 2167",
+    "topic": "community",
+    "question": [
+      "Under CDC seasonal vaccination guidance, which vaccine is generally recommended each year for eligible adults?",
+      [
+        "A complete HPV series every year",
+        "BCG every year",
+        "A complete hepatitis B primary series every year",
+        "Influenza vaccine"
+      ],
+      3,
+      "Influenza vaccination is recommended each season."
+    ],
+    "keyIdea": "Influenza strains and immune protection change over time; use an appropriate seasonal vaccine.",
+    "keyIdeaAr": "تتغير سلالات الإنفلونزا والحماية المناعية مع الزمن؛ استخدم اللقاح الموسمي المناسب.",
+    "rationales": [
+      "HPV vaccination uses a defined dose schedule rather than annual series.",
+      "BCG is not routinely repeated annually.",
+      "Completed hepatitis B primary series are not routinely repeated annually.",
+      "Influenza vaccination is recommended each season."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 145 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC influenza vaccination",
+        "url": "https://www.cdc.gov/flu/hcp/vax-summary/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/flu/hcp/vax-summary/index.html",
+    "answerDistinction": [
+      "During pregnancy use a suitable inactivated or recombinant influenza vaccine rather than live nasal vaccine; other vaccines have separate schedules.",
+      "أثناء الحمل استخدم لقاح الإنفلونزا المعطل أو المؤتلف المناسب لا الأنفي الحي؛ للقاحات الأخرى جداول مختلفة."
+    ]
+  },
+  {
+    "id": "nf-2168",
+    "number": 2168,
+    "title": "Question 2168",
+    "topic": "community",
+    "question": [
+      "According to CDC, without antiretroviral medications, what is the usual detection window of an HIV antibody-only test after exposure?",
+      [
+        "Exactly 36 weeks in everyone",
+        "Only after AIDS symptoms appear",
+        "23–90 days",
+        "Within one hour in everyone"
+      ],
+      2,
+      "Antibody-only tests generally detect infection in this window."
+    ],
+    "keyIdea": "Testing windows differ by assay; an early negative result may require repeat testing.",
+    "keyIdeaAr": "تختلف نافذة الكشف حسب نوع الاختبار؛ وقد تحتاج النتيجة السلبية المبكرة إلى إعادة الفحص.",
+    "rationales": [
+      "The recall's 36-week answer is not the usual detection window.",
+      "HIV can be detected well before advanced disease.",
+      "Antibody-only tests generally detect infection in this window.",
+      "Antibodies are not immediately detectable."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 146 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC HIV testing windows",
+        "url": "https://www.cdc.gov/hiv/testing/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hiv/testing/",
+    "answerDistinction": [
+      "Laboratory venous antigen/antibody testing usually detects infection at 18–45 days; NAT can detect earlier. Recent exposure may require urgent PEP assessment.",
+      "يكشف فحص المستضد والأجسام المضادة المخبري الوريدي العدوى عادة خلال 18–45 يوماً؛ وقد يكشف NAT أبكر. التعرض الحديث قد يتطلب تقييم الوقاية بعد التعرض عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2169",
+    "number": 2169,
+    "title": "Question 2169",
+    "topic": "community",
+    "question": [
+      "An infertile couple reports that one partner works in an X-ray department. Which interpretation is appropriate?",
+      [
+        "Only evaluate the partner working with radiation",
+        "Assess actual radiation exposure and other possible causes before attributing infertility to occupation",
+        "Occupation alone proves radiation-induced infertility",
+        "Every radiographer becomes infertile"
+      ],
+      1,
+      "Excessive gonadal radiation can impair fertility, but exposure and alternative causes require assessment."
+    ],
+    "keyIdea": "The recall assumes causality without dose data. Distinguish potential occupational risk from a confirmed cause.",
+    "keyIdeaAr": "يفترض الاسترجاع السببية دون بيانات الجرعة. ميّز الخطر المهني المحتمل عن السبب المثبت.",
+    "rationales": [
+      "Infertility evaluation may involve both partners.",
+      "Excessive gonadal radiation can impair fertility, but exposure and alternative causes require assessment.",
+      "Job title alone does not prove causality.",
+      "Radiation protection reduces occupational exposure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 147 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "IAEA radiation protection of workers",
+        "url": "https://www.iaea.org/topics/radiation-protection-of-workers"
+      }
+    ],
+    "reference": "https://www.iaea.org/topics/radiation-protection-of-workers",
+    "answerDistinction": [
+      "A documented substantial gonadal dose or radiation incident increases concern and warrants occupational-health assessment.",
+      "الجرعة التناسلية الكبيرة الموثقة أو الحادث الإشعاعي يزيد القلق ويستوجب تقييم الصحة المهنية."
+    ]
+  },
+  {
+    "id": "nf-2170",
+    "number": 2170,
+    "title": "Question 2170",
+    "topic": "community",
+    "question": [
+      "Under CDC guidance, which HPV vaccination age recommendation is accurate?",
+      [
+        "May begin at 9 years, routine at 11–12, catch-up through 26",
+        "Never begin before age 18",
+        "Every adult over 26 must be vaccinated",
+        "Only give after cervical cancer develops"
+      ],
+      0,
+      "These are the routine and catch-up age recommendations in the named framework."
+    ],
+    "keyIdea": "HPV vaccination is preventive and generally most beneficial before exposure.",
+    "keyIdeaAr": "لقاح HPV وقائي وتكون فائدته عادة أكبر قبل التعرض.",
+    "rationales": [
+      "These are the routine and catch-up age recommendations in the named framework.",
+      "Vaccination can begin before adulthood.",
+      "Ages 27–45 involve shared decision-making for selected adults.",
+      "HPV vaccine prevents new infections rather than treating cancer."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 148 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC HPV vaccination",
+        "url": "https://www.cdc.gov/hpv/hcp/vaccination-considerations/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hpv/hcp/vaccination-considerations/",
+    "answerDistinction": [
+      "An unvaccinated adult aged 27–45 may discuss individual benefit with a clinician. Vaccination does not replace cervical screening.",
+      "قد يناقش غير المطعم بعمر 27–45 الفائدة الفردية مع الطبيب. لا يحل اللقاح محل تحري عنق الرحم."
+    ]
+  },
+  {
+    "id": "nf-2171",
+    "number": 2171,
+    "title": "Question 2171",
+    "topic": "community",
+    "question": [
+      "A clinician selects isoniazid monotherapy for latent TB because a shorter rifamycin regimen is unsuitable. Which duration is an accepted alternative under CDC guidance?",
+      [
+        "One day",
+        "One week",
+        "Lifelong for every patient",
+        "Six or nine months depending on regimen"
+      ],
+      3,
+      "Six- and nine-month isoniazid regimens are accepted alternatives."
+    ],
+    "keyIdea": "Shorter three- or four-month rifamycin-based regimens are generally preferred when suitable; exclude active TB before treatment.",
+    "keyIdeaAr": "تفضل عادة الأنظمة الأقصر القائمة على الريفاميسين لمدة ثلاثة أو أربعة أشهر عند ملاءمتها؛ استبعد السل النشط قبل العلاج.",
+    "rationales": [
+      "One day is inadequate.",
+      "One week is inadequate.",
+      "Lifelong monotherapy is not routine.",
+      "Six- and nine-month isoniazid regimens are accepted alternatives."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 150 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC latent TB treatment",
+        "url": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html",
+    "answerDistinction": [
+      "Drug interactions may favor isoniazid; active TB requires a different multidrug treatment approach.",
+      "قد ترجح التداخلات الدوائية الإيزونيازيد؛ أما السل النشط فيحتاج نهجاً علاجياً متعدد الأدوية مختلفاً."
+    ]
+  },
+  {
+    "id": "nf-2172",
+    "number": 2172,
+    "title": "Question 2172",
+    "topic": "community",
+    "question": [
+      "An epidemic spreads across many countries and continents. Which epidemiologic term best describes this geographical pattern?",
+      [
+        "Sporadic isolated cases",
+        "Single household cluster",
+        "Pandemic",
+        "Endemic disease confined to its usual area"
+      ],
+      2,
+      "A pandemic is an epidemic with extensive international spread."
+    ],
+    "keyIdea": "Pandemic describes geographic spread, not a required level of mortality.",
+    "keyIdeaAr": "تصف الجائحة الانتشار الجغرافي لا مستوى وفيات محدداً.",
+    "rationales": [
+      "Sporadic cases occur irregularly.",
+      "A household cluster is localized.",
+      "A pandemic is an epidemic with extensive international spread.",
+      "Endemic describes expected persistence in an area."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 151 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC field epidemiology",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html",
+    "answerDistinction": [
+      "Cases above expected occurrence in one region may indicate an outbreak or epidemic; persistent expected occurrence is endemic.",
+      "الحالات التي تتجاوز المتوقع بمنطقة واحدة قد تشير إلى فاشية أو وباء؛ والحدوث المستمر المتوقع توطن."
+    ]
+  },
+  {
+    "id": "nf-2173",
+    "number": 2173,
+    "title": "Question 2173",
+    "topic": "community",
+    "question": [
+      "Which laboratory measurement directly assesses a key immune-cell population in a person living with HIV?",
+      [
+        "HIV viral load as a direct immune-cell count",
+        "CD4 T-lymphocyte count",
+        "Serum sodium",
+        "Hemoglobin A1c"
+      ],
+      1,
+      "CD4 measures a lymphocyte population affected by HIV."
+    ],
+    "keyIdea": "CD4 count measures immune status; viral load measures viremia and treatment response.",
+    "keyIdeaAr": "يقيس تعداد CD4 الحالة المناعية؛ ويقيس الحمل الفيروسي كمية الفيروس والاستجابة للعلاج.",
+    "rationales": [
+      "Viral load measures HIV RNA, not immune-cell counts.",
+      "CD4 measures a lymphocyte population affected by HIV.",
+      "Sodium reflects electrolyte balance.",
+      "HbA1c reflects glucose exposure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 152 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH HIV monitoring",
+        "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/plasma-hiv-1-rna-cd4-monitoring"
+      }
+    ],
+    "reference": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/plasma-hiv-1-rna-cd4-monitoring",
+    "answerDistinction": [
+      "If asked about virologic suppression on ART, choose HIV RNA viral load. Low CD4 can affect opportunistic-infection prevention decisions.",
+      "إذا سأل عن الكبت الفيروسي بالعلاج فاختر الحمل الفيروسي HIV RNA. انخفاض CD4 قد يؤثر في قرارات الوقاية من العدوى الانتهازية."
+    ]
+  },
+  {
+    "id": "nf-2174",
+    "number": 2174,
+    "title": "Question 2174",
+    "topic": "community",
+    "question": [
+      "An otherwise eligible patient has a moderate to severe acute febrile illness on the day of HPV vaccination. What action is appropriate under CDC guidance?",
+      [
+        "Defer until the acute illness improves",
+        "Permanently contraindicate all future HPV doses",
+        "Give extra doses to compensate for fever",
+        "Treat all mild illnesses as lifelong contraindications"
+      ],
+      0,
+      "Moderate or severe illness is a temporary vaccination precaution."
+    ],
+    "keyIdea": "Distinguish temporary precautions from contraindications. The recall's influenza answer needs severity clarification.",
+    "keyIdeaAr": "ميّز الاحتياطات المؤقتة عن الموانع. يحتاج جواب الإنفلونزا في الاسترجاع إلى توضيح الشدة.",
+    "rationales": [
+      "Moderate or severe illness is a temporary vaccination precaution.",
+      "Temporary illness is not a permanent contraindication.",
+      "Fever does not require extra doses.",
+      "Mild illness generally does not prevent routine vaccination."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 155 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC HPV vaccination",
+        "url": "https://www.cdc.gov/hpv/hcp/vaccination-considerations/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hpv/hcp/vaccination-considerations/",
+    "answerDistinction": [
+      "Severe allergy to a previous dose or component is a contraindication; pregnancy prompts deferral. A mild cold generally does not require delay.",
+      "الحساسية الشديدة لجرعة سابقة أو مكون مانع؛ والحمل يستدعي التأجيل. الزكام الخفيف لا يتطلب التأخير عادة."
+    ]
+  },
+  {
+    "id": "nf-2175",
+    "number": 2175,
+    "title": "Question 2175",
+    "topic": "emergency",
+    "question": [
+      "A patient with blunt abdominal trauma develops new restlessness, tachycardia and cool clammy skin while awaiting surgery. What should the nurse assess urgently?",
+      [
+        "Normal anxiety needing no assessment",
+        "A stable sleep disorder",
+        "Routine discharge education",
+        "Possible hemorrhagic shock and inadequate perfusion"
+      ],
+      3,
+      "Restlessness with perfusion abnormalities after trauma may indicate hemorrhage and shock."
+    ],
+    "keyIdea": "Restlessness may reflect hypoperfusion or hypoxia; do not assume a psychological cause in trauma.",
+    "keyIdeaAr": "قد يعكس التململ نقص التروية أو الأكسجة؛ لا تفترض سبباً نفسياً لدى المصاب بالرضوض.",
+    "rationales": [
+      "Anxiety alone does not explain the other findings.",
+      "A sleep disorder does not explain acute circulatory deterioration.",
+      "Discharge teaching is inappropriate during instability.",
+      "Restlessness with perfusion abnormalities after trauma may indicate hemorrhage and shock."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 156 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "If perfusion and oxygenation are stable and anxiety is established after assessment, reassurance may help. Shock signs require immediate escalation.",
+      "إذا استقرت التروية والأكسجة وثبت القلق بعد التقييم فقد تفيد الطمأنة. علامات الصدمة تستدعي التصعيد الفوري."
+    ]
+  },
+  {
+    "id": "nf-2176",
+    "number": 2176,
+    "title": "Question 2176",
+    "topic": "emergency",
+    "question": [
+      "A patient with suspected unstable spinal injury must be turned for a necessary examination. Which technique principle minimizes avoidable spinal rotation?",
+      [
+        "Ask the patient to sit up suddenly",
+        "Rotate the spine by pulling one leg",
+        "A coordinated en bloc turn maintaining alignment by a trained team",
+        "Twist shoulders and pelvis separately"
+      ],
+      2,
+      "A coordinated turn maintains alignment when movement is necessary."
+    ],
+    "keyIdea": "Log rolling is a technique for selected necessary turns, not the universal preferred transfer method.",
+    "keyIdeaAr": "التدوير كتلة واحدة تقنية لبعض التقلبات الضرورية وليست وسيلة النقل المفضلة دائماً.",
+    "rationales": [
+      "Sudden sitting can worsen movement.",
+      "Uncoordinated pulling does not maintain alignment.",
+      "A coordinated turn maintains alignment when movement is necessary.",
+      "Separate twisting increases spinal motion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 157 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "An approved scoop or other transfer device may reduce movement during transfers. Immediate airway or bleeding threats still require urgent care.",
+      "قد تقلل نقالة مغرفية أو وسيلة نقل معتمدة أخرى الحركة. تهديدات مجرى الهواء أو النزف تستلزم الرعاية العاجلة."
+    ]
+  },
+  {
+    "id": "nf-2177",
+    "number": 2177,
+    "title": "Question 2177",
+    "topic": "emergency",
+    "question": [
+      "A burn patient develops progressive hoarseness, stridor and facial swelling after a fire. Which assessment is the priority?",
+      [
+        "Dietary intake alone",
+        "Airway patency and breathing with urgent airway support",
+        "Exact burn area before addressing breathing",
+        "Routine application of moisturizer"
+      ],
+      1,
+      "These findings suggest evolving airway obstruction."
+    ],
+    "keyIdea": "Inhalation injury and airway swelling may progress rapidly even with limited skin burns.",
+    "keyIdeaAr": "قد تتفاقم أذية الاستنشاق وتورم مجرى الهواء بسرعة رغم محدودية حروق الجلد.",
+    "rationales": [
+      "Nutrition is not the immediate priority.",
+      "These findings suggest evolving airway obstruction.",
+      "Burn sizing must not delay airway management.",
+      "Moisturizer does not address airway compromise."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 164 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "If airway and breathing are stable, assess circulation and extent of burns. Suspected CO poisoning warrants prompt high-concentration oxygen.",
+      "إذا استقر مجرى الهواء والتنفس فقيّم الدورة الدموية ومساحة الحروق. التسمم المشتبه بأول أكسيد الكربون يحتاج أكسجين عالي التركيز سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2178",
+    "number": 2178,
+    "title": "Question 2178",
+    "topic": "emergency",
+    "question": [
+      "A patient with bilateral hand burns has difficult-to-palpate radial pulses. Which site is an alternative central pulse site when clinically indicated?",
+      [
+        "Femoral artery",
+        "Dorsalis pedis artery",
+        "Burned fingertip",
+        "Posterior tibial artery"
+      ],
+      0,
+      "The femoral artery is a central pulse site."
+    ],
+    "keyIdea": "Choose pulse site according to the clinical purpose; burned extremities also require separate distal perfusion assessment.",
+    "keyIdeaAr": "اختر موضع النبض حسب الهدف السريري؛ تحتاج الأطراف المحروقة أيضاً إلى تقييم التروية البعيدة.",
+    "rationales": [
+      "The femoral artery is a central pulse site.",
+      "Dorsalis pedis is peripheral.",
+      "A fingertip is not a central pulse site.",
+      "Posterior tibial is peripheral."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 165 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 adult BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+    "answerDistinction": [
+      "In suspected adult cardiac arrest, a trained clinician checks for a definite pulse for no longer than ten seconds; start CPR if uncertain.",
+      "عند الاشتباه بتوقف قلب بالغ يتحقق الممارس المدرب من وجود نبض مؤكد خلال عشر ثوانٍ كحد أقصى؛ ابدأ الإنعاش عند عدم التأكد."
+    ]
+  },
+  {
+    "id": "nf-2179",
+    "number": 2179,
+    "title": "Question 2179",
+    "topic": "emergency",
+    "question": [
+      "An adult has an ongoing generalized convulsive seizure lasting five minutes. IV access is available and a status epilepticus protocol is activated. Which prescribed first-line treatment is appropriate?",
+      [
+        "Oral acetaminophen",
+        "IV furosemide",
+        "Oral iron",
+        "IV lorazepam"
+      ],
+      3,
+      "A benzodiazepine such as IV lorazepam is first-line when IV access is available."
+    ],
+    "keyIdea": "Treat prolonged convulsions promptly while supporting ABCs, monitoring breathing and checking glucose.",
+    "keyIdeaAr": "عالج الاختلاجات المستمرة سريعاً مع دعم الوظائف الحيوية ومراقبة التنفس وفحص السكر.",
+    "rationales": [
+      "Acetaminophen does not terminate seizures.",
+      "Furosemide is not first-line seizure therapy.",
+      "Iron does not terminate seizures.",
+      "A benzodiazepine such as IV lorazepam is first-line when IV access is available."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 168 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AES status epilepticus guideline",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/",
+    "answerDistinction": [
+      "Without IV access, an appropriate non-IV benzodiazepine such as IM midazolam may be used per protocol. Persistent seizures need further treatment and escalation.",
+      "دون وصول وريدي قد يستخدم بنزوديازيبين مناسب غير وريدي مثل الميدازولام العضلي وفق البروتوكول. استمرار الاختلاجات يحتاج علاجاً إضافياً وتصعيداً."
+    ]
+  },
+  {
+    "id": "nf-2180",
+    "number": 2180,
+    "title": "Question 2180",
+    "topic": "emergency",
+    "question": [
+      "A patient with suspected sedative overdose is deeply drowsy, hypoventilating and unable to protect the airway. Which nursing priority is appropriate?",
+      [
+        "Induce vomiting",
+        "Wait without monitoring",
+        "Urgent airway and ventilatory support with toxicology-informed emergency care",
+        "Oral activated charcoal before airway protection"
+      ],
+      2,
+      "Hypoventilation and loss of airway protection are immediate life threats."
+    ],
+    "keyIdea": "The recall proposes activated charcoal despite hypoventilation. Stabilization precedes consideration of decontamination.",
+    "keyIdeaAr": "يقترح الاسترجاع الفحم المنشط رغم نقص التهوية. يسبق التثبيت النظر في إزالة التلوث.",
+    "rationales": [
+      "Vomiting risks aspiration.",
+      "Respiratory depression requires monitoring and support.",
+      "Hypoventilation and loss of airway protection are immediate life threats.",
+      "Charcoal in an unprotected airway may cause aspiration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 172 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Poison Control first aid",
+        "url": "https://www.poison.org/first-aid-for-poisonings"
+      }
+    ],
+    "reference": "https://www.poison.org/first-aid-for-poisonings",
+    "answerDistinction": [
+      "A toxicology specialist may consider charcoal for selected recent suitable ingestions with a safe airway. Neither charcoal nor flumazenil is universally appropriate.",
+      "قد ينظر اختصاصي السموم في الفحم لابتلاعات حديثة مناسبة مع مجرى هواء آمن. لا الفحم ولا الفلومازينيل مناسب دائماً."
+    ]
+  },
+  {
+    "id": "nf-2181",
+    "number": 2181,
+    "title": "Question 2181",
+    "topic": "emergency",
+    "question": [
+      "A parent reports that a child swallowed an unknown substance but is currently awake and breathing normally. What should the parent do immediately?",
+      [
+        "Wait for symptoms before calling",
+        "Contact a poison center or urgent medical service for specific advice",
+        "Induce vomiting at home",
+        "Give an arbitrary antidote"
+      ],
+      1,
+      "Unknown ingestion needs prompt expert risk assessment."
+    ],
+    "keyIdea": "Identify the substance if possible and follow emergency guidance rather than using unverified home remedies.",
+    "keyIdeaAr": "حدد المادة إن أمكن واتبع توجيه الطوارئ بدلاً من العلاجات المنزلية غير الموثوقة.",
+    "rationales": [
+      "Toxicity may be delayed.",
+      "Unknown ingestion needs prompt expert risk assessment.",
+      "Vomiting may cause harm.",
+      "Antidotes depend on the substance and clinical findings."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 173 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Poison Control first aid",
+        "url": "https://www.poison.org/first-aid-for-poisonings"
+      }
+    ],
+    "reference": "https://www.poison.org/first-aid-for-poisonings",
+    "answerDistinction": [
+      "Breathing difficulty, collapse, seizures or altered awareness require emergency services immediately. Suspected button batteries or caustics require urgent specific evaluation.",
+      "ضيق التنفس أو الانهيار أو الاختلاجات أو اضطراب الوعي يستدعي الطوارئ فوراً. الاشتباه ببطارية زرية أو مادة كاوية يحتاج تقييماً نوعياً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2182",
+    "number": 2182,
+    "title": "Question 2182",
+    "topic": "emergency",
+    "question": [
+      "An adult presents after suspected stimulant overdose with heart rate 190/min. Which monitoring action is appropriate alongside ABC assessment and urgent escalation?",
+      [
+        "Continuous cardiac monitoring and prompt ECG",
+        "Strenuous exercise",
+        "Delay monitoring until a psychiatric interview ends",
+        "Measure height as the only assessment"
+      ],
+      0,
+      "Severe tachycardia requires rhythm and perfusion assessment."
+    ],
+    "keyIdea": "Stimulant toxicity may cause tachycardia, hypertension, agitation or hyperthermia. Monitoring is part of emergency care, not definitive treatment alone.",
+    "keyIdeaAr": "قد تسبب سمية المنبهات تسرع القلب وارتفاع الضغط والهياج وفرط الحرارة. المراقبة جزء من الرعاية العاجلة وليست العلاج النهائي وحدها.",
+    "rationales": [
+      "Severe tachycardia requires rhythm and perfusion assessment.",
+      "Exercise may worsen cardiovascular stress.",
+      "Medical stabilization takes priority.",
+      "Height does not identify acute instability."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 175 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "Hypotension, chest pain or altered awareness requires immediate escalation. Once medically stable, assess self-harm risk if ingestion was intentional.",
+      "هبوط الضغط أو ألم الصدر أو اضطراب الوعي يستوجب التصعيد الفوري. بعد الاستقرار قيّم خطر إيذاء النفس إذا كان الابتلاع متعمداً."
+    ]
+  },
+  {
+    "id": "nf-2183",
+    "number": 2183,
+    "title": "Question 2183",
+    "topic": "emergency",
+    "question": [
+      "An intubated ICU patient cannot reliably self-report pain but has observable facial and motor responses. Which validated behavioral pain assessment tool is appropriate?",
+      [
+        "Glasgow Coma Scale as the sole pain score",
+        "Braden Scale",
+        "APGAR score",
+        "Critical-Care Pain Observation Tool (CPOT)"
+      ],
+      3,
+      "CPOT measures observable pain-related behaviors in appropriate noncommunicative critically ill patients."
+    ],
+    "keyIdea": "Self-report remains preferred when possible; behavioral tools are used when self-report is not reliable.",
+    "keyIdeaAr": "يبقى التقرير الذاتي مفضلاً عند الإمكان؛ تستخدم الأدوات السلوكية عندما لا يكون التقرير الذاتي موثوقاً.",
+    "rationales": [
+      "GCS assesses consciousness.",
+      "Braden estimates pressure injury risk.",
+      "APGAR assesses newborn adaptation.",
+      "CPOT measures observable pain-related behaviors in appropriate noncommunicative critically ill patients."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 177 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "SCCM PADIS guideline",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+      }
+    ],
+    "reference": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa",
+    "answerDistinction": [
+      "If an intubated patient communicates reliably, use self-report. Neuromuscular blockade limits behavioral assessment and requires a different clinical approach.",
+      "إذا تمكن المريض المنبب من التواصل بموثوقية فاستخدم التقرير الذاتي. الحصر العصبي العضلي يحد من التقييم السلوكي ويتطلب نهجاً مختلفاً."
+    ]
+  },
+  {
+    "id": "nf-2184",
+    "number": 2184,
+    "title": "Question 2184",
+    "topic": "emergency",
+    "question": [
+      "A patient with an open leg fracture has severe external bleeding. Which immediate action controls hemorrhage without manipulating exposed bone?",
+      [
+        "Wait for radiographs before controlling bleeding",
+        "Massage the injured limb",
+        "Apply firm direct pressure to accessible bleeding tissue around exposed bone",
+        "Push protruding bone back into the wound"
+      ],
+      2,
+      "Direct pressure controls accessible external bleeding while avoiding manipulation of bone."
+    ],
+    "keyIdea": "Life-threatening external hemorrhage requires immediate control according to trauma protocols.",
+    "keyIdeaAr": "يتطلب النزف الخارجي المهدد للحياة ضبطاً فورياً وفق بروتوكولات الرضوض.",
+    "rationales": [
+      "Severe bleeding cannot wait for imaging.",
+      "Massage may worsen tissue injury.",
+      "Direct pressure controls accessible external bleeding while avoiding manipulation of bone.",
+      "Reinserting bone may worsen injury and contamination."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 180 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "If direct pressure is impractical or insufficient for severe extremity bleeding, use an appropriate tourniquet per emergency protocol. Immobilization follows hemorrhage control.",
+      "إذا تعذر الضغط المباشر أو لم يكفِ لنزف طرف شديد فاستخدم عاصبة مناسبة وفق بروتوكول الطوارئ. يأتي التثبيت بعد ضبط النزف."
+    ]
+  },
+  {
+    "id": "nf-2185",
+    "number": 2185,
+    "title": "Question 2185",
+    "topic": "emergency",
+    "question": [
+      "Three days after major surgery, a patient has temperature 38.6°C, heart rate 112/min and leukocytosis, with infection not established. Which historical syndrome criteria can these findings meet?",
+      [
+        "Confirmed bacteremia without evidence",
+        "Systemic inflammatory response syndrome (SIRS)",
+        "Confirmed septic shock based on fever alone",
+        "Normal findings requiring no assessment"
+      ],
+      1,
+      "Multiple findings meet historical SIRS criteria; inflammation can be infectious or noninfectious."
+    ],
+    "keyIdea": "SIRS is nonspecific and historical; modern sepsis definitions emphasize infection-related organ dysfunction. Leukocytosis alone is insufficient for SIRS.",
+    "keyIdeaAr": "SIRS إطار تاريخي غير نوعي؛ تركز تعريفات الإنتان الحديثة على خلل الأعضاء المرتبط بالعدوى. ارتفاع الكريات البيضاء وحده غير كافٍ.",
+    "rationales": [
+      "Bacteremia cannot be confirmed from these signs.",
+      "Multiple findings meet historical SIRS criteria; inflammation can be infectious or noninfectious.",
+      "Septic shock requires additional findings.",
+      "Postoperative deterioration warrants assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 181 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Sepsis-3 definitions",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/",
+    "answerDistinction": [
+      "Suspected infection with acute organ dysfunction raises concern for sepsis. Deteriorating perfusion requires urgent escalation irrespective of confirmation.",
+      "العدوى المشتبهة مع خلل أعضاء حاد تثير الشك بالإنتان. تدهور التروية يتطلب التصعيد العاجل بغض النظر عن التأكيد."
+    ]
+  },
+  {
+    "id": "nf-2186",
+    "number": 2186,
+    "title": "Question 2186",
+    "topic": "emergency",
+    "question": [
+      "A spontaneously breathing adult with suspected carbon monoxide poisoning has a patent airway. Which initial oxygen approach is appropriate?",
+      [
+        "High-concentration oxygen via a well-fitting non-rebreather reservoir mask",
+        "Room air because pulse oximetry is normal",
+        "Low-flow oxygen solely to maintain normal conventional saturation",
+        "Wait for carboxyhemoglobin results before oxygen"
+      ],
+      0,
+      "High-concentration oxygen should be started promptly; a reservoir mask is appropriate when spontaneous breathing is adequate."
+    ],
+    "keyIdea": "CO impairs oxygen transport, and conventional pulse oximeters cannot reliably distinguish carboxyhemoglobin.",
+    "keyIdeaAr": "يعيق أول أكسيد الكربون نقل الأكسجين ولا تميز أجهزة التأكسج التقليدية الكاربوكسي هيموغلوبين بموثوقية.",
+    "rationales": [
+      "High-concentration oxygen should be started promptly; a reservoir mask is appropriate when spontaneous breathing is adequate.",
+      "Conventional pulse oximetry may be falsely reassuring.",
+      "Conventional saturation does not reliably guide CO treatment.",
+      "Do not delay oxygen for laboratory results."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 189 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC carbon monoxide clinical guidance",
+        "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/",
+    "answerDistinction": [
+      "Inadequate ventilation or airway protection requires assisted ventilation or intubation. Severe poisoning or pregnancy may prompt hyperbaric specialist consultation.",
+      "نقص التهوية أو حماية مجرى الهواء يستلزم التهوية المساعدة أو التنبيب. قد يستدعي التسمم الشديد أو الحمل استشارة الأكسجين عالي الضغط."
+    ]
+  },
+  {
+    "id": "nf-2187",
+    "number": 2187,
+    "title": "Question 2187",
+    "topic": "emergency",
+    "question": [
+      "An adolescent with traumatic epistaxis continues swallowing frequently despite minimal blood at the nostrils. What should the nurse suspect?",
+      [
+        "Bleeding has definitely stopped",
+        "Swallowing proves the septum is normal",
+        "Posterior drainage eliminates aspiration risk",
+        "Blood may be draining posteriorly into the pharynx"
+      ],
+      3,
+      "Frequent swallowing may indicate blood entering the throat."
+    ],
+    "keyIdea": "Observe for concealed ongoing blood loss and assess airway, breathing and circulation after nasal trauma.",
+    "keyIdeaAr": "راقب النزف الخفي المستمر وقيّم مجرى الهواء والتنفس والدورة الدموية بعد رض الأنف.",
+    "rationales": [
+      "Little anterior blood does not prove hemostasis.",
+      "Swallowing does not assess septal integrity.",
+      "Posterior bleeding can threaten the airway.",
+      "Frequent swallowing may indicate blood entering the throat."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 194 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "Stable uncomplicated anterior bleeding may respond to sitting forward and nasal pressure; significant facial trauma or suspected posterior bleeding needs urgent assessment.",
+      "قد يستجيب النزف الأمامي البسيط المستقر للجلوس مائلاً للأمام والضغط الأنفي؛ الرض الوجهي المهم أو النزف الخلفي المشتبه يحتاج تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2188",
+    "number": 2188,
+    "title": "Question 2188",
+    "topic": "emergency",
+    "question": [
+      "An intubated patient meets readiness criteria for a spontaneous breathing trial without ventilator pressure support. Which device can deliver oxygen during the trial?",
+      [
+        "Nasal cannula alone for a disconnected endotracheal tube",
+        "Chest drainage collection chamber",
+        "T-piece with appropriate humidified oxygen supply",
+        "Incentive spirometer attached to a closed tube"
+      ],
+      2,
+      "A T-piece is an accepted SBT method without pressure support."
+    ],
+    "keyIdea": "SBTs assess breathing with minimal or no ventilatory assistance. T-piece and ventilator-based methods may be used.",
+    "keyIdeaAr": "تقيّم تجربة التنفس التلقائي التنفس بمساعدة تهوية قليلة أو معدومة؛ يمكن استخدام وصلة T أو طرق عبر جهاز التنفس.",
+    "rationales": [
+      "A nasal cannula does not appropriately supply the intubated airway.",
+      "A chest drainage chamber is unrelated.",
+      "A T-piece is an accepted SBT method without pressure support.",
+      "An incentive spirometer is not an intubated SBT oxygen circuit."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 196 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AARC SBT guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38443142/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/38443142/",
+    "answerDistinction": [
+      "Low pressure support may be used for a ventilator-based SBT. Distress or instability warrants stopping and reassessment.",
+      "قد يستخدم دعم ضغط منخفض لتجربة عبر جهاز التنفس. الضائقة أو عدم الاستقرار يستلزم الإيقاف وإعادة التقييم."
+    ]
+  },
+  {
+    "id": "nf-2189",
+    "number": 2189,
+    "title": "Question 2189",
+    "topic": "emergency",
+    "question": [
+      "An adult ward patient has a NEWS2 aggregate score of 8. Under the standard RCP response framework, how is this interpreted?",
+      [
+        "The maximum possible NEWS2 score",
+        "High risk requiring emergency clinical assessment and response",
+        "Low risk with routine observations only",
+        "Normal with no action"
+      ],
+      1,
+      "An aggregate score of 7 or greater is high risk."
+    ],
+    "keyIdea": "The recall gives 7–9; high risk is 7 or greater, not a closed range. Follow local escalation policy and clinical judgment.",
+    "keyIdeaAr": "يعطي الاسترجاع 7–9؛ الخطر العالي يبدأ من 7 فأكثر وليس نطاقاً مغلقاً. اتبع سياسة التصعيد والحكم السريري.",
+    "rationales": [
+      "NEWS2 can exceed eight.",
+      "An aggregate score of 7 or greater is high risk.",
+      "Eight is above the low-risk range.",
+      "This is not a normal score."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 203 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCP NEWS2",
+        "url": "https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/"
+      }
+    ],
+    "reference": "https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/",
+    "answerDistinction": [
+      "A single parameter scoring 3 can also trigger escalation at a lower total. Clinical concern warrants action regardless of score.",
+      "قد تستدعي قيمة منفردة بدرجة 3 التصعيد عند مجموع أقل. القلق السريري يستدعي الإجراء بغض النظر عن الدرجة."
+    ]
+  },
+  {
+    "id": "nf-2190",
+    "number": 2190,
+    "title": "Question 2190",
+    "topic": "emergency",
+    "question": [
+      "Why should a rescuer avoid leaning on the chest between adult CPR compressions?",
+      [
+        "Full recoil supports venous return and cardiac filling",
+        "Continuous leaning improves filling",
+        "Full recoil replaces compressions",
+        "Recoil matters only in conscious patients"
+      ],
+      0,
+      "Chest re-expansion facilitates filling between compressions."
+    ],
+    "keyIdea": "High-quality CPR combines appropriate rate, depth, full recoil, minimal interruptions and ventilation.",
+    "keyIdeaAr": "يجمع الإنعاش عالي الجودة معدل وعمق الضغطات المناسبين والارتداد الكامل وتقليل الانقطاعات والتهوية.",
+    "rationales": [
+      "Chest re-expansion facilitates filling between compressions.",
+      "Leaning impairs recoil and may reduce filling.",
+      "Repeated compressions remain essential.",
+      "Recoil is essential during cardiac arrest CPR."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 202 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 adult BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+    "answerDistinction": [
+      "If compressions are shallow, correct depth; if pauses are prolonged, minimize interruptions while maintaining safe rhythm assessment.",
+      "إذا كانت الضغطات سطحية فصحح العمق؛ وإذا طالت الانقطاعات فقللها مع الحفاظ على تقييم النظم الآمن."
+    ]
+  },
+  {
+    "id": "nf-2191",
+    "number": 2191,
+    "title": "Question 2191",
+    "topic": "emergency",
+    "question": [
+      "Under 2025 AHA guidance, a conscious typical adult has severe foreign-body airway obstruction and cannot speak or cough effectively. Which sequence is recommended?",
+      [
+        "Only give water",
+        "Perform blind finger sweeps",
+        "Wait until unresponsiveness",
+        "Five back blows followed by five abdominal thrusts, repeated as needed"
+      ],
+      3,
+      "The 2025 AHA guidance starts with back blows and alternates with abdominal thrusts."
+    ],
+    "keyIdea": "The recall gives abdominal thrusts alone; the updated sequence begins with back blows.",
+    "keyIdeaAr": "يذكر الاسترجاع الدفع البطني وحده؛ يبدأ التسلسل المحدث بضربات الظهر.",
+    "rationales": [
+      "Water may worsen obstruction.",
+      "Blind sweeps may push the object deeper.",
+      "Severe obstruction requires immediate response.",
+      "The 2025 AHA guidance starts with back blows and alternates with abdominal thrusts."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 167 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 adult BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+    "answerDistinction": [
+      "For effective coughing, encourage cough and monitor. In late pregnancy or inability to encircle the abdomen use chest thrusts instead. If unresponsive, begin CPR.",
+      "مع السعال الفعال شجع السعال وراقب. في الحمل المتأخر أو تعذر إحاطة البطن استخدم الدفع الصدري بدلاً من البطني. عند فقد الاستجابة ابدأ الإنعاش."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
