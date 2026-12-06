@@ -29906,6 +29906,339 @@ const items=[
       "If the IV is delivering a time-critical treatment, protect access and urgently coordinate a safe plan with the clinical team; family presence is an optional supportive measure.",
       "إذا كان الخط الوريدي يُستخدم لعلاج عاجل، فاحمِ الوصول الوريدي ونسّق خطة آمنة مع الفريق فوراً؛ ووجود الأسرة وسيلة دعم اختيارية."
     ]
+  },
+  {
+    "id": "nf-2856",
+    "number": 2856,
+    "title": "Question 2856",
+    "topic": "mental",
+    "question": [
+      "A patient taking maintenance lithium asks how to reduce the risk of toxicity during hot weather. Which advice is appropriate?",
+      [
+        "Restrict water on days with sweating",
+        "Maintain adequate fluid intake and contact the clinical team if significant vomiting or diarrhea occurs",
+        "Make sudden large reductions in dietary sodium",
+        "Double the dose after exercising"
+      ],
+      1,
+      "Adequate hydration and advice during illness help reduce toxicity risk."
+    ],
+    "keyIdea": "Lithium is cleared by the kidneys; dehydration and sodium depletion can raise serum lithium.",
+    "keyIdeaAr": "يُطرح الليثيوم عن طريق الكليتين؛ وقد يرفع الجفاف ونقص الصوديوم تركيزه في الدم.",
+    "rationales": [
+      "Fluid loss can increase lithium concentration.",
+      "Adequate hydration and advice during illness help reduce toxicity risk.",
+      "Sodium depletion can increase lithium retention.",
+      "Dose changes must be directed by the prescriber."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1331 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG185: Bipolar disorder",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+    "answerDistinction": [
+      "If the patient has a prescribed fluid restriction, coordinate an individualized plan. New coarse tremor, ataxia or confusion requires urgent assessment for toxicity.",
+      "إذا كان المريض خاضعاً لتقييد السوائل، فنسّق خطة فردية. يستلزم ظهور رعاش خشن أو ترنح أو ارتباك تقييماً عاجلاً لاحتمال السمية."
+    ]
+  },
+  {
+    "id": "nf-2857",
+    "number": 2857,
+    "title": "Question 2857",
+    "topic": "mental",
+    "question": [
+      "An adult has severe major depression despite appropriate treatments. Which specialist treatment may be considered when a rapid response is needed or other treatments have failed?",
+      [
+        "Routine physical restraint",
+        "Electroconvulsive therapy (ECT) after individualized assessment and consent processes",
+        "Long-term sedatives as the sole treatment",
+        "Stopping all follow-up"
+      ],
+      1,
+      "ECT can be considered for severe depression when clinically indicated."
+    ],
+    "keyIdea": "ECT is a specialist treatment for selected severe depressive episodes; benefits, risks and patient preferences must be considered.",
+    "keyIdeaAr": "العلاج بالصدمات الكهربائية علاج تخصصي لبعض نوبات الاكتئاب الشديدة، مع مراعاة الفوائد والمخاطر وتفضيلات المريض.",
+    "rationales": [
+      "Restraint is not a treatment for depression.",
+      "ECT can be considered for severe depression when clinically indicated.",
+      "Sedatives alone do not treat the underlying disorder.",
+      "Ongoing care remains important."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1337 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG222: Depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "answerDistinction": [
+      "ECT may also be used in selected severe or life-threatening mania or catatonia. It is not routine first-line treatment for mild depression.",
+      "قد يُستخدم العلاج بالصدمات الكهربائية أيضاً في حالات مختارة من الهوس الشديد أو المهدد للحياة أو الجامود؛ وليس علاجاً أولياً روتينياً للاكتئاب الخفيف."
+    ]
+  },
+  {
+    "id": "nf-2858",
+    "number": 2858,
+    "title": "Question 2858",
+    "topic": "medical",
+    "question": [
+      "An adult admitted for observation following head injury has a Glasgow Coma Scale score of 10. Under NICE head-injury observation guidance, what is the minimum routine observation frequency until the score reaches 15, alongside urgent clinical assessment?",
+      [
+        "Once every four hours",
+        "Only at shift change",
+        "Every 30 minutes or more frequently if clinically indicated",
+        "Once daily"
+      ],
+      2,
+      "NICE specifies half-hourly observations until GCS is 15; higher acuity may require more frequent monitoring."
+    ],
+    "keyIdea": "Reduced consciousness after head injury requires prompt assessment and frequent documented neurological and physiological observations.",
+    "keyIdeaAr": "يستلزم انخفاض الوعي بعد إصابة الرأس تقييماً سريعاً ومراقبة عصبية وفسيولوجية متكررة وموثقة.",
+    "rationales": [
+      "Four-hourly checks are insufficient for this impaired level of consciousness.",
+      "Shift-change checks would miss deterioration.",
+      "NICE specifies half-hourly observations until GCS is 15; higher acuity may require more frequent monitoring.",
+      "Daily observations are unsafe in this setting."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1344 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG232: Head injury",
+        "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+    "answerDistinction": [
+      "A new fall in GCS, abnormal pupils or airway compromise requires immediate escalation, not waiting for the next scheduled check. Local ICU protocols may require more frequent observations.",
+      "يستلزم انخفاض جديد في مقياس غلاسكو أو تغير الحدقتين أو تهديد مجرى الهواء تصعيداً فورياً دون انتظار موعد الفحص التالي؛ وقد تتطلب بروتوكولات العناية المركزة مراقبة أكثر تكراراً."
+    ]
+  },
+  {
+    "id": "nf-2859",
+    "number": 2859,
+    "title": "Question 2859",
+    "topic": "medical",
+    "question": [
+      "Several days after cranial surgery, a patient develops fever, headache and new neck stiffness. Which complication should the nurse urgently raise with the clinical team?",
+      [
+        "Uncomplicated wound healing",
+        "Meningitis or another postoperative intracranial infection",
+        "Expected medication sedation only",
+        "Normal age-related change"
+      ],
+      1,
+      "The combination raises concern for infection and requires urgent assessment."
+    ],
+    "keyIdea": "Neck stiffness with fever and headache may signal meningitis; postoperative patients require urgent assessment for healthcare-associated infection.",
+    "keyIdeaAr": "قد تشير صلابة الرقبة مع الحمى والصداع إلى التهاب السحايا؛ ويحتاج مرضى ما بعد الجراحة إلى تقييم عاجل لاحتمال عدوى مرتبطة بالرعاية الصحية.",
+    "rationales": [
+      "Fever with new neurological or meningeal symptoms is not routine healing.",
+      "The combination raises concern for infection and requires urgent assessment.",
+      "Sedation does not adequately explain fever and neck stiffness.",
+      "These acute symptoms are not normal aging."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1351 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG240: Meningitis recognition",
+        "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+    "answerDistinction": [
+      "Absence of neck stiffness does not exclude meningitis. Recent neurosurgery changes the likely organisms and treatment pathway; obtain urgent specialist input.",
+      "لا ينفي غياب صلابة الرقبة التهاب السحايا. وتغير جراحة الأعصاب الحديثة الميكروبات المحتملة ومسار العلاج؛ لذا يلزم تقييم تخصصي عاجل."
+    ]
+  },
+  {
+    "id": "nf-2860",
+    "number": 2860,
+    "title": "Question 2860",
+    "topic": "medical",
+    "question": [
+      "Which finding is most characteristic of impaired cerebellar coordination in a patient with stroke?",
+      [
+        "Isolated loss of pain sensation in one fingertip",
+        "Uncoordinated reaching movements and an unsteady, wide-based gait",
+        "Loss of language comprehension alone",
+        "Isolated weakness without incoordination"
+      ],
+      1,
+      "Cerebellar impairment produces dysmetria and gait or limb ataxia."
+    ],
+    "keyIdea": "The cerebellum coordinates movement and balance; dysfunction may cause ataxia and dysmetria.",
+    "keyIdeaAr": "ينسق المخيخ الحركة والتوازن؛ وقد يؤدي اضطراب وظيفته إلى الترنح وعدم دقة الحركة.",
+    "rationales": [
+      "Focal sensory loss alone is not characteristic of cerebellar ataxia.",
+      "Cerebellar impairment produces dysmetria and gait or limb ataxia.",
+      "Language comprehension principally involves cerebral networks.",
+      "Isolated weakness suggests motor pathway impairment rather than a primary coordination deficit."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1356 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MSD Manual: Signs of cerebellar disorders",
+        "url": "https://www.msdmanuals.com/professional/multimedia/table/signs-of-cerebellar-disorders"
+      }
+    ],
+    "reference": "https://www.msdmanuals.com/professional/multimedia/table/signs-of-cerebellar-disorders",
+    "answerDistinction": [
+      "Acute new ataxia or severe dizziness can be a posterior circulation stroke; activate urgent evaluation rather than assuming a benign balance disorder.",
+      "قد يكون الترنح أو الدوار الشديد حديث الظهور ناجماً عن سكتة في الدوران الخلفي؛ لذا يجب تفعيل التقييم العاجل بدلاً من افتراض اضطراب توازن حميد."
+    ]
+  },
+  {
+    "id": "nf-2861",
+    "number": 2861,
+    "title": "Question 2861",
+    "topic": "medical",
+    "question": [
+      "Which mechanism best describes hydrocephalus?",
+      [
+        "Excess red blood cell production in the brain",
+        "Abnormal accumulation of cerebrospinal fluid with enlargement of the ventricular system",
+        "Loss of myelin confined to peripheral nerves",
+        "Reduced production of synovial fluid"
+      ],
+      1,
+      "Excess CSF within the ventricular system characterizes hydrocephalus."
+    ],
+    "keyIdea": "Hydrocephalus involves disturbed CSF circulation or absorption, or rarely excess production, resulting in ventricular enlargement.",
+    "keyIdeaAr": "ينتج استسقاء الدماغ عن اضطراب دوران السائل الدماغي الشوكي أو امتصاصه، أو نادراً عن فرط إنتاجه، مما يؤدي إلى توسع البطينات.",
+    "rationales": [
+      "Blood cell production does not define hydrocephalus.",
+      "Excess CSF within the ventricular system characterizes hydrocephalus.",
+      "Peripheral demyelination is a different mechanism.",
+      "Synovial fluid is associated with joints."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1359 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Hydrocephalus",
+        "url": "https://www.nhs.uk/conditions/hydrocephalus/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/hydrocephalus/",
+    "answerDistinction": [
+      "The presence and severity of raised ICP vary with the type of hydrocephalus; a new decrease in consciousness requires urgent assessment.",
+      "يختلف وجود ارتفاع الضغط داخل القحف وشدته باختلاف نوع الاستسقاء؛ ويستلزم انخفاض الوعي حديث الظهور تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2862",
+    "number": 2862,
+    "title": "Question 2862",
+    "topic": "medical",
+    "question": [
+      "Which cerebrospinal fluid pattern is most typical of acute bacterial meningitis?",
+      [
+        "High neutrophil count, elevated protein and reduced CSF-to-blood glucose ratio",
+        "Normal cell count with high glucose and very low protein",
+        "Isolated high red blood cell count with no inflammatory changes",
+        "Low protein and no leukocytes in all cases"
+      ],
+      0,
+      "This is the typical inflammatory bacterial pattern."
+    ],
+    "keyIdea": "Acute bacterial meningitis often produces neutrophilic CSF inflammation, increased protein and reduced glucose relative to blood.",
+    "keyIdeaAr": "غالباً ما يسبب التهاب السحايا الجرثومي الحاد زيادة العدلات والبروتين في السائل الدماغي الشوكي وانخفاض الغلوكوز مقارنة بالدم.",
+    "rationales": [
+      "This is the typical inflammatory bacterial pattern.",
+      "This does not fit the usual bacterial pattern.",
+      "Red cells alone do not establish bacterial infection.",
+      "Normal or atypical results can occur but are not the usual pattern."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1363 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: CSF findings in meningitis",
+        "url": "https://www.merckmanuals.com/professional/multimedia/table/cerebrospinal-fluid-findings-in-meningitis"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/multimedia/table/cerebrospinal-fluid-findings-in-meningitis",
+    "answerDistinction": [
+      "Early infection, prior antibiotics and immunosuppression can alter CSF results. Do not delay urgent antibiotics when lumbar puncture is unsafe or would cause significant delay.",
+      "قد تغير العدوى المبكرة والمضادات الحيوية السابقة ونقص المناعة نتائج السائل؛ لا تؤخر المضادات العاجلة إذا كان البزل غير آمن أو سيؤدي إلى تأخير ملحوظ."
+    ]
+  },
+  {
+    "id": "nf-2863",
+    "number": 2863,
+    "title": "Question 2863",
+    "topic": "medical",
+    "question": [
+      "An adult after head injury has a fully assessable GCS score of 6. Which interpretation is most appropriate?",
+      [
+        "Normal alertness",
+        "Mild impairment only",
+        "Severe impairment of consciousness requiring urgent airway and neurological assessment",
+        "The score proves brain death"
+      ],
+      2,
+      "A GCS of 8 or less after traumatic injury indicates severe impairment and requires urgent airway assessment."
+    ],
+    "keyIdea": "GCS combines eye, verbal and motor responses. A very low score after head injury signals high acuity.",
+    "keyIdeaAr": "يجمع مقياس غلاسكو استجابات العين والكلام والحركة؛ وتشير الدرجة المنخفضة جداً بعد إصابة الرأس إلى حالة عالية الخطورة.",
+    "rationales": [
+      "Normal GCS is 15 when all components are testable.",
+      "A score of 6 is not mild impairment.",
+      "A GCS of 8 or less after traumatic injury indicates severe impairment and requires urgent airway assessment.",
+      "Brain death cannot be diagnosed from GCS alone."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1366 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG232: Head injury",
+        "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+    "answerDistinction": [
+      "Sedation, paralysis or intubation can confound scoring; document individual components and any untestable component instead of inventing a total.",
+      "قد يؤثر التهدئة أو الشلل الدوائي أو التنبيب على التقييم؛ وثّق المكونات منفردة وأي مكون لا يمكن اختباره بدلاً من اختلاق مجموع."
+    ]
+  },
+  {
+    "id": "nf-2864",
+    "number": 2864,
+    "title": "Question 2864",
+    "topic": "medical",
+    "question": [
+      "A stroke survivor has difficulty dressing, washing and preparing simple meals. What is a primary goal of occupational therapy?",
+      [
+        "Replace all nursing and medical care",
+        "Help the patient perform meaningful daily activities using restorative and compensatory strategies",
+        "Focus only on serum electrolyte correction",
+        "Require independent walking before working on self-care"
+      ],
+      1,
+      "Occupational therapy helps improve participation and independence in daily activities."
+    ],
+    "keyIdea": "Occupational therapy after stroke targets practical daily activities, participation and individualized independence.",
+    "keyIdeaAr": "يركز العلاج الوظيفي بعد السكتة على الأنشطة اليومية العملية والمشاركة والاستقلالية وفق قدرات المريض.",
+    "rationales": [
+      "Occupational therapy is part of multidisciplinary care.",
+      "Occupational therapy helps improve participation and independence in daily activities.",
+      "Electrolyte management is not its primary role.",
+      "Self-care training can be adapted to current mobility and abilities."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1368 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG236: Stroke rehabilitation",
+        "url": "https://www.nice.org.uk/guidance/ng236/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng236/chapter/recommendations",
+    "answerDistinction": [
+      "Physiotherapy often emphasizes mobility and movement, while speech and language therapy addresses communication and swallowing; roles overlap within a coordinated plan.",
+      "يركز العلاج الطبيعي غالباً على الحركة والتنقل، ويعالج علاج النطق واللغة التواصل والبلع؛ وتتداخل الأدوار ضمن خطة منسقة."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
