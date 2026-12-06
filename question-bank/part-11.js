@@ -36022,6 +36022,388 @@ const items=[
       "Diagnostic sensitivity refers to detecting people with a condition; distinguishing between individuals at one time is not the same as responsiveness to change over time.",
       "تشير الحساسية التشخيصية إلى كشف المصابين بحالة معينة؛ والتمييز بين الأفراد في وقت واحد ليس هو الاستجابة للتغير بمرور الزمن."
     ]
+  },
+  {
+    "id": "nf-3020",
+    "number": 3020,
+    "title": "Question 3020",
+    "topic": "pediatric",
+    "question": [
+      "A school-aged child has isolated itchy raised wheals but normal breathing, circulation and no other systemic symptoms. Which prescribed medication is generally appropriate for symptom relief?",
+      [
+        "A non-sedating H1 antihistamine such as cetirizine",
+        "An oral antibiotic",
+        "A diuretic",
+        "An anticoagulant"
+      ],
+      0,
+      "A second-generation H1 antihistamine is generally preferred for isolated urticaria."
+    ],
+    "keyIdea": "Isolated urticaria is usually treated symptomatically with a non-sedating antihistamine.",
+    "keyIdeaAr": "يُعالج الشرى المعزول عادةً بمضاد هيستامين غير مهدئ لتخفيف الأعراض.",
+    "rationales": [
+      "A second-generation H1 antihistamine is generally preferred for isolated urticaria.",
+      "Antibiotics do not treat uncomplicated urticaria.",
+      "Diuretics do not relieve urticaria.",
+      "Anticoagulants have no role in uncomplicated urticaria."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1532 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Urticaria",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/urticaria/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/urticaria/",
+    "answerDistinction": [
+      "If airway, breathing or circulatory compromise or other features of anaphylaxis develop, activate emergency care and give intramuscular epinephrine per protocol; antihistamines do not replace it.",
+      "عند ظهور اضطراب مجرى الهواء أو التنفس أو الدورة الدموية أو علامات التأق الأخرى، فعّل الرعاية الطارئة وأعطِ الأدرينالين العضلي وفق البروتوكول؛ ولا يحل مضاد الهيستامين محله."
+    ]
+  },
+  {
+    "id": "nf-3021",
+    "number": 3021,
+    "title": "Question 3021",
+    "topic": "pediatric",
+    "question": [
+      "A trained healthcare professional assesses an unresponsive four-year-old who is not breathing normally. Which pulse site is appropriate for the initial brief cardiac-arrest assessment?",
+      [
+        "Radial pulse only",
+        "Carotid pulse",
+        "Dorsalis pedis pulse only",
+        "Temporal pulse only"
+      ],
+      1,
+      "The carotid pulse is an appropriate site in a child."
+    ],
+    "keyIdea": "For a child, a central pulse such as the carotid is appropriate during a healthcare-professional BLS assessment; limit the check to 10 seconds.",
+    "keyIdeaAr": "لدى الطفل يُعد النبض المركزي مثل السباتي مناسباً في تقييم الإنعاش الأساسي بواسطة المختص، على ألا يتجاوز الفحص عشر ثوانٍ.",
+    "rationales": [
+      "A peripheral radial pulse may be difficult to detect during poor perfusion.",
+      "The carotid pulse is an appropriate site in a child.",
+      "A distal foot pulse is not the standard initial arrest-assessment site.",
+      "The temporal pulse is not the usual site for this purpose."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1533 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Red Cross: Pediatric CPR techniques and process",
+        "url": "https://guidelines.redcross.org/guidelines-database/pediatric-cpr-techniques-and-process/"
+      },
+      {
+        "label": "AHA/AAP 2025 pediatric BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support/"
+      }
+    ],
+    "reference": "https://guidelines.redcross.org/guidelines-database/pediatric-cpr-techniques-and-process/",
+    "answerDistinction": [
+      "An infant is commonly assessed at the brachial artery. If no definite pulse is felt within 10 seconds in an unresponsive child with abnormal breathing, start CPR; lay rescuers do not check a pulse.",
+      "يُفحص نبض الرضيع عادةً عند الشريان العضدي. إذا لم يُحس نبض مؤكد خلال عشر ثوانٍ لدى طفل غير مستجيب وتنفسه غير طبيعي، فابدأ الإنعاش؛ ولا يفحص المنقذ غير المختص النبض."
+    ]
+  },
+  {
+    "id": "nf-3022",
+    "number": 3022,
+    "title": "Question 3022",
+    "topic": "pediatric",
+    "question": [
+      "The parents of a toddler are preparing for discharge after hypospadias repair. Which activity instruction is appropriate?",
+      [
+        "Encourage immediate bicycle riding",
+        "Require complete bed rest for a month regardless of the operation",
+        "Avoid straddle toys and rough play for the period prescribed by the surgical team",
+        "Allow activities that place pressure on the surgical site"
+      ],
+      2,
+      "Avoiding trauma protects healing tissue; the duration depends on the surgical plan."
+    ],
+    "keyIdea": "Postoperative activity restrictions protect the urethral repair; follow the individual surgeon's discharge instructions.",
+    "keyIdeaAr": "تحمي قيود النشاط بعد العملية إصلاح الإحليل؛ اتبع تعليمات الخروج الخاصة بالجراح.",
+    "rationales": [
+      "Bicycle riding can place pressure on the repair.",
+      "Universal prolonged bed rest is unnecessary.",
+      "Avoiding trauma protects healing tissue; the duration depends on the surgical plan.",
+      "Pressure or injury may disrupt the repair."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1536 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "UCLH: Hypospadias repair and catheter removal",
+        "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/hypospadias-repair-and-dressing-and-catheter-removal"
+      }
+    ],
+    "reference": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/hypospadias-repair-and-dressing-and-catheter-removal",
+    "answerDistinction": [
+      "Fever, persistent bleeding, increasing swelling or a blocked catheter needs prompt assessment, rather than routine activity advice alone.",
+      "تحتاج الحمى أو النزف المستمر أو تزايد التورم أو انسداد القسطرة إلى تقييم سريع وليس تعليمات النشاط وحدها."
+    ]
+  },
+  {
+    "id": "nf-3023",
+    "number": 3023,
+    "title": "Question 3023",
+    "topic": "pediatric",
+    "question": [
+      "A 12 kg two-year-old has severe diarrheal dehydration and is being treated under WHO Plan C in a monitored setting. There is no severe acute malnutrition or condition requiring a modified regimen. What standard IV rehydration volume and split should the nurse calculate before any reassessment-directed changes?",
+      [
+        "600 mL total in one phase",
+        "1200 mL total: 360 mL initially, then 840 mL",
+        "1200 mL total as an immediate single bolus",
+        "360 mL total with no subsequent rehydration"
+      ],
+      1,
+      "100 mL/kg is 1200 mL; the 30 and 70 mL/kg phases are 360 and 840 mL respectively."
+    ],
+    "keyIdea": "Standard WHO Plan C uses 100 mL/kg divided into 30 and 70 mL/kg phases; for a child aged 12 months to 5 years the usual initial schedule is 30 minutes then 2.5 hours, with reassessment.",
+    "keyIdeaAr": "تستخدم خطة منظمة الصحة العالمية ج القياسية 100 مل/كغ مقسمة إلى 30 ثم 70 مل/كغ؛ وللطفل بين 12 شهراً وخمس سنوات تكون المدة المعتادة 30 دقيقة ثم ساعتين ونصف مع إعادة التقييم.",
+    "rationales": [
+      "This is not the standard Plan C total of 100 mL/kg.",
+      "100 mL/kg is 1200 mL; the 30 and 70 mL/kg phases are 360 and 840 mL respectively.",
+      "The total is not administered as one immediate bolus.",
+      "The initial phase is not the whole treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1541 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MSF: WHO rehydration plan in patients with diarrhoea",
+        "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html"
+      }
+    ],
+    "reference": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html",
+    "answerDistinction": [
+      "Infants under 12 months have a different schedule. Shock, severe malnutrition, cardiac or renal disease and ongoing losses require specific assessment and protocol adjustments.",
+      "للرضع دون 12 شهراً جدول مختلف. وتتطلب الصدمة وسوء التغذية الشديد وأمراض القلب أو الكلى والفقد المستمر تقييماً وتعديلات خاصة بالبروتوكول."
+    ]
+  },
+  {
+    "id": "nf-3024",
+    "number": 3024,
+    "title": "Question 3024",
+    "topic": "pediatric",
+    "question": [
+      "Which mechanism underlies cerebral palsy in children?",
+      [
+        "A single universal cause of traumatic delivery",
+        "A progressive primary muscle infection",
+        "An abnormality or injury of the developing brain affecting movement and posture",
+        "A temporary nutritional deficiency in every affected child"
+      ],
+      2,
+      "Abnormal development or damage of the developing brain is the underlying mechanism."
+    ],
+    "keyIdea": "Cerebral palsy results from abnormal brain development or injury during early development; causes and risk factors vary.",
+    "keyIdeaAr": "ينجم الشلل الدماغي عن اضطراب نمو الدماغ أو إصابته أثناء التطور المبكر؛ وتختلف الأسباب وعوامل الخطر.",
+    "rationales": [
+      "Birth trauma is not the universal cause of cerebral palsy.",
+      "Cerebral palsy is not a progressive primary muscle infection.",
+      "Abnormal development or damage of the developing brain is the underlying mechanism.",
+      "A temporary nutritional deficiency does not explain all cases."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1544 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Risk factors for cerebral palsy",
+        "url": "https://www.cdc.gov/cerebral-palsy/risk-factors/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/cerebral-palsy/risk-factors/index.html",
+    "answerDistinction": [
+      "A progressive loss of previously acquired motor skills needs assessment for other neurologic disorders. Cerebral palsy manifestations can evolve even though the original brain disturbance is nonprogressive.",
+      "يتطلب الفقد التدريجي للمهارات الحركية المكتسبة تقييماً لاضطرابات عصبية أخرى. وقد تتغير مظاهر الشلل الدماغي رغم أن الاضطراب الدماغي الأصلي غير مترقٍ."
+    ]
+  },
+  {
+    "id": "nf-3025",
+    "number": 3025,
+    "title": "Question 3025",
+    "topic": "pediatric",
+    "question": [
+      "A child with diarrhea and confirmed dehydration has a serum sodium of 128 mmol/L. Which conclusion is supported by the sodium result?",
+      [
+        "Hyponatremia is present, but dehydration severity must be assessed separately",
+        "The child must have mild dehydration",
+        "The child must have exactly moderate dehydration",
+        "The child has hypernatremia"
+      ],
+      0,
+      "Sodium of 128 mmol/L is low; severity requires clinical findings and weight change when available."
+    ],
+    "keyIdea": "Dehydration severity describes fluid deficit, whereas serum sodium describes a separate electrolyte feature; neither automatically establishes the other.",
+    "keyIdeaAr": "تصف شدة الجفاف مقدار نقص السوائل، بينما يصف صوديوم المصل جانباً منفصلاً من اضطراب الشوارد؛ ولا يحدد أحدهما الآخر تلقائياً.",
+    "rationales": [
+      "Sodium of 128 mmol/L is low; severity requires clinical findings and weight change when available.",
+      "Sodium alone does not establish mild dehydration.",
+      "Sodium alone does not determine the magnitude of fluid deficit.",
+      "Hypernatremia is an elevated sodium concentration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1546 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Dehydration",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/"
+      },
+      {
+        "label": "RCH: Hyponatraemia",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/hyponatraemia/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/",
+    "answerDistinction": [
+      "Neurologic symptoms or shock require urgent evaluation and protocol-directed treatment; fluid choice and correction rate depend on the overall condition.",
+      "تتطلب الأعراض العصبية أو الصدمة تقييماً عاجلاً وعلاجاً وفق البروتوكول؛ ويعتمد اختيار السوائل وسرعة التصحيح على الحالة الكاملة."
+    ]
+  },
+  {
+    "id": "nf-3026",
+    "number": 3026,
+    "title": "Question 3026",
+    "topic": "pediatric",
+    "question": [
+      "A toddler has outward bowing of both legs, with the knees separated when the ankles are together. Which term describes this alignment?",
+      [
+        "Genu valgum",
+        "Genu varum",
+        "Kyphosis",
+        "Pes planus"
+      ],
+      1,
+      "Genu varum describes bowlegs."
+    ],
+    "keyIdea": "Symmetric bowing can be physiologic in toddlers and generally improves with growth.",
+    "keyIdeaAr": "قد يكون تقوس الساقين المتناظر طبيعياً لدى الأطفال الصغار ويتحسن عادةً مع النمو.",
+    "rationales": [
+      "Genu valgum refers to knock-knee alignment.",
+      "Genu varum describes bowlegs.",
+      "Kyphosis describes spinal curvature.",
+      "Pes planus describes flat feet."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1553 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAOS: Bowed legs",
+        "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/bowed-legs-blounts-disease/"
+      }
+    ],
+    "reference": "https://www.orthoinfo.org/bodypart/kneelower-leg/bowed-legs-blounts-disease/",
+    "answerDistinction": [
+      "Asymmetric, progressive, painful or persistent bowing warrants evaluation for pathological causes such as Blount disease or rickets.",
+      "يستدعي التقوس غير المتناظر أو المتفاقم أو المؤلم أو المستمر تقييماً لأسباب مرضية مثل داء بلونت أو الكساح."
+    ]
+  },
+  {
+    "id": "nf-3027",
+    "number": 3027,
+    "title": "Question 3027",
+    "topic": "pediatric",
+    "question": [
+      "A trained healthcare professional assesses a six-month-old infant who is unresponsive and not breathing normally. Which pulse site is conventionally used during the brief BLS assessment?",
+      [
+        "Radial artery only",
+        "Dorsalis pedis artery only",
+        "Brachial artery",
+        "Posterior tibial artery only"
+      ],
+      2,
+      "The brachial artery is a conventional infant pulse-check site."
+    ],
+    "keyIdea": "During infant BLS, the trained healthcare professional may check the brachial pulse for no more than 10 seconds.",
+    "keyIdeaAr": "أثناء الإنعاش الأساسي للرضيع يمكن للمختص فحص النبض العضدي لمدة لا تتجاوز عشر ثوانٍ.",
+    "rationales": [
+      "A distal radial pulse is not the standard initial site.",
+      "A distal foot pulse is not the standard initial site.",
+      "The brachial artery is a conventional infant pulse-check site.",
+      "The posterior tibial artery is not the standard initial site."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1560 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Red Cross: Pediatric CPR techniques and process",
+        "url": "https://guidelines.redcross.org/guidelines-database/pediatric-cpr-techniques-and-process/"
+      },
+      {
+        "label": "AHA/AAP 2025 pediatric BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support/"
+      }
+    ],
+    "reference": "https://guidelines.redcross.org/guidelines-database/pediatric-cpr-techniques-and-process/",
+    "answerDistinction": [
+      "Do not delay CPR if a definite pulse cannot be identified within 10 seconds. In a child beyond infancy the carotid is an appropriate site; lay rescuers do not check pulses.",
+      "لا تؤخر الإنعاش إذا لم تتمكن من تحديد نبض مؤكد خلال عشر ثوانٍ. وللطفل بعد عمر الرضاعة يُعد السباتي موضعاً مناسباً؛ ولا يفحص المنقذ غير المختص النبض."
+    ]
+  },
+  {
+    "id": "nf-3028",
+    "number": 3028,
+    "title": "Question 3028",
+    "topic": "pediatric",
+    "question": [
+      "A stable three-year-old with diarrhea needs a temperature measurement. Under NICE fever guidance, which noninvasive method is acceptable?",
+      [
+        "Routine rectal measurement in every child under five",
+        "A forehead chemical strip as the preferred method",
+        "Estimating temperature by touch alone",
+        "An appropriately used infrared tympanic thermometer"
+      ],
+      3,
+      "Infrared tympanic thermometry is an acceptable option from four weeks to five years under NICE guidance."
+    ],
+    "keyIdea": "Temperature technique depends on age, device and clinical context; NICE permits infrared tympanic or specified axillary methods for children aged four weeks to five years.",
+    "keyIdeaAr": "تعتمد طريقة قياس الحرارة على العمر والجهاز والسياق السريري؛ وتجيز إرشادات NICE القياس الطبلي بالأشعة تحت الحمراء أو طرقاً إبطية محددة من أربعة أسابيع حتى خمس سنوات.",
+    "rationales": [
+      "Routine rectal measurement is not recommended in children aged zero to five under this guidance.",
+      "Forehead chemical thermometers are unreliable.",
+      "Touch alone cannot provide a measured temperature.",
+      "Infrared tympanic thermometry is an acceptable option from four weeks to five years under NICE guidance."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1571 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG143: Fever in under 5s",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
+    "answerDistinction": [
+      "For infants under four weeks NICE recommends an electronic thermometer in the axilla. If readings are questionable, reassess using an appropriate method and consider the child's clinical condition.",
+      "للرضع دون أربعة أسابيع توصي NICE بمقياس إلكتروني في الإبط. وعند الشك في القراءة أعد القياس بطريقة مناسبة مع مراعاة حالة الطفل."
+    ]
+  },
+  {
+    "id": "nf-3029",
+    "number": 3029,
+    "title": "Question 3029",
+    "topic": "pediatric",
+    "question": [
+      "A seven-year-old girl has symptoms of a recurrent urinary tract infection. While urine testing is being arranged, which organism should the nurse recognize as a common cause of pediatric bacterial UTI?",
+      [
+        "Escherichia coli",
+        "Rotavirus",
+        "Varicella-zoster virus",
+        "Plasmodium falciparum"
+      ],
+      0,
+      "E. coli is the most common bacterial cause of pediatric UTI."
+    ],
+    "keyIdea": "E. coli commonly causes pediatric UTI, but the specific organism must be established using appropriate urine testing when indicated.",
+    "keyIdeaAr": "تُعد الإشريكية القولونية سبباً شائعاً لعدوى المسالك البولية لدى الأطفال، لكن تحديد المسبب لدى المريض يتطلب فحص البول المناسب عند الاستطباب.",
+    "rationales": [
+      "E. coli is the most common bacterial cause of pediatric UTI.",
+      "Rotavirus primarily causes gastroenteritis.",
+      "Varicella-zoster virus causes chickenpox or shingles.",
+      "Plasmodium causes malaria."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1573 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Pediatric outpatient clinical care",
+        "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html",
+    "answerDistinction": [
+      "Recurrent UTI may involve other organisms or urinary abnormalities and warrants appropriate clinical evaluation. Previous cultures and resistance patterns can guide prescribed treatment.",
+      "قد تنجم العدوى المتكررة عن كائنات أخرى أو اضطرابات في المسالك البولية وتستدعي التقييم السريري المناسب. وقد توجه المزارع السابقة وأنماط المقاومة العلاج الموصوف."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
