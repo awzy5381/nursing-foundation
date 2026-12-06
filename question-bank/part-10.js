@@ -3467,31 +3467,31 @@
       "title": "Question 1796",
       "topic": "pharmacology",
       "question": [
-        "A patient with diabetes mellitus tells the nurse that the medication is not the same as before. The nurse checks and confirms that the name of the medication has been changed. What is the most appropriate response by the nurse?",
+        "A patient notices a different brand name on a dispensed medication. The nurse and pharmacist confirm that the active ingredient, strength, dosage form, release characteristics, route and prescribed regimen match, and that the substitution is approved. What should the nurse explain?",
         [
-          "Medication may have more than one trade name",
-          "Contact the doctor to double-check",
-          "Contact the pharmacist",
+          "Explain that the verified equivalent may have a different brand name",
+          "Tell the patient a different brand always requires a new prescription",
+          "Assume that any product with the same ingredient is interchangeable",
           "Tell the patient to keep taking the old medication until the next clinic visit"
         ],
         0,
-        "The same generic drug can be sold under different brand or generic names, so once the generic name matches the order the nurse can explain this and reassure the patient."
+        "Once the full medication verification and approved substitution are confirmed, explain that equivalent products can have different names."
       ],
-      "keyIdea": "Check the generic name; one drug can have several trade names, so a name change does not always mean a different drug.",
+      "keyIdea": "A different brand name alone does not establish an error or equivalence. Verify the active ingredient, strength, formulation, release characteristics, route, regimen and authorized substitution before administration.",
       "rationales": [
-        "The same generic drug can be sold under different brand or generic names, so once the generic name matches the order the nurse can explain this and reassure the patient.",
-        "Calling the doctor is not needed when the nurse has already confirmed that only the name has changed.",
-        "Contacting the pharmacist would be reasonable if the generic name were unclear, but here the nurse has already confirmed it and can explain directly.",
+        "Once the full medication verification and approved substitution are confirmed, explain that equivalent products can have different names.",
+        "A verified, authorized equivalent does not automatically require a new prescription; follow local policy.",
+        "An ingredient match alone is insufficient; strength, formulation, route and substitution status must also be checked.",
         "Continuing the old medication without an order could lead to duplication or missed treatment and is not safe advice."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 109",
       "clinicalReferences": [
         {
-          "label": "MedlinePlus: Medicine safety",
-          "url": "https://medlineplus.gov/medicationsafety.html"
+          "label": "FDA: Generic drugs questions and answers",
+          "url": "https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers"
         }
       ],
-      "reference": "https://medlineplus.gov/medicationsafety.html"
+      "reference": "https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers"
     },
     {
       "id": "nf-1797",
