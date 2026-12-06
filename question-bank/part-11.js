@@ -32496,6 +32496,487 @@ const items=[
       "Fever, flank pain, vomiting or systemic illness may suggest upper UTI and require prompt evaluation. Preventive antibiotics are a specialist decision.",
       "قد تشير الحمى أو ألم الخاصرة أو القيء أو المرض الجهازي إلى عدوى المسالك العلوية وتستلزم تقييماً سريعاً؛ ويقرر الاختصاصي المضادات الوقائية."
     ]
+  },
+  {
+    "id": "nf-2926",
+    "number": 2926,
+    "title": "Question 2926",
+    "topic": "medical",
+    "question": [
+      "A 7-year-old has symptomatic group A streptococcal pharyngitis confirmed by a positive rapid antigen test. There is no penicillin allergy. Which prescribed treatment is first line?",
+      [
+        "Acyclovir",
+        "Amoxicillin",
+        "Fluconazole",
+        "Antihistamine alone"
+      ],
+      1,
+      "Amoxicillin or penicillin is first-line treatment for confirmed GAS pharyngitis."
+    ],
+    "keyIdea": "Appropriate antibiotics treat confirmed GAS pharyngitis and reduce the risk of complications, including acute rheumatic fever.",
+    "keyIdeaAr": "تعالج المضادات الحيوية المناسبة التهاب البلعوم المؤكد بالعقديات من المجموعة أ وتقلل خطر المضاعفات ومنها الحمى الروماتيزمية الحادة.",
+    "rationales": [
+      "Acyclovir treats susceptible viral infections, not GAS.",
+      "Amoxicillin or penicillin is first-line treatment for confirmed GAS pharyngitis.",
+      "Fluconazole treats fungal infections.",
+      "An antihistamine does not eradicate GAS."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1631 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Group A streptococcal pharyngitis",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+    "answerDistinction": [
+      "Viral pharyngitis does not require antibiotics. Penicillin allergy changes antibiotic selection according to allergy history and local guidance.",
+      "لا يحتاج التهاب البلعوم الفيروسي إلى مضادات حيوية، وتغير حساسية البنسلين اختيار المضاد حسب تاريخ الحساسية والإرشادات المحلية."
+    ]
+  },
+  {
+    "id": "nf-2927",
+    "number": 2927,
+    "title": "Question 2927",
+    "topic": "community",
+    "question": [
+      "Under current US CDC guidance, a nurse is preparing the PRIORIX MMR vaccine for a child. Which route should the nurse use for this specific product?",
+      [
+        "Oral",
+        "Intravenous",
+        "Subcutaneous",
+        "Intradermal"
+      ],
+      2,
+      "CDC lists the subcutaneous route for PRIORIX."
+    ],
+    "keyIdea": "MMR administration depends on the exact product and its authorized route; verify the label and applicable immunization guidance before injection.",
+    "keyIdeaAr": "يعتمد إعطاء لقاح الحصبة والنكاف والحصبة الألمانية على المستحضر المحدد والطريق المعتمد له؛ تحقق من النشرة وإرشادات التطعيم قبل الحقن.",
+    "rationales": [
+      "PRIORIX is an injectable vaccine.",
+      "Intravenous injection is not an approved administration route.",
+      "CDC lists the subcutaneous route for PRIORIX.",
+      "Intradermal administration is not the recommended route."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1635 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: MMR vaccine administration",
+        "url": "https://www.cdc.gov/vaccines/vpd/mmr/hcp/administering-mmr.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines/vpd/mmr/hcp/administering-mmr.html",
+    "answerDistinction": [
+      "M-M-R II may also be administered intramuscularly under US guidance. Do not apply a route from one formulation to every MMR product or jurisdiction.",
+      "يمكن أيضاً إعطاء مستحضر M-M-R II عضلياً وفق الإرشادات الأمريكية؛ فلا تعمم طريق إعطاء مستحضر واحد على جميع المستحضرات أو البلدان."
+    ]
+  },
+  {
+    "id": "nf-2928",
+    "number": 2928,
+    "title": "Question 2928",
+    "topic": "medical",
+    "question": [
+      "An otherwise well 6-month-old has mild nasal congestion from a cold, is feeding adequately and has no breathing difficulty. Which home measure is appropriate?",
+      [
+        "Use adult decongestant tablets",
+        "Use plain saline nasal drops and gentle bulb suction when needed",
+        "Give honey to suppress cough",
+        "Use a pillow to elevate the infant during sleep"
+      ],
+      1,
+      "Saline and gentle suction may help clear nasal secretions."
+    ],
+    "keyIdea": "Plain nasal saline and gentle suction can help infants with congestion, particularly before feeding.",
+    "keyIdeaAr": "قد يساعد المحلول الملحي الأنفي والشفط اللطيف الرضع المصابين بالاحتقان، خصوصاً قبل الرضاعة.",
+    "rationales": [
+      "Adult decongestants are inappropriate for infants.",
+      "Saline and gentle suction may help clear nasal secretions.",
+      "Honey is unsafe under 12 months because of infant botulism risk.",
+      "Infants should sleep supine on a firm flat surface."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1640 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP HealthyChildren: Infant congestion and safe sleep",
+        "url": "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/my-baby-has-a-stuffy-nose-how-can-i-help-them-sleep-safely.aspx"
+      }
+    ],
+    "reference": "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/my-baby-has-a-stuffy-nose-how-can-i-help-them-sleep-safely.aspx",
+    "answerDistinction": [
+      "Breathing difficulty, cyanosis, poor intake, dehydration or concerning fever requires prompt medical assessment rather than home treatment alone.",
+      "يستلزم صعوبة التنفس أو الزراق أو ضعف المدخول أو الجفاف أو الحمى المقلقة تقييماً طبياً سريعاً بدلاً من الاكتفاء بالرعاية المنزلية."
+    ]
+  },
+  {
+    "id": "nf-2929",
+    "number": 2929,
+    "title": "Question 2929",
+    "topic": "medical",
+    "question": [
+      "A child weighed 20 kg before an acute diarrheal illness and now weighs 19 kg on a comparable scale. Assuming the change is due to fluid loss, what is the estimated percentage dehydration?",
+      [
+        "2%",
+        "5%",
+        "10%",
+        "20%"
+      ],
+      1,
+      "(20 − 19) ÷ 20 × 100 = 5%."
+    ],
+    "keyIdea": "A reliable recent pre-illness weight compared with current weight provides the best estimate of percentage dehydration.",
+    "keyIdeaAr": "يوفر الوزن الموثوق قبل المرض مقارنة بالوزن الحالي أفضل تقدير لنسبة الجفاف.",
+    "rationales": [
+      "A loss of 0.4 kg from 20 kg would be 2%.",
+      "(20 − 19) ÷ 20 × 100 = 5%.",
+      "A loss of 2 kg from 20 kg would be 10%.",
+      "A loss of 4 kg from 20 kg would be 20%."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1643 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Dehydration",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/",
+    "answerDistinction": [
+      "If no reliable baseline weight is available, combine history, vital signs, perfusion and examination. Capillary refill alone cannot determine an exact fluid deficit.",
+      "عند عدم توفر وزن أساسي موثوق، اجمع التاريخ المرضي والعلامات الحيوية والتروية والفحص؛ ولا يمكن لزمن إعادة امتلاء الشعيرات وحده تحديد عجز السوائل بدقة."
+    ]
+  },
+  {
+    "id": "nf-2930",
+    "number": 2930,
+    "title": "Question 2930",
+    "topic": "medical",
+    "question": [
+      "A 10-month-old has repeated episodes of severe abdominal pain with crying and drawing the legs up, followed by periods of apparent comfort. Vomiting has developed. Which diagnosis requires urgent consideration?",
+      [
+        "Uncomplicated diaper dermatitis",
+        "Intussusception",
+        "Physiological jaundice",
+        "Tinea capitis"
+      ],
+      1,
+      "Intermittent colicky pain and vomiting are characteristic warning features."
+    ],
+    "keyIdea": "Intussusception occurs when a segment of bowel telescopes into an adjacent segment, potentially impairing blood supply.",
+    "keyIdeaAr": "يحدث الانغلاف المعوي عندما يدخل جزء من الأمعاء داخل جزء مجاور، وقد يؤدي ذلك إلى ضعف إمداده بالدم.",
+    "rationales": [
+      "Diaper dermatitis does not explain episodic abdominal pain and vomiting.",
+      "Intermittent colicky pain and vomiting are characteristic warning features.",
+      "Physiological jaundice does not explain this presentation.",
+      "Scalp fungal infection is unrelated."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1647 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Intussusception",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception_guideline/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception_guideline/",
+    "answerDistinction": [
+      "Bloody mucus or currant-jelly stool can be a late sign; do not wait for it. Urgent assessment and ultrasound are indicated, with surgical consultation as appropriate.",
+      "قد يكون المخاط الدموي أو البراز الشبيه بمربى الكشمش علامة متأخرة؛ فلا تنتظر ظهوره، ويجب إجراء تقييم عاجل وتصوير بالموجات فوق الصوتية واستشارة الجراحة حسب الحاجة."
+    ]
+  },
+  {
+    "id": "nf-2931",
+    "number": 2931,
+    "title": "Question 2931",
+    "topic": "fundamentals",
+    "question": [
+      "A child with a fracture has unexplained bruises and a history inconsistent with the injury. The nurse suspects maltreatment. What action is most appropriate?",
+      [
+        "Wait for definitive proof before raising concerns",
+        "Document objective findings, ensure immediate safety and follow the safeguarding reporting pathway",
+        "Confront the caregiver and accuse them of abuse",
+        "Ask the child repeatedly leading questions until the story changes"
+      ],
+      1,
+      "Safety, factual documentation and prompt referral support appropriate investigation."
+    ],
+    "keyIdea": "Possible child maltreatment requires a prompt, child-centered safeguarding response with objective documentation and referral according to applicable policy and law.",
+    "keyIdeaAr": "يتطلب الاشتباه بإساءة معاملة الطفل استجابة حماية سريعة تتمحور حول الطفل مع توثيق موضوعي وإحالة وفق السياسة والقانون المعمول بهما.",
+    "rationales": [
+      "Safeguarding concerns do not require the nurse to prove abuse.",
+      "Safety, factual documentation and prompt referral support appropriate investigation.",
+      "Accusations can compromise safety and assessment.",
+      "Leading interviews can distress the child and undermine evidence."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1648 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG89: Child maltreatment",
+        "url": "https://www.nice.org.uk/guidance/cg89/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg89/chapter/recommendations",
+    "answerDistinction": [
+      "Bruising is not proof of abuse and bruise color cannot reliably determine age. Immediate danger or serious injury requires emergency protection and medical care.",
+      "الكدمات ليست دليلاً قاطعاً على الإساءة ولا يمكن تحديد عمرها بدقة من اللون؛ ويستلزم الخطر الفوري أو الإصابة الخطيرة حماية ورعاية طبية عاجلتين."
+    ]
+  },
+  {
+    "id": "nf-2932",
+    "number": 2932,
+    "title": "Question 2932",
+    "topic": "medical",
+    "question": [
+      "An infant with confirmed Hirschsprung disease has bowel distension while awaiting definitive surgery. The pediatric surgical team prescribes rectal bowel washouts. What is the purpose?",
+      [
+        "Permanently restore absent ganglion cells",
+        "Temporarily decompress the bowel by removing retained stool and gas",
+        "Increase intestinal obstruction",
+        "Replace all nutrition and fluid requirements"
+      ],
+      1,
+      "Prescribed washouts can relieve distal functional obstruction until surgery."
+    ],
+    "keyIdea": "Rectal washouts may provide temporary decompression in Hirschsprung disease and are performed according to a surgical plan by appropriately trained personnel.",
+    "keyIdeaAr": "قد توفر غسولات المستقيم إزالة ضغط مؤقتة في داء هيرشسبرونغ، وتجرى وفق خطة جراحية بواسطة أشخاص مدربين.",
+    "rationales": [
+      "Washouts do not correct the underlying aganglionosis.",
+      "Prescribed washouts can relieve distal functional obstruction until surgery.",
+      "The purpose is decompression, not worsening obstruction.",
+      "Hydration and nutrition require separate assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1650 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Rectal bowel washout",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Bowel_Washout_Rectal/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Bowel_Washout_Rectal/",
+    "answerDistinction": [
+      "Fever, explosive diarrhea, increasing distension or systemic illness raises concern for enterocolitis and requires urgent surgical review rather than independently changing washout technique.",
+      "تثير الحمى أو الإسهال الانفجاري أو زيادة الانتفاخ أو المرض الجهازي الاشتباه بالتهاب الأمعاء والقولون وتستلزم مراجعة جراحية عاجلة بدلاً من تغيير طريقة الغسل بشكل مستقل."
+    ]
+  },
+  {
+    "id": "nf-2933",
+    "number": 2933,
+    "title": "Question 2933",
+    "topic": "medical",
+    "question": [
+      "A stable toddler with gastroenteritis is prescribed oral rehydration solution and vomits after drinking a large amount at once. What is the most appropriate initial administration strategy?",
+      [
+        "Offer the solution in small frequent amounts",
+        "Replace it with undiluted fruit juice",
+        "Force the full required volume in one drink",
+        "Stop all fluids for the rest of the day"
+      ],
+      0,
+      "Small frequent amounts can improve tolerance of oral rehydration."
+    ],
+    "keyIdea": "Oral rehydration is delivered gradually in small frequent amounts, with reassessment of tolerance, hydration and ongoing losses.",
+    "keyIdeaAr": "يُعطى محلول الإماهة الفموية تدريجياً بكميات صغيرة متكررة، مع إعادة تقييم التحمل والإماهة والفقد المستمر.",
+    "rationales": [
+      "Small frequent amounts can improve tolerance of oral rehydration.",
+      "Fruit juice is not an equivalent oral rehydration solution.",
+      "Large rapid volumes may worsen vomiting.",
+      "Withholding fluid may worsen dehydration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1657 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG84",
+        "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+    "answerDistinction": [
+      "Persistent vomiting may require nasogastric ORS or IV therapy depending on response and clinical status. Shock requires emergency resuscitation.",
+      "قد يتطلب القيء المستمر محلول الإماهة عبر الأنبوب الأنفي المعدي أو العلاج الوريدي حسب الاستجابة والحالة؛ وتتطلب الصدمة إنعاشاً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2934",
+    "number": 2934,
+    "title": "Question 2934",
+    "topic": "medical",
+    "question": [
+      "A hospitalized child receiving prescribed maintenance IV fluids has substantial ongoing measured gastrointestinal fluid losses. Which principle should guide the additional fluid plan?",
+      [
+        "Assume maintenance fluid automatically covers every abnormal loss",
+        "Record ongoing losses and coordinate prescribed replacement in addition to reassessed maintenance and deficit needs",
+        "Double the maintenance rate indefinitely without review",
+        "Replace every loss with plain water intravenously"
+      ],
+      1,
+      "Measured losses guide individualized replacement and electrolyte monitoring."
+    ],
+    "keyIdea": "Maintenance, deficit correction, resuscitation and ongoing-loss replacement are distinct components of pediatric fluid therapy.",
+    "keyIdeaAr": "الصيانة وتصحيح العجز والإنعاش وتعويض الفقد المستمر مكونات مختلفة من العلاج بالسوائل لدى الأطفال.",
+    "rationales": [
+      "Routine maintenance is distinct from abnormal loss replacement.",
+      "Measured losses guide individualized replacement and electrolyte monitoring.",
+      "Unreviewed rate increases risk fluid overload and electrolyte disturbances.",
+      "Sterile water alone is not an appropriate IV replacement fluid."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1661 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG29",
+        "url": "https://www.nice.org.uk/guidance/ng29/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng29/chapter/recommendations",
+    "answerDistinction": [
+      "The composition, amount and timing of replacement depend on the type of loss and clinical assessment; disease-specific protocols such as DKA may modify this principle.",
+      "يعتمد تركيب التعويض وكميته وتوقيته على نوع الفقد والتقييم السريري؛ وقد تعدل بروتوكولات خاصة مثل الحماض الكيتوني السكري هذا المبدأ."
+    ]
+  },
+  {
+    "id": "nf-2935",
+    "number": 2935,
+    "title": "Question 2935",
+    "topic": "medical",
+    "question": [
+      "A child with acute post-streptococcal glomerulonephritis has edema and reduced urine output. Why is frequent blood pressure measurement important?",
+      [
+        "Hypertension can develop due to salt and water retention",
+        "Glomerulonephritis always causes severe hypotension",
+        "Blood pressure directly measures serum potassium",
+        "Blood pressure monitoring replaces renal function tests"
+      ],
+      0,
+      "Reduced renal salt and water excretion can contribute to hypertension."
+    ],
+    "keyIdea": "Acute nephritic syndrome may cause fluid retention, hypertension and impaired kidney function.",
+    "keyIdeaAr": "قد تسبب المتلازمة النفريتية الحادة احتباس السوائل وارتفاع ضغط الدم وضعف وظائف الكلى.",
+    "rationales": [
+      "Reduced renal salt and water excretion can contribute to hypertension.",
+      "Hypotension is not the expected universal finding.",
+      "Blood pressure cannot determine potassium concentration.",
+      "Both clinical monitoring and laboratory assessment are necessary."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1662 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Post-streptococcal glomerulonephritis",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Post-streptococcal_glomerulonephritis_%28PSGN%29/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/Post-streptococcal_glomerulonephritis_%28PSGN%29/",
+    "answerDistinction": [
+      "Severe hypertension, neurological symptoms, pulmonary edema, oliguria or worsening renal function require urgent assessment and treatment.",
+      "يستلزم ارتفاع الضغط الشديد أو الأعراض العصبية أو الوذمة الرئوية أو قلة البول أو تدهور وظائف الكلى تقييماً وعلاجاً عاجلين."
+    ]
+  },
+  {
+    "id": "nf-2936",
+    "number": 2936,
+    "title": "Question 2936",
+    "topic": "medical",
+    "question": [
+      "A child is diagnosed with diabetic ketoacidosis and the emergency team has started assessment and monitoring. Which treatment sequence is appropriate under the pediatric DKA protocol?",
+      [
+        "Give a large IV insulin bolus before fluids",
+        "Start prescribed isotonic IV fluid, then begin continuous insulin after at least one hour of fluid therapy when potassium is safe",
+        "Give oral sugar as the sole treatment",
+        "Restrict all fluid until glucose is normal"
+      ],
+      1,
+      "Initial isotonic fluid precedes continuous insulin, with potassium and clinical status assessed."
+    ],
+    "keyIdea": "Pediatric DKA requires protocol-directed fluids, insulin, electrolyte management and close neurological and metabolic monitoring.",
+    "keyIdeaAr": "يتطلب الحماض الكيتوني السكري لدى الأطفال سوائل وإنسولين وتدبير الشوارد وفق البروتوكول مع مراقبة عصبية واستقلابية دقيقة.",
+    "rationales": [
+      "IV insulin boluses are not recommended in pediatric DKA.",
+      "Initial isotonic fluid precedes continuous insulin, with potassium and clinical status assessed.",
+      "Oral sugar alone does not treat DKA.",
+      "Fluid restriction until glucose normalizes is not the standard approach."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1672 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CPS: Pediatric DKA",
+        "url": "https://cps.ca/en/documents/position/current-recommendations-for-management-of-paediatric-diabetic-ketoacidosis"
+      }
+    ],
+    "reference": "https://cps.ca/en/documents/position/current-recommendations-for-management-of-paediatric-diabetic-ketoacidosis",
+    "answerDistinction": [
+      "High glucose alone does not establish DKA. Ketosis, acidosis, perfusion and potassium influence treatment; significant hypokalemia requires correction before insulin.",
+      "لا يثبت ارتفاع الغلوكوز وحده الحماض الكيتوني؛ وتؤثر الكيتونات والحماض والتروية والبوتاسيوم على العلاج، ويتطلب نقص البوتاسيوم الملحوظ تصحيحاً قبل الإنسولين."
+    ]
+  },
+  {
+    "id": "nf-2937",
+    "number": 2937,
+    "title": "Question 2937",
+    "topic": "medical",
+    "question": [
+      "A hospitalized child has a rising serum creatinine concentration and falling urine output compared with baseline. Which complication should the nurse recognize and escalate?",
+      [
+        "Acute kidney injury",
+        "Normal renal adaptation in every child",
+        "Isolated iron deficiency",
+        "Improved kidney filtration"
+      ],
+      0,
+      "A rise in creatinine and reduced urine output may indicate acute kidney injury."
+    ],
+    "keyIdea": "Acute kidney injury is recognized using changes in creatinine and/or urine output with age-appropriate criteria and clinical context.",
+    "keyIdeaAr": "يُكتشف القصور الكلوي الحاد باستخدام تغير الكرياتينين أو إدرار البول وفق معايير مناسبة للعمر والسياق السريري.",
+    "rationales": [
+      "A rise in creatinine and reduced urine output may indicate acute kidney injury.",
+      "These findings need assessment rather than routine reassurance.",
+      "Iron deficiency does not explain this renal pattern.",
+      "Rising creatinine can reflect worsening filtration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1678 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG148",
+        "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "answerDistinction": [
+      "BUN alone is nonspecific and may rise with dehydration or catabolism. Review trends, electrolytes, fluid balance, nephrotoxins and other causes.",
+      "نيتروجين يوريا الدم وحده غير نوعي وقد يرتفع مع الجفاف أو الهدم؛ راجع الاتجاهات والشوارد وتوازن السوائل والأدوية السامة للكلى والأسباب الأخرى."
+    ]
+  },
+  {
+    "id": "nf-2938",
+    "number": 2938,
+    "title": "Question 2938",
+    "topic": "fundamentals",
+    "question": [
+      "A parent asks why loose baby powder should be avoided after an infant's bath. What is the best explanation?",
+      [
+        "Powder reliably prevents all skin infections",
+        "Powder particles can be inhaled and injure or irritate the respiratory tract",
+        "Powder is required for normal body temperature regulation",
+        "Powder is the only appropriate treatment for diaper rash"
+      ],
+      1,
+      "Airborne powder can irritate or seriously injure the lungs, particularly with talc exposure."
+    ],
+    "keyIdea": "Loose baby powders pose an inhalation risk; routine infant skin care does not require them.",
+    "keyIdeaAr": "تشكل مساحيق الأطفال السائبة خطر الاستنشاق، ولا تتطلب العناية الروتينية بجلد الرضع استخدامها.",
+    "rationales": [
+      "Baby powder does not reliably prevent infection.",
+      "Airborne powder can irritate or seriously injure the lungs, particularly with talc exposure.",
+      "Powder is not needed for temperature regulation.",
+      "Diaper dermatitis requires appropriate skin care rather than loose powder."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1680 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP HealthyChildren: Safer personal care products",
+        "url": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/How-to-Choose-Safer-Personal-Care-Products.aspx"
+      }
+    ],
+    "reference": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/How-to-Choose-Safer-Personal-Care-Products.aspx",
+    "answerDistinction": [
+      "Cornstarch powder can also irritate the airways. Significant accidental inhalation with coughing or breathing difficulty warrants urgent assessment.",
+      "قد يهيج مسحوق نشا الذرة أيضاً مجرى التنفس؛ ويستلزم الاستنشاق العرضي الملحوظ المصحوب بالسعال أو صعوبة التنفس تقييماً عاجلاً."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
