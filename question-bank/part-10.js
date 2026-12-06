@@ -4107,31 +4107,35 @@
       "title": "Question 1816",
       "topic": "medical",
       "question": [
-        "The nurse is caring for a client who sustained a mild head injury in a vehicle accident. At a follow-up visit the client appears disoriented and cannot remember recent events. When asked for details, the client talks about the weather. There are no signs of rising intracranial pressure. Which of the following is the most likely additional clinical finding?",
+        "At a follow-up visit after a head injury, a patient has new disorientation and difficulty recalling recent events. Which nursing action is most appropriate?",
         [
-          "Dryness of the face",
-          "Increase in heart rate",
-          "Constriction of pupils",
-          "Decrease in blood pressure"
+          "Reassure the patient that a rapid pulse confirms a mild injury",
+          "Arrange urgent reassessment for neurological deterioration",
+          "Wait until bradycardia develops before escalating",
+          "Assume normal blood pressure excludes intracranial injury"
         ],
         1,
-        "Sympathetic activation, pain and anxiety after a mild head injury with confusion commonly raise the heart rate."
+        "New confusion after head injury requires urgent reassessment even if vital signs appear normal."
       ],
-      "keyIdea": "After mild head injury, confusion and amnesia often come with a raised heart rate; slowing heart rate and a rising blood pressure are late signs of rising ICP.",
+      "keyIdea": "A change in cognition after head injury can indicate deterioration. Do not wait for the late Cushing response or infer severity from heart rate alone.",
       "rationales": [
-        "Facial dryness is not a feature of head injury; if anything the face may be pale or sweaty from sympathetic activity.",
-        "Sympathetic activation, pain and anxiety after a mild head injury with confusion commonly raise the heart rate.",
-        "Pupillary constriction is not expected; changes such as dilation or unequal pupils would indicate more serious injury.",
-        "A drop in blood pressure is not typical; with rising ICP the pressure rises (Cushing's response), and hypotension suggests other bleeding."
+        "Tachycardia is nonspecific and cannot establish injury severity.",
+        "New disorientation warrants urgent reassessment.",
+        "The Cushing response is a late sign and waiting for it is unsafe.",
+        "Normal blood pressure does not exclude intracranial injury."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 129",
       "clinicalReferences": [
         {
-          "label": "NHS: Head injury and concussion",
-          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/"
+          "label": "NICE NG232: Head injury",
+          "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
+        },
+        {
+          "label": "Increased intracranial pressure",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK482119/"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/head-injury-and-concussion/"
+      "reference": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
     },
     {
       "id": "nf-1817",
