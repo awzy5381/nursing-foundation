@@ -29721,6 +29721,191 @@ const items=[
       "New or worsening delirium requires assessment for acute illness, medication effects and other reversible causes; environmental measures do not replace treatment.",
       "يستلزم الهذيان الجديد أو المتفاقم تقييم المرض الحاد وتأثيرات الأدوية والأسباب القابلة للعلاج؛ ولا تغني التدابير البيئية عن العلاج."
     ]
+  },
+  {
+    "id": "nf-2851",
+    "number": 2851,
+    "title": "Question 2851",
+    "topic": "mental",
+    "question": [
+      "An adult with a history of traumatic experiences presents with new hallucinations and suspicious beliefs. What is the most appropriate initial nursing assessment?",
+      [
+        "Assume the trauma proves the cause of psychosis",
+        "Assess current symptoms, immediate safety, medical and substance-related causes, and trauma-related distress",
+        "Delay assessment until the patient recounts every traumatic event",
+        "Assume hallucinations establish schizophrenia"
+      ],
+      1,
+      "A broad assessment identifies immediate risks and possible causes without prematurely assigning a diagnosis."
+    ],
+    "keyIdea": "New psychotic symptoms require a comprehensive, trauma-informed assessment rather than a diagnosis based on a single feature.",
+    "keyIdeaAr": "تتطلب الأعراض الذهانية الجديدة تقييماً شاملاً يراعي الصدمات النفسية، ولا يكفي عرض واحد لتحديد التشخيص.",
+    "rationales": [
+      "Trauma history is relevant but does not establish causation.",
+      "A broad assessment identifies immediate risks and possible causes without prematurely assigning a diagnosis.",
+      "A detailed trauma narrative is not required before addressing safety.",
+      "Psychotic symptoms occur in several psychiatric and medical conditions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1304 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG178: Psychosis and schizophrenia",
+        "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+    "answerDistinction": [
+      "Acute confusion, abnormal vital signs or suspected intoxication require urgent medical evaluation; imminent harm requires immediate safety intervention.",
+      "يتطلب الارتباك الحاد أو اضطراب العلامات الحيوية أو الاشتباه بالتسمم تقييماً طبياً عاجلاً، ويستلزم خطر الأذى الوشيك تدخلاً فورياً لحماية المريض."
+    ]
+  },
+  {
+    "id": "nf-2852",
+    "number": 2852,
+    "title": "Question 2852",
+    "topic": "mental",
+    "question": [
+      "Which finding most strongly favors anorexia nervosa over bulimia nervosa in a patient with weight and shape concerns?",
+      [
+        "Eating rapidly during a binge",
+        "Feeling guilty after eating",
+        "Persistent restriction leading to significantly low body weight",
+        "Self-induced vomiting after eating"
+      ],
+      2,
+      "Significantly low weight due to restriction is characteristic of anorexia nervosa."
+    ],
+    "keyIdea": "Anorexia nervosa is characterized by restriction leading to significantly low weight; bulimia involves recurrent binge eating and compensatory behavior outside episodes of anorexia nervosa.",
+    "keyIdeaAr": "يتميز فقدان الشهية العصبي بتقييد الطعام المؤدي إلى انخفاض ملحوظ في الوزن، بينما يتميز النهام العصبي بنوبات أكل نهم متكررة وسلوكيات تعويضية لا تحدث حصراً ضمن فقدان الشهية العصبي.",
+    "rationales": [
+      "Binge eating can occur in both disorders.",
+      "Guilt is not diagnostic of either disorder.",
+      "Significantly low weight due to restriction is characteristic of anorexia nervosa.",
+      "Purging can occur in either disorder."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1306 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG69: Eating disorders",
+        "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations",
+    "answerDistinction": [
+      "A patient with recurrent binge eating and compensatory behaviors who does not meet anorexia criteria may have bulimia; serious eating disorders can occur at any weight.",
+      "قد يشير الأكل النهم المتكرر والسلوك التعويضي دون استيفاء معايير فقدان الشهية إلى النهام العصبي، وقد تحدث اضطرابات الأكل الخطيرة عند أي وزن."
+    ]
+  },
+  {
+    "id": "nf-2853",
+    "number": 2853,
+    "title": "Question 2853",
+    "topic": "mental",
+    "question": [
+      "A medically stable 15-year-old is receiving treatment for anorexia nervosa. Which plan best reflects patient-centered care?",
+      [
+        "Exclude the adolescent from all treatment discussions",
+        "Give the family sole responsibility without clinical support",
+        "Avoid involving caregivers regardless of the adolescent's circumstances",
+        "Involve the adolescent in decisions and appropriately include caregivers in specialist family-focused care"
+      ],
+      3,
+      "This approach respects the adolescent and supports evidence-based treatment."
+    ],
+    "keyIdea": "Family-focused treatment can support adolescents with anorexia nervosa while respecting their participation, privacy, and safeguarding needs.",
+    "keyIdeaAr": "يمكن للعلاج الذي يركز على الأسرة دعم المراهق المصاب بفقدان الشهية العصبي مع احترام مشاركته وخصوصيته واحتياجات الحماية.",
+    "rationales": [
+      "The adolescent's views should be sought.",
+      "Caregivers need professional support rather than sole responsibility.",
+      "Appropriate family involvement can support recovery.",
+      "This approach respects the adolescent and supports evidence-based treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1310 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG69: Eating disorders",
+        "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations",
+    "answerDistinction": [
+      "Medical instability requires urgent stabilization; unsafe caregiver involvement requires a safeguarding assessment and an individualized plan.",
+      "يتطلب عدم الاستقرار الطبي علاجاً عاجلاً، بينما تستدعي مشاركة مقدمي الرعاية غير الآمنة تقييم الحماية ووضع خطة فردية."
+    ]
+  },
+  {
+    "id": "nf-2854",
+    "number": 2854,
+    "title": "Question 2854",
+    "topic": "mental",
+    "question": [
+      "A school-age child with ADHD is discussing healthy daily routines with the nurse. Which suggestion is appropriate alongside the child's existing treatment plan?",
+      [
+        "Encourage enjoyable, age-appropriate regular physical activity with structure and breaks as needed",
+        "Avoid all physical activity to prevent distraction",
+        "Replace prescribed treatment with exercise alone",
+        "Require prolonged sitting without breaks throughout the day"
+      ],
+      0,
+      "Regular physical activity supports general health and can be adapted to the child's needs."
+    ],
+    "keyIdea": "Encourage regular exercise, adequate nutrition and individualized environmental supports in ADHD care.",
+    "keyIdeaAr": "يُنصح بالنشاط البدني المنتظم والتغذية المناسبة والدعم البيئي الفردي ضمن رعاية اضطراب فرط الحركة وتشتت الانتباه.",
+    "rationales": [
+      "Regular physical activity supports general health and can be adapted to the child's needs.",
+      "ADHD is not a reason to exclude exercise.",
+      "Exercise is not a substitute for indicated treatment.",
+      "Rigid prolonged sitting may not meet the child's individual needs."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1312 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG87: ADHD",
+        "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations",
+    "answerDistinction": [
+      "If the question concerns classroom instructions, short tasks and clear feedback may be the more direct intervention; exercise does not replace individualized treatment.",
+      "إذا كان السؤال عن التعليمات الصفية، فقد تكون المهام القصيرة والتغذية الراجعة الواضحة أكثر مباشرة؛ ولا يغني النشاط البدني عن العلاج الفردي."
+    ]
+  },
+  {
+    "id": "nf-2855",
+    "number": 2855,
+    "title": "Question 2855",
+    "topic": "mental",
+    "question": [
+      "A hospitalized patient with dementia repeatedly pulls at a peripheral IV and appears distressed. The patient is currently stable. What should the nurse do first?",
+      [
+        "Apply restraints immediately without assessment",
+        "Ask family to prevent all movement around the clock",
+        "Assess discomfort, acute confusion and whether the IV is still necessary; use individualized reassurance and familiar support when appropriate",
+        "Replace the IV repeatedly without assessing the behavior"
+      ],
+      2,
+      "Assessment of causes and necessity supports least-restrictive care."
+    ],
+    "keyIdea": "Distress in dementia may reflect pain, delirium, unmet needs or environmental factors; investigate and address these before escalating restrictions.",
+    "keyIdeaAr": "قد ينتج الضيق لدى المصاب بالخرف عن الألم أو الهذيان أو الاحتياجات غير الملباة أو عوامل البيئة؛ لذا يجب تقييم الأسباب ومعالجتها قبل زيادة القيود.",
+    "rationales": [
+      "Restraints are not a routine first response to distress.",
+      "Family involvement may help, but should not replace assessment or safe staffing.",
+      "Assessment of causes and necessity supports least-restrictive care.",
+      "Repeated replacement does not address causes of distress."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1323 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG97: Dementia",
+        "url": "https://www.nice.org.uk/guidance/ng97/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng97/chapter/recommendations",
+    "answerDistinction": [
+      "If the IV is delivering a time-critical treatment, protect access and urgently coordinate a safe plan with the clinical team; family presence is an optional supportive measure.",
+      "إذا كان الخط الوريدي يُستخدم لعلاج عاجل، فاحمِ الوصول الوريدي ونسّق خطة آمنة مع الفريق فوراً؛ ووجود الأسرة وسيلة دعم اختيارية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
