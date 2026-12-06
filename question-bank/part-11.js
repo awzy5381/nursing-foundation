@@ -12553,6 +12553,1264 @@ const items=[
       "For routine screening, a laboratory antigen/antibody test is generally appropriate; recent exposure may require repeat testing or NAT under the diagnostic algorithm.",
       "للفحص الروتيني يناسب عادة اختبار المستضد والأجسام المضادة المخبري؛ قد يتطلب التعرض الحديث إعادة الفحص أو اختبار الحمض النووي وفق الخوارزمية."
     ]
+  },
+  {
+    "id": "nf-2387",
+    "number": 2387,
+    "title": "Question 2387",
+    "topic": "community",
+    "question": [
+      "An adult with advanced HIV and a low CD4 count is recovering from a respiratory illness. Which discharge teaching priority addresses immunosuppression?",
+      [
+        "Avoid all contact with family indefinitely",
+        "Stop antiretroviral therapy when symptoms improve",
+        "Delay reporting fever until the next appointment",
+        "Teach infection prevention, medication adherence and when to seek care"
+      ],
+      3,
+      "Advanced immunosuppression increases susceptibility to serious infections."
+    ],
+    "keyIdea": "Infection risk depends on immune status, not HIV diagnosis alone.",
+    "keyIdeaAr": "يعتمد خطر العدوى على الحالة المناعية وليس تشخيص فيروس نقص المناعة وحده.",
+    "rationales": [
+      "Routine social isolation is unnecessary.",
+      "Stopping ART can worsen HIV control.",
+      "Fever may require prompt evaluation.",
+      "Advanced immunosuppression increases susceptibility to serious infections."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 449 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Well-controlled HIV with immune recovery may require different prophylaxis; discharge priorities also depend on current symptoms.",
+      "قد تختلف الوقاية عند ضبط الفيروس وتعافي المناعة؛ وتعتمد أولويات الخروج أيضاً على الأعراض الحالية."
+    ]
+  },
+  {
+    "id": "nf-2388",
+    "number": 2388,
+    "title": "Question 2388",
+    "topic": "community",
+    "question": [
+      "A patient undergoing allogeneic hematopoietic stem cell transplantation is assigned a protective environment. Which instruction is appropriate when the patient needs essential transport?",
+      [
+        "Coordinate transport with the team and follow prescribed protective measures",
+        "Allow anyone with respiratory symptoms to visit",
+        "Keep the door propped open contrary to environmental requirements",
+        "Cancel all essential diagnostic procedures automatically"
+      ],
+      0,
+      "Protective measures reduce environmental exposure during necessary transport."
+    ],
+    "keyIdea": "A protective environment is distinct from transmission-based isolation; severe neutropenia alone does not establish identical requirements for everyone.",
+    "keyIdeaAr": "تختلف البيئة الوقائية عن عزل العدوى؛ لا يعني نقص العدلات الشديد وحده تطبيق المتطلبات نفسها لكل مريض.",
+    "rationales": [
+      "Protective measures reduce environmental exposure during necessary transport.",
+      "Symptomatic visitors may expose the patient to infection.",
+      "The protective environment depends on controlled airflow.",
+      "Necessary care should be coordinated, not automatically cancelled."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 450 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "If the patient also has a transmissible infection, apply the relevant additional precautions with infection-control guidance.",
+      "إذا كان لدى المريض أيضاً عدوى قابلة للانتقال فتطبق الاحتياطات الإضافية المناسبة بتوجيه مكافحة العدوى."
+    ]
+  },
+  {
+    "id": "nf-2389",
+    "number": 2389,
+    "title": "Question 2389",
+    "topic": "community",
+    "question": [
+      "A patient has extensive deep burns and no identified transmissible infection. Which infection-prevention approach is appropriate?",
+      [
+        "Use airborne isolation for every burn patient",
+        "Use standard precautions, aseptic wound care and burn-unit-specific additional precautions when indicated",
+        "Omit hand hygiene because the wounds are not infectious",
+        "Assign isolation based solely on burn depth"
+      ],
+      1,
+      "Loss of the skin barrier increases infection risk; precautions are selected according to clinical risk and policy."
+    ],
+    "keyIdea": "Burn patients may require specialized protective practices, but there is no universal reverse-isolation rule for every deep burn.",
+    "keyIdeaAr": "قد يحتاج مرضى الحروق إجراءات وقائية متخصصة، لكن لا توجد قاعدة عزل عكسي موحدة لكل حرق عميق.",
+    "rationales": [
+      "Burn depth alone does not require airborne isolation.",
+      "Loss of the skin barrier increases infection risk; precautions are selected according to clinical risk and policy.",
+      "Hand hygiene remains essential.",
+      "Transmission risk and clinical setting determine additional precautions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 453 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "Uncontained infected drainage or a transmissible pathogen may require additional transmission-based precautions.",
+      "قد تستدعي المفرزات المصابة غير المحتواة أو العامل الممرض القابل للانتقال احتياطات انتقالية إضافية."
+    ]
+  },
+  {
+    "id": "nf-2390",
+    "number": 2390,
+    "title": "Question 2390",
+    "topic": "community",
+    "question": [
+      "Which statement about SARS-CoV-2 transmission should a nurse correct?",
+      [
+        "Infectious respiratory particles can spread the virus",
+        "Poorly ventilated indoor spaces can increase exposure",
+        "Eating food is a usual primary route of COVID-19 transmission",
+        "People can transmit infection before recognizing symptoms"
+      ],
+      2,
+      "Respiratory exposure is the main route; food consumption is not a usual route."
+    ],
+    "keyIdea": "Respiratory infection prevention focuses on air quality, appropriate masking and reducing exposure.",
+    "keyIdeaAr": "تركز الوقاية من العدوى التنفسية على جودة الهواء والكمامات المناسبة وتقليل التعرض.",
+    "rationales": [
+      "Inhalation of infectious particles is a recognized route.",
+      "Indoor ventilation affects exposure risk.",
+      "Respiratory exposure is the main route; food consumption is not a usual route.",
+      "Transmission can occur before symptoms."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 455 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC COVID-19 prevention",
+        "url": "https://www.cdc.gov/covid/prevention/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/covid/prevention/index.html",
+    "answerDistinction": [
+      "Foodborne gastrointestinal infections have different transmission pathways; diarrhea alone does not identify a foodborne cause.",
+      "للعدوى الهضمية المنقولة بالغذاء طرق انتقال مختلفة؛ الإسهال وحده لا يحدد سبباً غذائياً."
+    ]
+  },
+  {
+    "id": "nf-2391",
+    "number": 2391,
+    "title": "Question 2391",
+    "topic": "community",
+    "question": [
+      "An immunocompromised inpatient has creamy white oral plaques that can be gently wiped away, leaving an erythematous surface. What is the appropriate nursing action?",
+      [
+        "Scrape the mucosa aggressively",
+        "Assume the finding proves bacterial pneumonia",
+        "Start an unprescribed antibiotic",
+        "Assess symptoms and notify the clinician for possible oral candidiasis treatment"
+      ],
+      3,
+      "The appearance suggests oral candidiasis and warrants evaluation for antifungal therapy."
+    ],
+    "keyIdea": "Assess oral discomfort, swallowing, medications and immune status; provide gentle oral care.",
+    "keyIdeaAr": "قيّم ألم الفم والبلع والأدوية والحالة المناعية وقدم عناية فموية لطيفة.",
+    "rationales": [
+      "Aggressive scraping can injure mucosa.",
+      "Oral plaques do not prove pneumonia.",
+      "Antibiotics are not the treatment for Candida and may worsen risk.",
+      "The appearance suggests oral candidiasis and warrants evaluation for antifungal therapy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 457 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Painful swallowing may suggest esophageal involvement and requires further assessment; fixed plaques may have other causes.",
+      "قد يشير ألم البلع إلى إصابة المريء ويحتاج تقييماً إضافياً؛ وقد تكون للويحات الثابتة أسباب أخرى."
+    ]
+  },
+  {
+    "id": "nf-2392",
+    "number": 2392,
+    "title": "Question 2392",
+    "topic": "community",
+    "question": [
+      "A public health nurse supervises prescribed doses of tuberculosis treatment and checks tolerance. Which adherence strategy is being used?",
+      [
+        "Directly observed therapy (DOT)",
+        "Passive case detection only",
+        "Unsupervised antibiotic switching",
+        "Contact tracing alone"
+      ],
+      0,
+      "DOT involves observation of medication administration and support for adherence."
+    ],
+    "keyIdea": "Adherence support and effective multidrug regimens help reduce treatment failure and acquired resistance.",
+    "keyIdeaAr": "يساعد دعم الالتزام والنظم العلاجية الفعالة متعددة الأدوية على تقليل فشل العلاج والمقاومة المكتسبة.",
+    "rationales": [
+      "DOT involves observation of medication administration and support for adherence.",
+      "Case detection identifies cases rather than observing treatment.",
+      "Unplanned switching can undermine treatment.",
+      "Contact tracing identifies exposed people."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 458 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC directly observed therapy",
+        "url": "https://www.cdc.gov/tb/webcourses/TB101/page16489.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/webcourses/TB101/page16489.html",
+    "answerDistinction": [
+      "Video DOT may be suitable; the drug regimen and duration depend on susceptibility and clinical circumstances.",
+      "قد تناسب المراقبة بالفيديو؛ ويعتمد النظام والمدة على الحساسية والظروف السريرية."
+    ]
+  },
+  {
+    "id": "nf-2393",
+    "number": 2393,
+    "title": "Question 2393",
+    "topic": "community",
+    "question": [
+      "A patient has a positive nucleic acid amplification test for genital Chlamydia trachomatis but denies any symptoms. How should this finding be interpreted?",
+      [
+        "No infection because there are no symptoms",
+        "An asymptomatic infection that still requires appropriate treatment and partner management",
+        "Immunity against future infection",
+        "A noninfectious allergy"
+      ],
+      1,
+      "Chlamydial infection frequently occurs without symptoms and can still cause complications or transmission."
+    ],
+    "keyIdea": "Subclinical infection can still be contagious and requires clinical follow-up.",
+    "keyIdeaAr": "قد تكون العدوى تحت السريرية معدية وتحتاج متابعة سريرية.",
+    "rationales": [
+      "Absence of symptoms does not exclude infection.",
+      "Chlamydial infection frequently occurs without symptoms and can still cause complications or transmission.",
+      "Infection does not confer reliable future immunity.",
+      "A positive organism-specific test is not an allergy diagnosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 460 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC chlamydial infections",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+      }
+    ],
+    "reference": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+    "answerDistinction": [
+      "Pregnancy, suspected pelvic inflammatory disease or alternative diagnoses change treatment and evaluation.",
+      "يغير الحمل أو اشتباه التهاب الحوض أو التشخيصات البديلة العلاج والتقييم."
+    ]
+  },
+  {
+    "id": "nf-2394",
+    "number": 2394,
+    "title": "Question 2394",
+    "topic": "community",
+    "question": [
+      "Which epidemiological term describes a microorganism's ability to establish infection in a susceptible host after exposure?",
+      [
+        "Virulence",
+        "Pathogenicity",
+        "Infectivity",
+        "Incubation period"
+      ],
+      2,
+      "Infectivity concerns establishment of infection."
+    ],
+    "keyIdea": "Infectivity is not synonymous with the speed of spread through a population.",
+    "keyIdeaAr": "القابلية لإحداث العدوى ليست مرادفاً لسرعة الانتشار في السكان.",
+    "rationales": [
+      "Virulence concerns severity of disease.",
+      "Pathogenicity concerns the ability to cause clinical disease.",
+      "Infectivity concerns establishment of infection.",
+      "Incubation is the interval from infection to symptoms."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 461 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If asked about ease of person-to-person spread, transmissibility is the more precise term; severity relates to virulence.",
+      "إذا سُئلت عن سهولة الانتقال بين الأشخاص فالقابلية للانتقال أدق؛ أما الشدة فترتبط بالضراوة."
+    ]
+  },
+  {
+    "id": "nf-2395",
+    "number": 2395,
+    "title": "Question 2395",
+    "topic": "community",
+    "question": [
+      "An infant has confirmed perinatally acquired HIV infection. Which nursing action best supports ongoing care?",
+      [
+        "Record the result without arranging follow-up",
+        "Delay all HIV care until school age",
+        "Disclose the diagnosis publicly",
+        "Document accurately and coordinate urgent pediatric HIV specialist care and treatment follow-up"
+      ],
+      3,
+      "Confirmed pediatric HIV needs prompt linkage to specialist treatment and ongoing monitoring."
+    ],
+    "keyIdea": "Infants require age-appropriate virologic diagnosis and prompt specialist-directed ART.",
+    "keyIdeaAr": "يحتاج الرضع تشخيصاً فيروسياً مناسباً للعمر وعلاجاً سريعاً بإشراف متخصص.",
+    "rationales": [
+      "Documentation alone is insufficient.",
+      "Delaying care can cause harm.",
+      "Confidentiality must be protected.",
+      "Confirmed pediatric HIV needs prompt linkage to specialist treatment and ongoing monitoring."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 462 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH pediatric HIV guidelines",
+        "url": "https://clinicalinfo.hiv.gov/en/guidelines/pediatric-arv"
+      }
+    ],
+    "reference": "https://clinicalinfo.hiv.gov/en/guidelines/pediatric-arv",
+    "answerDistinction": [
+      "An exposed infant without confirmed infection needs the appropriate testing and prophylaxis plan rather than being labelled infected.",
+      "يحتاج الرضيع المتعرض دون عدوى مؤكدة خطة الفحوص والوقاية المناسبة بدلاً من اعتباره مصاباً."
+    ]
+  },
+  {
+    "id": "nf-2396",
+    "number": 2396,
+    "title": "Question 2396",
+    "topic": "community",
+    "question": [
+      "A patient with infectious pulmonary tuberculosis asks how to handle used tissues after coughing. What should the nurse teach?",
+      [
+        "Discard them in the designated waste receptacle and perform hand hygiene while following airborne-control instructions",
+        "Leave used tissues on shared surfaces",
+        "Reuse contaminated tissues among patients",
+        "Rely on tissue disposal instead of respiratory precautions"
+      ],
+      0,
+      "Safe disposal and hand hygiene support respiratory hygiene."
+    ],
+    "keyIdea": "Pulmonary TB spreads primarily through airborne particles, not ordinary surface contact.",
+    "keyIdeaAr": "ينتقل السل الرئوي أساساً عبر الجسيمات المحمولة جواً وليس ملامسة الأسطح المعتادة.",
+    "rationales": [
+      "Safe disposal and hand hygiene support respiratory hygiene.",
+      "Shared surfaces should not be contaminated.",
+      "Sharing tissues is inappropriate.",
+      "TB requires airborne-control measures beyond disposal."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 465 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "Latent TB infection is not contagious and does not require airborne isolation solely for latent infection.",
+      "عدوى السل الكامنة غير معدية ولا تستلزم عزلاً هوائياً بسببها وحدها."
+    ]
+  },
+  {
+    "id": "nf-2397",
+    "number": 2397,
+    "title": "Question 2397",
+    "topic": "community",
+    "question": [
+      "During orientation a nurse asks what should be placed into the designated yellow clinical waste container. What is the best response?",
+      [
+        "All household waste in every country",
+        "Use it for the waste category specified by local segregation policy and its label",
+        "Loose needles regardless of container design",
+        "Any medication regardless of waste classification"
+      ],
+      1,
+      "Waste colour codes are governed by local rules and container labels."
+    ],
+    "keyIdea": "Follow facility and jurisdiction-specific waste segregation requirements.",
+    "keyIdeaAr": "اتبع متطلبات فرز النفايات الخاصة بالمنشأة والجهة التنظيمية.",
+    "rationales": [
+      "Colour coding is not universal.",
+      "Waste colour codes are governed by local rules and container labels.",
+      "Sharps need a puncture-resistant approved container.",
+      "Medicines may need separate pharmaceutical waste handling."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 466 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Sharps require an approved sharps container even if another clinical waste bag has the same colour.",
+      "تحتاج الأدوات الحادة حاوية معتمدة حتى إذا كان لكيس نفايات آخر اللون نفسه."
+    ]
+  },
+  {
+    "id": "nf-2398",
+    "number": 2398,
+    "title": "Question 2398",
+    "topic": "community",
+    "question": [
+      "A family is caring for a person with hepatitis A at home. Which measure most directly reduces fecal-oral transmission?",
+      [
+        "Wear an N95 mask at all times at home",
+        "Avoid handwashing if separate plates are used",
+        "Wash hands with soap and water after toileting and before handling food",
+        "Share food prepared without hand hygiene"
+      ],
+      2,
+      "Handwashing reduces transfer of virus from contaminated hands to the mouth or food."
+    ],
+    "keyIdea": "Hepatitis A spreads mainly by the fecal-oral route; assess household contacts for timely postexposure prevention.",
+    "keyIdeaAr": "ينتقل التهاب الكبد أ أساساً بالطريق البرازي الفموي؛ قيّم المخالطين للوقاية المناسبة بعد التعرض.",
+    "rationales": [
+      "Hepatitis A is not routinely airborne.",
+      "Separate plates do not replace hand hygiene.",
+      "Handwashing reduces transfer of virus from contaminated hands to the mouth or food.",
+      "Poor food hygiene increases exposure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 469 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC hepatitis A prevention",
+        "url": "https://www.cdc.gov/hepatitis-a/prevention/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hepatitis-a/prevention/index.html",
+    "answerDistinction": [
+      "Hepatitis B and C prevention instead focuses especially on blood and relevant body-fluid exposure.",
+      "تركز الوقاية من التهاب الكبد ب وج خاصة على التعرض للدم وسوائل الجسم المعنية."
+    ]
+  },
+  {
+    "id": "nf-2399",
+    "number": 2399,
+    "title": "Question 2399",
+    "topic": "community",
+    "question": [
+      "A colleague is about to enter a room requiring transmission-based precautions without the posted PPE. What should the observing nurse do?",
+      [
+        "Ignore the breach until the next monthly meeting",
+        "Enter without PPE to demonstrate confidence",
+        "Remove the isolation sign",
+        "Promptly stop the unsafe entry and help the colleague use the required PPE"
+      ],
+      3,
+      "Immediate intervention reduces exposure risk."
+    ],
+    "keyIdea": "Safety concerns should be raised respectfully and addressed immediately.",
+    "keyIdeaAr": "يجب طرح مخاوف السلامة باحترام ومعالجتها فوراً.",
+    "rationales": [
+      "Waiting allows preventable exposure.",
+      "Entering without PPE compounds the risk.",
+      "Removing signage does not change the patient's precautions.",
+      "Immediate intervention reduces exposure risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 470 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "If exposure already occurred, follow the facility's exposure assessment and reporting procedure.",
+      "إذا وقع التعرض بالفعل فاتبع إجراءات تقييم التعرض والإبلاغ في المنشأة."
+    ]
+  },
+  {
+    "id": "nf-2400",
+    "number": 2400,
+    "title": "Question 2400",
+    "topic": "community",
+    "question": [
+      "Which structures provide the body's initial physical barrier to microorganisms?",
+      [
+        "Intact skin and mucous membranes",
+        "Memory B cells alone",
+        "Circulating antibodies alone",
+        "Bone marrow alone"
+      ],
+      0,
+      "Skin and mucosal barriers limit microbial entry."
+    ],
+    "keyIdea": "Physical and chemical barriers are part of innate immunity.",
+    "keyIdeaAr": "الحواجز الفيزيائية والكيميائية جزء من المناعة الفطرية.",
+    "rationales": [
+      "Skin and mucosal barriers limit microbial entry.",
+      "Memory B cells are part of adaptive immunity.",
+      "Antibodies are not the main physical barrier.",
+      "Bone marrow produces blood cells rather than covering external surfaces."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 471 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If barriers are breached, innate cellular responses and adaptive responses contribute to defense.",
+      "عند اختراق الحواجز تساهم الاستجابات الخلوية الفطرية والتكيفية في الدفاع."
+    ]
+  },
+  {
+    "id": "nf-2401",
+    "number": 2401,
+    "title": "Question 2401",
+    "topic": "community",
+    "question": [
+      "A patient meets criteria for suspected Ebola virus disease after a relevant exposure and compatible illness. Which nursing action is appropriate?",
+      [
+        "Use routine precautions alone without assessment",
+        "Immediately isolate, notify infection prevention and use the designated high-risk pathogen protocol",
+        "Transport the patient through public areas without coordination",
+        "Wait for confirmatory testing before initiating precautions"
+      ],
+      1,
+      "Suspected Ebola requires prompt coordinated precautions and notification."
+    ],
+    "keyIdea": "Ebola transmission involves contact with infectious body fluids; trained PPE use and supervised procedures are essential.",
+    "keyIdeaAr": "ينتقل الإيبولا عبر ملامسة سوائل الجسم المعدية؛ استخدام معدات الوقاية بتدريب وإشراف ضروري.",
+    "rationales": [
+      "Routine precautions alone may be insufficient.",
+      "Suspected Ebola requires prompt coordinated precautions and notification.",
+      "Uncoordinated transport risks exposures.",
+      "Precautions should not await confirmation when suspicion is credible."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 473 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC Ebola infection control",
+        "url": "https://www.cdc.gov/ebola/hcp/infection-control/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/ebola/hcp/infection-control/index.html",
+    "answerDistinction": [
+      "For routine respiratory infections use pathogen-specific guidance rather than automatically using the Ebola protocol.",
+      "للعدوى التنفسية المعتادة اتبع الإرشادات الخاصة بالممرض بدلاً من تطبيق بروتوكول الإيبولا تلقائياً."
+    ]
+  },
+  {
+    "id": "nf-2402",
+    "number": 2402,
+    "title": "Question 2402",
+    "topic": "community",
+    "question": [
+      "A unit audit finds repeated poor hand-hygiene compliance. Which improvement strategy is most appropriate?",
+      [
+        "Provide a single lecture and never reassess",
+        "Remove alcohol-based hand rub from care areas",
+        "Combine accessible supplies, education, observation and timely feedback",
+        "Punish staff without investigating barriers"
+      ],
+      2,
+      "Multimodal improvement addresses knowledge, access and performance."
+    ],
+    "keyIdea": "Use repeated measurement and feedback to improve reliable hand hygiene.",
+    "keyIdeaAr": "استخدم القياس المتكرر والتغذية الراجعة لتحسين الالتزام بنظافة اليدين.",
+    "rationales": [
+      "One lecture alone does not establish sustained change.",
+      "Removing supplies creates a barrier.",
+      "Multimodal improvement addresses knowledge, access and performance.",
+      "Punishment alone misses system causes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 474 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC hand hygiene in healthcare",
+        "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+    "answerDistinction": [
+      "When hands are visibly soiled, use soap and water; follow additional organism-specific guidance.",
+      "عند اتساخ اليدين ظاهرياً استخدم الماء والصابون واتبع الإرشادات الإضافية الخاصة بالممرض."
+    ]
+  },
+  {
+    "id": "nf-2403",
+    "number": 2403,
+    "title": "Question 2403",
+    "topic": "community",
+    "question": [
+      "A nurse sees used needles being placed in ordinary waste. What is the safest immediate action?",
+      [
+        "Reach into the waste bag with bare hands",
+        "Recap every discarded needle by hand",
+        "Ignore the hazard if nobody is injured",
+        "Stop unsafe disposal, secure the area and arrange approved sharps handling and reporting"
+      ],
+      3,
+      "Immediate hazard control prevents needlestick injuries."
+    ],
+    "keyIdea": "Use puncture-resistant sharps containers at the point of use and follow incident procedures.",
+    "keyIdeaAr": "استخدم حاويات مقاومة للثقب عند نقطة الاستخدام واتبع إجراءات الحوادث.",
+    "rationales": [
+      "Retrieving sharps manually can cause injury.",
+      "Recapping introduces injury risk.",
+      "A near miss still requires action under policy.",
+      "Immediate hazard control prevents needlestick injuries."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 475 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "After a needlestick, wash the area and obtain urgent occupational exposure evaluation.",
+      "بعد وخز الإبرة اغسل الموضع واطلب تقييماً عاجلاً للتعرض المهني."
+    ]
+  },
+  {
+    "id": "nf-2404",
+    "number": 2404,
+    "title": "Question 2404",
+    "topic": "community",
+    "question": [
+      "Why does a hospital conduct systematic healthcare-associated infection surveillance?",
+      [
+        "To detect trends and target prevention and quality improvement",
+        "To replace clinical diagnosis",
+        "To guarantee no infection can ever occur",
+        "To collect data without reviewing results"
+      ],
+      0,
+      "Surveillance identifies patterns that guide prevention and evaluation."
+    ],
+    "keyIdea": "Standardized case definitions and denominators help compare trends over time.",
+    "keyIdeaAr": "تساعد تعريفات الحالات والمقامات الموحدة على مقارنة الاتجاهات مع الوقت.",
+    "rationales": [
+      "Surveillance identifies patterns that guide prevention and evaluation.",
+      "Surveillance definitions do not replace clinical assessment.",
+      "No surveillance system guarantees zero infections.",
+      "Data should inform action."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 476 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC NHSN surveillance",
+        "url": "https://www.cdc.gov/nhsn/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/nhsn/index.html",
+    "answerDistinction": [
+      "A suspected outbreak requires prompt investigation even before routine surveillance reports are finalized.",
+      "يتطلب الاشتباه بتفشٍ تحقيقاً سريعاً حتى قبل اكتمال تقارير الترصد الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2405",
+    "number": 2405,
+    "title": "Question 2405",
+    "topic": "community",
+    "question": [
+      "Which nursing practice reduces the risk of microorganisms entering a central venous catheter through its access hub?",
+      [
+        "Touch the disinfected hub with unclean hands",
+        "Disinfect the hub appropriately before each access and use aseptic technique",
+        "Access the line unnecessarily",
+        "Reuse contaminated connectors"
+      ],
+      1,
+      "Hub disinfection and aseptic access reduce contamination."
+    ],
+    "keyIdea": "Central line infection has multiple pathways, including skin and hub contamination; blood sampling frequency alone is not a universal cause.",
+    "keyIdeaAr": "لعدوى القسطرة المركزية طرق متعددة منها تلوث الجلد والوصلة؛ تكرار سحب الدم وحده ليس سبباً عاماً.",
+    "rationales": [
+      "Touching can recontaminate the hub.",
+      "Hub disinfection and aseptic access reduce contamination.",
+      "Unnecessary access adds opportunities for contamination.",
+      "Contaminated connectors introduce organisms."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 477 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC catheter infection prevention",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+    "answerDistinction": [
+      "Insertion-site care, maximal sterile barriers during insertion and prompt removal of unnecessary lines also reduce risk.",
+      "تقلل رعاية موضع الإدخال والحواجز المعقمة القصوى عند الإدخال والإزالة السريعة للخطوط غير اللازمة الخطر أيضاً."
+    ]
+  },
+  {
+    "id": "nf-2406",
+    "number": 2406,
+    "title": "Question 2406",
+    "topic": "community",
+    "question": [
+      "A patient presents with fever, neck stiffness and a petechial rash; meningococcal disease is suspected. Which precautions should the nurse initiate while urgent evaluation proceeds?",
+      [
+        "Standard precautions alone",
+        "Contact precautions alone",
+        "Standard plus droplet precautions",
+        "Protective environment alone"
+      ],
+      2,
+      "Suspected meningococcal disease requires droplet precautions in addition to standard precautions."
+    ],
+    "keyIdea": "Precautions depend on the suspected organism; meningococcal disease needs rapid treatment and escalation.",
+    "keyIdeaAr": "تعتمد الاحتياطات على الممرض المشتبه به؛ يحتاج المرض السحائي علاجاً وتصعيداً سريعاً.",
+    "rationales": [
+      "Standard precautions alone are insufficient.",
+      "Contact precautions alone do not address droplets.",
+      "Suspected meningococcal disease requires droplet precautions in addition to standard precautions.",
+      "A protective environment protects selected immunocompromised patients."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 478 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "For meningococcal disease droplet precautions continue until 24 hours of effective therapy; other meningitis etiologies may differ.",
+      "تستمر احتياطات الرذاذ في المرض السحائي حتى 24 ساعة من العلاج الفعال؛ وقد تختلف أسباب التهاب السحايا الأخرى."
+    ]
+  },
+  {
+    "id": "nf-2407",
+    "number": 2407,
+    "title": "Question 2407",
+    "topic": "community",
+    "question": [
+      "A child is receiving treatment for impetigo. Which home instruction helps reduce spread to other people?",
+      [
+        "Share towels to build immunity",
+        "Scratch and remove crusts forcefully",
+        "Stop treatment as soon as the first lesion improves",
+        "Perform hand hygiene, cover lesions as directed and avoid sharing towels"
+      ],
+      3,
+      "Hygiene and limiting contact with lesion drainage reduce spread."
+    ],
+    "keyIdea": "Impetigo is contagious through direct contact and contaminated items.",
+    "keyIdeaAr": "القوباء معدية عبر التلامس المباشر والأغراض الملوثة.",
+    "rationales": [
+      "Shared personal items may transmit organisms.",
+      "Scratching can spread infection and injure skin.",
+      "Treatment should follow the prescribed course.",
+      "Hygiene and limiting contact with lesion drainage reduce spread."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 479 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC clinical guidance for impetigo",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html",
+    "answerDistinction": [
+      "Follow school or childcare return guidance and reassess if infection spreads or systemic symptoms develop.",
+      "اتبع إرشادات العودة للمدرسة أو الحضانة وأعد التقييم إذا انتشرت العدوى أو ظهرت أعراض عامة."
+    ]
+  },
+  {
+    "id": "nf-2408",
+    "number": 2408,
+    "title": "Question 2408",
+    "topic": "community",
+    "question": [
+      "A postoperative patient develops fever and purulent wound drainage suggestive of a healthcare-associated infection. What should the nurse do?",
+      [
+        "Assess the patient, promptly escalate findings and document according to surveillance and clinical policy",
+        "Wait until discharge to document symptoms",
+        "Label the infection confirmed without evaluation",
+        "Stop all infection-control measures"
+      ],
+      0,
+      "Prompt assessment and communication support diagnosis and treatment."
+    ],
+    "keyIdea": "Report suspected infections using the appropriate clinical and infection-control pathways.",
+    "keyIdeaAr": "أبلغ عن العدوى المشتبه بها عبر المسارات السريرية ومسارات مكافحة العدوى المناسبة.",
+    "rationales": [
+      "Prompt assessment and communication support diagnosis and treatment.",
+      "Delay can harm the patient.",
+      "Clinical confirmation requires appropriate evaluation.",
+      "Infection prevention remains necessary."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 482 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC NHSN surveillance",
+        "url": "https://www.cdc.gov/nhsn/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/nhsn/index.html",
+    "answerDistinction": [
+      "If the patient shows shock or suspected sepsis, activate the urgent escalation pathway immediately.",
+      "إذا ظهرت صدمة أو اشتباه إنتان ففعّل مسار التصعيد العاجل فوراً."
+    ]
+  },
+  {
+    "id": "nf-2409",
+    "number": 2409,
+    "title": "Question 2409",
+    "topic": "community",
+    "question": [
+      "A surgical wound culture grows Escherichia coli. Which interpretation is most accurate?",
+      [
+        "The culture proves a particular staff member contaminated the wound",
+        "E. coli is commonly found in the intestinal tract, but the culture alone does not prove the contamination route",
+        "E. coli is always transmitted through the air",
+        "A positive culture establishes infection severity without assessment"
+      ],
+      1,
+      "Enteric flora are a possible source, but the route needs investigation."
+    ],
+    "keyIdea": "Distinguish a possible reservoir from a proven transmission event.",
+    "keyIdeaAr": "فرّق بين المستودع المحتمل وحدث الانتقال المثبت.",
+    "rationales": [
+      "A culture cannot identify individual fault by itself.",
+      "Enteric flora are a possible source, but the route needs investigation.",
+      "E. coli is not routinely airborne.",
+      "Clinical signs determine the significance and severity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 483 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "After gastrointestinal surgery endogenous contamination is plausible; clinical findings and investigation are needed.",
+      "بعد جراحة الجهاز الهضمي يكون التلوث من الفلورا الذاتية محتملاً؛ يلزم التقييم والتحقيق."
+    ]
+  },
+  {
+    "id": "nf-2410",
+    "number": 2410,
+    "title": "Question 2410",
+    "topic": "community",
+    "question": [
+      "Which interval is called the incubation period of an infectious disease?",
+      [
+        "The interval from recovery to discharge",
+        "The duration of antibiotic treatment only",
+        "The interval between acquisition of infection and onset of symptoms",
+        "The time from first symptom to recovery"
+      ],
+      2,
+      "Incubation describes time from infection to symptomatic illness."
+    ],
+    "keyIdea": "Incubation varies by pathogen, exposure and host factors.",
+    "keyIdeaAr": "تختلف فترة الحضانة باختلاف الممرض والتعرض وعوامل المضيف.",
+    "rationales": [
+      "Discharge timing is unrelated to incubation.",
+      "Treatment duration is a separate concept.",
+      "Incubation describes time from infection to symptomatic illness.",
+      "Symptom duration is not the incubation period."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 484 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "The latent period in transmission epidemiology refers to time until infectiousness, which may differ from symptom onset.",
+      "تشير الفترة الكامنة في وبائيات الانتقال إلى الزمن حتى القدرة على نقل العدوى وقد تختلف عن بدء الأعراض."
+    ]
+  },
+  {
+    "id": "nf-2411",
+    "number": 2411,
+    "title": "Question 2411",
+    "topic": "community",
+    "question": [
+      "A nurse manager observes a sustained increase in the unit's healthcare-associated infection rate. Which first quality-improvement action is appropriate alongside immediate safety measures?",
+      [
+        "Assume every case has the same cause",
+        "Hide the increased rate",
+        "Change all antibiotics without a clinical review",
+        "Validate the surveillance data and investigate possible contributing factors with infection prevention"
+      ],
+      3,
+      "Validation and investigation identify whether a true increase exists and guide interventions."
+    ],
+    "keyIdea": "Use standardized definitions, rates and process review to identify system gaps.",
+    "keyIdeaAr": "استخدم التعريفات والمعدلات الموحدة ومراجعة العمليات لتحديد ثغرات النظام.",
+    "rationales": [
+      "Causes may differ between cases.",
+      "Hiding data undermines safety.",
+      "Antibiotic changes require clinical justification.",
+      "Validation and investigation identify whether a true increase exists and guide interventions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 485 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC NHSN surveillance",
+        "url": "https://www.cdc.gov/nhsn/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/nhsn/index.html",
+    "answerDistinction": [
+      "An immediate outbreak hazard requires prompt containment measures while investigation proceeds.",
+      "يتطلب خطر التفشي الفوري إجراءات احتواء سريعة بالتوازي مع التحقيق."
+    ]
+  },
+  {
+    "id": "nf-2412",
+    "number": 2412,
+    "title": "Question 2412",
+    "topic": "community",
+    "question": [
+      "Before donning sterile gloves for an operative procedure, which preparation should the surgical team member perform?",
+      [
+        "Surgical hand antisepsis according to the approved product and protocol",
+        "Put sterile gloves on visibly dirty hands",
+        "Use a towel shared by the whole team",
+        "Skip hand preparation because gloves are sterile"
+      ],
+      0,
+      "Surgical hand antisepsis reduces microorganisms before sterile gloving."
+    ],
+    "keyIdea": "Surgical hand preparation differs from routine hand hygiene before nonoperative tasks.",
+    "keyIdeaAr": "يختلف تحضير اليدين الجراحي عن نظافة اليدين الروتينية قبل المهام غير الجراحية.",
+    "rationales": [
+      "Surgical hand antisepsis reduces microorganisms before sterile gloving.",
+      "Visible contamination must be addressed.",
+      "Shared towels may contaminate hands.",
+      "Gloves do not replace hand preparation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 486 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC hand hygiene in healthcare",
+        "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+    "answerDistinction": [
+      "For routine clean care use the relevant hand-hygiene procedure; sterile gloves do not always require a full surgical scrub.",
+      "للرعاية النظيفة الروتينية اتبع إجراء نظافة اليدين المناسب؛ ليست كل قفازات معقمة بحاجة لغسل جراحي كامل."
+    ]
+  },
+  {
+    "id": "nf-2413",
+    "number": 2413,
+    "title": "Question 2413",
+    "topic": "community",
+    "question": [
+      "A patient with active pulmonary TB asks how to reduce transmission throughout treatment. Which instruction is most appropriate?",
+      [
+        "Stop drugs once coughing improves",
+        "Take the complete prescribed effective regimen and follow public health isolation and respiratory guidance",
+        "Share medications with household contacts",
+        "Assume a single dose immediately ends infectiousness"
+      ],
+      1,
+      "Effective treatment and public health precautions reduce transmission and treatment failure."
+    ],
+    "keyIdea": "TB therapy requires adherence and assessment of response and infectiousness.",
+    "keyIdeaAr": "يتطلب علاج السل الالتزام وتقييم الاستجابة والقدرة على نقل العدوى.",
+    "rationales": [
+      "Symptoms may improve before cure.",
+      "Effective treatment and public health precautions reduce transmission and treatment failure.",
+      "Contacts need individual evaluation.",
+      "Infectiousness does not universally end after one dose."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 489 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC directly observed therapy",
+        "url": "https://www.cdc.gov/tb/webcourses/TB101/page16489.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/webcourses/TB101/page16489.html",
+    "answerDistinction": [
+      "Latent TB treatment prevents future disease but latent infection itself is not contagious.",
+      "يقي علاج السل الكامن من المرض المستقبلي لكن العدوى الكامنة نفسها غير معدية."
+    ]
+  },
+  {
+    "id": "nf-2414",
+    "number": 2414,
+    "title": "Question 2414",
+    "topic": "community",
+    "question": [
+      "Which technique is recommended when inserting an indwelling urinary catheter in an acute-care hospital?",
+      [
+        "Clean nonsterile insertion using shared supplies",
+        "Insert without hand hygiene",
+        "Aseptic insertion using sterile equipment",
+        "Reuse a single-use catheter"
+      ],
+      2,
+      "Aseptic insertion with sterile equipment reduces introduction of pathogens."
+    ],
+    "keyIdea": "Acute-care indwelling catheter insertion requires appropriate aseptic technique.",
+    "keyIdeaAr": "يتطلب إدخال القسطرة البولية الدائمة في الرعاية الحادة تقنية لا تلوث مناسبة.",
+    "rationales": [
+      "Shared nonsterile supplies increase risk.",
+      "Hand hygiene is necessary.",
+      "Aseptic insertion with sterile equipment reduces introduction of pathogens.",
+      "Single-use catheters must not be reused."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 492 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC CAUTI prevention recommendations",
+        "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+    "answerDistinction": [
+      "Clean technique can be acceptable for chronic intermittent catheterization in nonacute settings; this differs from acute-care indwelling insertion.",
+      "قد تقبل التقنية النظيفة للقسطرة المتقطعة المزمنة خارج الرعاية الحادة؛ وهذا يختلف عن إدخال القسطرة الدائمة في المستشفى."
+    ]
+  },
+  {
+    "id": "nf-2415",
+    "number": 2415,
+    "title": "Question 2415",
+    "topic": "community",
+    "question": [
+      "A patient with latent drug-susceptible TB infection is eligible for a short rifamycin-based regimen. What duration range is commonly preferred by CDC?",
+      [
+        "One day for every patient",
+        "Exactly two weeks for all regimens",
+        "Lifelong antibiotics for all patients",
+        "Three or four months, depending on the regimen"
+      ],
+      3,
+      "CDC preferentially recommends eligible three- or four-month rifamycin-based regimens."
+    ],
+    "keyIdea": "Duration depends on regimen, eligibility, interactions and susceptibility; active TB must be excluded first.",
+    "keyIdeaAr": "تعتمد المدة على النظام والأهلية والتداخلات والحساسية؛ يجب استبعاد السل النشط أولاً.",
+    "rationales": [
+      "One day is insufficient.",
+      "Two weeks is not a standard regimen.",
+      "Lifelong treatment is not routine.",
+      "CDC preferentially recommends eligible three- or four-month rifamycin-based regimens."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 494 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC latent TB treatment",
+        "url": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html",
+    "answerDistinction": [
+      "Six- or nine-month isoniazid regimens remain alternatives when short courses are unsuitable.",
+      "تبقى نظم الإيزونيازيد لمدة ستة أو تسعة أشهر بدائل عند عدم مناسبة النظم القصيرة."
+    ]
+  },
+  {
+    "id": "nf-2416",
+    "number": 2416,
+    "title": "Question 2416",
+    "topic": "community",
+    "question": [
+      "While cleaning a surgical wound with an antiseptic, a nurse notices new localized redness and burning. What should the nurse do?",
+      [
+        "Stop the suspected irritant, assess the reaction and communicate significant findings",
+        "Apply more antiseptic despite worsening symptoms",
+        "Ignore the reaction until the next day",
+        "Assume every redness is a bacterial infection"
+      ],
+      0,
+      "Stopping exposure and assessing helps distinguish irritation, allergy and other causes."
+    ],
+    "keyIdea": "Use only wound-care products appropriate to the wound and ordered plan.",
+    "keyIdeaAr": "استخدم منتجات العناية المناسبة للجرح والخطة الموصوفة فقط.",
+    "rationales": [
+      "Stopping exposure and assessing helps distinguish irritation, allergy and other causes.",
+      "Continued exposure may worsen the reaction.",
+      "New symptoms need assessment.",
+      "Redness alone does not establish infection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 495 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Wheezing, hypotension or widespread urticaria after exposure suggests a severe allergic reaction requiring emergency action.",
+      "الأزيز أو هبوط الضغط أو الشرى المنتشر بعد التعرض يرجح تفاعلاً تحسسياً شديداً يتطلب تدخلاً طارئاً."
+    ]
+  },
+  {
+    "id": "nf-2417",
+    "number": 2417,
+    "title": "Question 2417",
+    "topic": "community",
+    "question": [
+      "A patient asks how soon a standard HIV antibody-only test usually detects infection after exposure in the absence of antiretroviral medications. What is the CDC's typical window range?",
+      [
+        "Immediately after exposure",
+        "23–90 days",
+        "Exactly 48 hours",
+        "Always more than one year"
+      ],
+      1,
+      "Antibody tests typically have a 23–90 day detection window."
+    ],
+    "keyIdea": "The window depends on test type and antiretroviral exposure; a negative result during the window may require repeat testing.",
+    "keyIdeaAr": "تعتمد فترة النافذة على نوع الفحص والتعرض لمضادات الفيروسات؛ قد تتطلب النتيجة السلبية خلالها إعادة الفحص.",
+    "rationales": [
+      "Antibody production is not immediate.",
+      "Antibody tests typically have a 23–90 day detection window.",
+      "Two days is too early for a reliable antibody test.",
+      "Most infections are detectable much earlier than one year."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 498 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC HIV testing",
+        "url": "https://www.cdc.gov/hiv/testing/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hiv/testing/index.html",
+    "answerDistinction": [
+      "Laboratory antigen/antibody tests and nucleic acid tests can detect infection earlier; recent high-risk exposure warrants urgent PEP evaluation.",
+      "يمكن لفحوص المستضد والأجسام المضادة المخبرية وفحوص الحمض النووي الكشف مبكراً؛ التعرض الحديث عالي الخطورة يستدعي تقييم الوقاية العاجلة."
+    ]
+  },
+  {
+    "id": "nf-2418",
+    "number": 2418,
+    "title": "Question 2418",
+    "topic": "community",
+    "question": [
+      "A hospitalized patient with a draining MRSA wound requires essential imaging. Which transport preparation is appropriate under contact precautions?",
+      [
+        "Leave the wound exposed during transport",
+        "Wear contaminated gloves while touching public surfaces",
+        "Contain wound drainage, use required precautions and notify the receiving department",
+        "Cancel every necessary imaging procedure"
+      ],
+      2,
+      "Containing drainage and communicating precautions reduce exposure during essential transport."
+    ],
+    "keyIdea": "Use appropriate PPE for direct care and remove contaminated PPE before moving through public areas according to policy.",
+    "keyIdeaAr": "استخدم معدات الوقاية المناسبة للرعاية المباشرة وانزع الملوثة قبل المرور بالمناطق العامة حسب السياسة.",
+    "rationales": [
+      "Exposed drainage can contaminate surfaces.",
+      "Contaminated gloves can spread organisms.",
+      "Containing drainage and communicating precautions reduce exposure during essential transport.",
+      "Essential transport may proceed with safeguards."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 499 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "Uncontained drainage may require additional planning; airborne pathogens require different respiratory controls.",
+      "قد تحتاج المفرزات غير المحتواة تخطيطاً إضافياً؛ وتتطلب الممرضات الهوائية ضوابط تنفسية مختلفة."
+    ]
+  },
+  {
+    "id": "nf-2419",
+    "number": 2419,
+    "title": "Question 2419",
+    "topic": "community",
+    "question": [
+      "An immunocompetent child is hospitalized with typical vesicular chickenpox. When can airborne and contact precautions usually be discontinued?",
+      [
+        "Exactly six days after the first blister regardless of lesions",
+        "As soon as the fever resolves",
+        "After one dose of antiviral medication",
+        "When all lesions are dry and crusted"
+      ],
+      3,
+      "Typical varicella lesions remain infectious until dry and crusted."
+    ],
+    "keyIdea": "Varicella requires airborne and contact precautions in healthcare for the indicated infectious period.",
+    "keyIdeaAr": "يتطلب جدري الماء احتياطات هوائية وتلامسية في الرعاية الصحية خلال فترة العدوى المحددة.",
+    "rationales": [
+      "A fixed day count may be inaccurate.",
+      "Fever resolution does not establish noninfectiousness.",
+      "One dose does not establish clearance.",
+      "Typical varicella lesions remain infectious until dry and crusted."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 508 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "In vaccinated cases without crusting lesions, criteria may differ; follow infection-prevention guidance.",
+      "في الحالات الملقحة دون آفات تتقشر قد تختلف المعايير؛ اتبع إرشادات مكافحة العدوى."
+    ]
+  },
+  {
+    "id": "nf-2420",
+    "number": 2420,
+    "title": "Question 2420",
+    "topic": "community",
+    "question": [
+      "An otherwise immunocompetent child has confirmed measles. According to CDC healthcare guidance, how long should airborne precautions generally continue after rash onset?",
+      [
+        "Through four days after rash onset",
+        "Only until the rash first appears",
+        "Until the first antibiotic dose",
+        "Exactly one hour after diagnosis"
+      ],
+      0,
+      "CDC specifies four days after rash onset for typical immunocompetent cases."
+    ],
+    "keyIdea": "Measles requires airborne precautions; timing is based on rash onset and immune status.",
+    "keyIdeaAr": "تتطلب الحصبة احتياطات هوائية؛ يعتمد التوقيت على بدء الطفح والحالة المناعية.",
+    "rationales": [
+      "CDC specifies four days after rash onset for typical immunocompetent cases.",
+      "The patient remains contagious after rash onset.",
+      "Antibiotics do not treat measles virus.",
+      "An hour does not cover the infectious period."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 510 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "Immunocompromised patients may require airborne precautions for the duration of illness.",
+      "قد يحتاج ناقصو المناعة احتياطات هوائية طوال مدة المرض."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
