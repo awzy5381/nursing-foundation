@@ -4143,31 +4143,31 @@
       "title": "Question 1817",
       "topic": "maternity",
       "question": [
-        "A woman delivers at 40 weeks of gestation. What is the expected square window sign angle in the newborn?",
+        "During a New Ballard assessment, a trained examiner observes that gentle wrist flexion brings the palm close to the forearm, forming an angle of approximately 0 degrees. What does this finding suggest?",
         [
-          "0 degrees",
-          "45 degrees",
-          "60 degrees",
-          "90 degrees"
+          "Greater neuromuscular maturity on this maneuver",
+          "An exact gestational age of 40 weeks based on this sign alone",
+          "A definite diagnosis of prematurity",
+          "A need to force the wrist beyond its natural resistance"
         ],
         0,
-        "A term infant has full wrist flexion, so the hand lies flat against the forearm at 0 degrees."
+        "A smaller square-window angle corresponds to greater neuromuscular maturity on this assessment maneuver."
       ],
-      "keyIdea": "In the Ballard score, the square window angle decreases with maturity; a term newborn has an angle of 0 degrees.",
+      "keyIdea": "A smaller square-window angle supports greater neuromuscular maturity. Estimate gestational age using the complete validated assessment rather than one maneuver alone.",
       "rationales": [
-        "A term infant has full wrist flexion, so the hand lies flat against the forearm at 0 degrees.",
-        "45 degrees suggests a preterm infant, around 34 to 36 weeks.",
-        "60 degrees suggests an earlier gestation, around 28 to 32 weeks.",
-        "90 degrees is seen in very premature infants with poor wrist flexibility."
+        "A smaller angle corresponds to a higher maturity score for this maneuver.",
+        "One sign does not establish an exact gestational age.",
+        "A small angle indicates greater maturity on this maneuver, not definite prematurity.",
+        "Never force a joint against resistance."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 130",
       "clinicalReferences": [
         {
-          "label": "NCBI Bookshelf: Ballard Score",
-          "url": "https://www.ncbi.nlm.nih.gov/books/NBK560820/"
+          "label": "New Ballard Score: Square window",
+          "url": "https://www.ballardscore.com/CatalogView/Article/neuromuscular-maturity/2-square-window"
         }
       ],
-      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK560820/"
+      "reference": "https://www.ballardscore.com/CatalogView/Article/neuromuscular-maturity/2-square-window"
     },
     {
       "id": "nf-1818",
