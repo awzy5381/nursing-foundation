@@ -33500,7 +33500,7 @@ const items=[
     "id": "nf-2953",
     "number": 2953,
     "title": "Question 2953",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "An intubated adult meets the Berlin diagnostic criteria for ARDS, has PEEP of 8 cm H₂O and a PaO₂/FiO₂ ratio of 150 mmHg. How is oxygenation severity classified under the Berlin definition?",
       [
@@ -33537,7 +33537,7 @@ const items=[
     "id": "nf-2954",
     "number": 2954,
     "title": "Question 2954",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "During respiratory assessment, the nurse observes repeated cycles of progressively deeper breathing, then progressively shallower breathing, followed by apnea. What is this pattern called?",
       [
@@ -33574,7 +33574,7 @@ const items=[
     "id": "nf-2955",
     "number": 2955,
     "title": "Question 2955",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "An adult has several weeks of cough, weight loss and night sweats. A chest radiograph shows upper-lobe cavitation. Which diagnosis should the nurse recognize as an important possibility requiring infection-control precautions and further testing?",
       [
@@ -33611,7 +33611,7 @@ const items=[
     "id": "nf-2956",
     "number": 2956,
     "title": "Question 2956",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "A child with cystic fibrosis has recurrent pulmonary infections. Which underlying respiratory abnormality contributes most directly to this problem?",
       [
@@ -33648,7 +33648,7 @@ const items=[
     "id": "nf-2957",
     "number": 2957,
     "title": "Question 2957",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "During a preoperative interview, an adult reports loud habitual snoring, witnessed pauses in breathing during sleep and daytime sleepiness. Which condition should the nurse flag for anesthetic assessment?",
       [
@@ -33685,7 +33685,7 @@ const items=[
     "id": "nf-2958",
     "number": 2958,
     "title": "Question 2958",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "A patient with a pleural drain has new swelling around the insertion site that crackles on palpation. Which term describes air in the subcutaneous tissues?",
       [
@@ -33722,7 +33722,7 @@ const items=[
     "id": "nf-2959",
     "number": 2959,
     "title": "Question 2959",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "After prescribed inhaled salbutamol, an adult with asthma develops a new rapid heart rate. Which nursing action is appropriate?",
       [
@@ -33759,7 +33759,7 @@ const items=[
     "id": "nf-2960",
     "number": 2960,
     "title": "Question 2960",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "A child with well-controlled asthma wants to join classmates in recreational cycling. What should the nurse teach the family?",
       [
@@ -33796,7 +33796,7 @@ const items=[
     "id": "nf-2961",
     "number": 2961,
     "title": "Question 2961",
-    "topic": "respiratory",
+    "topic": "medical",
     "question": [
       "A patient with a pleural drain for pneumothorax has an accidental disconnection between the drain and collection system. What is the priority nursing response?",
       [
