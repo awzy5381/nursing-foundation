@@ -28463,6 +28463,376 @@ const items=[
       "An approved immediate preparation-to-administration exception applies only under strict policy conditions, not to an unattended syringe.",
       "ينطبق استثناء التحضير والإعطاء الفوري المعتمد فقط ضمن شروط السياسة الصارمة وليس على محقنة متروكة دون مراقبة."
     ]
+  },
+  {
+    "id": "nf-2817",
+    "number": 2817,
+    "title": "Question 2817",
+    "topic": "pharmacology",
+    "question": [
+      "A patient recently started captopril and reports dizziness when standing. Which adverse effect should the nurse assess for?",
+      [
+        "Orthostatic hypotension",
+        "Hyperthyroidism",
+        "Hyperglycemia as the expected primary effect",
+        "Increased intracranial pressure"
+      ],
+      0,
+      "ACE inhibition can lower blood pressure and cause postural symptoms."
+    ],
+    "keyIdea": "Assess blood pressure, symptoms and fall risk after starting antihypertensive therapy.",
+    "keyIdeaAr": "قيّم ضغط الدم والأعراض وخطر السقوط بعد بدء علاج ارتفاع الضغط.",
+    "rationales": [
+      "ACE inhibition can lower blood pressure and cause postural symptoms.",
+      "This is not the usual explanation for positional dizziness.",
+      "Hyperglycemia is not the characteristic primary effect.",
+      "Positional dizziness alone does not establish intracranial hypertension."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1191 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Captopril",
+        "url": "https://medlineplus.gov/druginfo/meds/a682823.html"
+      }
+    ],
+    "reference": "https://medlineplus.gov/druginfo/meds/a682823.html",
+    "answerDistinction": [
+      "Lip or tongue swelling, stridor or breathing difficulty suggests possible angioedema and requires emergency action rather than routine orthostatic assessment.",
+      "يشير تورم الشفتين أو اللسان أو الصرير أو صعوبة التنفس إلى احتمال الوذمة الوعائية ويستلزم تدخلاً طارئاً بدلاً من تقييم انخفاض الضغط الانتصابي الروتيني."
+    ]
+  },
+  {
+    "id": "nf-2818",
+    "number": 2818,
+    "title": "Question 2818",
+    "topic": "pharmacology",
+    "question": [
+      "An adult has a prescription for standard immediate-release prednisolone once daily with no special timing instructions. When is it generally best taken?",
+      [
+        "At midnight on an empty stomach",
+        "In the morning with breakfast",
+        "At a different random time each day",
+        "Only when symptoms occur"
+      ],
+      1,
+      "Morning administration with food generally reduces sleep disturbance and gastric upset."
+    ],
+    "keyIdea": "Morning dosing of once-daily prednisolone is usual; follow the actual formulation and prescription.",
+    "keyIdeaAr": "عادةً يؤخذ البريدنيزولون الموصوف مرة يومياً صباحاً؛ اتبع تعليمات المستحضر والوصفة.",
+    "rationales": [
+      "Night dosing can disrupt sleep.",
+      "Morning administration with food generally reduces sleep disturbance and gastric upset.",
+      "Consistent prescribed timing is preferable.",
+      "Scheduled therapy should not be changed to as-needed dosing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1193 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Prednisolone",
+        "url": "https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/",
+    "answerDistinction": [
+      "Divided doses, delayed-release formulations and emergency steroid regimens may have different timing. Do not abruptly discontinue prolonged treatment.",
+      "قد تختلف مواعيد الجرعات المقسمة والمستحضرات متأخرة التحرر وخطط الستيرويد الطارئة؛ ولا توقف العلاج المطول فجأة."
+    ]
+  },
+  {
+    "id": "nf-2819",
+    "number": 2819,
+    "title": "Question 2819",
+    "topic": "pharmacology",
+    "question": [
+      "A patient with advanced hepatic disease is receiving a drug primarily biotransformed in the liver. Which pharmacokinetic process may be diminished?",
+      [
+        "Absorption in every case",
+        "Distribution in every case",
+        "Hepatic metabolism",
+        "Renal filtration in every case"
+      ],
+      2,
+      "Liver dysfunction can impair metabolism of susceptible drugs."
+    ],
+    "keyIdea": "Hepatic impairment can alter metabolism and exposure; the magnitude varies by drug and disease.",
+    "keyIdeaAr": "قد يغير القصور الكبدي استقلاب الدواء والتعرض له؛ وتختلف الدرجة باختلاف الدواء والمرض.",
+    "rationales": [
+      "Hepatic disease does not uniformly reduce absorption.",
+      "Distribution may change but is not the named process of biotransformation.",
+      "Liver dysfunction can impair metabolism of susceptible drugs.",
+      "Renal clearance is distinct and must be assessed separately."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1194 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Effects of liver disease on drug metabolism",
+        "url": "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/drugs-and-the-liver/effects-of-liver-disease-on-drug-metabolism"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/drugs-and-the-liver/effects-of-liver-disease-on-drug-metabolism",
+    "answerDistinction": [
+      "Renal impairment primarily affects renal elimination of susceptible drugs. Liver disease may also change protein binding and first-pass metabolism, so dosing is drug-specific.",
+      "يؤثر القصور الكلوي أساساً في الإطراح الكلوي للأدوية المعنية؛ وقد يغير المرض الكبدي أيضاً الارتباط بالبروتين واستقلاب المرور الأول، لذا تعتمد الجرعة على الدواء."
+    ]
+  },
+  {
+    "id": "nf-2820",
+    "number": 2820,
+    "title": "Question 2820",
+    "topic": "pharmacology",
+    "question": [
+      "A patient prescribed diazepam asks about drinking alcohol. Which advice is appropriate?",
+      [
+        "Alcohol reverses sedation",
+        "Alcohol is safe if taken with the tablet",
+        "Only spirits interact; beer is always safe",
+        "Avoid alcohol because combined central nervous system depression can be dangerous"
+      ],
+      3,
+      "Combined depressant effects can cause dangerous sedation and breathing problems."
+    ],
+    "keyIdea": "Benzodiazepines and alcohol have additive central nervous system depressant effects.",
+    "keyIdeaAr": "للبنزوديازيبينات والكحول تأثيرات مثبطة تراكمية على الجهاز العصبي المركزي.",
+    "rationales": [
+      "Alcohol adds to rather than reverses sedation.",
+      "Combined use can worsen impairment.",
+      "Alcohol-containing beverages can interact regardless of type.",
+      "Combined depressant effects can cause dangerous sedation and breathing problems."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1195 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Diazepam",
+        "url": "https://medlineplus.gov/druginfo/meds/a682047.html"
+      }
+    ],
+    "reference": "https://medlineplus.gov/druginfo/meds/a682047.html",
+    "answerDistinction": [
+      "Opioids and other sedatives can also increase risk. Slow breathing or inability to awaken requires emergency assessment.",
+      "قد تزيد الأفيونات والمهدئات الأخرى الخطر أيضاً؛ ويستلزم بطء التنفس أو تعذر الإيقاظ تقييماً طارئاً."
+    ]
+  },
+  {
+    "id": "nf-2821",
+    "number": 2821,
+    "title": "Question 2821",
+    "topic": "pharmacology",
+    "question": [
+      "According to CDC guidance, which needle gauge is used for a Mantoux tuberculin skin test administered intradermally?",
+      [
+        "18 gauge",
+        "27 gauge",
+        "14 gauge",
+        "21 gauge"
+      ],
+      1,
+      "CDC specifies a disposable 27-gauge tuberculin syringe with bevel upward."
+    ],
+    "keyIdea": "The Mantoux test is an intradermal injection; correct technique is essential for a valid test.",
+    "keyIdeaAr": "اختبار مانتو حقن داخل الأدمة؛ والتقنية الصحيحة ضرورية لصحة الاختبار.",
+    "rationales": [
+      "This is larger than the specified tuberculin needle.",
+      "CDC specifies a disposable 27-gauge tuberculin syringe with bevel upward.",
+      "This is much larger than required.",
+      "This is not the specified gauge."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1198 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Tuberculin skin test",
+        "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html",
+    "answerDistinction": [
+      "An intramuscular injection is a different procedure. A tuberculin test administered incorrectly may be invalid and require repeat testing according to protocol.",
+      "الحقن العضلي إجراء مختلف؛ وقد يكون اختبار التوبركولين المعطى بطريقة خاطئة غير صالح ويحتاج إلى التكرار وفق البروتوكول."
+    ]
+  },
+  {
+    "id": "nf-2822",
+    "number": 2822,
+    "title": "Question 2822",
+    "topic": "pharmacology",
+    "question": [
+      "A patient develops a new itchy rash after a correctly prescribed and administered medication. No administration error is identified. How should the nurse initially classify the event?",
+      [
+        "Suspected adverse drug reaction requiring assessment",
+        "Confirmed wrong-dose error",
+        "Normal expected recovery in all patients",
+        "A confirmed immune-mediated allergy without further evaluation"
+      ],
+      0,
+      "A harmful unintended reaction may occur despite correct administration."
+    ],
+    "keyIdea": "Correct administration does not exclude an adverse drug reaction; assess severity, communicate and document according to policy.",
+    "keyIdeaAr": "لا يستبعد الإعطاء الصحيح حدوث تفاعل دوائي ضار؛ قيّم الشدة وأبلغ ووثّق وفق السياسة.",
+    "rationales": [
+      "A harmful unintended reaction may occur despite correct administration.",
+      "No wrong dose has been established.",
+      "New rash requires assessment.",
+      "Rash may reflect allergy, but its mechanism is not established by appearance alone."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1199 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Drug allergies",
+        "url": "https://medlineplus.gov/ency/article/000819.htm"
+      }
+    ],
+    "reference": "https://medlineplus.gov/ency/article/000819.htm",
+    "answerDistinction": [
+      "If the rash accompanies airway swelling, breathing compromise or hypotension, suspect anaphylaxis and initiate emergency care. An administration error is a separate classification and can coexist with harm.",
+      "إذا ترافق الطفح مع تورم مجرى الهواء أو اضطراب التنفس أو انخفاض الضغط، فاشتبه بالتأق وابدأ الرعاية الطارئة؛ وخطأ الإعطاء تصنيف مستقل قد يترافق مع الضرر."
+    ]
+  },
+  {
+    "id": "nf-2823",
+    "number": 2823,
+    "title": "Question 2823",
+    "topic": "pharmacology",
+    "question": [
+      "Which nerve is particularly at risk when an injection is incorrectly placed in the dorsogluteal region?",
+      [
+        "Optic nerve",
+        "Facial nerve",
+        "Sciatic nerve",
+        "Median nerve"
+      ],
+      2,
+      "Sciatic nerve injury is a recognized risk of misplaced buttock injections."
+    ],
+    "keyIdea": "Select an appropriate injection site using medication-specific instructions, age, tissue depth and institutional policy.",
+    "keyIdeaAr": "اختر موضع الحقن المناسب وفق تعليمات الدواء والعمر وعمق الأنسجة وسياسة المنشأة.",
+    "rationales": [
+      "The optic nerve is in the visual pathway.",
+      "The facial nerve is not located in the gluteal region.",
+      "Sciatic nerve injury is a recognized risk of misplaced buttock injections.",
+      "The median nerve runs in the upper limb."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1206 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Pink Book vaccine administration",
+        "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html",
+    "answerDistinction": [
+      "For routine vaccines, use the recommended deltoid or anterolateral thigh site as appropriate rather than defaulting to the buttock.",
+      "بالنسبة للقاحات الروتينية استخدم الموضع الموصى به في العضلة الدالية أو الجانب الأمامي الوحشي للفخذ بحسب الحالة بدلاً من اختيار الإلية تلقائياً."
+    ]
+  },
+  {
+    "id": "nf-2824",
+    "number": 2824,
+    "title": "Question 2824",
+    "topic": "pharmacology",
+    "question": [
+      "A nurse prepares a routine intramuscular vaccine at the recommended deltoid site. According to CDC guidance, should the nurse aspirate before injecting?",
+      [
+        "Yes, aspiration is mandatory for every vaccine",
+        "Yes, because absence of blood guarantees safety",
+        "Only after the full dose has been injected",
+        "No, aspiration is not recommended for vaccines at recommended sites"
+      ],
+      3,
+      "Recommended vaccine sites lack large vessels requiring routine aspiration."
+    ],
+    "keyIdea": "Routine vaccine administration differs from medication-specific IM procedures; follow current guidance.",
+    "keyIdeaAr": "يختلف إعطاء اللقاحات الروتينية عن إجراءات الحقن العضلي الخاصة ببعض الأدوية؛ اتبع الإرشادات الحديثة.",
+    "rationales": [
+      "CDC does not recommend aspiration for routine vaccines.",
+      "Absence of blood is not a universal guarantee of correct placement.",
+      "Post-injection aspiration is not the recommended technique.",
+      "Recommended vaccine sites lack large vessels requiring routine aspiration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1207 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Vaccine administration",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.html",
+    "answerDistinction": [
+      "For non-vaccine IM drugs, follow the product instructions and local protocol rather than generalizing the vaccine rule. Negative aspiration does not prove optimal needle placement.",
+      "بالنسبة للأدوية العضلية غير اللقاحية اتبع تعليمات المستحضر والبروتوكول المحلي بدلاً من تعميم قاعدة اللقاحات؛ ولا يثبت الشفط السلبي صحة موضع الإبرة بشكل قاطع."
+    ]
+  },
+  {
+    "id": "nf-2825",
+    "number": 2825,
+    "title": "Question 2825",
+    "topic": "pharmacology",
+    "question": [
+      "A child can swallow safely but cannot reliably drink a prescribed small volume of liquid medicine from a cup. Which method is appropriate?",
+      [
+        "Use a dedicated oral syringe and deliver small amounts toward the inside of the cheek",
+        "Use an IV syringe with a needle attached",
+        "Squirt the entire dose forcefully toward the throat",
+        "Mix the dose into a full bottle without checking compatibility"
+      ],
+      0,
+      "An oral syringe supports accurate measurement and controlled administration."
+    ],
+    "keyIdea": "Measure oral liquid medication with a dedicated oral syringe; allow time to swallow.",
+    "keyIdeaAr": "قس الدواء السائل الفموي بمحقنة فموية مخصصة واترك وقتاً للبلع.",
+    "rationales": [
+      "An oral syringe supports accurate measurement and controlled administration.",
+      "Parenteral equipment is inappropriate for oral administration.",
+      "Forceful delivery can cause choking.",
+      "A full bottle may not be finished and compatibility must be checked."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1208 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Great Ormond Street Hospital: Liquid medicines",
+        "url": "https://www.gosh.nhs.uk/conditions-and-treatments/medicines-information/medicines-advice/how-give-your-child-liquid-medicines/"
+      }
+    ],
+    "reference": "https://www.gosh.nhs.uk/conditions-and-treatments/medicines-information/medicines-advice/how-give-your-child-liquid-medicines/",
+    "answerDistinction": [
+      "If swallowing safety is uncertain, obtain appropriate assessment and a formulation or route plan before giving oral medication.",
+      "إذا كانت سلامة البلع غير مؤكدة، فاطلب التقييم المناسب وخطة للمستحضر أو الطريق قبل إعطاء الدواء فموياً."
+    ]
+  },
+  {
+    "id": "nf-2826",
+    "number": 2826,
+    "title": "Question 2826",
+    "topic": "pharmacology",
+    "question": [
+      "Approximately when does standard U-100 regular human insulin typically begin acting after subcutaneous administration?",
+      [
+        "Within one second",
+        "About 30–60 minutes",
+        "After 12 hours",
+        "After two days"
+      ],
+      1,
+      "Regular insulin typically begins acting within this interval."
+    ],
+    "keyIdea": "Different insulin formulations have different onset, peak and duration profiles.",
+    "keyIdeaAr": "تختلف مستحضرات الإنسولين في بدء المفعول والذروة والمدة.",
+    "rationales": [
+      "Subcutaneous absorption is not instantaneous.",
+      "Regular insulin typically begins acting within this interval.",
+      "This is too delayed for regular insulin onset.",
+      "This is not its normal onset."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1211 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "American Diabetes Association: Insulin basics",
+        "url": "https://diabetes.org/health-wellness/medication/insulin-basics"
+      }
+    ],
+    "reference": "https://diabetes.org/health-wellness/medication/insulin-basics",
+    "answerDistinction": [
+      "Rapid-acting analogues generally begin sooner; intravenous regular insulin has a different onset and requires protocol-based monitoring. Follow the specific product and meal plan.",
+      "تبدأ النظائر سريعة المفعول عادةً في وقت أبكر؛ ويختلف بدء مفعول الإنسولين العادي الوريدي ويحتاج إلى مراقبة وفق البروتوكول. اتبع تعليمات المستحضر وخطة الوجبات."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
