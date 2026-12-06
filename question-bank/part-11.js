@@ -36404,6 +36404,228 @@ const items=[
       "Recurrent UTI may involve other organisms or urinary abnormalities and warrants appropriate clinical evaluation. Previous cultures and resistance patterns can guide prescribed treatment.",
       "قد تنجم العدوى المتكررة عن كائنات أخرى أو اضطرابات في المسالك البولية وتستدعي التقييم السريري المناسب. وقد توجه المزارع السابقة وأنماط المقاومة العلاج الموصوف."
     ]
+  },
+  {
+    "id": "nf-3030",
+    "number": 3030,
+    "title": "Question 3030",
+    "topic": "pediatric",
+    "question": [
+      "A three-year-old cries when a familiar caregiver leaves the hospital room and settles upon the caregiver's return. Which response is most directly demonstrated?",
+      [
+        "Stranger anxiety alone",
+        "Separation anxiety",
+        "Loss of object permanence",
+        "A confirmed psychiatric disorder"
+      ],
+      1,
+      "Distress at departure of an attachment figure is separation anxiety."
+    ],
+    "keyIdea": "Separation anxiety concerns absence of an attachment figure, whereas stranger anxiety concerns unfamiliar people.",
+    "keyIdeaAr": "يتعلق قلق الانفصال بغياب الشخص الذي يرتبط به الطفل، بينما يتعلق الخوف من الغرباء بالأشخاص غير المألوفين.",
+    "rationales": [
+      "Stranger anxiety is directed toward unfamiliar people.",
+      "Distress at departure of an attachment figure is separation anxiety.",
+      "Object permanence develops much earlier.",
+      "A single observation does not establish a psychiatric disorder."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1555 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Separation anxiety",
+        "url": "https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/",
+    "answerDistinction": [
+      "Both may coexist. Persistent or functionally impairing anxiety requires further assessment.",
+      "قد يتزامن السلوكان. ويحتاج القلق المستمر أو المعطل للوظيفة إلى تقييم إضافي."
+    ]
+  },
+  {
+    "id": "nf-3031",
+    "number": 3031,
+    "title": "Question 3031",
+    "topic": "pediatric",
+    "question": [
+      "A nurse caring for a hospitalized child notices that she is beginning to compete with the child's parents for the child's affection. Which response is professionally appropriate?",
+      [
+        "Encourage exclusive dependence on the nurse",
+        "Ask the parents to visit less frequently",
+        "Reflect on boundaries, seek supervisory support and reinforce family involvement",
+        "Promise a private relationship after discharge"
+      ],
+      2,
+      "Reflection and supervision help restore professional boundaries."
+    ],
+    "keyIdea": "Maintain therapeutic warmth while respecting professional boundaries and the family's role.",
+    "keyIdeaAr": "حافظ على التعاطف العلاجي مع احترام الحدود المهنية ودور الأسرة.",
+    "rationales": [
+      "Exclusive dependence undermines family-centered care.",
+      "Reducing visits for the nurse's benefit is inappropriate.",
+      "Reflection and supervision help restore professional boundaries.",
+      "A private relationship may breach professional boundaries."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1588 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NMC: The Code, section 20.6",
+        "url": "https://www.nmc.org.uk/standards/code/"
+      }
+    ],
+    "reference": "https://www.nmc.org.uk/standards/code/",
+    "answerDistinction": [
+      "When caregivers are unsafe, involve the safeguarding team; professional boundaries still apply.",
+      "عندما يكون مقدمو الرعاية غير آمنين، أشرك فريق حماية الطفل؛ وتظل الحدود المهنية قائمة."
+    ]
+  },
+  {
+    "id": "nf-3032",
+    "number": 3032,
+    "title": "Question 3032",
+    "topic": "pediatric",
+    "question": [
+      "A young infant develops fever, persistent inconsolable crying and refusal to feed after immunization. What is the priority nursing response?",
+      [
+        "Assume all symptoms are normal vaccine reactions",
+        "Give an antipyretic and postpone assessment",
+        "Wait until the next vaccination appointment",
+        "Assess promptly and arrange urgent medical evaluation"
+      ],
+      3,
+      "Persistent distress and poor feeding warrant timely evaluation."
+    ],
+    "keyIdea": "Mild discomfort may follow immunization, but persistent distress and poor feeding need clinical assessment.",
+    "keyIdeaAr": "قد يحدث انزعاج خفيف بعد التطعيم، لكن استمرار الضيق وضعف الرضاعة يحتاجان إلى تقييم سريري.",
+    "rationales": [
+      "Significant symptoms should not automatically be attributed to vaccination.",
+      "Comfort medication does not replace assessment.",
+      "Waiting may delay recognition of serious illness.",
+      "Persistent distress and poor feeding warrant timely evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1606 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Possible side effects from vaccines",
+        "url": "https://www.cdc.gov/vaccines/basics/possible-side-effects.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines/basics/possible-side-effects.html",
+    "answerDistinction": [
+      "Breathing difficulty, collapse or markedly reduced responsiveness requires immediate emergency action; mild symptoms in a well infant may be managed with advice and observation.",
+      "تتطلب صعوبة التنفس أو الانهيار أو الانخفاض الملحوظ في الاستجابة تدخلاً طارئاً فورياً؛ أما الأعراض الخفيفة لدى رضيع بحالة جيدة فقد تُدبر بالإرشاد والمراقبة."
+    ]
+  },
+  {
+    "id": "nf-3033",
+    "number": 3033,
+    "title": "Question 3033",
+    "topic": "pediatric",
+    "question": [
+      "A parent reports that a child has developed fever and increasing incision redness after discharge following surgery. What should the nurse advise?",
+      [
+        "Contact the surgical team promptly for assessment according to the discharge plan",
+        "Remove clothing and assume the fever is resolved",
+        "Apply leftover antibiotics to the incision",
+        "Wait for the next routine visit"
+      ],
+      0,
+      "New fever and worsening wound findings warrant assessment."
+    ],
+    "keyIdea": "Interpret postoperative fever in context; worsening redness, swelling or drainage warrants medical assessment.",
+    "keyIdeaAr": "تُفسر الحمى بعد الجراحة ضمن السياق؛ ويستدعي تزايد الاحمرار أو التورم أو الإفرازات تقييماً طبياً.",
+    "rationales": [
+      "New fever and worsening wound findings warrant assessment.",
+      "Removing clothing does not address a possible infection.",
+      "Unprescribed antibiotics may be inappropriate.",
+      "Delayed assessment may worsen complications."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1618 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "UCLH: Wound care",
+        "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/wound-care"
+      }
+    ],
+    "reference": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/wound-care",
+    "answerDistinction": [
+      "Severe illness, breathing difficulty or altered responsiveness requires emergency care rather than waiting for a routine callback.",
+      "يتطلب الاعتلال الشديد أو صعوبة التنفس أو تغير الاستجابة رعاية طارئة بدلاً من انتظار اتصال روتيني."
+    ]
+  },
+  {
+    "id": "nf-3034",
+    "number": 3034,
+    "title": "Question 3034",
+    "topic": "pediatric",
+    "question": [
+      "A four-year-old is anxious about a planned procedure. Which age-appropriate preparation should the nurse offer?",
+      [
+        "Only a written explanation using adult medical terminology",
+        "Demonstrate with a toy and invite the child to participate in pretend play",
+        "Avoid discussing the procedure",
+        "Require the child to perform the procedure on another patient"
+      ],
+      1,
+      "Simple demonstrations and pretend play suit many preschool children."
+    ],
+    "keyIdea": "Preschool children often benefit from simple explanations and symbolic play during preparation for care.",
+    "keyIdeaAr": "غالباً ما يستفيد أطفال ما قبل المدرسة من الشرح البسيط واللعب الرمزي عند التحضير للرعاية.",
+    "rationales": [
+      "Adult medical terminology may not be appropriate.",
+      "Simple demonstrations and pretend play suit many preschool children.",
+      "Avoiding preparation may increase uncertainty.",
+      "Performing a procedure on another patient is inappropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1620 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Milestones by 4 years",
+        "url": "https://www.cdc.gov/act-early/milestones/4-years.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/act-early/milestones/4-years.html",
+    "answerDistinction": [
+      "Adapt preparation to developmental ability and preference; play does not replace analgesia or necessary clinical care.",
+      "كيّف التحضير حسب القدرة النمائية والتفضيلات؛ ولا يحل اللعب محل تسكين الألم أو الرعاية اللازمة."
+    ]
+  },
+  {
+    "id": "nf-3035",
+    "number": 3035,
+    "title": "Question 3035",
+    "topic": "pediatric",
+    "question": [
+      "Which activity best demonstrates fine motor coordination in a two-year-old child?",
+      [
+        "Running across the room",
+        "Jumping with both feet",
+        "Holding a small container while using the other hand to remove its lid",
+        "Climbing stairs"
+      ],
+      2,
+      "Manipulating a container and lid requires coordinated hand movements."
+    ],
+    "keyIdea": "Fine motor skills involve small coordinated hand and finger movements; gross motor skills involve larger muscle groups.",
+    "keyIdeaAr": "تشمل المهارات الحركية الدقيقة حركات اليدين والأصابع الصغيرة المنسقة؛ وتشمل المهارات الكبرى مجموعات العضلات الكبيرة.",
+    "rationales": [
+      "Running mainly involves gross motor skills.",
+      "Jumping uses large muscle groups.",
+      "Manipulating a container and lid requires coordinated hand movements.",
+      "Climbing mainly involves gross motor skills."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1621 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: 2-year milestone checklist",
+        "url": "https://www.cdc.gov/act-early/digital-online-checklist/2-years.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/act-early/digital-online-checklist/2-years.html",
+    "answerDistinction": [
+      "Milestones guide developmental surveillance but do not replace standardized screening when concerns arise.",
+      "تساعد المعالم النمائية في المتابعة لكنها لا تحل محل الفحص المعياري عند وجود مخاوف."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
