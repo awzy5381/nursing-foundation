@@ -26095,6 +26095,672 @@ const items=[
       "Pregnancy with watery leakage or pelvic pain and fever requires timely evaluation for additional complications.",
       "يتطلب الحمل مع تسرب سائل مائي أو ألم حوضي وحمى تقييماً سريعاً لمضاعفات إضافية."
     ]
+  },
+  {
+    "id": "nf-2753",
+    "number": 2753,
+    "title": "Question 2753",
+    "topic": "maternity",
+    "question": [
+      "A patient in labor discloses recent cocaine use. What should the nurse do?",
+      [
+        "Promise to conceal the disclosure from the treating team",
+        "Assess maternal and fetal status and communicate the clinically relevant information promptly to the obstetric team",
+        "Delay assessment until a drug test confirms use",
+        "Publicly announce the patient's history"
+      ],
+      1,
+      "Recent cocaine use can affect maternal cardiovascular status and placental perfusion."
+    ],
+    "keyIdea": "Use nonjudgmental assessment and confidential clinical communication.",
+    "keyIdeaAr": "استخدم التقييم دون إصدار أحكام والتواصل السريري السري.",
+    "rationales": [
+      "Authorized clinicians need relevant safety information.",
+      "Recent cocaine use can affect maternal cardiovascular status and placental perfusion.",
+      "Clinical assessment should not be delayed.",
+      "Public disclosure violates confidentiality."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 983 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Painful bleeding, severe hypertension or fetal compromise warrants emergency escalation.",
+      "يستدعي النزف المؤلم أو ارتفاع الضغط الشديد أو تأثر الجنين تصعيداً طارئاً."
+    ]
+  },
+  {
+    "id": "nf-2754",
+    "number": 2754,
+    "title": "Question 2754",
+    "topic": "maternity",
+    "question": [
+      "A singleton fetus remains breech at 36 weeks. What counseling is appropriate?",
+      [
+        "Require emergency cesarean immediately in every case",
+        "Attempt version without trained personnel or monitoring",
+        "Discuss external cephalic version when eligible and individualized birth planning, including possible cesarean birth",
+        "Guarantee uncomplicated vaginal birth"
+      ],
+      2,
+      "Persistent breech presentation requires individualized assessment and discussion of options."
+    ],
+    "keyIdea": "External cephalic version may reduce persistent breech presentation at term.",
+    "keyIdeaAr": "قد يقلل التحويل الرأسي الخارجي استمرار المجيء المقعدي عند تمام الحمل.",
+    "rationales": [
+      "Breech alone at 36 weeks does not always require emergency birth.",
+      "Version requires appropriate expertise and assessment.",
+      "Persistent breech presentation requires individualized assessment and discussion of options.",
+      "Vaginal breech birth requires selected circumstances and experienced care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 984 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Contraindications to version or persistent breech may favor planned cesarean; selected vaginal breech birth depends on expertise and criteria.",
+      "قد ترجح موانع التحويل أو استمرار المجيء المقعدي القيصرية المخططة؛ وتعتمد الولادة المقعدية المهبلية المختارة على الخبرة والمعايير."
+    ]
+  },
+  {
+    "id": "nf-2755",
+    "number": 2755,
+    "title": "Question 2755",
+    "topic": "maternity",
+    "question": [
+      "A patient newly diagnosed with genital herpes asks how to protect sexual partners. What should the nurse teach?",
+      [
+        "Condoms eliminate all transmission risk",
+        "Transmission is impossible without visible lesions",
+        "The nurse should announce the diagnosis publicly",
+        "Inform current and future sexual partners, avoid sexual contact during lesions or prodromal symptoms, and discuss condoms and treatment"
+      ],
+      3,
+      "Disclosure and risk-reduction counseling help partners make informed decisions."
+    ],
+    "keyIdea": "Genital herpes can transmit even when symptoms are absent.",
+    "keyIdeaAr": "يمكن أن ينتقل الهربس التناسلي حتى عند غياب الأعراض.",
+    "rationales": [
+      "Condoms reduce but do not eliminate risk.",
+      "Asymptomatic shedding can transmit HSV.",
+      "Confidentiality remains essential.",
+      "Disclosure and risk-reduction counseling help partners make informed decisions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 986 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC genital herpes guidance",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/herpes.htm"
+      }
+    ],
+    "reference": "https://www.cdc.gov/std/treatment-guidelines/herpes.htm",
+    "answerDistinction": [
+      "Pregnancy requires coordination with obstetric clinicians because active lesions or prodrome at birth can change delivery planning.",
+      "يتطلب الحمل التنسيق مع فريق التوليد لأن الآفات النشطة أو الأعراض البادرية عند الولادة قد تغير خطة الولادة."
+    ]
+  },
+  {
+    "id": "nf-2756",
+    "number": 2756,
+    "title": "Question 2756",
+    "topic": "maternity",
+    "question": [
+      "A 15-year-old has never menstruated but has normal breast development. Which test should be considered early in the evaluation when pregnancy is biologically possible?",
+      [
+        "Pregnancy testing",
+        "A diagnosis of menopause without testing",
+        "Routine chemotherapy",
+        "A cervical cancer diagnosis based on age alone"
+      ],
+      0,
+      "Pregnancy can occur after ovulation before the first menstrual period."
+    ],
+    "keyIdea": "Primary amenorrhea requires an appropriate history, examination and targeted investigations.",
+    "keyIdeaAr": "يتطلب انقطاع الطمث الأولي تاريخاً مرضياً وفحصاً واستقصاءات موجهة مناسبة.",
+    "rationales": [
+      "Pregnancy can occur after ovulation before the first menstrual period.",
+      "Menopause is not established by this history.",
+      "Chemotherapy is unrelated to initial evaluation.",
+      "Age alone does not diagnose malignancy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 987 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ASRM amenorrhea evaluation (2024)",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+      }
+    ],
+    "reference": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea",
+    "answerDistinction": [
+      "Anatomical outflow abnormalities and endocrine causes also require evaluation; a negative pregnancy test does not complete the workup.",
+      "تتطلب اضطرابات مسار خروج دم الحيض والأسباب الصماء التقييم أيضاً؛ ولا يكمل فحص الحمل السلبي الاستقصاء."
+    ]
+  },
+  {
+    "id": "nf-2757",
+    "number": 2757,
+    "title": "Question 2757",
+    "topic": "maternity",
+    "question": [
+      "Under a specifically stated traditional low-risk prenatal schedule, how often are visits typically arranged from early pregnancy until term?",
+      [
+        "Once at 12 weeks only",
+        "Approximately every four weeks until 28 weeks, every two weeks until 36 weeks, then weekly",
+        "Every day throughout pregnancy",
+        "Only after contractions begin"
+      ],
+      1,
+      "This is a traditional visit pattern, not a universal contemporary requirement."
+    ],
+    "keyIdea": "Prenatal schedules vary by guideline and patient risk.",
+    "keyIdeaAr": "تختلف جداول الرعاية السابقة للولادة حسب الإرشادات وخطورة الحالة.",
+    "rationales": [
+      "One visit does not provide adequate routine surveillance.",
+      "This is a traditional visit pattern, not a universal contemporary requirement.",
+      "Daily visits are not routine for low-risk pregnancy.",
+      "Antenatal care begins before labor."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 988 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "WHO's routine eight-contact model follows different specified gestational weeks; use the guideline named in the question.",
+      "يتبع نموذج منظمة الصحة العالمية الروتيني ذو الاتصالات الثمانية أسابيع حمل محددة مختلفة؛ استخدم الدليل المذكور في السؤال."
+    ]
+  },
+  {
+    "id": "nf-2758",
+    "number": 2758,
+    "title": "Question 2758",
+    "topic": "maternity",
+    "question": [
+      "Which combination of findings classically suggests placental separation during the third stage of labor?",
+      [
+        "A shortening cord and disappearance of the uterus",
+        "Maternal fever alone",
+        "Lengthening of the visible cord, a gush of blood and a firm globular uterus rising in the abdomen",
+        "Fetal movements after birth"
+      ],
+      2,
+      "These are traditional clinical signs of placental separation."
+    ],
+    "keyIdea": "Observe separation signs and follow the approved third-stage management technique.",
+    "keyIdeaAr": "راقب علامات انفصال المشيمة واتبع التقنية المعتمدة لتدبير المرحلة الثالثة.",
+    "rationales": [
+      "The described findings are not typical separation signs.",
+      "Fever alone does not establish separation.",
+      "These are traditional clinical signs of placental separation.",
+      "The infant has already been born."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 992 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "Excessive bleeding, instability or retained placenta requires prompt obstetric management; do not apply uncontrolled traction.",
+      "يتطلب النزف المفرط أو عدم الاستقرار أو احتباس المشيمة تدبيراً توليدياً سريعاً؛ لا تستخدم شداً غير مضبوط."
+    ]
+  },
+  {
+    "id": "nf-2759",
+    "number": 2759,
+    "title": "Question 2759",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient with confirmed iron deficiency has difficulty taking prescribed iron consistently. Which consequence is possible?",
+      [
+        "Guaranteed correction of anemia without treatment",
+        "Increased iron stores from missed doses alone",
+        "Immediate development of gestational diabetes",
+        "Persistent or worsening iron-deficiency anemia"
+      ],
+      3,
+      "Inadequate replacement can leave iron deficiency untreated."
+    ],
+    "keyIdea": "Explore adverse effects, access and understanding and review the treatment plan.",
+    "keyIdeaAr": "استكشف الآثار الجانبية وإمكانية الحصول على العلاج والفهم وراجع الخطة العلاجية.",
+    "rationales": [
+      "Correction is not guaranteed.",
+      "Missed treatment does not increase iron stores.",
+      "Iron nonadherence does not directly establish diabetes.",
+      "Inadequate replacement can leave iron deficiency untreated."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 993 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Severe symptoms, very low hemoglobin or poor response may require expedited clinical review and alternative treatment.",
+      "قد تتطلب الأعراض الشديدة أو انخفاض الهيموغلوبين الكبير أو ضعف الاستجابة مراجعة سريرية عاجلة وعلاجاً بديلاً."
+    ]
+  },
+  {
+    "id": "nf-2760",
+    "number": 2760,
+    "title": "Question 2760",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient is known to be colonized with group B Streptococcus and meets criteria for intrapartum antibiotic prophylaxis. What is the principal purpose?",
+      [
+        "Reduce the risk of early-onset neonatal GBS disease",
+        "Prevent every neonatal infection",
+        "Treat fetal congenital abnormalities",
+        "Prevent all cases of late-onset GBS disease"
+      ],
+      0,
+      "Intrapartum prophylaxis reduces early-onset neonatal GBS disease."
+    ],
+    "keyIdea": "Use the appropriate intrapartum protocol and review allergies and relevant risk factors.",
+    "keyIdeaAr": "استخدم بروتوكول الوقاية المناسب أثناء المخاض وراجع الحساسية وعوامل الخطر ذات الصلة.",
+    "rationales": [
+      "Intrapartum prophylaxis reduces early-onset neonatal GBS disease.",
+      "Other pathogens and infection pathways remain possible.",
+      "Antibiotics do not correct congenital anomalies.",
+      "Late-onset disease is not reliably prevented by intrapartum prophylaxis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 994 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "A prelabor cesarean with intact membranes has different GBS prophylaxis indications from labor or ruptured membranes.",
+      "تختلف استطبابات الوقاية من المكورات العقدية في القيصرية قبل المخاض مع أغشية سليمة عن المخاض أو تمزق الأغشية."
+    ]
+  },
+  {
+    "id": "nf-2761",
+    "number": 2761,
+    "title": "Question 2761",
+    "topic": "maternity",
+    "question": [
+      "A patient has heavy menstrual bleeding, an enlarged uterus and pelvic pressure. Which imaging test is commonly used initially to evaluate suspected uterine fibroids?",
+      [
+        "Chest radiography",
+        "Pelvic ultrasonography",
+        "Electroencephalography",
+        "Pulmonary function testing"
+      ],
+      1,
+      "Pelvic ultrasound can characterize uterine size and fibroid location."
+    ],
+    "keyIdea": "Pelvic imaging helps distinguish structural causes of abnormal bleeding.",
+    "keyIdeaAr": "يساعد تصوير الحوض في تمييز الأسباب البنيوية للنزف غير الطبيعي.",
+    "rationales": [
+      "Chest imaging does not evaluate uterine anatomy.",
+      "Pelvic ultrasound can characterize uterine size and fibroid location.",
+      "EEG assesses brain electrical activity.",
+      "Pulmonary function tests assess respiration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 996 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Additional imaging or hysteroscopy may be appropriate depending on the suspected lesion and clinical circumstances.",
+      "قد يناسب تصوير إضافي أو تنظير الرحم حسب الآفة المشتبه بها والظروف السريرية."
+    ]
+  },
+  {
+    "id": "nf-2762",
+    "number": 2762,
+    "title": "Question 2762",
+    "topic": "maternity",
+    "question": [
+      "A couple previously achieved a pregnancy but now meets criteria for infertility despite trying to conceive. What term describes this situation?",
+      [
+        "Primary infertility",
+        "Primary amenorrhea",
+        "Secondary infertility",
+        "Menopause by definition"
+      ],
+      2,
+      "Secondary infertility occurs after a previous pregnancy."
+    ],
+    "keyIdea": "The previous pregnancy need not have resulted in a live birth.",
+    "keyIdeaAr": "لا يشترط أن يكون الحمل السابق قد انتهى بولادة حية.",
+    "rationales": [
+      "Primary infertility describes infertility without a prior pregnancy.",
+      "Primary amenorrhea refers to absent menarche.",
+      "Secondary infertility occurs after a previous pregnancy.",
+      "Infertility does not necessarily indicate menopause."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 997 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO infertility",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infertility"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/infertility",
+    "answerDistinction": [
+      "Evaluation timing depends on age, risk factors and reproductive history.",
+      "يعتمد توقيت التقييم على العمر وعوامل الخطر والتاريخ الإنجابي."
+    ]
+  },
+  {
+    "id": "nf-2763",
+    "number": 2763,
+    "title": "Question 2763",
+    "topic": "maternity",
+    "question": [
+      "Three hours after birth a clinically stable patient is receiving routine postnatal care. Which assessment should remain a priority?",
+      [
+        "Only the newborn's clothing size",
+        "No further maternal assessment until discharge",
+        "A routine cervical dilation examination",
+        "Maternal vital signs, uterine tone, bleeding and overall condition"
+      ],
+      3,
+      "Ongoing observations help detect early postpartum complications."
+    ],
+    "keyIdea": "Postpartum monitoring includes vital signs, fundal assessment, lochia and symptoms.",
+    "keyIdeaAr": "تشمل مراقبة ما بعد الولادة العلامات الحيوية وتقييم قاع الرحم والهلابة والأعراض.",
+    "rationales": [
+      "Clothing size does not assess maternal safety.",
+      "Complications can develop after an initially normal recovery.",
+      "Routine cervical dilation checks are not the priority.",
+      "Ongoing observations help detect early postpartum complications."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 999 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Heavy bleeding, hypotension or new severe symptoms require immediate escalation rather than routine observation.",
+      "يستدعي النزف الشديد أو انخفاض الضغط أو الأعراض الجديدة الشديدة تصعيداً فورياً بدلاً من المراقبة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2764",
+    "number": 2764,
+    "title": "Question 2764",
+    "topic": "maternity",
+    "question": [
+      "A healthy mother and stable newborn have no contraindications to breastfeeding. Which prenatal teaching statement indicates correct understanding?",
+      [
+        "I will be supported to start breastfeeding as soon as feasible, ideally within the first hour after birth.",
+        "I must discard colostrum because it is harmful.",
+        "I should routinely give water before the first breastfeed.",
+        "Breastfeeding should always be delayed for 24 hours."
+      ],
+      0,
+      "WHO recommends supporting initiation within the first hour when feasible."
+    ],
+    "keyIdea": "Early skin-to-skin contact and breastfeeding support help establish feeding.",
+    "keyIdeaAr": "يساعد التلامس الجلدي المبكر ودعم الرضاعة على بدء التغذية.",
+    "rationales": [
+      "WHO recommends supporting initiation within the first hour when feasible.",
+      "Colostrum provides valuable nutrition and protective factors.",
+      "Routine prelacteal water is not recommended.",
+      "Routine delay is unnecessary."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1000 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO early breastfeeding initiation",
+        "url": "https://www.who.int/tools/elena/interventions/early-breastfeeding"
+      }
+    ],
+    "reference": "https://www.who.int/tools/elena/interventions/early-breastfeeding",
+    "answerDistinction": [
+      "Maternal or newborn instability may require stabilization first and individualized support for milk expression or later initiation.",
+      "قد يتطلب عدم استقرار الأم أو الرضيع الاستقرار أولاً ودعماً فردياً لشفط الحليب أو بدء الرضاعة لاحقاً."
+    ]
+  },
+  {
+    "id": "nf-2765",
+    "number": 2765,
+    "title": "Question 2765",
+    "topic": "leadership",
+    "question": [
+      "A conscious ICU patient requests to listen to Quran recitation. How should the nurse respond?",
+      [
+        "Prohibit all religious support in intensive care",
+        "Facilitate the requested spiritual support at a suitable volume if it is compatible with safety and care",
+        "Require other patients to listen as well",
+        "Disconnect monitoring equipment to improve the experience"
+      ],
+      1,
+      "Respecting the patient's spiritual preferences supports holistic care."
+    ],
+    "keyIdea": "Individualize spiritual care without imposing beliefs or compromising safety.",
+    "keyIdeaAr": "خصص الرعاية الروحية دون فرض المعتقدات أو المساس بالسلامة.",
+    "rationales": [
+      "ICU admission alone is not a reason to refuse spiritual support.",
+      "Respecting the patient's spiritual preferences supports holistic care.",
+      "Others' preferences and privacy matter.",
+      "Necessary monitoring must remain available."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 572 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If noise interferes with communication or monitoring, offer headphones or another suitable arrangement where safe.",
+      "إذا أعاق الصوت التواصل أو المراقبة فقدم سماعات أو ترتيباً مناسباً آخر عندما يكون آمناً."
+    ]
+  },
+  {
+    "id": "nf-2766",
+    "number": 2766,
+    "title": "Question 2766",
+    "topic": "leadership",
+    "question": [
+      "A nurse reflects on personal strengths, limitations and beliefs about their own identity. Which broad psychological concept includes this understanding of oneself?",
+      [
+        "Intergroup conflict",
+        "Randomization",
+        "Self-concept",
+        "Delegation"
+      ],
+      2,
+      "Self-concept includes perceptions and beliefs about oneself."
+    ],
+    "keyIdea": "Self-awareness helps nurses recognize how their attitudes and abilities influence practice.",
+    "keyIdeaAr": "يساعد الوعي الذاتي الممرضين على إدراك تأثير مواقفهم وقدراتهم في الممارسة.",
+    "rationales": [
+      "Intergroup conflict involves disagreement between groups.",
+      "Randomization is a research process.",
+      "Self-concept includes perceptions and beliefs about oneself.",
+      "Delegation involves authorized task assignment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 580 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Self-esteem specifically concerns evaluation of one's worth; self-efficacy concerns belief in one's ability to perform a task.",
+      "يتعلق تقدير الذات بتقييم قيمة النفس؛ وتتعلق الكفاءة الذاتية بالإيمان بالقدرة على أداء مهمة."
+    ]
+  },
+  {
+    "id": "nf-2767",
+    "number": 2767,
+    "title": "Question 2767",
+    "topic": "leadership",
+    "question": [
+      "Parents of a child with chronic illness gain knowledge, confidence and ability to participate in treatment decisions with the team. Which concept is demonstrated?",
+      [
+        "Coercion",
+        "Paternalistic exclusion",
+        "Unauthorized disclosure",
+        "Family empowerment"
+      ],
+      3,
+      "Empowerment strengthens informed participation and confidence."
+    ],
+    "keyIdea": "Family-centered care promotes partnership while respecting the patient's rights and developmental level.",
+    "keyIdeaAr": "تعزز الرعاية المتمحورة حول الأسرة الشراكة مع احترام حقوق المريض ومستواه النمائي.",
+    "rationales": [
+      "Coercion undermines voluntary choices.",
+      "Exclusion limits participation.",
+      "Appropriate authorized information sharing is not a breach.",
+      "Empowerment strengthens informed participation and confidence."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 628 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "For a capable adult, family involvement ordinarily depends on the patient's wishes and authorization.",
+      "بالنسبة للبالغ ذي الأهلية تعتمد مشاركة الأسرة عادة على رغبات المريض وتخويله."
+    ]
+  },
+  {
+    "id": "nf-2768",
+    "number": 2768,
+    "title": "Question 2768",
+    "topic": "leadership",
+    "question": [
+      "A nurse regularly identifies learning needs, attends relevant courses and updates practice using new evidence throughout a career. Which concept is illustrated?",
+      [
+        "Lifelong learning",
+        "Initial orientation only",
+        "Professional stagnation",
+        "A single disciplinary action"
+      ],
+      0,
+      "Lifelong learning involves continuous development throughout professional practice."
+    ],
+    "keyIdea": "Continuing education should translate into maintained competence and improved practice.",
+    "keyIdeaAr": "ينبغي أن ينعكس التعليم المستمر في الحفاظ على الكفاءة وتحسين الممارسة.",
+    "rationales": [
+      "Lifelong learning involves continuous development throughout professional practice.",
+      "Orientation addresses entry into a role.",
+      "Stagnation means lack of development.",
+      "Discipline is not the defining activity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 704 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Preceptorship focuses on supervised transition or development in a particular clinical role.",
+      "يركز الإشراف التعليمي على الانتقال أو التطور تحت الإشراف في دور سريري معين."
+    ]
+  },
+  {
+    "id": "nf-2769",
+    "number": 2769,
+    "title": "Question 2769",
+    "topic": "leadership",
+    "question": [
+      "A nurse observes a clinician documenting procedures as completed before they have actually been performed. What is the appropriate response?",
+      [
+        "Ignore the practice if the clinician is senior",
+        "Protect affected patients, clarify the facts and promptly report the unsafe documentation through approved channels",
+        "Alter the clinician's records without authorization",
+        "Assume every documented procedure was actually performed"
+      ],
+      1,
+      "Premature completion documentation can mislead the team and create care omissions."
+    ],
+    "keyIdea": "Record completed interventions accurately and distinguish planned care from care already delivered.",
+    "keyIdeaAr": "وثق التدخلات المكتملة بدقة وميّز الرعاية المخططة عن الرعاية المقدمة فعلاً.",
+    "rationales": [
+      "Seniority does not remove accountability.",
+      "Premature completion documentation can mislead the team and create care omissions.",
+      "Unauthorized alteration can compound the error.",
+      "Documentation must reflect actual care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 784 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety",
+        "url": "https://psnet.ahrq.gov/"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/",
+    "answerDistinction": [
+      "A planned order entered before performance is different from falsely documenting that a procedure has been completed.",
+      "يختلف إدخال أمر مخطط قبل التنفيذ عن التوثيق الكاذب بأن الإجراء قد اكتمل."
+    ]
+  },
+  {
+    "id": "nf-2770",
+    "number": 2770,
+    "title": "Question 2770",
+    "topic": "maternity",
+    "question": [
+      "A patient with a previously documented intrauterine pregnancy passes all pregnancy tissue; appropriate follow-up confirms no retained tissue and bleeding is resolving. Which classification fits?",
+      [
+        "Incomplete miscarriage",
+        "Threatened miscarriage",
+        "Complete miscarriage",
+        "Missed miscarriage"
+      ],
+      2,
+      "Complete miscarriage involves expulsion of all pregnancy tissue."
+    ],
+    "keyIdea": "Confirmation requires appropriate clinical assessment, not bleeding color alone.",
+    "keyIdeaAr": "يتطلب التأكيد تقييماً سريرياً مناسباً وليس لون النزف وحده.",
+    "rationales": [
+      "Incomplete miscarriage involves retained tissue.",
+      "Threatened miscarriage involves bleeding with ongoing potentially viable pregnancy.",
+      "Complete miscarriage involves expulsion of all pregnancy tissue.",
+      "Missed miscarriage involves retained nonviable pregnancy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 834 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 miscarriage and ectopic pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng126"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng126",
+    "answerDistinction": [
+      "If an intrauterine pregnancy was never confirmed, an empty uterus does not exclude ectopic pregnancy.",
+      "إذا لم يؤكد حمل داخل الرحم سابقاً فإن الرحم الفارغ لا يستبعد الحمل خارج الرحم."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
