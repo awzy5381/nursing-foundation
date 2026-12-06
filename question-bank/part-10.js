@@ -7,24 +7,24 @@
       "title": "Question 1688",
       "topic": "cardiac",
       "question": [
-        "A patient comes to the emergency department with leg pain during walking that goes away with rest. The provider suspects atherosclerosis of the leg arteries (peripheral artery disease). Where does the patient most typically report this pain?",
+        "A patient comes to the emergency department complaining of leg pain on walking that eases with rest. The doctor suspects atherosclerosis of the leg arteries. Where would the patient report pain that shows the disease has progressed?",
         [
           "Calf",
-          "Shin",
           "Ankle",
-          "Top of the foot"
+          "Knee",
+          "Thigh"
         ],
         0,
-        "Narrowing of the superficial femoral artery limits blood flow to the calf muscles during exercise, so calf pain (claudication) is the classic complaint."
+        "Narrowing of the femoropopliteal arteries starves the calf muscles during walking, so calf pain (claudication) is the classic site of reported pain."
       ],
       "keyIdea": "Intermittent claudication in leg atherosclerosis is typically felt in the calf during walking and relieved by rest.",
       "rationales": [
-        "Narrowing of the superficial femoral artery limits blood flow to the calf muscles during exercise, so calf pain (claudication) is the classic complaint.",
-        "The shin is not the usual muscle group affected; claudication is felt in the large working muscle, the calf, rather than over the bone.",
-        "Ankle pain is more typical of joint problems, not exercise-induced muscle ischemia from arterial narrowing.",
-        "Pain on the top of the foot or in the toes suggests very advanced disease with rest pain, not the typical early claudication site."
+        "Narrowing of the femoropopliteal arteries starves the calf muscles during walking, so calf pain (claudication) is the classic site of reported pain.",
+        "The ankle is mostly tendon and joint, so it is not the working muscle group that becomes ischemic and painful on walking.",
+        "Knee pain on walking points more to a joint problem such as osteoarthritis than to arterial claudication.",
+        "Thigh pain suggests a blockage higher up (aortoiliac or common femoral), which is a different level of disease than the typical calf claudication."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 1",
+      "pdfSource": "SNLE 2026 recall patterns, item 1",
       "clinicalReferences": [
         {
           "label": "NHS: Peripheral arterial disease",
@@ -39,24 +39,24 @@
       "title": "Question 1689",
       "topic": "cardiac",
       "question": [
-        "A patient presents with chest pain rated 7 out of 10. The pain began 3 days ago, is centered in the middle of the chest, and has worsened through the day. Which characteristic of the pain should the nurse ask about next?",
+        "A patient presents with severe chest pain rated 7 on the pain scale. The pain started 3 days ago and has been increasing throughout the day. The patient has already described where the pain is and what it feels like. Which characteristic of the pain should the nurse ask about next?",
         [
-          "Whether the pain stays in one place or spreads",
-          "The patient's usual daily diet",
-          "The patient's occupation and work hours",
-          "Whether relatives have had surgery"
+          "Timing",
+          "Radiation",
+          "Quality",
+          "Duration"
         ],
-        0,
-        "Radiation to the arm, jaw or back helps distinguish cardiac from non-cardiac pain, and it is the next pain characteristic to complete after onset, severity and location."
+        1,
+        "Radiation to the arm, jaw or back is the characteristic still missing, and it helps separate cardiac from non-cardiac chest pain."
       ],
       "keyIdea": "A full pain assessment covers onset, location, duration, character, severity and radiation; radiation is key for chest pain.",
       "rationales": [
-        "Radiation to the arm, jaw or back helps distinguish cardiac from non-cardiac pain, and it is the next pain characteristic to complete after onset, severity and location.",
-        "Diet history may be useful later but is not a characteristic of the pain itself.",
-        "Occupation is background information, not part of the symptom analysis of the current pain.",
-        "General family surgical history does not describe the pain and can wait until the focused pain assessment is complete."
+        "Timing (onset and pattern) is already known: it began 3 days ago and is worsening through the day.",
+        "Radiation to the arm, jaw or back is the characteristic still missing, and it helps separate cardiac from non-cardiac chest pain.",
+        "Quality (sharp, pressure, burning) has already been described in this scenario, so it does not need to be asked again.",
+        "Duration is already known from the 3-day history and the progression through the day, so it adds little new information now."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 2",
+      "pdfSource": "SNLE 2026 recall patterns, item 2",
       "clinicalReferences": [
         {
           "label": "NHS: Chest pain",
@@ -73,22 +73,22 @@
       "question": [
         "In the lower extremities, atherosclerosis most commonly develops in which area?",
         [
-          "Foot",
+          "Calf",
+          "Ankle",
           "Knee",
-          "Thigh",
-          "Ankle"
+          "Thigh"
         ],
-        2,
-        "Plaque most often forms in the femoral (superficial femoral) artery in the thigh, where the vessel passes through the adductor canal."
+        3,
+        "Plaque most often forms in the superficial femoral artery in the thigh, especially where it passes through the adductor canal."
       ],
       "keyIdea": "Lower-limb atherosclerosis most often involves the femoral artery in the thigh.",
       "rationales": [
-        "Foot arteries can be affected, especially in diabetes, but this is not the most common site of plaque formation.",
-        "The popliteal artery behind the knee can be involved, but it is less common than the femoral segment.",
-        "Plaque most often forms in the femoral (superficial femoral) artery in the thigh, where the vessel passes through the adductor canal.",
-        "Ankle arteries are small distal vessels and are less frequently the primary site of atherosclerosis."
+        "The calf is where the pain of claudication is felt, but the plaque itself most often sits higher, in the femoral artery.",
+        "Ankle vessels are small distal arteries and are less often the primary site of plaque.",
+        "The popliteal artery behind the knee can be involved, but it is less common than the femoral segment above it.",
+        "Plaque most often forms in the superficial femoral artery in the thigh, especially where it passes through the adductor canal."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 3",
+      "pdfSource": "SNLE 2026 recall patterns, item 3",
       "clinicalReferences": [
         {
           "label": "NHS: Peripheral arterial disease",
@@ -103,24 +103,24 @@
       "title": "Question 1691",
       "topic": "cardiac",
       "question": [
-        "A healthy adult has bluish fingers and toes in a very cold room, but the lips and tongue are pink and the central body is warm. What is the most likely cause of the cyanosis in the extremities?",
+        "A healthy adult has bluish fingers and toes in a cold room, but the lips and tongue are pink. What causes cyanosis in the extremities in this situation?",
         [
-          "Severe lung disease lowering oxygen levels",
-          "Exposure to a cold environment",
-          "Severe anemia",
-          "Overheating with dilated skin vessels"
+          "High altitude",
+          "Room with a cold temperature",
+          "Warm room temperature",
+          "Elevated body temperature"
         ],
         1,
-        "Cold causes vasoconstriction and slows blood flow, so tissues extract more oxygen and the extremities look blue (peripheral cyanosis)."
+        "Cold causes vasoconstriction and slow blood flow, so tissues extract more oxygen and the extremities look blue (peripheral cyanosis)."
       ],
       "keyIdea": "Cold exposure is a common benign cause of peripheral cyanosis; central cyanosis in the lips and tongue signals hypoxemia.",
       "rationales": [
-        "Lung disease causes central cyanosis, which also shows in the lips and tongue; here the lips are pink.",
-        "Cold causes vasoconstriction and slows blood flow, so tissues extract more oxygen and the extremities look blue (peripheral cyanosis).",
-        "Severe anemia causes pallor and does not typically produce blue extremities because too little hemoglobin is present to appear deoxygenated.",
-        "Overheating dilates skin vessels and gives flushed, warm skin, the opposite of cyanosis."
+        "High altitude lowers oxygen in the air and causes central cyanosis, which would also show in the lips and tongue; here they are pink.",
+        "Cold causes vasoconstriction and slow blood flow, so tissues extract more oxygen and the extremities look blue (peripheral cyanosis).",
+        "A warm room dilates skin vessels and improves flow, which makes cyanosis less likely.",
+        "Fever or high body temperature causes vasodilation and flushed, warm skin, the opposite of cyanosis."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 4",
+      "pdfSource": "SNLE 2026 recall patterns, item 4",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Cyanosis",
@@ -135,24 +135,24 @@
       "title": "Question 1692",
       "topic": "cardiac",
       "question": [
-        "A 62-year-old man with unstable angina is admitted for coronary artery bypass surgery and says he is very afraid of open-heart surgery. Which assessment finding needs the nurse's immediate attention to prepare him for surgery?",
+        "A 62-year-old man is admitted to the cardiac surgery ward for coronary artery bypass surgery. He has had unstable angina for the past year and is apprehensive about the open-heart surgery. Which essential assessment needs immediate attention?",
         [
-          "His usual sleep schedule at home",
-          "The number of years he has had angina",
-          "His fear and anxiety about the procedure",
-          "His preferred hospital meals"
+          "Fear and anxiety regarding the procedure",
+          "Need for a spirometer and breathing exercises",
+          "Readiness to learn about the postoperative diet",
+          "Preferences for hospital visiting hours"
         ],
-        2,
-        "Fear and anxiety raise heart rate, blood pressure and oxygen demand, which can worsen unstable angina and reduce his ability to understand teaching, so this is addressed first."
+        0,
+        "Fear and anxiety raise heart rate, blood pressure and oxygen demand, which can worsen unstable angina and block his ability to learn, so they are assessed first."
       ],
       "keyIdea": "Preoperative anxiety in a cardiac patient is a priority because stress increases myocardial oxygen demand and limits learning.",
       "rationales": [
-        "Sleep habits are useful but are not the immediate need before surgery.",
-        "Duration of angina is already known and does not address his current distress.",
-        "Fear and anxiety raise heart rate, blood pressure and oxygen demand, which can worsen unstable angina and reduce his ability to understand teaching, so this is addressed first.",
-        "Meal preferences are a comfort issue and have no priority over his emotional state before major surgery."
+        "Fear and anxiety raise heart rate, blood pressure and oxygen demand, which can worsen unstable angina and block his ability to learn, so they are assessed first.",
+        "Incentive spirometry teaching is important before surgery, but it can only be learned well once his anxiety is addressed.",
+        "Readiness to learn about the postoperative diet is a later teaching topic and is not urgent before surgery.",
+        "Visiting hours are a comfort preference and have no priority over his emotional and cardiac state."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 5",
+      "pdfSource": "SNLE 2026 recall patterns, item 5",
       "clinicalReferences": [
         {
           "label": "AHA: Coronary artery bypass surgery",
@@ -167,24 +167,24 @@
       "title": "Question 1693",
       "topic": "cardiac",
       "question": [
-        "A nurse finds a 60-year-old patient with heart failure and reduced ejection fraction alert, oriented and with healthy pink skin. The ECG shows an irregular rapid rhythm with absent P waves (atrial fibrillation), and blood pressure is stable. Which medication does the nurse anticipate the provider will order for rate and rhythm control?",
+        "The nurse is caring for a 60-year-old patient on the medical-surgical unit. On entering the room, the nurse finds the patient alert and oriented, with healthy pink skin and stable blood pressure. The ECG shows a fast, irregular rhythm with absent P waves (atrial fibrillation). Which initial action is the most appropriate?",
         [
-          "Intravenous diltiazem",
-          "Intravenous adenosine",
-          "Intravenous amiodarone",
-          "Intravenous atropine"
+          "Defibrillate",
+          "Cardioversion",
+          "Pacemaker preparation",
+          "Intravenous amiodarone"
         ],
-        2,
-        "Amiodarone is an antiarrhythmic suitable for a stable patient with AF and heart failure because it does not depress contractility."
+        3,
+        "In a stable patient the rhythm is treated with medication first, and IV amiodarone is an antiarrhythmic used for rhythm and rate control in atrial fibrillation."
       ],
-      "keyIdea": "In stable AF with reduced ejection fraction, IV amiodarone is preferred because calcium channel blockers worsen heart failure.",
+      "keyIdea": "In stable atrial fibrillation (alert patient, good color, normal blood pressure) the patient is not shocked; the provider uses medication such as IV amiodarone, and electrical therapy is kept for unstable rhythms.",
       "rationales": [
-        "Diltiazem is usually the rate-control drug in stable AF, but it is avoided in heart failure with reduced ejection fraction because it lowers contractility.",
-        "Adenosine is used for supraventricular tachycardia with regular rhythm; it does not convert atrial fibrillation.",
-        "Amiodarone is an antiarrhythmic suitable for a stable patient with AF and heart failure because it does not depress contractility.",
-        "Atropine speeds the heart rate and would worsen a rapid rhythm."
+        "Defibrillation is for pulseless ventricular tachycardia or ventricular fibrillation, not for a patient who is alert with good color.",
+        "Synchronized cardioversion is reserved for unstable patients (hypotension, chest pain, altered consciousness); this patient is stable.",
+        "A pacemaker is for symptomatic bradycardia or heart block, not for a fast irregular rhythm.",
+        "In a stable patient the rhythm is treated with medication first, and IV amiodarone is an antiarrhythmic used for rhythm and rate control in atrial fibrillation."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 6",
+      "pdfSource": "SNLE 2026 recall patterns, item 6",
       "clinicalReferences": [
         {
           "label": "AHA: Atrial fibrillation guideline",
@@ -199,24 +199,24 @@
       "title": "Question 1694",
       "topic": "cardiac",
       "question": [
-        "A 45-year-old woman has a severe throbbing headache at the crown of her head since last night. She has had hypertension for 5 years and takes her medicine only when she has a headache. Her blood pressure is mildly elevated and she is admitted to find the cause of the headache. What should the nurse do first?",
+        "A 45-year-old woman comes to the outpatient department with a severe, throbbing headache at the crown of her head since last night. She has been hypertensive for the past five years but takes her antihypertensive medicines only when she has a headache, not daily. She took her medicine twice since last night. Her blood pressure is mildly elevated and she is admitted to find the cause of her headache. Which nursing intervention is required first?",
         [
-          "Give a double dose of her antihypertensive",
-          "Start an intravenous infusion of sedatives",
-          "Discharge her with instructions to take medicine daily",
-          "Prepare the patient for a physical examination"
+          "Document the information that is gathered",
+          "Arrange for investigations as ordered",
+          "Prepare the patient for physical examination",
+          "Promote rest and relaxation"
         ],
-        3,
+        2,
         "The cause of the headache must be assessed first, so the nurse prepares her for a full physical and neurological examination."
       ],
       "keyIdea": "Assess before treating: prepare the patient for examination and diagnostic work-up to find the cause of a new severe headache.",
       "rationales": [
-        "Doubling doses without assessment is unsafe and the blood pressure is only mildly raised.",
-        "Sedatives do not treat the cause and can mask neurological changes.",
-        "Education on daily use is important but only after the cause of the headache is found; she has been admitted for evaluation.",
-        "The cause of the headache must be assessed first, so the nurse prepares her for a full physical and neurological examination."
+        "Documentation is done after the information is gathered and the patient has been assessed, so it does not come first.",
+        "Investigations follow the examination and orders; arranging tests before the patient is examined skips the assessment step.",
+        "The cause of the headache must be assessed first, so the nurse prepares her for a full physical and neurological examination.",
+        "Rest and relaxation are comfort measures; they do not find the cause and should not delay the assessment."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 7",
+      "pdfSource": "SNLE 2026 recall patterns, item 7",
       "clinicalReferences": [
         {
           "label": "NICE NG136: Hypertension in adults",
@@ -231,24 +231,24 @@
       "title": "Question 1695",
       "topic": "cardiac",
       "question": [
-        "Which of the following is a life-threatening cause of chest pain that is not of cardiac origin and needs urgent evaluation?",
+        "Which of the following is NOT a cardiac or pulmonary cause of life-threatening chest pain?",
         [
-          "Costochondritis",
-          "Gastroesophageal reflux",
-          "Panic attack",
+          "Pulmonary embolism",
+          "Myocardial infarction",
+          "Acute coronary syndrome",
           "Esophageal rupture"
         ],
         3,
-        "Esophageal rupture can cause mediastinitis and sepsis, so it is a life-threatening non-cardiac cause of chest pain."
+        "Esophageal rupture is a gastro-esophageal cause, not a cardiac or pulmonary one, so it is the exception in this list (it is still an emergency)."
       ],
-      "keyIdea": "Life-threatening causes of chest pain include MI, pulmonary embolism, aortic dissection, tension pneumothorax and esophageal rupture.",
+      "keyIdea": "Pulmonary embolism, MI and ACS are cardiopulmonary causes of life-threatening chest pain; esophageal rupture is also dangerous but is a non-cardiopulmonary cause (exam key: the 'not' item).",
       "rationales": [
-        "Costochondritis is inflammation of the rib cartilage, painful but benign and not life-threatening.",
-        "Reflux causes burning pain and is common and not immediately life-threatening.",
-        "A panic attack can cause chest tightness but is not a dangerous structural cause.",
-        "Esophageal rupture can cause mediastinitis and sepsis, so it is a life-threatening non-cardiac cause of chest pain."
+        "Pulmonary embolism is a life-threatening pulmonary cause of chest pain.",
+        "Myocardial infarction is a life-threatening cardiac cause of chest pain.",
+        "Acute coronary syndrome (unstable angina or MI) is a life-threatening cardiac cause of chest pain.",
+        "Esophageal rupture is a gastro-esophageal cause, not a cardiac or pulmonary one, so it is the exception in this list (it is still an emergency)."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 8",
+      "pdfSource": "SNLE 2026 recall patterns, item 8",
       "clinicalReferences": [
         {
           "label": "NHS: Chest pain",
@@ -263,24 +263,24 @@
       "title": "Question 1696",
       "topic": "community",
       "question": [
-        "A mother of nine children, three with congenital anomalies (one with Down syndrome), has low income and uses no family planning method. The primary care nurse refers her to the community health nurse for counseling. Which type of home visit should the community health nurse conduct?",
+        "A mother of nine children, three of whom have congenital anomalies (one of them with Down syndrome), is a primary school graduate with low financial status. She is not using any method of family planning, and the primary health care nurse has referred her for counseling. Which type of home visit should the community health nurse conduct for this client?",
         [
-          "Routine visit",
-          "Emergency visit",
-          "Courtesy visit",
-          "Selective visit"
+          "Systematic routine",
+          "Selective",
+          "Follow-up",
+          "Field trip"
         ],
-        3,
+        1,
         "A selective visit is planned for a family with identified high-risk needs, such as this mother, so the nurse can focus on counseling."
       ],
       "keyIdea": "A selective home visit targets high-risk families with specific identified needs.",
       "rationales": [
-        "Routine visits are made to every family at regular intervals regardless of specific risk.",
-        "Emergency visits respond to a sudden crisis, which is not described here.",
-        "Courtesy visits are social visits to build rapport and do not address a high-risk problem.",
-        "A selective visit is planned for a family with identified high-risk needs, such as this mother, so the nurse can focus on counseling."
+        "A systematic routine visit is made to all families at regular intervals regardless of specific risk.",
+        "A selective visit is planned for a family with identified high-risk needs, such as this mother, so the nurse can focus on counseling.",
+        "A follow-up visit checks progress of a problem already being treated; this is a first counseling visit.",
+        "A field trip is an educational outing and is not a type of home visit."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 9",
+      "pdfSource": "SNLE 2026 recall patterns, item 9",
       "clinicalReferences": [
         {
           "label": "WHO: Primary health care",
@@ -295,24 +295,24 @@
       "title": "Question 1697",
       "topic": "community",
       "question": [
-        "A community health nurse is helping a mother of nine children, three with Down syndrome or other anomalies, who uses no family planning method. After data collection and planning, the nurse delivers counseling and teaching. In which phase of the nursing process is this done?",
+        "A mother of nine children, three of them with congenital anomalies (Down syndrome), is a primary school graduate with low socioeconomic status. She is not using any method of family planning. The primary health care nurse has referred her for counseling. In which phase of the home visit is the intervention carried out?",
         [
-          "Assessment",
-          "Planning",
-          "Evaluation",
-          "Action"
+          "Initial",
+          "Closing",
+          "Action",
+          "Terminal"
         ],
-        3,
-        "Action (implementation) is when the planned interventions, such as counseling, are carried out."
+        2,
+        "The action (working) phase is when planned interventions such as counseling and teaching are carried out."
       ],
       "keyIdea": "Carrying out the planned interventions is the action (implementation) phase of the nursing process.",
       "rationales": [
-        "Assessment is the data-gathering phase, which has already occurred.",
-        "Planning sets goals and chooses interventions; the plan is already made.",
-        "Evaluation checks outcomes after the interventions have been delivered.",
-        "Action (implementation) is when the planned interventions, such as counseling, are carried out."
+        "The initial phase covers introduction, building rapport and gathering data, not delivering the intervention.",
+        "The closing phase summarizes what was done, confirms the plan and arranges the next visit.",
+        "The action (working) phase is when planned interventions such as counseling and teaching are carried out.",
+        "The terminal phase is the end of the visit or of the whole service relationship, not the time for delivering the intervention."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 10",
+      "pdfSource": "SNLE 2026 recall patterns, item 10",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Nursing Process",
@@ -327,24 +327,24 @@
       "title": "Question 1698",
       "topic": "community",
       "question": [
-        "A hospital infection control team is studying hospital-acquired infections. The team pulls out the files of the patients who had an infection to review them. Which step of the research process is this?",
+        "A hospital infection control team is conducting a study on hospital-acquired infections. The team takes out the files of the patients who had an infection. What is this step called?",
         [
-          "Data analysis",
-          "Reporting results",
-          "Formulating a hypothesis",
-          "Selecting the study sample"
+          "Sorting",
+          "Reporting",
+          "Selecting",
+          "Archiving"
         ],
-        3,
-        "Choosing the patient files that meet the study criteria is selecting the sample (subjects or records) for the study."
+        2,
+        "Selecting is picking the records that meet the study criteria, here the files of the infected patients."
       ],
       "keyIdea": "Identifying and choosing the records or participants to include is the sampling or selection step of a study.",
       "rationales": [
-        "Data analysis happens after the data have been collected.",
-        "Reporting is the final step when findings are shared.",
-        "A hypothesis is a prediction formulated before data collection, not the pulling of files.",
-        "Choosing the patient files that meet the study criteria is selecting the sample (subjects or records) for the study."
+        "Sorting arranges records into groups or order after they have been chosen; it is not the choosing itself.",
+        "Reporting is the final step in which findings are written and shared.",
+        "Selecting is picking the records that meet the study criteria, here the files of the infected patients.",
+        "Archiving is storing records for the long term, the opposite of taking files out for review."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 11",
+      "pdfSource": "SNLE 2026 recall patterns, item 11",
       "clinicalReferences": [
         {
           "label": "CDC: Healthcare-associated infections",
@@ -359,24 +359,24 @@
       "title": "Question 1699",
       "topic": "community",
       "question": [
-        "Factory workers are exposed to accidents and injuries from machinery and complain of backache from lifting and bending. Which type of occupational hazard is this?",
+        "Factory workers are exposed to accidents and injuries and complain of backache and other problems. What type of occupational hazard is this?",
         [
+          "Physical",
+          "Psychological",
           "Mechanical",
-          "Chemical",
-          "Biological",
-          "Psychosocial"
+          "Chemical"
         ],
-        0,
-        "Mechanical hazards include machinery, falls, heavy lifting and poor posture that cause injuries and back problems."
+        2,
+        "Mechanical hazards include machinery, falls, lifting and poor posture that cause accidents, injuries and back problems."
       ],
       "keyIdea": "Accidents, injuries and strain from machines or lifting are mechanical occupational hazards.",
       "rationales": [
-        "Mechanical hazards include machinery, falls, heavy lifting and poor posture that cause injuries and back problems.",
-        "Chemical hazards involve exposure to dusts, fumes or solvents, which are not described.",
-        "Biological hazards involve germs such as bacteria or viruses, not accidents or backache.",
-        "Psychosocial hazards involve stress, violence or workload and not physical injury from equipment."
+        "Physical hazards are energy exposures such as noise, heat, vibration and radiation, which are not described here.",
+        "Psychological hazards involve stress, shift work or violence, not injuries and backache.",
+        "Mechanical hazards include machinery, falls, lifting and poor posture that cause accidents, injuries and back problems.",
+        "Chemical hazards involve dusts, fumes or solvents, which are not mentioned."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 12",
+      "pdfSource": "SNLE 2026 recall patterns, item 12",
       "clinicalReferences": [
         {
           "label": "WHO: Occupational health",
@@ -393,22 +393,22 @@
       "question": [
         "Which diseases does the MMR vaccine protect against?",
         [
-          "Measles, meningitis, rubella",
-          "Mumps, malaria, rabies",
           "Measles, mumps, rubella",
-          "Measles, mumps, rotavirus"
+          "Meningitis only",
+          "Hepatitis",
+          "Influenza"
         ],
-        2,
+        0,
         "MMR protects against measles, mumps and rubella."
       ],
       "keyIdea": "MMR stands for measles, mumps and rubella.",
       "rationales": [
-        "Meningitis is not covered by MMR, which does not include a meningococcal component.",
-        "Malaria and rabies are not covered by MMR, which is a viral combination vaccine.",
         "MMR protects against measles, mumps and rubella.",
-        "Rotavirus has its own oral vaccine and is not part of MMR."
+        "MMR contains no meningococcal component, and it is not directed at meningitis.",
+        "Hepatitis A and B have their own separate vaccines and are not part of MMR.",
+        "Influenza needs its own yearly vaccine and is not covered by MMR."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 13",
+      "pdfSource": "SNLE 2026 recall patterns, item 13",
       "clinicalReferences": [
         {
           "label": "CDC: MMR vaccine",
@@ -423,24 +423,24 @@
       "title": "Question 1701",
       "topic": "community",
       "question": [
-        "A mother of nine children, three of whom have Down syndrome or other anomalies, is referred for family planning counseling. Which term describes any restriction or lack of ability to perform an activity in the manner considered normal for a person?",
+        "A mother of nine children, three of whom have congenital anomalies (Down syndrome), is a primary school graduate with low financial status. She is not using any method of family planning, so the primary health care nurse has referred her for counseling. Which of the following terms describes any restriction or lack of ability to perform an activity?",
         [
           "Impairment",
-          "Disability",
-          "Handicap",
-          "Morbidity"
+          "Abnormality",
+          "Handicapped",
+          "Disability"
         ],
-        1,
-        "Disability is any restriction or lack of ability to perform an activity within the range considered normal."
+        3,
+        "Disability is any restriction or lack of ability to perform an activity in the manner considered normal."
       ],
       "keyIdea": "Impairment is the body problem, disability is the activity limitation, and handicap is the resulting social disadvantage.",
       "rationales": [
         "Impairment is a loss or abnormality of body structure or function, not the activity restriction itself.",
-        "Disability is any restriction or lack of ability to perform an activity within the range considered normal.",
-        "Handicap is the social disadvantage resulting from impairment or disability, not the activity limitation.",
-        "Morbidity is the rate of illness in a population and does not describe a functional limitation."
+        "Abnormality is a general word for a deviation from normal and is not the term for an activity limitation.",
+        "Handicap is the social disadvantage that results from an impairment or disability, not the activity limitation.",
+        "Disability is any restriction or lack of ability to perform an activity in the manner considered normal."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 14",
+      "pdfSource": "SNLE 2026 recall patterns, item 14",
       "clinicalReferences": [
         {
           "label": "WHO: ICF classification",
@@ -455,24 +455,24 @@
       "title": "Question 1702",
       "topic": "community",
       "question": [
-        "Which of the following directly affects the success of the primary health care system in a community?",
+        "Which of the following directly affects the primary health care system?",
         [
+          "Socioeconomic system",
+          "Gender and genetics",
           "Accessibility of health facilities",
-          "The number of private specialty clinics",
-          "The architectural style of hospitals",
-          "The size of tertiary hospital budgets"
+          "Number of specialist beds in tertiary hospitals"
         ],
-        0,
-        "Primary health care depends on services being physically, financially and culturally accessible to the community."
+        2,
+        "Primary health care depends on services being physically, financially and culturally accessible, so accessibility directly affects the system."
       ],
       "keyIdea": "Accessibility is a core principle of primary health care: services must be reachable by everyone.",
       "rationales": [
-        "Primary health care depends on services being physically, financially and culturally accessible to the community.",
-        "Private specialty clinics serve a few people and are not the core of primary health care.",
-        "Hospital design does not determine whether people can reach basic services.",
-        "Tertiary hospital budgets support advanced care, not first-contact community care."
+        "The socioeconomic system is a broad social determinant of health; it shapes health indirectly rather than being a feature of the primary health care service itself.",
+        "Gender and genetics are individual factors in a person's health, not factors of how the primary care system operates.",
+        "Primary health care depends on services being physically, financially and culturally accessible, so accessibility directly affects the system.",
+        "Specialist beds in tertiary hospitals belong to advanced care, not to first-contact community care."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 15",
+      "pdfSource": "SNLE 2026 recall patterns, item 15",
       "clinicalReferences": [
         {
           "label": "WHO: Primary health care",
@@ -487,24 +487,24 @@
       "title": "Question 1703",
       "topic": "community",
       "question": [
-        "A nurse designs a health program to reduce mortality, prevent disability and improve the well-being of older adults. Which screening test is most likely to be recommended about every five years?",
+        "A nurse designs a health program to reduce mortality, prevent physical disability and enhance the well-being of elderly men and women. Which screening test is most likely to be recommended every five years?",
         [
-          "Mammography",
-          "Cholesterol (lipid) level",
-          "Fecal occult blood test",
-          "Blood pressure measurement"
+          "Cholesterol level",
+          "Digital rectal examination",
+          "Vision test",
+          "Dental examination"
         ],
-        1,
-        "Cholesterol screening is commonly repeated about every five years in adults with normal results."
+        0,
+        "Cholesterol screening is commonly repeated about every five years in adults when results are normal."
       ],
       "keyIdea": "Lipid screening is typically repeated about every five years when results are normal.",
       "rationales": [
-        "Mammography is usually recommended every one to two years in eligible women.",
-        "Cholesterol screening is commonly repeated about every five years in adults with normal results.",
-        "Fecal occult blood testing is usually done yearly.",
-        "Blood pressure is checked at each health contact, at least yearly, not every five years."
+        "Cholesterol screening is commonly repeated about every five years in adults when results are normal.",
+        "Digital rectal examination is not a routine five-yearly test; prostate or rectal screening is individualized or done at other intervals.",
+        "Vision tests in older adults are usually done every one to two years because eyesight changes more quickly.",
+        "Dental examinations are usually recommended every six to twelve months."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 16",
+      "pdfSource": "SNLE 2026 recall patterns, item 16",
       "clinicalReferences": [
         {
           "label": "USPSTF: Recommendations",
@@ -519,24 +519,24 @@
       "title": "Question 1704",
       "topic": "community",
       "question": [
-        "A mother of nine children, three with Down syndrome or other anomalies, is referred for counseling. Which of the following is a barrier facing the team that provides health services to individuals with disabilities?",
+        "A mother of nine children, three of whom have congenital anomalies (one of them with Down syndrome), is a primary school graduate with low financial status. She is not using any method of family planning, and the primary health care nurse has referred her for counseling. Which of the following is a barrier facing the team responsible for providing health services to individuals with disabilities?",
         [
-          "Multidisciplinary teamwork",
-          "Rigid rules and procedures",
-          "Community-based rehabilitation",
-          "Adequate funding"
+          "Sensory limitations",
+          "Rigid rules",
+          "Developmental disabilities",
+          "Deafness and hearing limitations"
         ],
         1,
-        "Rigid rules limit flexibility to meet individual needs and delay services, making them a barrier."
+        "Rigid rules and inflexible procedures stop the team from adapting services to individual needs, so they are a barrier."
       ],
       "keyIdea": "Rigid rules and inflexible procedures block individualized services for people with disabilities.",
       "rationales": [
-        "Teamwork supports comprehensive care and is a strength, not a barrier.",
-        "Rigid rules limit flexibility to meet individual needs and delay services, making them a barrier.",
-        "Community-based rehabilitation increases access and is a facilitator.",
-        "Adequate funding helps services run and is a facilitator, not a barrier."
+        "Sensory limitations describe a client condition the team must adapt to, not a barrier in the service system.",
+        "Rigid rules and inflexible procedures stop the team from adapting services to individual needs, so they are a barrier.",
+        "Developmental disabilities are a client condition that the service must accommodate, not a system barrier.",
+        "Deafness and hearing limitations are a client communication need, not an organizational barrier faced by the team."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 17",
+      "pdfSource": "SNLE 2026 recall patterns, item 17",
       "clinicalReferences": [
         {
           "label": "WHO: Disability",
@@ -551,24 +551,24 @@
       "title": "Question 1705",
       "topic": "community",
       "question": [
-        "The incidence rate of a disease has stayed the same for 10 years, but its prevalence has risen. Which statement best explains this?",
+        "The incidence rate of a disease has stayed the same for 10 years, but its prevalence has now increased. The disease prevalence is higher in 5-year-old children than in 10-year-old children. Assuming case fatality has not changed, which statement is correct?",
         [
-          "The duration of the disease has become longer",
-          "The case fatality has increased",
-          "The duration of the disease has become shorter",
-          "The number of new cases has fallen"
+          "The incidence rate is higher in younger children",
+          "The incidence rate is higher in older children",
+          "The fatality rate increases in older children",
+          "The duration of the disease is longer"
         ],
-        0,
-        "Prevalence depends on incidence times duration; with stable incidence, a rise in prevalence means patients are living with the disease longer."
+        3,
+        "Prevalence is roughly incidence multiplied by duration; with constant incidence, higher prevalence means patients live with the disease longer."
       ],
       "keyIdea": "Prevalence is roughly incidence multiplied by duration; if incidence is constant, rising prevalence means longer disease duration.",
       "rationales": [
-        "Prevalence depends on incidence times duration; with stable incidence, a rise in prevalence means patients are living with the disease longer.",
-        "Higher case fatality would remove patients sooner and lower prevalence.",
-        "A shorter duration would also lower prevalence, the opposite of what was seen.",
-        "New cases are measured by incidence, which stayed the same."
+        "The stem says incidence has stayed the same, so more new cases in younger children cannot explain the rise in prevalence.",
+        "Higher incidence in older children would raise prevalence in the older group, the opposite of what is observed.",
+        "Higher fatality would shorten survival and lower prevalence, and it is excluded by assuming case fatality is unchanged.",
+        "Prevalence is roughly incidence multiplied by duration; with constant incidence, higher prevalence means patients live with the disease longer."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 18",
+      "pdfSource": "SNLE 2026 recall patterns, item 18",
       "clinicalReferences": [
         {
           "label": "CDC: Principles of Epidemiology",
@@ -583,24 +583,24 @@
       "title": "Question 1706",
       "topic": "emergency",
       "question": [
-        "After a physician inserts a subclavian central venous catheter, blood flows back from the catheter. The patient then becomes restless with sudden shortness of breath, chest pain, and absent breath sounds with hyperresonance on the same side. What is the most likely problem?",
+        "After a physician inserts a subclavian central venous catheter, blood is seen flowing from the catheter and the patient becomes restless with respiratory distress. What is the most likely problem?",
         [
-          "Air embolism",
-          "Cardiac tamponade",
-          "Pulmonary edema from fluid overload",
+          "Right-sided heart failure",
+          "Pneumonia",
+          "Pulmonary embolism",
           "Pneumothorax"
         ],
         3,
-        "The needle can puncture the pleura during subclavian insertion, causing pneumothorax with unilateral absent breath sounds and respiratory distress."
+        "The needle can puncture the pleura during subclavian insertion, causing pneumothorax with sudden respiratory distress and restlessness."
       ],
       "keyIdea": "Pneumothorax is a known complication of subclavian line insertion; check for unilateral absent breath sounds and obtain a chest x-ray.",
       "rationales": [
-        "Air embolism would more likely cause sudden hypotension and a churning murmur, not unilateral absent breath sounds.",
-        "Tamponade would show muffled heart sounds, hypotension and distended neck veins, not one-sided hyperresonance.",
-        "Pulmonary edema causes bilateral crackles and develops with fluid overload, not immediately after line placement.",
-        "The needle can puncture the pleura during subclavian insertion, causing pneumothorax with unilateral absent breath sounds and respiratory distress."
+        "Right-sided heart failure develops gradually with edema and distended neck veins, not suddenly after line insertion.",
+        "Pneumonia develops over hours to days with fever and cough, not immediately after a procedure.",
+        "Pulmonary embolism can cause sudden dyspnea, but it is not directly linked to needle insertion and does not explain a lung injury from the procedure.",
+        "The needle can puncture the pleura during subclavian insertion, causing pneumothorax with sudden respiratory distress and restlessness."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 19",
+      "pdfSource": "SNLE 2026 recall patterns, item 19",
       "clinicalReferences": [
         {
           "label": "NHS: Pneumothorax",
@@ -615,24 +615,24 @@
       "title": "Question 1707",
       "topic": "maternity",
       "question": [
-        "A nurse is caring for a laboring client with an epidural catheter for pain relief. The client asks for more pain medication, and a student registered nurse anesthetist (SRNA) comes to give a dose through the catheter. Which action by the SRNA requires the nurse to stop the medication immediately?",
+        "A nurse cares for a client with an epidural catheter for labor pain management and requests additional medication. A student registered nurse anesthetist (SRNA) responds and administers medication via the epidural catheter. Which action performed by the SRNA requires the nurse to stop administration of medication?",
         [
-          "Checking the catheter dressing and the insertion site",
-          "Giving a small test dose before the full dose",
-          "Aspirating bloody fluid into the syringe",
-          "Asking the client to report numbness or tingling"
+          "Aspirating bloody fluid into a syringe",
+          "Obtaining a negative aspiration into a syringe",
+          "Cleansing the port with alcohol for 15 seconds",
+          "Assessing the client's blood pressure"
         ],
-        2,
-        "Blood in the aspirate suggests the catheter tip lies inside a blood vessel. Local anesthetic given into a vein can cause seizures and cardiac toxicity, so the medication must stop."
+        0,
+        "Blood in the aspirate means the catheter tip has migrated into an epidural vein, so injecting local anesthetic could cause systemic toxicity; stop and call the anesthesia provider."
       ],
       "keyIdea": "Blood in the aspirate from an epidural catheter means it is in a blood vessel. Stop the injection and notify the anesthesia provider.",
       "rationales": [
-        "Inspecting the dressing and site is routine care and does not suggest a problem with the catheter position.",
-        "A small test dose is the standard way to detect a misplaced catheter before a full dose is given, so it is safe practice.",
-        "Blood in the aspirate suggests the catheter tip lies inside a blood vessel. Local anesthetic given into a vein can cause seizures and cardiac toxicity, so the medication must stop.",
-        "Asking about numbness or tingling is a normal way to monitor the block and does not mean the dose should be stopped."
+        "Blood in the aspirate means the catheter tip has migrated into an epidural vein, so injecting local anesthetic could cause systemic toxicity; stop and call the anesthesia provider.",
+        "A negative aspiration (no blood or fluid) is the expected, safe result and shows the catheter is not in a vessel or the intrathecal space.",
+        "Scrubbing the needleless port with alcohol before access is correct aseptic technique and does not need to be stopped.",
+        "Checking blood pressure is a routine safety assessment because epidural medication can cause hypotension; it supports, not prevents, safe administration."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 20",
+      "pdfSource": "SNLE 2026 recall patterns, item 20",
       "clinicalReferences": [
         {
           "label": "NICE NG235: Intrapartum care",
@@ -647,24 +647,24 @@
       "title": "Question 1708",
       "topic": "emergency",
       "question": [
-        "A patient arrives at the emergency department with shortness of breath. Vital signs: BP 99/80 mmHg, HR 120/min, RR 11/min, temperature 40 C. ABG: PCO2 50, pH 7.33, HCO3 23. A chest X-ray shows a lung abscess. Which unit should the nurse prepare to admit this patient to?",
+        "A patient comes to the emergency department with dyspnea. The nurse assesses the vital signs: BP 99/80 mmHg, HR 120/min, RR 11/min, temperature 40 C. ABG results: PCO2 50, pH 7.33, HCO3 23. After an X-ray, the patient is diagnosed with a lung abscess. Which unit should the nurse admit the patient to?",
         [
-          "General medical ward with routine vital signs",
-          "Intensive care unit (ICU)",
-          "Outpatient infectious disease clinic",
-          "Short-stay observation unit"
+          "ICU",
+          "CCU",
+          "Medical unit",
+          "Communicable disease pavilion"
         ],
-        1,
-        "The patient has signs of sepsis (fever, tachycardia, low blood pressure) and acute respiratory acidosis from poor ventilation (high PCO2, low RR). This patient may need ventilatory support and intensive monitoring."
+        0,
+        "Fever, tachycardia, narrow pulse pressure and low blood pressure with a raised PCO2 and a slow respiratory rate show sepsis with impending respiratory failure, which needs ICU monitoring and possible ventilation."
       ],
       "keyIdea": "Respiratory acidosis with a slow respiratory rate, fever and low blood pressure signals sepsis and impending respiratory failure. Admit to ICU.",
       "rationales": [
-        "A ward cannot give the close monitoring this patient needs, and routine observations would miss deterioration.",
-        "The patient has signs of sepsis (fever, tachycardia, low blood pressure) and acute respiratory acidosis from poor ventilation (high PCO2, low RR). This patient may need ventilatory support and intensive monitoring.",
-        "Outpatient care is not suitable for an unstable patient with hypotension and an abnormal ABG.",
-        "Observation units are for patients expected to improve within a day. This patient is critically ill and may worsen."
+        "Fever, tachycardia, narrow pulse pressure and low blood pressure with a raised PCO2 and a slow respiratory rate show sepsis with impending respiratory failure, which needs ICU monitoring and possible ventilation.",
+        "The CCU is for primary cardiac problems such as acute coronary syndrome or arrhythmia; this patient's problem is infectious and respiratory.",
+        "A general medical unit gives intermittent monitoring and is not safe for a patient with respiratory acidosis and hemodynamic instability.",
+        "A lung abscess is not spread by the respiratory route like tuberculosis, so isolation in a communicable disease pavilion is not the priority; this patient needs intensive support."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 21",
+      "pdfSource": "SNLE 2026 recall patterns, item 21",
       "clinicalReferences": [
         {
           "label": "NICE NG51: Suspected sepsis",
@@ -679,24 +679,24 @@
       "title": "Question 1709",
       "topic": "emergency",
       "question": [
-        "A patient with second-degree AV block, who takes atropine, adenosine and diltiazem, is found collapsed and apparently in cardiac arrest. The nurse has already checked that the scene is safe. What is the next action?",
+        "A patient with second-degree AV block, whose medications include atropine, adenosine and diltiazem, is found in cardiac arrest. After confirming that the scene is safe, what is the second action?",
         [
-          "Start chest compressions at once",
-          "Attach a defibrillator and analyze the rhythm",
-          "Give atropine to treat the heart block",
-          "Check whether the patient responds"
+          "Check responsiveness",
+          "Shout for help",
+          "Start chest compressions",
+          "Activate EMS"
         ],
-        3,
-        "After scene safety, the next BLS step is to tap the shoulders and shout to check responsiveness. This avoids treating someone who is only asleep or fainted."
+        0,
+        "In the BLS sequence, once the scene is safe the rescuer first taps the patient and shouts to check responsiveness; this confirms that resuscitation is actually needed."
       ],
       "keyIdea": "BLS order: check scene safety, check responsiveness, call for help and the AED, check breathing and pulse, then start compressions.",
       "rationales": [
-        "Compressions begin only after the nurse confirms the patient is unresponsive and not breathing normally.",
-        "The defibrillator is applied after responsiveness is checked, help is called and the AED is brought.",
-        "Drugs come much later in advanced life support. Giving atropine now skips the basic assessment steps.",
-        "After scene safety, the next BLS step is to tap the shoulders and shout to check responsiveness. This avoids treating someone who is only asleep or fainted."
+        "In the BLS sequence, once the scene is safe the rescuer first taps the patient and shouts to check responsiveness; this confirms that resuscitation is actually needed.",
+        "Calling for help comes after the rescuer has confirmed that the patient is unresponsive and not breathing normally.",
+        "Compressions start only after unresponsiveness is confirmed, help is called, and breathing and pulse have been checked (no more than 10 seconds).",
+        "Activating the emergency response system follows the responsiveness check; calling before knowing the patient is unresponsive may be a false alarm."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 22",
+      "pdfSource": "SNLE 2026 recall patterns, item 22",
       "clinicalReferences": [
         {
           "label": "AHA: CPR and ECC Guidelines",
@@ -711,24 +711,24 @@
       "title": "Question 1710",
       "topic": "emergency",
       "question": [
-        "A hospitalized patient is in cardiac arrest with a shockable rhythm. The team has given two shocks and one dose of epinephrine, followed by a third shock and then an antiarrhythmic drug. About 3 to 5 minutes have passed since the first epinephrine. Which medication is most likely given next?",
+        "During CPR of a hospitalized patient after cardiac arrest, two defibrillation shocks and one dose of epinephrine have been given. A third shock was then delivered, followed by an antiarrhythmic medication. About 3 to 5 minutes have passed since the first epinephrine. Which medication is most likely to be given next?",
         [
-          "Atropine 1 mg",
-          "Adenosine 6 mg",
+          "Adenosine",
+          "Lidocaine 2 mg",
           "Epinephrine 1 mg",
-          "Calcium gluconate 1 g"
+          "Sodium bicarbonate"
         ],
         2,
-        "Epinephrine 1 mg is repeated every 3 to 5 minutes throughout the arrest, so the next dose is due after the antiarrhythmic."
+        "Epinephrine 1 mg is repeated every 3 to 5 minutes throughout the arrest, so it is due again after the antiarrhythmic."
       ],
       "keyIdea": "In cardiac arrest, give epinephrine 1 mg every 3 to 5 minutes. For shockable rhythms, add amiodarone after the third shock.",
       "rationales": [
-        "Atropine is no longer part of the cardiac arrest algorithm and does not help a shockable rhythm.",
-        "Adenosine treats certain supraventricular tachycardias in patients with a pulse, not an arrest.",
-        "Epinephrine 1 mg is repeated every 3 to 5 minutes throughout the arrest, so the next dose is due after the antiarrhythmic.",
-        "Calcium is used only for specific causes such as hyperkalemia and is not routine in the shockable arrest sequence."
+        "Adenosine treats stable supraventricular tachycardia and has no role in cardiac arrest.",
+        "Lidocaine is only an alternative to amiodarone, and the antiarrhythmic has already been given; the 2 mg dose is also not a resuscitation dose.",
+        "Epinephrine 1 mg is repeated every 3 to 5 minutes throughout the arrest, so it is due again after the antiarrhythmic.",
+        "Sodium bicarbonate is not given routinely in arrest; it is reserved for specific causes such as hyperkalemia or tricyclic overdose."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 23",
+      "pdfSource": "SNLE 2026 recall patterns, item 23",
       "clinicalReferences": [
         {
           "label": "AHA: CPR and ECC Guidelines (adult advanced life support)",
@@ -743,24 +743,24 @@
       "title": "Question 1711",
       "topic": "emergency",
       "question": [
-        "A patient arrives after a motor vehicle collision smelling of alcohol and restless. There is bluish discoloration around the umbilicus. BP 100/62 mmHg, HR 120/min, RR 24/min, temperature 37.2 C. While the team evaluates the patient for suspected internal abdominal bleeding, which supplies should the nurse obtain?",
+        "A nurse is assessing a patient who just arrived in the department after a motor vehicle collision. The patient has a smell of alcohol on the breath, is restless, and has a bluish discoloration of the abdomen near the umbilicus. BP 100/62 mmHg, HR 120/min, RR 24/min, temperature 37.2 C. While other members of the team evaluate the patient for suspected intra-abdominal bleeding, which of the following should the nurse obtain?",
         [
-          "A lumbar puncture tray",
-          "A chest tube insertion tray",
+          "Pair of elastic support stockings",
           "Supplies for peritoneal lavage",
-          "A tracheostomy set"
+          "Chest tube insertion tray",
+          "Vial of hydralazine"
         ],
-        2,
-        "Periumbilical bruising (Cullen sign) with tachycardia suggests intra-abdominal bleeding after blunt trauma. Peritoneal lavage, or ultrasound (FAST) where available, is used to check for blood in the abdomen."
+        1,
+        "Periumbilical bruising (Cullen sign) with tachycardia and early hypotension suggests intra-abdominal hemorrhage; peritoneal lavage supplies are the exam key for diagnosing blood in the abdomen."
       ],
       "keyIdea": "Bluish discoloration around the umbilicus after blunt trauma suggests intra-abdominal bleeding. Prepare for FAST or peritoneal lavage and watch for shock.",
       "rationales": [
-        "Lumbar puncture checks for central nervous system problems and does not assess abdominal bleeding.",
-        "A chest tube treats pneumothorax or hemothorax, and the findings here point to the abdomen, not the chest.",
-        "Periumbilical bruising (Cullen sign) with tachycardia suggests intra-abdominal bleeding after blunt trauma. Peritoneal lavage, or ultrasound (FAST) where available, is used to check for blood in the abdomen.",
-        "A tracheostomy set is for airway obstruction, and this patient is breathing independently."
+        "Elastic stockings prevent venous thromboembolism and have no role in an unstable trauma patient who may be bleeding.",
+        "Periumbilical bruising (Cullen sign) with tachycardia and early hypotension suggests intra-abdominal hemorrhage; peritoneal lavage supplies are the exam key for diagnosing blood in the abdomen.",
+        "A chest tube treats pneumothorax or hemothorax, which would show decreased breath sounds or tracheal deviation, not abdominal bruising.",
+        "Hydralazine lowers blood pressure; giving an antihypertensive to a patient in early shock would be dangerous."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 24",
+      "pdfSource": "SNLE 2026 recall patterns, item 24",
       "clinicalReferences": [
         {
           "label": "NICE NG39: Major trauma assessment and initial management",
@@ -775,24 +775,24 @@
       "title": "Question 1712",
       "topic": "emergency",
       "question": [
-        "A nurse finds a patient unconscious on the floor and gives a rescue breath, but meets resistance and the chest does not rise. What should the nurse do next?",
+        "A nurse finds a patient unconscious on the floor, with no suspected spinal injury, and attempts to give a rescue breath. There is resistance to air entering the patient's airway. Which action should the nurse take next?",
         [
-          "Perform a blind finger sweep of the mouth",
-          "Give a stronger breath with more force",
-          "Start abdominal thrusts right away",
-          "Re-open the airway with head tilt and chin lift, then try again"
+          "Feel for air movement from the patient's nose",
+          "Perform a finger sweep in the patient's mouth",
+          "Hyperextend the patient's neck",
+          "Administer abdominal thrusts"
         ],
-        3,
-        "A blocked airway is most often caused by the tongue falling back from poor head position. Tilting the head back and lifting the chin re-opens the airway before a second breath is tried."
+        2,
+        "The most common cause of a blocked breath in an unconscious patient is the tongue; re-tilting the head back (head tilt-chin lift) re-opens the airway before trying again. Overextension should be avoided, so this is a repositioning, not a forceful hyperextension."
       ],
       "keyIdea": "If a rescue breath does not go in, first reposition the head (tilt back, lift the chin) and try again. Then continue compressions and look in the mouth for a visible object.",
       "rationales": [
-        "Blind finger sweeps can push an object deeper. A finger is used only to remove an object that can be seen.",
-        "Forcing air against a closed airway can inflate the stomach and increase the risk of vomiting.",
-        "Abdominal thrusts are not part of standard adult CPR for an unconscious person. Compressions are used if breaths still fail.",
-        "A blocked airway is most often caused by the tongue falling back from poor head position. Tilting the head back and lifting the chin re-opens the airway before a second breath is tried."
+        "Feeling for air movement only checks breathing and does nothing to relieve the obstruction that blocked the breath.",
+        "A blind finger sweep can push an object deeper; a finger sweep is done only when a foreign body is visible.",
+        "The most common cause of a blocked breath in an unconscious patient is the tongue; re-tilting the head back (head tilt-chin lift) re-opens the airway before trying again. Overextension should be avoided, so this is a repositioning, not a forceful hyperextension.",
+        "Abdominal thrusts are for a conscious choking adult; in an unconscious patient the sequence is compressions after a failed repositioned breath."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 25",
+      "pdfSource": "SNLE 2026 recall patterns, item 25",
       "clinicalReferences": [
         {
           "label": "AHA: CPR and ECC Guidelines (adult basic life support)",
@@ -807,24 +807,24 @@
       "title": "Question 1713",
       "topic": "medical",
       "question": [
-        "A nurse is teaching the mother of a child with type 1 diabetes mellitus. Which sign should the mother be taught to watch for and report because it may mean the child is becoming seriously ill?",
+        "A child has type 1 diabetes mellitus, and the nurse is instructing the mother. Which sign should the mother be taught to watch for as a warning of diabetic ketoacidosis that needs urgent medical attention?",
         [
-          "Occasional mild hunger before meals",
-          "Slightly increased appetite during growth spurts",
-          "Needing to rest briefly after exercise",
-          "Vomiting"
+          "Polyphagia",
+          "Vomiting",
+          "Bedwetting",
+          "Dizziness"
         ],
-        3,
-        "Vomiting can be an early sign of diabetic ketoacidosis, and it also stops the child from keeping food down, which raises the risk of hypoglycemia. The parent should check glucose and ketones and call the provider."
+        1,
+        "Vomiting suggests ketoacidosis or an illness that prevents eating while insulin is still needed; the mother should check glucose and ketones and seek urgent care."
       ],
       "keyIdea": "Vomiting in a child with type 1 diabetes is a warning sign of ketoacidosis or sick-day problems. Check blood glucose and ketones and seek medical help.",
       "rationales": [
-        "Hunger before meals is normal and does not signal a complication.",
-        "Increased appetite during growth is common in children and is not a warning sign by itself.",
-        "Brief tiredness after exercise is expected and is not an emergency sign.",
-        "Vomiting can be an early sign of diabetic ketoacidosis, and it also stops the child from keeping food down, which raises the risk of hypoglycemia. The parent should check glucose and ketones and call the provider."
+        "Increased hunger is a classic sign of high glucose and is expected before treatment; it is not by itself an emergency sign.",
+        "Vomiting suggests ketoacidosis or an illness that prevents eating while insulin is still needed; the mother should check glucose and ketones and seek urgent care.",
+        "Bedwetting reflects polyuria from high glucose; it signals poor control but is not the red-flag sign of DKA.",
+        "Dizziness with shakiness and sweating suggests hypoglycemia, which is treated with fast-acting sugar, not ketoacidosis."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 26",
+      "pdfSource": "SNLE 2026 recall patterns, item 26",
       "clinicalReferences": [
         {
           "label": "NICE NG18: Diabetes (type 1 and type 2) in children and young people",
@@ -839,24 +839,24 @@
       "title": "Question 1714",
       "topic": "medical",
       "question": [
-        "A nurse reviews the laboratory results of a patient with hyperthyroidism. Which thyroid hormone findings should the nurse expect?",
+        "Which laboratory findings are expected in hyperthyroidism?",
         [
-          "Decreased T4 and T3",
           "Increased T4 and T3",
-          "Increased T4 and decreased T3",
-          "Normal T4 and decreased T3"
+          "Decreased T4 and T3",
+          "Increased TSH and decreased T4",
+          "Normal T4 with increased TSH"
         ],
-        1,
-        "In hyperthyroidism the thyroid makes too much hormone, so both T4 and T3 are raised, and TSH is usually low."
+        0,
+        "An overactive thyroid releases excess T4 and T3, and the pituitary lowers TSH in response (negative feedback)."
       ],
       "keyIdea": "Hyperthyroidism shows high T4 and T3 with a low TSH. Hypothyroidism shows low T4 and T3 with a high TSH.",
       "rationales": [
-        "Low T4 and T3 are found in hypothyroidism, not hyperthyroidism.",
-        "In hyperthyroidism the thyroid makes too much hormone, so both T4 and T3 are raised, and TSH is usually low.",
-        "The two hormones rise together in hyperthyroidism, so T3 is not decreased.",
-        "Normal T4 with low T3 does not describe an overactive thyroid."
+        "An overactive thyroid releases excess T4 and T3, and the pituitary lowers TSH in response (negative feedback).",
+        "Low T4 and T3 occur in hypothyroidism, the opposite state.",
+        "High TSH with low T4 is the pattern of primary hypothyroidism, not hyperthyroidism.",
+        "Normal T4 with raised TSH is subclinical hypothyroidism."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 27",
+      "pdfSource": "SNLE 2026 recall patterns, item 27",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Hyperthyroidism",
@@ -871,24 +871,24 @@
       "title": "Question 1715",
       "topic": "medical",
       "question": [
-        "A patient with diabetes mellitus tells the nurse about burning pain in the legs, mostly at night. What type of pain is the patient most likely describing?",
+        "A patient with diabetes mellitus has burning pain in the leg. What type of pain is this?",
         [
-          "Visceral pain",
-          "Referred pain",
-          "Neuropathic pain",
-          "Musculoskeletal pain"
+          "Visceral",
+          "Neuropathic",
+          "Somatic",
+          "Phantom"
         ],
-        2,
-        "High glucose levels damage peripheral nerves over time. This diabetic neuropathy typically causes burning, tingling or stabbing pain in the feet and legs."
+        1,
+        "Burning, tingling or shooting pain in the legs of a diabetic patient comes from damaged nerves (diabetic peripheral neuropathy), so it is neuropathic pain."
       ],
       "keyIdea": "Burning, tingling or shooting pain in the feet and legs of a diabetic patient is neuropathic pain from nerve damage.",
       "rationales": [
-        "Visceral pain comes from internal organs and is usually deep, cramping or poorly localized, not burning in the legs.",
-        "Referred pain is felt away from the organ causing it, for example arm pain from the heart, and is not a diabetic leg problem.",
-        "High glucose levels damage peripheral nerves over time. This diabetic neuropathy typically causes burning, tingling or stabbing pain in the feet and legs.",
-        "Musculoskeletal pain is usually aching and tied to movement or position, not a burning feeling that is worse at rest."
+        "Visceral pain comes from internal organs and is deep, cramping and poorly localized.",
+        "Burning, tingling or shooting pain in the legs of a diabetic patient comes from damaged nerves (diabetic peripheral neuropathy), so it is neuropathic pain.",
+        "Somatic pain arises from skin, muscle or bone and is usually sharp or aching and well localized.",
+        "Phantom pain is felt in a limb that has been amputated, which does not apply here."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 28",
+      "pdfSource": "SNLE 2026 recall patterns, item 28",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Diabetic Nerve Problems",
@@ -903,24 +903,24 @@
       "title": "Question 1716",
       "topic": "medical",
       "question": [
-        "On the first day after a thyroidectomy, a patient has a sore throat and is allowed to start drinking fluids. Which juice should the nurse offer first?",
+        "On the first day after a thyroidectomy, a patient has a sore throat and is allowed to start drinking fluids. Which juice should the nurse offer?",
         [
-          "Orange juice",
+          "Apple juice",
           "Tomato juice",
-          "Grapefruit juice",
-          "Apple juice"
+          "Orange juice",
+          "Strawberry juice"
         ],
-        3,
-        "Apple juice is mild and cool, so it is easier to swallow with a sore throat. Cool, soft or liquid foods are usually offered first after neck surgery."
+        0,
+        "Apple juice is mild and low in acid, so it is least likely to irritate the sore, swollen throat."
       ],
       "keyIdea": "After a thyroidectomy the throat is sore, so offer cool, mild liquids first and avoid acidic or very hot fluids.",
       "rationales": [
-        "Orange juice is acidic and can sting an irritated throat after neck surgery.",
-        "Tomato juice is acidic and can irritate the throat and cause discomfort when swallowing.",
-        "Grapefruit juice is acidic and can irritate the throat. It can also interact with some medicines.",
-        "Apple juice is mild and cool, so it is easier to swallow with a sore throat. Cool, soft or liquid foods are usually offered first after neck surgery."
+        "Apple juice is mild and low in acid, so it is least likely to irritate the sore, swollen throat.",
+        "Tomato juice is acidic and can sting an irritated throat.",
+        "Orange juice is highly acidic and can aggravate throat irritation after intubation and surgery.",
+        "Strawberry juice is acidic and seeds or pulp may irritate the throat."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 29",
+      "pdfSource": "SNLE 2026 recall patterns, item 29",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Thyroid Diseases",
@@ -935,24 +935,24 @@
       "title": "Question 1717",
       "topic": "medical",
       "question": [
-        "Which symptom should the nurse recognize as typical of a patient with diabetes mellitus and high blood glucose?",
+        "Which symptom is typical of a patient with diabetes mellitus and high blood glucose?",
         [
           "Excessive thirst",
-          "Cold intolerance",
-          "Weight gain with no change in diet",
-          "Decreased urination"
+          "Decreased urine output",
+          "Unintentional weight gain",
+          "Slow heart rate"
         ],
         0,
-        "High glucose pulls water out of the body through the urine, so the patient urinates a lot and feels very thirsty (polydipsia)."
+        "High glucose causes osmotic diuresis and fluid loss, producing polydipsia (excessive thirst) along with polyuria and polyphagia."
       ],
       "keyIdea": "The classic symptoms of diabetes are the three Ps: polyuria, polydipsia and polyphagia, often with weight loss and fatigue.",
       "rationales": [
-        "High glucose pulls water out of the body through the urine, so the patient urinates a lot and feels very thirsty (polydipsia).",
-        "Cold intolerance is more typical of hypothyroidism, not diabetes.",
-        "Untreated diabetes more often causes weight loss, because the body cannot use glucose and breaks down fat and muscle.",
-        "Diabetes causes increased urination (polyuria) from the osmotic effect of glucose, not decreased urination."
+        "High glucose causes osmotic diuresis and fluid loss, producing polydipsia (excessive thirst) along with polyuria and polyphagia.",
+        "Diabetes causes increased, not decreased, urine output.",
+        "Weight loss, not gain, is typical in untreated diabetes because cells cannot use glucose.",
+        "Dehydration usually causes a fast heart rate, not a slow one."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 30",
+      "pdfSource": "SNLE 2026 recall patterns, item 30",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Diabetes",
@@ -967,24 +967,24 @@
       "title": "Question 1718",
       "topic": "medical",
       "question": [
-        "A patient is recovering from a thyroidectomy and the nurse monitors for injury to the laryngeal nerve. How can the nurse check the function of this nerve?",
+        "After a thyroidectomy, the nurse monitors the patient for laryngeal nerve injury. How can the nurse assess the function of the laryngeal nerve?",
         [
-          "Ask the patient to squeeze the nurse's fingers",
           "Ask the patient to say his name loudly",
-          "Tap the cheek in front of the ear and watch for twitching",
-          "Ask the patient to stick out his tongue"
+          "Check the dressing for blood",
+          "Palpate bilaterally under the neck",
+          "Check for a positive Chvostek sign"
         ],
-        1,
-        "The laryngeal nerve controls the vocal cords. Hoarseness, a weak voice or inability to speak loudly points to nerve injury."
+        0,
+        "The recurrent laryngeal nerve controls the vocal cords, so a weak, hoarse or lost voice when speaking suggests nerve injury."
       ],
       "keyIdea": "After thyroid surgery, check the voice. Hoarseness or a weak voice suggests laryngeal nerve injury and should be reported.",
       "rationales": [
-        "Squeezing fingers tests hand strength and has nothing to do with the laryngeal nerve.",
-        "The laryngeal nerve controls the vocal cords. Hoarseness, a weak voice or inability to speak loudly points to nerve injury.",
-        "Tapping the cheek (Chvostek sign) is used to check for low calcium after parathyroid damage, not nerve injury.",
-        "Tongue movement tests the hypoglossal nerve, not the laryngeal nerve."
+        "The recurrent laryngeal nerve controls the vocal cords, so a weak, hoarse or lost voice when speaking suggests nerve injury.",
+        "Checking the dressing for blood detects hemorrhage, not nerve function.",
+        "Palpating under the neck and behind it looks for swelling or pooled blood (hematoma), not nerve function.",
+        "A positive Chvostek sign indicates hypocalcemia from parathyroid injury, not laryngeal nerve damage."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 31",
+      "pdfSource": "SNLE 2026 recall patterns, item 31",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Thyroid Diseases",
@@ -999,24 +999,24 @@
       "title": "Question 1719",
       "topic": "medical",
       "question": [
-        "A newly diagnosed patient asks the nurse what causes type 1 diabetes mellitus. Which explanation is most accurate?",
+        "What is the cause of type 1 diabetes mellitus?",
         [
-          "The body does not respond well to insulin",
-          "The liver releases too much glucose",
-          "A diet high in sugar damages the pancreas",
-          "The immune system destroys the pancreatic beta cells"
+          "Destruction of pancreatic beta cells",
+          "Resistance of body cells to insulin",
+          "Overproduction of glucagon by alpha cells",
+          "Eating too much sugar"
         ],
-        3,
-        "In type 1 diabetes an autoimmune process destroys the beta cells, so the body makes little or no insulin and needs lifelong insulin."
+        0,
+        "Type 1 diabetes is caused by autoimmune destruction of insulin-producing beta cells, leading to absolute insulin deficiency."
       ],
       "keyIdea": "Type 1 diabetes is autoimmune destruction of pancreatic beta cells, causing absolute insulin deficiency.",
       "rationales": [
-        "Poor response to insulin (insulin resistance) is the main problem in type 2 diabetes.",
-        "Excess glucose release by the liver adds to high blood sugar but is not the cause of type 1 diabetes.",
-        "Eating sugar does not cause type 1 diabetes. It is an autoimmune condition, not a result of diet.",
-        "In type 1 diabetes an autoimmune process destroys the beta cells, so the body makes little or no insulin and needs lifelong insulin."
+        "Type 1 diabetes is caused by autoimmune destruction of insulin-producing beta cells, leading to absolute insulin deficiency.",
+        "Insulin resistance is the main mechanism of type 2 diabetes.",
+        "Excess glucagon can raise glucose but is not the cause of type 1 diabetes.",
+        "Sugar intake does not cause type 1 diabetes; it is autoimmune and not related to diet."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 32",
+      "pdfSource": "SNLE 2026 recall patterns, item 32",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Diabetes Type 1",
@@ -1031,24 +1031,24 @@
       "title": "Question 1720",
       "topic": "medical",
       "question": [
-        "A patient has just returned from the operating room after a total thyroidectomy. What is the nurse's priority concern during the first hours?",
+        "What is the nurse's priority concern to monitor after a thyroidectomy?",
         [
-          "Mild hunger",
-          "Temporary hoarseness only",
+          "Distension",
           "Bleeding",
-          "Incisional scar appearance"
+          "Vocal cord injury (hoarseness)",
+          "Suctioning the airway"
         ],
-        2,
-        "The thyroid is very vascular. Bleeding or swelling in the neck can compress the trachea and block the airway, so the nurse checks the dressing and the back of the neck and watches for swelling, difficulty breathing or stridor."
+        1,
+        "Bleeding and hematoma in the neck can compress the trachea within hours, so it is the most urgent complication to watch for."
       ],
       "keyIdea": "After thyroidectomy the priority is the airway. Watch for bleeding, neck swelling and breathing difficulty, and keep a tracheostomy set and suction at the bedside.",
       "rationales": [
-        "Hunger is a comfort issue and does not threaten life.",
-        "Mild hoarseness is common and usually temporary, but it is not the first priority unless there is airway compromise.",
-        "The thyroid is very vascular. Bleeding or swelling in the neck can compress the trachea and block the airway, so the nurse checks the dressing and the back of the neck and watches for swelling, difficulty breathing or stridor.",
-        "Scar appearance is a long-term cosmetic concern, not a priority after surgery."
+        "Isolated distension (for example abdominal bloating from reduced bowel movement) is a minor concern compared with an airway threat; neck swelling is counted under bleeding.",
+        "Bleeding and hematoma in the neck can compress the trachea within hours, so it is the most urgent complication to watch for.",
+        "Hoarseness from laryngeal nerve injury is important but is usually temporary and not immediately life-threatening.",
+        "Suctioning is an intervention that may be needed for secretions, not the main complication to monitor; it does not address a bleeding neck."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 33",
+      "pdfSource": "SNLE 2026 recall patterns, item 33",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Thyroid Diseases",
@@ -1063,24 +1063,24 @@
       "title": "Question 1721",
       "topic": "medical",
       "question": [
-        "An insulin-dependent diabetic patient is admitted in ketoacidosis. The nursing diagnoses are: (1) Knowledge deficit related to diabetes, (2) Anxiety related to the new diagnosis, (3) Altered nutrition: more than body requirements, (4) Altered health maintenance related to elevated blood glucose, (5) Altered fluid and electrolyte balance related to ketoacidosis. Which two diagnoses should the nurse give the highest priority?",
+        "An insulin-dependent diabetic patient is admitted to the hospital in ketoacidosis. The nursing diagnoses are: 1. Knowledge deficit related to diabetes mellitus; 2. Anxiety related to new diagnosis of diabetes mellitus; 3. Altered nutrition: more than body requirements; 4. Altered health maintenance related to elevated blood glucose; 5. Altered fluid and electrolyte balance related to ketoacidosis; 6. Risk for infection related to chronic disease. Which are the two with the HIGHEST priority?",
         [
-          "1 and 2",
-          "2 and 3",
           "1 and 3",
-          "4 and 5"
+          "5 and 6",
+          "4 and 5",
+          "4, 2 and 5"
         ],
-        3,
-        "Elevated glucose and fluid and electrolyte imbalance are the physiological problems that threaten life. Treating them with insulin, IV fluids and potassium replacement comes first."
+        2,
+        "Uncontrolled high glucose (4) and fluid and electrolyte imbalance (5) are the actual physiological, life-threatening problems in DKA and are treated first."
       ],
       "keyIdea": "In diabetic ketoacidosis, physiological problems come first: high glucose, dehydration and electrolyte imbalance. Teaching and emotional needs follow once the patient is stable.",
       "rationales": [
-        "Teaching and anxiety matter but they can wait until the patient is stable.",
-        "Anxiety and nutrition are not immediately life-threatening in ketoacidosis.",
-        "Education and diet planning are addressed after the acute crisis has been treated.",
-        "Elevated glucose and fluid and electrolyte imbalance are the physiological problems that threaten life. Treating them with insulin, IV fluids and potassium replacement comes first."
+        "Knowledge deficit and over-nutrition are long-term issues and are not the first concern in an acute metabolic emergency.",
+        "Fluid and electrolyte imbalance is a top priority, but risk for infection is only a potential problem and ranks below the actual problem of high glucose.",
+        "Uncontrolled high glucose (4) and fluid and electrolyte imbalance (5) are the actual physiological, life-threatening problems in DKA and are treated first.",
+        "This choice lists three diagnoses, and anxiety (2) is psychosocial and is addressed after physiological stability."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 34",
+      "pdfSource": "SNLE 2026 recall patterns, item 34",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Diabetic Ketoacidosis",
@@ -1095,24 +1095,24 @@
       "title": "Question 1722",
       "topic": "fundamentals",
       "question": [
-        "A tourniquet is applied to a patient's arm for venipuncture. If the nurse leaves the tourniquet on for too long, what is the most likely effect on the blood sample?",
+        "A tourniquet is applied to a patient's arm for venipuncture. Leaving the tourniquet on for an excessively long time may cause which of the following?",
         [
-          "Hemodilution",
-          "Hypoglycemia",
           "Hemoconcentration",
-          "Hypernatremia from sodium loss"
+          "Hypoglycemia",
+          "Hypothermia",
+          "Bradycardia"
         ],
-        2,
-        "A tourniquet left on longer than about one minute forces fluid out of the veins into the tissues, so blood cells and large molecules become concentrated and results such as potassium and protein can be falsely high."
+        0,
+        "A prolonged tourniquet traps blood and pushes fluid out of the vessels, concentrating cells and proteins and giving falsely high lab values."
       ],
       "keyIdea": "Leave a tourniquet on for no longer than one minute. Longer use causes hemoconcentration and unreliable lab results.",
       "rationales": [
-        "Hemodilution would mean extra fluid in the blood, which is the opposite of what happens with prolonged tourniquet use.",
-        "A tourniquet does not lower glucose in the sample. Prolonged use can alter several values, but not in this direction.",
-        "A tourniquet left on longer than about one minute forces fluid out of the veins into the tissues, so blood cells and large molecules become concentrated and results such as potassium and protein can be falsely high.",
-        "Prolonged tourniquet use does not cause a true sodium problem in the patient. The result is a sample concentration effect."
+        "A prolonged tourniquet traps blood and pushes fluid out of the vessels, concentrating cells and proteins and giving falsely high lab values.",
+        "Venous stasis does not lower the blood glucose in the patient; a prolonged tourniquet can alter sample values but does not cause hypoglycemia.",
+        "A tourniquet on one arm does not affect the body's core temperature.",
+        "A local tourniquet does not slow the heart; bradycardia is not an effect of venous occlusion in one limb."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 35",
+      "pdfSource": "SNLE 2026 recall patterns, item 35",
       "clinicalReferences": [
         {
           "label": "WHO guidelines on drawing blood: best practices in phlebotomy",
@@ -1127,24 +1127,24 @@
       "title": "Question 1723",
       "topic": "fundamentals",
       "question": [
-        "A nurse is explaining the electronic health record (EHR) to a new colleague. Why is an EHR useful in patient care?",
+        "Why is an electronic health record (EHR) useful?",
         [
-          "It improves accuracy and gives rapid access to patient information",
-          "It removes the need for nurses to document care",
-          "It allows any staff member to see all patient records",
-          "It replaces the need for verbal handoff between nurses"
+          "It eliminates the need for assessment",
+          "It improves accuracy and allows rapid access to patient information",
+          "It prevents all medication errors",
+          "It replaces communication between healthcare professionals"
         ],
-        0,
-        "An EHR gives legible, up-to-date records that authorized staff can reach quickly, which helps reduce errors and speeds up care decisions."
+        1,
+        "The EHR makes records legible and standardized and lets authorized staff retrieve information quickly."
       ],
       "keyIdea": "The EHR improves accuracy, legibility and speed of access to patient information. Access is still limited to authorized users to protect privacy.",
       "rationales": [
-        "An EHR gives legible, up-to-date records that authorized staff can reach quickly, which helps reduce errors and speeds up care decisions.",
-        "Nurses still must document care in the EHR. The record only changes how documentation is stored and shared.",
-        "Access to records is limited to authorized staff with a legitimate need, to protect patient privacy.",
-        "An EHR supports communication but does not replace the face-to-face handoff of critical information."
+        "Assessment is a hands-on nursing responsibility; an EHR only records it.",
+        "The EHR makes records legible and standardized and lets authorized staff retrieve information quickly.",
+        "An EHR can reduce errors with alerts, but it cannot prevent all medication errors, and the five rights are still required.",
+        "Clear verbal handoff and teamwork remain necessary; the EHR supports communication but does not replace it."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 36",
+      "pdfSource": "SNLE 2026 recall patterns, item 36",
       "clinicalReferences": [
         {
           "label": "HealthIT.gov: What is an electronic health record (EHR)?",
@@ -1159,24 +1159,24 @@
       "title": "Question 1724",
       "topic": "fundamentals",
       "question": [
-        "A provider orders a blood sample, and the nurse is preparing to start an IV line. After choosing a suitable vein, what should the nurse do next?",
+        "A doctor orders a blood sample from a patient, and the nurse is preparing to insert an IV line. After inspecting the arm and selecting a suitable vein, what is the next step?",
         [
+          "Wipe the vein with an alcohol swab",
           "Apply a tourniquet above the vein",
-          "Insert the needle without a tourniquet",
-          "Flush the line with saline before cleaning the site",
-          "Apply the dressing over the planned site"
+          "Palpate the vein",
+          "Insert the needle"
         ],
-        0,
-        "A tourniquet placed 10 to 15 cm above the site slows venous return so the vein fills and is easier to enter. It should stay on for no longer than a minute."
+        1,
+        "The tourniquet is placed 10 to 15 cm above the site to distend the vein and make it easier to palpate and puncture; it is the next step in the exam key."
       ],
       "keyIdea": "After selecting the vein, apply the tourniquet 10 to 15 cm above the site, clean the skin, then insert the needle.",
       "rationales": [
-        "A tourniquet placed 10 to 15 cm above the site slows venous return so the vein fills and is easier to enter. It should stay on for no longer than a minute.",
-        "Without a tourniquet the vein is less distended and harder to enter, which makes a failed attempt more likely.",
-        "Flushing is done after the catheter is in place, and the skin must be cleaned before the needle is inserted.",
-        "The dressing is applied after the catheter is in place and secured."
+        "The skin is cleaned after the vein is made prominent with a tourniquet and confirmed by palpation; cleaning first and then touching the site risks contamination.",
+        "The tourniquet is placed 10 to 15 cm above the site to distend the vein and make it easier to palpate and puncture; it is the next step in the exam key.",
+        "Palpation is used to confirm the vein's depth and direction once it is distended; it follows tourniquet application.",
+        "Inserting the needle before the vein is distended and the skin cleaned is unsafe and likely to fail."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 37",
+      "pdfSource": "SNLE 2026 recall patterns, item 37",
       "clinicalReferences": [
         {
           "label": "WHO guidelines on drawing blood: best practices in phlebotomy",
@@ -1191,24 +1191,24 @@
       "title": "Question 1725",
       "topic": "assessment",
       "question": [
-        "A client with a history of heart disease ate a bowl of hot vegetable soup 45 minutes ago. The nurse needs an accurate temperature. Which measurement site is most appropriate?",
+        "A client with a history of heart disease ate a bowl of vegetable soup 45 minutes ago. Which site is the most appropriate for measuring the client's temperature?",
         [
-          "Rectal",
-          "Axillary",
+          "Axilla",
           "Oral",
-          "Temporal artery"
+          "Popliteal",
+          "Rectal"
         ],
-        2,
-        "The oral route is accurate for a cooperative adult, and waiting 15 to 30 minutes after hot or cold food is enough for the mouth temperature to return to normal. At 45 minutes the wait has passed."
+        1,
+        "More than 15 to 30 minutes have passed since eating, so the oral reading is no longer affected by the hot soup and is safe and accurate for a cooperative client."
       ],
       "keyIdea": "Wait about 15 to 30 minutes after eating, drinking, or smoking before an oral temperature. Avoid rectal readings in cardiac patients.",
       "rationales": [
-        "Rectal measurement can stimulate the vagus nerve and slow the heart rate, so it is avoided in patients with heart disease.",
-        "Axillary readings are less accurate and are not the preferred site for an adult who can cooperate.",
-        "The oral route is accurate for a cooperative adult, and waiting 15 to 30 minutes after hot or cold food is enough for the mouth temperature to return to normal. At 45 minutes the wait has passed.",
-        "Temporal artery readings can be used, but the oral site is the best answer here because the wait period has passed and it gives a dependable reading."
+        "The axillary site is safe but less accurate, and is used when other sites are not suitable.",
+        "More than 15 to 30 minutes have passed since eating, so the oral reading is no longer affected by the hot soup and is safe and accurate for a cooperative client.",
+        "The popliteal site is not a standard temperature site and is not recommended.",
+        "Rectal measurement can cause vagal stimulation and may trigger arrhythmias, so it is avoided in cardiac patients."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 38",
+      "pdfSource": "SNLE 2026 recall patterns, item 38",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: How to take a temperature",
@@ -1223,24 +1223,24 @@
       "title": "Question 1726",
       "topic": "fundamentals",
       "question": [
-        "A nurse is caring for an immobile, mechanically ventilated patient in the ICU who is at high risk for pressure injuries. Which positioning intervention should the nurse prioritize?",
+        "A nurse is caring for an immobile and ventilated patient in the intensive care unit. The patient is at high risk for pressure ulcers. Which intervention should the nurse prioritize to prevent pressure ulcers in this patient?",
         [
-          "Place the patient flat in a supine position to spread weight evenly",
-          "Keep the head of the bed at 30 degrees with the patient in a 30-degree side-lying tilt",
-          "Raise the head of the bed to 90 degrees and keep the patient there between feedings",
-          "Position the patient directly on the hip bone in a 90-degree side-lying position"
+          "Keep the patient's skin dry",
+          "Keep the head of the bed at 40 degrees",
+          "Massage the reddened prominent bones",
+          "Keep the head of the bed at 30 degrees while in a side-lying position"
         ],
-        1,
-        "A 30-degree head elevation protects the airway and reduces aspiration, while the 30-degree lateral tilt keeps weight off the bony sacrum and trochanter."
+        3,
+        "A 30-degree head-of-bed with a side-lying tilt offloads the sacrum and trochanter, limits shear, and still protects the ventilated patient from aspiration."
       ],
-      "keyIdea": "For high-risk ventilated patients, use a 30-degree lateral tilt with the head of bed at about 30 degrees to relieve bony prominences while limiting aspiration and shear.",
+      "keyIdea": "In high-risk ventilated patients, offload pressure with repositioning and keep the head of bed at about 30 degrees to limit shear while protecting the airway.",
       "rationales": [
-        "Lying flat puts continuous pressure on the sacrum and heels and raises the risk of aspiration and ventilator-associated pneumonia in a ventilated patient.",
-        "A 30-degree head elevation protects the airway and reduces aspiration, while the 30-degree lateral tilt keeps weight off the bony sacrum and trochanter.",
-        "A high head-of-bed angle increases shearing and sacral pressure as the patient slides down, so it should not be kept for long periods.",
-        "A full 90-degree side-lying position puts the greatest pressure on the trochanter (hip bone); a 30-degree tilt is recommended instead."
+        "Dry skin matters, but moisture control alone does not remove the sustained pressure and shear that cause ulcers in an immobile patient, so it is not the priority.",
+        "A 40-degree head elevation increases sacral pressure and shear as the patient slides down, and it is higher than needed for aspiration protection.",
+        "Massaging reddened bony areas is contraindicated because it damages fragile capillaries and deeper tissue; pressure must be relieved instead.",
+        "A 30-degree head-of-bed with a side-lying tilt offloads the sacrum and trochanter, limits shear, and still protects the ventilated patient from aspiration."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 39",
+      "pdfSource": "SNLE 2026 recall patterns, item 39",
       "clinicalReferences": [
         {
           "label": "NICE CG179: Pressure ulcers - prevention and management",
@@ -1255,24 +1255,24 @@
       "title": "Question 1727",
       "topic": "medical",
       "question": [
-        "A patient with suspected appendicitis is waiting for surgery and has right lower quadrant pain. Which position is recommended for this patient before surgery?",
+        "What is the recommended position for a patient with appendicitis before surgery?",
         [
-          "Prone with a pillow under the abdomen",
-          "Supine with the legs fully extended and flat",
-          "Semi-Fowler position",
-          "Left lateral Sims position with the head flat"
+          "Sims'",
+          "High Fowler",
+          "Semi-Fowler",
+          "Dorsal recumbent"
         ],
         2,
-        "Semi-Fowler position (head raised about 30-45 degrees) relaxes the abdominal muscles, eases pain, and helps keep any infection localized in the lower abdomen."
+        "Semi-Fowler (head raised about 30-45 degrees) relaxes the abdominal muscles, eases pain, and helps localize any pus or infection in the lower abdomen."
       ],
-      "keyIdea": "Before an appendectomy, place the patient in semi-Fowler position (often with knees slightly flexed) for comfort and to help localize infection.",
+      "keyIdea": "Before an appendectomy, semi-Fowler position (often with knees slightly flexed) relaxes the abdomen and helps localize infection.",
       "rationales": [
-        "Lying prone presses directly on the inflamed abdomen and increases pain.",
-        "Fully extended legs stretch the abdominal wall and increase pain; slightly flexed knees are more comfortable.",
-        "Semi-Fowler position (head raised about 30-45 degrees) relaxes the abdominal muscles, eases pain, and helps keep any infection localized in the lower abdomen.",
-        "A flat Sims position gives no benefit for abdominal muscle relaxation and does not help localize infection."
+        "Sims' (left lateral semi-prone) does not relax the abdominal wall and is not the position of comfort for an inflamed appendix.",
+        "High Fowler (60-90 degrees) flexes the hips sharply and compresses the abdomen, which can increase pain rather than relieve it.",
+        "Semi-Fowler (head raised about 30-45 degrees) relaxes the abdominal muscles, eases pain, and helps localize any pus or infection in the lower abdomen.",
+        "Dorsal recumbent (flat on the back) stretches the abdominal wall and offers no help in localizing infection."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 40",
+      "pdfSource": "SNLE 2026 recall patterns, item 40",
       "clinicalReferences": [
         {
           "label": "NHS: Appendicitis",
@@ -1287,24 +1287,24 @@
       "title": "Question 1728",
       "topic": "medical",
       "question": [
-        "A patient with a new colostomy needs help moving from the bed to a chair. Which device should the nurse use for the transfer?",
+        "A patient has a colostomy. Which device should the nurse use when transferring the patient?",
         [
-          "Chest (gait) belt held around the chest, below the arms",
-          "A sheet pulled tightly across the abdomen",
-          "A belt placed around the abdomen over the stoma and pouch",
-          "A hand-held under-arm lift by two staff members"
+          "Abdominal belt",
+          "Chest belt",
+          "Restraint",
+          "No belt; lift the patient under the arms"
         ],
-        0,
-        "A chest belt holds the patient securely at the chest level, away from the stoma, so the nurse can support the transfer without pressing on the pouch."
+        1,
+        "A chest belt secures the patient above the abdomen, away from the stoma and pouch, so the nurse can support the transfer safely."
       ],
-      "keyIdea": "For a patient with a colostomy, avoid pressure over the abdomen and stoma; use a chest belt for transfers.",
+      "keyIdea": "For a patient with a colostomy, keep pressure off the abdomen and stoma; use a chest belt for transfers (exam key).",
       "rationales": [
-        "A chest belt holds the patient securely at the chest level, away from the stoma, so the nurse can support the transfer without pressing on the pouch.",
-        "A sheet pulled across the abdomen presses on the stoma and pouch and can injure the stoma or cause leakage.",
-        "A belt at the waist or abdomen lies over the stoma and pouch and can compress them, causing pain and possible damage.",
-        "Under-arm lifting is unsafe for staff and patient and may pull on the abdominal wall and stoma site."
+        "A belt around the abdomen lies over the stoma and pouch and can compress them, causing pain, leakage or stoma injury.",
+        "A chest belt secures the patient above the abdomen, away from the stoma and pouch, so the nurse can support the transfer safely.",
+        "A restraint limits movement and is not a transfer aid; it also does not protect the stoma or help the patient move.",
+        "Lifting under the arms without a belt gives poor control, risks injury to nurse and patient, and may strain the abdominal wall and stoma site."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 41",
+      "pdfSource": "SNLE 2026 recall patterns, item 41",
       "clinicalReferences": [
         {
           "label": "NHS: Colostomy",
@@ -1319,24 +1319,24 @@
       "title": "Question 1729",
       "topic": "medical",
       "question": [
-        "A patient who had an appendectomy is being discharged and asks which position is best for resting in bed at home. Which position should the nurse recommend?",
+        "A patient who has had an appendectomy is being discharged. What is the best position for the patient?",
         [
-          "Flat on the abdomen with the legs straight",
-          "Flat on the back with the head of the bed lowered",
-          "Head-down position with the legs raised high",
-          "High Fowler position, sitting upright with support"
+          "Prone",
+          "High Fowler's",
+          "Right side lying",
+          "Supine"
         ],
-        3,
-        "An upright, supported position reduces tension on the abdominal wall, eases breathing and coughing, and helps keep the patient comfortable while resting."
+        1,
+        "An upright, supported position reduces tension on the abdominal wall and eases breathing and coughing, so it is the exam's best resting position."
       ],
-      "keyIdea": "After abdominal surgery, an upright position with support (such as high or semi-Fowler) reduces incision strain and helps breathing; the patient may choose the position of greatest comfort.",
+      "keyIdea": "After abdominal surgery an upright supported position (high or semi-Fowler) reduces incision strain and aids breathing (exam key).",
       "rationales": [
-        "Lying on the abdomen puts pressure on the surgical incision and causes pain.",
-        "Lying flat tightens the abdominal muscles and can raise pain at the incision; it also makes breathing deeply harder.",
-        "A head-down position increases abdominal and diaphragm pressure and does not help the healing incision.",
-        "An upright, supported position reduces tension on the abdominal wall, eases breathing and coughing, and helps keep the patient comfortable while resting."
+        "Lying prone puts direct pressure on the surgical incision and causes pain.",
+        "An upright, supported position reduces tension on the abdominal wall and eases breathing and coughing, so it is the exam's best resting position.",
+        "Right side lying rests the patient's weight on the side of the right lower quadrant incision, which can increase pain at the site.",
+        "Lying supine and flat tightens the abdominal muscles and makes deep breathing and getting up harder."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 42",
+      "pdfSource": "SNLE 2026 recall patterns, item 42",
       "clinicalReferences": [
         {
           "label": "NHS: Appendicitis",
@@ -1351,24 +1351,24 @@
       "title": "Question 1730",
       "topic": "medical",
       "question": [
-        "A nurse is planning care for a patient recovering after a liver transplant with no signs of hepatic encephalopathy. Which diet is most appropriate?",
+        "Which diet is most appropriate for a patient with no hepatic encephalopathy who has had a liver transplant?",
         [
-          "Low calorie, low protein",
           "High calorie, high protein",
-          "High fat, low protein",
-          "Low calorie, high carbohydrate only"
+          "Low protein, low fat",
+          "High fat, high vitamins",
+          "Low calorie, low carbohydrate"
         ],
-        1,
-        "After transplant, the body needs extra energy and protein for healing, liver regeneration, and immune function, so a high calorie, high protein diet is recommended."
+        0,
+        "After transplant the body needs extra energy and protein for wound healing, liver regeneration and immune function, so a high calorie, high protein diet is recommended."
       ],
-      "keyIdea": "After a liver transplant, give a high calorie, high protein diet to support healing and the new liver, with food safety precautions because of immunosuppression.",
+      "keyIdea": "After a liver transplant give a high calorie, high protein diet to support healing and the graft, with food safety precautions because of immunosuppression.",
       "rationales": [
-        "Restricting calories and protein would slow wound healing and tissue repair after a major operation and worsen malnutrition.",
-        "After transplant, the body needs extra energy and protein for healing, liver regeneration, and immune function, so a high calorie, high protein diet is recommended.",
-        "Heavy fat intake is poorly tolerated early after surgery, and restricting protein delays healing.",
-        "A low calorie diet cannot meet the energy needs for healing, and carbohydrates alone do not supply protein for tissue repair."
+        "After transplant the body needs extra energy and protein for wound healing, liver regeneration and immune function, so a high calorie, high protein diet is recommended.",
+        "Restricting protein delays healing and worsens malnutrition; protein is limited only when encephalopathy is present.",
+        "Heavy fat intake is poorly tolerated early after surgery, and vitamins alone do not supply the protein needed for tissue repair.",
+        "Cutting calories and carbohydrates cannot meet the energy needs of healing and promotes catabolism."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 43",
+      "pdfSource": "SNLE 2026 recall patterns, item 43",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Liver transplant",
@@ -1383,24 +1383,24 @@
       "title": "Question 1731",
       "topic": "community",
       "question": [
-        "A nurse reassures a newly diagnosed patient with HIV that the immune system will produce antibodies against the virus. In how many weeks after infection do most people develop detectable HIV antibodies?",
+        "A nurse reassures a patient with HIV that the body's immunity will produce antibodies against the disease. Within how many weeks of infection does the body produce HIV antibodies?",
         [
-          "Within 24 to 48 hours",
-          "Within 1 to 2 weeks",
-          "About 6 to 12 weeks",
-          "After 6 to 12 months"
+          "3 to 6 weeks",
+          "6 to 12 weeks",
+          "12 to 18 weeks",
+          "1 to 3 weeks"
         ],
-        2,
-        "Most people form HIV antibodies in roughly 6 to 12 weeks (the window period), so antibody tests become reliable after this time."
+        1,
+        "Most people develop detectable HIV antibodies in roughly 6 to 12 weeks (the window period), which is the answer expected here."
       ],
-      "keyIdea": "HIV antibodies usually become detectable about 6 to 12 weeks after infection (the window period), although newer tests can detect infection earlier.",
+      "keyIdea": "HIV antibodies usually become detectable about 6 to 12 weeks after infection (window period); newer tests detect infection earlier (exam key).",
       "rationales": [
-        "Antibodies are not made this quickly; the immune system needs weeks to build a detectable response.",
-        "One to two weeks is too early for antibody tests to be reliable; antigen or viral tests may detect infection sooner, but antibodies develop later.",
-        "Most people form HIV antibodies in roughly 6 to 12 weeks (the window period), so antibody tests become reliable after this time.",
-        "Months is far longer than needed; most people have detectable antibodies by 12 weeks, and long delays are rare."
+        "Some people make antibodies by 3 to 6 weeks, but this is the early end of the range and not the usual window quoted for antibody production.",
+        "Most people develop detectable HIV antibodies in roughly 6 to 12 weeks (the window period), which is the answer expected here.",
+        "Beyond 12 weeks is uncommon; very few people take this long to produce detectable antibodies.",
+        "One to three weeks is too early for antibodies; the immune system has not yet built a measurable response."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 44",
+      "pdfSource": "SNLE 2026 recall patterns, item 44",
       "clinicalReferences": [
         {
           "label": "CDC: About HIV testing",
@@ -1415,24 +1415,24 @@
       "title": "Question 1732",
       "topic": "community",
       "question": [
-        "A patient arrives at the Emergency Department with a temperature of 40 C, a new rash, and a history of exposure to an infectious illness. To which unit should the nurse refer the patient?",
+        "A patient comes to the Emergency Department with signs of a contagious infection, and the nurse finds a temperature of 40 C. To which unit should the nurse refer the patient?",
         [
-          "Communicable disease pavilion (isolation unit)",
-          "General medical ward with shared rooms",
-          "Outpatient clinic for routine follow-up",
-          "Day-surgery unit for observation"
+          "ICU",
+          "CCU",
+          "Medical ward",
+          "Communicable disease pavilion"
         ],
-        0,
-        "A high fever with suspected infectious illness requires isolation and specialist care to prevent spread to other patients and staff."
+        3,
+        "A high fever with signs of a contagious illness calls for isolation, which the communicable disease pavilion provides to protect other patients and staff."
       ],
       "keyIdea": "A patient with high fever and signs of a contagious illness should be isolated and referred to the communicable disease unit.",
       "rationales": [
-        "A high fever with suspected infectious illness requires isolation and specialist care to prevent spread to other patients and staff.",
-        "A shared ward could expose other patients to the infection and does not provide the isolation needed.",
-        "A high fever with a rash needs urgent evaluation, not routine outpatient follow-up.",
-        "A day-surgery unit is for elective procedures and is not equipped for isolation of infectious patients."
+        "The ICU is for critical organ support; a febrile patient who is stable needs isolation first, not intensive care.",
+        "The CCU is for cardiac patients and is not set up to isolate infectious illness.",
+        "A general medical ward has shared rooms, so a contagious patient could expose others.",
+        "A high fever with signs of a contagious illness calls for isolation, which the communicable disease pavilion provides to protect other patients and staff."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 45",
+      "pdfSource": "SNLE 2026 recall patterns, item 45",
       "clinicalReferences": [
         {
           "label": "CDC: Isolation precautions",
@@ -1447,24 +1447,24 @@
       "title": "Question 1733",
       "topic": "community",
       "question": [
-        "A nurse is checking the refrigerator used to store vaccines in a clinic. Which temperature range should the refrigerator maintain?",
+        "At what temperature should vaccines be stored?",
         [
-          "0 C to 2 C (32 F to 36 F)",
-          "-15 C to -25 C (5 F to -13 F)",
-          "8 C to 15 C (46 F to 59 F)",
-          "2 C to 8 C (36 F to 46 F)"
+          "2 to 8 C (36 to 46 F)",
+          "8 to 15 C",
+          "15 to 25 C",
+          "Below 0 C"
         ],
-        3,
-        "Most routine vaccines must be kept between 2 C and 8 C (36 F to 46 F) to stay potent."
+        0,
+        "Most refrigerated vaccines must be kept at 2 to 8 C to stay potent; this is the standard range."
       ],
-      "keyIdea": "Store refrigerated vaccines at 2 C to 8 C (36 F to 46 F) and never freeze them.",
+      "keyIdea": "Store most vaccines in the refrigerator at 2 to 8 C (36 to 46 F) and never freeze them.",
       "rationales": [
-        "Temperatures this low risk freezing many vaccines, which damages them and makes them ineffective.",
-        "This is freezer range; most refrigerated vaccines must never be frozen.",
-        "This range is too warm and can reduce vaccine potency over time.",
-        "Most routine vaccines must be kept between 2 C and 8 C (36 F to 46 F) to stay potent."
+        "Most refrigerated vaccines must be kept at 2 to 8 C to stay potent; this is the standard range.",
+        "8 to 15 C is above the safe range and can reduce potency of many vaccines.",
+        "15 to 25 C is room temperature and would degrade most vaccines quickly.",
+        "Below 0 C freezes and ruins most vaccines, especially those containing adjuvants."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 46",
+      "pdfSource": "SNLE 2026 recall patterns, item 46",
       "clinicalReferences": [
         {
           "label": "CDC: Vaccine storage and handling",
@@ -1479,31 +1479,31 @@
       "title": "Question 1734",
       "topic": "community",
       "question": [
-        "A community health nurse is planning how to reduce the spread of tuberculosis (TB) in a neighborhood with crowded housing. Which measure is the best way to prevent the spread?",
+        "What is the best way to prevent the spread of tuberculosis (TB) in the community?",
         [
-          "Give every resident a daily antibiotic as a preventive measure",
+          "Mass screening with chest X-ray",
+          "BCG vaccination for all",
           "Improve ventilation and hygiene in crowded places",
-          "Keep all children out of school for the whole year",
-          "Ask residents to share utensils to reduce waste"
+          "Isolate all positive cases"
         ],
-        1,
-        "TB spreads through airborne droplets in crowded, poorly ventilated spaces, so better ventilation, cough hygiene, and cleanliness reduce transmission."
+        2,
+        "TB spreads by airborne droplet nuclei, so better ventilation and hygiene in crowded places reduces transmission across the whole community."
       ],
-      "keyIdea": "TB is airborne, so improving ventilation, reducing crowding, and teaching cough hygiene are key community prevention measures, along with treating cases early.",
+      "keyIdea": "TB spreads through the air, so improving ventilation and reducing crowding is the key community-level prevention (alongside treating cases).",
       "rationales": [
-        "Mass daily antibiotics are not recommended; preventive treatment is given only to selected high-risk contacts.",
-        "TB spreads through airborne droplets in crowded, poorly ventilated spaces, so better ventilation, cough hygiene, and cleanliness reduce transmission.",
-        "Keeping children out of school for a year is not a evidence-based measure; only infectious cases need isolation.",
-        "Sharing utensils is not a way to prevent TB and would worsen hygiene in the community."
+        "Mass chest X-ray screening finds cases but does not itself stop transmission and is costly and impractical for everyone.",
+        "BCG gives limited protection mainly against severe childhood TB and does not prevent spread in adults.",
+        "TB spreads by airborne droplet nuclei, so better ventilation and hygiene in crowded places reduces transmission across the whole community.",
+        "Isolating positive cases helps but misses undiagnosed cases and is not the broadest community measure."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 47",
+      "pdfSource": "SNLE 2026 recall patterns, item 47",
       "clinicalReferences": [
         {
-          "label": "WHO: Tuberculosis",
-          "url": "https://www.who.int/health-topics/tuberculosis"
+          "label": "CDC: Tuberculosis",
+          "url": "https://www.cdc.gov/tb/"
         }
       ],
-      "reference": "https://www.who.int/health-topics/tuberculosis"
+      "reference": "https://www.cdc.gov/tb/"
     },
     {
       "id": "nf-1735",
@@ -1511,31 +1511,31 @@
       "title": "Question 1735",
       "topic": "community",
       "question": [
-        "A school nurse is teaching about tinea capitis (scalp ringworm). Which statement about tinea capitis is true?",
+        "What is true about tinea capitis?",
         [
-          "It is spread only through the air from coughing",
-          "It is caused by bacteria found in contaminated water",
           "It is transmitted by direct and indirect contact",
-          "It is not contagious and results from poor diet"
+          "It is due to lack of cleanliness",
+          "It resolves on its own",
+          "It is caused by a bacterial infection"
         ],
-        2,
-        "The fungus spreads by direct contact with infected people or animals and by indirect contact with shared combs, hats, towels, and pillows."
+        0,
+        "Tinea capitis is a fungal scalp infection that spreads by direct contact and by sharing combs, hats, towels or bedding."
       ],
-      "keyIdea": "Tinea capitis is a contagious fungal infection spread by direct and indirect contact; teach children not to share combs, hats, or towels.",
+      "keyIdea": "Tinea capitis is a contagious fungal infection spread by direct and indirect contact; it needs oral antifungal therapy.",
       "rationales": [
-        "Tinea capitis is a fungal infection that does not spread by coughing or airborne droplets.",
-        "It is caused by fungi (dermatophytes), not bacteria, and water is not the usual source.",
-        "The fungus spreads by direct contact with infected people or animals and by indirect contact with shared combs, hats, towels, and pillows.",
-        "It is contagious, especially among school-age children, and is not caused by diet."
+        "Tinea capitis is a fungal scalp infection that spreads by direct contact and by sharing combs, hats, towels or bedding.",
+        "It is not caused by poor hygiene; it can affect anyone, especially children, even with good cleanliness.",
+        "It does not clear spontaneously and needs oral antifungal treatment because topical treatment alone does not reach the hair follicle.",
+        "It is caused by dermatophyte fungi, not bacteria, so antibiotics are not the treatment."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 48",
+      "pdfSource": "SNLE 2026 recall patterns, item 48",
       "clinicalReferences": [
         {
-          "label": "NHS: Ringworm and other fungal infections",
-          "url": "https://www.nhs.uk/conditions/ringworm-and-other-body-fungal-infections/"
+          "label": "CDC: Ringworm",
+          "url": "https://www.cdc.gov/ringworm/"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/ringworm-and-other-body-fungal-infections/"
+      "reference": "https://www.cdc.gov/ringworm/"
     },
     {
       "id": "nf-1736",
@@ -1543,27 +1543,27 @@
       "title": "Question 1736",
       "topic": "community",
       "question": [
-        "A nurse is teaching a female patient about hygiene measures that help prevent urinary tract infections. Which instruction is correct?",
+        "Which hygiene measure helps prevent a urinary tract infection?",
         [
           "Wipe from front to back after using the toilet",
-          "Wipe from back to front after using the toilet",
-          "Use scented sprays to clean the genital area daily",
-          "Hold urine as long as possible to strengthen the bladder"
+          "Wear tight nylon underwear",
+          "Hold urine for long periods",
+          "Use scented feminine sprays"
         ],
         0,
-        "Wiping from front to back moves bacteria away from the urethra and prevents bowel organisms from entering the urinary tract."
+        "Wiping front to back keeps bowel bacteria such as E. coli away from the urethra, lowering the risk of UTI."
       ],
-      "keyIdea": "To prevent UTI, wipe front to back, void regularly, drink adequate fluids, and avoid irritating products.",
+      "keyIdea": "Wipe front to back, void regularly, drink fluids and wear breathable cotton underwear to reduce UTI risk.",
       "rationales": [
-        "Wiping from front to back moves bacteria away from the urethra and prevents bowel organisms from entering the urinary tract.",
-        "Wiping from back to front brings bowel bacteria toward the urethra and increases the risk of infection.",
-        "Scented sprays can irritate the urethra and disturb normal flora, increasing infection risk.",
-        "Holding urine allows bacteria to multiply in the bladder; patients should void regularly."
+        "Wiping front to back keeps bowel bacteria such as E. coli away from the urethra, lowering the risk of UTI.",
+        "Tight nylon underwear traps heat and moisture, which promotes bacterial growth near the urethra.",
+        "Holding urine allows bacteria to multiply in the bladder; regular voiding flushes them out.",
+        "Scented sprays irritate the urethral and vaginal tissues and disturb normal flora, raising the risk of infection."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 49",
+      "pdfSource": "SNLE 2026 recall patterns, item 49",
       "clinicalReferences": [
         {
-          "label": "NHS: Urinary tract infections (UTIs)",
+          "label": "NHS: Urinary tract infections",
           "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
         }
       ],
@@ -1575,31 +1575,31 @@
       "title": "Question 1737",
       "topic": "community",
       "question": [
-        "A patient presents with a rash on the palms of the hands and the soles of the feet. Which stage of syphilis does this finding most likely indicate?",
+        "A patient has a rash on the palms of the hands and the soles of the feet. Which stage of syphilis does this indicate?",
         [
           "Primary",
-          "Latent",
+          "Secondary",
           "Tertiary",
-          "Secondary"
+          "Latent"
         ],
-        3,
-        "Secondary syphilis, weeks after the chancre, typically causes a widespread rash that includes the palms and soles, with fever and lymphadenopathy."
+        1,
+        "Secondary syphilis classically causes a non-itchy rash that includes the palms and soles, often with fever and swollen lymph nodes."
       ],
-      "keyIdea": "A rash on the palms and soles is the classic sign of secondary syphilis.",
+      "keyIdea": "A rash on the palms and soles is the hallmark of secondary syphilis.",
       "rationales": [
-        "Primary syphilis shows a painless chancre at the site of entry, not a rash on palms and soles.",
-        "Latent syphilis has no symptoms; the infection is only found by blood tests.",
-        "Tertiary syphilis involves late complications such as gummas and heart or nerve damage, not a palmar rash.",
-        "Secondary syphilis, weeks after the chancre, typically causes a widespread rash that includes the palms and soles, with fever and lymphadenopathy."
+        "Primary syphilis shows a single painless chancre at the site of inoculation, not a widespread rash.",
+        "Secondary syphilis classically causes a non-itchy rash that includes the palms and soles, often with fever and swollen lymph nodes.",
+        "Tertiary syphilis produces gummas and cardiovascular or neurologic damage years later, not this rash.",
+        "Latent syphilis has no symptoms and is found only by blood tests."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 50",
+      "pdfSource": "SNLE 2026 recall patterns, item 50",
       "clinicalReferences": [
         {
-          "label": "CDC: Syphilis",
-          "url": "https://www.cdc.gov/syphilis/about/index.html"
+          "label": "NHS: Syphilis",
+          "url": "https://www.nhs.uk/conditions/syphilis/"
         }
       ],
-      "reference": "https://www.cdc.gov/syphilis/about/index.html"
+      "reference": "https://www.nhs.uk/conditions/syphilis/"
     },
     {
       "id": "nf-1738",
@@ -1607,27 +1607,27 @@
       "title": "Question 1738",
       "topic": "leadership",
       "question": [
-        "In an emergency department, doctors order a troponin level for every patient who reports chest pain, even when the history is clearly musculoskeletal. In terms of healthcare quality, how is this practice best described?",
+        "Every patient who comes to the emergency department complaining of chest pain has a troponin level ordered by the doctors. In terms of healthcare quality, how is this practice best described?",
         [
-          "Underuse",
           "Overuse",
           "Misuse",
-          "Appropriate use"
+          "Negligence",
+          "Underuse"
         ],
-        1,
-        "Overuse is providing a service when the potential harm or cost outweighs the likely benefit, such as ordering a test for every patient regardless of risk."
+        0,
+        "Overuse means providing a service when risk outweighs benefit or it is not needed; ordering troponin for every patient regardless of presentation fits this."
       ],
-      "keyIdea": "Overuse is providing services that are not clinically indicated, adding cost and risk without benefit.",
+      "keyIdea": "Overuse is delivering tests or treatments to patients who do not need them; underuse is withholding needed care and misuse is an error in giving appropriate care.",
       "rationales": [
-        "Underuse means failing to provide a needed service; here a test is given in excess, not withheld.",
-        "Overuse is providing a service when the potential harm or cost outweighs the likely benefit, such as ordering a test for every patient regardless of risk.",
-        "Misuse means an appropriate service delivered incorrectly, such as an error in performing it; that is not what is described here.",
-        "Appropriate use would match the test to patient risk and need, which is not being done."
+        "Overuse means providing a service when risk outweighs benefit or it is not needed; ordering troponin for every patient regardless of presentation fits this.",
+        "Misuse means an appropriate service is delivered poorly or with a preventable error, which is not described here.",
+        "Negligence is a legal failure to meet the standard of care that causes harm; ordering a test is not negligent.",
+        "Underuse means failing to provide a needed service, which is the opposite of this scenario."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 51",
+      "pdfSource": "SNLE 2026 recall patterns, item 51",
       "clinicalReferences": [
         {
-          "label": "AHRQ: Quality and patient safety",
+          "label": "AHRQ: Patient safety",
           "url": "https://www.ahrq.gov/patient-safety/index.html"
         }
       ],
@@ -1639,31 +1639,31 @@
       "title": "Question 1739",
       "topic": "leadership",
       "question": [
-        "A nurse manager floats a nurse from a medical ward to the coronary care unit (CCU) for the shift. Which patient is the most appropriate assignment for the floated nurse?",
+        "A nurse manager floats a nurse from a medical ward to the coronary care unit (CCU). Which patient should be assigned to the floated nurse?",
         [
-          "A patient with new chest pain and ST elevation awaiting the catheterization lab",
-          "A patient on a titrated IV heparin infusion after an acute coronary event",
-          "A patient needing discharge education about coronary stenting",
-          "A patient with unstable ventricular arrhythmias on an amiodarone infusion"
+          "Patient just transferred from coronary artery bypass surgery",
+          "Patient with unstable angina on a heparin infusion",
+          "Patient needing discharge education about coronary stenting",
+          "Newly admitted patient requiring full assessment"
         ],
         2,
-        "Discharge teaching about stenting is stable, predictable care within the floated nurse's medical-surgical knowledge and does not need advanced cardiac monitoring."
+        "Discharge teaching about stenting is stable, predictable and within the skills of a medical-ward nurse, so it is the safest assignment for a floated nurse."
       ],
-      "keyIdea": "Assign a floated nurse a stable patient with predictable needs within their skill set, and keep unstable or specialty-intensive patients with unit-trained nurses.",
+      "keyIdea": "Assign the stable, predictable patient to a floated nurse and keep unstable or complex patients with nurses experienced in the unit.",
       "rationales": [
-        "This unstable patient needs rapid specialized cardiac assessment and care by a CCU-trained nurse.",
-        "Titrated anticoagulant infusions in an acute coronary event need specialized monitoring that the floated nurse may not have.",
-        "Discharge teaching about stenting is stable, predictable care within the floated nurse's medical-surgical knowledge and does not need advanced cardiac monitoring.",
-        "Unstable arrhythmias on antiarrhythmic infusion need advanced rhythm interpretation and rapid response skills."
+        "A fresh post-CABG patient is unstable and needs a CCU-experienced nurse for hemodynamic monitoring.",
+        "Unstable angina on a heparin infusion needs skilled monitoring for chest pain, ECG changes and bleeding.",
+        "Discharge teaching about stenting is stable, predictable and within the skills of a medical-ward nurse, so it is the safest assignment for a floated nurse.",
+        "A newly admitted patient needs a complex first assessment and prioritization that is better done by a CCU-trained nurse."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 52",
+      "pdfSource": "SNLE 2026 recall patterns, item 52",
       "clinicalReferences": [
         {
-          "label": "ANA: Nursing scope and standards of practice",
-          "url": "https://www.nursingworld.org/practice-policy/scope-of-practice/"
+          "label": "NCBI Bookshelf: Patient Safety and Quality handbook for nurses",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK2651/"
         }
       ],
-      "reference": "https://www.nursingworld.org/practice-policy/scope-of-practice/"
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK2651/"
     },
     {
       "id": "nf-1740",
@@ -1671,31 +1671,31 @@
       "title": "Question 1740",
       "topic": "leadership",
       "question": [
-        "A nurse manager encourages staff to attend continuing education programs. What does this practice mainly promote?",
+        "A nurse manager encourages staff to attend continuing education programs. What does this promote?",
         [
           "Lifelong learning",
-          "Shorter shifts for staff",
-          "Higher patient admission rates",
-          "Reduced need for supervision"
+          "Punishment",
+          "Delegation",
+          "Span of control"
         ],
         0,
-        "Continuing education keeps nurses up to date with evidence and skills throughout their careers, which is the definition of lifelong learning."
+        "Continuing education keeps nurses' knowledge and skills current throughout their career, which is lifelong learning."
       ],
-      "keyIdea": "Continuing education promotes lifelong learning, keeping nursing practice current and safe.",
+      "keyIdea": "Encouraging continuing education supports professional growth and lifelong learning.",
       "rationales": [
-        "Continuing education keeps nurses up to date with evidence and skills throughout their careers, which is the definition of lifelong learning.",
-        "Education programs do not shorten shifts; they relate to professional development, not scheduling.",
-        "Education does not change admission rates, which depend on community need and hospital capacity.",
-        "Education improves competence but does not remove the need for supervision and accountability."
+        "Continuing education keeps nurses' knowledge and skills current throughout their career, which is lifelong learning.",
+        "Punishment is a disciplinary action, whereas encouragement to learn is supportive.",
+        "Delegation is assigning tasks to others, not professional development.",
+        "Span of control is the number of staff a manager supervises, unrelated to training."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 53",
+      "pdfSource": "SNLE 2026 recall patterns, item 53",
       "clinicalReferences": [
         {
-          "label": "WHO: Nursing and midwifery workforce",
-          "url": "https://www.who.int/health-topics/nursing-and-midwifery"
+          "label": "NCBI Bookshelf: The Future of Nursing",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK209880/"
         }
       ],
-      "reference": "https://www.who.int/health-topics/nursing-and-midwifery"
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK209880/"
     },
     {
       "id": "nf-1741",
@@ -1703,31 +1703,31 @@
       "title": "Question 1741",
       "topic": "leadership",
       "question": [
-        "A nurse has a problem with her work schedule. She contacts her manager, following the chain of command, and then meets with her director. Which approach is most appropriate for the manager to use in dealing with this situation?",
+        "A nurse has a problem with her schedule. She contacts her manager, following the chain of command, and then has a meeting with her director. Which approach is most appropriate for the manager to use in dealing with this situation?",
         [
-          "Authoritarian, ending the discussion by deciding alone",
-          "Passive, avoiding the issue until it goes away",
-          "Aggressive, blaming the nurse for raising the problem",
-          "Assertive, listening openly and stating clear expectations"
+          "Assertive",
+          "Calming",
+          "Reflective",
+          "Passive"
         ],
-        3,
-        "An assertive approach respects the nurse's concerns while clearly stating policy and what can be done, leading to a fair solution."
+        0,
+        "An assertive approach states needs and facts clearly and respectfully while listening, which resolves a scheduling concern fairly."
       ],
-      "keyIdea": "Assertive communication is respectful, direct, and honest, which makes it the best approach for resolving staff conflicts.",
+      "keyIdea": "Assertive communication is direct, respectful and problem-focused, the best approach for workplace conflict.",
       "rationales": [
-        "Deciding alone and ending discussion ignores the nurse's concerns and may increase conflict.",
-        "Avoiding the issue leaves the problem unresolved and shows the nurse her concerns do not matter.",
-        "Blaming the nurse damages trust and discourages staff from raising problems.",
-        "An assertive approach respects the nurse's concerns while clearly stating policy and what can be done, leading to a fair solution."
+        "An assertive approach states needs and facts clearly and respectfully while listening, which resolves a scheduling concern fairly.",
+        "A calming approach soothes emotions but does not by itself solve a scheduling problem.",
+        "A reflective approach mirrors feelings and is useful in counseling, not in resolving a work-schedule issue.",
+        "A passive approach avoids the issue and leaves the problem unresolved."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 54",
+      "pdfSource": "SNLE 2026 recall patterns, item 54",
       "clinicalReferences": [
         {
-          "label": "ANA: Code of Ethics for Nurses",
-          "url": "https://www.nursingworld.org/practice-policy/nursing-excellence/ethics/code-of-ethics-for-nurses/"
+          "label": "AHRQ: TeamSTEPPS",
+          "url": "https://www.ahrq.gov/teamstepps-program/index.html"
         }
       ],
-      "reference": "https://www.nursingworld.org/practice-policy/nursing-excellence/ethics/code-of-ethics-for-nurses/"
+      "reference": "https://www.ahrq.gov/teamstepps-program/index.html"
     },
     {
       "id": "nf-1742",
@@ -1735,31 +1735,31 @@
       "title": "Question 1742",
       "topic": "leadership",
       "question": [
-        "A nurse manager floats a registered nurse from the surgical ward to the CCU. Which patient is the safest assignment for this nurse?",
+        "A nurse manager floats a registered nurse from the surgical ward to the CCU. Which patient should be assigned to this nurse?",
         [
-          "A patient in cardiogenic shock on titrated vasopressors",
-          "A stable patient with heart failure receiving IV Lasix (furosemide)",
-          "A patient with a new acute myocardial infarction receiving thrombolytics",
-          "A patient with an intra-aortic balloon pump in place"
+          "Patient just transferred after coronary angiography",
+          "Patient postoperative after open-heart surgery",
+          "Patient receiving IV Lasix for heart failure",
+          "Patient with ventricular tachycardia connected to a cardiac monitor"
         ],
-        1,
-        "Giving IV furosemide and monitoring fluid balance, weight, and electrolytes for a stable heart failure patient is within general nursing competence."
+        2,
+        "A patient receiving IV furosemide for heart failure is relatively stable with routine monitoring of fluid balance, so it suits a floated nurse."
       ],
-      "keyIdea": "Floated nurses should receive stable patients whose care matches their competencies; specialized devices and titrated drips stay with unit-trained staff.",
+      "keyIdea": "Float nurses should receive stable patients with predictable needs; unstable or specialized-care patients go to unit-trained staff.",
       "rationales": [
-        "Titrated vasopressors and shock need advanced hemodynamic monitoring skills the floated nurse may lack.",
-        "Giving IV furosemide and monitoring fluid balance, weight, and electrolytes for a stable heart failure patient is within general nursing competence.",
-        "Thrombolytic therapy after acute MI needs specialized monitoring for arrhythmias and bleeding.",
-        "An intra-aortic balloon pump is a specialized device requiring CCU-trained staff."
+        "A patient just back from angiography needs close monitoring for bleeding at the access site and vascular complications, a specialty skill.",
+        "A post open-heart patient is hemodynamically unstable and needs a CCU-experienced nurse.",
+        "A patient receiving IV furosemide for heart failure is relatively stable with routine monitoring of fluid balance, so it suits a floated nurse.",
+        "Ventricular tachycardia is life-threatening and requires cardiac rhythm expertise."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 55",
+      "pdfSource": "SNLE 2026 recall patterns, item 55",
       "clinicalReferences": [
         {
-          "label": "ANA: Nursing scope and standards of practice",
-          "url": "https://www.nursingworld.org/practice-policy/scope-of-practice/"
+          "label": "NCBI Bookshelf: Patient Safety and Quality handbook for nurses",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK2651/"
         }
       ],
-      "reference": "https://www.nursingworld.org/practice-policy/scope-of-practice/"
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK2651/"
     },
     {
       "id": "nf-1743",
@@ -1767,31 +1767,31 @@
       "title": "Question 1743",
       "topic": "leadership",
       "question": [
-        "A patient fell in the bathroom and fractured his left leg. To pass on information about this patient to the next shift, which communication should the nurse use at the end of the shift?",
+        "A patient fell in the bathroom and fractured his left leg. To communicate information about the patient to the next shift, which documentation should the nurse use at the end of the shift?",
         [
-          "Incident report filed in the patient's chart",
-          "Discharge summary for the family",
-          "Shift report (handoff) to the oncoming nurse",
-          "Informed consent form for the leg treatment"
+          "Kardex record",
+          "Assignment record",
+          "Shift report",
+          "Incident report"
         ],
         2,
-        "A shift report (handoff) gives the oncoming nurse the patient's condition, events, treatments, and pending needs so care continues safely."
+        "The shift report is the structured handoff given to the oncoming nurse covering the patient's condition, events and plan."
       ],
-      "keyIdea": "Use a structured shift report (handoff) at shift change to communicate the patient's status, events, and plan of care.",
+      "keyIdea": "Use the shift (handoff) report to communicate patient status; use an incident report separately to record the fall for quality review.",
       "rationales": [
-        "An incident report documents the event for quality review and is not part of the chart or used for shift communication.",
-        "A discharge summary is prepared when the patient leaves the facility, not at shift change.",
-        "A shift report (handoff) gives the oncoming nurse the patient's condition, events, treatments, and pending needs so care continues safely.",
-        "Informed consent is obtained before treatment and is not a handoff tool."
+        "A Kardex is a quick-reference care summary used during the shift, not the handoff to the oncoming nurse.",
+        "An assignment record lists which nurse cares for which patient and does not convey clinical information.",
+        "The shift report is the structured handoff given to the oncoming nurse covering the patient's condition, events and plan.",
+        "An incident report is an administrative quality record of the fall and is not part of the patient chart or handoff."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 56",
+      "pdfSource": "SNLE 2026 recall patterns, item 56",
       "clinicalReferences": [
         {
-          "label": "Joint Commission: Hand-off communication",
-          "url": "https://www.jointcommission.org/resources/patient-safety-topics/"
+          "label": "NCBI Bookshelf: Patient Safety and Quality handbook for nurses",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK2651/"
         }
       ],
-      "reference": "https://www.jointcommission.org/resources/patient-safety-topics/"
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK2651/"
     },
     {
       "id": "nf-1744",
@@ -1799,31 +1799,31 @@
       "title": "Question 1744",
       "topic": "leadership",
       "question": [
-        "The head nurse needs to increase the number of nursing staff next year by hiring new nurses to fill open positions. What is this process called?",
+        "The head nurse needs to increase the number of nursing staff next year. What is this called?",
         [
+          "Selection",
           "Recruitment",
-          "Orientation",
-          "Retention",
-          "Delegation"
+          "Downsizing",
+          "Rightsizing"
         ],
-        0,
-        "Recruitment is the process of attracting, selecting, and hiring new staff to fill positions."
+        1,
+        "Recruitment is the process of attracting and hiring new staff to fill vacancies or add positions."
       ],
-      "keyIdea": "Recruitment is attracting and hiring new staff, whereas retention is keeping the staff already employed.",
+      "keyIdea": "Recruitment is the process of attracting and hiring additional staff to fill positions.",
       "rationales": [
-        "Recruitment is the process of attracting, selecting, and hiring new staff to fill positions.",
-        "Orientation is the training given to new hires after they have been hired, not the hiring itself.",
-        "Retention means keeping current staff, not adding new ones.",
-        "Delegation is assigning tasks to another staff member, unrelated to increasing numbers."
+        "Selection is choosing among applicants already recruited, not attracting new staff.",
+        "Recruitment is the process of attracting and hiring new staff to fill vacancies or add positions.",
+        "Downsizing is reducing the number of staff, the opposite of this situation.",
+        "Rightsizing adjusts staffing to match needs and could mean reducing or increasing, but it is not the term for attracting new staff."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 57",
+      "pdfSource": "SNLE 2026 recall patterns, item 57",
       "clinicalReferences": [
         {
-          "label": "WHO: Health workforce",
-          "url": "https://www.who.int/health-topics/health-workforce"
+          "label": "NCBI Bookshelf: Patient Safety and Quality handbook for nurses",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK2651/"
         }
       ],
-      "reference": "https://www.who.int/health-topics/health-workforce"
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK2651/"
     },
     {
       "id": "nf-1745",
@@ -1831,24 +1831,24 @@
       "title": "Question 1745",
       "topic": "leadership",
       "question": [
-        "A nurse in a rural clinic receives a patient's ECG tracing sent over the internet to a cardiologist in another city for interpretation. What is this type of information exchange considered?",
+        "A nurse receives a patient's ECG via the internet. What is this considered?",
         [
-          "Tele-education",
+          "Telehealth",
           "Telecommunication",
-          "Telephone triage",
-          "Clinical decision support"
+          "Telemedicine",
+          "Teleconferencing"
         ],
         1,
-        "Sending clinical data such as an ECG across a distance through electronic networks is telecommunication, the basis of telehealth."
+        "Sending clinical data such as an ECG across a distance through electronic networks is telecommunication, the technology that underlies telehealth."
       ],
       "keyIdea": "Transmitting clinical data (such as an ECG) over a distance through electronic networks is telecommunication, a core element of telehealth.",
       "rationales": [
-        "Tele-education is the use of technology to teach or train people; here a clinical recording is being sent for interpretation, not teaching.",
-        "Sending clinical data such as an ECG across a distance through electronic networks is telecommunication, the basis of telehealth.",
-        "Telephone triage is assessing and prioritizing a caller's problem by voice; no recording is transmitted for specialist reading.",
-        "Clinical decision support is software that prompts clinicians with alerts or guidance; it does not describe sending an ECG to another site."
+        "Telehealth is the broad delivery of health services at a distance; the question asks about the transmission of data itself, which is the narrower term.",
+        "Sending clinical data such as an ECG across a distance through electronic networks is telecommunication, the technology that underlies telehealth.",
+        "Telemedicine means a physician diagnosing or treating a patient remotely; here only a tracing is transmitted to the nurse.",
+        "Teleconferencing is a live audio or video meeting between people; no live conversation is described."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 58",
+      "pdfSource": "SNLE 2026 recall patterns, item 58",
       "clinicalReferences": [
         {
           "label": "WHO: Digital health",
@@ -1863,24 +1863,24 @@
       "title": "Question 1746",
       "topic": "leadership",
       "question": [
-        "A nurse overhears a colleague discussing a patient's diagnosis with a visitor in the hospital corridor. What should the nurse do first?",
+        "You overhear a nurse talking about a patient's information with someone in the hospital corridor. What should you do?",
         [
-          "Report the colleague to the hospital administrator at once",
-          "Warn the patient's family that their information was shared",
-          "Speak to the colleague privately about the breach",
-          "Ignore it because the visitor may be a relative"
+          "Report to the supervisor",
+          "Talk to her privately",
+          "Ignore it because both are health care staff",
+          "Bring it up at the next staff meeting"
         ],
-        2,
-        "Speaking privately addresses the breach respectfully, reminds the colleague of confidentiality duties, and gives a chance to correct it before formal reporting."
+        1,
+        "A private, respectful conversation reminds the colleague of the confidentiality duty without embarrassing her and usually stops the lapse."
       ],
       "keyIdea": "When you witness a minor confidentiality lapse by a colleague, first address it privately and respectfully, then escalate if it continues.",
       "rationales": [
-        "Escalating immediately skips the first, collegial step; a private conversation is usually tried first unless harm is ongoing or the behaviour is repeated.",
-        "Telling the family is not the nurse's role here and could spread the information further; the problem is the colleague's behaviour.",
-        "Speaking privately addresses the breach respectfully, reminds the colleague of confidentiality duties, and gives a chance to correct it before formal reporting.",
-        "Ignoring it allows a confidentiality breach to continue; being a possible relative does not give permission to discuss the patient in a public area."
+        "Going straight to the supervisor skips the collegial first step and is kept for repeated or serious breaches.",
+        "A private, respectful conversation reminds the colleague of the confidentiality duty without embarrassing her and usually stops the lapse.",
+        "Both being staff does not make a corridor discussion acceptable; patient information may be shared only with those who need it for care, in a private place.",
+        "Raising it at a staff meeting publicly shames the colleague and delays correction."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 59",
+      "pdfSource": "SNLE 2026 recall patterns, item 59",
       "clinicalReferences": [
         {
           "label": "NHS: Confidentiality - NHS Code of Practice and guidance",
@@ -1895,24 +1895,24 @@
       "title": "Question 1747",
       "topic": "leadership",
       "question": [
-        "A 69-year-old woman with pancreatic cancer that has spread to her liver and lungs is semiconscious on the medical ward. The physicians tell the family she will not receive CPR if her heart stops. Her two sons agree, but her daughter is undecided. What best describes the situation behind this decision?",
+        "A 69-year-old woman in the medical ward is semiconscious. Her pancreatic cancer has metastasized to her liver and lungs, and she was admitted for supportive treatment. Her physicians told the family that she will not be given cardiopulmonary resuscitation (CPR) if she goes into cardiac arrest. Her two sons agree, but her daughter is undecided. Which of the following is the critical thinking behind not providing CPR?",
         [
-          "An ethical dilemma, with a family member who is indecisive",
-          "Medical negligence by the physicians",
-          "A clear legal duty to start CPR despite the prognosis",
-          "A violation of the sons' right to confidentiality"
+          "Unilateral judgment of health professionals",
+          "Refusal of the patient's right to treatment",
+          "Ethical dilemma and indecisiveness",
+          "Mercy killing to ease suffering"
         ],
-        0,
-        "Competing values (preserving life versus avoiding futile, burdensome treatment) plus a family member who cannot decide create an ethical dilemma that needs support and communication."
+        2,
+        "CPR is unlikely to benefit her, but the family is split (daughter undecided), which creates an ethical dilemma that needs communication and support."
       ],
       "keyIdea": "A do-not-resuscitate decision in advanced terminal illness can create an ethical dilemma when family members disagree or cannot decide; the nurse supports communication and does not decide alone.",
       "rationales": [
-        "Competing values (preserving life versus avoiding futile, burdensome treatment) plus a family member who cannot decide create an ethical dilemma that needs support and communication.",
-        "Planning not to resuscitate a patient with advanced terminal cancer is accepted practice when discussed with the family; it is not negligence.",
-        "There is no automatic duty to perform CPR when it is not expected to benefit the patient and a do-not-resuscitate decision has been made.",
-        "Confidentiality is not the issue; the family was informed, and the conflict is about the treatment decision."
+        "The decision was explained to the family and discussed with them, so it is not made by the team alone without communication.",
+        "Withholding CPR that will not help in terminal disease is not refusing the patient's right to treatment; supportive care continues.",
+        "CPR is unlikely to benefit her, but the family is split (daughter undecided), which creates an ethical dilemma that needs communication and support.",
+        "Not performing CPR is withholding a non-beneficial treatment; it does not deliberately end her life, so it is not mercy killing (euthanasia)."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 60",
+      "pdfSource": "SNLE 2026 recall patterns, item 60",
       "clinicalReferences": [
         {
           "label": "NICE: Decisions relating to cardiopulmonary resuscitation (BMA/RC(UK)/RCN joint guidance)",
@@ -1927,24 +1927,24 @@
       "title": "Question 1748",
       "topic": "maternity",
       "question": [
-        "A pregnant woman at the antenatal clinic is crying because she is expecting her third girl and her family wants a boy. She asks for an immediate abortion before her family learns the baby's sex. Which plan is most appropriate?",
+        "A pregnant woman attends the antenatal clinic. She is upset and crying about having her third baby girl, because her family wants a boy. She requests an immediate abortion before her family finds out the sex of the baby. Which of the following is the most appropriate plan for the mother?",
         [
-          "Arrange the abortion immediately to relieve her distress",
-          "Advise her to hide the pregnancy from her family",
-          "Tell her the baby's sex cannot be known and end the visit",
-          "Offer supportive counselling for her and her family, respecting religious and cultural guidance"
+          "Calm her down and reassure her that an appropriate solution will be found",
+          "Provide moral support and book her for the procedure",
+          "Repeat the ultrasound and wait a few more weeks",
+          "Family counselling and follow religious guidance"
         ],
         3,
-        "Counselling the woman and family, within the law and religious and cultural values, addresses the cause of her distress and supports an informed, safe decision."
+        "Counselling the woman and her family, within religious and legal limits, addresses the real cause (family pressure) and supports her."
       ],
       "keyIdea": "When a request is driven by family or cultural pressure, the nurse responds with non-judgmental counselling for the woman and family within legal, religious and cultural limits.",
       "rationales": [
-        "Arranging an abortion on request for sex selection, without counselling, is ethically and legally inappropriate and ignores her emotional crisis.",
-        "Concealing the pregnancy does not address the pressure she faces and may harm her relationships and safety.",
-        "Dismissing her ends the therapeutic relationship and leaves her distress and risk of harm unaddressed.",
-        "Counselling the woman and family, within the law and religious and cultural values, addresses the cause of her distress and supports an informed, safe decision."
+        "Promising that 'a solution will be found' gives false reassurance and does not address the underlying family pressure.",
+        "Booking an abortion for sex-based reasons is not appropriate; it is not a legal or ethical basis for termination, and support alone does not resolve the problem.",
+        "Repeating the scan and waiting only delays the issue and does not address her distress or the family's expectations.",
+        "Counselling the woman and her family, within religious and legal limits, addresses the real cause (family pressure) and supports her."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 61",
+      "pdfSource": "SNLE 2026 recall patterns, item 61",
       "clinicalReferences": [
         {
           "label": "WHO: Preventing gender-biased sex selection",
@@ -1959,24 +1959,24 @@
       "title": "Question 1749",
       "topic": "leadership",
       "question": [
-        "A nurse supervisor has held a discussion to resolve a problem between two staff members, but the conflict is still unresolved. What should the supervisor do next?",
+        "A supervisor tried to resolve a problem between two staff members, but discussion did not solve it. What should the supervisor's next action be?",
         [
-          "Transfer both staff members to another unit",
-          "Negotiate a compromise that both parties can accept",
-          "Ignore the conflict until it settles itself",
-          "Decide the outcome alone and enforce it"
+          "Problem solving",
+          "Negotiation",
+          "Argument",
+          "Dialogue"
         ],
         1,
-        "Negotiation, in which each side gives and takes toward a mutually acceptable agreement, is the logical next step after discussion alone has failed."
+        "When discussion fails, negotiation (bargaining toward a compromise both can accept) is the next conflict-resolution step."
       ],
       "keyIdea": "When informal discussion fails to resolve conflict, the manager moves to negotiation to reach a compromise both parties can accept.",
       "rationales": [
-        "Transferring both avoids the problem without resolving it and may spread the conflict.",
-        "Negotiation, in which each side gives and takes toward a mutually acceptable agreement, is the logical next step after discussion alone has failed.",
-        "Ignoring conflict usually lets it escalate and harms teamwork and patient care.",
-        "Imposing a decision is a forcing style and is kept for emergencies or when other methods have failed; it is not the next step after discussion."
+        "Problem solving is the joint effort already attempted through discussion; the question asks for the next step after it failed.",
+        "When discussion fails, negotiation (bargaining toward a compromise both can accept) is the next conflict-resolution step.",
+        "An argument escalates the conflict and does not resolve it.",
+        "Dialogue is the open discussion that has already been tried and did not solve the problem."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 62",
+      "pdfSource": "SNLE 2026 recall patterns, item 62",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Patient Safety and Quality - An Evidence-Based Handbook for Nurses",
@@ -1991,24 +1991,24 @@
       "title": "Question 1750",
       "topic": "leadership",
       "question": [
-        "Before a gastroscopy, a nurse tells the patient that a flexible tube will be passed down the throat, that it may cause gagging, and that the patient will need to swallow. What type of communication is the nurse using?",
+        "A nurse explains to a patient that an endoscopy tube will be inserted down the throat during a gastroscopy, that it will cause gagging, and that it must be swallowed. What type of communication is the endoscopy nurse using?",
         [
-          "Informative communication",
-          "Persuasive communication",
-          "Therapeutic silence",
-          "Social communication"
+          "Assertive",
+          "Interactive",
+          "Formative",
+          "Informative"
         ],
-        0,
-        "The nurse is giving factual details about the procedure and what the patient will feel, which is informative communication."
+        3,
+        "Informative communication gives clear facts about what will happen and what the patient will feel so they can prepare."
       ],
       "keyIdea": "Informative communication gives clear facts, such as what a procedure involves and what the patient will feel, so the patient can prepare and cooperate.",
       "rationales": [
-        "The nurse is giving factual details about the procedure and what the patient will feel, which is informative communication.",
-        "Persuasive communication aims to change a belief or behaviour; the nurse is explaining, not convincing.",
-        "Therapeutic silence is purposeful quiet that lets the patient reflect or express feelings; the nurse is speaking to teach.",
-        "Social communication is casual conversation to build rapport; this message has a specific clinical purpose."
+        "Assertive communication states one's own needs or rights clearly and respectfully; here the nurse is describing a procedure.",
+        "Interactive communication stresses two-way exchange; the nurse is mainly giving facts, not exchanging views.",
+        "Formative is not a recognised type of communication here (it relates to ongoing evaluation of learning).",
+        "Informative communication gives clear facts about what will happen and what the patient will feel so they can prepare."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 63",
+      "pdfSource": "SNLE 2026 recall patterns, item 63",
       "clinicalReferences": [
         {
           "label": "NHS: Gastroscopy",
@@ -2023,24 +2023,24 @@
       "title": "Question 1751",
       "topic": "leadership",
       "question": [
-        "A patient put raw garlic juice on an insect bite as a traditional remedy and developed a strong skin reaction. After the nurse explains the harmful effects, the patient agrees not to use it again. Which nursing role is shown?",
+        "A patient treated an insect bite with a traditional alternative therapy of raw garlic juice, which caused a strong skin reaction. After the nurse explained its harmful effects, the patient agreed not to use it again. Which of the following best describes the nurse's role?",
         [
-          "Advocate",
-          "Case manager",
+          "Patient's advocate",
           "Resource person",
-          "Researcher"
+          "Care planning",
+          "Caregiver"
         ],
-        2,
-        "A resource person supplies accurate health information that helps the patient make a safe decision, as the nurse did about the remedy."
+        1,
+        "Giving accurate information and explanations so the patient can choose safely is the resource person (educator) role."
       ],
       "keyIdea": "When the nurse provides accurate information so the patient can make safe choices, the nurse is acting as a resource person or educator.",
       "rationales": [
-        "An advocate speaks up for patient rights or needs against barriers; here the nurse is giving information, not defending the patient.",
-        "A case manager coordinates services and resources over the course of care; that is not what happened here.",
-        "A resource person supplies accurate health information that helps the patient make a safe decision, as the nurse did about the remedy.",
-        "A researcher systematically studies a question to produce new knowledge; the nurse is applying existing knowledge."
+        "An advocate speaks up for the patient's rights or interests with others; the nurse here is giving information, not defending a right.",
+        "Giving accurate information and explanations so the patient can choose safely is the resource person (educator) role.",
+        "Care planning is a step of the nursing process, not a role, and no plan was described.",
+        "The caregiver role covers direct hands-on care such as dressing the reaction; the scenario centres on explaining."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 64",
+      "pdfSource": "SNLE 2026 recall patterns, item 64",
       "clinicalReferences": [
         {
           "label": "WHO: Nursing and midwifery",
@@ -2055,24 +2055,24 @@
       "title": "Question 1752",
       "topic": "leadership",
       "question": [
-        "Which characteristic describes an effective hospital vision statement?",
+        "What is a characteristic of an outstanding hospital vision?",
         [
-          "It lists the daily tasks of each department",
-          "It is long and detailed to cover every service",
-          "It is written only for the board and kept confidential",
-          "It is easily understood by staff and patients"
+          "Specific in scope",
+          "Easily understood",
+          "Focused on the past",
+          "Kept in a private place"
         ],
-        3,
-        "A good vision is clear, brief, inspiring and easily understood, so all staff can remember it and align their work."
+        1,
+        "A good vision is short, clear and easy for all staff and patients to understand and remember."
       ],
       "keyIdea": "A vision statement describes the desired future in clear, short, inspiring words that everyone in the organization can understand.",
       "rationales": [
-        "Listing daily tasks describes operations, not a future-focused vision.",
-        "A long, detailed statement is hard to remember and does not inspire staff; vision statements should be brief.",
-        "A vision must be shared with staff and patients so everyone can work toward it; keeping it confidential defeats its purpose.",
-        "A good vision is clear, brief, inspiring and easily understood, so all staff can remember it and align their work."
+        "A vision is broad and future-oriented; very specific scope belongs to objectives and goals.",
+        "A good vision is short, clear and easy for all staff and patients to understand and remember.",
+        "A vision looks to the desired future, not the past.",
+        "A vision must be shared and displayed so everyone can see and work toward it; hiding it defeats its purpose."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 65",
+      "pdfSource": "SNLE 2026 recall patterns, item 65",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Nursing Leadership and Management",
@@ -2087,24 +2087,24 @@
       "title": "Question 1753",
       "topic": "leadership",
       "question": [
-        "An 80-year-old man with Alzheimer's disease often cannot recall his family members' names and is disoriented to person, place and time. His son is being asked to become his medical power of attorney. Which two elements of informed consent does the father lack?",
+        "An 80-year-old man has Alzheimer's disease. He has frequent periods of dementia during which he does not remember the names of family members and is not oriented to person, place, or time. The health care provider speaks with the man's son about becoming the medical power of attorney for his father, who is no longer able to make these decisions for himself. Which two elements of informed consent does the father lack?",
         [
-          "Voluntariness and disclosure",
+          "Autonomy and fidelity",
+          "Confidentiality and justice",
           "Competence and comprehension",
-          "Disclosure and recommendation",
-          "Voluntariness and recommendation"
+          "Voluntariness and veracity"
         ],
-        1,
-        "Competence is the ability to make decisions and comprehension is understanding the information; disorientation from dementia impairs both."
+        2,
+        "Disorientation and memory loss mean he lacks competence (capacity to decide) and comprehension (understanding of information)."
       ],
       "keyIdea": "Valid informed consent needs competence, comprehension, disclosure and voluntariness; severe dementia impairs competence and comprehension, so a surrogate decision-maker is needed.",
       "rationales": [
-        "Voluntariness is freedom from coercion and disclosure is the provider's duty to share information; neither is the patient's cognitive deficit.",
-        "Competence is the ability to make decisions and comprehension is understanding the information; disorientation from dementia impairs both.",
-        "Disclosure is the provider's duty; his problem is understanding, not receiving information.",
-        "Voluntariness is freedom from pressure, and recommendation is the provider's advice; the father's impairment is cognitive."
+        "Autonomy and fidelity are ethical principles, not consent elements; autonomy is limited by his capacity.",
+        "Confidentiality and justice are ethical principles and are not what he lacks as consent elements.",
+        "Disorientation and memory loss mean he lacks competence (capacity to decide) and comprehension (understanding of information).",
+        "Voluntariness (freedom from coercion) and veracity (truthfulness of the provider) are not shown to be missing."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 66",
+      "pdfSource": "SNLE 2026 recall patterns, item 66",
       "clinicalReferences": [
         {
           "label": "NHS: Consent to treatment",
@@ -2119,24 +2119,24 @@
       "title": "Question 1754",
       "topic": "leadership",
       "question": [
-        "A nurse logs in from home through a secure internet connection to view a patient's electronic health record. What is this type of access called?",
+        "A nurse uses the internet to view a patient's file from outside the hospital. What is this called?",
         [
+          "Telehealth",
           "Telecommunication",
-          "Data mining",
-          "Manual charting",
-          "Encryption"
+          "Nursing informatics",
+          "Teleconferencing"
         ],
-        0,
-        "Accessing information from a distance through electronic networks is telecommunication, as in remote record access."
+        1,
+        "Using electronic networks such as the internet to reach information from another location is telecommunication."
       ],
       "keyIdea": "Using electronic networks such as the internet to reach information from a different location is telecommunication; security measures like secure login are required.",
       "rationales": [
-        "Accessing information from a distance through electronic networks is telecommunication, as in remote record access.",
-        "Data mining analyses large data sets for patterns; it is not simply viewing one patient's file.",
-        "Manual charting means writing records by hand on paper forms, not using the internet.",
-        "Encryption is a protective method that scrambles data for security; it may be used here but is not the name of remote access."
+        "Telehealth is delivering care or services at a distance; here only information is being accessed.",
+        "Using electronic networks such as the internet to reach information from another location is telecommunication.",
+        "Nursing informatics is the specialty that manages nursing data and information systems, not the act of remote access.",
+        "Teleconferencing is a live audio or video meeting; no meeting is described."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 67",
+      "pdfSource": "SNLE 2026 recall patterns, item 67",
       "clinicalReferences": [
         {
           "label": "WHO: Digital health",
@@ -2151,24 +2151,24 @@
       "title": "Question 1755",
       "topic": "leadership",
       "question": [
-        "The head nurse encourages the staff to reflect on themselves, including their strengths and weaknesses. Which leadership concept is being developed?",
+        "The head nurse encourages nurses to reflect on themselves, their strengths, and their weaknesses. What should be considered?",
         [
-          "Delegation",
           "Self-awareness",
-          "Authority",
-          "Accountability"
+          "Self-understanding",
+          "Self-concept",
+          "Self-esteem"
         ],
-        1,
-        "Self-awareness is knowing one's own strengths, weaknesses, values and effect on others, the foundation of emotional intelligence and leadership."
+        0,
+        "Self-awareness is recognising one's own strengths, weaknesses, feelings and effect on others, which is exactly what reflection builds."
       ],
       "keyIdea": "Self-awareness, recognizing your own strengths, limits and impact on others, is the first step of emotional intelligence and effective leadership.",
       "rationales": [
-        "Delegation is assigning tasks to others; reflecting on oneself is not delegation.",
-        "Self-awareness is knowing one's own strengths, weaknesses, values and effect on others, the foundation of emotional intelligence and leadership.",
-        "Authority is the right to direct others and make decisions; it does not involve personal reflection.",
-        "Accountability is answering for one's actions and outcomes; reflection on strengths and weaknesses is a different concept."
+        "Self-awareness is recognising one's own strengths, weaknesses, feelings and effect on others, which is exactly what reflection builds.",
+        "Self-understanding is a vaguer term and is not the standard name for recognising strengths and weaknesses.",
+        "Self-concept is the overall picture one holds of oneself; it is the result, not the reflective process described.",
+        "Self-esteem is how much a person values themselves, not reflecting on strengths and weaknesses."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 68",
+      "pdfSource": "SNLE 2026 recall patterns, item 68",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Nursing Leadership and Management",
@@ -2183,24 +2183,24 @@
       "title": "Question 1756",
       "topic": "emergency",
       "question": [
-        "A 62-year-old woman is admitted to the emergency department for the fourth time this year, each time with severe injuries and bruises on her body. What is the nurse's responsibility to help prevent this from happening again?",
+        "A 62-year-old woman is admitted to the emergency department for the fourth time this year. Each time she arrives with severe injuries and bruises on her body. What is the nurse's responsibility to help prevent this from happening again?",
         [
-          "Confront the suspected abuser in the waiting room",
-          "Tell the woman she must leave her home immediately",
-          "Report the case to the media to raise awareness",
-          "Provide information about safe shelter and support services"
+          "Report the assault to the local police and write a report",
+          "Provide information about safe shelter and support",
+          "Instruct the woman to move away from her home",
+          "Discharge the patient to a safe shelter"
         ],
-        3,
-        "Privately giving information about shelters, hotlines and legal and social support helps her choose safety while respecting her autonomy."
+        1,
+        "The nurse assesses privately, documents, and gives information about safe shelter and support so the woman can act when ready."
       ],
       "keyIdea": "With suspected domestic violence, assess privately, document, and give information about safe shelter and support services; the woman decides when to act.",
       "rationales": [
-        "Confronting a suspected abuser can escalate danger to the woman and to staff.",
-        "Pressuring her to leave removes her control and may increase risk; she decides when she is ready, with a safety plan.",
-        "Contacting the media violates her confidentiality and does not offer her any protection.",
-        "Privately giving information about shelters, hotlines and legal and social support helps her choose safety while respecting her autonomy."
+        "Police reporting is not automatic for a competent adult; the woman decides, except where local law mandates reporting.",
+        "The nurse assesses privately, documents, and gives information about safe shelter and support so the woman can act when ready.",
+        "Telling her to move out is directive and removes her control; it may also raise her risk.",
+        "The nurse cannot discharge her to a shelter on her own authority; the woman must choose, and it is arranged with the team or social worker."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 69",
+      "pdfSource": "SNLE 2026 recall patterns, item 69",
       "clinicalReferences": [
         {
           "label": "WHO: Violence against women",
@@ -2215,24 +2215,24 @@
       "title": "Question 1757",
       "topic": "community",
       "question": [
-        "A patient with hypertension, adult-onset diabetes and obesity attends the clinic. The patient seems apathetic about learning nutrition guidelines for weight loss and says, \"I eat whatever is put in front of me.\" Which action should the nurse take?",
+        "A patient is followed in the clinic for hypertension, adult-onset diabetes mellitus and obesity. The patient is apathetic about learning nutrition guidelines needed to reach goals of weight loss and a healthy diet, and admits to eating \"whatever is put in front of me.\" Which action should the nurse take?",
         [
-          "Give a printed diet plan and discharge the patient",
-          "Tell the patient that the diet is mandatory for treatment",
-          "Explain the dangers of obesity until the patient agrees",
-          "Collaborate with the patient to set realistic goals"
+          "Collaborate with the patient to set goals",
+          "Add a nursing diagnosis of non-compliance",
+          "Refer for psychiatric screening for depression",
+          "Discuss nutritional interventions with the spouse"
         ],
-        3,
-        "Collaborative goal setting explores readiness and barriers, and builds ownership of small realistic goals, which improves adherence."
+        0,
+        "Working with the patient to set small, realistic, shared goals builds motivation and ownership, the best first step for apathy."
       ],
       "keyIdea": "For an apathetic patient with chronic disease, work with the patient to set small, realistic, shared goals rather than lecturing or prescribing.",
       "rationales": [
-        "Handing over a plan without involving the patient is unlikely to change behaviour in someone who is not engaged.",
-        "Ordering the patient to comply is paternalistic and tends to produce resistance, not lasting change.",
-        "Repeated warnings without exploring the patient's own views feel like lecturing and do not build motivation.",
-        "Collaborative goal setting explores readiness and barriers, and builds ownership of small realistic goals, which improves adherence."
+        "Working with the patient to set small, realistic, shared goals builds motivation and ownership, the best first step for apathy.",
+        "Labelling the patient non-compliant blames him and does not address why he is not engaged.",
+        "Apathy about diet alone does not justify a psychiatric referral; screening is only needed if other signs of depression appear.",
+        "Discussing the plan with the spouse without involving the patient undermines his autonomy and does not make him engaged."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 70",
+      "pdfSource": "SNLE 2026 recall patterns, item 70",
       "clinicalReferences": [
         {
           "label": "NICE NG246: Overweight and obesity management",
@@ -2247,24 +2247,24 @@
       "title": "Question 1758",
       "topic": "leadership",
       "question": [
-        "A unit nurse manager prepares the monthly staffing schedule by considering patient census and acuity on the unit. At which level of management is this responsibility?",
+        "A nurse manager is responsible for preparing the monthly staffing schedule by considering the patient census and acuity levels on the unit. Which level of management does this responsibility belong to?",
         [
           "Top-level management",
-          "Governing board level",
-          "Middle management",
-          "First-line management"
+          "Middle-level management",
+          "First-line management",
+          "Direct care level"
         ],
-        3,
-        "First-line managers, such as unit nurse managers, run day-to-day unit operations including staffing, scheduling and supervision of staff."
+        2,
+        "First-line (unit-level) managers handle daily operations such as scheduling and staffing for their own unit."
       ],
       "keyIdea": "First-line (unit-level) managers handle daily operations such as scheduling and staffing for their own unit.",
       "rationales": [
-        "Top-level managers set organization-wide strategy and policy, not unit schedules.",
-        "The governing board sets the overall direction and oversees the organization; it does not schedule individual units.",
-        "Middle managers coordinate several units or departments and supervise first-line managers; they do not usually write each unit's schedule.",
-        "First-line managers, such as unit nurse managers, run day-to-day unit operations including staffing, scheduling and supervision of staff."
+        "Top-level management sets organisation-wide policy and strategy, not unit schedules.",
+        "Middle-level management coordinates several units or departments and interprets policy, rather than scheduling one unit.",
+        "First-line (unit-level) managers handle daily operations such as scheduling and staffing for their own unit.",
+        "The direct care level is bedside staff giving care, not a management level."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 71",
+      "pdfSource": "SNLE 2026 recall patterns, item 71",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Nursing Leadership and Management",
@@ -2279,24 +2279,24 @@
       "title": "Question 1759",
       "topic": "leadership",
       "question": [
-        "A float nurse from a general medicine floor is assigned to the telemetry unit for the shift. Which patient is the safest assignment for her?",
+        "A float nurse from the medicine floor comes to the telemetry unit. Which patient should she receive?",
         [
-          "A patient with new-onset atrial fibrillation on a diltiazem infusion",
-          "A patient with chest pain and ST elevation awaiting transfer",
-          "A patient with a hypertensive condition receiving oral furosemide (Lasix)",
-          "A patient with ventricular tachycardia after a myocardial infarction"
+          "MI patient on heparin infusion",
+          "Hypertensive patient on Lasix",
+          "Atrial fibrillation patient with anticoagulant drug",
+          "Patient with unstable angina on a nitroglycerin infusion"
         ],
-        2,
-        "A stable hypertensive patient on a diuretic uses medical-floor skills such as monitoring blood pressure, potassium and fluid balance, so it fits her experience."
+        1,
+        "A hypertensive patient on Lasix (furosemide) is stable and the care (BP, fluids, electrolytes) is familiar to a medical nurse."
       ],
       "keyIdea": "Assign a float nurse the stable patient whose care matches her usual skills, and keep unstable or high-risk patients with nurses trained in the unit.",
       "rationales": [
-        "An IV antiarrhythmic or rate-control infusion needs frequent titration and rhythm interpretation, which is outside a float nurse's usual experience.",
-        "Active ST elevation is an emergency needing rapid ECG interpretation and critical care skills; it is not a safe assignment for a float nurse.",
-        "A stable hypertensive patient on a diuretic uses medical-floor skills such as monitoring blood pressure, potassium and fluid balance, so it fits her experience.",
-        "Ventricular tachycardia after MI is unstable and life-threatening, needing a nurse experienced in cardiac care."
+        "An MI patient on a heparin infusion is high risk and needs a nurse skilled in cardiac monitoring and anticoagulant titration.",
+        "A hypertensive patient on Lasix (furosemide) is stable and the care (BP, fluids, electrolytes) is familiar to a medical nurse.",
+        "Atrial fibrillation on anticoagulants needs rhythm interpretation and bleeding surveillance, which exceed a float nurse's usual skills.",
+        "Unstable angina on a nitroglycerin infusion is unstable and needs a nurse experienced in titrating and monitoring cardiac drips."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 72",
+      "pdfSource": "SNLE 2026 recall patterns, item 72",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Patient Safety and Quality - An Evidence-Based Handbook for Nurses",
@@ -2311,24 +2311,24 @@
       "title": "Question 1760",
       "topic": "leadership",
       "question": [
-        "In evidence-based practice, what does each letter of the PICO format stand for?",
+        "In evidence-based practice, what does each letter of PICO stand for?",
         [
-          "Patient, Illness, Cost, Observation",
-          "Problem, Intervention, Control, Objective",
           "Population, Intervention, Comparison, Outcome",
-          "Practice, Intervention, Condition, Output"
+          "Patient, Information, Control, Observation",
+          "Problem, Implementation, Cause, Objective",
+          "Population, Indication, Condition, Overall result"
         ],
-        2,
-        "PICO stands for Population (or Problem), Intervention, Comparison, and Outcome; it structures a clinical question for searching evidence."
+        0,
+        "P is the population or problem, I the intervention, C the comparison and O the outcome, the standard structure for a focused clinical question."
       ],
       "keyIdea": "PICO (Population, Intervention, Comparison, Outcome) structures a focused clinical question for finding evidence.",
       "rationales": [
-        "Patient, Illness, Cost and Observation are not the PICO elements.",
-        "Problem and Control sound similar, but the standard terms are Population and Comparison, and Outcome is used, not Objective.",
-        "PICO stands for Population (or Problem), Intervention, Comparison, and Outcome; it structures a clinical question for searching evidence.",
-        "Practice, Condition and Output are not the PICO elements."
+        "P is the population or problem, I the intervention, C the comparison and O the outcome, the standard structure for a focused clinical question.",
+        "These words are not the PICO terms; 'Information' and 'Observation' are not components.",
+        "These terms mix nursing-process words and are not the PICO components.",
+        "'Indication', 'Condition' and 'Overall result' are not the PICO terms; the correct words are Intervention, Comparison and Outcome."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 73",
+      "pdfSource": "SNLE 2026 recall patterns, item 73",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Evidence-Based Practice in Nursing",
@@ -2343,24 +2343,24 @@
       "title": "Question 1761",
       "topic": "leadership",
       "question": [
-        "A nurse works the night shift with a nursing assistant. The assistant says the other nurse on the unit has not assessed a patient with abdominal pain despite repeated requests. Which action by the nurse is best?",
+        "A nurse is working the night shift with a nursing assistant. The nursing assistant tells the nurse that the other nurse on the unit has not assessed a client with abdominal pain despite multiple requests. Which action by the nurse is best?",
         [
-          "Report the other nurse to the supervisor before speaking to her",
-          "Wait until morning and tell the day shift",
-          "Ask the other nurse whether she needs help assessing the patient",
-          "Tell the assistant to ignore the problem"
+          "Ask the other nurse if she needs help",
+          "Assess the client and let the other nurse know what should be done",
+          "Ask the client if he is satisfied with his care",
+          "Contact the nursing supervisor to address the situation"
         ],
-        2,
-        "Offering help is collegial, respects the colleague, and gets the patient assessed quickly; she may simply be overloaded."
+        0,
+        "Approaching the colleague collegially and offering help addresses the delay respectfully and quickly, and may reveal a reason she is overloaded."
       ],
       "keyIdea": "When a colleague seems to be neglecting a patient, first approach her collegially and offer help; escalate if the patient is still not assessed.",
       "rationales": [
-        "Escalating without first checking with the colleague is not the first collegial step, although it is appropriate if patient safety is still at risk afterward.",
-        "Waiting leaves a patient with abdominal pain unassessed, which could delay recognition of a serious problem.",
-        "Offering help is collegial, respects the colleague, and gets the patient assessed quickly; she may simply be overloaded.",
-        "Telling the assistant to ignore it dismisses a patient safety concern."
+        "Approaching the colleague collegially and offering help addresses the delay respectfully and quickly, and may reveal a reason she is overloaded.",
+        "Assessing the client and telling the colleague what to do oversteps and may be taken as criticism.",
+        "Asking the client about satisfaction does not address the unassessed abdominal pain.",
+        "Going to the supervisor is a later step if the collegial approach fails or the client is at risk."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 74",
+      "pdfSource": "SNLE 2026 recall patterns, item 74",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Patient Safety and Quality - An Evidence-Based Handbook for Nurses",
@@ -2375,24 +2375,24 @@
       "title": "Question 1762",
       "topic": "leadership",
       "question": [
-        "A group of health care providers works together to care for patients who share the same diagnosis in the same setting. What is this group called?",
+        "A group of health care givers provides care for a group of patients who have the same diagnosis in the same setting. What is this considered?",
         [
           "Team",
-          "Committee",
-          "Task force",
-          "Focus group"
+          "Case management",
+          "Primary",
+          "Functional"
         ],
         0,
-        "A team is a group of providers with shared goals who work together to provide care for a defined set of patients."
+        "In team nursing, a group of caregivers works together to care for a group of patients, matching this description."
       ],
       "keyIdea": "A care team is a group of providers who work together toward shared patient-care goals for a defined group of patients.",
       "rationales": [
-        "A team is a group of providers with shared goals who work together to provide care for a defined set of patients.",
-        "A committee is a group formed to review, make decisions or advise on organizational matters, not to deliver care.",
-        "A task force is a temporary group assembled to complete a specific project or solve a problem.",
-        "A focus group gathers opinions or feedback on a topic; it does not provide patient care."
+        "In team nursing, a group of caregivers works together to care for a group of patients, matching this description.",
+        "Case management coordinates care across settings and over time for individual patients, often for complex needs.",
+        "Primary nursing gives one nurse responsibility for a patient's care from admission to discharge.",
+        "Functional nursing divides work by task (for example medications, treatments) among staff."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 75",
+      "pdfSource": "SNLE 2026 recall patterns, item 75",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Patient Safety and Quality - An Evidence-Based Handbook for Nurses",
@@ -2409,22 +2409,22 @@
       "question": [
         "Which task is appropriate for a registered nurse to delegate to a nursing assistant?",
         [
-          "Performing an initial admission assessment",
-          "Teaching a patient how to inject insulin",
-          "Evaluating a patient's response to IV pain medication",
-          "Measuring and recording vital signs of a stable patient"
+          "Assessing a new patient's condition",
+          "Developing a nursing care plan",
+          "Measuring and recording vital signs",
+          "Providing patient education"
         ],
-        3,
-        "Measuring and recording vital signs on a stable patient is a routine, standardized task within an assistant's scope, with the nurse interpreting the results."
+        2,
+        "Measuring and recording vital signs on stable patients is a routine, predictable task that can be delegated, with the nurse interpreting the results."
       ],
       "keyIdea": "Nurses may delegate routine, predictable tasks on stable patients, such as taking vital signs, but not assessment, teaching, planning or evaluation.",
       "rationales": [
-        "Assessment requires nursing judgment and cannot be delegated to unlicensed staff.",
-        "Patient teaching about a new skill requires nursing knowledge and cannot be delegated.",
-        "Evaluating response to medication needs assessment and clinical judgment, which belong to the nurse.",
-        "Measuring and recording vital signs on a stable patient is a routine, standardized task within an assistant's scope, with the nurse interpreting the results."
+        "Assessment of a new patient requires nursing judgement and cannot be delegated.",
+        "Developing the care plan is a nursing process step reserved for the registered nurse.",
+        "Measuring and recording vital signs on stable patients is a routine, predictable task that can be delegated, with the nurse interpreting the results.",
+        "Patient education requires nursing knowledge and evaluation and cannot be delegated."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 76",
+      "pdfSource": "SNLE 2026 recall patterns, item 76",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Patient Safety and Quality - An Evidence-Based Handbook for Nurses",
@@ -2439,24 +2439,24 @@
       "title": "Question 1764",
       "topic": "leadership",
       "question": [
-        "A nurse is teaching a 13-year-old patient with newly diagnosed diabetes how to give an insulin injection so the teenager can manage it independently. Which term best describes this nursing action?",
+        "A nurse is teaching a 13-year-old patient with diabetes how to give an insulin injection. Which term best describes the nurse's action?",
         [
-          "Advocating",
+          "Inspiring",
+          "Empowering",
           "Enabling",
-          "Delegating",
-          "Gatekeeping"
+          "Encouraging"
         ],
-        1,
-        "Enabling means giving the patient the knowledge and skills to care for themselves, which is what teaching self-injection does."
+        2,
+        "Enabling means giving the patient the knowledge and skills needed to do the task themselves, which is exactly what teaching self-injection does."
       ],
       "keyIdea": "Patient teaching that builds a patient's skills and confidence for self-care is the nursing role of enabling.",
       "rationales": [
-        "Advocating means speaking up for a patient's rights or needs; here the nurse is building the patient's own skill, not speaking for them.",
-        "Enabling means giving the patient the knowledge and skills to care for themselves, which is what teaching self-injection does.",
-        "Delegating means assigning a task to another team member; the nurse is not handing the task off but teaching the patient to do it.",
-        "Gatekeeping means controlling access to information or services, which is the opposite of sharing skills with the patient."
+        "Inspiring means motivating someone through a vision or example; it does not transfer a practical skill such as injecting insulin.",
+        "Empowering means helping patients gain control over decisions about their own care; it is broader than teaching one skill.",
+        "Enabling means giving the patient the knowledge and skills needed to do the task themselves, which is exactly what teaching self-injection does.",
+        "Encouraging means giving verbal support or praise to keep going; it does not teach the technique."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 77",
+      "pdfSource": "SNLE 2026 recall patterns, item 77",
       "clinicalReferences": [
         {
           "label": "NICE NG18: Diabetes (type 1 and type 2) in children and young people",
@@ -2471,24 +2471,24 @@
       "title": "Question 1765",
       "topic": "maternity",
       "question": [
-        "Four otherwise healthy women attend the antenatal clinic. Which client is at the greatest risk for complications during pregnancy and labor?",
+        "Which of the following clients, with no other known medical conditions, is at the greatest risk for complications during pregnancy and labor?",
         [
-          "A 27-year-old G2P1 with regular prenatal visits",
-          "A 30-year-old G3P2 with a normal previous pregnancy history",
-          "An 18-year-old G1P0 homemaker in her first pregnancy",
-          "A 25-year-old G1P0 who attends every scheduled visit"
+          "G4P3, 34-year-old nurse",
+          "G0P1 (G1P0+1), 18-year-old housewife",
+          "G2P1, 28-year-old teacher",
+          "G3P2, 30-year-old factory worker"
         ],
-        2,
-        "Adolescents under 20 have higher rates of preeclampsia, anemia, preterm birth and low birth weight, and an immature pelvis may complicate labor."
+        1,
+        "An 18-year-old has higher rates of preeclampsia, anemia, preterm birth and low birth weight, and an immature pelvis can complicate labor; a previous pregnancy loss adds to her risk."
       ],
       "keyIdea": "Maternal age under 18 to 20 is an obstetric risk factor because of higher rates of preeclampsia, anemia, preterm birth and obstructed labor.",
       "rationales": [
-        "A 27-year-old with a previous uncomplicated birth and regular care is in the lowest-risk age range.",
-        "A 30-year-old with a normal obstetric history and a low parity is not a high-risk profile.",
-        "Adolescents under 20 have higher rates of preeclampsia, anemia, preterm birth and low birth weight, and an immature pelvis may complicate labor.",
-        "A 25-year-old attending regular visits is in a low-risk age range and has good prenatal care."
+        "A 34-year-old with three previous births has some added risk, but she is under 35 and not yet a grand multipara (five or more births), so she is not the highest-risk option.",
+        "An 18-year-old has higher rates of preeclampsia, anemia, preterm birth and low birth weight, and an immature pelvis can complicate labor; a previous pregnancy loss adds to her risk.",
+        "A 28-year-old is in the best age range for childbearing and has only one previous birth, so her risk is low.",
+        "A 30-year-old with two previous births is also in a low-risk age range and low parity."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 78",
+      "pdfSource": "SNLE 2026 recall patterns, item 78",
       "clinicalReferences": [
         {
           "label": "WHO: Adolescent pregnancy",
@@ -2506,21 +2506,21 @@
         "Nausea and vomiting are common in early pregnancy. In some exam references, hyperemesis gravidarum is defined broadly to include moderate-to-severe vomiting that needs medical treatment. Which approximate percentage of pregnant women is cited as affected?",
         [
           "10-12%",
+          "20-30%",
           "40-50%",
-          "70-80%",
-          "Less than 1%"
+          "50-60%"
         ],
         0,
-        "Some references cite about 10-12% of pregnant women with moderate-to-severe vomiting that needs treatment under this broad definition."
+        "Some references cite about 10-12% of pregnant women with moderate-to-severe vomiting needing treatment under this broad definition."
       ],
       "keyIdea": "Mild nausea affects most pregnancies, but only a minority develop vomiting severe enough to need medical care; figures vary with the definition used.",
       "rationales": [
-        "Some references cite about 10-12% of pregnant women with moderate-to-severe vomiting that needs treatment under this broad definition.",
-        "About 40-50% is closer to women who have both nausea and vomiting at some point, mostly mild.",
-        "About 70-80% is the figure usually quoted for any nausea in pregnancy, which is mostly mild and self-limiting.",
-        "Less than 1% would apply only to very strictly defined hyperemesis, not to the broad definition in this stem."
+        "Some references cite about 10-12% of pregnant women with moderate-to-severe vomiting needing treatment under this broad definition.",
+        "20-30% overstates the number needing treatment for vomiting.",
+        "40-50% is closer to the share of women with nausea and vomiting of any degree, mostly mild.",
+        "50-60% (and up to 70-80% in other sources) describes any nausea or vomiting in pregnancy, which is mostly mild and self-limiting."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 79",
+      "pdfSource": "SNLE 2026 recall patterns, item 79",
       "clinicalReferences": [
         {
           "label": "NHS: Vomiting and morning sickness in pregnancy",
@@ -2535,24 +2535,24 @@
       "title": "Question 1767",
       "topic": "maternity",
       "question": [
-        "A pregnant woman at 17 weeks of gestation has a blood pressure of 150/95 mmHg on two readings. What is the most likely diagnosis?",
+        "A pregnant woman at 17 weeks of gestation has persistently high blood pressure (for example 150/95 mmHg on two readings). What is the most likely diagnosis?",
         [
-          "Gestational hypertension",
-          "Preeclampsia",
-          "Eclampsia",
-          "Chronic hypertension"
+          "Gestational diabetes",
+          "Chronic hypertension",
+          "Pre-eclampsia",
+          "Anemia"
         ],
-        3,
-        "High blood pressure before 20 weeks of gestation is classified as chronic hypertension."
+        1,
+        "High blood pressure that is present before 20 weeks of gestation is classified as chronic hypertension."
       ],
       "keyIdea": "Hypertension before 20 weeks (or present before pregnancy) is chronic hypertension; new hypertension after 20 weeks is gestational or preeclampsia.",
       "rationales": [
-        "Gestational hypertension begins after 20 weeks of gestation, so it does not fit at 17 weeks.",
-        "Preeclampsia occurs after 20 weeks and also needs new proteinuria or organ involvement.",
-        "Eclampsia is seizure activity in a woman with preeclampsia and is not described here.",
-        "High blood pressure before 20 weeks of gestation is classified as chronic hypertension."
+        "Gestational diabetes is a glucose disorder usually screened at 24-28 weeks; it is not defined by high blood pressure.",
+        "High blood pressure that is present before 20 weeks of gestation is classified as chronic hypertension.",
+        "Pre-eclampsia develops after 20 weeks and also needs new proteinuria or other organ involvement, so it does not fit at 17 weeks.",
+        "Anemia is a low hemoglobin and does not cause high blood pressure."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 80",
+      "pdfSource": "SNLE 2026 recall patterns, item 80",
       "clinicalReferences": [
         {
           "label": "NICE NG133: Hypertension in pregnancy",
@@ -2584,7 +2584,7 @@
         "Chicken cooked all the way through is safe; the risk comes from undercooked poultry.",
         "Eggs cooked until firm are safe; the concern is raw or runny eggs."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 81",
+      "pdfSource": "SNLE 2026 recall patterns, item 81",
       "clinicalReferences": [
         {
           "label": "NHS: Foods to avoid in pregnancy",
@@ -2599,24 +2599,24 @@
       "title": "Question 1769",
       "topic": "maternity",
       "question": [
-        "A 22-year-old G2P1 at 38 weeks was admitted with decreased fetal movement, and a non-stress test showed decreased variability. The next morning the nurse auscultates the fetal heart rate with a Doppler and it is below 100 beats/min. What should the nurse do first?",
+        "A 22-year-old gravida 2 para 1 at 38 weeks' gestation is admitted to the hospital with decreased fetal movement, and a non-stress test showed decreased variability. The next morning, as part of antenatal assessment, the nurse checks the fetal heart rate with a Doppler (Sonicaid) and finds it has dropped to less than 100/min. Which action should the nurse take first?",
         [
+          "Reassure the mother that the FHR is OK",
           "Notify the physician or midwife immediately",
-          "Repeat the non-stress test in one hour",
-          "Encourage oral fluids and recheck in 30 minutes",
-          "Document the finding and continue routine care"
+          "Reposition the patient to the left lateral position",
+          "Ask the mother about the pattern of fetal movement"
         ],
-        0,
-        "A fetal heart rate below 100 with earlier concerning findings suggests fetal compromise and needs urgent medical assessment."
+        1,
+        "Bradycardia with earlier reduced variability and movement suggests fetal compromise and needs immediate medical assessment, so the provider must be called first."
       ],
       "keyIdea": "A fetal heart rate under 110 with reduced variability and movement is nonreassuring, so escalate to the provider immediately.",
       "rationales": [
-        "A fetal heart rate below 100 with earlier concerning findings suggests fetal compromise and needs urgent medical assessment.",
-        "Waiting an hour delays action when the fetus may be hypoxic.",
-        "Fluids and a later recheck delay care and are not an adequate response to bradycardia.",
-        "Documenting without escalating leaves a possibly compromised fetus unattended."
+        "A fetal heart rate under 100/min is bradycardia, not a normal rate, so false reassurance would delay urgent care.",
+        "Bradycardia with earlier reduced variability and movement suggests fetal compromise and needs immediate medical assessment, so the provider must be called first.",
+        "Left lateral positioning is a helpful supportive measure, but it should happen while help is called and must not replace notifying the provider.",
+        "Asking about fetal movement gathers history but delays action when the heart rate is already dangerously low."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 82",
+      "pdfSource": "SNLE 2026 recall patterns, item 82",
       "clinicalReferences": [
         {
           "label": "NICE NG235: Intrapartum care",
@@ -2631,24 +2631,24 @@
       "title": "Question 1770",
       "topic": "maternity",
       "question": [
-        "A client with suspected ectopic pregnancy asks the nurse where an ectopic pregnancy most commonly implants. What is the correct response?",
+        "A client suspected of having an ectopic pregnancy asks the nurse where ectopic implantation most commonly occurs. What is the correct response?",
         [
-          "The isthmus of the fallopian tube",
-          "The fimbriae",
-          "The ampulla of the fallopian tube",
-          "The interstitial portion of the tube"
+          "Ovary",
+          "Cervix",
+          "Ampulla of the fallopian tube",
+          "Peritoneal cavity"
         ],
         2,
-        "About 70% of ectopic pregnancies implant in the ampulla, the widest part of the tube."
+        "About 70% of ectopic pregnancies implant in the ampulla, the widest part of the fallopian tube."
       ],
       "keyIdea": "The most common site of ectopic implantation is the ampulla of the fallopian tube.",
       "rationales": [
-        "The isthmus is a less common site, though it is more likely to rupture early.",
-        "Implantation on the fimbriae is uncommon.",
-        "About 70% of ectopic pregnancies implant in the ampulla, the widest part of the tube.",
-        "Interstitial (cornual) implantation is rare but can cause severe bleeding."
+        "Ovarian implantation is rare, accounting for only about 1-3% of ectopic pregnancies.",
+        "Cervical implantation is very rare, well under 1% of ectopic pregnancies.",
+        "About 70% of ectopic pregnancies implant in the ampulla, the widest part of the fallopian tube.",
+        "Primary abdominal (peritoneal) implantation is rare, about 1% of ectopic pregnancies."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 83",
+      "pdfSource": "SNLE 2026 recall patterns, item 83",
       "clinicalReferences": [
         {
           "label": "NICE NG126: Ectopic pregnancy and miscarriage",
@@ -2665,22 +2665,22 @@
       "question": [
         "An older nursing exam figure states the minimum amount of plain fluid a pregnant woman should drink daily during the first six months of pregnancy. Which amount does that figure give?",
         [
-          "200 mL",
+          "100 mL",
           "400 mL",
-          "1,200 mL",
+          "600 mL",
           "800 mL"
         ],
         3,
-        "The recalled figure is 800 mL as a minimum; current guidance for total intake is much higher."
+        "The recalled exam figure is 800 mL as a minimum; current guidance for total fluid intake is much higher."
       ],
       "keyIdea": "Pregnancy increases fluid needs; current advice is about 2.3 L of fluids per day, so 800 mL is only a very low older exam figure.",
       "rationales": [
-        "200 mL is far too little to support the increase in blood volume.",
-        "400 mL is still well below even the old minimum quoted in this figure.",
-        "1,200 mL is higher than the figure quoted in this older exam reference.",
-        "The recalled figure is 800 mL as a minimum; current guidance for total intake is much higher."
+        "100 mL is only a few sips and is far too small to meet the needs of pregnancy.",
+        "400 mL is still below the minimum quoted in this older exam figure.",
+        "600 mL is below the older figure, although still far under current recommendations.",
+        "The recalled exam figure is 800 mL as a minimum; current guidance for total fluid intake is much higher."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 84",
+      "pdfSource": "SNLE 2026 recall patterns, item 84",
       "clinicalReferences": [
         {
           "label": "NHS: Have a healthy diet in pregnancy",
@@ -2695,24 +2695,24 @@
       "title": "Question 1772",
       "topic": "maternity",
       "question": [
-        "A woman in labor develops shoulder dystocia after the fetal head is born. What is the nurse's priority action?",
+        "A woman in labor develops shoulder dystocia during delivery. What is the nurse's priority action?",
         [
+          "Encourage the woman to take deep breaths",
+          "Perform the McRoberts maneuver",
           "Apply firm fundal pressure",
-          "Help perform the McRoberts maneuver",
-          "Pull downward on the fetal head",
-          "Tell the mother to keep pushing as hard as possible"
+          "Prepare for immediate cesarean birth"
         ],
         1,
         "McRoberts, sharply flexing the mother's thighs onto her abdomen, widens the pelvic outlet and is the first-line maneuver."
       ],
       "keyIdea": "In shoulder dystocia, call for help and perform the McRoberts maneuver first; avoid fundal pressure and traction on the head.",
       "rationales": [
-        "Fundal pressure pushes the shoulder harder against the pubic bone and can worsen the impaction.",
+        "Deep breathing does not release the impacted shoulder and wastes critical minutes while the baby's head is already born.",
         "McRoberts, sharply flexing the mother's thighs onto her abdomen, widens the pelvic outlet and is the first-line maneuver.",
-        "Pulling on the head risks brachial plexus injury to the newborn.",
-        "Continued maternal pushing does not release an impacted shoulder and wastes time."
+        "Fundal pressure drives the shoulder harder against the pubic bone and can worsen the impaction and injure the baby.",
+        "The baby's head is already born, so cesarean is not a practical first step; it is a last-resort rescue after maneuvers fail."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 85",
+      "pdfSource": "SNLE 2026 recall patterns, item 85",
       "clinicalReferences": [
         {
           "label": "RCOG Green-top Guideline No. 42: Shoulder dystocia",
@@ -2727,24 +2727,24 @@
       "title": "Question 1773",
       "topic": "maternity",
       "question": [
-        "A woman at 38 weeks has a 12-hour labor and a normal vaginal birth, then has vaginal bleeding. Which finding is a risk factor for postpartum hemorrhage?",
+        "A pregnant woman at 38 weeks has been in labor for 12 hours, has a normal vaginal delivery with an intact genital tract, and then has vaginal bleeding. Which of the following is a risk factor for postpartum hemorrhage in this woman?",
         [
-          "The placenta was delivered 10 minutes after the baby",
-          "The baby weighed 3,000 g",
-          "The birth was spontaneous without episiotomy",
-          "The placenta was delivered 30 minutes after the baby"
+          "Vaginal laceration",
+          "Prolonged labor",
+          "The placenta delivered 30 minutes after the baby",
+          "Birth of a baby weighing 3,000 g"
         ],
-        3,
-        "A third stage lasting 30 minutes or longer is a retained placenta, which prevents uterine contraction and increases bleeding risk."
+        2,
+        "A third stage lasting 30 minutes is a delayed or retained placenta, which prevents the uterus from contracting well and raises hemorrhage risk."
       ],
       "keyIdea": "A prolonged third stage (retained placenta, around 30 minutes or more) is a major risk factor for postpartum hemorrhage.",
       "rationales": [
-        "Delivery of the placenta within about 10-15 minutes is normal and not a risk factor.",
-        "A birth weight of 3,000 g is average; macrosomia, not normal weight, raises the risk.",
-        "A spontaneous birth without episiotomy is not a recognized risk factor for hemorrhage.",
-        "A third stage lasting 30 minutes or longer is a retained placenta, which prevents uterine contraction and increases bleeding risk."
+        "A laceration can cause bleeding, but the stem states the genital tract is intact, so it does not apply here.",
+        "A 12-hour labor is within the normal range and is not generally counted as prolonged for this purpose.",
+        "A third stage lasting 30 minutes is a delayed or retained placenta, which prevents the uterus from contracting well and raises hemorrhage risk.",
+        "A weight of 3,000 g is average; it is macrosomia (over 4,000 g), not normal weight, that raises the risk."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 86",
+      "pdfSource": "SNLE 2026 recall patterns, item 86",
       "clinicalReferences": [
         {
           "label": "WHO: Recommendations for the prevention and treatment of postpartum haemorrhage",
@@ -2759,24 +2759,24 @@
       "title": "Question 1774",
       "topic": "maternity",
       "question": [
-        "Severe hyperemesis gravidarum, with persistent vomiting, weight loss and dehydration, can require hospital admission. Approximately what percentage of pregnant women develop it?",
+        "Severe hyperemesis gravidarum, with persistent vomiting, weight loss and dehydration, can require hospital admission. Approximately what percentage of pregnant women develop severe hyperemesis gravidarum?",
         [
-          "2-4.5%",
           "10-12%",
-          "15-20%",
-          "30-35%"
+          "20-40%",
+          "2-4.5%",
+          "4-7%"
         ],
-        0,
+        2,
         "A few percent of pregnancies, around 2-4.5% in this reference, develop severe hyperemesis."
       ],
       "keyIdea": "Severe hyperemesis gravidarum affects only a small minority of pregnancies, but can cause dehydration, ketosis and weight loss needing admission.",
       "rationales": [
-        "A few percent of pregnancies, around 2-4.5% in this reference, develop severe hyperemesis.",
         "10-12% is closer to broader estimates that include moderate vomiting needing treatment.",
-        "15-20% overstates the number needing hospital-level care.",
-        "30-35% is far higher than severe hyperemesis; it is closer to the proportion with vomiting of any kind."
+        "20-40% far overstates it; it is nearer the proportion with vomiting of any degree.",
+        "A few percent of pregnancies, around 2-4.5% in this reference, develop severe hyperemesis.",
+        "4-7% is higher than the figures usually quoted for severe disease needing admission."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 87",
+      "pdfSource": "SNLE 2026 recall patterns, item 87",
       "clinicalReferences": [
         {
           "label": "NHS: Vomiting and morning sickness (hyperemesis gravidarum)",
@@ -2791,24 +2791,24 @@
       "title": "Question 1775",
       "topic": "maternity",
       "question": [
-        "A midwife teaches primigravid mothers about antepartum care. Which statement by a mother shows correct understanding of the antepartum period?",
+        "A midwife is conducting a health education session for primigravid mothers about antepartum care to ensure the health of the mothers and their babies. Which statement made by a mother shows an appropriate understanding of the antepartum period?",
         [
-          "It begins at birth and lasts about six weeks.",
-          "It starts when labor begins and ends when the placenta is delivered.",
-          "It covers only the first three months of pregnancy.",
-          "It runs from the diagnosis of pregnancy until the baby is born."
+          "From the beginning of labor until the baby is born",
+          "From the diagnosis of pregnancy until the baby is born",
+          "The last three months of pregnancy",
+          "Forty days after the baby is born"
         ],
-        3,
+        1,
         "In this teaching context, antepartum care covers the pregnancy from diagnosis until the baby is born."
       ],
       "keyIdea": "Antepartum care is the care given throughout pregnancy, from diagnosis until birth, to protect mother and baby.",
       "rationales": [
-        "That describes the postpartum period, not the time before birth.",
-        "That describes the intrapartum period, covering labor and delivery.",
-        "The antepartum period covers the whole pregnancy, not only the first trimester.",
-        "In this teaching context, antepartum care covers the pregnancy from diagnosis until the baby is born."
+        "That describes the intrapartum period (labor until birth), not the time before labor.",
+        "In this teaching context, antepartum care covers the pregnancy from diagnosis until the baby is born.",
+        "The antepartum period covers the whole pregnancy, not only the third trimester.",
+        "Forty days after birth is the postpartum (puerperal) period, not the time before birth."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 88",
+      "pdfSource": "SNLE 2026 recall patterns, item 88",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Prenatal care",
@@ -2823,24 +2823,24 @@
       "title": "Question 1776",
       "topic": "maternity",
       "question": [
-        "Assuming uncomplicated vaginal births with controlled delivery, which mother is most susceptible to perineal laceration?",
+        "Assuming otherwise uncomplicated vaginal births, which of the following mothers is most susceptible to perineal laceration during labor?",
         [
-          "A multipara with three previous births and a 6-hour labor",
-          "A first-time mother (primipara) with an 11-hour labor",
-          "A multipara with two previous births and a 5-hour labor",
-          "A multipara with four previous births and a 4-hour labor"
+          "1 para mother, 11-hour labor",
+          "3 para mother, 6-hour labor",
+          "2 para mother, 9-hour labor",
+          "2 para mother, 6-hour labor"
         ],
-        1,
-        "A first-time mother has a less elastic, never-stretched perineum, which makes lacerations most likely."
+        0,
+        "A woman with one previous birth has the least stretched perineum among the options, and the longest labor means prolonged pressure on the tissues, so laceration is most likely."
       ],
       "keyIdea": "First vaginal birth (nulliparity) is the strongest common risk factor for perineal laceration, because the perineal tissue has not stretched before.",
       "rationales": [
-        "Previous births have stretched the perineum, so tears are less likely.",
-        "A first-time mother has a less elastic, never-stretched perineum, which makes lacerations most likely.",
-        "A woman with two prior births has a more distensible perineum and a lower risk.",
-        "Previous births have stretched the perineum, so the risk is lower despite a short labor."
+        "A woman with one previous birth has the least stretched perineum among the options, and the longest labor means prolonged pressure on the tissues, so laceration is most likely.",
+        "Three previous births have stretched the perineum, and the shorter labor lowers the risk.",
+        "Two previous births give a more distensible perineum, so her risk is lower despite a 9-hour labor.",
+        "Two previous births and a short labor make her risk lower than that of the 1 para mother."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 89",
+      "pdfSource": "SNLE 2026 recall patterns, item 89",
       "clinicalReferences": [
         {
           "label": "NICE NG235: Intrapartum care (perineal care)",
@@ -2855,24 +2855,24 @@
       "title": "Question 1777",
       "topic": "maternity",
       "question": [
-        "A woman is in active labor with no concerns. How often should the midwife routinely offer a vaginal examination?",
+        "In uncomplicated active labor, how often should the midwife routinely perform a vaginal examination?",
         [
-          "Every 30 minutes",
-          "Every hour",
+          "With every contraction",
+          "As often as needed",
           "Every 4 hours",
-          "Every 8 hours"
+          "Limited vaginal examinations only"
         ],
         2,
-        "A vaginal examination is offered about every 4 hours in the first stage, or sooner if concerns arise."
+        "A vaginal examination is routinely offered about every 4 hours in the first stage of an uncomplicated labor."
       ],
       "keyIdea": "In uncomplicated active labor, vaginal examinations are offered about every 4 hours to assess progress while limiting infection risk.",
       "rationales": [
-        "Examining every 30 minutes is too frequent, causing discomfort and raising infection risk.",
-        "Hourly examinations are also more frequent than needed for uncomplicated labor.",
-        "A vaginal examination is offered about every 4 hours in the first stage, or sooner if concerns arise.",
-        "Every 8 hours is too infrequent and may miss delayed progress."
+        "Examining with every contraction is far too frequent, causes distress and raises infection risk.",
+        "Examining 'as often as needed' has no limit and risks unnecessary examinations; routine examinations follow a set interval.",
+        "A vaginal examination is routinely offered about every 4 hours in the first stage of an uncomplicated labor.",
+        "Keeping examinations limited is a sound principle, but it gives no specific interval, so it is not the best answer to 'how often'."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 90",
+      "pdfSource": "SNLE 2026 recall patterns, item 90",
       "clinicalReferences": [
         {
           "label": "NICE NG235: Intrapartum care",
@@ -2889,22 +2889,22 @@
       "question": [
         "Approximately what percentage of patients with an ectopic pregnancy have normally rising human chorionic gonadotropin (hCG) levels?",
         [
+          "10%",
           "25%",
-          "5%",
           "50%",
-          "90%"
+          "95%"
         ],
-        0,
+        1,
         "Roughly a quarter of ectopic pregnancies show hCG rising in a normal pattern, so a normal rise does not exclude ectopic."
       ],
       "keyIdea": "A normal hCG rise does not exclude an ectopic pregnancy; about a quarter of ectopics have normal-appearing rises.",
       "rationales": [
+        "10% underestimates how often hCG rises in a normal pattern in ectopic pregnancy.",
         "Roughly a quarter of ectopic pregnancies show hCG rising in a normal pattern, so a normal rise does not exclude ectopic.",
-        "5% underestimates how often hCG rises normally in ectopic pregnancy.",
         "50% overstates it; most ectopics have a slower-than-normal rise or a plateau.",
-        "90% would suggest hCG is reliable for excluding ectopic, which it is not."
+        "95% would imply hCG is reliable for excluding ectopic, which it is not."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 91",
+      "pdfSource": "SNLE 2026 recall patterns, item 91",
       "clinicalReferences": [
         {
           "label": "NICE NG126: Ectopic pregnancy and miscarriage",
@@ -2919,24 +2919,24 @@
       "title": "Question 1779",
       "topic": "maternity",
       "question": [
-        "Worldwide, what is the most common direct cause of maternal mortality?",
+        "Worldwide, what is the most common cause of maternal mortality?",
         [
           "Puerperal sepsis",
-          "Obstructed labor",
-          "Hypertensive disorders of pregnancy",
-          "Hemorrhage"
+          "Haemorrhage",
+          "Pre-eclampsia",
+          "Diabetes mellitus"
         ],
-        3,
+        1,
         "Severe bleeding, mostly after childbirth, is the leading cause of maternal death worldwide."
       ],
       "keyIdea": "Postpartum hemorrhage is the leading direct cause of maternal death worldwide.",
       "rationales": [
-        "Sepsis is an important cause but accounts for a smaller share of deaths.",
-        "Obstructed labor is a smaller cause, mainly where emergency care is unavailable.",
-        "Hypertensive disorders are the second leading cause, behind bleeding.",
-        "Severe bleeding, mostly after childbirth, is the leading cause of maternal death worldwide."
+        "Sepsis is an important cause but accounts for a smaller share of maternal deaths than bleeding.",
+        "Severe bleeding, mostly after childbirth, is the leading cause of maternal death worldwide.",
+        "Hypertensive disorders including pre-eclampsia are the second leading cause, behind bleeding.",
+        "Diabetes is an indirect contributor and is not a leading cause of maternal death."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 92",
+      "pdfSource": "SNLE 2026 recall patterns, item 92",
       "clinicalReferences": [
         {
           "label": "WHO: Maternal mortality fact sheet",
@@ -2951,24 +2951,24 @@
       "title": "Question 1780",
       "topic": "maternity",
       "question": [
-        "A pregnant woman asks about home remedies for nausea and vomiting, including hyperemesis gravidarum. Which remedy has evidence of relieving these symptoms?",
+        "Pregnant women commonly experience nausea and vomiting, including hyperemesis gravidarum. Which of the following home remedies has the best evidence for relieving these symptoms?",
         [
-          "Strong black coffee",
+          "Cucumber",
           "Ginger",
-          "Large fatty meals",
-          "Peppermint candy only"
+          "Coffee",
+          "Cinnamon"
         ],
         1,
         "Ginger has the best evidence among home remedies for relieving pregnancy nausea."
       ],
       "keyIdea": "Ginger is the home remedy with supporting evidence for reducing nausea in pregnancy; small, frequent meals also help.",
       "rationales": [
-        "Coffee can irritate the stomach and caffeine should be limited in pregnancy.",
+        "Cucumber is a hydrating food but has no evidence of reducing pregnancy nausea.",
         "Ginger has the best evidence among home remedies for relieving pregnancy nausea.",
-        "Large fatty meals tend to worsen nausea; small frequent meals help more.",
-        "Peppermint candy has little evidence of benefit and is not the recognized remedy."
+        "Coffee can irritate the stomach and caffeine should be limited in pregnancy.",
+        "Cinnamon has no good evidence of benefit for pregnancy nausea."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 93",
+      "pdfSource": "SNLE 2026 recall patterns, item 93",
       "clinicalReferences": [
         {
           "label": "NHS: Vomiting and morning sickness",
@@ -2985,22 +2985,22 @@
       "question": [
         "During a vaginal examination, the nurse palpates the posterior fontanel in the right anterior quadrant of the maternal pelvis. What is the fetal position?",
         [
-          "Left occiput anterior (LOA)",
-          "Right occiput posterior (ROP)",
-          "Right occiput anterior (ROA)",
-          "Left occiput posterior (LOP)"
+          "ROP (right occiput posterior)",
+          "LOP (left occiput posterior)",
+          "ROA (right occiput anterior)",
+          "LOA (left occiput anterior)"
         ],
         2,
         "The posterior fontanel marks the occiput; in the right anterior quadrant the position is ROA."
       ],
       "keyIdea": "The posterior fontanel is the landmark for the occiput; its location in the maternal pelvis names the position.",
       "rationales": [
-        "LOA would place the posterior fontanel in the left anterior quadrant.",
         "ROP would place the posterior fontanel in the right posterior quadrant, toward the sacrum.",
+        "LOP would place the posterior fontanel in the left posterior quadrant.",
         "The posterior fontanel marks the occiput; in the right anterior quadrant the position is ROA.",
-        "LOP would place the posterior fontanel in the left posterior quadrant."
+        "LOA would place the posterior fontanel in the left anterior quadrant."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 94",
+      "pdfSource": "SNLE 2026 recall patterns, item 94",
       "clinicalReferences": [
         {
           "label": "NICE NG235: Intrapartum care",
@@ -3015,24 +3015,24 @@
       "title": "Question 1782",
       "topic": "maternity",
       "question": [
-        "Four otherwise healthy pregnant clients attend the clinic. Which client is at the highest risk for obstetric complications?",
+        "Which pregnant client is at the highest risk for obstetric complications?",
         [
-          "An 18-year-old G2P1 homemaker",
-          "A 28-year-old G2P1 with regular antenatal care",
-          "A 31-year-old G3P2 with no past complications",
-          "A 26-year-old G1P0 with regular antenatal care"
+          "33-year-old nurse, G4P3",
+          "18-year-old, G2P1, homemaker",
+          "28-year-old primigravida, factory worker",
+          "24-year-old, G2P1, teacher"
         ],
-        0,
-        "A teenager with a prior birth is at higher risk of preeclampsia, preterm birth, low birth weight and anemia, and close pregnancy spacing adds to this."
+        1,
+        "A teenager already in her second pregnancy has higher risk of preeclampsia, preterm birth, low birth weight and anemia, and a short interval since the last birth adds to this."
       ],
       "keyIdea": "Adolescent age, especially with a short interval since a previous birth, increases the risk of obstetric complications.",
       "rationales": [
-        "A teenager with a prior birth is at higher risk of preeclampsia, preterm birth, low birth weight and anemia, and close pregnancy spacing adds to this.",
-        "A 28-year-old with one prior birth and regular care is a low-risk profile.",
-        "A 31-year-old with a healthy history is in a low-risk age range.",
-        "A 26-year-old primigravida with regular care is considered low risk."
+        "A 33-year-old with three previous births has some added risk, but she is under 35 and not a grand multipara, so she is not the highest-risk option.",
+        "A teenager already in her second pregnancy has higher risk of preeclampsia, preterm birth, low birth weight and anemia, and a short interval since the last birth adds to this.",
+        "A 28-year-old first-time mother is in the best age range, so her risk is low.",
+        "A 24-year-old with one previous birth is also in a low-risk age range."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 95",
+      "pdfSource": "SNLE 2026 recall patterns, item 95",
       "clinicalReferences": [
         {
           "label": "WHO: Adolescent pregnancy",
@@ -3047,24 +3047,24 @@
       "title": "Question 1783",
       "topic": "maternity",
       "question": [
-        "A woman at 33 weeks of pregnancy tells the nurse she has frequent heartburn, especially at night. Which nursing intervention is most appropriate?",
+        "A woman at 33 weeks of pregnancy reports frequent heartburn. Which nursing intervention is most appropriate?",
         [
-          "Advise her to lie flat after meals to help digestion",
-          "Elevate the head of the bed",
-          "Advise her to drink plenty of fluids with each meal",
-          "Recommend a large evening meal to settle her stomach"
+          "Lie down for one hour after meals",
+          "Remain in the supine position",
+          "Eat favorite foods frequently",
+          "Elevate the head of the bed"
         ],
-        1,
-        "Raising the head of the bed uses gravity to keep stomach contents down, and the growing uterus plus relaxed esophageal sphincter makes reflux common in late pregnancy."
+        3,
+        "Raising the head of the bed uses gravity to keep stomach contents down; relaxed esophageal sphincter and uterine pressure make reflux common in late pregnancy."
       ],
       "keyIdea": "Heartburn in late pregnancy is managed with positioning (head of bed raised), small frequent meals and avoiding lying down after eating.",
       "rationales": [
-        "Lying flat lets stomach acid flow back into the esophagus and worsens heartburn.",
-        "Raising the head of the bed uses gravity to keep stomach contents down, and the growing uterus plus relaxed esophageal sphincter makes reflux common in late pregnancy.",
-        "Large amounts of fluid with meals distend the stomach and increase reflux; fluids are better taken between meals.",
-        "Large meals, especially late, increase stomach pressure and reflux; small frequent meals are advised."
+        "Lying down soon after eating lets stomach acid flow back into the esophagus and worsens heartburn; she should stay upright for a while after meals.",
+        "The supine position lets the enlarged uterus press on the stomach and increases reflux, especially at night.",
+        "Eating often without regard to the type of food can trigger heartburn; only small, frequent, bland meals help, and fatty or spicy favorites may make it worse.",
+        "Raising the head of the bed uses gravity to keep stomach contents down; relaxed esophageal sphincter and uterine pressure make reflux common in late pregnancy."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 96",
+      "pdfSource": "SNLE 2026 recall patterns, item 96",
       "clinicalReferences": [
         {
           "label": "NHS: Heartburn and acid reflux in pregnancy",
@@ -3079,24 +3079,24 @@
       "title": "Question 1784",
       "topic": "maternity",
       "question": [
-        "A woman at 34 weeks of pregnancy calls the hospital after a sudden gush of fluid from her vagina and mild contractions. She asks if she can wait at home until the baby comes. What is the best response by the nurse?",
+        "A woman at 34 weeks of pregnancy reports a sudden gush of fluid from her vagina and mild uterine contractions. She asks whether she can wait at home until delivery. What is the best response for the nurse to give when she calls the hospital?",
         [
-          "Rest at home and come in only if contractions become regular",
-          "Take a warm bath and call back if the fluid continues",
-          "Come to the hospital now so fetal heart monitoring and assessment can be done",
-          "Wear a pad and wait for the next prenatal visit"
+          "Intravenous fluids and medicines need to be administered",
+          "Observation is necessary to identify premature labor",
+          "Pain and fluid flow both need to be controlled",
+          "Fetal heart sound monitoring is necessary"
         ],
-        2,
-        "Preterm rupture of membranes needs prompt evaluation, including fetal heart monitoring, to check fetal well-being, confirm rupture and screen for infection or cord problems."
+        3,
+        "After preterm rupture of membranes the fetal heart rate must be checked promptly because of risks such as cord prolapse, infection and fetal distress, so she must come in rather than wait at home."
       ],
       "keyIdea": "Suspected rupture of membranes before term needs immediate hospital assessment with fetal heart monitoring, not waiting at home.",
       "rationales": [
-        "Waiting risks cord prolapse and infection, and the fetal condition would not be checked.",
-        "A bath can introduce infection once the membranes have ruptured and delays assessment.",
-        "Preterm rupture of membranes needs prompt evaluation, including fetal heart monitoring, to check fetal well-being, confirm rupture and screen for infection or cord problems.",
-        "Delaying until the next visit is unsafe; ruptured membranes need same-day assessment."
+        "IV fluids and medicines are not automatically needed; treatment is decided only after she is assessed in hospital.",
+        "Observation for preterm labor is part of the care, but it is not the key reason she must come in; the immediate concern is the fetus after membrane rupture.",
+        "Pain and fluid flow cannot be controlled at home as a plan, and controlling the fluid is not a goal; the priority is assessment, not symptom control.",
+        "After preterm rupture of membranes the fetal heart rate must be checked promptly because of risks such as cord prolapse, infection and fetal distress, so she must come in rather than wait at home."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 97",
+      "pdfSource": "SNLE 2026 recall patterns, item 97",
       "clinicalReferences": [
         {
           "label": "ACOG: Premature rupture of membranes",
@@ -3111,24 +3111,24 @@
       "title": "Question 1785",
       "topic": "maternity",
       "question": [
-        "A pregnant woman asks how far along her baby is. Which measurement does the nurse use to estimate gestational age during prenatal visits?",
+        "A pregnant woman wants to know the age of her baby. Which measurement does the nurse use to estimate gestational age?",
         [
+          "Fundal height",
           "Maternal weight gain",
-          "Abdominal circumference of the mother",
-          "Maternal blood pressure",
-          "Fundal height"
+          "Fetal movement count",
+          "Maternal blood pressure"
         ],
-        3,
-        "Fundal height, measured from the pubic symphysis to the top of the uterus, in centimeters roughly equals the weeks of gestation after about 20 weeks."
+        0,
+        "Fundal height, measured in centimeters from the pubic symphysis to the top of the uterus, roughly equals the weeks of gestation after about 20 weeks."
       ],
       "keyIdea": "After about 20 weeks, fundal height in cm approximately equals the weeks of gestation.",
       "rationales": [
+        "Fundal height, measured in centimeters from the pubic symphysis to the top of the uterus, roughly equals the weeks of gestation after about 20 weeks.",
         "Weight gain varies between women and does not reliably reflect gestational age.",
-        "Abdominal girth depends on body build and is not a standard gestational-age measure.",
-        "Blood pressure monitors maternal health, not fetal growth or age.",
-        "Fundal height, measured from the pubic symphysis to the top of the uterus, in centimeters roughly equals the weeks of gestation after about 20 weeks."
+        "Fetal movement counting checks fetal well-being later in pregnancy; it does not estimate gestational age.",
+        "Blood pressure monitors maternal health and screens for hypertension, not fetal age."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 98",
+      "pdfSource": "SNLE 2026 recall patterns, item 98",
       "clinicalReferences": [
         {
           "label": "NICE NG201: Antenatal care",
@@ -3143,24 +3143,24 @@
       "title": "Question 1786",
       "topic": "maternity",
       "question": [
-        "A nursing student asks what the antepartum period covers. What is the correct definition?",
+        "What is the correct definition of the antepartum period?",
         [
-          "From the onset of labor until delivery of the placenta",
-          "From conception until the onset of labor",
-          "From delivery until six weeks after birth",
-          "From the first prenatal visit until the baby is born"
+          "From diagnosis of pregnancy until birth",
+          "Last 3 months of pregnancy only",
+          "From onset of labor until birth",
+          "From conception until the onset of labor"
         ],
-        1,
-        "The antepartum period runs from conception to the start of labor and is the time of prenatal care."
+        3,
+        "Antepartum runs from conception to the start of labor and is the period of prenatal care."
       ],
       "keyIdea": "Antepartum is conception to labor onset, intrapartum is labor and delivery, and postpartum is after birth.",
       "rationales": [
+        "The antepartum period starts at conception, not at the time the pregnancy is diagnosed, and it ends at labor onset, not at birth.",
+        "The last three months describe only the third trimester, not the whole antepartum period.",
         "That describes the intrapartum period (labor and delivery).",
-        "The antepartum period runs from conception to the start of labor and is the time of prenatal care.",
-        "That describes the postpartum period.",
-        "The antepartum period begins at conception, not at the first clinic visit."
+        "Antepartum runs from conception to the start of labor and is the period of prenatal care."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 99",
+      "pdfSource": "SNLE 2026 recall patterns, item 99",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Pregnancy",
@@ -3175,24 +3175,24 @@
       "title": "Question 1787",
       "topic": "maternity",
       "question": [
-        "A breastfeeding mother is on postpartum day 3. Which finding must the nurse check at this time because it normally changes around this day?",
+        "Which of the following must the nurse check on the third day of the postpartum period?",
         [
-          "The flow of milk as the breasts become full",
-          "The appearance of colostrum only",
-          "The return of normal menstrual bleeding",
-          "The disappearance of afterpains"
+          "The flow of milk",
+          "Uterine prolapse",
+          "Exclusive breastfeeding",
+          "Complete involution of the uterus"
         ],
         0,
-        "Around day 2 to 4 the milk comes in, so the nurse checks breast fullness, milk flow and infant latch to prevent engorgement and feeding problems."
+        "Milk usually comes in around postpartum days 2 to 4, so the nurse checks breast fullness, milk flow and latch to prevent engorgement and feeding problems."
       ],
       "keyIdea": "Milk usually comes in on postpartum days 2 to 4, so assess milk flow, breast fullness and latch around day 3.",
       "rationales": [
-        "Around day 2 to 4 the milk comes in, so the nurse checks breast fullness, milk flow and infant latch to prevent engorgement and feeding problems.",
-        "Colostrum is present in the first days; by day 3 the change to transitional milk is what needs checking.",
-        "Menstruation does not normally return this early, especially in breastfeeding mothers.",
-        "Afterpains may persist for several days and are not the key focus of day 3 assessment."
+        "Milk usually comes in around postpartum days 2 to 4, so the nurse checks breast fullness, milk flow and latch to prevent engorgement and feeding problems.",
+        "Uterine prolapse is a late pelvic floor problem and is not a routine day-3 check.",
+        "Exclusive breastfeeding is a goal for the first six months, not a finding that is assessed specifically on day 3.",
+        "Complete involution takes about six weeks, so it cannot be present on day 3; the nurse checks the fundus is firm and descending."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 100",
+      "pdfSource": "SNLE 2026 recall patterns, item 100",
       "clinicalReferences": [
         {
           "label": "CDC: Breastfeeding",
@@ -3207,24 +3207,24 @@
       "title": "Question 1788",
       "topic": "maternity",
       "question": [
-        "A woman at 32 weeks of gestation has a known placenta previa without active bleeding. What advice should the nurse give?",
+        "A woman at 32 weeks of gestation is known to have placenta previa. What advice should the nurse give?",
         [
-          "Continue regular exercise to keep the cervix firm",
-          "Have intercourse only in the side-lying position",
-          "Bed rest with pelvic rest and report any vaginal bleeding immediately",
-          "Perform vaginal self-examination to check for changes"
+          "Bed rest",
+          "Daily vigorous exercise",
+          "Regular digital vaginal examinations",
+          "Sexual intercourse as tolerated"
         ],
-        2,
-        "Activity restriction or bed rest with nothing in the vagina lowers the risk of bleeding, and any bleeding needs urgent care."
+        0,
+        "Activity restriction or bed rest lowers the risk of bleeding when the placenta covers the cervical opening, and any bleeding needs urgent care."
       ],
       "keyIdea": "With placenta previa, avoid vaginal exams, intercourse and strenuous activity, and treat any bleeding as an emergency.",
       "rationales": [
-        "Vigorous activity may provoke bleeding when the placenta covers the cervical opening.",
-        "Intercourse is avoided because it can trigger bleeding in placenta previa.",
-        "Activity restriction or bed rest with nothing in the vagina lowers the risk of bleeding, and any bleeding needs urgent care.",
-        "Vaginal examinations are contraindicated because they can disturb the placenta and cause hemorrhage."
+        "Activity restriction or bed rest lowers the risk of bleeding when the placenta covers the cervical opening, and any bleeding needs urgent care.",
+        "Vigorous exercise can provoke bleeding in placenta previa.",
+        "Digital vaginal examinations are contraindicated because they can disturb the placenta and cause hemorrhage.",
+        "Intercourse is avoided in placenta previa because it can trigger bleeding."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 101",
+      "pdfSource": "SNLE 2026 recall patterns, item 101",
       "clinicalReferences": [
         {
           "label": "NHS: Low-lying placenta (placenta praevia)",
@@ -3239,24 +3239,24 @@
       "title": "Question 1789",
       "topic": "maternity",
       "question": [
-        "A mother on the postnatal ward has been advised to rest in bed. Her family brings a traditional home diet they believe will increase her milk and speed her healing. Which nursing intervention is most appropriate?",
+        "A mother in the postnatal ward is being cared for with her family, and she has been instructed to stay in bed. Family members believe that a specific home diet will increase her milk production and promote her healing. Which intervention is the most appropriate?",
         [
-          "Refuse the food because hospital diet rules cannot be changed",
-          "Tell the family the diet has no effect on milk production",
-          "Respect the cultural beliefs while encouraging suitable activity and a safe diet",
-          "Ask the family to stay away during meals"
+          "Respect the cultural beliefs and encourage activities",
+          "Teach and monitor for correct breast-feeding practices",
+          "Discuss the dietary plan and monitor weight gain",
+          "Explain post-partum care and follow-up"
         ],
-        2,
-        "Culturally sensitive care respects safe traditions, involves the family, and still encourages activity such as early walking to support recovery."
+        0,
+        "Culturally sensitive care respects safe traditions, involves the family, and still encourages appropriate activity such as early walking to support recovery."
       ],
       "keyIdea": "Respect safe cultural practices, involve the family and combine them with evidence-based care such as early mobilization.",
       "rationales": [
-        "Rejecting the food ignores the family's culture and damages trust; foods that are safe can usually be allowed.",
-        "Dismissing their belief is disrespectful and may cause the family to disengage from care.",
-        "Culturally sensitive care respects safe traditions, involves the family, and still encourages activity such as early walking to support recovery.",
-        "Excluding the family removes an important source of support for the mother."
+        "Culturally sensitive care respects safe traditions, involves the family, and still encourages appropriate activity such as early walking to support recovery.",
+        "Breastfeeding teaching is useful, but it does not address the family's diet belief or the bed-rest conflict raised in the scenario.",
+        "Discussing the diet and weight gain focuses on nutrition monitoring and does not acknowledge the family's cultural belief first.",
+        "Explaining postpartum care and follow-up is general information and does not respond to the specific cultural concern."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 102",
+      "pdfSource": "SNLE 2026 recall patterns, item 102",
       "clinicalReferences": [
         {
           "label": "WHO: Recommendations on postnatal care",
@@ -3273,22 +3273,22 @@
       "question": [
         "Immediately after delivery of the placenta, the uterus begins to involute. What is the approximate weight of the uterus at this time?",
         [
-          "100 g",
-          "500 g",
-          "60 g",
-          "1,000 g"
+          "900 g",
+          "1,000 g",
+          "1,400 g",
+          "1,600 g"
         ],
-        3,
-        "Right after the placenta is delivered the uterus weighs about 1,000 g, then shrinks to about 500 g at one week and about 60 to 100 g at six weeks."
+        1,
+        "Right after the placenta is delivered the uterus weighs about 1,000 g, then shrinks to about 500 g at one week and 60 to 100 g at six weeks."
       ],
       "keyIdea": "The uterus weighs about 1,000 g right after birth and returns to about 60 to 100 g by six weeks through involution.",
       "rationales": [
-        "About 100 g is far lighter than the uterus right after birth and is closer to its weight several weeks later.",
-        "About 500 g is the approximate weight at about one week postpartum.",
-        "About 60 g is close to the non-pregnant uterus reached about six weeks after birth.",
-        "Right after the placenta is delivered the uterus weighs about 1,000 g, then shrinks to about 500 g at one week and about 60 to 100 g at six weeks."
+        "900 g is slightly below the expected weight right after the placenta is delivered; the standard figure is about 1,000 g.",
+        "Right after the placenta is delivered the uterus weighs about 1,000 g, then shrinks to about 500 g at one week and 60 to 100 g at six weeks.",
+        "1,400 g is too heavy; the uterus does not weigh this much once the placenta and fetus have been delivered.",
+        "1,600 g is far above the postpartum uterine weight and is closer to the weight of a full-term uterus with its contents."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 103",
+      "pdfSource": "SNLE 2026 recall patterns, item 103",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Physiology, Postpartum Changes",
@@ -3303,24 +3303,24 @@
       "title": "Question 1791",
       "topic": "maternity",
       "question": [
-        "A woman is in labor and requests pain relief. When is the ideal time to administer analgesia?",
+        "When is the ideal time to administer analgesia to a woman in labor?",
         [
-          "During early latent phase when contractions first begin",
-          "When she progresses from the latent phase to the active phase",
-          "Only during the second stage while pushing",
-          "Just after the cervix is fully dilated"
+          "As soon as she requests analgesia",
+          "When labor is well established",
+          "When she enters the transition phase",
+          "When she progresses from the latent to the active phase"
         ],
-        1,
-        "Once labor is established and she moves into the active phase, analgesia is less likely to slow contractions and still gives effective relief."
+        3,
+        "Once she moves from latent to active labor, analgesia is less likely to slow contractions and still gives effective relief."
       ],
       "keyIdea": "Analgesia is best given once active labor is established, to avoid slowing labor or affecting the newborn.",
       "rationales": [
-        "Giving analgesia too early may slow labor and prolong the latent phase.",
-        "Once labor is established and she moves into the active phase, analgesia is less likely to slow contractions and still gives effective relief.",
-        "By the second stage, pushing is under way and the drug may reduce the urge to push and affect the newborn.",
-        "Near full dilation delivery is close, so the drug could depress the baby's breathing."
+        "Giving analgesia the moment it is requested may slow labor if she is still in early latent phase; comfort measures and assessment come first.",
+        "'Well established' is vague and overlaps with the active phase, but the exam answer pinpoints the progression from latent to active labor.",
+        "In the transition phase delivery is close, so drugs risk depressing the newborn and reducing the urge to push.",
+        "Once she moves from latent to active labor, analgesia is less likely to slow contractions and still gives effective relief."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 104",
+      "pdfSource": "SNLE 2026 recall patterns, item 104",
       "clinicalReferences": [
         {
           "label": "NICE CG190: Intrapartum care",
@@ -3335,24 +3335,24 @@
       "title": "Question 1792",
       "topic": "maternity",
       "question": [
-        "A new mother asks the nurse which hormone causes her breasts to produce milk. What should the nurse answer?",
+        "Which hormone promotes milk production?",
         [
           "Oxytocin",
-          "Progesterone",
           "Prolactin",
-          "Estrogen"
+          "Estrogen",
+          "Progesterone"
         ],
-        2,
+        1,
         "Prolactin from the anterior pituitary stimulates the breast alveoli to make milk, and suckling increases its level."
       ],
       "keyIdea": "Prolactin makes milk; oxytocin releases it (let-down).",
       "rationales": [
         "Oxytocin causes the let-down (milk ejection) reflex, not milk production itself.",
-        "High progesterone during pregnancy actually inhibits milk secretion until it falls after birth.",
         "Prolactin from the anterior pituitary stimulates the breast alveoli to make milk, and suckling increases its level.",
-        "Estrogen prepares breast ducts in pregnancy but suppresses lactation until it drops after delivery."
+        "Estrogen prepares the breast ducts in pregnancy but suppresses lactation until it drops after delivery.",
+        "High progesterone during pregnancy inhibits milk secretion until it falls after birth."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 105",
+      "pdfSource": "SNLE 2026 recall patterns, item 105",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Breastfeeding",
@@ -3367,24 +3367,24 @@
       "title": "Question 1793",
       "topic": "pharmacology",
       "question": [
-        "After surgery, a nurse prepares to give the patient an antibiotic and finds that the patient has not received any antibiotic since the operation. What should the nurse do?",
+        "After a patient's surgery, the nurse prepares to administer an antibiotic and discovers that the patient has not received any antibiotic since the operation. What should the nurse do?",
         [
-          "Give the next dose of a standard antibiotic from ward stock",
-          "Skip it and document that no antibiotic was needed",
-          "Wait for the next scheduled round and then ask the pharmacist",
-          "Inform the doctor so a new order can be written"
+          "Give him the medication",
+          "Inform the head nurse",
+          "Ask another nurse",
+          "Inform the doctor to state a new order"
         ],
         3,
-        "The nurse notifies the prescriber, who clarifies whether the antibiotic is still needed and writes a new order if so."
+        "The prescriber must clarify whether the antibiotic is still indicated and write a new order if so."
       ],
       "keyIdea": "Medications are given only on a valid order; when an order is missing or unclear, notify the prescriber before acting.",
       "rationales": [
-        "Nurses cannot give a drug without a valid order, and doses cannot be assumed.",
-        "Not giving it without knowing the reason could leave the patient unprotected and the omission undocumented properly.",
-        "Delaying lets the gap grow and the pharmacist cannot decide treatment.",
-        "The nurse notifies the prescriber, who clarifies whether the antibiotic is still needed and writes a new order if so."
+        "The nurse cannot give a drug without a valid current order, and the missed doses cannot be assumed to be intended.",
+        "The head nurse cannot prescribe; informing her alone does not obtain the order the nurse needs.",
+        "Another nurse has no more authority to decide than she does and cannot write an order.",
+        "The prescriber must clarify whether the antibiotic is still indicated and write a new order if so."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 106",
+      "pdfSource": "SNLE 2026 recall patterns, item 106",
       "clinicalReferences": [
         {
           "label": "WHO: Medication Safety",
@@ -3399,24 +3399,24 @@
       "title": "Question 1794",
       "topic": "pharmacology",
       "question": [
-        "A nurse reviews a patient's medications. Under controlled-substance rules that require a new prescription for each fill instead of refills, which of these medications does this apply to?",
+        "A nurse checks a patient's medications. Under controlled-drug rules where a medication needs a new prescription for each fill rather than a refill, which medication is it?",
         [
           "Diazepam",
-          "Amoxicillin",
-          "Metformin",
-          "Lisinopril"
+          "Digoxin",
+          "Ibuprofen",
+          "Tetracycline"
         ],
         0,
-        "Diazepam is a benzodiazepine controlled drug, and many jurisdictions require a fresh prescription for each fill."
+        "Diazepam is a benzodiazepine controlled drug, and in many jurisdictions it needs a fresh prescription for each fill."
       ],
       "keyIdea": "Controlled drugs such as benzodiazepines and opioids have stricter prescribing rules than ordinary medications.",
       "rationales": [
-        "Diazepam is a benzodiazepine controlled drug, and many jurisdictions require a fresh prescription for each fill.",
-        "Amoxicillin is an ordinary antibiotic with no controlled-substance restriction.",
-        "Metformin is a routine diabetes drug that can be refilled on repeat prescriptions.",
-        "Lisinopril is a routine blood pressure drug that can be refilled on repeat prescriptions."
+        "Diazepam is a benzodiazepine controlled drug, and in many jurisdictions it needs a fresh prescription for each fill.",
+        "Digoxin is a routine cardiac drug that can be refilled on repeat prescriptions.",
+        "Ibuprofen is an ordinary NSAID with no controlled-substance restriction.",
+        "Tetracycline is a standard antibiotic with no controlled-drug restriction."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 107",
+      "pdfSource": "SNLE 2026 recall patterns, item 107",
       "clinicalReferences": [
         {
           "label": "CDC: Controlled substances and prescribing",
@@ -3431,24 +3431,24 @@
       "title": "Question 1795",
       "topic": "pharmacology",
       "question": [
-        "A diabetic patient has high blood glucose and the nurse informs the doctor by phone. The doctor, busy in surgery, gives a phone order for NPH insulin. Why is the nurse able to give the insulin safely?",
+        "A patient with diabetes has high blood sugar. The nurse informed the doctor over the phone. The doctor, busy in an operation, asked the nurse to administer NPH insulin by phone order. What is the reason for the nurse to administer the medication?",
         [
-          "The order was taken with a witness and read back, then documented",
-          "The doctor will sign the order next month",
-          "The patient agreed to receive the insulin",
-          "NPH insulin never needs an order"
+          "Emergency situation",
+          "Physician is busy",
+          "Trust between nurse and doctor",
+          "Phone order taken with a witness"
         ],
-        0,
-        "Phone orders are acceptable when received with a second licensed witness, read back and written down, with the prescriber co-signing later."
+        3,
+        "Phone orders are acceptable when received with a second licensed witness, read back, written down and co-signed by the prescriber later."
       ],
       "keyIdea": "Telephone orders are safe when witnessed, written, read back and later co-signed by the prescriber.",
       "rationales": [
-        "Phone orders are acceptable when received with a second licensed witness, read back and written down, with the prescriber co-signing later.",
-        "A delayed signature does not make an unwitnessed order safe now; a co-signature follows within the policy time limit.",
-        "Patient agreement does not replace a valid prescriber order.",
-        "Insulin is a high-alert medication and always needs an order."
+        "High blood sugar alone is not a life-threatening emergency that removes the need for a properly taken order.",
+        "The doctor being busy explains why a phone order was used, but it does not make the order valid.",
+        "Trust is not a legal or safety basis for giving a drug; the order must follow a verification process.",
+        "Phone orders are acceptable when received with a second licensed witness, read back, written down and co-signed by the prescriber later."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 108",
+      "pdfSource": "SNLE 2026 recall patterns, item 108",
       "clinicalReferences": [
         {
           "label": "WHO: Medication Without Harm",
@@ -3463,24 +3463,24 @@
       "title": "Question 1796",
       "topic": "pharmacology",
       "question": [
-        "A diabetic patient tells the nurse the medication looks different from before. The nurse checks and finds the name on the label has changed. What is the most appropriate response?",
+        "A patient with diabetes mellitus tells the nurse that the medication is not the same as before. The nurse checks and confirms that the name of the medication has been changed. What is the most appropriate response by the nurse?",
         [
-          "Tell the patient the drug has been replaced by a stronger one",
-          "Say a mistake was made and remove the drug",
-          "Explain that a drug may have more than one trade name",
-          "Tell the patient to take half the usual dose"
+          "Medication may have more than one trade name",
+          "Contact the doctor to double-check",
+          "Contact the pharmacist",
+          "Tell the patient to keep taking the old medication until the next clinic visit"
         ],
-        2,
-        "The same generic drug can be sold under different brand or generic names, so after checking the generic name matches the order the nurse can reassure the patient."
+        0,
+        "The same generic drug can be sold under different brand or generic names, so once the generic name matches the order the nurse can explain this and reassure the patient."
       ],
       "keyIdea": "Check the generic name; one drug can have several trade names, so a name change does not always mean a different drug.",
       "rationales": [
-        "Nothing shows the drug is stronger; a different label can hold the same active ingredient.",
-        "Assuming error without checking the generic name can needlessly withhold treatment.",
-        "The same generic drug can be sold under different brand or generic names, so after checking the generic name matches the order the nurse can reassure the patient.",
-        "Changing the dose without an order is unsafe and could cause poor glucose control."
+        "The same generic drug can be sold under different brand or generic names, so once the generic name matches the order the nurse can explain this and reassure the patient.",
+        "Calling the doctor is not needed when the nurse has already confirmed that only the name has changed.",
+        "Contacting the pharmacist would be reasonable if the generic name were unclear, but here the nurse has already confirmed it and can explain directly.",
+        "Continuing the old medication without an order could lead to duplication or missed treatment and is not safe advice."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 109",
+      "pdfSource": "SNLE 2026 recall patterns, item 109",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Medicine safety",
@@ -3495,24 +3495,24 @@
       "title": "Question 1797",
       "topic": "pharmacology",
       "question": [
-        "A prescriber orders hydrocortisone 1% ophthalmic drops for eye inflammation. By which route will the nurse administer this preparation?",
+        "A prescriber orders hydrocortisone as ophthalmic drops for eye inflammation. By which route will the nurse administer this preparation?",
         [
-          "Sublingual",
+          "Into the ear",
           "Into the eye",
-          "Rectal",
-          "Inhaled"
+          "Into the nose",
+          "Under the tongue"
         ],
         1,
         "Ophthalmic hydrocortisone is instilled into the conjunctival sac of the eye for local anti-inflammatory action."
       ],
       "keyIdea": "Match the drug preparation to its route; ophthalmic preparations go into the eye.",
       "rationales": [
-        "Sublingual drugs dissolve under the tongue and are not used for eye inflammation.",
+        "Otic hydrocortisone preparations exist, but ear drops are a different product and are not used for eye inflammation.",
         "Ophthalmic hydrocortisone is instilled into the conjunctival sac of the eye for local anti-inflammatory action.",
-        "Rectal hydrocortisone is a different preparation used for bowel conditions.",
-        "Inhaled steroids are used for airway disease and are different products."
+        "Nasal steroids are separate products used for allergic rhinitis and are not the ordered preparation.",
+        "Sublingual drugs dissolve under the tongue for rapid absorption and are not used for eye inflammation."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 110",
+      "pdfSource": "SNLE 2026 recall patterns, item 110",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Hydrocortisone ophthalmic",
@@ -3527,24 +3527,24 @@
       "title": "Question 1798",
       "topic": "mental",
       "question": [
-        "A 42-year-old woman with sickle cell anemia is admitted to the medical ward. She is irritable and shouts at her helper and the nurses. When the nurse calmly asks, she says she is angry because her husband has not visited her once. Which nursing intervention should be the priority?",
+        "A 42-year-old woman is admitted to the female medical ward with sickle cell anemia. She is irritable and shouts at her helper and the nursing staff. The nurse calmly discusses her concerns and asks why she has been shouting at others. The patient says it is because her husband has not visited her even once during her hospitalization. Which nursing intervention must have priority?",
         [
-          "Tell her that shouting is not allowed on the ward",
-          "Move her to a single room away from other patients",
-          "Give a sedative to calm her down",
-          "Help her find a way to cope with the situation"
+          "Reassure her that her problem will be solved",
+          "Discuss the situation with her husband",
+          "Help the patient come up with a way to cope with the situation",
+          "Use probing to gather more information"
         ],
-        3,
-        "The anger comes from feeling unsupported, so helping her identify coping strategies, such as contacting family, addresses the cause."
+        2,
+        "She has already stated the cause, so the priority is to help her find coping strategies, such as calling family or using other support."
       ],
       "keyIdea": "Respond to anger by exploring its cause and supporting coping, not by punishment or sedation.",
       "rationales": [
-        "Reprimanding does not address the cause and may increase her anger.",
-        "Isolation may increase her sense of abandonment and does not help her cope.",
-        "Sedation hides the feeling without dealing with the cause and needs a clear indication.",
-        "The anger comes from feeling unsupported, so helping her identify coping strategies, such as contacting family, addresses the cause."
+        "Promising that the problem will be solved is false reassurance because the nurse cannot control her husband's behavior.",
+        "Approaching the husband without her consent breaches privacy and does not build her own coping skills.",
+        "She has already stated the cause, so the priority is to help her find coping strategies, such as calling family or using other support.",
+        "Probing is unnecessary because the patient has already explained the problem, and pressing may make her more upset."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 111",
+      "pdfSource": "SNLE 2026 recall patterns, item 111",
       "clinicalReferences": [
         {
           "label": "NICE: Violence and aggression: short-term management",
@@ -3559,24 +3559,24 @@
       "title": "Question 1799",
       "topic": "mental",
       "question": [
-        "A patient is diagnosed with a dissociative disorder. Which treatment is the most appropriate?",
+        "A patient is diagnosed with a dissociative disorder. Which of the following is the most appropriate treatment?",
         [
-          "Long-term benzodiazepines",
-          "Antipsychotic drugs as main therapy",
-          "Electroconvulsive therapy",
-          "Psychotherapy"
+          "ECT",
+          "Psychotherapy",
+          "Behavioral therapy",
+          "Antidepressant therapy"
         ],
-        3,
+        1,
         "Psychotherapy helps the patient process trauma and is the main treatment for dissociative disorders, with medication only for co-existing symptoms."
       ],
       "keyIdea": "Psychotherapy is the primary treatment for dissociative disorders; drugs treat only associated symptoms like anxiety or depression.",
       "rationales": [
-        "Benzodiazepines may cause dependence and do not treat the underlying dissociation.",
-        "Antipsychotics are for psychosis and are not the main treatment for dissociation.",
         "ECT is used for severe depression or catatonia, not for dissociative disorders.",
-        "Psychotherapy helps the patient process trauma and is the main treatment for dissociative disorders, with medication only for co-existing symptoms."
+        "Psychotherapy helps the patient process trauma and is the main treatment for dissociative disorders, with medication only for co-existing symptoms.",
+        "Behavioral therapy targets specific habits or phobias and is narrower than the trauma-focused psychotherapy that dissociation requires.",
+        "Antidepressants treat co-existing depression or anxiety but do not treat dissociation itself."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 112",
+      "pdfSource": "SNLE 2026 recall patterns, item 112",
       "clinicalReferences": [
         {
           "label": "NIMH / MedlinePlus: Dissociative disorders",
@@ -3591,24 +3591,24 @@
       "title": "Question 1800",
       "topic": "emergency",
       "question": [
-        "A patient arrives at the emergency department severely agitated. Which drug should the nurse expect to administer for acute agitation?",
+        "A patient comes to the emergency department presenting with agitation. Which drug should the nurse expect to give to this patient?",
         [
-          "Lithium carbonate",
-          "Fluoxetine",
+          "Lorazepam",
+          "Clozapine",
           "Haloperidol",
-          "Methylphenidate"
+          "Zolpidem"
         ],
         2,
         "Haloperidol is a fast-acting antipsychotic commonly used to calm acute severe agitation."
       ],
       "keyIdea": "Haloperidol, often with a benzodiazepine, is a standard fast-acting drug for acute agitation.",
       "rationales": [
-        "Lithium is a mood stabilizer for long-term bipolar management and acts too slowly for acute agitation.",
-        "Fluoxetine is an antidepressant that takes weeks to work.",
+        "Lorazepam is a standard option for agitation from alcohol or sedative withdrawal and is often paired with haloperidol, but the exam key for undifferentiated agitation is haloperidol.",
+        "Clozapine is for treatment-resistant schizophrenia, needs slow titration and blood monitoring, and is not used for acute agitation.",
         "Haloperidol is a fast-acting antipsychotic commonly used to calm acute severe agitation.",
-        "Methylphenidate is a stimulant that can worsen agitation."
+        "Zolpidem is a hypnotic for insomnia and is not used to manage acute agitation."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 113",
+      "pdfSource": "SNLE 2026 recall patterns, item 113",
       "clinicalReferences": [
         {
           "label": "NICE NG10: Violence and aggression",
@@ -3623,24 +3623,24 @@
       "title": "Question 1801",
       "topic": "pharmacology",
       "question": [
-        "A nurse is reviewing the adverse effects of monoamine oxidase inhibitor (MAOI) medications. Which body system is most seriously affected?",
+        "A nurse is reviewing the adverse effects of monoamine oxidase inhibitor (MAOI) medications. Which body system is most seriously affected by these effects?",
         [
-          "Cardiovascular system",
-          "Musculoskeletal system",
-          "Integumentary system",
-          "Reproductive system"
+          "Neurological system",
+          "Gastrointestinal system",
+          "Respiratory system",
+          "Cardiovascular system"
         ],
-        0,
+        3,
         "MAOIs can cause hypertensive crisis, especially with tyramine-rich foods or interacting drugs, plus orthostatic hypotension."
       ],
       "keyIdea": "The most dangerous MAOI effect is hypertensive crisis, so patients must avoid tyramine-rich foods and interacting drugs.",
       "rationales": [
-        "MAOIs can cause hypertensive crisis, especially with tyramine-rich foods or interacting drugs, plus orthostatic hypotension.",
-        "Muscle effects can occur but are not the most serious risk.",
-        "Skin effects are minor compared with a hypertensive crisis.",
-        "Sexual side effects occur but are not life-threatening."
+        "MAOIs can cause neurological effects such as headache, tremor and serotonin syndrome with some drugs, but the most serious, life-threatening risk targets the cardiovascular system.",
+        "Gastrointestinal effects such as nausea or constipation occur but are not life-threatening.",
+        "Respiratory effects are not a prominent MAOI problem.",
+        "MAOIs can cause hypertensive crisis, especially with tyramine-rich foods or interacting drugs, plus orthostatic hypotension."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 114",
+      "pdfSource": "SNLE 2026 recall patterns, item 114",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Phenelzine (MAOI)",
@@ -3655,24 +3655,24 @@
       "title": "Question 1802",
       "topic": "mental",
       "question": [
-        "A depressed mother tells the nurse that her young son drowned in a swimming pool and that she is to blame. Which response is most therapeutic?",
+        "A depressed mother tells the nurse that her son died in a swimming pool and that she is responsible for it. What should the nurse do?",
         [
-          "Tell her firmly that the drowning was not her fault",
-          "Acknowledge her pain and show empathy while staying with her",
-          "Ask her to describe exactly how the accident happened",
-          "Encourage her to focus on the good memories of her son"
+          "Say \"You are right\"",
+          "Show sympathy",
+          "Repeat the mother's words to clarify",
+          "Show empathy"
         ],
-        1,
-        "Empathy shows the nurse understands her grief and guilt, builds trust, and lets her express feelings safely."
+        3,
+        "Empathy shows the nurse understands her pain and guilt without judging or agreeing, builds trust, and lets her express her feelings safely."
       ],
-      "keyIdea": "With acute grief and guilt, the first therapeutic response is empathy and presence, not reassurance, probing or advice.",
+      "keyIdea": "With acute grief and guilt, the first therapeutic response is empathy (understanding the patient's feelings), not agreement, distant sympathy or mechanical repetition.",
       "rationales": [
-        "Premature reassurance dismisses her feelings and does not help her express guilt; she is not ready to hear it.",
-        "Empathy shows the nurse understands her grief and guilt, builds trust, and lets her express feelings safely.",
-        "Asking for detailed accounts of the accident can re-traumatize her and shifts focus from her feelings to the event.",
-        "Redirecting to good memories avoids her current feelings and can make her feel unheard."
+        "Agreeing that she is responsible confirms her guilt, is non-therapeutic and could worsen her depression and suicide risk.",
+        "Sympathy is feeling sorry for her from the outside; it keeps the nurse apart from her experience and does not help her explore her feelings.",
+        "Simply repeating her words (parroting) adds nothing here; the issue is not unclear wording but acute grief and guilt that need an emotional response.",
+        "Empathy shows the nurse understands her pain and guilt without judging or agreeing, builds trust, and lets her express her feelings safely."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 115",
+      "pdfSource": "SNLE 2026 recall patterns, item 115",
       "clinicalReferences": [
         {
           "label": "NHS: Grief, bereavement and loss",
@@ -3687,24 +3687,24 @@
       "title": "Question 1803",
       "topic": "mental",
       "question": [
-        "A nurse sits down beside a distressed psychiatric patient and says, \"I will stay here with you.\" Which therapeutic communication technique is the nurse using?",
+        "A nurse says to a psychiatric patient, \"I will stay here with you.\" Which therapeutic communication technique is the nurse using?",
         [
-          "Reflecting",
-          "Clarifying",
+          "Accepting",
+          "Exploring",
           "Offering self",
-          "Focusing"
+          "Reflecting"
         ],
         2,
-        "Offering self means making oneself available and present without demanding anything in return, which is what the statement does."
+        "Offering self means making oneself available and present without demanding anything in return, which is exactly what \"I will stay here with you\" does."
       ],
       "keyIdea": "Offering self is a therapeutic technique in which the nurse makes personal presence available to the patient without conditions.",
       "rationales": [
-        "Reflecting repeats the patient's feelings or ideas back to them; the nurse here is offering presence, not repeating anything.",
-        "Clarifying asks the patient to explain unclear statements; no question about meaning is asked.",
-        "Offering self means making oneself available and present without demanding anything in return, which is what the statement does.",
-        "Focusing helps the patient concentrate on one topic; the nurse is not directing the conversation."
+        "Accepting signals that the nurse has heard and receives the patient's message (for example, \"Yes\" or \"I follow what you are saying\"); it is not a statement of staying present.",
+        "Exploring delves into a topic with open-ended questions or prompts; the nurse is not asking the patient to elaborate.",
+        "Offering self means making oneself available and present without demanding anything in return, which is exactly what \"I will stay here with you\" does.",
+        "Reflecting directs the patient's own words, ideas or feelings back to them; this statement repeats nothing the patient said."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 116",
+      "pdfSource": "SNLE 2026 recall patterns, item 116",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Therapeutic Communication",
@@ -3719,24 +3719,24 @@
       "title": "Question 1804",
       "topic": "pharmacology",
       "question": [
-        "A woman with bipolar disorder takes carbamazepine. Which effect on laboratory testing should the nurse be aware of?",
+        "A woman with bipolar disorder is taking carbamazepine. Which effect of this drug should the nurse be aware of?",
         [
           "False-positive pregnancy test",
-          "Falsely elevated blood glucose",
-          "False-negative tuberculin skin test",
-          "Falsely low serum potassium"
+          "Sexual dysfunction",
+          "Weight gain",
+          "Hypertension"
         ],
         0,
-        "Carbamazepine is listed in drug references as a cause of false-positive pregnancy test results, so a positive result needs confirmation."
+        "Carbamazepine is listed in drug references as a cause of false-positive pregnancy test results, so a positive result needs confirmation (and it also lowers the effect of hormonal contraceptives)."
       ],
       "keyIdea": "Carbamazepine can cause false-positive pregnancy tests, lowers sodium, and reduces the effect of hormonal contraceptives, so pregnancy status needs careful confirmation.",
       "rationales": [
-        "Carbamazepine is listed in drug references as a cause of false-positive pregnancy test results, so a positive result needs confirmation.",
-        "Carbamazepine is not known to raise glucose readings.",
-        "Carbamazepine does not affect the tuberculin skin test result.",
-        "Carbamazepine can lower sodium (hyponatremia) but does not falsely lower potassium."
+        "Carbamazepine is listed in drug references as a cause of false-positive pregnancy test results, so a positive result needs confirmation (and it also lowers the effect of hormonal contraceptives).",
+        "Sexual dysfunction is a recognised effect of some antiepileptics and mood stabilizers, but it is not the characteristic carbamazepine-specific effect this item tests.",
+        "Weight gain is more typical of lithium, valproate and several antipsychotics than of carbamazepine.",
+        "Carbamazepine does not typically cause hypertension; its notable monitoring concerns are blood counts, liver function and low sodium."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 117",
+      "pdfSource": "SNLE 2026 recall patterns, item 117",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Carbamazepine",
@@ -3751,24 +3751,24 @@
       "title": "Question 1805",
       "topic": "mental",
       "question": [
-        "A patient with schizophrenia is disorganized, believes the television is sending personal messages, and talks incoherently. Which nursing diagnosis is the priority?",
+        "What is the priority nursing concern for a patient with schizophrenia?",
         [
-          "Constipation",
-          "Activity intolerance",
-          "Risk for impaired skin integrity",
-          "Disturbed thought processes"
+          "Self-esteem",
+          "Medication compliance",
+          "Family support",
+          "Impaired thought process"
         ],
         3,
-        "Delusions and disorganized speech reflect impaired thinking, which is the central problem in schizophrenia and guides reality-based interventions."
+        "Delusions, hallucinations and disorganized thinking make impaired thought process the core problem of schizophrenia and the basis for reality-based interventions and safety."
       ],
-      "keyIdea": "In schizophrenia the core nursing problem is disturbed thought processes; safety is added when there is a risk of harm.",
+      "keyIdea": "In schizophrenia the core nursing problem is impaired thought process; safety is added when there is a risk of harm.",
       "rationales": [
-        "Constipation can occur with antipsychotics but is not the core problem driving this patient's care now.",
-        "Activity intolerance relates to low energy or cardiopulmonary limits, not psychosis.",
-        "Skin risk is a secondary concern and not the main problem shown by the delusions and incoherence.",
-        "Delusions and disorganized speech reflect impaired thinking, which is the central problem in schizophrenia and guides reality-based interventions."
+        "Low self-esteem is common but is a secondary, longer-term problem and is not what drives acute care.",
+        "Medication adherence matters for relapse prevention, but it is addressed after the acute disturbance in thinking is managed.",
+        "Family support is helpful for long-term recovery and education, but it is not the priority problem.",
+        "Delusions, hallucinations and disorganized thinking make impaired thought process the core problem of schizophrenia and the basis for reality-based interventions and safety."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 118",
+      "pdfSource": "SNLE 2026 recall patterns, item 118",
       "clinicalReferences": [
         {
           "label": "NICE CG178: Psychosis and schizophrenia in adults",
@@ -3783,24 +3783,24 @@
       "title": "Question 1806",
       "topic": "mental",
       "question": [
-        "A physician writes a PRN restraint order for an aggressive psychiatric patient. What should the nurse understand about this order?",
+        "A physician writes a new PRN restraint order for a psychiatric patient who is overly aggressive. What should the nurse do?",
         [
-          "It may be used repeatedly whenever the patient becomes agitated",
-          "It applies to one episode only and must follow facility protocol",
-          "It stays valid for 7 days without any review",
-          "It lets the nurse apply restraints to prevent any possible aggression"
+          "Call the physician to come and apply the restraint while the patient is aggressive",
+          "Apply the order one time only, or if needed, according to protocol",
+          "Close the patient's room and do not apply restraints",
+          "Say that the order is not acceptable and complain about the supervisor"
         ],
         1,
-        "Restraint is allowed only for an immediate safety risk, for one episode, using protocol with a new order for any later episode."
+        "The nurse applies restraint only when the patient poses an immediate danger, uses it for that episode following the facility protocol, and continues monitoring and documentation."
       ],
-      "keyIdea": "Restraints are a last resort for imminent danger; each episode needs its own order and follows facility protocol, so a PRN order is not a standing permission.",
+      "keyIdea": "Restraints are a last resort for imminent danger; they are applied by the nurse for that episode following facility protocol, with monitoring and documentation.",
       "rationales": [
-        "Restraint orders cannot be open-ended; repeated use without a new order is not allowed.",
-        "Restraint is allowed only for an immediate safety risk, for one episode, using protocol with a new order for any later episode.",
-        "No restraint order stays valid for days without face-to-face evaluation and renewal at short, defined intervals.",
-        "Restraints cannot be applied for possible future aggression; there must be an immediate danger to self or others."
+        "Restraint is applied by trained nursing staff following protocol during an emergency; waiting for the physician to arrive delays protection of the patient and others.",
+        "The nurse applies restraint only when the patient poses an immediate danger, uses it for that episode following the facility protocol, and continues monitoring and documentation.",
+        "Leaving an aggressive patient alone behind a closed door with no intervention is unsafe and amounts to neglect.",
+        "Refusing the order and complaining to the supervisor does not manage the danger; concerns about an order are raised through proper channels, not in place of care."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 119",
+      "pdfSource": "SNLE 2026 recall patterns, item 119",
       "clinicalReferences": [
         {
           "label": "CMS: Patients' Rights, Restraint and Seclusion (42 CFR 482.13)",
@@ -3815,7 +3815,7 @@
       "title": "Question 1807",
       "topic": "mental",
       "question": [
-        "A patient with schizophrenia hears voices that no one else hears. How are hallucinations classified?",
+        "A patient with schizophrenia has hallucinations. Which type of symptom is this?",
         [
           "Positive symptoms",
           "Negative symptoms",
@@ -3829,10 +3829,10 @@
       "rationales": [
         "Hallucinations and delusions are added experiences that are not normally present, so they are positive symptoms.",
         "Negative symptoms are loss of normal function such as flat affect, alogia and avolition.",
-        "Cognitive symptoms involve attention, memory and executive function problems.",
-        "Extrapyramidal symptoms are medication side effects such as tremor and rigidity, not features of the illness."
+        "Cognitive symptoms involve problems with attention, memory and executive function.",
+        "Extrapyramidal symptoms are medication side effects such as tremor, rigidity and dystonia, not features of the illness itself."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 120",
+      "pdfSource": "SNLE 2026 recall patterns, item 120",
       "clinicalReferences": [
         {
           "label": "NHS: Symptoms of schizophrenia",
@@ -3847,24 +3847,24 @@
       "title": "Question 1808",
       "topic": "medical",
       "question": [
-        "A 46-year-old woman with systemic lupus erythematosus has joint pain, a facial butterfly rash and a dull ache in the lumbar region. What is the nurse's first intervention?",
+        "A 46-year-old woman is admitted to the Medical Ward for systemic lupus erythematosus. She complains of joint pain and a dull aching pain in the lumbar region, and she has a butterfly rash on her face. Which of the following should be the first nursing intervention for this patient?",
         [
-          "Apply sunscreen to the rash",
-          "Give the prescribed analgesic for joint pain",
-          "Assess the back pain and monitor urine output",
-          "Teach her about joint-protection exercises"
+          "Skin care and cortisone ointment as ordered",
+          "Pain relieving measures and physiotherapy",
+          "Assess back pain and monitor urine output",
+          "Analgesics as ordered and a warm environment"
         ],
         2,
-        "Flank or lumbar ache in lupus may signal lupus nephritis, so assessing the pain and urine output comes first."
+        "Lumbar or flank ache in lupus may signal lupus nephritis, so assessing the pain and monitoring urine output comes first."
       ],
-      "keyIdea": "In lupus, new flank or back pain suggests kidney involvement, so assess the pain and monitor urine output before routine comfort or education.",
+      "keyIdea": "In lupus, new flank or back pain suggests kidney involvement, so assess the pain and monitor urine output before routine comfort or skin measures.",
       "rationales": [
-        "Sun protection is useful education, but it does not address a possible kidney problem.",
-        "Analgesia is helpful, but NSAIDs can harm inflamed kidneys, and the flank ache needs assessment first.",
-        "Flank or lumbar ache in lupus may signal lupus nephritis, so assessing the pain and urine output comes first.",
-        "Joint-protection teaching is important later and is not urgent compared with possible kidney involvement."
+        "Skin care and topical cortisone treat the rash, which is not the most urgent problem and does not address a possible kidney complication.",
+        "Pain relief and physiotherapy help the joints, but they do not evaluate the new lumbar ache that may reflect kidney involvement.",
+        "Lumbar or flank ache in lupus may signal lupus nephritis, so assessing the pain and monitoring urine output comes first.",
+        "Analgesics (NSAIDs can harm inflamed kidneys) and warmth give comfort but miss the need to assess the flank pain first."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 121",
+      "pdfSource": "SNLE 2026 recall patterns, item 121",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Lupus",
@@ -3879,24 +3879,24 @@
       "title": "Question 1809",
       "topic": "medical",
       "question": [
-        "Before lumbar disk surgery, a nurse teaches a family member to log roll the patient. The family member asks why this is necessary after surgery. What is the nurse's best response?",
+        "A 38-year-old patient is about to have lumbar disk surgery. During preoperative care, the nurse teaches the patient and family members how to log roll to change the patient's position. A family member asks why they must turn the patient this way after surgery. Which of the following is the nurse's best response?",
         [
-          "It makes the patient more comfortable when lying down",
-          "It keeps the patient's skin from rubbing on the sheets",
-          "It helps the patient breathe more deeply",
-          "It prevents twisting of the spine"
+          "To facilitate good circulation",
+          "To avoid twisting of the spine",
+          "To prevent postoperative bedsores",
+          "To make changing the patient's position easier"
         ],
-        3,
-        "Turning the head, shoulders and hips as one unit keeps the spine aligned and protects the surgical site."
+        1,
+        "Turning the head, shoulders and hips as one unit keeps the spine aligned and prevents twisting that could injure the surgical site."
       ],
       "keyIdea": "Log rolling moves the body as one unit to keep the spine aligned and prevent twisting after spinal surgery.",
       "rationales": [
-        "Comfort may improve, but it is not the purpose of log rolling.",
-        "Preventing friction is not the reason; the technique protects the spine.",
-        "Log rolling does not change breathing; deep breathing is encouraged separately.",
-        "Turning the head, shoulders and hips as one unit keeps the spine aligned and protects the surgical site."
+        "Turning does help circulation in general, but this is not the reason for the log-roll technique itself.",
+        "Turning the head, shoulders and hips as one unit keeps the spine aligned and prevents twisting that could injure the surgical site.",
+        "Position changes do reduce pressure injury risk, but any turning would do that; log rolling is chosen specifically to protect the spine.",
+        "Log rolling takes coordination and is not designed to make turning easier for staff."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 122",
+      "pdfSource": "SNLE 2026 recall patterns, item 122",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Back pain and spine surgery",
@@ -3911,24 +3911,24 @@
       "title": "Question 1810",
       "topic": "medical",
       "question": [
-        "A patient has pain on standing, a hump on the upper back and has become shorter over the past year. The provider suspects osteoporosis. What is the most appropriate nursing intervention?",
+        "A patient complains of pain when standing upright and has a hump on the upper back. Over the past year the patient has become slightly shorter. The doctor has suggested diagnostic tests for suspected osteoporosis. What is the most appropriate nursing intervention?",
         [
-          "Prepare the patient for a lumbar puncture",
-          "Prepare the patient for a bone density scan of the hips and spine",
-          "Prepare the patient for a colonoscopy",
-          "Prepare the patient for a pulmonary function test"
+          "Instruct the patient in the use of prescribed magnesium supplements",
+          "Have the patient sleep propped on two pillows",
+          "Prepare the patient for a CT scan of both hips",
+          "Instruct the patient in the use of vitamins"
         ],
-        1,
-        "Loss of height and kyphosis suggest osteoporosis with vertebral fractures; bone density imaging of hips and spine confirms it."
+        2,
+        "The doctor has ordered diagnostic tests for suspected osteoporosis, so the nurse prepares the patient for bone imaging of the hips (the exam key lists a CT scan)."
       ],
-      "keyIdea": "Height loss and a dowager's hump suggest osteoporosis; the nurse prepares the patient for bone density imaging, usually DXA of the hip and spine.",
+      "keyIdea": "Height loss and a dowager's hump suggest osteoporosis; the nurse prepares the patient for the ordered bone imaging rather than starting treatment teaching first.",
       "rationales": [
-        "Lumbar puncture checks cerebrospinal fluid and does not evaluate bone loss.",
-        "Loss of height and kyphosis suggest osteoporosis with vertebral fractures; bone density imaging of hips and spine confirms it.",
-        "A colonoscopy examines the colon and has no role in diagnosing bone loss.",
-        "Pulmonary function testing measures lung function, not bone mineral density."
+        "Teaching about supplements is a treatment step that comes after diagnosis, and magnesium is not the main therapy for osteoporosis.",
+        "Sleeping propped on pillows treats dyspnea or reflux, not a spinal deformity, and does not address the pending diagnostic tests.",
+        "The doctor has ordered diagnostic tests for suspected osteoporosis, so the nurse prepares the patient for bone imaging of the hips (the exam key lists a CT scan).",
+        "General vitamin teaching is supportive, but the question asks about the planned diagnostic tests."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 123",
+      "pdfSource": "SNLE 2026 recall patterns, item 123",
       "clinicalReferences": [
         {
           "label": "NHS: Osteoporosis diagnosis",
@@ -3943,24 +3943,24 @@
       "title": "Question 1811",
       "topic": "medical",
       "question": [
-        "A nurse monitors a 3-year-old after a craniotomy for signs of increased intracranial pressure. Which finding is an early sign?",
+        "A nurse is monitoring a 3-year-old child for signs and symptoms of increased intracranial pressure (ICP) after a craniotomy. The nurse plans to monitor for which early sign or symptom of increased ICP?",
         [
-          "Complaints of a frontal headache",
-          "Bradycardia with irregular breathing",
-          "Fixed and dilated pupils",
-          "Decorticate posturing"
+          "Excessive vomiting",
+          "Bulging anterior fontanel",
+          "Increasing head circumference",
+          "Complaints of a frontal headache"
         ],
-        0,
-        "A new headache, often frontal and worse on waking, is an early sign as pressure rises."
+        3,
+        "A new headache, often frontal and worse on waking, is an early sign in a child with closed sutures as pressure begins to rise."
       ],
-      "keyIdea": "Early signs of raised ICP in a child include headache, irritability and vomiting; bradycardia, irregular breathing and fixed pupils are late.",
+      "keyIdea": "In a child with closed sutures, an early sign of raised ICP is headache (with irritability and later vomiting); bradycardia, irregular breathing and fixed pupils are late.",
       "rationales": [
-        "A new headache, often frontal and worse on waking, is an early sign as pressure rises.",
-        "Bradycardia and irregular breathing (Cushing's response) are late signs.",
-        "Fixed, dilated pupils indicate brainstem compression and are a late sign.",
-        "Posturing indicates severe brain dysfunction and is a late finding."
+        "Vomiting occurs with raised ICP, but when it is excessive or projectile it reflects more advanced pressure than a new headache.",
+        "The anterior fontanel typically closes by about 12 to 18 months, so a 3-year-old cannot show a bulging fontanel.",
+        "Head circumference increases only while the sutures are open, so this sign applies to infants, not a 3-year-old.",
+        "A new headache, often frontal and worse on waking, is an early sign in a child with closed sutures as pressure begins to rise."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 124",
+      "pdfSource": "SNLE 2026 recall patterns, item 124",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Increased Intracranial Pressure",
@@ -3975,24 +3975,24 @@
       "title": "Question 1812",
       "topic": "medical",
       "question": [
-        "A 62-year-old man had an intracerebral hemorrhage 3 months ago. He now has acute stroke symptoms, and his brain CT shows no new bleeding. BP is 185/105 mmHg and he is on oxygen. Which medication should the nurse expect to be ordered?",
+        "A 62-year-old man with a history of intracerebral hemorrhage three months ago is referred to a primary health care center after developing acute stroke symptoms. His brain CT scan is normal. He is receiving oxygen by nasal cannula at 4 L/min. BP: 185/105 mmHg, HR: 82 beats/min, RR: 18 breaths/min, Temperature: 36.6 C, SpO2: 93%. Which of the following medications would be ordered first?",
         [
-          "Alteplase (tPA)",
-          "Heparin infusion",
+          "rtPA",
           "Aspirin",
-          "Sublingual nifedipine"
+          "Nicardipine",
+          "Dopamine"
         ],
-        2,
-        "With hemorrhage excluded on CT, aspirin is the antiplatelet given early after an ischemic stroke when thrombolysis is not possible."
+        1,
+        "With hemorrhage excluded on CT, aspirin is the early antiplatelet given for presumed ischemic stroke when thrombolysis is not possible."
       ],
       "keyIdea": "When thrombolysis is contraindicated (such as prior intracerebral hemorrhage) and CT excludes new bleeding, aspirin is the early antiplatelet treatment for ischemic stroke.",
       "rationales": [
-        "A previous intracerebral hemorrhage is a contraindication to thrombolysis.",
-        "Early anticoagulation after stroke increases bleeding risk and is not recommended in this case.",
-        "With hemorrhage excluded on CT, aspirin is the antiplatelet given early after an ischemic stroke when thrombolysis is not possible.",
-        "Rapid BP lowering with sublingual nifedipine can cause a harmful drop in cerebral perfusion."
+        "A prior intracerebral hemorrhage is a contraindication to thrombolysis (rtPA), so it is not ordered.",
+        "With hemorrhage excluded on CT, aspirin is the early antiplatelet given for presumed ischemic stroke when thrombolysis is not possible.",
+        "Nicardipine lowers blood pressure, but permissive hypertension is usually maintained early in ischemic stroke, and 185/105 mmHg does not call for urgent lowering here.",
+        "Dopamine is a vasopressor for shock and would raise BP in a patient who is already hypertensive."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 125",
+      "pdfSource": "SNLE 2026 recall patterns, item 125",
       "clinicalReferences": [
         {
           "label": "AHA/ASA: Guideline for early management of acute ischemic stroke",
@@ -4007,24 +4007,24 @@
       "title": "Question 1813",
       "topic": "medical",
       "question": [
-        "A patient in ICU is semiconscious, disoriented and vomiting, with a Glasgow Coma Scale score of 10. How often should the nurse assess the GCS?",
+        "A patient is admitted to the ICU. The patient is semiconscious, disoriented and vomiting, with a Glasgow Coma Scale (GCS) score of 10. How often should the nurse assess the GCS?",
         [
-          "Every 15 minutes for the next 24 hours",
-          "Every 4 hours",
-          "Every 8 hours",
-          "Every hour"
+          "Every 15 minutes",
+          "Every hour",
+          "Every 2 to 4 hours",
+          "Every shift"
         ],
-        3,
+        1,
         "Hourly neuro checks suit a patient with a reduced level of consciousness and vomiting who may deteriorate."
       ],
       "keyIdea": "A patient with a reduced GCS needs frequent neuro checks, commonly hourly, to detect deterioration early.",
       "rationales": [
-        "Every 15 minutes is for rapidly deteriorating or unstable patients, which this patient has not yet been described as.",
-        "Every 4 hours is too infrequent for a patient who may be worsening.",
-        "Every 8 hours would miss early deterioration.",
-        "Hourly neuro checks suit a patient with a reduced level of consciousness and vomiting who may deteriorate."
+        "Every 15 minutes is for a rapidly deteriorating or unstable patient (for example, after a GCS drop); this patient is not yet described as worsening.",
+        "Hourly neuro checks suit a patient with a reduced level of consciousness and vomiting who may deteriorate.",
+        "Every 2 to 4 hours is for a stable patient who has improved, for example GCS 15; it is too infrequent here.",
+        "Once per shift would miss early deterioration in an ICU patient with GCS 10."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 126",
+      "pdfSource": "SNLE 2026 recall patterns, item 126",
       "clinicalReferences": [
         {
           "label": "NICE CG176: Head injury assessment and early management",
@@ -4039,24 +4039,24 @@
       "title": "Question 1814",
       "topic": "medical",
       "question": [
-        "A patient has right-sided hemiparesis, weak speech and impaired communication. Which artery is most likely involved?",
+        "A patient has right-sided hemiparesis with weakness, weak speech, and impaired communication. Which area of the brain is most likely affected?",
         [
-          "Anterior cerebral artery",
-          "Middle cerebral artery",
-          "Posterior cerebral artery",
-          "Basilar artery"
+          "Basal ganglia",
+          "Brain stem",
+          "Middle cerebral artery disruption",
+          "Cerebellar stroke"
         ],
-        1,
-        "Left middle cerebral artery stroke causes right-sided weakness and aphasia."
+        2,
+        "Left middle cerebral artery disruption causes right-sided weakness with aphasia, matching this presentation."
       ],
       "keyIdea": "Contralateral weakness with aphasia points to a middle cerebral artery stroke in the dominant (usually left) hemisphere.",
       "rationales": [
-        "Anterior cerebral artery stroke mainly causes leg weakness and personality or judgment changes.",
-        "Left middle cerebral artery stroke causes right-sided weakness and aphasia.",
-        "Posterior cerebral artery stroke mainly causes visual field loss.",
-        "Basilar artery stroke causes brainstem signs such as vertigo, double vision and decreased consciousness."
+        "Basal ganglia problems cause movement disorders such as tremor, rigidity or involuntary movements rather than hemiparesis with aphasia.",
+        "Brain stem stroke causes cranial nerve deficits, vertigo, double vision and decreased consciousness rather than aphasia with hemiparesis.",
+        "Left middle cerebral artery disruption causes right-sided weakness with aphasia, matching this presentation.",
+        "Cerebellar stroke causes ataxia, vertigo, nausea and loss of coordination, not hemiparesis and aphasia."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 127",
+      "pdfSource": "SNLE 2026 recall patterns, item 127",
       "clinicalReferences": [
         {
           "label": "NHS: Stroke symptoms",
@@ -4071,24 +4071,24 @@
       "title": "Question 1815",
       "topic": "medical",
       "question": [
-        "A patient who has had a stroke has right-sided weakness affecting the shoulder, pelvis and knee. Which mobility level is appropriate?",
+        "A patient who has had a stroke has weakness on the right side of the body affecting the shoulder, pelvis, and knee. Which of the following mobility options would be appropriate for the patient?",
         [
-          "Dependent ambulation with assistance from staff",
-          "Independent walking without any aids",
-          "Walking alone with a cane",
-          "Strict bed rest with no mobilization"
+          "Dependent ambulation with assistance",
+          "Independent wheelchair use",
+          "Independent ambulation for short distances with an assistive device",
+          "Bed rest with passive range of motion only"
         ],
         0,
-        "With weakness of the shoulder, pelvis and knee, the patient needs staff help and support to walk safely."
+        "With weakness of the shoulder, pelvis and knee, the patient needs hands-on staff help to walk safely while still being mobilized early."
       ],
       "keyIdea": "After a stroke with significant weakness, encourage early mobilization with hands-on assistance rather than independence or prolonged bed rest.",
       "rationales": [
-        "With weakness of the shoulder, pelvis and knee, the patient needs staff help and support to walk safely.",
-        "Independent walking is unsafe with this degree of weakness and risks falls.",
-        "A cane alone gives too little support when the knee and pelvis are weak.",
-        "Prolonged bed rest causes complications and delays recovery; early mobilization is encouraged."
+        "With weakness of the shoulder, pelvis and knee, the patient needs hands-on staff help to walk safely while still being mobilized early.",
+        "Independent wheelchair use is hard with a weak right shoulder and is not the best mobility level at this stage.",
+        "Walking alone with a device is unsafe when the pelvis and knee are weak, because the device gives too little support and risks falls.",
+        "Strict bed rest with passive movement only causes complications such as contractures, DVT and pressure injury and delays recovery."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 128",
+      "pdfSource": "SNLE 2026 recall patterns, item 128",
       "clinicalReferences": [
         {
           "label": "NICE NG236: Stroke rehabilitation",
@@ -4103,24 +4103,24 @@
       "title": "Question 1816",
       "topic": "medical",
       "question": [
-        "A client who sustained a mild head injury in a vehicle accident is disoriented, cannot recall recent events and talks about the weather when asked for details. No signs of rising intracranial pressure are present. Which additional finding is most likely?",
+        "The nurse is caring for a client who sustained a mild head injury in a vehicle accident. At a follow-up visit the client appears disoriented and cannot remember recent events. When asked for details, the client talks about the weather. There are no signs of rising intracranial pressure. Which of the following is the most likely additional clinical finding?",
         [
-          "Bradycardia with widening pulse pressure",
-          "Fixed, dilated pupils",
+          "Dryness of the face",
           "Increase in heart rate",
-          "Cheyne-Stokes respirations"
+          "Constriction of pupils",
+          "Decrease in blood pressure"
         ],
-        2,
-        "Autonomic changes after head injury, along with anxiety and pain, commonly raise the heart rate in mild injury with confusion."
+        1,
+        "Sympathetic activation, pain and anxiety after a mild head injury with confusion commonly raise the heart rate."
       ],
-      "keyIdea": "After mild head injury, confusion and amnesia often come with a raised heart rate; slowing heart rate and irregular breathing are late signs of rising ICP.",
+      "keyIdea": "After mild head injury, confusion and amnesia often come with a raised heart rate; slowing heart rate and a rising blood pressure are late signs of rising ICP.",
       "rationales": [
-        "Bradycardia with widened pulse pressure is Cushing's response, which occurs with rising ICP rather than mild injury.",
-        "Fixed dilated pupils are a late sign of brainstem herniation.",
-        "Autonomic changes after head injury, along with anxiety and pain, commonly raise the heart rate in mild injury with confusion.",
-        "Cheyne-Stokes breathing is a late sign of severe brain dysfunction."
+        "Facial dryness is not a feature of head injury; if anything the face may be pale or sweaty from sympathetic activity.",
+        "Sympathetic activation, pain and anxiety after a mild head injury with confusion commonly raise the heart rate.",
+        "Pupillary constriction is not expected; changes such as dilation or unequal pupils would indicate more serious injury.",
+        "A drop in blood pressure is not typical; with rising ICP the pressure rises (Cushing's response), and hypotension suggests other bleeding."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 129",
+      "pdfSource": "SNLE 2026 recall patterns, item 129",
       "clinicalReferences": [
         {
           "label": "NHS: Head injury and concussion",
@@ -4135,24 +4135,24 @@
       "title": "Question 1817",
       "topic": "maternity",
       "question": [
-        "A woman delivers at 40 weeks of gestation. What square window (wrist flexion) angle should the nurse expect in the newborn?",
+        "A woman delivers at 40 weeks of gestation. What is the expected square window sign angle in the newborn?",
         [
-          "90 degrees",
-          "60 degrees",
+          "0 degrees",
           "45 degrees",
-          "0 degrees"
+          "60 degrees",
+          "90 degrees"
         ],
-        3,
-        "A term infant has full flexion, so the hand lies flat against the forearm at 0 degrees."
+        0,
+        "A term infant has full wrist flexion, so the hand lies flat against the forearm at 0 degrees."
       ],
       "keyIdea": "In the Ballard score, the square window angle decreases with maturity; a term newborn has an angle of 0 degrees.",
       "rationales": [
-        "90 degrees is seen in very premature infants with poor wrist flexibility.",
-        "60 degrees suggests an earlier gestation, around 28 to 32 weeks.",
+        "A term infant has full wrist flexion, so the hand lies flat against the forearm at 0 degrees.",
         "45 degrees suggests a preterm infant, around 34 to 36 weeks.",
-        "A term infant has full flexion, so the hand lies flat against the forearm at 0 degrees."
+        "60 degrees suggests an earlier gestation, around 28 to 32 weeks.",
+        "90 degrees is seen in very premature infants with poor wrist flexibility."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 130",
+      "pdfSource": "SNLE 2026 recall patterns, item 130",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Ballard Score",
@@ -4167,24 +4167,24 @@
       "title": "Question 1818",
       "topic": "maternity",
       "question": [
-        "At which gestational age does fetal surfactant production usually reach maturity?",
+        "Fetal surfactant production usually reaches maturity at which gestational age?",
         [
-          "24 to 26 weeks",
-          "35 to 36 weeks",
-          "28 to 30 weeks",
-          "20 to 22 weeks"
+          "26–28 weeks",
+          "30–32 weeks",
+          "35–36 weeks",
+          "38–40 weeks"
         ],
-        1,
-        "Surfactant is generally mature around 35 to 36 weeks, shown by an L/S ratio of about 2:1."
+        2,
+        "Surfactant production is generally mature around 35 to 36 weeks, shown by an L/S ratio of about 2:1."
       ],
       "keyIdea": "Surfactant is usually mature by about 35 to 36 weeks; earlier births carry a higher risk of respiratory distress syndrome.",
       "rationales": [
-        "At 24 to 26 weeks surfactant production only begins and is inadequate, so respiratory distress is likely.",
-        "Surfactant is generally mature around 35 to 36 weeks, shown by an L/S ratio of about 2:1.",
-        "At 28 to 30 weeks production is still immature and infants often need support.",
-        "At 20 to 22 weeks the lungs have not developed alveoli capable of making surfactant."
+        "At 26 to 28 weeks surfactant production is only beginning and is inadequate, so respiratory distress is likely.",
+        "At 30 to 32 weeks production is still immature, and infants often need respiratory support or antenatal steroids.",
+        "Surfactant production is generally mature around 35 to 36 weeks, shown by an L/S ratio of about 2:1.",
+        "38 to 40 weeks is full term; surfactant is already mature well before this, so it is not the age at which maturity is reached."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 131",
+      "pdfSource": "SNLE 2026 recall patterns, item 131",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Neonatal Respiratory Distress Syndrome",
@@ -4199,24 +4199,24 @@
       "title": "Question 1819",
       "topic": "maternity",
       "question": [
-        "When does late-onset breast milk jaundice typically develop in a healthy breastfed newborn?",
+        "When can late-onset breast milk jaundice develop in a healthy breastfed newborn?",
         [
-          "Between 2 and 4 weeks of age",
-          "Within the first 24 hours of life",
-          "On the first day after cord clamping",
-          "After 3 months of age"
+          "2–4 weeks",
+          "4–7 weeks",
+          "After one month",
+          "After 3 months"
         ],
         0,
-        "Breast milk jaundice appears after the first week, usually peaks around 2 weeks and can last into weeks 2 to 4 or longer."
+        "Breast milk jaundice appears after the first week, usually peaks around 2 weeks and is typically seen in weeks 2 to 4."
       ],
       "keyIdea": "Breast milk jaundice is a late-onset, benign jaundice in a thriving infant, seen from the end of the first week and lasting weeks.",
       "rationales": [
-        "Breast milk jaundice appears after the first week, usually peaks around 2 weeks and can last into weeks 2 to 4 or longer.",
-        "Jaundice in the first 24 hours is pathological, such as from hemolytic disease, and is not breast milk jaundice.",
-        "Jaundice around birth day one is also pathological and needs urgent evaluation.",
+        "Breast milk jaundice appears after the first week, usually peaks around 2 weeks and is typically seen in weeks 2 to 4.",
+        "Persistent jaundice at 4 to 7 weeks is not typical of benign breast milk jaundice and should prompt evaluation for other causes.",
+        "Jaundice first appearing after one month is not breast milk jaundice and needs investigation (for example, cholestasis or thyroid disease).",
         "Jaundice at 3 months is not typical of breast milk jaundice and needs investigation."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 132",
+      "pdfSource": "SNLE 2026 recall patterns, item 132",
       "clinicalReferences": [
         {
           "label": "NICE CG98: Jaundice in newborn babies under 28 days",
@@ -4231,24 +4231,24 @@
       "title": "Question 1820",
       "topic": "maternity",
       "question": [
-        "A mother brings her baby to the emergency department. The baby's skin and sclera look yellow. What is the nurse's first action?",
+        "A mother brings her baby to the emergency department. The baby has a white-yellow discoloration of the skin and sclera. What is the nurse's first action?",
         [
-          "Place the baby under phototherapy immediately",
-          "Give the baby water between feeds",
+          "Assess unconjugated bilirubin",
           "Ask about the mode of delivery and the birth history",
-          "Advise the mother to expose the baby to sunlight"
+          "Place the baby under phototherapy lights immediately",
+          "Advise the mother to stop breastfeeding"
         ],
-        2,
-        "The birth history, age, feeding and risks such as blood group incompatibility guide how urgent the jaundice is."
+        1,
+        "The birth history, age, feeding and risks such as blood group incompatibility guide how urgent the jaundice is, so this comes first."
       ],
       "keyIdea": "Before treating jaundice, collect the history (age, delivery, feeding, blood groups) to judge urgency; then measure bilirubin as ordered.",
       "rationales": [
-        "Phototherapy depends on bilirubin level and age, which are not yet known.",
-        "Water does not lower bilirubin and can reduce milk intake.",
-        "The birth history, age, feeding and risks such as blood group incompatibility guide how urgent the jaundice is.",
-        "Sunlight is not a safe or reliable treatment and can cause sunburn or hide worsening."
+        "Measuring bilirubin is needed, but the history (age, delivery, feeding, blood groups) is gathered first to judge how urgent it is and what to order.",
+        "The birth history, age, feeding and risks such as blood group incompatibility guide how urgent the jaundice is, so this comes first.",
+        "Phototherapy depends on the bilirubin level and the baby's age, which are not yet known.",
+        "Stopping breastfeeding is not justified and can worsen intake and dehydration; feeding is usually encouraged."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 133",
+      "pdfSource": "SNLE 2026 recall patterns, item 133",
       "clinicalReferences": [
         {
           "label": "NICE CG98: Jaundice in newborn babies under 28 days",
@@ -4263,24 +4263,24 @@
       "title": "Question 1821",
       "topic": "maternity",
       "question": [
-        "A new mother asks why her baby only takes small amounts at feeds on the first day. About how much can the stomach of a healthy term newborn hold on day 1?",
+        "What is the approximate stomach capacity, in mL, of a healthy term newborn on the first day of life?",
         [
-          "About 20 mL",
-          "About 6 mL",
-          "About 30 mL",
-          "About 60 mL"
+          "6 mL",
+          "12 mL",
+          "14 mL",
+          "27 mL"
         ],
-        1,
-        "On day 1 the newborn stomach is very small, about 5 to 7 mL (roughly a marble or cherry), which matches the small amount of colostrum."
+        0,
+        "Correct: on day 1 the stomach holds only about 5-7 mL (the size of a marble or cherry), so small, frequent colostrum feeds are normal."
       ],
       "keyIdea": "Newborn stomach capacity is about 5-7 mL on day 1 and grows quickly, so frequent small feeds of colostrum are normal and enough.",
       "rationales": [
-        "20 mL is closer to the capacity reached around day 3, not the first day.",
-        "On day 1 the newborn stomach is very small, about 5 to 7 mL (roughly a marble or cherry), which matches the small amount of colostrum.",
-        "30 mL is about the capacity at the end of the first week, far above day-1 size.",
-        "60 mL is closer to the capacity of a baby around 2 weeks of age, not a newborn on day 1."
+        "Correct: on day 1 the stomach holds only about 5-7 mL (the size of a marble or cherry), so small, frequent colostrum feeds are normal.",
+        "Too large for day 1; this volume is not reached until after the first couple of days.",
+        "Still about double the day-1 capacity; the stomach reaches roughly this size only as it stretches over the next days.",
+        "This matches roughly day 3 (about 22-27 mL), not the first day."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 134",
+      "pdfSource": "SNLE 2026 recall patterns, item 134",
       "clinicalReferences": [
         {
           "label": "WHO: Breastfeeding",
@@ -4295,24 +4295,24 @@
       "title": "Question 1822",
       "topic": "maternity",
       "question": [
-        "A term newborn born through meconium-stained fluid is gasping and has secretions obstructing the airway. Which action should the nurse take first?",
+        "A term neonate born through meconium-stained fluid has meconium aspiration, with secretions obstructing the airway. Which action should the nurse take first?",
         [
-          "Give oxygen by a face mask at once",
+          "Give oxygen",
+          "Suction the mouth and nose",
           "Start chest compressions",
-          "Place the newborn under the radiant warmer and stop suctioning",
-          "Suction the mouth and then the nose"
+          "Administer IV antibiotics"
         ],
-        3,
-        "Clearing the airway comes first: gently suction the mouth, then the nose, to remove the obstructing meconium and secretions so ventilation can work."
+        1,
+        "Correct: clearing the obstructing secretions from the mouth, then the nose, opens the airway before any other support."
       ],
       "keyIdea": "In a newborn with an obstructed airway from meconium, clear the mouth and nose by suction first (mouth before nose), then support breathing as needed.",
       "rationales": [
-        "Oxygen will not reach the lungs effectively while meconium and secretions are blocking the airway; the airway must be cleared first.",
-        "Compressions are for a heart rate below 60 despite effective ventilation; this baby needs an airway cleared first, not compressions.",
-        "Warmth is needed, but stopping suction leaves the obstructing material in place, so breathing stays compromised.",
-        "Clearing the airway comes first: gently suction the mouth, then the nose, to remove the obstructing meconium and secretions so ventilation can work."
+        "Oxygen will not reach the lungs effectively while meconium and secretions block the airway; the airway must be cleared first.",
+        "Correct: clearing the obstructing secretions from the mouth, then the nose, opens the airway before any other support.",
+        "Compressions are only for a heart rate below 60 bpm despite effective ventilation; the airway is not yet clear.",
+        "Antibiotics may be ordered later for possible infection but do not relieve the immediate airway obstruction."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 135",
+      "pdfSource": "SNLE 2026 recall patterns, item 135",
       "clinicalReferences": [
         {
           "label": "AAP: Neonatal Resuscitation Program",
@@ -4327,24 +4327,24 @@
       "title": "Question 1823",
       "topic": "maternity",
       "question": [
-        "The nurse needs to check the temperature of a healthy newborn on the postpartum unit. Which method is preferred for routine measurement?",
+        "Which is the preferred method for routinely taking a newborn's temperature?",
         [
-          "Rectal",
           "Tympanic",
-          "Temporal artery scan",
-          "Axillary"
+          "Axillary",
+          "Oral",
+          "Rectal"
         ],
-        3,
-        "Axillary measurement is safe, non-invasive and accurate enough for routine newborn screening of temperature."
+        1,
+        "Correct: the axillary route is safe, non-invasive and recommended for routine newborn temperatures."
       ],
       "keyIdea": "Use the axillary route for routine newborn temperatures; avoid the rectal route because of the risk of injury.",
       "rationales": [
-        "Rectal measurement risks rectal perforation and is not used routinely in newborns.",
-        "Tympanic readings are unreliable in newborns because the ear canal is small and may hold fluid or vernix.",
-        "Temporal artery scanners are not the standard routine method for newborns and can be inaccurate with a swaddled or cool head.",
-        "Axillary measurement is safe, non-invasive and accurate enough for routine newborn screening of temperature."
+        "Tympanic thermometers are unreliable in newborns because the ear canal is tiny and narrow.",
+        "Correct: the axillary route is safe, non-invasive and recommended for routine newborn temperatures.",
+        "A newborn cannot hold a thermometer under the tongue, so oral readings are not possible or safe.",
+        "The rectal route risks rectal perforation and is avoided for routine checks."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 136",
+      "pdfSource": "SNLE 2026 recall patterns, item 136",
       "clinicalReferences": [
         {
           "label": "AAP HealthyChildren: Fever and temperature in infants",
@@ -4359,24 +4359,24 @@
       "title": "Question 1824",
       "topic": "medical",
       "question": [
-        "A client with sickle cell disease is admitted in vaso-occlusive crisis with severe pain. Along with pain relief, which intervention should the nurse prepare for as a priority?",
+        "A nurse admits a client in sickle cell crisis. Besides analgesia, which intervention should the nurse prepare for as a priority to reduce further sickling and vessel occlusion?",
         [
-          "Restricting fluids to reduce swelling",
+          "Pain management with an opioid",
           "Intravenous fluid therapy",
-          "Applying cold packs to painful areas",
-          "Routine blood transfusion for every crisis"
+          "Oxygen administration",
+          "Blood transfusion"
         ],
         1,
-        "IV fluids hydrate the client, lower blood viscosity and reduce further sickling, so they are a priority along with analgesia and oxygen if needed."
+        "Correct: IV fluids correct dehydration, lower blood viscosity and reduce further sickling and occlusion."
       ],
       "keyIdea": "In sickle cell crisis, hydration, pain control and oxygenation if hypoxic are the core priorities; dehydration worsens sickling.",
       "rationales": [
-        "Restricting fluids thickens the blood and promotes more sickling and occlusion.",
-        "IV fluids hydrate the client, lower blood viscosity and reduce further sickling, so they are a priority along with analgesia and oxygen if needed.",
-        "Cold can cause vasoconstriction and worsen sickling; warmth is usually used instead.",
-        "Transfusion is reserved for severe complications such as acute chest syndrome or stroke, not every crisis."
+        "Opioid analgesia is essential and urgent in a crisis, but it relieves pain without treating the dehydration that drives more sickling.",
+        "Correct: IV fluids correct dehydration, lower blood viscosity and reduce further sickling and occlusion.",
+        "Oxygen helps only if the client is hypoxic; it is not the main priority for every crisis.",
+        "Transfusion is reserved for severe complications such as acute chest syndrome, stroke or severe anemia, not routine crises."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 137",
+      "pdfSource": "SNLE 2026 recall patterns, item 137",
       "clinicalReferences": [
         {
           "label": "NHLBI: Sickle Cell Disease",
@@ -4391,24 +4391,24 @@
       "title": "Question 1825",
       "topic": "medical",
       "question": [
-        "A patient comes to the emergency department after multiple bee stings with hives and itching. Which type of white blood cell is most likely to be elevated?",
+        "After a bee sting with an allergic reaction (hives, itching), which type of white blood cell is most likely to be elevated?",
         [
-          "Neutrophils",
-          "Lymphocytes",
           "Eosinophils",
-          "Monocytes"
+          "Basophils",
+          "Monocytes",
+          "Neutrophils"
         ],
-        2,
-        "Eosinophils increase in allergic reactions and parasitic infections, so they are the expected rise after a bee sting."
+        0,
+        "Correct: eosinophils rise in allergic reactions and parasitic infections."
       ],
       "keyIdea": "Eosinophils are the white cells that rise in allergic reactions and parasitic infections.",
       "rationales": [
-        "Neutrophils rise mainly with bacterial infection and acute inflammation.",
-        "Lymphocytes rise typically with viral infections and some leukemias.",
-        "Eosinophils increase in allergic reactions and parasitic infections, so they are the expected rise after a bee sting.",
-        "Monocytes rise in chronic infections such as tuberculosis, not in a typical acute allergic response."
+        "Correct: eosinophils rise in allergic reactions and parasitic infections.",
+        "Basophils release histamine in allergy and may rise slightly, but eosinophilia is the classic expected finding.",
+        "Monocytes increase in chronic infections and inflammatory states, not acute allergy.",
+        "Neutrophils rise mainly in acute bacterial infection and tissue injury."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 138",
+      "pdfSource": "SNLE 2026 recall patterns, item 138",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Complete Blood Count (CBC)",
@@ -4423,24 +4423,24 @@
       "title": "Question 1826",
       "topic": "medical",
       "question": [
-        "A patient with anemia reports tiredness and mild shortness of breath on exertion. Which nursing intervention is most appropriate?",
+        "A nurse is caring for a patient with anemia who has fatigue and shortness of breath on exertion. Which intervention is important?",
         [
-          "Encourage vigorous exercise to build stamina",
-          "Restrict fluids to lower the workload on the heart",
-          "Encourage adequate hydration and monitor the patient's vital signs and oxygenation",
-          "Leave the patient alone and check only once per shift"
+          "Encourage adequate hydration and monitor the patient's condition",
+          "Restrict all fluids",
+          "Encourage strenuous exercise",
+          "Avoid monitoring vital signs"
         ],
-        2,
-        "Adequate hydration supports circulation, and close monitoring catches worsening hypoxia, tachycardia or bleeding early."
+        0,
+        "Correct: adequate hydration supports circulation and close monitoring of vital signs and oxygenation detects worsening."
       ],
       "keyIdea": "Care for anemia balances rest with oxygen demand, supports hydration and monitors vital signs and oxygenation closely.",
       "rationales": [
-        "Vigorous exercise raises oxygen demand that the anemic patient cannot meet, worsening fatigue and dyspnea.",
-        "Restricting fluids is not indicated and can reduce circulating volume and perfusion in an anemic patient.",
-        "Adequate hydration supports circulation, and close monitoring catches worsening hypoxia, tachycardia or bleeding early.",
-        "Infrequent checks risk missing deterioration; anemic patients need regular monitoring along with rest periods."
+        "Correct: adequate hydration supports circulation and close monitoring of vital signs and oxygenation detects worsening.",
+        "Restricting all fluids lowers blood volume and perfusion; fluids are limited only for specific conditions such as heart failure.",
+        "Strenuous exercise raises oxygen demand in blood that already carries too little oxygen, worsening fatigue and breathlessness.",
+        "Vital signs must be monitored because tachycardia and hypotension can signal worsening anemia or bleeding."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 139",
+      "pdfSource": "SNLE 2026 recall patterns, item 139",
       "clinicalReferences": [
         {
           "label": "NHLBI: Anemia",
@@ -4455,24 +4455,24 @@
       "title": "Question 1827",
       "topic": "medical",
       "question": [
-        "A woman asks the nurse about long-term risks of combined oral contraceptive pills. Use of these pills is associated with a slightly increased risk of which cancer?",
+        "Oral contraceptive use is most classically associated with an increased risk of which cancer?",
         [
-          "Breast cancer",
+          "Cervical cancer",
           "Ovarian cancer",
-          "Endometrial cancer",
-          "Colorectal cancer"
+          "Skin cancer",
+          "Breast cancer"
         ],
-        0,
-        "Combined oral contraceptives are associated with a small increase in breast cancer risk, which falls after stopping the pill."
+        3,
+        "Correct: combined pills are associated with a small increase in breast cancer risk, which falls after stopping."
       ],
       "keyIdea": "Combined oral contraceptives slightly raise breast cancer risk but reduce ovarian and endometrial cancer risk.",
       "rationales": [
-        "Combined oral contraceptives are associated with a small increase in breast cancer risk, which falls after stopping the pill.",
-        "Oral contraceptives actually lower the risk of ovarian cancer.",
-        "Oral contraceptives actually lower the risk of endometrial cancer.",
-        "Oral contraceptives are linked with a lower, not higher, risk of colorectal cancer."
+        "Long-term use (5 years or more) is linked to a modest rise in cervical cancer, but this is mainly through persistent HPV and is not the classic answer.",
+        "Oral contraceptives lower, not raise, ovarian cancer risk.",
+        "Oral contraceptives are not associated with skin cancer risk.",
+        "Correct: combined pills are associated with a small increase in breast cancer risk, which falls after stopping."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 140",
+      "pdfSource": "SNLE 2026 recall patterns, item 140",
       "clinicalReferences": [
         {
           "label": "NCI: Oral Contraceptives and Cancer Risk",
@@ -4487,24 +4487,24 @@
       "title": "Question 1828",
       "topic": "medical",
       "question": [
-        "A 25-year-old woman with a family history of breast cancer asks when to do breast self-examination (BSE) if she still has regular periods. What is the best time?",
+        "A 25-year-old woman has a family history of breast cancer. The nurse reviews breast self-examination (BSE) with her with her. When is the best time to perform it?",
         [
-          "During her period",
-          "Just before her period starts",
-          "3 to 7 days after the start of her period",
-          "Around the day of ovulation"
+          "A few days before her period",
+          "During her menstrual period",
+          "On the last day of menstrual flow",
+          "3-7 days after the beginning of her period"
         ],
-        2,
-        "Three to seven days after the period begins, hormone effects are lowest, so the breasts are least tender and easiest to examine."
+        3,
+        "Correct: 3-7 days after the period starts, hormone effects are lowest and the breasts are least swollen."
       ],
       "keyIdea": "Examine the breasts when they are least swollen: about 3-7 days after the period starts, or on a fixed day each month after menopause.",
       "rationales": [
-        "During menstruation the breasts are often swollen and tender, which makes changes harder to detect.",
-        "Just before the period hormones cause breast fullness and lumpiness, which can be confused with abnormal findings.",
-        "Three to seven days after the period begins, hormone effects are lowest, so the breasts are least tender and easiest to examine.",
-        "Around ovulation the breasts may begin to swell under hormone influence, so this is not the ideal time."
+        "Breasts are most swollen and tender just before menstruation, so lumps are harder to assess.",
+        "Hormonal swelling and tenderness are present during menses, making the exam less reliable.",
+        "The last day of flow may still fall before the breasts have settled and the timing varies between women.",
+        "Correct: 3-7 days after the period starts, hormone effects are lowest and the breasts are least swollen."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 141",
+      "pdfSource": "SNLE 2026 recall patterns, item 141",
       "clinicalReferences": [
         {
           "label": "American Cancer Society: Breast Cancer",
@@ -4519,24 +4519,24 @@
       "title": "Question 1829",
       "topic": "pediatric",
       "question": [
-        "Parents of a healthy newborn with a unilateral cleft lip ask when the lip will be surgically repaired. At what age is repair usually done?",
+        "At what age is cleft lip usually repaired?",
         [
-          "Within the first week of life",
-          "2 to 3 months",
-          "At 12 months",
-          "At 5 years"
+          "1-2 months",
+          "2-3 months",
+          "3-4 months",
+          "4-6 months"
         ],
         1,
-        "Cleft lip is usually repaired at about 2 to 3 months once the infant is feeding and growing well and is safe for anesthesia."
+        "Correct: the lip is usually repaired at about 2-3 months, often following the 'rule of 10s' (about 10 weeks, 10 lb, Hb 10 g/dL)."
       ],
       "keyIdea": "Cleft lip is usually repaired at about 2-3 months; cleft palate is repaired later, often around 6-12 months.",
       "rationales": [
-        "The first week is too early; the infant must be stable and gaining weight before anesthesia.",
-        "Cleft lip is usually repaired at about 2 to 3 months once the infant is feeding and growing well and is safe for anesthesia.",
-        "At 12 months is more typical for cleft palate repair, not the lip.",
-        "Waiting until 5 years would delay feeding, bonding and speech development and is not standard."
+        "Too early; the infant is usually not yet stable enough or large enough for repair.",
+        "Correct: the lip is usually repaired at about 2-3 months, often following the 'rule of 10s' (about 10 weeks, 10 lb, Hb 10 g/dL).",
+        "Later than the usual timing, although repair may be delayed if the infant is unwell or underweight.",
+        "This is too late for the lip; it is nearer the timing for starting palate planning."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 142",
+      "pdfSource": "SNLE 2026 recall patterns, item 142",
       "clinicalReferences": [
         {
           "label": "NHS: Cleft lip and palate",
@@ -4551,24 +4551,24 @@
       "title": "Question 1830",
       "topic": "pediatric",
       "question": [
-        "A nurse is caring for an infant immediately after cleft lip repair. Which position and measure best protect the suture line?",
+        "A nurse is caring for an infant immediately after surgical repair of a cleft lip. Which positioning is most appropriate to protect the suture line?",
         [
-          "Prone, with the face pressed on the mattress",
-          "Side-lying on the repaired side",
-          "Supine or in an infant seat, with elbow restraints",
-          "Any position, with mittens only"
+          "Prone position",
+          "Side-lying position with the face turned toward the mattress",
+          "Supine, on the back, with elbow restraints to prevent the infant from touching the site",
+          "Trendelenburg position"
         ],
         2,
-        "Supine or in an infant seat keeps pressure off the lip, and elbow restraints stop the infant from touching or rubbing the repair."
+        "Correct: lying on the back keeps pressure off the repair, and elbow restraints stop hands and objects reaching the suture line."
       ],
       "keyIdea": "After cleft lip repair, keep the infant supine or semi-upright and use elbow restraints to protect the suture line.",
       "rationales": [
-        "Prone with the face against the mattress rubs and presses on the suture line and can disrupt it.",
-        "Lying on the repaired side puts pressure on the incision and risks rubbing it on the bedding.",
-        "Supine or in an infant seat keeps pressure off the lip, and elbow restraints stop the infant from touching or rubbing the repair.",
-        "Position does matter, and mittens do not stop an infant from rubbing the lip with the wrist or arm."
+        "Prone lets the face rub on the mattress and can damage the suture line.",
+        "Turning the face toward the mattress presses and rubs the incision and raises the risk of rubbing and bleeding.",
+        "Correct: lying on the back keeps pressure off the repair, and elbow restraints stop hands and objects reaching the suture line.",
+        "Trendelenburg increases pressure and bleeding in the head and face and adds aspiration risk."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 143",
+      "pdfSource": "SNLE 2026 recall patterns, item 143",
       "clinicalReferences": [
         {
           "label": "NHS: Cleft lip and palate",
@@ -4583,24 +4583,24 @@
       "title": "Question 1831",
       "topic": "pediatric",
       "question": [
-        "A mother's son has a gastrostomy tube placed several weeks ago. How should the nurse teach her to respond if the tube falls out?",
+        "A mother has a son with a recently placed gastric tube (gastrostomy). How should the nurse teach the mother to respond if the tube falls out?",
         [
-          "Wait until the next clinic visit",
-          "Push the tube back in with water-based lubricant",
           "Come to the emergency department immediately",
-          "Leave the stoma open and give the next feed by mouth"
+          "Cover the site with a dressing",
+          "Clean the area with water and soap",
+          "Reinsert the tube herself"
         ],
-        2,
-        "The stoma can narrow within a few hours, so the child needs prompt replacement by trained staff, usually in the emergency department."
+        0,
+        "Correct: the tract can start to close within an hour or two, so the child needs urgent replacement by trained staff."
       ],
       "keyIdea": "A dislodged gastrostomy tube is time-sensitive: cover the stoma and go to the emergency department right away so the tract does not close.",
       "rationales": [
-        "Waiting is unsafe because the stoma can begin to close within hours, making replacement difficult.",
-        "Parents should not force a tube back in unless trained; false passage into the abdomen can cause peritonitis.",
-        "The stoma can narrow within a few hours, so the child needs prompt replacement by trained staff, usually in the emergency department.",
-        "Feeds by mouth may not be safe for the child, and leaving the stoma uncovered delays replacement and risks leakage of stomach contents."
+        "Correct: the tract can start to close within an hour or two, so the child needs urgent replacement by trained staff.",
+        "Covering the stoma is reasonable first aid, but it does not replace the tube and is not enough on its own.",
+        "Cleaning the skin does not address the lost tube or the closing tract.",
+        "Home reinsertion by a parent can place the tube in the abdominal cavity and cause peritonitis unless the tract is mature and she was specifically trained."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 144",
+      "pdfSource": "SNLE 2026 recall patterns, item 144",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Tube feeding",
@@ -4615,24 +4615,24 @@
       "title": "Question 1832",
       "topic": "pediatric",
       "question": [
-        "A child with Hirschsprung disease is being prepared for surgery. Which preoperative measure does the nurse expect?",
+        "A child with Hirschsprung disease is being prepared for surgery. What should be done before the operation?",
         [
-          "Tap water enemas",
-          "Soapsuds enemas daily",
-          "Isotonic normal saline enemas",
-          "Strong laxatives by mouth"
+          "Tap water enema",
+          "Isotonic normal saline enema",
+          "Oral laxatives",
+          "Soapsuds enema"
         ],
-        2,
-        "Isotonic normal saline enemas clear stool from the bowel without upsetting fluid and electrolyte balance."
+        1,
+        "Correct: isotonic saline cleans the bowel without shifting fluid or electrolytes."
       ],
       "keyIdea": "Use only isotonic normal saline for enemas in Hirschsprung disease; hypotonic fluids can cause water intoxication.",
       "rationales": [
-        "Tap water is hypotonic and can be absorbed, causing water intoxication and electrolyte imbalance in a child.",
-        "Soapsuds can irritate the already inflamed bowel and are not recommended in children.",
-        "Isotonic normal saline enemas clear stool from the bowel without upsetting fluid and electrolyte balance.",
-        "Oral stimulant laxatives can cause cramping and perforation risk above the aganglionic segment, and bowel obstruction makes them unsafe."
+        "Tap water is hypotonic and can be absorbed, causing water intoxication and hyponatremia in a small child.",
+        "Correct: isotonic saline cleans the bowel without shifting fluid or electrolytes.",
+        "Oral laxatives are ineffective in the aganglionic segment and may worsen obstruction and distension.",
+        "Soapsuds can irritate and damage the bowel mucosa and are not recommended in children."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 145",
+      "pdfSource": "SNLE 2026 recall patterns, item 145",
       "clinicalReferences": [
         {
           "label": "NIDDK: Hirschsprung Disease",
@@ -4647,24 +4647,24 @@
       "title": "Question 1833",
       "topic": "pediatric",
       "question": [
-        "An infant with a cleft lip is waiting for surgical repair. Which nursing action best helps prevent aspiration and respiratory infection before the operation?",
+        "An infant with a cleft lip is awaiting surgical repair. Which nursing action helps keep the airway clear and prevent infection before the operation?",
         [
-          "Apply antibiotic ointment to the cleft",
-          "Gently suction the mouth when secretions pool",
-          "Feed lying flat to reduce effort",
-          "Place a pacifier in the mouth between feeds"
+          "Avoid the prone position",
+          "Suction the mouth",
+          "Nasopharyngeal suction",
+          "Keep the infant in the prone position"
         ],
         1,
-        "Clearing pooled secretions with gentle suction keeps the airway open and lowers the risk of aspiration and chest infection."
+        "Correct: gently suctioning the mouth clears pooled secretions and reduces aspiration and respiratory infection."
       ],
       "keyIdea": "Before repair, keep the airway clear by gentle mouth suction as needed and feed the infant upright to reduce aspiration and infection risk.",
       "rationales": [
-        "Ointment on the cleft does not prevent respiratory infection and may irritate tissue.",
-        "Clearing pooled secretions with gentle suction keeps the airway open and lowers the risk of aspiration and chest infection.",
-        "Feeding flat raises the risk of choking and aspiration; infants with clefts are fed upright.",
-        "A pacifier may hinder feeding and can irritate the cleft; it does not clear secretions."
+        "Avoiding prone is appropriate for safe sleep, but it does not remove secretions or actively reduce infection risk.",
+        "Correct: gently suctioning the mouth clears pooled secretions and reduces aspiration and respiratory infection.",
+        "Deep nasopharyngeal suction irritates and traumatizes the tissue and is not needed routinely.",
+        "Prone positioning raises the risk of aspiration and suffocation and is not recommended for this infant."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 146",
+      "pdfSource": "SNLE 2026 recall patterns, item 146",
       "clinicalReferences": [
         {
           "label": "NHS: Cleft lip and palate",
@@ -4696,7 +4696,7 @@
         "MRI shows the spinal cord, nerve roots and sac clearly, so it is used to define the defect.",
         "An ECG records heart rhythm and has no role in imaging the spine."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 147",
+      "pdfSource": "SNLE 2026 recall patterns, item 147",
       "clinicalReferences": [
         {
           "label": "CDC: Spina Bifida",
@@ -4711,24 +4711,24 @@
       "title": "Question 1835",
       "topic": "pediatric",
       "question": [
-        "A 9-year-old child had a tonsillectomy and is going home. Which food should the nurse advise the parents to offer?",
+        "A 9-year-old child is postoperative after tonsillectomy. The nurse should ask the parents to give the child which of the following foods after discharge from the hospital?",
         [
-          "Orange juice and crackers",
-          "Toast with jam and tomato juice",
-          "Mashed potatoes and lukewarm soup",
-          "Tortilla chips with salsa"
+          "Meat and rice",
+          "Hot dog and potato chips",
+          "Mashed potatoes and soup",
+          "Cucumbers and tomato salad"
         ],
         2,
-        "Soft, smooth, lukewarm foods are gentle on the healing throat and do not trigger bleeding."
+        "Correct: soft, bland, lukewarm foods like mashed potatoes and cooled soup are easy to swallow and do not irritate the throat."
       ],
       "keyIdea": "After tonsillectomy, offer soft, cool or lukewarm, bland foods and avoid rough, spicy, acidic or very hot items.",
       "rationales": [
-        "Acidic juice stings the throat and crackers are rough and can scratch the healing area.",
-        "Toast is rough, and acidic tomato juice irritates; red fluid can also be mistaken for blood.",
-        "Soft, smooth, lukewarm foods are gentle on the healing throat and do not trigger bleeding.",
-        "Chips are hard and sharp and salsa is spicy and acidic, both of which injure the surgical site."
+        "Meat and rice are coarse and hard to swallow and can scratch the healing throat.",
+        "Hot dogs and chips are rough and salty, and sharp edges can injure the surgical site and cause bleeding.",
+        "Correct: soft, bland, lukewarm foods like mashed potatoes and cooled soup are easy to swallow and do not irritate the throat.",
+        "Raw cucumbers are crunchy and tomatoes are acidic, both of which can irritate the throat."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 148",
+      "pdfSource": "SNLE 2026 recall patterns, item 148",
       "clinicalReferences": [
         {
           "label": "NHS: Tonsillectomy",
@@ -4743,24 +4743,24 @@
       "title": "Question 1836",
       "topic": "pediatric",
       "question": [
-        "A 5-year-old arrives in the emergency room with a fractured right forearm and several bruises, shows little pain when they are touched, and is silent and frightened. Which approach should the nurse use to gain the child's trust?",
+        "A 5-year-old child is brought to the emergency room with a fractured right forearm. He has several bruises on his body but shows no signs of pain when they are palpated. He seems scared and does not answer any questions asked. Which of the following should the nurse do to gain the child's trust?",
         [
-          "Ask repeated direct questions about who hurt him",
-          "Use calm, gentle, age-appropriate therapeutic communication",
-          "Promise to keep everything he says a secret",
-          "Tell him he cannot be treated until he talks"
+          "Arrange a meal",
+          "Comfort measures",
+          "Show the playing area",
+          "Therapeutic communication"
         ],
-        1,
-        "Calm, non-judgmental, age-appropriate communication, such as simple words and play, builds trust and lets the child feel safe."
+        3,
+        "Correct: calm, age-appropriate therapeutic communication builds trust and lets a frightened child disclose safely."
       ],
       "keyIdea": "With a suspected abused child, use calm, gentle, therapeutic communication, avoid leading questions and report the concern as required.",
       "rationales": [
-        "Repeated direct or leading questions frighten the child and can contaminate the later forensic interview.",
-        "Calm, non-judgmental, age-appropriate communication, such as simple words and play, builds trust and lets the child feel safe.",
-        "The nurse cannot promise secrecy because abuse must be reported to the authorities.",
-        "Withholding treatment as leverage is harmful and unethical; the child is injured and needs care."
+        "Offering a meal is kind but does not build trust or open communication, and the child may need to stay NPO for treatment.",
+        "Comfort measures help distress but do not by themselves encourage a frightened child to talk.",
+        "Showing the playground is a distraction and does not address the child's fear or build rapport.",
+        "Correct: calm, age-appropriate therapeutic communication builds trust and lets a frightened child disclose safely."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 149",
+      "pdfSource": "SNLE 2026 recall patterns, item 149",
       "clinicalReferences": [
         {
           "label": "CDC: Child Abuse and Neglect",
@@ -4775,24 +4775,24 @@
       "title": "Question 1837",
       "topic": "pediatric",
       "question": [
-        "A child has just returned from the recovery room after tonsillectomy. Which position is appropriate so blood and secretions drain from the mouth?",
+        "Which is an appropriate position for a child after a tonsillectomy until fully awake?",
         [
-          "Supine with the head of the bed flat",
-          "Supine with a pillow under the head",
-          "Prone or side-lying with the head turned to the side",
-          "High Fowler's position leaning back"
+          "Side-lying with the neck flexed",
+          "Prone with slight neck extension",
+          "Supine with full neck extension",
+          "Trendelenburg"
         ],
-        2,
-        "A prone or side-lying position lets secretions and blood drain out of the mouth rather than being aspirated."
+        1,
+        "Correct: prone with slight neck extension lets blood and secretions drain from the mouth and keeps the airway open."
       ],
       "keyIdea": "Place the child prone or side-lying after tonsillectomy so drainage runs out of the mouth; avoid flat supine positioning until fully awake.",
       "rationales": [
-        "Lying flat on the back lets blood and secretions pool in the throat, raising the risk of aspiration.",
-        "A pillow flexes the neck and still allows secretions to collect at the back of the throat.",
-        "A prone or side-lying position lets secretions and blood drain out of the mouth rather than being aspirated.",
-        "Leaning back in high Fowler's can let secretions run into the airway and hides signs of bleeding."
+        "Side-lying helps drainage, but neck flexion narrows the airway and can hinder drainage.",
+        "Correct: prone with slight neck extension lets blood and secretions drain from the mouth and keeps the airway open.",
+        "Supine with full extension lets blood run to the back of the throat, raising aspiration risk, and full extension stresses the surgical area.",
+        "Trendelenburg increases head pressure and bleeding and does not help drainage."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 150",
+      "pdfSource": "SNLE 2026 recall patterns, item 150",
       "clinicalReferences": [
         {
           "label": "NHS: Tonsillectomy",
@@ -4807,24 +4807,24 @@
       "title": "Question 1838",
       "topic": "pediatric",
       "question": [
-        "A child with severe asthma is started on oral prednisone. Which side effect should the nurse tell the parents to expect and watch for?",
+        "A child with severe bronchial asthma is started on prednisone. Which of the following is a side effect of prednisone that the child might show?",
         [
-          "Bradycardia and fainting",
-          "Low blood sugar",
-          "Mood swings, irritability and trouble sleeping",
-          "Constipation with weight loss"
+          "Anorexia",
+          "Weight loss",
+          "Anemia and fever",
+          "Neurologic symptoms"
         ],
-        2,
-        "Prednisone commonly affects the nervous system, causing mood swings, irritability, hyperactivity and insomnia."
+        3,
+        "Correct: prednisone can cause neuropsychiatric effects such as mood swings, irritability, agitation and insomnia."
       ],
       "keyIdea": "Systemic corticosteroids can cause mood and sleep changes, increased appetite, weight gain, high blood sugar and raised blood pressure.",
       "rationales": [
-        "Corticosteroids do not usually cause a slow heart rate; they may raise blood pressure.",
-        "Steroids tend to raise, not lower, blood glucose.",
-        "Prednisone commonly affects the nervous system, causing mood swings, irritability, hyperactivity and insomnia.",
-        "Steroids increase appetite and cause weight gain and fluid retention, not weight loss."
+        "Prednisone increases appetite rather than causing anorexia.",
+        "Corticosteroids usually cause weight gain through increased appetite and fluid retention.",
+        "Anemia and fever are not expected effects; steroids can even mask fever and increase infection risk.",
+        "Correct: prednisone can cause neuropsychiatric effects such as mood swings, irritability, agitation and insomnia."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 151",
+      "pdfSource": "SNLE 2026 recall patterns, item 151",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Prednisone",
@@ -4839,24 +4839,24 @@
       "title": "Question 1839",
       "topic": "pediatric",
       "question": [
-        "A child with rheumatic fever has a painful, tender, swollen left knee. While the prescribed anti-inflammatory medicine takes effect, which comfort measure should the nurse use?",
+        "A child with rheumatic fever has severe pain, tenderness and swelling in the left joint. What should the nurse do to relieve his pain?",
         [
-          "Massage the joint firmly",
-          "Do vigorous range-of-motion exercises",
+          "Apply heat to the affected joint",
+          "Put the joint in a flexed position",
           "Apply cold compresses to the joint",
-          "Wrap the joint tightly with an elastic bandage"
+          "Ask the child to walk for 15 minutes"
         ],
         2,
-        "Cold compresses can reduce swelling and ease pain, and are gentle on the tender joint alongside rest and prescribed medication."
+        "Correct: cold compresses reduce swelling, inflammation and pain in the acutely inflamed joint."
       ],
       "keyIdea": "For inflamed joints in rheumatic fever, use rest, gentle support, comfort measures such as cold compresses, and the prescribed salicylate or anti-inflammatory medicine.",
       "rationales": [
-        "Firm massage over an inflamed, tender joint increases pain and swelling.",
-        "Vigorous exercise stresses an inflamed joint; rest and gentle positioning are preferred.",
-        "Cold compresses can reduce swelling and ease pain, and are gentle on the tender joint alongside rest and prescribed medication.",
-        "A tight wrap can impair circulation and increase pain in a swollen joint."
+        "Heat can increase warmth and swelling in an acutely inflamed joint and is not the exam answer here.",
+        "Fixing the joint in flexion risks contracture; the joint should be supported in a comfortable, functional position.",
+        "Correct: cold compresses reduce swelling, inflammation and pain in the acutely inflamed joint.",
+        "Walking loads the painful joint; rest is advised during the acute phase."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 152",
+      "pdfSource": "SNLE 2026 recall patterns, item 152",
       "clinicalReferences": [
         {
           "label": "NHS: Rheumatic fever",
@@ -4871,24 +4871,24 @@
       "title": "Question 1840",
       "topic": "pediatric",
       "question": [
-        "A nurse is teaching a new graduate about children with congenital heart disease. Which finding is common in most of these children?",
+        "What is a common finding in most children with congenital heart disease?",
         [
+          "Intellectual disability",
           "Delayed physical growth",
-          "Accelerated weight gain",
-          "Early closure of the fontanelles",
-          "Excessive appetite with rapid feeding"
+          "Clubbing of fingers",
+          "Cyanosis"
         ],
-        0,
+        1,
         "Poor weight gain and growth delay are common because the heart works harder, calorie needs rise, and tiring during feeds limits intake."
       ],
-      "keyIdea": "Most children with congenital heart disease have poor weight gain and delayed growth because of high energy needs and fatigue during feeding.",
+      "keyIdea": "Most children with congenital heart disease have poor weight gain and delayed growth because of high energy needs and fatigue during feeding; cyanosis and clubbing occur only in cyanotic defects.",
       "rationales": [
+        "Intelligence is usually normal in congenital heart disease; cognitive problems occur only in some syndromes (for example Down syndrome) or after severe hypoxia, not in most children.",
         "Poor weight gain and growth delay are common because the heart works harder, calorie needs rise, and tiring during feeds limits intake.",
-        "Children with congenital heart disease usually gain weight slowly, not quickly, because of high energy demand and poor feeding.",
-        "Fontanelle closure is not changed by heart defects; the usual problem is slow growth, not early closure.",
-        "These infants typically tire easily and feed poorly or slowly rather than eating excessively."
+        "Clubbing develops only after prolonged hypoxemia in chronic cyanotic defects, so it is not present in most children.",
+        "Cyanosis occurs only in cyanotic defects (for example tetralogy of Fallot); acyanotic defects such as VSD or ASD do not cause it."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 153",
+      "pdfSource": "SNLE 2026 recall patterns, item 153",
       "clinicalReferences": [
         {
           "label": "CDC: Congenital Heart Defects",
@@ -4903,24 +4903,24 @@
       "title": "Question 1841",
       "topic": "pediatric",
       "question": [
-        "A 3-week-old infant is diagnosed with Hirschsprung disease and is waiting for surgery. Which preoperative intervention should the nurse include in the plan of care?",
+        "A 3-week-old newborn is diagnosed with Hirschsprung disease. Which preoperative care should be included in the plan of care?",
         [
-          "Give a high-fiber diet to stimulate bowel movements",
-          "Give tap water enemas to clear the colon",
-          "Restrict oral intake to clear fluids",
-          "Give oral laxatives every day"
+          "Restricting oral intake to clear fluids",
+          "Administering tap water enemas",
+          "Inserting a gastrostomy tube",
+          "Using povidone-iodine to prepare the perineum"
         ],
-        2,
-        "Clear fluids (with bowel decompression as ordered) reduce stool bulk in the colon and prepare the bowel for surgery."
+        0,
+        "Limiting intake to clear (low-residue) fluids as part of preoperative bowel preparation reduces stool in the bowel before surgery."
       ],
-      "keyIdea": "Before surgery for Hirschsprung disease, reduce stool burden with a limited or clear-fluid diet and isotonic saline irrigations, never tap water.",
+      "keyIdea": "Preoperative care for Hirschsprung disease centres on bowel decompression and preparation (clear fluids, isotonic saline irrigations as ordered) and monitoring for enterocolitis; never tap water.",
       "rationales": [
-        "Fiber adds bulk to stool that cannot pass through the aganglionic segment and can worsen obstruction.",
-        "Tap water enemas can cause water intoxication in infants; if bowel preparation is ordered, isotonic saline is used.",
-        "Clear fluids (with bowel decompression as ordered) reduce stool bulk in the colon and prepare the bowel for surgery.",
-        "Laxatives are not used because the bowel segment cannot propel stool and they may cause cramping or enterocolitis."
+        "Limiting intake to clear (low-residue) fluids as part of preoperative bowel preparation reduces stool in the bowel before surgery.",
+        "Tap water enemas are hypotonic and can cause water intoxication and electrolyte shifts in an infant; if enemas or irrigations are ordered they use isotonic saline.",
+        "A gastrostomy tube is not part of Hirschsprung care; the problem is the aganglionic colon, not the ability to swallow or digest feeds.",
+        "Perineal skin preparation with an iodine solution is not a standard preoperative measure here and can irritate infant skin."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 154",
+      "pdfSource": "SNLE 2026 recall patterns, item 154",
       "clinicalReferences": [
         {
           "label": "NIDDK: Hirschsprung Disease",
@@ -4935,27 +4935,27 @@
       "title": "Question 1842",
       "topic": "pediatric",
       "question": [
-        "A nurse needs to measure a child's temperature, but the rectal route cannot be used. Which site is the best alternative?",
+        "What is the best site to measure temperature in a young child when the rectal route is not available?",
         [
-          "Forehead skin strip",
+          "Oral",
+          "Tympanic",
           "Axillary",
-          "Sublingual",
-          "Tympanic with the child lying on one ear"
+          "Rectal"
         ],
-        1,
-        "The axillary site is safe, non-invasive and commonly accepted for children when rectal measurement is not possible."
+        2,
+        "The axillary site is safe, non-invasive and recommended when the rectal route is unavailable, although it reads slightly lower than core temperature."
       ],
-      "keyIdea": "When the rectal route is unavailable in a child, the axillary site is the preferred alternative.",
+      "keyIdea": "When the rectal route cannot be used in a young child, the axillary site is the preferred safe alternative.",
       "rationales": [
-        "Forehead strips are less accurate and are not recommended as the best choice for a reliable temperature.",
-        "The axillary site is safe, non-invasive and commonly accepted for children when rectal measurement is not possible.",
-        "Sublingual measurement needs a cooperative child who can keep the mouth closed, so it is unsuitable for young children.",
-        "Lying on one ear changes the ear temperature and gives a falsely high reading."
+        "Oral measurement needs a cooperative child who can hold the probe under the tongue with the mouth closed, which young children cannot do safely.",
+        "The tympanic route is affected by ear wax and technique and is less reliable in young children, so it is not the preferred alternative here.",
+        "The axillary site is safe, non-invasive and recommended when the rectal route is unavailable, although it reads slightly lower than core temperature.",
+        "The question states the rectal route is not available, so it cannot be the answer."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 155",
+      "pdfSource": "SNLE 2026 recall patterns, item 155",
       "clinicalReferences": [
         {
-          "label": "NHS: How to take your child's temperature",
+          "label": "NHS: Fever in children",
           "url": "https://www.nhs.uk/conditions/fever-in-children/"
         }
       ],
@@ -4967,24 +4967,24 @@
       "title": "Question 1843",
       "topic": "emergency",
       "question": [
-        "A school-aged child develops a nosebleed in the classroom. Which action should the nurse take first?",
+        "A school-aged child develops a nosebleed (epistaxis). Which action should the nurse take?",
         [
-          "Tilt the child's head back and pinch the bridge of the nose",
-          "Lay the child flat and apply a cold pack to the neck",
-          "Have the child sit upright, lean slightly forward, and pinch the soft part of the nose",
-          "Pack the nostril firmly with tissue and leave it in place"
+          "Elevate the head of the bed slightly and apply pressure to the forehead.",
+          "Sit the child upright and apply pressure to the sides of the nose.",
+          "Turn the child's head to the side and press on the nasal ridge.",
+          "Keep the child flat and apply pressure to the bridge of the nose."
         ],
-        2,
-        "Sitting upright and leaning forward reduces venous pressure and prevents swallowing blood, while pressure on the soft sides of the nose compresses the bleeding vessels."
+        1,
+        "Sitting upright (leaning slightly forward) lowers venous pressure and prevents swallowed blood, while pinching the soft sides of the nose compresses Kiesselbach's area where most bleeds start."
       ],
-      "keyIdea": "For a nosebleed, sit the child upright, lean forward and pinch the soft part of the nose for 10-15 minutes.",
+      "keyIdea": "For epistaxis, sit the child upright leaning forward, pinch the soft part of the nose for 10-15 minutes, and breathe through the mouth.",
       "rationales": [
-        "Tilting the head back lets blood run down the throat, which risks swallowing, vomiting or aspiration; pinching the bone does not stop bleeding.",
-        "Lying flat increases pressure in the nose and blood can be swallowed; a cold pack alone does not control the bleed.",
-        "Sitting upright and leaning forward reduces venous pressure and prevents swallowing blood, while pressure on the soft sides of the nose compresses the bleeding vessels.",
-        "Tight packing with tissue can injure the mucosa and cause bleeding again when removed; direct pressure is the first step."
+        "Pressure on the forehead does not compress the bleeding vessels in the front of the septum, and a mostly reclined position increases swallowing of blood.",
+        "Sitting upright (leaning slightly forward) lowers venous pressure and prevents swallowed blood, while pinching the soft sides of the nose compresses Kiesselbach's area where most bleeds start.",
+        "Pressing the bony nasal ridge does not reach the bleeding site, and a head turned to the side does not stop blood flowing into the throat the way leaning forward does.",
+        "Lying flat raises pressure in the nasal vessels and lets blood run down the throat, risking aspiration and vomiting; the bridge is bone, not the bleeding point."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 156",
+      "pdfSource": "SNLE 2026 recall patterns, item 156",
       "clinicalReferences": [
         {
           "label": "NHS: Nosebleed",
@@ -4999,24 +4999,24 @@
       "title": "Question 1844",
       "topic": "pediatric",
       "question": [
-        "A 5-year-old child weighing 20 kg has had vomiting and diarrhea, and the physician orders maintenance IV fluids. Using the standard weight-based formula, how many mL should be given over 24 hours?",
+        "A 5-year-old child weighing 20 kg vomited 3 times and had diarrhoea 2 times in 24 hours. The physician ordered IV fluids. Using the standard maintenance formula, how much fluid (mL) should be given over 24 hours?",
         [
-          "1000 mL",
-          "1200 mL",
-          "1800 mL",
-          "1500 mL"
+          "900",
+          "1200",
+          "1500",
+          "1700"
         ],
-        3,
-        "First 10 kg x 100 mL = 1000 mL, plus next 10 kg x 50 mL = 500 mL, giving 1500 mL per day."
+        2,
+        "Holliday-Segar: 1000 mL for the first 10 kg + 500 mL for the next 10 kg (50 mL/kg) = 1500 mL per 24 hours."
       ],
-      "keyIdea": "Maintenance fluids: 100 mL/kg for the first 10 kg, 50 mL/kg for the next 10 kg, then 20 mL/kg for each kg above 20.",
+      "keyIdea": "Maintenance fluid: 100 mL/kg for the first 10 kg, 50 mL/kg for the next 10 kg, then 20 mL/kg for each kg above 20 (per 24 hours).",
       "rationales": [
-        "1000 mL covers only the first 10 kg; the second 10 kg must be added.",
-        "1200 mL underestimates the second 10 kg, which needs 50 mL/kg rather than 20 mL/kg.",
-        "1800 mL is too high; it would apply 80 mL/kg to the second 10 kg.",
-        "First 10 kg x 100 mL = 1000 mL, plus next 10 kg x 50 mL = 500 mL, giving 1500 mL per day."
+        "900 mL is below the maintenance requirement for 20 kg and would leave the child under-hydrated.",
+        "1200 mL is too low; it does not add the 500 mL for the second 10 kg and the extra 20 mL/kg beyond.",
+        "Holliday-Segar: 1000 mL for the first 10 kg + 500 mL for the next 10 kg (50 mL/kg) = 1500 mL per 24 hours.",
+        "1700 mL overshoots maintenance for 20 kg and risks fluid overload; it would be reached only at about 24 kg."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 157",
+      "pdfSource": "SNLE 2026 recall patterns, item 157",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Maintenance Fluid Therapy in Children",
@@ -5031,24 +5031,24 @@
       "title": "Question 1845",
       "topic": "pediatric",
       "question": [
-        "A mother brings her healthy 12-month-old to the clinic for the routine vaccinations. Which vaccine is routinely first given at this age?",
+        "A 12-month-old child attends a routine vaccination appointment. Which vaccine should the nurse expect to administer according to the national immunization schedule?",
         [
-          "Measles, mumps and rubella (MMR)",
-          "Rotavirus",
-          "Tetanus, diphtheria and pertussis booster (Tdap)",
-          "Human papillomavirus (HPV)"
+          "MMR",
+          "BCG",
+          "Hepatitis B birth dose",
+          "Rotavirus"
         ],
         0,
-        "The first dose of MMR is routinely given at 12-15 months of age."
+        "MMR (measles, mumps, rubella) is a live vaccine routinely first given at 12 months of age."
       ],
-      "keyIdea": "The first MMR dose is routinely given at 12 months (12-15 months).",
+      "keyIdea": "The first MMR dose is routinely given at 12 months; BCG, hepatitis B and rotavirus belong to the birth and early-infancy schedule.",
       "rationales": [
-        "The first dose of MMR is routinely given at 12-15 months of age.",
-        "Rotavirus is given orally in the first months of life (2, 4 and possibly 6 months) and cannot be started this late.",
-        "The Tdap booster is given in adolescence, not in infancy.",
-        "HPV vaccine is given at about 9-12 years of age."
+        "MMR (measles, mumps, rubella) is a live vaccine routinely first given at 12 months of age.",
+        "BCG is given at birth (or early infancy where tuberculosis risk is high), not at 12 months.",
+        "The hepatitis B birth dose is given within 24 hours of birth, so it belongs to the newborn schedule.",
+        "Rotavirus vaccine is oral and must be started before 15 weeks of age and finished by 8 months, so it is not given at 12 months."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 158",
+      "pdfSource": "SNLE 2026 recall patterns, item 158",
       "clinicalReferences": [
         {
           "label": "CDC: Child and Adolescent Immunization Schedule",
@@ -5063,24 +5063,24 @@
       "title": "Question 1846",
       "topic": "pediatric",
       "question": [
-        "A 7-year-old child weighs 25 kg. Using the standard maintenance formula, how much fluid in mL does the child need per day?",
+        "A child who is 7 years old weighs 25 kg. Using the standard maintenance formula, how much fluid in mL/day does the child need?",
         [
-          "1250 mL",
-          "1500 mL",
-          "1800 mL",
-          "1600 mL"
+          "1000 mL/day",
+          "1500 mL/day",
+          "1600 mL/day",
+          "2500 mL/day"
         ],
-        3,
-        "1000 mL (first 10 kg) + 500 mL (next 10 kg) + 5 kg x 20 mL = 100 mL gives 1600 mL per day."
+        2,
+        "1000 mL (first 10 kg) + 500 mL (next 10 kg) + 5 kg x 20 mL = 100 mL gives 1600 mL/day."
       ],
-      "keyIdea": "Daily maintenance fluid: 1000 mL for the first 10 kg, 500 mL for the next 10 kg, then 20 mL for each additional kg.",
+      "keyIdea": "Holliday-Segar: 100 mL/kg for the first 10 kg, 50 mL/kg for the next 10 kg, 20 mL/kg for each kg above 20.",
       "rationales": [
-        "1250 mL applies 50 mL/kg to the whole weight, which is not the standard formula.",
-        "1500 mL covers only the first 20 kg; the extra 5 kg still needs fluid.",
-        "1800 mL over-calculates the weight above 20 kg.",
-        "1000 mL (first 10 kg) + 500 mL (next 10 kg) + 5 kg x 20 mL = 100 mL gives 1600 mL per day."
+        "1000 mL covers only the first 10 kg, ignoring the remaining 15 kg.",
+        "1500 mL covers the first 20 kg only and omits the 20 mL/kg for the last 5 kg.",
+        "1000 mL (first 10 kg) + 500 mL (next 10 kg) + 5 kg x 20 mL = 100 mL gives 1600 mL/day.",
+        "2500 mL equals 100 mL/kg for the whole weight, which would greatly overload a school-aged child."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 159",
+      "pdfSource": "SNLE 2026 recall patterns, item 159",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Maintenance Fluid Therapy in Children",
@@ -5095,24 +5095,24 @@
       "title": "Question 1847",
       "topic": "pediatric",
       "question": [
-        "An infant has had a cleft lip repair and has elbow restraints in place to protect the suture line. What should the nurse do?",
+        "A child had a cleft lip repaired and currently has elbow restraints in place. What should the nurse do?",
         [
-          "Leave the restraints on continuously until the sutures are removed",
-          "Remove the restraints only during feeding times",
-          "Remove both restraints at once every 2 hours for play only",
-          "Remove one restraint at a time every 2 hours to check skin and move the arm"
+          "Remove the restraints every 2 hours",
+          "Remove the restraints only when the parents are with the child",
+          "Apply mittens",
+          "Keep the restraints on at all times until the suture line has healed"
         ],
-        3,
-        "Restraints are released one at a time about every 2 hours to assess skin and circulation and do range of motion while the other arm stays restrained."
+        0,
+        "Removing the restraints every 2 hours (one at a time, with the suture line protected) allows skin and circulation checks and arm movement."
       ],
-      "keyIdea": "Elbow restraints after cleft lip repair are released regularly (about every 2 hours, one at a time) to check skin and circulation and allow movement.",
+      "keyIdea": "Elbow restraints protect the cleft lip repair but must be released about every 2 hours, one at a time, for skin checks, range of motion and comfort.",
       "rationales": [
-        "Continuous restraint without release can cause skin breakdown, circulation problems and joint stiffness.",
-        "Removing them only at feeds is not frequent enough to check skin, circulation and allow range of motion.",
-        "Removing both at once leaves the infant free to touch the repair, so the suture line is at risk.",
-        "Restraints are released one at a time about every 2 hours to assess skin and circulation and do range of motion while the other arm stays restrained."
+        "Removing the restraints every 2 hours (one at a time, with the suture line protected) allows skin and circulation checks and arm movement.",
+        "Removing them only when the parents are present may leave the child restrained for long periods, risking skin and circulation problems and distress.",
+        "Mittens do not prevent the elbow from bending, so the child can still reach and injure the suture line; the question asks about care of the restraints already in place.",
+        "Leaving restraints on constantly risks skin breakdown, impaired circulation and joint stiffness; they require regular release and inspection."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 160",
+      "pdfSource": "SNLE 2026 recall patterns, item 160",
       "clinicalReferences": [
         {
           "label": "NHS: Cleft lip and palate",
@@ -5127,27 +5127,27 @@
       "title": "Question 1848",
       "topic": "pediatric",
       "question": [
-        "A nurse assesses a 4-month-old formula-fed infant who is irritable, cries a lot, sleeps poorly and vomits. Gastroesophageal reflux is suspected. Which teaching should the nurse give the parent?",
+        "A nurse is assessing a 4-month-old formula-fed infant. The parent reports that the infant is irritable, cries excessively, sleeps poorly and vomits. Gastroesophageal reflux is suspected. Which nursing intervention should the nurse expect to teach the parent?",
         [
-          "Give larger feedings less often",
-          "Give smaller, more frequent feedings",
-          "Lay the infant flat right after each feeding",
-          "Add extra formula so the infant feels full longer"
+          "Place the infant in an infant seat after eating",
+          "Give frequent feedings",
+          "Position the child in a swing",
+          "Thin the formula with water"
         ],
         1,
-        "Smaller, more frequent feedings keep the stomach less full, which reduces reflux episodes."
+        "Smaller, more frequent feedings keep the stomach less full, so less formula refluxes back up."
       ],
-      "keyIdea": "For infant reflux, give smaller and more frequent feedings, burp well and keep the infant upright after feeding.",
+      "keyIdea": "Reflux in infants is managed with smaller, more frequent feedings, burping, and keeping the infant upright (held, not slouched) after feeds.",
       "rationales": [
-        "Large feeds overfill the stomach and increase the chance of reflux.",
-        "Smaller, more frequent feedings keep the stomach less full, which reduces reflux episodes.",
-        "Lying flat after feeding makes it easier for stomach contents to come back up; the infant should be held upright for a period.",
-        "Over-concentrating or over-feeding increases stomach volume and can worsen vomiting."
+        "An infant seat makes the baby slouch, increasing abdominal pressure and worsening reflux; upright holding is better.",
+        "Smaller, more frequent feedings keep the stomach less full, so less formula refluxes back up.",
+        "A swing's motion and semi-reclined position can increase reflux and does not reduce stomach volume.",
+        "Diluting formula with water lowers calories and can cause hyponatremia and poor growth; thickening, not thinning, is the usual advice if a change is needed."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 161",
+      "pdfSource": "SNLE 2026 recall patterns, item 161",
       "clinicalReferences": [
         {
-          "label": "NICE: Gastro-oesophageal reflux in children and young people (NG1)",
+          "label": "NICE: Gastro-oesophageal reflux disease in children and young people (NG1)",
           "url": "https://www.nice.org.uk/guidance/ng1"
         }
       ],
@@ -5159,24 +5159,24 @@
       "title": "Question 1849",
       "topic": "pediatric",
       "question": [
-        "An 11-month-old infant weighing 8 kg has vomited 7 times. Based on the standard maintenance requirement, how many mL of fluid can the infant receive orally per day?",
+        "An 11-month-old baby weighing 8 kg has vomited 7 times. How many mL of fluid is the baby's maintenance requirement per day to be given orally?",
         [
-          "800 mL",
-          "400 mL",
-          "1000 mL",
-          "1200 mL"
+          "200",
+          "400",
+          "600",
+          "800"
         ],
-        0,
-        "For the first 10 kg the requirement is 100 mL/kg/day, so 8 kg x 100 mL = 800 mL per day."
+        3,
+        "Maintenance for the first 10 kg is 100 mL/kg per day, so 8 kg x 100 mL = 800 mL, given orally in small frequent amounts."
       ],
-      "keyIdea": "For a child under 10 kg, daily maintenance fluid is 100 mL/kg.",
+      "keyIdea": "For infants up to 10 kg, maintenance fluid is 100 mL/kg per day; oral rehydration is given in small, frequent sips.",
       "rationales": [
-        "For the first 10 kg the requirement is 100 mL/kg/day, so 8 kg x 100 mL = 800 mL per day.",
-        "400 mL is only 50 mL/kg, which is half the maintenance need.",
-        "1000 mL is the requirement for a 10 kg child, not for 8 kg.",
-        "1200 mL is more than the calculated maintenance need and would exceed what the infant requires."
+        "200 mL is only a quarter of daily maintenance and would lead to dehydration.",
+        "400 mL is half of the maintenance requirement and is not enough to replace ongoing vomiting losses.",
+        "600 mL is about 75 mL/kg, below the 100 mL/kg maintenance for the first 10 kg.",
+        "Maintenance for the first 10 kg is 100 mL/kg per day, so 8 kg x 100 mL = 800 mL, given orally in small frequent amounts."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 162",
+      "pdfSource": "SNLE 2026 recall patterns, item 162",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Maintenance Fluid Therapy in Children",
@@ -5191,24 +5191,24 @@
       "title": "Question 1850",
       "topic": "pediatric",
       "question": [
-        "A toddler returns to the ward after hypospadias repair with a urinary stent draining into the diaper. Which nursing measure is appropriate?",
+        "What is the postoperative care for a child after hypospadias repair?",
         [
-          "Use a double diaper so urine drains away from the surgical site",
-          "Pin the diaper tightly to hold the stent in place",
-          "Apply a rectal thermometer to check for fever",
-          "Change the diaper only once a shift to avoid disturbing the repair"
+          "Double diaper",
+          "Restrict fluids",
+          "Apply cream",
+          "Remove the urinary stent on the first postoperative day"
         ],
         0,
-        "A double diaper lets urine pass through the inner diaper and be absorbed by the outer one, keeping the surgical area drier and preventing the stent from being pulled."
+        "A double diaper lets urine drain through the stent into the outer diaper while the inner one protects the surgical site and keeps stool away."
       ],
-      "keyIdea": "After hypospadias repair, use a double-diapering technique to keep the site dry and protect the stent.",
+      "keyIdea": "After hypospadias repair, protect the surgical site and urethral stent, double-diaper so urine drains away, encourage fluids and avoid tension on the repair.",
       "rationales": [
-        "A double diaper lets urine pass through the inner diaper and be absorbed by the outer one, keeping the surgical area drier and preventing the stent from being pulled.",
-        "A tight diaper puts pressure on the repair and may kink or dislodge the stent.",
-        "Rectal temperatures can cause straining and stooling that disturb the repair; they are avoided.",
-        "Wet or soiled diapers left in place increase infection risk; the diaper should be changed whenever wet."
+        "A double diaper lets urine drain through the stent into the outer diaper while the inner one protects the surgical site and keeps stool away.",
+        "Fluids are encouraged to keep urine flowing and dilute it; restricting them increases the risk of stent blockage and infection.",
+        "Creams or ointments are applied only if the surgeon orders them; routine application can disturb the dressing and wound.",
+        "The stent usually remains for several days (often 5-7 days or longer, per surgeon), so removing it on day 1 would risk swelling, obstruction and failed repair."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 163",
+      "pdfSource": "SNLE 2026 recall patterns, item 163",
       "clinicalReferences": [
         {
           "label": "NHS: Hypospadias",
@@ -5223,24 +5223,24 @@
       "title": "Question 1851",
       "topic": "pediatric",
       "question": [
-        "A child presents with signs of dehydration. Which finding is the most reliable sign that the dehydration is significant?",
+        "A child presents with signs of dehydration. What is the most reliable clinical method to assess severity?",
         [
-          "Increased thirst",
-          "Slightly dry lips",
           "Capillary refill longer than 3 seconds",
-          "Mildly decreased tear production"
+          "Monitoring intake and output",
+          "Urine ketones",
+          "Urine specific gravity"
         ],
-        2,
-        "Capillary refill longer than 3 seconds shows reduced circulating volume and poor perfusion, and is among the most reliable bedside signs of moderate-to-severe dehydration."
+        0,
+        "Prolonged capillary refill (over 2-3 seconds) reflects reduced peripheral perfusion and is a reliable bedside sign of moderate to severe dehydration."
       ],
-      "keyIdea": "Delayed capillary refill (over 2-3 seconds) is one of the most reliable bedside indicators of significant dehydration in children.",
+      "keyIdea": "In children, prolonged capillary refill (over 2-3 seconds) with other perfusion signs is a reliable way to grade dehydration severity at the bedside.",
       "rationales": [
-        "Thirst appears early, even with mild dehydration, so it does not reflect severity.",
-        "Dry lips are a subjective, common finding and are not reliable for judging severity.",
-        "Capillary refill longer than 3 seconds shows reduced circulating volume and poor perfusion, and is among the most reliable bedside signs of moderate-to-severe dehydration.",
-        "Mildly reduced tears is an early, non-specific sign and may be present with only mild fluid loss."
+        "Prolonged capillary refill (over 2-3 seconds) reflects reduced peripheral perfusion and is a reliable bedside sign of moderate to severe dehydration.",
+        "Intake and output show trends over time but do not give an immediate measure of severity and are hard to measure accurately in a child with losses.",
+        "Urine ketones indicate fat breakdown from starvation or diabetes and do not grade dehydration.",
+        "Urine specific gravity is affected by diet, medication and renal function and is a less reliable sign of severity than perfusion."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 164",
+      "pdfSource": "SNLE 2026 recall patterns, item 164",
       "clinicalReferences": [
         {
           "label": "NICE: Diarrhoea and vomiting caused by gastroenteritis in under 5s (CG84)",
@@ -5255,24 +5255,24 @@
       "title": "Question 1852",
       "topic": "maternity",
       "question": [
-        "A nurse is teaching parents about safe sleep for their healthy infant. Which sleeping position should the nurse recommend?",
+        "What is the safest sleeping position for a healthy infant?",
         [
           "Prone",
-          "Side-lying",
           "Supine",
-          "Semi-sitting in a car seat"
+          "Side-lying",
+          "Sitting"
         ],
-        2,
-        "Placing the infant on the back (supine) on a firm, flat surface is the safest position and lowers SIDS risk."
+        1,
+        "Supine (on the back) on a firm flat surface lowers SIDS risk, and it is the recommended position for every sleep."
       ],
-      "keyIdea": "Always place healthy infants on their back on a firm, flat sleep surface to reduce SIDS.",
+      "keyIdea": "Place healthy infants on their backs (supine) on a firm, flat, empty sleep surface for every sleep to reduce SIDS risk.",
       "rationales": [
-        "Prone sleeping increases the risk of sudden infant death syndrome (SIDS).",
-        "Side-lying can allow the infant to roll onto the stomach and is not recommended.",
-        "Placing the infant on the back (supine) on a firm, flat surface is the safest position and lowers SIDS risk.",
-        "Sleeping upright in a car seat or similar device can cause airway obstruction because the head falls forward."
+        "Prone sleeping increases the risk of SIDS and suffocation by rebreathing and pressure on the face.",
+        "Supine (on the back) on a firm flat surface lowers SIDS risk, and it is the recommended position for every sleep.",
+        "Side-lying is unstable and the infant can roll to the prone position, so it is not recommended.",
+        "Sitting in car seats, swings or inclined sleepers can cause the head to fall forward and obstruct the airway."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 165",
+      "pdfSource": "SNLE 2026 recall patterns, item 165",
       "clinicalReferences": [
         {
           "label": "AAP: Safe Sleep",
@@ -5287,24 +5287,24 @@
       "title": "Question 1853",
       "topic": "pediatric",
       "question": [
-        "An infant has just had a cleft lip repair. Which nursing intervention helps protect the suture line and prevent complications?",
+        "A child has undergone cleft lip repair. Which nursing intervention helps prevent injury or postoperative complications?",
         [
-          "Place the infant in the prone position",
-          "Allow the infant to suck on a pacifier",
-          "Avoid placing the infant in the prone position",
-          "Let the infant rub the lip freely"
+          "Avoid the prone position",
+          "Place the child in the prone position",
+          "Oral suctioning",
+          "Nasal suctioning"
         ],
-        2,
-        "Keeping the infant on the back or side (not prone) protects the incision from pressure and friction."
+        0,
+        "Avoiding the prone position (use supine or side-lying) prevents the child rubbing the face on the bedding and stops pressure on the fresh suture line."
       ],
-      "keyIdea": "After cleft lip repair, avoid the prone position and anything that puts pressure or tension on the suture line.",
+      "keyIdea": "After cleft lip repair, protect the suture line: keep the infant supine or side-lying (not prone), use elbow restraints and avoid putting objects in the mouth.",
       "rationales": [
-        "Lying prone can rub the repair against the mattress and may injure the suture line.",
-        "Sucking on a pacifier or bottle nipple can put tension on the suture line; alternatives like a cup or syringe are used.",
-        "Keeping the infant on the back or side (not prone) protects the incision from pressure and friction.",
-        "Rubbing or touching the lip can open the repair, which is why elbow restraints are often used."
+        "Avoiding the prone position (use supine or side-lying) prevents the child rubbing the face on the bedding and stops pressure on the fresh suture line.",
+        "The prone position can rub or press on the repair and disrupt the suture line, so it is unsafe.",
+        "Oral suctioning risks touching the suture line, so it is avoided; if needed it is done gently and only by trained staff, not as a preventive routine.",
+        "Nasal suctioning also risks injuring the repair (the upper lip and nostrils are involved), so it is avoided unless airway obstruction requires it."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 166",
+      "pdfSource": "SNLE 2026 recall patterns, item 166",
       "clinicalReferences": [
         {
           "label": "NHS: Cleft lip and palate",
@@ -5319,24 +5319,24 @@
       "title": "Question 1854",
       "topic": "medical",
       "question": [
-        "A 29-year-old man is on his first postoperative day after thyroidectomy. He is drowsy but answers questions by nodding, and he is becoming mildly restless. What should the nurse prioritize first?",
+        "A 29-year-old man is in the surgical ward on his first postoperative day after thyroidectomy. He appears drowsy but responds to questions by nodding his head. He is developing mild restlessness. What is the initial recommended goal of care?",
         [
-          "Monitor the neck for swelling",
-          "Encourage him to eat a full meal",
-          "Ask him to speak louder to test his voice",
-          "Give his oral calcium supplement and reassess later"
+          "Monitor vital signs for thyroid storm",
+          "Assess for bilateral vocal fold mobility",
+          "Monitor for swelling of the neck",
+          "Monitor for vocal cord paralysis"
         ],
-        0,
-        "Restlessness and trouble speaking may signal bleeding or a hematoma pressing on the airway, so checking the neck for swelling comes first."
+        2,
+        "Neck swelling from a hematoma can compress the trachea; restlessness and drowsiness suggest hypoxia, so airway-threatening swelling is monitored first."
       ],
-      "keyIdea": "After thyroidectomy, neck swelling with restlessness or voice change suggests a hematoma that can obstruct the airway; assess the neck and airway first.",
+      "keyIdea": "After thyroidectomy, restlessness with drowsiness suggests hypoxia from neck hematoma; check the neck for swelling and keep airway tools at the bedside.",
       "rationales": [
-        "Restlessness and trouble speaking may signal bleeding or a hematoma pressing on the airway, so checking the neck for swelling comes first.",
-        "Eating is not a priority and may be unsafe if the airway is threatened.",
-        "Asking him to speak does not address the possible airway compromise and can delay urgent action.",
-        "Calcium is important for hypocalcemia, but giving it first and waiting does not address a possible neck hematoma that threatens the airway."
+        "Thyroid storm causes high fever, tachycardia and agitation, but the picture here (drowsy, restless, only nodding) points first to airway compromise.",
+        "Vocal fold mobility reflects recurrent laryngeal nerve injury, which causes hoarseness; it is not the first priority when the airway may be compressed.",
+        "Neck swelling from a hematoma can compress the trachea; restlessness and drowsiness suggest hypoxia, so airway-threatening swelling is monitored first.",
+        "Vocal cord paralysis causes hoarseness or stridor but is a nerve problem that follows airway and bleeding concerns in priority."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 167",
+      "pdfSource": "SNLE 2026 recall patterns, item 167",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Thyroidectomy",
@@ -5351,27 +5351,27 @@
       "title": "Question 1855",
       "topic": "medical",
       "question": [
-        "The American Academy of Pediatrics supports tonsillectomy for recurrent throat infections only when certain frequency criteria are met. Which child meets these criteria?",
+        "The American Academy of Pediatrics suggests removal of the tonsils under certain conditions. Which of the following meets these conditions, assuming the episodes are documented and the pattern has persisted for three consecutive years?",
         [
-          "One episode of strep throat this year",
-          "Two mild sore throats in a year",
-          "A child whose tonsils are enlarged but has no symptoms",
-          "Three documented episodes of bacterial tonsillitis per year for three consecutive years"
+          "Four episodes of viral tonsillitis per year",
+          "Infrequent snoring and nasal quality of voice",
+          "Three episodes of bacterial tonsillitis per year",
+          "Tonsillitis accompanied by adenoid inflammation"
         ],
-        3,
-        "AAP guidance supports tonsillectomy for 3 or more well-documented episodes per year over the last 3 years (or 5 per year for 2 years, or 7 in one year)."
+        2,
+        "The AAP guideline allows tonsillectomy for recurrent throat infection at a frequency of at least 7 in 1 year, 5 per year for 2 years, or 3 per year for 3 years, with documentation."
       ],
-      "keyIdea": "Tonsillectomy for recurrent infection is considered with 7 episodes in 1 year, 5 per year for 2 years, or 3 per year for 3 years.",
+      "keyIdea": "Tonsillectomy for recurrent infection requires documented bacterial throat infections: 7 in 1 year, 5 per year for 2 years, or 3 per year for 3 years.",
       "rationales": [
-        "A single episode does not meet the frequency required for surgery.",
-        "Two mild sore throats, especially if not documented as bacterial, do not meet the criteria.",
-        "Large tonsils alone, without symptoms, are not an indication for removal.",
-        "AAP guidance supports tonsillectomy for 3 or more well-documented episodes per year over the last 3 years (or 5 per year for 2 years, or 7 in one year)."
+        "Viral tonsillitis is not an indication for tonsillectomy because it does not respond to the surgery's goal of reducing bacterial throat infections.",
+        "Infrequent snoring with nasal-sounding voice does not meet criteria; sleep-disordered breathing needs to be assessed for obstruction (polysomnography or symptoms), not occasional snoring.",
+        "The AAP guideline allows tonsillectomy for recurrent throat infection at a frequency of at least 7 in 1 year, 5 per year for 2 years, or 3 per year for 3 years, with documentation.",
+        "Tonsillitis with adenoid inflammation alone is not a stated criterion; adenoiditis does not by itself justify removal of the tonsils."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 168",
+      "pdfSource": "SNLE 2026 recall patterns, item 168",
       "clinicalReferences": [
         {
-          "label": "AAP: Clinical Practice Guideline: Tonsillectomy in Children",
+          "label": "AAP: Clinical Practice Guideline: Tonsillectomy in Children (Update)",
           "url": "https://publications.aap.org/pediatrics/article/144/4/e20192104/76868"
         }
       ],
@@ -5383,24 +5383,24 @@
       "title": "Question 1856",
       "topic": "medical",
       "question": [
-        "On the first day after a laparotomy, a nurse finds redness on the abdominal skin near the dressing that may be caused by the Betadine (povidone-iodine) prep. What should the nurse do?",
+        "After a laparotomy, the nurse checks the surgical site and finds redness on the abdomen that may be caused by Betadine. What should the nurse do?",
         [
-          "Remove the dressing and apply a hot compress",
-          "Mark the border of the redness and observe for any change",
-          "Start antibiotics immediately without notifying the provider",
-          "Scrub the area with soap and water to remove the Betadine"
+          "Clean with normal saline",
+          "Inform the doctor about signs of an allergy",
+          "Mark the border of the redness and observe for change",
+          "Apply a topical antibiotic ointment to the incision"
         ],
-        1,
-        "Marking the edge of the redness lets the nurse see if it spreads, which would suggest infection rather than a reaction to the antiseptic."
+        2,
+        "Marking the border and observing lets the nurse see whether the redness spreads or worsens, which separates a local antiseptic reaction from early infection."
       ],
-      "keyIdea": "When redness is near an incision, mark its border with a skin marker and monitor for spreading, warmth, pain, swelling or drainage.",
+      "keyIdea": "Mild redness likely caused by skin antiseptic: mark its border and observe for spread, warmth, pain, drainage or fever before escalating.",
       "rationales": [
-        "Heat can increase redness and irritation and is not appropriate for an incision site.",
-        "Marking the edge of the redness lets the nurse see if it spreads, which would suggest infection rather than a reaction to the antiseptic.",
-        "Antibiotics require a prescription and should not be started for possible skin irritation without assessment.",
-        "Scrubbing can irritate the skin and disturb the incision; gentle cleaning per protocol is used instead."
+        "Cleaning with saline does not tell you whether the redness is spreading and may disturb the dressing; it is not the best next step for assessing the redness.",
+        "Informing the doctor is for true allergy signs (rash, itching, swelling) or signs of infection; redness alone may be an expected skin reaction to the antiseptic.",
+        "Marking the border and observing lets the nurse see whether the redness spreads or worsens, which separates a local antiseptic reaction from early infection.",
+        "Topical antibiotic ointment should not be applied to a surgical incision without an order and does not help an antiseptic reaction."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 169",
+      "pdfSource": "SNLE 2026 recall patterns, item 169",
       "clinicalReferences": [
         {
           "label": "CDC: Surgical Site Infection",
@@ -5415,27 +5415,27 @@
       "title": "Question 1857",
       "topic": "medical",
       "question": [
-        "A child is brought to the PACU after an adenotonsillectomy and is not yet fully awake. Which position should the nurse use to promote drainage of blood and secretions from the mouth?",
+        "What is the proper position for a child after an adenotonsillectomy in the post-anesthesia care unit (PACU) while still drowsy, to allow drainage of secretions and blood?",
         [
-          "Supine with the head flat",
-          "High Fowler's",
-          "Supine with the neck extended",
-          "Prone with the head turned to the side"
+          "Prone",
+          "Squatting",
+          "Trendelenburg",
+          "Sitting"
         ],
-        3,
-        "Placing the child prone (or in a recovery position) with the head turned lets blood and secretions drain out of the mouth rather than be swallowed or aspirated."
+        0,
+        "Prone (or side-lying) with the head turned lets blood and secretions drain from the mouth instead of being aspirated or swallowed, so it is the classic exam position."
       ],
-      "keyIdea": "After tonsillectomy, position the child so blood and secretions drain from the mouth (prone with the head to the side) until fully awake; watch for frequent swallowing as a sign of bleeding.",
+      "keyIdea": "Immediately after tonsillectomy, position the patient so blood and secretions drain from the mouth (prone or side-lying with the head turned) and watch for frequent swallowing as a sign of bleeding.",
       "rationales": [
-        "Lying flat on the back lets blood and secretions pool in the throat and may be aspirated.",
-        "High Fowler's does not drain secretions forward and may let the head fall, compromising the airway of a sedated child.",
-        "An extended neck on the back keeps secretions in the airway and does not help drainage.",
-        "Placing the child prone (or in a recovery position) with the head turned lets blood and secretions drain out of the mouth rather than be swallowed or aspirated."
+        "Prone (or side-lying) with the head turned lets blood and secretions drain from the mouth instead of being aspirated or swallowed, so it is the classic exam position.",
+        "Squatting is not a recovery position and cannot be maintained safely by a drowsy patient.",
+        "Trendelenburg raises pressure in the head and neck, which can increase bleeding at the tonsil bed and risk aspiration.",
+        "Sitting upright is used later, once the patient is fully awake; while drowsy it risks airway collapse and does not drain blood forward."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 170",
+      "pdfSource": "SNLE 2026 recall patterns, item 170",
       "clinicalReferences": [
         {
-          "label": "AAP: Clinical Practice Guideline: Tonsillectomy in Children",
+          "label": "AAP: Clinical Practice Guideline: Tonsillectomy in Children (Update)",
           "url": "https://publications.aap.org/pediatrics/article/144/4/e20192104/76868"
         }
       ],
@@ -5447,24 +5447,24 @@
       "title": "Question 1858",
       "topic": "medical",
       "question": [
-        "A patient is scheduled for surgery. Which blood test is most appropriate to assess the risk of bleeding during the operation?",
+        "Which blood test is most appropriate to check bleeding risk in a patient who is going to surgery?",
         [
+          "WBC",
+          "Albumin",
           "Prothrombin time",
-          "Serum amylase",
-          "Erythrocyte sedimentation rate",
-          "Troponin"
+          "Hemoglobin"
         ],
-        0,
-        "Prothrombin time (with INR) evaluates clotting function and helps predict surgical bleeding risk."
+        2,
+        "Prothrombin time (with INR) checks the extrinsic clotting pathway and warfarin effect, which predicts bleeding risk at surgery."
       ],
-      "keyIdea": "Coagulation tests such as prothrombin time (PT/INR) are used before surgery to identify bleeding risk.",
+      "keyIdea": "Coagulation tests (PT/INR, aPTT, platelets) check surgical bleeding risk; PT/INR is especially important in patients on warfarin or with liver disease.",
       "rationales": [
-        "Prothrombin time (with INR) evaluates clotting function and helps predict surgical bleeding risk.",
-        "Serum amylase is used to assess the pancreas, not clotting ability.",
-        "ESR measures inflammation and does not show how well blood clots.",
-        "Troponin detects heart muscle injury and does not assess bleeding risk."
+        "WBC screens for infection or leukocyte disorders; it does not evaluate clotting ability.",
+        "Albumin reflects nutritional and liver status and wound-healing risk, but it does not measure clotting.",
+        "Prothrombin time (with INR) checks the extrinsic clotting pathway and warfarin effect, which predicts bleeding risk at surgery.",
+        "Hemoglobin shows oxygen-carrying capacity and baseline anemia but not the ability of blood to clot."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 171",
+      "pdfSource": "SNLE 2026 recall patterns, item 171",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Prothrombin Time Test and INR",
@@ -5479,24 +5479,24 @@
       "title": "Question 1859",
       "topic": "medical",
       "question": [
-        "A patient with acute appendicitis is waiting for emergency surgery. Which action should the nurse take before the operation?",
+        "Which action is appropriate for a patient with acute appendicitis before surgery?",
         [
-          "Apply a heating pad to the right lower abdomen for comfort",
-          "Offer clear liquids to keep the patient hydrated",
-          "Keep the patient NPO until surgery",
-          "Give a laxative to empty the bowel before the operation"
+          "Keep the patient NPO",
+          "Apply heat to the abdomen",
+          "Give a laxative",
+          "Encourage oral fluids"
         ],
-        2,
-        "Keeping the patient NPO lowers aspiration risk at induction and avoids stimulating the bowel; fluids are given IV instead."
+        0,
+        "Food and fluids by mouth are withheld because surgery is expected soon and aspiration risk under anesthesia must be minimized; IV fluids replace losses."
       ],
       "keyIdea": "In suspected appendicitis keep the patient NPO, give IV fluids, and never use heat, laxatives or enemas.",
       "rationales": [
-        "Heat can increase blood flow to the inflamed appendix and raise the risk of rupture, so it is avoided.",
-        "Anything by mouth increases the risk of vomiting and aspiration during anesthesia, so even clear liquids are withheld.",
-        "Keeping the patient NPO lowers aspiration risk at induction and avoids stimulating the bowel; fluids are given IV instead.",
-        "Laxatives and enemas increase peristalsis and can cause the inflamed appendix to perforate."
+        "Food and fluids by mouth are withheld because surgery is expected soon and aspiration risk under anesthesia must be minimized; IV fluids replace losses.",
+        "Heat can increase blood flow and inflammation and may raise the risk of rupture, so it is avoided.",
+        "Laxatives (and enemas) increase bowel motility and can cause the inflamed appendix to perforate.",
+        "Oral fluids are withheld because the patient is going to theatre; they would also worsen nausea and aspiration risk."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 172",
+      "pdfSource": "SNLE 2026 recall patterns, item 172",
       "clinicalReferences": [
         {
           "label": "NHS: Appendicitis",
@@ -5511,24 +5511,24 @@
       "title": "Question 1860",
       "topic": "medical",
       "question": [
-        "A patient arrives in the PACU after surgery under epidural anesthesia. After taking the patient's vital signs, what should the nurse assess next?",
+        "A patient is transferred to the post-anesthesia care unit (PACU) after surgery with epidural anesthesia. After taking the patient's vital signs, what should the nurse assess next?",
         [
-          "Ability to read the unit's wall clock",
-          "Ability to move the legs",
-          "Ability to tolerate sips of water",
-          "Ability to pass urine"
+          "Spinal headache",
+          "Postoperative pain",
+          "Bladder distention",
+          "Ability to move legs"
         ],
-        1,
-        "Return of leg movement shows the epidural block is wearing off and helps detect complications such as epidural hematoma or an excessively high block."
+        3,
+        "After an epidural, motor and sensory return in the legs shows the block level and recovery; failure to move the legs may signal a hematoma or an excessive block."
       ],
-      "keyIdea": "After epidural or spinal anesthesia, check motor and sensory return in the legs after the vital signs.",
+      "keyIdea": "After epidural or spinal anesthesia, check motor and sensory return in the legs right after the vital signs.",
       "rationales": [
-        "Reading a clock is not a measure of epidural block recovery and tells little about motor or sensory function.",
-        "Return of leg movement shows the epidural block is wearing off and helps detect complications such as epidural hematoma or an excessively high block.",
-        "Oral intake is not the next priority; it is delayed until the patient is alert and nausea is controlled.",
-        "Urinary retention matters after neuraxial anesthesia, but it is checked later; motor and sensory recovery comes first."
+        "Headache from dural puncture can appear later and is not the first check after vital signs.",
+        "Pain is important, but epidural analgesia usually masks it early; it is not the priority over neurologic status.",
+        "Urinary retention is common but is assessed later, after the neurologic check.",
+        "After an epidural, motor and sensory return in the legs shows the block level and recovery; failure to move the legs may signal a hematoma or an excessive block."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 173",
+      "pdfSource": "SNLE 2026 recall patterns, item 173",
       "clinicalReferences": [
         {
           "label": "ASA: Practice guidelines for postanesthetic care",
@@ -5543,24 +5543,24 @@
       "title": "Question 1861",
       "topic": "medical",
       "question": [
-        "A nurse is completing the preoperative assessment of a patient scheduled for vein ligation and stripping. Which item should the nurse explain is part of the postoperative plan of care?",
+        "A nurse is completing the preoperative assessment of a patient who is scheduled for vein ligation and stripping. The nurse should explain that which of the following is included in the postoperative plan of care?",
         [
-          "Strict bed rest with the legs flat for 3 days",
-          "Sitting with the legs dependent to build tolerance",
-          "Applying a heating pad to the incision sites",
-          "Wearing elasticized stockings or bandages"
+          "Apply cold packs",
+          "Wearing elasticized stockings",
+          "Ambulating with axillary crutches",
+          "Participating in physical therapy"
         ],
-        3,
-        "Compression with elastic stockings or bandages supports the veins, reduces bleeding and swelling, and lowers the risk of clots."
+        1,
+        "Elastic stockings or bandages compress the treated veins, limit bleeding and swelling, and reduce clot risk; they are worn with early walking."
       ],
       "keyIdea": "After vein stripping, use compression stockings or bandages, elevate the legs at rest, and walk early.",
       "rationales": [
-        "Prolonged bed rest increases clot risk; early walking is encouraged after the procedure.",
-        "Leaving the legs dependent causes blood to pool and swelling; the legs should be elevated when resting.",
-        "Heat dilates vessels and can increase bleeding and swelling at the surgical sites.",
-        "Compression with elastic stockings or bandages supports the veins, reduces bleeding and swelling, and lowers the risk of clots."
+        "Cold packs are not part of routine care and do not provide the venous support needed after stripping.",
+        "Elastic stockings or bandages compress the treated veins, limit bleeding and swelling, and reduce clot risk; they are worn with early walking.",
+        "Crutches are not needed; patients walk on both legs early to promote circulation.",
+        "Formal physical therapy is not routine; simple walking and leg elevation are enough."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 174",
+      "pdfSource": "SNLE 2026 recall patterns, item 174",
       "clinicalReferences": [
         {
           "label": "NHS: Varicose veins treatment",
@@ -5575,24 +5575,24 @@
       "title": "Question 1862",
       "topic": "medical",
       "question": [
-        "Which intervention is routinely included in the nursing care of a patient after rectal surgery such as hemorrhoidectomy?",
+        "Which intervention is routinely included in the care of a patient after rectal surgery?",
         [
-          "Sitz baths",
-          "Rectal temperature checks",
-          "Daily enemas to prevent constipation",
-          "Sitting on a firm chair for long periods"
+          "Sitz bath",
+          "Cleansing enema",
+          "Rectal temperature measurement",
+          "Rectal suppository"
         ],
         0,
-        "Warm sitz baths relieve pain and muscle spasm, clean the area, and promote healing, so they are routine after rectal surgery."
+        "Warm sitz baths relieve pain and spasm, clean the area and promote healing of the rectal wound."
       ],
       "keyIdea": "After rectal surgery use warm sitz baths and stool softeners, and avoid anything placed in the rectum.",
       "rationales": [
-        "Warm sitz baths relieve pain and muscle spasm, clean the area, and promote healing, so they are routine after rectal surgery.",
-        "Inserting a thermometer into the rectum could injure the surgical site; another route is used.",
-        "Enemas can disrupt the surgical site; stool softeners and fluids are used to keep stools soft instead.",
-        "Prolonged sitting on a firm surface increases pressure and pain at the site; a cushion and position changes are advised."
+        "Warm sitz baths relieve pain and spasm, clean the area and promote healing of the rectal wound.",
+        "Enemas put pressure and instruments into the surgical area and risk damaging the repair; stool softeners are used instead.",
+        "Rectal temperatures can injure the wound and are avoided; use an oral, axillary or temporal route.",
+        "Suppositories are inserted into the operative area and are avoided unless the surgeon orders them."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 175",
+      "pdfSource": "SNLE 2026 recall patterns, item 175",
       "clinicalReferences": [
         {
           "label": "NHS: Haemorrhoids (piles) treatment",
@@ -5607,24 +5607,24 @@
       "title": "Question 1863",
       "topic": "medical",
       "question": [
-        "A patient is being positioned in the lithotomy position for a hemorrhoidectomy. Which description of the correct position should the nurse follow?",
+        "What is the proper position of the patient during a hemorrhoidectomy?",
         [
-          "Supine with the legs straight and flat on the table",
-          "Trendelenburg with the head lower than the feet",
-          "Pelvis at the table edge, knees held up in supports without touching the table",
-          "Lateral with the knees pulled up toward the chest"
+          "Lithotomy position, with the pelvis at the table edge and the knees held up without touching the table",
+          "Supine position",
+          "Lateral position",
+          "Head lower than the knees"
         ],
-        2,
-        "In lithotomy the buttocks sit at the table edge and the legs are held up in stirrups so the perineum is exposed and the knees and calves avoid pressure."
+        0,
+        "Lithotomy with the buttocks at the table edge and the legs raised in supports (knees and calves free of pressure) exposes the perineum and anus for the surgeon."
       ],
-      "keyIdea": "Lithotomy: buttocks at the table edge, legs raised and supported in stirrups, knees and calves free of pressure.",
+      "keyIdea": "Lithotomy: buttocks at the table edge, legs raised and supported in stirrups, with no pressure on the knees or calves.",
       "rationales": [
-        "A flat supine position does not expose the perineum and anal area for the surgeon.",
-        "Trendelenburg tilts the body head-down and does not expose the anorectal area; it is used for shock or pelvic surgery.",
-        "In lithotomy the buttocks sit at the table edge and the legs are held up in stirrups so the perineum is exposed and the knees and calves avoid pressure.",
-        "A lateral (Sims) position is used for some exams or after surgery, but it is not the lithotomy position."
+        "Lithotomy with the buttocks at the table edge and the legs raised in supports (knees and calves free of pressure) exposes the perineum and anus for the surgeon.",
+        "Supine, flat on the back, does not expose the anal area for surgery.",
+        "Lateral (Sims) position is used for some rectal examinations and as a recovery position, not the standard operating position described here.",
+        "Having the head lower than the knees describes Trendelenburg, which is used for pelvic or hypotension situations, not exposure of the anus."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 176",
+      "pdfSource": "SNLE 2026 recall patterns, item 176",
       "clinicalReferences": [
         {
           "label": "AORN: Guideline for positioning the patient",
@@ -5639,24 +5639,24 @@
       "title": "Question 1864",
       "topic": "medical",
       "question": [
-        "A patient has returned to the surgical unit after a hemorrhoidectomy. In which position should the nurse place the patient?",
+        "In which position should the patient be placed after a hemorrhoidectomy?",
         [
-          "Sitting upright in high Fowler's position",
+          "Supine",
+          "Semi-Fowler",
           "Side-lying (lateral)",
-          "Supine with the knees flat on the bed",
-          "Trendelenburg with the feet raised"
+          "Jackknife"
         ],
-        1,
-        "Side-lying keeps weight off the anal wound, reduces pain and swelling, and allows drainage to be seen."
+        2,
+        "Side-lying keeps pressure off the anal wound, is comfortable, and allows easy drainage and dressing checks."
       ],
       "keyIdea": "After hemorrhoidectomy, place the patient in a side-lying position to keep pressure off the wound.",
       "rationales": [
-        "Sitting upright puts direct pressure on the surgical site and increases pain and swelling.",
-        "Side-lying keeps weight off the anal wound, reduces pain and swelling, and allows drainage to be seen.",
-        "Lying flat on the back presses on the wound and offers no relief of pressure on the buttocks.",
-        "Trendelenburg is for shock or low blood pressure and does not relieve pressure from the surgical site."
+        "Lying flat on the back presses on the perineal wound and dressing, increasing pain.",
+        "Semi-Fowler places the patient's weight on the buttocks and wound, so it is avoided in the early period.",
+        "Side-lying keeps pressure off the anal wound, is comfortable, and allows easy drainage and dressing checks.",
+        "Jackknife is an operative (prone) position used during surgery, not a recovery position."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 177",
+      "pdfSource": "SNLE 2026 recall patterns, item 177",
       "clinicalReferences": [
         {
           "label": "NHS: Haemorrhoids (piles) recovery",
@@ -5671,24 +5671,24 @@
       "title": "Question 1865",
       "topic": "medical",
       "question": [
-        "A patient has returned to the ward after surgery for vulvar carcinoma. Which position is best for the patient?",
+        "What is the best position for a patient after surgery for vulvar carcinoma?",
         [
-          "Flat prone to keep pressure off the groin",
-          "Trendelenburg to help drain the wound",
-          "Lithotomy with the legs in stirrups",
-          "Semi-recumbent with the knees slightly flexed"
+          "Recumbent",
+          "Semi-recumbent",
+          "Prone",
+          "Lithotomy"
         ],
-        3,
-        "A semi-recumbent position with slight knee flexion lowers tension on the vulvar and groin incisions and eases breathing and drainage."
+        1,
+        "Semi-recumbent with slightly flexed knees reduces tension on the vulvar and groin incisions and eases breathing."
       ],
       "keyIdea": "After vulvar surgery use a semi-recumbent position with slightly flexed knees to reduce tension on the suture lines.",
       "rationales": [
-        "Lying prone is uncomfortable after major surgery and does not reduce tension on the vulvar and groin wounds.",
-        "Head-down tilting does not help wound healing and may increase swelling and breathing effort.",
-        "Stirrups are used only for operative exposure; long periods in lithotomy stretch the suture lines and cause nerve and circulation problems.",
-        "A semi-recumbent position with slight knee flexion lowers tension on the vulvar and groin incisions and eases breathing and drainage."
+        "Lying flat on the back can pull on the vulvar and groin suture lines and does not support drainage or breathing.",
+        "Semi-recumbent with slightly flexed knees reduces tension on the vulvar and groin incisions and eases breathing.",
+        "Prone puts pressure on the groin and abdomen and is not used for recovery from this surgery.",
+        "Lithotomy with the legs apart and raised is an operative position and strains the wound if kept after surgery."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 178",
+      "pdfSource": "SNLE 2026 recall patterns, item 178",
       "clinicalReferences": [
         {
           "label": "NCBI Bookshelf: Vulvar cancer",
@@ -5703,24 +5703,24 @@
       "title": "Question 1866",
       "topic": "medical",
       "question": [
-        "A 65-year-old woman who has had three pregnancies (one abortion and two normal deliveries) and smokes 20 cigarettes a day is embarrassed because she leaks urine when she coughs. Which factor can contribute to weakness of her pelvic floor muscles?",
+        "A 65-year-old woman visits the gynecological outpatient clinic. Her history shows 3 pregnancies, one abortion and 2 normal deliveries. She smokes 20 cigarettes. She is embarrassed because she wets herself when she coughs. Which of the following can be considered a risk factor for weakness of the pelvic floor muscles?",
         [
-          "Regular Kegel exercises",
-          "Drinking 1.5 to 2 liters of fluid daily",
-          "Chronic coughing from smoking",
-          "Eating a fiber-rich diet"
+          "Chronic coughing",
+          "Diabetes mellitus",
+          "Excessive sport",
+          "Sedentary lifestyle"
         ],
-        2,
-        "Repeated coughing raises intra-abdominal pressure again and again, which stresses and weakens the pelvic floor muscles and causes stress leakage."
+        0,
+        "Repeated coughing raises intra-abdominal pressure again and again, straining and weakening the pelvic floor; here it comes from smoking."
       ],
       "keyIdea": "Chronic coughing, straining, obesity, childbirth and menopause weaken the pelvic floor and cause stress incontinence.",
       "rationales": [
-        "Kegel exercises strengthen the pelvic floor and are a treatment for stress incontinence.",
-        "Normal fluid intake does not weaken the pelvic floor; very large or very small amounts only change urgency or urine concentration.",
-        "Repeated coughing raises intra-abdominal pressure again and again, which stresses and weakens the pelvic floor muscles and causes stress leakage.",
-        "A high-fiber diet prevents constipation and straining, which helps protect the pelvic floor."
+        "Repeated coughing raises intra-abdominal pressure again and again, straining and weakening the pelvic floor; here it comes from smoking.",
+        "Diabetes can cause urgency or neuropathic bladder problems but is not a direct cause of pelvic floor weakness.",
+        "Excessive high-impact sport can stress the pelvic floor, but this is not the factor suggested by her history of heavy smoking.",
+        "Inactivity is a general health risk but not a recognized direct cause of pelvic floor weakness."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 179",
+      "pdfSource": "SNLE 2026 recall patterns, item 179",
       "clinicalReferences": [
         {
           "label": "NICE NG123: Urinary incontinence and pelvic organ prolapse in women",
@@ -5735,24 +5735,24 @@
       "title": "Question 1867",
       "topic": "medical",
       "question": [
-        "A nurse evaluates the diet of a patient with acute glomerulonephritis who has edema and reduced urine output. Which statement by the patient shows an appropriate diet?",
+        "A nurse evaluates the dietary practices of a patient with acute glomerulonephritis who has edema and reduced urine output, with blood urea nitrogen not significantly elevated. The patient says he is following the appropriate diet. Which statement by the patient shows an appropriate diet?",
         [
-          "I limit my fluids to match my urine output",
-          "I drink plenty of water to flush out my kidneys",
-          "I eat extra high-protein foods to rebuild my strength",
-          "I add extra salt to my food so I do not lose sodium"
+          "Restricting fluid intake",
+          "Restricting dietary protein",
+          "Increasing intake of low-fiber foods",
+          "Increasing intake of sodium-rich foods"
         ],
         0,
-        "With oliguria and fluid retention, fluids are restricted to the amount of urine output plus insensible losses to prevent overload and hypertension."
+        "Fluid is limited to roughly urine output plus insensible losses to relieve edema, hypertension and overload."
       ],
-      "keyIdea": "In acute glomerulonephritis with oliguria and edema, restrict fluids, sodium, and protein if azotemia is present.",
+      "keyIdea": "In acute glomerulonephritis with oliguria and edema, restrict fluids and sodium; restrict protein only if azotemia is present.",
       "rationales": [
-        "With oliguria and fluid retention, fluids are restricted to the amount of urine output plus insensible losses to prevent overload and hypertension.",
-        "Drinking large amounts of water worsens fluid overload, edema and hypertension when the kidneys cannot excrete it.",
-        "Protein is limited when the BUN and creatinine are high because waste products build up.",
-        "Sodium is restricted to reduce edema and blood pressure, so extra salt is harmful."
+        "Fluid is limited to roughly urine output plus insensible losses to relieve edema, hypertension and overload.",
+        "Protein is restricted only when BUN and creatinine rise (azotemia); with BUN near normal, it is not the main measure.",
+        "Fiber intake is not changed in this condition, and low fiber has no benefit for the kidneys.",
+        "Sodium-rich food worsens fluid retention, edema and hypertension, so sodium is restricted."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 180",
+      "pdfSource": "SNLE 2026 recall patterns, item 180",
       "clinicalReferences": [
         {
           "label": "NIDDK: Glomerular diseases",
@@ -5767,24 +5767,24 @@
       "title": "Question 1868",
       "topic": "respiratory",
       "question": [
-        "A patient is admitted to the surgical unit after a foreign body was removed from the trachea by bronchoscopy. He is exhausted and is being monitored for stability. What is the most desired outcome of nursing care?",
+        "A patient is admitted to the surgical unit after removal of a foreign body from the trachea through bronchoscopy. He is exhausted and is being monitored for stability. What is the most desired outcome of nursing care?",
         [
-          "Eating a regular diet without nausea",
+          "Presence of cough reflex and expectoration",
           "Relaxed, pain-free, and easy breathing",
-          "Walking independently in the hallway",
-          "Sleeping through the night without interruption"
+          "Optimum oxygen saturation on room air",
+          "Increased energy and activity level"
         ],
         1,
-        "A relaxed, pain-free breathing pattern shows the airway is open and there is no swelling, spasm or bleeding after the procedure."
+        "A patent airway with relaxed, comfortable, unlabored breathing is the primary goal after airway instrumentation."
       ],
       "keyIdea": "After bronchoscopy, airway and breathing come first; the desired outcome is easy, unlabored breathing.",
       "rationales": [
-        "Diet matters, but it is not the main outcome because airway and breathing status are the priority.",
-        "A relaxed, pain-free breathing pattern shows the airway is open and there is no swelling, spasm or bleeding after the procedure.",
-        "Independent walking is a later recovery goal and does not show airway stability.",
-        "Rest is helpful, but sleeping through the night does not prove the airway is clear and breathing is effective."
+        "A returning cough and gag reflex is important for safety, but it is a means to protect the airway rather than the overall goal.",
+        "A patent airway with relaxed, comfortable, unlabored breathing is the primary goal after airway instrumentation.",
+        "Good saturation matters, but it is only one measure; the patient can still have distress or stridor with an acceptable reading.",
+        "Activity and energy recover later and are not the priority in the early period after an airway procedure."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 181",
+      "pdfSource": "SNLE 2026 recall patterns, item 181",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Bronchoscopy",
@@ -5799,24 +5799,24 @@
       "title": "Question 1869",
       "topic": "respiratory",
       "question": [
-        "A patient has a chest tube on the right side. Which position is most comfortable for the patient?",
+        "A patient has a chest tube on the right side. Which position is most comfortable for the patient while avoiding pressure on the tube?",
         [
-          "Flat supine with the bed lowered",
-          "Lying on the right side on top of the tube",
-          "Trendelenburg with the head of the bed down",
-          "Head of bed elevated 30 degrees, lying on the left side"
+          "Head of bed elevated 30 degrees and lying on the left side",
+          "Head of bed elevated 30 degrees and lying on the right side",
+          "Supine",
+          "High Fowler's position"
         ],
-        3,
-        "Elevating the head about 30 degrees eases breathing, and lying on the unaffected left side keeps pressure off the tube site and tubing."
+        0,
+        "Raising the head of bed to 30 degrees eases breathing, and lying on the left keeps the right-sided tube free of pressure and kinking."
       ],
-      "keyIdea": "With a chest tube, use semi-Fowler's position and avoid lying on the tube or kinking the tubing.",
+      "keyIdea": "With a chest tube, raise the head of bed (semi-Fowler's) and avoid lying on or kinking the tubing.",
       "rationales": [
-        "Lying flat makes breathing harder and does not help the lung expand or fluid drain.",
-        "Lying on the tubing can kink or occlude the tube and puts pressure on the insertion site, causing pain.",
-        "Head-down tilting increases breathing effort by pushing abdominal contents against the diaphragm.",
-        "Elevating the head about 30 degrees eases breathing, and lying on the unaffected left side keeps pressure off the tube site and tubing."
+        "Raising the head of bed to 30 degrees eases breathing, and lying on the left keeps the right-sided tube free of pressure and kinking.",
+        "Lying on the right side puts the body weight on the chest tube, which can kink it, block drainage and cause pain.",
+        "Flat supine reduces lung expansion and comfort and does not help drainage.",
+        "High Fowler's is usually unnecessary and tiring, and not the position of comfort chosen here; it is used for severe dyspnea."
       ],
-      "pdfSource": "SNLE 2026 recall patterns (rewritten), item 182",
+      "pdfSource": "SNLE 2026 recall patterns, item 182",
       "clinicalReferences": [
         {
           "label": "MedlinePlus: Chest tube insertion",
