@@ -29277,6 +29277,450 @@ const items=[
       "Fear of negative evaluation suggests social anxiety. Unconsciousness or respiratory compromise requires medical assessment rather than attributing it to anxiety.",
       "يشير الخوف من التقييم السلبي إلى القلق الاجتماعي. ويستلزم فقدان الوعي أو اضطراب التنفس تقييماً طبياً بدلاً من نسبته إلى القلق."
     ]
+  },
+  {
+    "id": "nf-2839",
+    "number": 2839,
+    "title": "Question 2839",
+    "topic": "mental",
+    "question": [
+      "A patient with depression says, 'Nothing will ever get better.' Which response is therapeutic?",
+      [
+        "Tell me more about what is making you feel hopeless.",
+        "Everyone feels that way sometimes.",
+        "You should stop thinking negatively.",
+        "Everything will definitely be fine."
+      ],
+      0,
+      "An open invitation encourages expression and further assessment."
+    ],
+    "keyIdea": "Explore hopelessness respectfully and assess suicide risk directly.",
+    "keyIdeaAr": "استكشف اليأس باحترام وقيّم خطر الانتحار مباشرةً.",
+    "rationales": [
+      "An open invitation encourages expression and further assessment.",
+      "This minimizes the distress.",
+      "This is judgmental.",
+      "False reassurance prevents exploration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1254 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Depression",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "answerDistinction": [
+      "When current suicidal intent or immediate danger is disclosed, prioritize safety and urgent assessment over routine supportive discussion.",
+      "عند الإفصاح عن نية انتحارية حالية أو خطر فوري، أعط الأولوية للسلامة والتقييم العاجل بدلاً من الاكتفاء بالحوار الداعم."
+    ]
+  },
+  {
+    "id": "nf-2840",
+    "number": 2840,
+    "title": "Question 2840",
+    "topic": "mental",
+    "question": [
+      "A patient occasionally interprets unrelated television comments as having special personal meaning but can consider that this interpretation may be mistaken. Which term describes this experience?",
+      [
+        "Thought blocking",
+        "Ideas of reference",
+        "Avolition",
+        "Compulsion"
+      ],
+      1,
+      "Ideas of reference assign personal significance to unrelated events."
+    ],
+    "keyIdea": "Ideas of reference can occur in schizotypal personality disorder but are not sufficient to diagnose it.",
+    "keyIdeaAr": "قد تظهر أفكار الإشارة في اضطراب الشخصية الفصامية النمط، لكنها لا تكفي لتشخيصه.",
+    "rationales": [
+      "Thought blocking is an abrupt interruption of thought.",
+      "Ideas of reference assign personal significance to unrelated events.",
+      "Avolition describes reduced motivation.",
+      "Compulsions are repetitive acts or mental rituals."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1255 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Schizotypal personality disorder",
+        "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/schizotypal-personality-disorder-stpd"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/schizotypal-personality-disorder-stpd",
+    "answerDistinction": [
+      "A fixed conviction despite contrary evidence may represent a delusion of reference. Assess the broader clinical and cultural context.",
+      "قد يمثل الاعتقاد الراسخ رغم الأدلة المخالفة ضلالة إشارة؛ قيّم السياق السريري والثقافي الأوسع."
+    ]
+  },
+  {
+    "id": "nf-2841",
+    "number": 2841,
+    "title": "Question 2841",
+    "topic": "mental",
+    "question": [
+      "For more than six months, a patient has distressing physical symptoms and excessive persistent health-related thoughts and behaviors that disrupt daily functioning. Appropriate medical assessment is ongoing. Which condition should be considered?",
+      [
+        "Factitious disorder solely because investigations are normal",
+        "Malingering solely because symptoms recur",
+        "Somatic symptom disorder",
+        "Delirium"
+      ],
+      2,
+      "Persistent distressing symptoms and excessive related thoughts or behaviors fit this disorder."
+    ],
+    "keyIdea": "Somatic symptom disorder is defined by distressing symptoms and excessive related responses, not by absence of medical disease.",
+    "keyIdeaAr": "يتحدد اضطراب الأعراض الجسدية بالأعراض المسببة للضيق والاستجابات المفرطة المرتبطة بها، وليس بغياب المرض العضوي.",
+    "rationales": [
+      "Normal investigations do not establish deliberate deception.",
+      "Recurrent symptoms do not establish external motivation or fabrication.",
+      "Persistent distressing symptoms and excessive related thoughts or behaviors fit this disorder.",
+      "Delirium involves acute changes in attention and awareness."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1257 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "APA: Somatic symptom disorder",
+        "url": "https://www.psychiatry.org/patients-families/somatic-symptom-disorder/what-is-somatic-symptom-disorder/"
+      }
+    ],
+    "reference": "https://www.psychiatry.org/patients-families/somatic-symptom-disorder/what-is-somatic-symptom-disorder/",
+    "answerDistinction": [
+      "New or changing physical symptoms still require appropriate medical assessment. Predominant health anxiety with minimal somatic symptoms suggests a different differential.",
+      "تظل الأعراض الجسدية الجديدة أو المتغيرة بحاجة إلى تقييم طبي مناسب. وقد يشير القلق الصحي الغالب مع أعراض جسدية قليلة إلى تشخيص تفريقي آخر."
+    ]
+  },
+  {
+    "id": "nf-2842",
+    "number": 2842,
+    "title": "Question 2842",
+    "topic": "mental",
+    "question": [
+      "A psychiatric inpatient is pacing, shouting and clenching their fists. Which immediate response best protects safety?",
+      [
+        "Approach alone and block the exit",
+        "Argue about the patient's beliefs",
+        "Immediately impose punishment",
+        "Maintain safe distance, summon appropriate staff assistance and use calm de-escalation while protecting others"
+      ],
+      3,
+      "Safety, support and de-escalation are immediate priorities."
+    ],
+    "keyIdea": "Recognize escalating behavior and respond with proportionate, least restrictive safety measures.",
+    "keyIdeaAr": "تعرّف على تصاعد السلوك واستجب بتدابير سلامة متناسبة وأقل تقييداً.",
+    "rationales": [
+      "Blocking escape may escalate distress.",
+      "Arguing can worsen agitation.",
+      "Punishment is not therapeutic.",
+      "Safety, support and de-escalation are immediate priorities."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1258 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Violence and aggression",
+        "url": "https://www.nice.org.uk/guidance/ng10/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng10/chapter/recommendations",
+    "answerDistinction": [
+      "If an immediate threat cannot be safely managed by de-escalation, follow emergency procedures and applicable rules for restrictive interventions.",
+      "إذا تعذر تدبير التهديد الفوري بأمان عبر خفض التصعيد، فاتبع إجراءات الطوارئ والقواعد المعمول بها للتدخلات التقييدية."
+    ]
+  },
+  {
+    "id": "nf-2843",
+    "number": 2843,
+    "title": "Question 2843",
+    "topic": "mental",
+    "question": [
+      "A psychiatric inpatient repeatedly threatens other patients and violates agreed unit rules. Which ongoing nursing strategy is most appropriate?",
+      [
+        "Communicate clear behavioral limits consistently, use respectful language and coordinate a team safety plan",
+        "Use humiliation as a consequence",
+        "Allow different staff members to make contradictory rules",
+        "Assume the diagnosis alone determines the patient's behavior"
+      ],
+      0,
+      "Consistent professional boundaries and an individualized safety plan reduce ambiguity."
+    ],
+    "keyIdea": "Set clear, respectful limits based on behavior rather than stereotypes about personality disorders.",
+    "keyIdeaAr": "ضع حدوداً واضحة ومحترمة بناءً على السلوك لا على الصور النمطية لاضطرابات الشخصية.",
+    "rationales": [
+      "Consistent professional boundaries and an individualized safety plan reduce ambiguity.",
+      "Humiliation is inappropriate.",
+      "Inconsistent boundaries may undermine care.",
+      "Behavior must be assessed individually."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1261 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Violence and aggression",
+        "url": "https://www.nice.org.uk/guidance/ng10/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng10/chapter/recommendations",
+    "answerDistinction": [
+      "An imminent threat requires immediate safety measures; routine boundary setting alone is insufficient.",
+      "يتطلب التهديد الوشيك تدابير سلامة فورية؛ ولا يكفي وضع الحدود الروتيني وحده."
+    ]
+  },
+  {
+    "id": "nf-2844",
+    "number": 2844,
+    "title": "Question 2844",
+    "topic": "mental",
+    "question": [
+      "A patient who recently expressed suicidal thoughts suddenly appears cheerful after several days of severe depression. What is the most appropriate nursing response?",
+      [
+        "Discontinue safety precautions solely because mood improved",
+        "Reassess suicide risk directly, communicate the change and review the observation plan",
+        "Assume recovery is complete",
+        "Avoid discussing suicidal thoughts"
+      ],
+      1,
+      "Reassessment is warranted; observation should be individualized."
+    ],
+    "keyIdea": "Changes in mood require contextual reassessment rather than automatic assumptions of recovery or danger.",
+    "keyIdeaAr": "تتطلب تغيرات المزاج إعادة تقييم ضمن السياق بدلاً من الافتراض التلقائي للتعافي أو الخطر.",
+    "rationales": [
+      "Apparent improvement does not establish safety.",
+      "Reassessment is warranted; observation should be individualized.",
+      "Mood alone does not establish recovery.",
+      "Direct assessment is appropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1266 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Depression",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "answerDistinction": [
+      "If current suicidal intent or inability to remain safe is identified, activate immediate protective measures and urgent clinical assessment.",
+      "إذا ظهرت نية انتحارية حالية أو تعذر الحفاظ على السلامة، فعّل تدابير الحماية الفورية والتقييم السريري العاجل."
+    ]
+  },
+  {
+    "id": "nf-2845",
+    "number": 2845,
+    "title": "Question 2845",
+    "topic": "mental",
+    "question": [
+      "A patient with insomnia is reviewing sleep hygiene. Which statement requires correction?",
+      [
+        "I will keep a regular wake time.",
+        "I may read a relaxing book before bedtime, outside the bed.",
+        "I will drink caffeinated coffee shortly before bedtime to help me sleep.",
+        "I will keep my sleeping environment comfortable."
+      ],
+      2,
+      "Caffeine near bedtime can interfere with sleep."
+    ],
+    "keyIdea": "Relaxing reading before bed is acceptable; reserve the bed for sleep as part of stimulus control.",
+    "keyIdeaAr": "القراءة المريحة قبل النوم مقبولة؛ وخصص السرير للنوم ضمن التحكم بالمثيرات.",
+    "rationales": [
+      "Regular wake times support sleep regulation.",
+      "Quiet reading before bed can aid relaxation.",
+      "Caffeine near bedtime can interfere with sleep.",
+      "A comfortable environment supports sleep."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1269 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Insomnia",
+        "url": "https://www.nhs.uk/conditions/insomnia/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/insomnia/",
+    "answerDistinction": [
+      "Persistent insomnia merits assessment and evidence-based treatment such as cognitive behavioral therapy for insomnia, rather than relying on sleep hygiene alone.",
+      "يستدعي الأرق المستمر التقييم والعلاج المبني على الأدلة مثل العلاج المعرفي السلوكي للأرق، وليس الاكتفاء بنظافة النوم."
+    ]
+  },
+  {
+    "id": "nf-2846",
+    "number": 2846,
+    "title": "Question 2846",
+    "topic": "mental",
+    "question": [
+      "A nurse finds an inpatient actively injuring themselves. Which response is the immediate priority?",
+      [
+        "Wait until scheduled psychiatric rounds",
+        "Criticize the behavior",
+        "Document without intervening",
+        "Summon help, protect the patient from further injury, assess physical needs and arrange urgent mental-health review"
+      ],
+      3,
+      "Immediate physical safety and assessment take priority."
+    ],
+    "keyIdea": "Respond to self-harm compassionately and address injury, immediate safety and psychosocial needs.",
+    "keyIdeaAr": "استجب لإيذاء النفس بتعاطف وعالج الإصابة والسلامة الفورية والاحتياجات النفسية الاجتماعية.",
+    "rationales": [
+      "Active injury requires prompt intervention.",
+      "Judgmental responses are inappropriate.",
+      "Documentation does not replace urgent care.",
+      "Immediate physical safety and assessment take priority."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1271 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Self-harm",
+        "url": "https://www.nice.org.uk/guidance/ng225/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng225/chapter/recommendations",
+    "answerDistinction": [
+      "Observation intensity and environmental precautions depend on individual assessment and local policy; a psychiatric diagnosis alone does not determine them.",
+      "تعتمد شدة المراقبة والاحتياطات البيئية على التقييم الفردي والسياسة المحلية؛ ولا يحددها التشخيص النفسي وحده."
+    ]
+  },
+  {
+    "id": "nf-2847",
+    "number": 2847,
+    "title": "Question 2847",
+    "topic": "mental",
+    "question": [
+      "During an interview, a patient moves so close that the nurse feels unsafe. Which response is appropriate?",
+      [
+        "Calmly request more personal space, adjust position and maintain a safe exit route",
+        "Push the patient away without warning",
+        "Ignore the discomfort and remain trapped",
+        "Shout an accusation"
+      ],
+      0,
+      "Respectful boundary setting and safe positioning support de-escalation."
+    ],
+    "keyIdea": "Use clear verbal boundaries and respect personal space while maintaining safety.",
+    "keyIdeaAr": "استخدم حدوداً لفظية واضحة واحترم المساحة الشخصية مع الحفاظ على السلامة.",
+    "rationales": [
+      "Respectful boundary setting and safe positioning support de-escalation.",
+      "Unnecessary physical contact can escalate risk.",
+      "The nurse should maintain safe positioning.",
+      "Accusations can escalate distress."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1274 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Violence and aggression",
+        "url": "https://www.nice.org.uk/guidance/ng10/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng10/chapter/recommendations",
+    "answerDistinction": [
+      "If the patient becomes threatening or blocks safe movement, summon assistance and follow the emergency safety procedure.",
+      "إذا أصبح المريض مهدداً أو أعاق الحركة الآمنة، فاطلب المساعدة واتبع إجراءات السلامة الطارئة."
+    ]
+  },
+  {
+    "id": "nf-2848",
+    "number": 2848,
+    "title": "Question 2848",
+    "topic": "mental",
+    "question": [
+      "A medically stable psychiatric inpatient says, 'I do not want to talk. Leave me alone.' Which response is therapeutic?",
+      [
+        "You must tell me everything immediately.",
+        "I respect that you want some space. I am available to listen when you are ready.",
+        "I will never return to check on you.",
+        "You are being unreasonable."
+      ],
+      1,
+      "This respects preferences while maintaining supportive availability."
+    ],
+    "keyIdea": "Offer support without forcing conversation; continue clinically appropriate assessment and follow-up.",
+    "keyIdeaAr": "قدّم الدعم دون فرض الحديث؛ واستمر بالتقييم والمتابعة المناسبين سريرياً.",
+    "rationales": [
+      "Coercive conversation undermines trust.",
+      "This respects preferences while maintaining supportive availability.",
+      "Abandoning monitoring may be unsafe.",
+      "Judgment is not therapeutic."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1276 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Depression",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "answerDistinction": [
+      "If immediate safety concerns exist, explain necessary observation and seek clinical assistance rather than leaving the patient unsupervised.",
+      "إذا وُجدت مخاوف سلامة فورية، فاشرح المراقبة اللازمة واطلب المساعدة السريرية بدلاً من ترك المريض دون مراقبة."
+    ]
+  },
+  {
+    "id": "nf-2849",
+    "number": 2849,
+    "title": "Question 2849",
+    "topic": "mental",
+    "question": [
+      "An autistic child is repeatedly striking their head against a hard surface and is at risk of injury. What is the first nursing priority?",
+      [
+        "Demand an explanation before intervening",
+        "Assume the behavior is deliberate misconduct",
+        "Protect the child from immediate injury using the least restrictive safe approach and assess for pain or other triggers",
+        "Ignore the behavior because it is associated with autism"
+      ],
+      2,
+      "Immediate injury prevention and assessment are appropriate."
+    ],
+    "keyIdea": "Self-injurious behavior warrants safety measures and assessment for pain, communication needs and environmental triggers.",
+    "keyIdeaAr": "يستلزم سلوك إيذاء النفس تدابير سلامة وتقييماً للألم واحتياجات التواصل والمحفزات البيئية.",
+    "rationales": [
+      "Protection cannot wait for an explanation.",
+      "Behavior may reflect distress or unmet needs.",
+      "Immediate injury prevention and assessment are appropriate.",
+      "Self-injury requires assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1284 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Autism support and management",
+        "url": "https://www.nice.org.uk/guidance/cg170/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg170/chapter/Recommendations",
+    "answerDistinction": [
+      "Signs of head injury or neurological change require urgent medical assessment. Longer-term support should be based on individualized functional assessment.",
+      "تستلزم علامات إصابة الرأس أو التغير العصبي تقييماً طبياً عاجلاً؛ ويجب أن يستند الدعم طويل الأمد إلى تقييم وظيفي فردي."
+    ]
+  },
+  {
+    "id": "nf-2850",
+    "number": 2850,
+    "title": "Question 2850",
+    "topic": "mental",
+    "question": [
+      "An older hospitalized patient with delirium becomes more disoriented at night. Which environmental intervention is appropriate alongside evaluation and treatment of causes?",
+      [
+        "Keep the room completely dark regardless of safety",
+        "Increase television volume overnight",
+        "Wake the patient every few minutes without clinical need",
+        "Reduce unnecessary noise, provide suitable lighting and calmly reorient the patient"
+      ],
+      3,
+      "Appropriate lighting and reorientation support cognition while reducing disturbance."
+    ],
+    "keyIdea": "Delirium care combines identification of causes with orientation, sleep support and environmental adjustments.",
+    "keyIdeaAr": "تجمع رعاية الهذيان بين تحديد الأسباب ودعم التوجه والنوم وتعديل البيئة.",
+    "rationales": [
+      "Complete darkness may impair orientation and safety.",
+      "Noise may disrupt sleep.",
+      "Unnecessary interruptions can worsen sleep disturbance.",
+      "Appropriate lighting and reorientation support cognition while reducing disturbance."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1294 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE: Delirium",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+    "answerDistinction": [
+      "New or worsening delirium requires assessment for acute illness, medication effects and other reversible causes; environmental measures do not replace treatment.",
+      "يستلزم الهذيان الجديد أو المتفاقم تقييم المرض الحاد وتأثيرات الأدوية والأسباب القابلة للعلاج؛ ولا تغني التدابير البيئية عن العلاج."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
