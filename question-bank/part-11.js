@@ -35311,6 +35311,269 @@ const items=[
       "If immediate resuscitation is needed, begin it without waiting for the Apgar assessment; additional scores may be required for a low five-minute score.",
       "إذا لزم الإنعاش الفوري فابدأ دون انتظار تقييم أبغار؛ وقد يلزم تكرار التقييم عند انخفاض درجة الدقيقة الخامسة."
     ]
+  },
+  {
+    "id": "nf-3001",
+    "number": 3001,
+    "title": "Question 3001",
+    "topic": "maternity",
+    "question": [
+      "Before a routine neonatal heel-prick blood sample, the nurse notices that the heel is blue and cool. What should the nurse do first?",
+      [
+        "Puncture immediately and squeeze firmly",
+        "Defer sampling from that site and assess the infant's perfusion and clinical status",
+        "Immerse the foot in hot water",
+        "Assume the discoloration is normal without assessing the infant"
+      ],
+      1,
+      "Assessment is needed before sampling a potentially poorly perfused extremity."
+    ],
+    "keyIdea": "Capillary sampling requires an appropriate, adequately perfused site; keep the infant warm and investigate persistent abnormal perfusion.",
+    "keyIdeaAr": "يتطلب أخذ عينة شعرية موضعاً مناسباً ذا تروية كافية؛ حافظ على دفء الرضيع وقيّم استمرار اضطراب التروية.",
+    "rationales": [
+      "Firm squeezing can compromise sample quality, and a poorly perfused site is unsuitable.",
+      "Assessment is needed before sampling a potentially poorly perfused extremity.",
+      "Hot water may cause thermal injury.",
+      "Discoloration cannot safely be attributed to cold without assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1469 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Paediatric and neonatal blood sampling",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK138647/"
+      },
+      {
+        "label": "Heel Stick Blood Sampling: contraindications",
+        "url": "https://accessemergencymedicine.mhmedical.com/content.aspx?bookid=2498&sectionid=201309047"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK138647/",
+    "answerDistinction": [
+      "If the infant is otherwise well and peripheral perfusion returns to normal, sampling can proceed according to local policy. Persistent cyanosis or other signs of illness require escalation.",
+      "إذا كان الرضيع بحالة جيدة وعادت التروية الطرفية إلى طبيعتها فيمكن أخذ العينة وفق سياسة المنشأة. أما استمرار الزرقة أو علامات المرض فيتطلب التصعيد."
+    ]
+  },
+  {
+    "id": "nf-3002",
+    "number": 3002,
+    "title": "Question 3002",
+    "topic": "maternity",
+    "question": [
+      "A stable newborn with esophageal atresia and a distal tracheoesophageal fistula awaits surgical repair in a continuously monitored NICU. The specialist team prescribes prone positioning with the right side down. What additional positioning measure helps reduce aspiration of gastric contents?",
+      [
+        "Place the head lower than the stomach",
+        "Keep the infant flat without regard to the prescribed plan",
+        "Elevate the head approximately 30–40 degrees as prescribed",
+        "Seat the newborn unsupported"
+      ],
+      2,
+      "Head elevation with the specified monitored position can help reduce gastric reflux and aspiration risk."
+    ],
+    "keyIdea": "Preoperative positioning for esophageal atresia with a distal fistula is individualized in the monitored NICU to reduce aspiration, together with withholding feeds and prescribed pouch drainage.",
+    "keyIdeaAr": "تُحدد وضعية حديث الولادة المصاب برتق المريء وناسور رغامي مريئي سفلي بصورة فردية في وحدة العناية المراقبة لتقليل الاستنشاق الرئوي، مع منع التغذية الفموية وتصريف الجيب المريئي حسب الخطة.",
+    "rationales": [
+      "Head-down positioning may promote reflux toward the airway.",
+      "Flat positioning disregards the specific aspiration-prevention plan.",
+      "Head elevation with the specified monitored position can help reduce gastric reflux and aspiration risk.",
+      "Unsupported sitting is inappropriate for a newborn."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1470 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Esophageal atresia",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/esophageal-atresia"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/esophageal-atresia",
+    "answerDistinction": [
+      "This supervised therapeutic position is not a home sleep recommendation. Stable infants at home should follow safe supine sleep guidance; anatomy, respiratory status and team orders determine hospital positioning.",
+      "هذه وضعية علاجية تحت المراقبة وليست توصية للنوم المنزلي. يتبع الرضيع المستقر في المنزل إرشادات النوم الآمن على الظهر؛ وتحدد البنية التشريحية والحالة التنفسية وأوامر الفريق وضعية المستشفى."
+    ]
+  },
+  {
+    "id": "nf-3003",
+    "number": 3003,
+    "title": "Question 3003",
+    "topic": "maternity",
+    "question": [
+      "A stable newborn has an open myelomeningocele and is awaiting neurosurgical evaluation. Which dressing should the nurse prepare according to the neonatal care protocol?",
+      [
+        "A dry adhesive dressing directly on exposed neural tissue",
+        "A sterile nonadherent dressing moistened with normal saline",
+        "A tightly applied pressure dressing",
+        "An alcohol-soaked gauze dressing"
+      ],
+      1,
+      "A sterile moist nonadherent dressing protects exposed tissue from drying and contamination."
+    ],
+    "keyIdea": "Protect exposed neural tissue from drying, pressure and contamination while arranging specialist care and maintaining latex precautions.",
+    "keyIdeaAr": "احمِ النسيج العصبي المكشوف من الجفاف والضغط والتلوث أثناء ترتيب الرعاية المتخصصة ومراعاة احتياطات اللاتكس.",
+    "rationales": [
+      "Dry adhesive material may damage exposed tissue.",
+      "A sterile moist nonadherent dressing protects exposed tissue from drying and contamination.",
+      "Direct pressure can injure the lesion.",
+      "Alcohol can damage exposed tissue."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1471 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Connecticut Children's: Neural tube defect postnatal management",
+        "url": "https://www.connecticutchildrens.org/medical-professionals/clinical-pathways/neural-tube-defect-myelomeningocele-postnatal-management"
+      }
+    ],
+    "reference": "https://www.connecticutchildrens.org/medical-professionals/clinical-pathways/neural-tube-defect-myelomeningocele-postnatal-management",
+    "answerDistinction": [
+      "An intact skin-covered meningocele may need a different dressing plan. Airway or circulatory instability takes priority over routine dressing care.",
+      "قد تحتاج القيلة السحائية المغطاة بجلد سليم إلى خطة ضماد مختلفة. عدم استقرار مجرى الهواء أو الدورة الدموية له الأولوية على العناية الروتينية بالضماد."
+    ]
+  },
+  {
+    "id": "nf-3004",
+    "number": 3004,
+    "title": "Question 3004",
+    "topic": "medical",
+    "question": [
+      "During a review of male reproductive anatomy, which paired glands below the prostate release lubricating fluid into the urethra?",
+      [
+        "Adrenal glands",
+        "Seminal vesicles",
+        "Parathyroid glands",
+        "Bulbourethral (Cowper) glands"
+      ],
+      3,
+      "The bulbourethral glands secrete lubricating fluid into the urethra."
+    ],
+    "keyIdea": "The paired bulbourethral glands are accessory male reproductive glands situated below the prostate.",
+    "keyIdeaAr": "الغدتان البصليتان الإحليليتان (غدتا كوبر) غدتان ملحقتان بالجهاز التناسلي الذكري تقعان أسفل البروستاتا.",
+    "rationales": [
+      "Adrenal glands secrete hormones into the circulation.",
+      "Seminal vesicles contribute nutrient-rich fluid to semen but are not the glands below the prostate.",
+      "Parathyroid glands regulate calcium homeostasis.",
+      "The bulbourethral glands secrete lubricating fluid into the urethra."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1492 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Cleveland Clinic: Male reproductive system",
+        "url": "https://my.clevelandclinic.org/health/body/9117-male-reproductive-system"
+      }
+    ],
+    "reference": "https://my.clevelandclinic.org/health/body/9117-male-reproductive-system",
+    "answerDistinction": [
+      "If the question describes paired glands adjacent to the female urethral opening, the answer is Skene glands, not Cowper glands.",
+      "إذا وصف السؤال غدتين بجوار فتحة الإحليل الأنثوي فالإجابة غدتا سكين وليستا غدتي كوبر."
+    ]
+  },
+  {
+    "id": "nf-3005",
+    "number": 3005,
+    "title": "Question 3005",
+    "topic": "nutrition",
+    "question": [
+      "A student is reviewing the nutrients required to form retinal visual pigments and maintain normal dark adaptation. Which vitamin is essential for this function?",
+      [
+        "Vitamin A",
+        "Vitamin K",
+        "Vitamin B12",
+        "Vitamin D"
+      ],
+      0,
+      "Vitamin A provides retinal, a component of visual pigments such as rhodopsin."
+    ],
+    "keyIdea": "Vitamin A supports visual pigment function and ocular surface health; deficiency may cause night blindness.",
+    "keyIdeaAr": "يدعم فيتامين أ وظيفة الأصباغ البصرية وصحة سطح العين، وقد يسبب نقصه العشى الليلي.",
+    "rationales": [
+      "Vitamin A provides retinal, a component of visual pigments such as rhodopsin.",
+      "Vitamin K is chiefly associated with synthesis of functional clotting proteins.",
+      "Vitamin B12 is needed for neurologic function and blood cell formation but is not the retinal chromophore precursor.",
+      "Vitamin D is principally involved in calcium and phosphate homeostasis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1495 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH Office of Dietary Supplements: Vitamin A",
+        "url": "https://ods.od.nih.gov/factsheets/vitamina-HealthProfessional/"
+      }
+    ],
+    "reference": "https://ods.od.nih.gov/factsheets/vitamina-HealthProfessional/",
+    "answerDistinction": [
+      "Night blindness has causes other than vitamin A deficiency. Assess the clinical context rather than assuming deficiency or recommending high-dose supplementation.",
+      "للعشى الليلي أسباب أخرى غير نقص فيتامين أ. قيّم السياق السريري بدلاً من افتراض النقص أو التوصية بمكملات عالية الجرعة."
+    ]
+  },
+  {
+    "id": "nf-3006",
+    "number": 3006,
+    "title": "Question 3006",
+    "topic": "medical",
+    "question": [
+      "Which paired glands located near the female external urethral opening contribute lubricating secretions?",
+      [
+        "Bartholin glands",
+        "Skene (paraurethral) glands",
+        "Thyroid lobes",
+        "Bulbourethral glands of the male reproductive tract"
+      ],
+      1,
+      "Skene glands lie beside the female urethral opening and produce secretions."
+    ],
+    "keyIdea": "Skene glands are paraurethral glands in female anatomy; distinguish them from the greater vestibular glands.",
+    "keyIdeaAr": "غدتا سكين غدتان مجاورتان للإحليل الأنثوي؛ ويجب تمييزهما عن الغدتين الدهليزيتين الكبريين.",
+    "rationales": [
+      "Bartholin glands are situated near the vaginal opening rather than directly adjacent to the urethral opening.",
+      "Skene glands lie beside the female urethral opening and produce secretions.",
+      "The thyroid is an endocrine gland in the neck.",
+      "Male bulbourethral glands are located below the prostate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1496 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Cleveland Clinic: Skene glands",
+        "url": "https://my.clevelandclinic.org/health/body/24089-skenes-gland"
+      }
+    ],
+    "reference": "https://my.clevelandclinic.org/health/body/24089-skenes-gland",
+    "answerDistinction": [
+      "A question describing glands on either side of the posterior vaginal opening refers to Bartholin glands; location distinguishes the two.",
+      "يشير السؤال الذي يصف غدتين على جانبي الجزء الخلفي من فتحة المهبل إلى غدتي بارثولين؛ فالموضع يميز بينهما."
+    ]
+  },
+  {
+    "id": "nf-3007",
+    "number": 3007,
+    "title": "Question 3007",
+    "topic": "nutrition",
+    "question": [
+      "A patient avoids red meat and asks whether this alone proves they have riboflavin deficiency. Which response is most appropriate?",
+      [
+        "Everyone who avoids red meat develops riboflavin deficiency",
+        "Riboflavin is available only from red meat",
+        "Assess total dietary intake because dairy, eggs and fortified grains can also supply riboflavin",
+        "Red meat avoidance proves that vitamin supplements are unnecessary"
+      ],
+      2,
+      "Total dietary intake determines whether alternative sources provide sufficient riboflavin."
+    ],
+    "keyIdea": "Riboflavin (vitamin B2) is obtained from several food groups; inadequate overall intake rather than red-meat avoidance alone creates deficiency risk.",
+    "keyIdeaAr": "يُحصل على الريبوفلافين (فيتامين ب2) من مجموعات غذائية متعددة؛ ويزيد نقص المدخول الكلي خطر العوز وليس تجنب اللحوم الحمراء وحده.",
+    "rationales": [
+      "Avoiding a single food does not establish a nutrient deficiency.",
+      "Riboflavin is present in a variety of animal and fortified plant foods.",
+      "Total dietary intake determines whether alternative sources provide sufficient riboflavin.",
+      "Supplement needs depend on individual dietary and clinical assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1498 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH Office of Dietary Supplements: Riboflavin",
+        "url": "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/"
+      }
+    ],
+    "reference": "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/",
+    "answerDistinction": [
+      "A restrictive diet that excludes multiple riboflavin sources without suitable alternatives warrants more detailed dietary assessment. Symptoms and laboratory evaluation may be needed to identify deficiency.",
+      "يستدعي النظام الغذائي المقيد الذي يستبعد مصادر متعددة للريبوفلافين دون بدائل مناسبة تقييماً غذائياً أدق. وقد تلزم الأعراض والفحوص المخبرية لتحديد العوز."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
