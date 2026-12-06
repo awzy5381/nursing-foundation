@@ -3207,31 +3207,35 @@
       "title": "Question 1788",
       "topic": "maternity",
       "question": [
-        "A woman at 32 weeks of gestation is known to have placenta previa. What advice should the nurse give?",
+        "A patient at 32 weeks with confirmed placenta previa is clinically stable and receiving discharge counseling. Which advice is most important?",
         [
-          "Bed rest",
-          "Daily vigorous exercise",
-          "Regular digital vaginal examinations",
-          "Sexual intercourse as tolerated"
+          "Seek immediate maternity assessment for any vaginal bleeding, contractions or pain",
+          "Remain on strict bed rest throughout pregnancy regardless of the obstetric plan",
+          "Arrange routine digital vaginal examinations to monitor the placenta",
+          "Wait until the next appointment if bleeding starts"
         ],
         0,
-        "Activity restriction or bed rest lowers the risk of bleeding when the placenta covers the cervical opening, and any bleeding needs urgent care."
+        "Bleeding, contractions or pain require immediate contact with the maternity service."
       ],
-      "keyIdea": "With placenta previa, avoid vaginal exams, intercourse and strenuous activity, and treat any bleeding as an emergency.",
+      "keyIdea": "Placenta previa requires individualized obstetric care and urgent assessment for bleeding, pain or contractions; routine bed rest is not evidence-based.",
       "rationales": [
-        "Activity restriction or bed rest lowers the risk of bleeding when the placenta covers the cervical opening, and any bleeding needs urgent care.",
-        "Vigorous exercise can provoke bleeding in placenta previa.",
-        "Digital vaginal examinations are contraindicated because they can disturb the placenta and cause hemorrhage.",
-        "Intercourse is avoided in placenta previa because it can trigger bleeding."
+        "Bleeding, contractions or pain require immediate contact with the maternity service.",
+        "Routine bed rest has no established benefit for placenta previa and may cause harm.",
+        "Digital vaginal examination can provoke hemorrhage and is not a routine monitoring method.",
+        "Bleeding can become severe; do not wait for scheduled follow-up."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 101",
       "clinicalReferences": [
         {
-          "label": "NHS: Low-lying placenta (placenta praevia)",
-          "url": "https://www.nhs.uk/conditions/placenta-praevia/"
+          "label": "RCOG: Placenta praevia",
+          "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/placenta-praevia-placenta-accreta-and-vasa-praevia/"
+        },
+        {
+          "label": "SOGC guideline 402: Placenta previa",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1701216319307261"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/placenta-praevia/"
+      "reference": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/placenta-praevia-placenta-accreta-and-vasa-praevia/"
     },
     {
       "id": "nf-1789",
@@ -4007,31 +4011,31 @@
       "title": "Question 1813",
       "topic": "medical",
       "question": [
-        "A patient is admitted to the ICU. The patient is semiconscious, disoriented and vomiting, with a Glasgow Coma Scale (GCS) score of 10. How often should the nurse assess the GCS?",
+        "An adult is admitted for observation after a head injury. Initial resuscitation and urgent clinical evaluation are underway; GCS is 10. Under NICE NG232, what is the minimum frequency of documented neurological observations until GCS reaches 15?",
         [
-          "Every 15 minutes",
+          "Every 30 minutes",
           "Every hour",
-          "Every 2 to 4 hours",
-          "Every shift"
+          "Every 4 hours",
+          "Once per shift"
         ],
-        1,
-        "Hourly neuro checks suit a patient with a reduced level of consciousness and vomiting who may deteriorate."
+        0,
+        "NICE specifies half-hourly observations until GCS reaches 15; closer monitoring may be required."
       ],
-      "keyIdea": "A patient with a reduced GCS needs frequent neuro checks, commonly hourly, to detect deterioration early.",
+      "keyIdea": "For inpatient head injury observation under NICE NG232, record neurological observations at least every 30 minutes until GCS is 15. This does not replace urgent evaluation and treatment.",
       "rationales": [
-        "Every 15 minutes is for a rapidly deteriorating or unstable patient (for example, after a GCS drop); this patient is not yet described as worsening.",
-        "Hourly neuro checks suit a patient with a reduced level of consciousness and vomiting who may deteriorate.",
-        "Every 2 to 4 hours is for a stable patient who has improved, for example GCS 15; it is too infrequent here.",
-        "Once per shift would miss early deterioration in an ICU patient with GCS 10."
+        "NICE specifies half-hourly observations until GCS reaches 15; closer monitoring may be required.",
+        "Hourly observation is less frequent than the stated minimum for this patient.",
+        "Four-hourly observation is inappropriate at GCS 10.",
+        "Once-per-shift observation is inadequate."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 126",
       "clinicalReferences": [
         {
-          "label": "NICE CG176: Head injury assessment and early management",
-          "url": "https://www.nice.org.uk/guidance/cg176"
+          "label": "NICE NG232: Head injury observation",
+          "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
         }
       ],
-      "reference": "https://www.nice.org.uk/guidance/cg176"
+      "reference": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
     },
     {
       "id": "nf-1814",
@@ -4551,31 +4555,35 @@
       "title": "Question 1830",
       "topic": "pediatric",
       "question": [
-        "A nurse is caring for an infant immediately after surgical repair of a cleft lip. Which positioning is most appropriate to protect the suture line?",
+        "An infant is stable after cleft lip repair and is being prepared for routine sleep at home. Which positioning advice protects the repair and follows infant safe-sleep practice?",
         [
-          "Prone position",
-          "Side-lying position with the face turned toward the mattress",
-          "Supine, on the back, with elbow restraints to prevent the infant from touching the site",
-          "Trendelenburg position"
+          "Prone with the lip against the mattress",
+          "Side-lying supported by loose pillows",
+          "Supine on a firm, flat sleep surface, with the repair free of pressure",
+          "Trendelenburg with the head below the body"
         ],
         2,
-        "Correct: lying on the back keeps pressure off the repair, and elbow restraints stop hands and objects reaching the suture line."
+        "Supine sleep on a firm, flat surface protects the repair and follows safe-sleep guidance."
       ],
-      "keyIdea": "After cleft lip repair, keep the infant supine or semi-upright and use elbow restraints to protect the suture line.",
+      "keyIdea": "After cleft lip repair, protect the incision and use routine supine safe sleep unless the treating team gives a specific medically necessary alternative.",
       "rationales": [
-        "Prone lets the face rub on the mattress and can damage the suture line.",
-        "Turning the face toward the mattress presses and rubs the incision and raises the risk of rubbing and bleeding.",
-        "Correct: lying on the back keeps pressure off the repair, and elbow restraints stop hands and objects reaching the suture line.",
-        "Trendelenburg increases pressure and bleeding in the head and face and adds aspiration risk."
+        "Prone sleeping increases sleep-related risk and may put pressure on the repair.",
+        "Side sleeping with loose pillows is not routine safe sleep.",
+        "Supine sleep on a firm, flat surface protects the repair and follows safe-sleep guidance.",
+        "Trendelenburg is not appropriate routine infant sleep positioning."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 143",
       "clinicalReferences": [
         {
-          "label": "NHS: Cleft lip and palate",
-          "url": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+          "label": "Nationwide Children's: Cleft lip repair",
+          "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
+        },
+        {
+          "label": "AAP safe sleep recommendations",
+          "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+      "reference": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
     },
     {
       "id": "nf-1831",
@@ -5095,31 +5103,35 @@
       "title": "Question 1847",
       "topic": "pediatric",
       "question": [
-        "A child had a cleft lip repaired and currently has elbow restraints in place. What should the nurse do?",
+        "A child recovering from cleft lip repair has prescribed elbow immobilizers. Which nursing action is appropriate?",
         [
-          "Remove the restraints every 2 hours",
-          "Remove the restraints only when the parents are with the child",
-          "Apply mittens",
-          "Keep the restraints on at all times until the suture line has healed"
+          "Check skin, circulation and comfort and release one immobilizer at a time for supervised movement according to the surgical plan and policy",
+          "Remove both without supervision whenever the child cries",
+          "Apply them tightly enough to prevent all movement of the hands",
+          "Keep them continuously in place without skin inspection"
         ],
         0,
-        "Removing the restraints every 2 hours (one at a time, with the suture line protected) allows skin and circulation checks and arm movement."
+        "Regular assessments and supervised release help prevent injury while protecting the repair."
       ],
-      "keyIdea": "Elbow restraints protect the cleft lip repair but must be released about every 2 hours, one at a time, for skin checks, range of motion and comfort.",
+      "keyIdea": "Prescribed elbow immobilizers require regular skin, neurovascular and comfort checks, with supervised release and movement according to the care plan.",
       "rationales": [
-        "Removing the restraints every 2 hours (one at a time, with the suture line protected) allows skin and circulation checks and arm movement.",
-        "Removing them only when the parents are present may leave the child restrained for long periods, risking skin and circulation problems and distress.",
-        "Mittens do not prevent the elbow from bending, so the child can still reach and injure the suture line; the question asks about care of the restraints already in place.",
-        "Leaving restraints on constantly risks skin breakdown, impaired circulation and joint stiffness; they require regular release and inspection."
+        "Regular assessments and supervised release help prevent injury while protecting the repair.",
+        "Unsupervised removal may allow trauma to the repair.",
+        "Excessive tightness may impair circulation or damage skin.",
+        "Continuous use without assessment can cause pressure injury."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 160",
       "clinicalReferences": [
         {
-          "label": "NHS: Cleft lip and palate",
-          "url": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+          "label": "Children's Hospital Pittsburgh: Cleft lip repair",
+          "url": "https://www.chp.edu/our-services/plastic-surgery/patient-procedures/cleft-lip-repair"
+        },
+        {
+          "label": "Cardinal Glennon: Cleft lip repair discharge instructions",
+          "url": "https://www.ssmhealth.com/cardinal-glennon/services/pediatric-plastic-reconstructive-surgery/cleft-lip-palate/cleft-lip-repair-discharge-instructions"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+      "reference": "https://www.chp.edu/our-services/plastic-surgery/patient-procedures/cleft-lip-repair"
     },
     {
       "id": "nf-1848",
@@ -5287,31 +5299,31 @@
       "title": "Question 1853",
       "topic": "pediatric",
       "question": [
-        "A child has undergone cleft lip repair. Which nursing intervention helps prevent injury or postoperative complications?",
+        "A stable infant recovering from cleft lip repair is being cared for at home. Which intervention protects the surgical site?",
         [
-          "Avoid the prone position",
-          "Place the child in the prone position",
-          "Oral suctioning",
-          "Nasal suctioning"
+          "Avoid pressure or rubbing on the incision and follow the surgeon's feeding and wound-care instructions",
+          "Place the infant prone for routine sleep so the incision touches the mattress",
+          "Perform deep oral suction routinely without a clinical indication",
+          "Insert objects into the repair to inspect it"
         ],
         0,
-        "Avoiding the prone position (use supine or side-lying) prevents the child rubbing the face on the bedding and stops pressure on the fresh suture line."
+        "Avoiding direct trauma and following procedure-specific instructions protects healing."
       ],
-      "keyIdea": "After cleft lip repair, protect the suture line: keep the infant supine or side-lying (not prone), use elbow restraints and avoid putting objects in the mouth.",
+      "keyIdea": "Protect the incision from rubbing and unnecessary instrumentation; follow procedure-specific feeding and wound care.",
       "rationales": [
-        "Avoiding the prone position (use supine or side-lying) prevents the child rubbing the face on the bedding and stops pressure on the fresh suture line.",
-        "The prone position can rub or press on the repair and disrupt the suture line, so it is unsafe.",
-        "Oral suctioning risks touching the suture line, so it is avoided; if needed it is done gently and only by trained staff, not as a preventive routine.",
-        "Nasal suctioning also risks injuring the repair (the upper lip and nostrils are involved), so it is avoided unless airway obstruction requires it."
+        "Avoiding direct trauma and following procedure-specific instructions protects healing.",
+        "Prone sleep is not routine safe sleep and can put pressure on the repair.",
+        "Unnecessary suction can traumatize tissues.",
+        "Objects may disrupt the repair."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 166",
       "clinicalReferences": [
         {
-          "label": "NHS: Cleft lip and palate",
-          "url": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+          "label": "Nationwide Children's: Cleft lip repair",
+          "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+      "reference": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
     },
     {
       "id": "nf-1854",
@@ -8615,31 +8627,35 @@
       "title": "Question 1957",
       "topic": "pediatric",
       "question": [
-        "A child underwent cleft lip repair. Which is the most dangerous postoperative position?",
+        "For routine home sleep after uncomplicated cleft lip repair, which position should the caregiver avoid because it can press the lip incision against the mattress and is unsafe for infant sleep?",
         [
-          "Prone position",
-          "Supine position",
-          "Side-lying position",
-          "Semi-Fowler position"
+          "Prone",
+          "Supine on a firm, flat mattress",
+          "Supine in an empty approved cot",
+          "Supine in an approved bassinet"
         ],
         0,
-        "Prone lets the child rub the face on the bed, risking trauma to the suture line and complicating airway clearance."
+        "Prone sleep may press on the repair and increases sleep-related infant risk."
       ],
-      "keyIdea": "After cleft lip repair, avoid the prone position and anything that puts pressure on the suture line; supine or infant-seat positions are used.",
+      "keyIdea": "Prone home sleep can expose the cleft lip incision to pressure and is not recommended routine infant safe sleep.",
       "rationales": [
-        "Prone lets the child rub the face on the bed, risking trauma to the suture line and complicating airway clearance.",
-        "Supine is the recommended position because it protects the repair from pressure.",
-        "Side-lying may be used with caution and is safe for secretions; it is not the most dangerous.",
-        "Semi-Fowler elevates the head and reduces swelling and is acceptable."
+        "Prone sleep may press on the repair and increases sleep-related infant risk.",
+        "A firm flat surface with supine positioning is recommended.",
+        "An empty approved cot is appropriate for supine sleep.",
+        "An approved bassinet is appropriate for supine sleep."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 270",
       "clinicalReferences": [
         {
-          "label": "NHS: Cleft lip and palate",
-          "url": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+          "label": "Nationwide Children's: Cleft lip repair",
+          "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
+        },
+        {
+          "label": "AAP safe sleep",
+          "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+      "reference": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
     },
     {
       "id": "nf-1958",
@@ -11143,31 +11159,35 @@
       "title": "Question 2036",
       "topic": "pediatric",
       "question": [
-        "After surgical repair of a cleft lip, in which position should the nurse place the child?",
+        "A caregiver notices an infant rubbing the healing cleft lip incision against bedding. The infant is otherwise stable. Which instruction should the nurse reinforce for routine sleep at home?",
         [
-          "On the stomach",
-          "On the side",
-          "In the Trendelenburg position",
-          "In the knee-chest position"
+          "Place the infant face down",
+          "Place the infant supine on a firm, flat, clear sleep surface and follow the surgical protection plan",
+          "Support side sleeping with loose pillows",
+          "Use a car seat as the regular overnight sleep surface"
         ],
         1,
-        "Side-lying (or supine in an infant seat) protects the repair and lets secretions drain, with the suture line kept free of pressure."
+        "Supine sleep avoids face pressure and follows infant safe-sleep recommendations."
       ],
-      "keyIdea": "After cleft lip repair keep the child off the stomach to protect the suture line.",
+      "keyIdea": "For stable infants recovering at home, protect the lip repair with supine safe sleep and individualized postoperative instructions.",
       "rationales": [
-        "Lying on the stomach lets the face rub the bedding and strain the suture line.",
-        "Side-lying (or supine in an infant seat) protects the repair and lets secretions drain, with the suture line kept free of pressure.",
-        "Trendelenburg increases pressure on the head and does not protect the repair or the airway.",
-        "Knee-chest is used for tet spells, not post-cleft repair."
+        "Face-down positioning can injure the incision and is unsafe for routine infant sleep.",
+        "Supine sleep avoids face pressure and follows infant safe-sleep recommendations.",
+        "Loose pillows and side sleep are not recommended.",
+        "A car seat is not a routine overnight sleep surface."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 349",
       "clinicalReferences": [
         {
-          "label": "MedlinePlus: Cleft Lip and Palate",
-          "url": "https://medlineplus.gov/cleftlipandpalate.html"
+          "label": "Nationwide Children's: Cleft lip repair",
+          "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
+        },
+        {
+          "label": "AAP safe sleep",
+          "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304"
         }
       ],
-      "reference": "https://medlineplus.gov/cleftlipandpalate.html"
+      "reference": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
     },
     {
       "id": "nf-2037",
