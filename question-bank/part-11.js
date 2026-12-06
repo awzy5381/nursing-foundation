@@ -27834,6 +27834,302 @@ const items=[
       "Ovulation can precede the first postpartum period. LAM also does not prevent sexually transmitted infections.",
       "قد تحدث الإباضة قبل أول دورة بعد الولادة، كما لا تحمي هذه الطريقة من العدوى المنقولة جنسياً."
     ]
+  },
+  {
+    "id": "nf-2800",
+    "number": 2800,
+    "title": "Question 2800",
+    "topic": "maternity",
+    "question": [
+      "Shoulder dystocia has been recognized, emergency assistance summoned and the McRoberts maneuver initiated. Which additional maneuver may help release the impacted anterior shoulder?",
+      [
+        "Apply fundal pressure",
+        "Apply suprapubic pressure as directed by the trained birth team",
+        "Pull forcefully on the fetal head",
+        "Ask the patient to continue forceful pushing without reassessment"
+      ],
+      1,
+      "Suprapubic pressure can assist shoulder release in conjunction with McRoberts."
+    ],
+    "keyIdea": "Shoulder dystocia requires emergency teamwork and appropriate maneuvers; avoid fundal pressure and excessive traction.",
+    "keyIdeaAr": "يستلزم عسر ولادة الكتف استجابة طارئة من الفريق ومناورات مناسبة؛ ويجب تجنب الضغط على قاع الرحم والشد المفرط.",
+    "rationales": [
+      "Fundal pressure may worsen impaction and cause injury.",
+      "Suprapubic pressure can assist shoulder release in conjunction with McRoberts.",
+      "Excessive traction risks fetal injury.",
+      "Uncoordinated pushing is not a substitute for emergency maneuvers."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1101 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCOG: Shoulder dystocia",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/shoulder-dystocia-green-top-guideline-no-42/"
+      }
+    ],
+    "reference": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/shoulder-dystocia-green-top-guideline-no-42/",
+    "answerDistinction": [
+      "If the question asks for the initial positioning maneuver, McRoberts is typically first-line; suprapubic pressure is an adjunct, not fundal pressure.",
+      "إذا سأل السؤال عن مناورة الوضعية الأولية، فعادةً تكون مناورة ماكروبرتس أولية؛ والضغط فوق العانة مناورة مساعدة وليس ضغطاً على قاع الرحم."
+    ]
+  },
+  {
+    "id": "nf-2801",
+    "number": 2801,
+    "title": "Question 2801",
+    "topic": "maternity",
+    "question": [
+      "A mother wishes to breastfeed while sitting in a chair. Which positioning advice is appropriate?",
+      [
+        "Sit comfortably with the back supported and bring the baby close, with the infant's body aligned",
+        "Lean forward and twist the baby's neck toward the breast",
+        "Keep the infant's body far from the mother",
+        "Push the back of the infant's head firmly toward the breast"
+      ],
+      0,
+      "Support and infant alignment facilitate comfortable attachment."
+    ],
+    "keyIdea": "Support maternal comfort, infant alignment and effective attachment; several breastfeeding positions can work.",
+    "keyIdeaAr": "ادعم راحة الأم واستقامة جسم الرضيع والالتقام الفعال؛ ويمكن استخدام عدة وضعيات للرضاعة.",
+    "rationales": [
+      "Support and infant alignment facilitate comfortable attachment.",
+      "Leaning and twisting can interfere with attachment.",
+      "A close position helps the infant attach.",
+      "Forcing the head may hinder attachment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1109 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Positioning and attachment",
+        "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/positioning-and-attachment/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/positioning-and-attachment/",
+    "answerDistinction": [
+      "If a sitting position is uncomfortable after surgery, consider a supported alternative such as the rugby hold; assess milk transfer rather than prescribing one universal posture.",
+      "إذا كانت وضعية الجلوس غير مريحة بعد الجراحة، ففكر في وضعية مدعومة بديلة مثل حمل كرة القدم؛ وقيّم انتقال الحليب بدلاً من فرض وضعية واحدة."
+    ]
+  },
+  {
+    "id": "nf-2802",
+    "number": 2802,
+    "title": "Question 2802",
+    "topic": "maternity",
+    "question": [
+      "A patient has confirmed delay in established labor, inadequate contractions and a reassuring fetal assessment. After obstetric evaluation excludes obstruction and other contraindications, which prescribed intervention may be considered?",
+      [
+        "Routine fundal pressure",
+        "Immediate oxytocin without monitoring",
+        "Oxytocin augmentation with continuous fetal and contraction monitoring",
+        "Stop assessing labor progress"
+      ],
+      2,
+      "Oxytocin may augment inadequate uterine activity when appropriate."
+    ],
+    "keyIdea": "Oxytocin augmentation is a monitored intervention following clinical evaluation of labor delay.",
+    "keyIdeaAr": "تعزيز المخاض بالأوكسيتوسين تدخل خاضع للمراقبة بعد التقييم السريري لتأخر المخاض.",
+    "rationales": [
+      "Fundal pressure is not appropriate routine augmentation.",
+      "Oxytocin requires careful monitoring.",
+      "Oxytocin may augment inadequate uterine activity when appropriate.",
+      "Ongoing assessment remains necessary."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1118 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235: Intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/recommendations",
+    "answerDistinction": [
+      "If tachysystole or fetal heart rate abnormalities occur during oxytocin administration, assess promptly and reduce or stop the infusion as indicated rather than increasing it.",
+      "إذا حدث فرط تقلصات الرحم أو اضطراب قلب الجنين أثناء إعطاء الأوكسيتوسين، فقيّم الحالة سريعاً وخفّض التسريب أو أوقفه حسب الحاجة بدلاً من زيادته."
+    ]
+  },
+  {
+    "id": "nf-2803",
+    "number": 2803,
+    "title": "Question 2803",
+    "topic": "maternity",
+    "question": [
+      "During labor the CTG shows recurrent variable decelerations with otherwise reassuring features. Which initial supportive measure is appropriate while assessing the tracing and clinical context?",
+      [
+        "Increase oxytocin without review",
+        "Keep the patient supine",
+        "Ignore persistent changes",
+        "Encourage maternal position change and assess for possible cord compression"
+      ],
+      3,
+      "Variable decelerations can reflect cord compression; position change may help."
+    ],
+    "keyIdea": "Variable decelerations require contextual interpretation; maternal position change is one conservative measure.",
+    "keyIdeaAr": "تتطلب التباطؤات المتغيرة تفسيراً ضمن السياق السريري؛ ويعد تغيير وضعية الأم أحد التدابير المحافظة.",
+    "rationales": [
+      "Increasing uterine stimulation without assessment may be unsafe.",
+      "Supine positioning may worsen circulation.",
+      "Recurrent changes need assessment.",
+      "Variable decelerations can reflect cord compression; position change may help."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1122 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG229: Fetal monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng229/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng229/chapter/recommendations",
+    "answerDistinction": [
+      "A prolonged deceleration, persistent bradycardia or other concerning features require urgent obstetric escalation and possible expedited birth, not repositioning alone.",
+      "يستلزم التباطؤ المطول أو بطء القلب المستمر أو علامات القلق الأخرى تصعيداً توليدياً عاجلاً وربما تعجيل الولادة، وليس تغيير الوضعية وحده."
+    ]
+  },
+  {
+    "id": "nf-2804",
+    "number": 2804,
+    "title": "Question 2804",
+    "topic": "maternity",
+    "question": [
+      "Which physiological change explains the usual dilutional fall in hemoglobin concentration during pregnancy?",
+      [
+        "Red cell mass rises more than plasma volume",
+        "Plasma volume increases proportionally more than red blood cell mass",
+        "All maternal red blood cells are destroyed",
+        "The kidneys stop producing erythropoietin"
+      ],
+      1,
+      "A disproportionately larger plasma expansion lowers measured hemoglobin concentration."
+    ],
+    "keyIdea": "Physiological hemodilution is distinct from iron deficiency, which is also common during pregnancy.",
+    "keyIdeaAr": "يختلف التخفيف الدموي الفسيولوجي عن نقص الحديد، وهو شائع أيضاً أثناء الحمل.",
+    "rationales": [
+      "This would not explain dilution.",
+      "A disproportionately larger plasma expansion lowers measured hemoglobin concentration.",
+      "Red cell mass normally increases, not disappears.",
+      "Pregnancy does not normally eliminate erythropoietin production."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1124 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Anemia in pregnancy",
+        "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/anemia-in-pregnancy"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/anemia-in-pregnancy",
+    "answerDistinction": [
+      "Low hemoglobin below pregnancy-specific thresholds or abnormal indices warrants assessment for iron deficiency and other causes; do not assume all anemia is physiological.",
+      "يستلزم انخفاض الهيموغلوبين عن الحدود الخاصة بالحمل أو اضطراب مؤشرات الدم تقييم نقص الحديد والأسباب الأخرى؛ ولا تفترض أن كل فقر دم فسيولوجي."
+    ]
+  },
+  {
+    "id": "nf-2805",
+    "number": 2805,
+    "title": "Question 2805",
+    "topic": "maternity",
+    "question": [
+      "Which hormone primarily stimulates milk synthesis in mammary alveolar cells after birth?",
+      [
+        "Prolactin",
+        "Oxytocin",
+        "Aldosterone",
+        "Cortisol alone"
+      ],
+      0,
+      "Prolactin stimulates milk production."
+    ],
+    "keyIdea": "Distinguish prolactin-mediated milk production from oxytocin-mediated milk ejection.",
+    "keyIdeaAr": "ميّز بين إنتاج الحليب بوساطة البرولاكتين وقذف الحليب بوساطة الأوكسيتوسين.",
+    "rationales": [
+      "Prolactin stimulates milk production.",
+      "Oxytocin primarily facilitates milk ejection.",
+      "Aldosterone regulates sodium and fluid balance.",
+      "Cortisol alone is not the primary milk-production hormone."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1129 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Breastfeeding and bottle feeding",
+        "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/",
+    "answerDistinction": [
+      "If the question describes milk let-down or breastfeeding-related uterine contractions, oxytocin is the relevant hormone.",
+      "إذا وصف السؤال اندفاع الحليب أو تقلصات الرحم المرتبطة بالرضاعة، فالأوكسيتوسين هو الهرمون المعني."
+    ]
+  },
+  {
+    "id": "nf-2806",
+    "number": 2806,
+    "title": "Question 2806",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient without a vaccine-specific contraindication asks which influenza vaccine is recommended during influenza season. Which answer is appropriate?",
+      [
+        "Live attenuated nasal influenza vaccine",
+        "No influenza vaccine during pregnancy",
+        "Age-appropriate inactivated injectable influenza vaccine",
+        "Wait until delivery regardless of season"
+      ],
+      2,
+      "An age-appropriate inactivated injectable influenza vaccine is suitable."
+    ],
+    "keyIdea": "Inactivated or suitable recombinant influenza vaccines can be used during pregnancy; live attenuated influenza vaccine is avoided.",
+    "keyIdeaAr": "يمكن إعطاء لقاح الإنفلونزا المعطل أو المؤتلف المناسب أثناء الحمل، ويُتجنب اللقاح الحي المضعف.",
+    "rationales": [
+      "Live attenuated nasal vaccine is not recommended during pregnancy.",
+      "Influenza vaccination is recommended during pregnancy.",
+      "An age-appropriate inactivated injectable influenza vaccine is suitable.",
+      "Vaccination can occur in any trimester."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1131 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Vaccinating pregnant women",
+        "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html",
+    "answerDistinction": [
+      "Recommendations vary by vaccine type; do not generalize the influenza recommendation to all vaccines. Check contraindications and local guidance.",
+      "تختلف التوصيات حسب نوع اللقاح؛ فلا تعمم توصية الإنفلونزا على جميع اللقاحات، وتحقق من موانع الاستعمال والإرشادات المحلية."
+    ]
+  },
+  {
+    "id": "nf-2807",
+    "number": 2807,
+    "title": "Question 2807",
+    "topic": "maternity",
+    "question": [
+      "According to NICE guidance, a low-risk patient in the confirmed second stage of labor is receiving intermittent fetal heart auscultation. How frequently should auscultation be performed?",
+      [
+        "Once every hour",
+        "Every 15 minutes only",
+        "Only when the patient feels a contraction",
+        "At least every 5 minutes, immediately after a palpated contraction for at least 1 minute"
+      ],
+      3,
+      "This is the NICE second-stage intermittent auscultation recommendation."
+    ],
+    "keyIdea": "Fetal monitoring frequency depends on labor stage, risk and the monitoring method; NICE specifies at least every five minutes in second-stage intermittent auscultation.",
+    "keyIdeaAr": "يعتمد تواتر مراقبة قلب الجنين على مرحلة المخاض والخطر وطريقة المراقبة؛ وتحدد NICE الإصغاء المتقطع كل خمس دقائق على الأقل في المرحلة الثانية.",
+    "rationales": [
+      "An hourly interval is too long.",
+      "This is not the recommended second-stage interval.",
+      "Scheduled assessment is required.",
+      "This is the NICE second-stage intermittent auscultation recommendation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1137 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG229: Fetal monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng229/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng229/chapter/recommendations",
+    "answerDistinction": [
+      "In established first-stage low-risk labor, NICE specifies at least every 15 minutes; when continuous CTG is indicated, use that approach instead.",
+      "في المرحلة الأولى المستقرة منخفضة الخطورة تحدد NICE الإصغاء كل 15 دقيقة على الأقل؛ وعند استطباب التخطيط المستمر لقلب الجنين يُستخدم بدلاً من ذلك."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
