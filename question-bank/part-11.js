@@ -32977,6 +32977,302 @@ const items=[
       "Cornstarch powder can also irritate the airways. Significant accidental inhalation with coughing or breathing difficulty warrants urgent assessment.",
       "قد يهيج مسحوق نشا الذرة أيضاً مجرى التنفس؛ ويستلزم الاستنشاق العرضي الملحوظ المصحوب بالسعال أو صعوبة التنفس تقييماً عاجلاً."
     ]
+  },
+  {
+    "id": "nf-2939",
+    "number": 2939,
+    "title": "Question 2939",
+    "topic": "medical",
+    "question": [
+      "A toddler with ultrasound-confirmed ileocolic intussusception passes a normal stool and appears comfortable before planned reduction. What should the nurse do?",
+      [
+        "Cancel the reduction without contacting the team",
+        "Notify the treating team and continue the prescribed monitoring until resolution is confirmed",
+        "Discharge the child immediately",
+        "Give a laxative to confirm that the bowel is patent"
+      ],
+      1,
+      "The treating team must reassess and determine whether repeat imaging or treatment is required."
+    ],
+    "keyIdea": "Symptoms may fluctuate; passage of normal stool does not establish spontaneous reduction.",
+    "keyIdeaAr": "قد تتذبذب الأعراض؛ ولا يثبت خروج براز طبيعي زوال الانغلاف تلقائياً.",
+    "rationales": [
+      "A normal stool alone cannot establish resolution.",
+      "The treating team must reassess and determine whether repeat imaging or treatment is required.",
+      "Apparent improvement does not rule out persistent or recurrent intussusception.",
+      "Laxatives do not confirm reduction and may delay necessary care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1681 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Intussusception",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception_guideline/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception_guideline/",
+    "answerDistinction": [
+      "New severe pain, lethargy, vomiting, abdominal distension or blood in stool needs urgent reassessment. Confirm resolution by the treating team's clinical and imaging assessment.",
+      "يستلزم الألم الشديد الجديد أو الخمول أو القيء أو انتفاخ البطن أو الدم في البراز إعادة تقييم عاجلة. يؤكد الفريق المعالج زوال الانغلاف بالتقييم السريري والتصوير المناسب."
+    ]
+  },
+  {
+    "id": "nf-2940",
+    "number": 2940,
+    "title": "Question 2940",
+    "topic": "fundamentals",
+    "question": [
+      "A parent of an otherwise healthy 4-month-old infant with uncomplicated gastroesophageal reflux asks how to position the infant for routine sleep at home. Which advice is correct?",
+      [
+        "Place the infant prone to prevent aspiration",
+        "Place the infant on the side with a positioning wedge",
+        "Place the infant on the back on a firm, flat, noninclined sleep surface",
+        "Place the infant in an inclined car seat for every sleep"
+      ],
+      2,
+      "Supine sleep on a firm, flat surface is recommended even for most infants with reflux."
+    ],
+    "keyIdea": "Routine supine sleeping does not increase aspiration risk in healthy infants with reflux and is safer than prone sleeping.",
+    "keyIdeaAr": "لا يزيد النوم على الظهر خطر الاستنشاق لدى الرضع الأصحاء المصابين بالارتجاع، وهو أكثر أماناً من النوم على البطن.",
+    "rationales": [
+      "Prone sleeping increases sleep-related infant death risk.",
+      "Side sleeping and positioning wedges are not recommended for routine infant sleep.",
+      "Supine sleep on a firm, flat surface is recommended even for most infants with reflux.",
+      "Inclined sitting devices are not routine safe sleep surfaces."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1683 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: 2022 safe sleep recommendations",
+        "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304"
+      }
+    ],
+    "reference": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304",
+    "answerDistinction": [
+      "Awake, supervised positioning and exceptional medically directed positioning in a monitored setting are different from routine home sleep.",
+      "تختلف الوضعيات أثناء اليقظة وتحت المراقبة أو بتوجيه طبي استثنائي عن النوم الروتيني في المنزل."
+    ]
+  },
+  {
+    "id": "nf-2941",
+    "number": 2941,
+    "title": "Question 2941",
+    "topic": "medical",
+    "question": [
+      "A parent bottle-feeds an infant who has had recurrent middle-ear infections. Which feeding practice should the nurse recommend?",
+      [
+        "Prop the bottle while the infant lies flat",
+        "Hold the infant during feeds in a supported semi-upright position",
+        "Put the infant to bed with a bottle",
+        "Increase the bottle flow so the feed ends quickly"
+      ],
+      1,
+      "Supported feeding avoids feeding while lying flat and allows the caregiver to respond to the infant."
+    ],
+    "keyIdea": "Avoid feeding an infant lying flat or leaving a bottle propped; supervise bottle feeds.",
+    "keyIdeaAr": "تجنب إرضاع الرضيع وهو مستلقٍ تماماً أو ترك الزجاجة مسنودة؛ راقب الرضيع أثناء الرضاعة.",
+    "rationales": [
+      "Bottle propping and flat feeding are inappropriate.",
+      "Supported feeding avoids feeding while lying flat and allows the caregiver to respond to the infant.",
+      "A bottle in bed is not recommended.",
+      "Faster flow is not a preventive measure and can impair feeding safety."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1684 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi Otorhinolaryngology Society: Otitis media",
+        "url": "https://www.saudiorl.org.sa/en/content/article/education-07"
+      }
+    ],
+    "reference": "https://www.saudiorl.org.sa/en/content/article/education-07",
+    "answerDistinction": [
+      "Recurrent ear infections also warrant clinical evaluation; vaccination and avoiding tobacco smoke are additional preventive measures.",
+      "تستلزم التهابات الأذن المتكررة تقييماً سريرياً؛ والتطعيم وتجنب دخان التبغ من إجراءات الوقاية الأخرى."
+    ]
+  },
+  {
+    "id": "nf-2942",
+    "number": 2942,
+    "title": "Question 2942",
+    "topic": "fundamentals",
+    "question": [
+      "A 10-month-old with gastroenteritis has received prescribed rehydration. Which group of findings most strongly supports improving hydration?",
+      [
+        "Tears return, oral mucosa becomes moist and urine output improves",
+        "Persistent lethargy, weak pulses and cool extremities",
+        "Decreasing urine output and worsening tachycardia",
+        "Increasingly sunken eyes and dry mucosa"
+      ],
+      0,
+      "Multiple improving hydration and perfusion findings are reassuring."
+    ],
+    "keyIdea": "Assess hydration using trends in appearance, perfusion, urine output, mucosa, weight when available and other clinical findings rather than one sign.",
+    "keyIdeaAr": "قيّم الإماهة من خلال اتجاهات المظهر والتروية وإدرار البول والأغشية المخاطية والوزن عند توفره وعلامات أخرى، وليس بعلامة واحدة.",
+    "rationales": [
+      "Multiple improving hydration and perfusion findings are reassuring.",
+      "These findings suggest possible impaired perfusion and require urgent reassessment.",
+      "This pattern suggests worsening rather than improving hydration.",
+      "These findings suggest persistent or worsening dehydration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1689 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Children's Mercy: Clinical dehydration assessment",
+        "url": "https://www.childrensmercy.org/health-care-providers/evidence-based-practice/cpgs-cpms-and-eras-pathways/acute-gastroenteritis-care-process-model/acute-gastroenteritis-clinical-dehydration-assessment/"
+      }
+    ],
+    "reference": "https://www.childrensmercy.org/health-care-providers/evidence-based-practice/cpgs-cpms-and-eras-pathways/acute-gastroenteritis-care-process-model/acute-gastroenteritis-clinical-dehydration-assessment/",
+    "answerDistinction": [
+      "Tears alone do not prove recovery. Poor perfusion or altered consciousness warrants urgent reassessment; reliable pre-illness and current weights can quantify acute fluid loss.",
+      "لا تثبت الدموع وحدها التعافي. يستلزم ضعف التروية أو تغير الوعي إعادة تقييم عاجلة؛ ويساعد الوزن الموثوق قبل المرض وبعده في تقدير فقد السوائل."
+    ]
+  },
+  {
+    "id": "nf-2943",
+    "number": 2943,
+    "title": "Question 2943",
+    "topic": "medical",
+    "question": [
+      "A patient with acute kidney injury asks whether all patients with kidney injury should deliberately acidify their urine through diet to prevent stones. What is the best response?",
+      [
+        "Yes, acidic urine prevents every type of stone",
+        "Yes, urinary acidity is the main treatment for acute kidney injury",
+        "No, every patient should instead alkalinize urine without testing",
+        "No, the kidney injury must be evaluated and dietary or urinary pH advice individualized to the specific indication"
+      ],
+      3,
+      "Kidney injury and stone prevention require separate, individualized assessment."
+    ],
+    "keyIdea": "Routine urine acidification is not standard treatment for acute kidney injury; stone-prevention advice depends on the stone type and metabolic findings.",
+    "keyIdeaAr": "تحميض البول الروتيني ليس علاجاً معيارياً للقصور الكلوي الحاد؛ وتعتمد الوقاية من الحصيات على نوع الحصاة والنتائج الاستقلابية.",
+    "rationales": [
+      "Some stones are favored by acidic urine.",
+      "Acute kidney injury management depends on its cause and complications.",
+      "Universal alkalinization is also inappropriate.",
+      "Kidney injury and stone prevention require separate, individualized assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1705 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK: Kidney stone nutrition",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition",
+    "answerDistinction": [
+      "Uric acid stones may require prescribed urine alkalinization, while other stones have different preventive plans. Do not prescribe unrestricted fluids in oliguric or overloaded patients.",
+      "قد تتطلب حصيات حمض اليوريك قلونة البول بوصفة طبية، بينما تختلف خطط الوقاية من الحصيات الأخرى. لا توصف السوائل دون قيود للمصاب بقلة البول أو فرط السوائل."
+    ]
+  },
+  {
+    "id": "nf-2944",
+    "number": 2944,
+    "title": "Question 2944",
+    "topic": "nutrition",
+    "question": [
+      "An adult with recurrent kidney stones has no fluid restriction and asks which general dietary measure is most useful for reducing recurrence. What should the nurse reinforce?",
+      [
+        "Avoid drinking water between meals",
+        "Drink enough water to meet the individualized fluid and urine-output target",
+        "Eliminate all dietary calcium regardless of stone type",
+        "Use cranberry juice as the sole stone-prevention treatment"
+      ],
+      1,
+      "Adequate water intake reduces urine concentration and is central to most stone-prevention plans."
+    ],
+    "keyIdea": "Water intake is generally a cornerstone of kidney stone prevention; the required amount depends on losses, urine output and clinical restrictions.",
+    "keyIdeaAr": "يعد شرب الماء أساسياً غالباً للوقاية من حصيات الكلى؛ وتعتمد الكمية اللازمة على الفواقد وإدرار البول والقيود السريرية.",
+    "rationales": [
+      "Low fluid intake can increase urine concentration.",
+      "Adequate water intake reduces urine concentration and is central to most stone-prevention plans.",
+      "Calcium restriction is not universally appropriate.",
+      "Cranberry juice is not a universal stone-prevention treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1709 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "EAU: Metabolic evaluation and recurrence prevention",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention"
+      }
+    ],
+    "reference": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
+    "answerDistinction": [
+      "Heart failure, significant kidney dysfunction or a prescribed fluid restriction changes the advice. Stone composition also determines dietary recommendations.",
+      "يغير قصور القلب أو ضعف وظائف الكلى الملحوظ أو تقييد السوائل الموصوف هذه النصيحة. كما يحدد تركيب الحصاة التوصيات الغذائية."
+    ]
+  },
+  {
+    "id": "nf-2945",
+    "number": 2945,
+    "title": "Question 2945",
+    "topic": "nutrition",
+    "question": [
+      "A patient recovering from kidney transplantation asks whether the pretransplant dialysis diet should continue unchanged for life. Which response is most appropriate?",
+      [
+        "Follow all previous dietary restrictions permanently regardless of results",
+        "Stop every dietary precaution immediately after surgery",
+        "Work with the transplant team and dietitian to adjust food choices using graft function, laboratory results, medications and food safety needs",
+        "Eat only high-potassium foods to improve graft function"
+      ],
+      2,
+      "Diet after transplantation is individualized and reviewed with the transplant team."
+    ],
+    "keyIdea": "Diet after kidney transplantation changes with graft function, laboratory trends, immunosuppression and other health conditions.",
+    "keyIdeaAr": "يتغير النظام الغذائي بعد زراعة الكلى حسب وظيفة الكلية المزروعة واتجاهات التحاليل ومثبطات المناعة والحالات الصحية الأخرى.",
+    "rationales": [
+      "Some pretransplant restrictions may change as graft function improves.",
+      "Food safety and medication-related dietary needs remain important.",
+      "Diet after transplantation is individualized and reviewed with the transplant team.",
+      "Potassium intake depends on serum levels, kidney function and medications."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1720 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "National Kidney Foundation: Diet after kidney transplant",
+        "url": "https://www.kidney.org/kidney-topics/diet-after-kidney-transplant"
+      }
+    ],
+    "reference": "https://www.kidney.org/kidney-topics/diet-after-kidney-transplant",
+    "answerDistinction": [
+      "Delayed graft function or hyperkalemia may require continued potassium restriction. Immunosuppression makes food safety important even with normal kidney function.",
+      "قد يستدعي تأخر وظيفة الكلية المزروعة أو فرط بوتاسيوم الدم استمرار تقييد البوتاسيوم. وتظل سلامة الغذاء مهمة مع تثبيط المناعة حتى عند سلامة وظائف الكلى."
+    ]
+  },
+  {
+    "id": "nf-2946",
+    "number": 2946,
+    "title": "Question 2946",
+    "topic": "medical",
+    "question": [
+      "A urologist plans to pass a small endoscope through the urinary tract into the ureter, fragment a ureteral stone with a laser and consider temporary stent placement. Which procedure is described?",
+      [
+        "Extracorporeal shock-wave lithotripsy",
+        "Ureteroscopy with laser lithotripsy",
+        "Hemodialysis",
+        "Open nephrectomy"
+      ],
+      1,
+      "Ureteroscopy allows endoscopic access to a stone and laser fragmentation; a stent may be needed."
+    ],
+    "keyIdea": "Ureteroscopy can treat stones directly through the urinary tract; stent placement is determined by the procedure and patient factors.",
+    "keyIdeaAr": "يمكن لتنظير الحالب معالجة الحصيات مباشرة عبر المسالك البولية؛ ويعتمد وضع الدعامة على الإجراء وحالة المريض.",
+    "rationales": [
+      "Shock-wave lithotripsy uses externally applied shock waves rather than an endoscope in the ureter.",
+      "Ureteroscopy allows endoscopic access to a stone and laser fragmentation; a stent may be needed.",
+      "Dialysis removes solutes and fluid, not ureteral stones.",
+      "Nephrectomy removes a kidney and is not the procedure described."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1722 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi Urological Association: Urolithiasis guidelines",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10896325/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10896325/",
+    "answerDistinction": [
+      "An infected obstructed collecting system requires urgent drainage and infection management rather than routine immediate definitive stone fragmentation.",
+      "يتطلب انسداد الجهاز الجامع المصحوب بعدوى تصريفاً عاجلاً وعلاج العدوى بدلاً من التفتيت النهائي الروتيني الفوري."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
