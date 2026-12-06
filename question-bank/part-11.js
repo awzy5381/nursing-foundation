@@ -21655,6 +21655,1227 @@ const items=[
       "A committee may focus on reviewing issues or recommendations rather than directly coordinating patient-care delivery.",
       "قد تركز اللجنة على مراجعة القضايا أو التوصيات بدلاً من التنسيق المباشر لتقديم الرعاية."
     ]
+  },
+  {
+    "id": "nf-2633",
+    "number": 2633,
+    "title": "Question 2633",
+    "topic": "maternity",
+    "question": [
+      "A woman has a history of estrogen-associated deep vein thrombosis and is not receiving anticoagulation. Which contraceptive method is generally contraindicated under the US MEC?",
+      [
+        "Copper intrauterine device",
+        "Combined estrogen-progestin oral contraception",
+        "Condoms",
+        "A progestin-only pill after individual eligibility review"
+      ],
+      1,
+      "Estrogen-containing contraception increases thrombotic risk in this high-recurrence-risk setting."
+    ],
+    "keyIdea": "Distinguish combined hormonal contraception from progestin-only methods.",
+    "keyIdeaAr": "فرّق بين وسائل منع الحمل الهرمونية المركبة ووسائل البروجستين وحده.",
+    "rationales": [
+      "Copper IUDs do not contain estrogen.",
+      "Estrogen-containing contraception increases thrombotic risk in this high-recurrence-risk setting.",
+      "Condoms do not increase thrombosis risk.",
+      "Progestin-only pills have a different eligibility classification."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 809 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC US MEC 2024",
+        "url": "https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html",
+    "answerDistinction": [
+      "Current anticoagulation, recurrence risk and the specific contraceptive method alter eligibility.",
+      "يغير العلاج الحالي بمضادات التخثر وخطر النكس ونوع وسيلة منع الحمل الأهلية."
+    ]
+  },
+  {
+    "id": "nf-2634",
+    "number": 2634,
+    "title": "Question 2634",
+    "topic": "maternity",
+    "question": [
+      "During vaginal examination of a vertex fetus, the small triangular posterior fontanelle is felt toward the mother's left posterior pelvis. Which position is described?",
+      [
+        "Right occiput anterior",
+        "Left occiput anterior",
+        "Left occiput posterior (LOP)",
+        "Right occiput posterior"
+      ],
+      2,
+      "The posterior fontanelle identifies the occiput, which is directed left and posterior."
+    ],
+    "keyIdea": "Use the posterior fontanelle and sagittal suture to identify fetal head position.",
+    "keyIdeaAr": "استخدم اليافوخ الخلفي والدرز السهمي لتحديد وضع رأس الجنين.",
+    "rationales": [
+      "The finding is neither right nor anterior.",
+      "The occiput is posterior rather than anterior.",
+      "The posterior fontanelle identifies the occiput, which is directed left and posterior.",
+      "The occiput is on the maternal left."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 810 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "If the posterior fontanelle points left anteriorly, the position is LOA; the anterior fontanelle is larger and diamond-shaped.",
+      "إذا اتجه اليافوخ الخلفي إلى الأمام يساراً فالوضع LOA؛ أما اليافوخ الأمامي فأكبر ومعيني الشكل."
+    ]
+  },
+  {
+    "id": "nf-2635",
+    "number": 2635,
+    "title": "Question 2635",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient reports that the biological father has sickle cell disease. What is the most appropriate next step for assessing fetal inherited risk?",
+      [
+        "Assume every fetus will have sickle cell disease",
+        "Perform an emergency cesarean solely because of paternal disease",
+        "Reassure that paternal genes cannot affect the fetus",
+        "Offer maternal hemoglobinopathy testing and genetic counseling"
+      ],
+      3,
+      "Maternal genotype and paternal genotype determine inherited risk; counseling supports informed choices."
+    ],
+    "keyIdea": "Sickle cell disease is inherited through hemoglobin variants; test and counsel rather than assuming fetal genotype.",
+    "keyIdeaAr": "تورث أمراض الخلايا المنجلية عبر متغيرات الهيموغلوبين؛ افحص وقدم المشورة بدلاً من افتراض النمط الجيني للجنين.",
+    "rationales": [
+      "Disease is not inevitable with every maternal genotype.",
+      "Paternal disease alone is not a delivery indication.",
+      "The fetus inherits genetic material from both parents.",
+      "Maternal genotype and paternal genotype determine inherited risk; counseling supports informed choices."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 811 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "If one parent has HbSS and the other HbAS, each pregnancy has a 50% chance of HbSS; other genotypes change risk.",
+      "إذا كان أحد الوالدين HbSS والآخر HbAS فاحتمال HbSS لكل حمل 50٪؛ وتغير الأنماط الجينية الأخرى الخطر."
+    ]
+  },
+  {
+    "id": "nf-2636",
+    "number": 2636,
+    "title": "Question 2636",
+    "topic": "maternity",
+    "question": [
+      "Which region is primarily anesthetized by a pudendal nerve block during vaginal birth?",
+      [
+        "Lower vagina and perineum",
+        "Uterine fundus throughout first-stage contractions",
+        "Entire abdomen up to the diaphragm",
+        "Both lower limbs completely"
+      ],
+      0,
+      "A pudendal block provides somatic analgesia of the perineum and lower vaginal region."
+    ],
+    "keyIdea": "The block targets the pudendal nerve near the ischial spine, not the entire labor pain pathway.",
+    "keyIdeaAr": "يستهدف الحصار العصب الفرجي قرب الشوكة الإسكية وليس جميع مسارات ألم المخاض.",
+    "rationales": [
+      "A pudendal block provides somatic analgesia of the perineum and lower vaginal region.",
+      "It does not reliably relieve visceral uterine contraction pain.",
+      "The pudendal nerve does not supply the entire abdomen.",
+      "It does not produce complete bilateral lower limb anesthesia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 812 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax first stage of labor",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/18-1-nursing-care-during-the-first-stage-of-labor"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/18-1-nursing-care-during-the-first-stage-of-labor",
+    "answerDistinction": [
+      "Epidural analgesia can provide broader labor analgesia; a pudendal block is useful for perineal pain or repair.",
+      "يمكن للتسكين فوق الجافية أن يوفر تسكيناً أوسع للمخاض؛ ويفيد حصار العصب الفرجي في ألم العجان أو إصلاحه."
+    ]
+  },
+  {
+    "id": "nf-2637",
+    "number": 2637,
+    "title": "Question 2637",
+    "topic": "maternity",
+    "question": [
+      "Which physiological change contributes to the onset of spontaneous human labor at term?",
+      [
+        "Complete cessation of prostaglandin production",
+        "Increased prostaglandin activity and functional withdrawal of progesterone-mediated uterine quiescence",
+        "A major rise in progesterone's uterine-relaxing effect",
+        "Permanent loss of uterine oxytocin responsiveness"
+      ],
+      1,
+      "Prostaglandins promote cervical ripening and contractions, alongside changes in progesterone signaling."
+    ],
+    "keyIdea": "Human labor involves functional progesterone withdrawal rather than a required dramatic fall in circulating progesterone.",
+    "keyIdeaAr": "يتضمن المخاض البشري انسحاباً وظيفياً لتأثير البروجسترون وليس بالضرورة انخفاضاً حاداً في مستواه الدموي.",
+    "rationales": [
+      "Prostaglandin activity contributes to labor.",
+      "Prostaglandins promote cervical ripening and contractions, alongside changes in progesterone signaling.",
+      "Increased uterine quiescence would oppose labor.",
+      "Oxytocin responsiveness generally increases near labor."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 813 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "The mechanisms differ among species; distinguish hormone concentration from tissue responsiveness.",
+      "تختلف الآليات بين الأنواع؛ فرّق بين تركيز الهرمون واستجابة الأنسجة."
+    ]
+  },
+  {
+    "id": "nf-2638",
+    "number": 2638,
+    "title": "Question 2638",
+    "topic": "maternity",
+    "question": [
+      "A low-risk pregnant patient asks whether every maternity system requires exactly 12–14 prenatal visits. Which reply is accurate?",
+      [
+        "Exactly 12 visits are mandatory in every country",
+        "Two visits are sufficient for all pregnancies",
+        "Schedules vary by guideline and individual risk; WHO recommends at least eight antenatal contacts",
+        "More contacts are never needed in high-risk pregnancy"
+      ],
+      2,
+      "Antenatal contact schedules are guideline- and risk-dependent."
+    ],
+    "keyIdea": "Specify the guideline when answering a question about the number of antenatal contacts.",
+    "keyIdeaAr": "حدد الدليل الإرشادي عند الإجابة عن عدد اتصالات الرعاية السابقة للولادة.",
+    "rationales": [
+      "A single count is not universal.",
+      "Two visits do not meet the WHO routine model.",
+      "Antenatal contact schedules are guideline- and risk-dependent.",
+      "Higher-risk pregnancies may need additional care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 814 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO antenatal contacts",
+        "url": "https://www.who.int/activities/promoting-healthy-pregnancy"
+      }
+    ],
+    "reference": "https://www.who.int/activities/promoting-healthy-pregnancy",
+    "answerDistinction": [
+      "A traditional local schedule can differ from WHO's eight-contact model; follow the named guideline and risk assessment.",
+      "قد يختلف الجدول المحلي التقليدي عن نموذج منظمة الصحة العالمية ذي الاتصالات الثمانية؛ اتبع الدليل المحدد وتقييم الخطورة."
+    ]
+  },
+  {
+    "id": "nf-2639",
+    "number": 2639,
+    "title": "Question 2639",
+    "topic": "maternity",
+    "question": [
+      "At 34 weeks a pregnant patient notices a sudden gush of clear fluid from the vagina without urinary urgency. What should the nurse advise?",
+      [
+        "Wait for the next routine visit regardless of symptoms",
+        "Insert a tampon to confirm the source",
+        "Assume it is urine and ignore it",
+        "Contact maternity services promptly for assessment of possible rupture of membranes"
+      ],
+      3,
+      "A gush or ongoing leakage may indicate rupture of membranes and needs assessment."
+    ],
+    "keyIdea": "Possible membrane rupture requires assessment of gestational age, maternal symptoms and fetal status.",
+    "keyIdeaAr": "يتطلب احتمال تمزق الأغشية تقييم عمر الحمل وأعراض الأم وحالة الجنين.",
+    "rationales": [
+      "Delay may miss preterm membrane rupture or infection.",
+      "Vaginal insertion may increase infection risk.",
+      "Urinary leakage cannot be assumed.",
+      "A gush or ongoing leakage may indicate rupture of membranes and needs assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 815 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Bleeding, fever, reduced fetal movements or a visible cord require urgent escalation; avoid unnecessary digital examinations.",
+      "يتطلب النزف أو الحمى أو نقص حركات الجنين أو ظهور الحبل السري تصعيداً عاجلاً؛ تجنب الفحوص المهبلية الرقمية غير الضرورية."
+    ]
+  },
+  {
+    "id": "nf-2640",
+    "number": 2640,
+    "title": "Question 2640",
+    "topic": "maternity",
+    "question": [
+      "Ultrasound confirms a nonviable intrauterine pregnancy that remains in the uterus; the cervix is closed and there has been no expulsion. Which diagnosis fits?",
+      [
+        "Missed miscarriage",
+        "Complete miscarriage",
+        "Threatened miscarriage with a confirmed viable fetus",
+        "Inevitable miscarriage with an open cervix"
+      ],
+      0,
+      "A missed miscarriage is retained nonviable pregnancy tissue without expulsion."
+    ],
+    "keyIdea": "Cervical findings alone do not establish pregnancy viability; use appropriate ultrasound criteria.",
+    "keyIdeaAr": "لا تحدد نتائج عنق الرحم وحدها حيوية الحمل؛ استخدم معايير التصوير المناسبة.",
+    "rationales": [
+      "A missed miscarriage is retained nonviable pregnancy tissue without expulsion.",
+      "Complete miscarriage involves expulsion of pregnancy tissue.",
+      "Threatened miscarriage refers to bleeding with ongoing potentially viable pregnancy.",
+      "An open cervix with ongoing miscarriage is a different presentation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 816 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 early pregnancy diagnosis",
+        "url": "https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy",
+    "answerDistinction": [
+      "If ultrasound viability is uncertain, follow repeat-scan criteria rather than diagnosing loss prematurely.",
+      "إذا كانت الحيوية غير مؤكدة بالتصوير فاتبع معايير إعادة الفحص بدلاً من تشخيص الفقد مبكراً."
+    ]
+  },
+  {
+    "id": "nf-2641",
+    "number": 2641,
+    "title": "Question 2641",
+    "topic": "maternity",
+    "question": [
+      "A 29-year-old woman and her partner have regular unprotected intercourse without conception and no known infertility risk factors. When is evaluation generally recommended?",
+      [
+        "After two weeks",
+        "After 12 months",
+        "Only after five years",
+        "Never until age 40"
+      ],
+      1,
+      "For women younger than 35 without known risk factors, evaluation usually begins after 12 months."
+    ],
+    "keyIdea": "Infertility evaluation timing depends on age and reproductive history.",
+    "keyIdeaAr": "يعتمد توقيت تقييم العقم على العمر والتاريخ الإنجابي.",
+    "rationales": [
+      "Two weeks is not the routine threshold.",
+      "For women younger than 35 without known risk factors, evaluation usually begins after 12 months.",
+      "Waiting five years may delay needed assessment.",
+      "Evaluation is not restricted to age 40 or older."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 817 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ASRM fertility evaluation 2026",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026"
+      }
+    ],
+    "reference": "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026",
+    "answerDistinction": [
+      "At age 35 or older, evaluation generally begins after six months; known risk factors or age over 40 may warrant earlier assessment.",
+      "في عمر 35 سنة أو أكثر يبدأ التقييم عادة بعد ستة أشهر؛ وقد تستدعي عوامل الخطر المعروفة أو العمر فوق 40 تقييماً أبكر."
+    ]
+  },
+  {
+    "id": "nf-2642",
+    "number": 2642,
+    "title": "Question 2642",
+    "topic": "maternity",
+    "question": [
+      "Which maternal characteristic is associated with increased obstetric risk and warrants individualized antenatal risk assessment?",
+      [
+        "Age 25 without other identified risk factors",
+        "Normal prepregnancy BMI alone",
+        "Pregnancy at age 50",
+        "A previous uncomplicated term birth alone"
+      ],
+      2,
+      "Very advanced maternal age increases several pregnancy risks."
+    ],
+    "keyIdea": "Maternal age is one risk factor; obstetric risk is multifactorial.",
+    "keyIdeaAr": "عمر الأم عامل خطر واحد؛ وخطورة الحمل متعددة العوامل.",
+    "rationales": [
+      "Age 25 alone is not advanced maternal age.",
+      "Normal BMI alone is not the specified risk.",
+      "Very advanced maternal age increases several pregnancy risks.",
+      "A previous uncomplicated birth does not establish high risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 818 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Chronic hypertension, cardiac disease or other severe conditions can confer substantial risk at any age.",
+      "قد يسبب ارتفاع الضغط المزمن أو مرض القلب أو حالات شديدة أخرى خطراً كبيراً في أي عمر."
+    ]
+  },
+  {
+    "id": "nf-2643",
+    "number": 2643,
+    "title": "Question 2643",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient reports repeatedly eating clay, a nonfood substance. Which term describes this behavior?",
+      [
+        "Hyperemesis gravidarum",
+        "Gestational diabetes",
+        "Normal food aversion",
+        "Pica"
+      ],
+      3,
+      "Pica involves persistent consumption of nonfood substances."
+    ],
+    "keyIdea": "Pica can be associated with iron deficiency and harmful exposures; assess and investigate appropriately.",
+    "keyIdeaAr": "قد يرتبط اشتهاء المواد غير الغذائية بنقص الحديد والتعرضات الضارة؛ قيّم واستقص بصورة مناسبة.",
+    "rationales": [
+      "Hyperemesis involves severe nausea and vomiting.",
+      "Diabetes involves dysregulated glucose metabolism.",
+      "Food aversion is avoidance of certain foods.",
+      "Pica involves persistent consumption of nonfood substances."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 819 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Craving ordinary foods is not pica; ingestion of clay or soil can pose toxicity or infection risks.",
+      "اشتهاء الأطعمة العادية ليس بيكا؛ وقد يسبب تناول الطين أو التراب مخاطر سمية أو عدوى."
+    ]
+  },
+  {
+    "id": "nf-2644",
+    "number": 2644,
+    "title": "Question 2644",
+    "topic": "maternity",
+    "question": [
+      "A patient asks how to avoid disrupting normal vaginal flora. Which hygiene advice is appropriate?",
+      [
+        "Avoid vaginal douching and irritating perfumed products",
+        "Douche daily with antiseptic",
+        "Wash inside the vagina with strong soap",
+        "Use antibiotics routinely without a diagnosis"
+      ],
+      0,
+      "Douching and irritants may disrupt the vaginal environment."
+    ],
+    "keyIdea": "Use gentle external hygiene; assess persistent or recurrent symptoms rather than repeatedly self-treating.",
+    "keyIdeaAr": "استخدم نظافة خارجية لطيفة؛ وقيّم الأعراض المستمرة أو المتكررة بدلاً من العلاج الذاتي المتكرر.",
+    "rationales": [
+      "Douching and irritants may disrupt the vaginal environment.",
+      "Routine antiseptic douching can alter flora.",
+      "Strong internal soaps can irritate tissue.",
+      "Unnecessary antibiotics can disrupt flora and cause resistance."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 820 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "New discharge, pelvic pain or pregnancy-related symptoms may require specific testing and treatment.",
+      "قد تستدعي الإفرازات الجديدة أو ألم الحوض أو الأعراض المرتبطة بالحمل فحوصاً وعلاجاً محددين."
+    ]
+  },
+  {
+    "id": "nf-2645",
+    "number": 2645,
+    "title": "Question 2645",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient develops sudden swelling of the face and hands along with a severe headache. Which action is most appropriate?",
+      [
+        "Assign a universal +3 edema grade and provide reassurance only",
+        "Assess blood pressure and promptly escalate for possible preeclampsia",
+        "Recommend fluid restriction without assessment",
+        "Wait until the next routine appointment"
+      ],
+      1,
+      "Sudden swelling with severe headache may accompany a hypertensive pregnancy complication."
+    ],
+    "keyIdea": "Pitting edema grades depend on indentation characteristics and local scale; edema alone is not diagnostic of preeclampsia.",
+    "keyIdeaAr": "تعتمد درجات الوذمة الانطباعية على خصائص الانطباع والمقياس المحلي؛ ولا تشخص الوذمة وحدها مقدمات الارتعاج.",
+    "rationales": [
+      "Edema distribution alone does not establish a standardized pitting grade or exclude danger.",
+      "Sudden swelling with severe headache may accompany a hypertensive pregnancy complication.",
+      "Unprescribed fluid restriction is inappropriate.",
+      "Delay may miss a serious complication."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 821 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Mild dependent ankle swelling may be physiological, but headache, visual symptoms or sudden swelling require assessment.",
+      "قد يكون تورم الكاحلين المعتمد على الجاذبية طبيعياً؛ لكن الصداع أو الأعراض البصرية أو التورم المفاجئ تتطلب التقييم."
+    ]
+  },
+  {
+    "id": "nf-2646",
+    "number": 2646,
+    "title": "Question 2646",
+    "topic": "maternity",
+    "question": [
+      "In an uncomplicated singleton pregnancy, the uterine fundus is typically palpable approximately halfway between the pubic symphysis and umbilicus at what gestational age?",
+      [
+        "8 weeks",
+        "28 weeks",
+        "16 weeks",
+        "40 weeks"
+      ],
+      2,
+      "This is the conventional approximate anatomical landmark at 16 weeks."
+    ],
+    "keyIdea": "Fundal landmarks are estimates rather than precise pregnancy dating methods.",
+    "keyIdeaAr": "معالم قاع الرحم تقديرات وليست وسائل دقيقة لتحديد عمر الحمل.",
+    "rationales": [
+      "At eight weeks the uterus is generally still within the pelvis.",
+      "At 28 weeks the fundus is usually above the umbilicus.",
+      "This is the conventional approximate anatomical landmark at 16 weeks.",
+      "At term the fundus is much higher, with possible descent near birth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 823 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "At around 20 weeks the fundus is near the umbilicus; maternal habitus and fetal factors may alter findings.",
+      "عند نحو 20 أسبوعاً يكون القاع قرب السرة؛ وقد تغير بنية الأم وعوامل الجنين النتائج."
+    ]
+  },
+  {
+    "id": "nf-2647",
+    "number": 2647,
+    "title": "Question 2647",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient receiving effective HIV treatment asks whether cesarean birth is always mandatory solely because of HIV. Which answer is correct under NIH perinatal guidance?",
+      [
+        "Yes, irrespective of viral load",
+        "Yes, because vaginal birth always transmits HIV",
+        "No cesarean is ever indicated in HIV",
+        "No; delivery planning depends on near-term viral load and obstetric indications"
+      ],
+      3,
+      "A scheduled cesarean for HIV prevention is not universally indicated when viral load is adequately controlled."
+    ],
+    "keyIdea": "Continue antiretroviral treatment and individualize delivery planning.",
+    "keyIdeaAr": "استمر بالعلاج المضاد للفيروسات القهقرية وخصص خطة الولادة.",
+    "rationales": [
+      "The recommendation depends on viral load.",
+      "Transmission is not inevitable.",
+      "High or unknown near-term viral load may warrant scheduled cesarean.",
+      "A scheduled cesarean for HIV prevention is not universally indicated when viral load is adequately controlled."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 824 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH perinatal HIV intrapartum care",
+        "url": "https://clinicalinfo.hiv.gov/en/guidelines/perinatal/intrapartum-care"
+      }
+    ],
+    "reference": "https://clinicalinfo.hiv.gov/en/guidelines/perinatal/intrapartum-care",
+    "answerDistinction": [
+      "Under NIH guidance, HIV RNA over 1,000 copies/mL or unknown near birth generally supports scheduled cesarean at 38 weeks for transmission prevention.",
+      "وفق إرشادات NIH فإن الحمل الفيروسي فوق 1000 نسخة/مل أو غير المعروف قرب الولادة يدعم عادة القيصرية المجدولة عند 38 أسبوعاً للوقاية من الانتقال."
+    ]
+  },
+  {
+    "id": "nf-2648",
+    "number": 2648,
+    "title": "Question 2648",
+    "topic": "maternity",
+    "question": [
+      "A clinically stable patient has ultrasound-confirmed early pregnancy loss and asks about treatment options. Which counseling is appropriate?",
+      [
+        "Explain that expectant, medical or surgical management may be options depending on findings, preferences and clinical risk",
+        "State that every miscarriage requires immediate dilation and curettage",
+        "Diagnose inevitable miscarriage solely from a closed cervix",
+        "Recommend no follow-up under any circumstances"
+      ],
+      0,
+      "Management is individualized after confirmation of pregnancy loss."
+    ],
+    "keyIdea": "Confirm diagnosis and assess bleeding, infection risk and stability before selecting treatment.",
+    "keyIdeaAr": "أكد التشخيص وقيّم النزف وخطر العدوى والاستقرار قبل اختيار العلاج.",
+    "rationales": [
+      "Management is individualized after confirmation of pregnancy loss.",
+      "Surgery is not mandatory for every loss.",
+      "A closed cervix does not establish inevitable miscarriage.",
+      "Follow-up and safety-net advice are important."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 825 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 miscarriage management",
+        "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage",
+    "answerDistinction": [
+      "Heavy bleeding, instability or infection may require urgent intervention rather than routine expectant management.",
+      "قد يتطلب النزف الشديد أو عدم الاستقرار أو العدوى تدخلاً عاجلاً بدلاً من التدبير التوقعي الروتيني."
+    ]
+  },
+  {
+    "id": "nf-2649",
+    "number": 2649,
+    "title": "Question 2649",
+    "topic": "maternity",
+    "question": [
+      "A woman with mild symptomatic pelvic organ prolapse is advised to undertake conservative pelvic floor strengthening. Which exercise is appropriate?",
+      [
+        "Repeated heavy lifting with breath-holding",
+        "Pelvic floor muscle training (Kegel exercises)",
+        "Forceful straining during defecation",
+        "Avoid all movement indefinitely"
+      ],
+      1,
+      "Pelvic floor muscle training supports pelvic floor function and may improve symptoms."
+    ],
+    "keyIdea": "Correct muscle identification and supervised training when available improve technique.",
+    "keyIdeaAr": "يحسن تحديد العضلات الصحيح والتدريب تحت الإشراف عند توفره التقنية.",
+    "rationales": [
+      "Heavy straining may worsen symptoms.",
+      "Pelvic floor muscle training supports pelvic floor function and may improve symptoms.",
+      "Repeated straining increases pelvic pressure.",
+      "Complete inactivity is not the prescribed treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 826 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "More severe or persistent prolapse may require pessary assessment or specialist management.",
+      "قد يتطلب الهبوط الأشد أو المستمر تقييم الفرزجة أو تدبيراً متخصصاً."
+    ]
+  },
+  {
+    "id": "nf-2650",
+    "number": 2650,
+    "title": "Question 2650",
+    "topic": "maternity",
+    "question": [
+      "A reproductive-age patient presents with brown vaginal discharge and a negative urine pregnancy test. Which interpretation is safest?",
+      [
+        "Diagnose abnormal uterine bleeding due to ovulatory dysfunction with certainty",
+        "Exclude every pregnancy-related complication regardless of symptoms or test timing",
+        "Further history and assessment are needed; discharge color and a single test do not establish the cause",
+        "Diagnose cervical cancer solely from the color"
+      ],
+      2,
+      "Brown discharge may reflect old blood and has multiple possible causes."
+    ],
+    "keyIdea": "Evaluate timing, symptoms, pregnancy possibility and clinical findings before assigning a diagnosis.",
+    "keyIdeaAr": "قيّم التوقيت والأعراض واحتمال الحمل والنتائج السريرية قبل تحديد التشخيص.",
+    "rationales": [
+      "Ovulatory dysfunction requires appropriate assessment.",
+      "Very early pregnancy or testing limitations may matter in selected cases.",
+      "Brown discharge may reflect old blood and has multiple possible causes.",
+      "Discharge color cannot diagnose cancer."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 827 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 early pregnancy diagnosis",
+        "url": "https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy",
+    "answerDistinction": [
+      "Severe pain, syncope or hemodynamic instability requires urgent evaluation even if an initial urine test is negative.",
+      "يتطلب الألم الشديد أو الإغماء أو عدم استقرار الدورة الدموية تقييماً عاجلاً حتى إذا كان فحص البول الأولي سلبياً."
+    ]
+  },
+  {
+    "id": "nf-2651",
+    "number": 2651,
+    "title": "Question 2651",
+    "topic": "maternity",
+    "question": [
+      "According to the WHO routine antenatal care model, what is the recommended minimum number of contacts for an uncomplicated pregnancy?",
+      [
+        "Two contacts",
+        "Four contacts as the current WHO model",
+        "Exactly fourteen contacts for every pregnancy",
+        "Eight contacts"
+      ],
+      3,
+      "WHO recommends eight antenatal contacts."
+    ],
+    "keyIdea": "A contact is a substantive interaction with a qualified healthcare provider, not merely a count of appointments.",
+    "keyIdeaAr": "الاتصال تفاعل جوهري مع مقدم رعاية مؤهل وليس مجرد عدد المواعيد.",
+    "rationales": [
+      "Two are insufficient under this model.",
+      "Four reflects an older focused model.",
+      "Fourteen is not the WHO minimum.",
+      "WHO recommends eight antenatal contacts."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 828 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO antenatal contacts",
+        "url": "https://www.who.int/activities/promoting-healthy-pregnancy"
+      }
+    ],
+    "reference": "https://www.who.int/activities/promoting-healthy-pregnancy",
+    "answerDistinction": [
+      "Additional contacts may be needed for complications or local risk-based schedules.",
+      "قد تلزم اتصالات إضافية للمضاعفات أو الجداول المحلية المبنية على الخطورة."
+    ]
+  },
+  {
+    "id": "nf-2652",
+    "number": 2652,
+    "title": "Question 2652",
+    "topic": "maternity",
+    "question": [
+      "A postpartum patient has hemoglobin of 5 g/dL. Which complication is of greatest concern from this degree of anemia?",
+      [
+        "Reduced oxygen delivery with possible cardiovascular compromise",
+        "Excess oxygen-carrying capacity",
+        "Protection from hemorrhagic shock",
+        "Increased red cell mass"
+      ],
+      0,
+      "Severe anemia markedly reduces oxygen-carrying capacity and may strain the cardiovascular system."
+    ],
+    "keyIdea": "Assess symptoms, vital signs, ongoing bleeding and urgency; severe postpartum anemia requires prompt clinical review.",
+    "keyIdeaAr": "قيّم الأعراض والعلامات الحيوية والنزف المستمر والإلحاح؛ يتطلب فقر الدم الشديد بعد الولادة مراجعة سريرية عاجلة.",
+    "rationales": [
+      "Severe anemia markedly reduces oxygen-carrying capacity and may strain the cardiovascular system.",
+      "Oxygen-carrying capacity is reduced.",
+      "Anemia decreases physiological reserve.",
+      "The hemoglobin is profoundly low."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 829 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax fourth stage of labor",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/18-4-nursing-care-during-the-fourth-stage-of-labor"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/18-4-nursing-care-during-the-fourth-stage-of-labor",
+    "answerDistinction": [
+      "Active bleeding or hemodynamic instability requires immediate hemorrhage management; transfusion decisions depend on clinical status and protocol.",
+      "يتطلب النزف النشط أو عدم الاستقرار تدبير النزف فوراً؛ وتعتمد قرارات نقل الدم على الحالة والبروتوكول."
+    ]
+  },
+  {
+    "id": "nf-2653",
+    "number": 2653,
+    "title": "Question 2653",
+    "topic": "maternity",
+    "question": [
+      "Which approximate uterine weight at term is conventionally taught in maternity physiology, excluding the fetus and placenta?",
+      [
+        "About 10 grams",
+        "About 1 kilogram",
+        "About 20 kilograms",
+        "Unchanged from the nonpregnant uterus"
+      ],
+      1,
+      "The muscular uterus enlarges substantially to approximately 1 kg at term."
+    ],
+    "keyIdea": "Uterine mass is distinct from the combined mass of fetus, placenta and amniotic fluid.",
+    "keyIdeaAr": "تختلف كتلة الرحم عن الكتلة المجمعة للجنين والمشيمة والسائل الأمنيوسي.",
+    "rationales": [
+      "Ten grams is too low.",
+      "The muscular uterus enlarges substantially to approximately 1 kg at term.",
+      "Twenty kilograms is far beyond the typical uterine tissue weight.",
+      "The uterus undergoes major growth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 830 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Sudden swelling of hands or face is a clinical warning sign requiring assessment, not an explanation based on uterine weight.",
+      "التورم المفاجئ لليدين أو الوجه علامة إنذار تتطلب التقييم ولا يفسر بوزن الرحم."
+    ]
+  },
+  {
+    "id": "nf-2654",
+    "number": 2654,
+    "title": "Question 2654",
+    "topic": "maternity",
+    "question": [
+      "A mother with COVID-19 is well enough to breastfeed and asks whether she must stop. Which advice is appropriate under CDC guidance?",
+      [
+        "Discard all breast milk until a test is negative",
+        "Stop breastfeeding permanently because COVID-19 usually spreads through breast milk",
+        "Continue breastfeeding if able, using appropriate hygiene and respiratory precautions",
+        "Avoid hand hygiene during feeding"
+      ],
+      2,
+      "Breastfeeding can continue with measures to reduce respiratory exposure."
+    ],
+    "keyIdea": "Support breastfeeding and expression while reducing respiratory transmission risk.",
+    "keyIdeaAr": "ادعم الرضاعة وإدرار الحليب مع تقليل خطر انتقال العدوى التنفسية.",
+    "rationales": [
+      "Milk does not routinely need to be discarded for COVID-19.",
+      "Breast milk is not a usual source of SARS-CoV-2 transmission.",
+      "Breastfeeding can continue with measures to reduce respiratory exposure.",
+      "Hand hygiene is important."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 831 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC COVID-19 and breastfeeding",
+        "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/covid-19.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/covid-19.html",
+    "answerDistinction": [
+      "If the mother is too ill to feed directly, support milk expression and safe feeding by an appropriate caregiver when feasible.",
+      "إذا كانت الأم مريضة لدرجة تمنع الإرضاع المباشر فادعم شفط الحليب وإطعامه بأمان بواسطة مقدم رعاية مناسب إن أمكن."
+    ]
+  },
+  {
+    "id": "nf-2655",
+    "number": 2655,
+    "title": "Question 2655",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient presents with vaginal bleeding and an unknown cause. What is the initial nursing priority?",
+      [
+        "Perform a digital vaginal examination immediately before excluding placenta previa",
+        "Reassure the patient without assessment",
+        "Wait for routine antenatal testing",
+        "Assess maternal airway, breathing, circulation, vital signs and bleeding severity and obtain urgent help as indicated"
+      ],
+      3,
+      "Maternal stabilization and severity assessment take precedence."
+    ],
+    "keyIdea": "Maternal assessment is the initial priority, with fetal assessment and obstetric evaluation as appropriate.",
+    "keyIdeaAr": "تقييم الأم هو الأولوية الأولية مع تقييم الجنين والتقييم التوليدي حسب الحاجة.",
+    "rationales": [
+      "Digital examination can be unsafe when placenta previa has not been excluded in later pregnancy.",
+      "Bleeding can indicate a serious complication.",
+      "Routine testing must not delay urgent care.",
+      "Maternal stabilization and severity assessment take precedence."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 832 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Heavy bleeding, shock, severe pain or fetal compromise requires emergency escalation.",
+      "يتطلب النزف الشديد أو الصدمة أو الألم الشديد أو تأثر الجنين تصعيداً طارئاً."
+    ]
+  },
+  {
+    "id": "nf-2656",
+    "number": 2656,
+    "title": "Question 2656",
+    "topic": "maternity",
+    "question": [
+      "A low-risk patient at 37 weeks has reassuring maternal and fetal assessment and no indication for early delivery. Which counseling is appropriate?",
+      [
+        "Continue appropriate antenatal follow-up and discuss labor signs, warning symptoms and the individualized birth plan",
+        "Induce labor immediately solely because 37 weeks has been reached",
+        "Stop antenatal care until exactly 40 weeks",
+        "Guarantee spontaneous delivery on the due date"
+      ],
+      0,
+      "Reassuring assessment without an indication for delivery supports continued individualized care."
+    ],
+    "keyIdea": "Early term and full term are distinct; timing of delivery depends on clinical indications and informed planning.",
+    "keyIdeaAr": "يختلف تمام الحمل المبكر عن تمام الحمل الكامل؛ ويعتمد توقيت الولادة على الاستطبابات والتخطيط المستنير.",
+    "rationales": [
+      "Reassuring assessment without an indication for delivery supports continued individualized care.",
+      "Thirty-seven weeks alone does not require immediate induction.",
+      "Continued monitoring remains important.",
+      "The due date is an estimate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 833 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Hypertension, reduced fetal movements or other complications may change surveillance or delivery timing.",
+      "قد يغير ارتفاع الضغط أو نقص حركات الجنين أو المضاعفات الأخرى توقيت المراقبة أو الولادة."
+    ]
+  },
+  {
+    "id": "nf-2657",
+    "number": 2657,
+    "title": "Question 2657",
+    "topic": "maternity",
+    "question": [
+      "Why should unnecessary digital vaginal examinations be minimized during labor, especially after rupture of membranes?",
+      [
+        "To eliminate all assessment of labor progress",
+        "To reduce the risk of ascending infection while still performing clinically indicated assessment",
+        "Because every examination causes uterine rupture",
+        "To prevent all fetal heart rate changes"
+      ],
+      1,
+      "Repeated examinations can increase ascending infection risk, especially after membrane rupture."
+    ],
+    "keyIdea": "Use consent, appropriate technique and a clear clinical indication for vaginal examination.",
+    "keyIdeaAr": "استخدم الموافقة والتقنية المناسبة واستطباباً سريرياً واضحاً للفحص المهبلي.",
+    "rationales": [
+      "Clinically indicated assessment remains important.",
+      "Repeated examinations can increase ascending infection risk, especially after membrane rupture.",
+      "Uterine rupture is not an inevitable consequence.",
+      "Examination avoidance does not prevent every fetal heart rate change."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 835 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax first stage of labor",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/18-1-nursing-care-during-the-first-stage-of-labor"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/18-1-nursing-care-during-the-first-stage-of-labor",
+    "answerDistinction": [
+      "Suspected placenta previa or other contraindications may require avoiding digital examination until specialist assessment.",
+      "قد يتطلب الاشتباه بالمشيمة المنزاحة أو موانع أخرى تجنب الفحص الرقمي حتى التقييم المتخصص."
+    ]
+  },
+  {
+    "id": "nf-2658",
+    "number": 2658,
+    "title": "Question 2658",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient asks about practical measures to reduce urinary tract infection risk. Which advice is reasonable?",
+      [
+        "Restrict water to minimize trips to the toilet",
+        "Hold urine for prolonged periods",
+        "Maintain appropriate hydration, avoid delaying urination and seek assessment promptly for urinary symptoms",
+        "Use leftover antibiotics whenever urinary discomfort occurs"
+      ],
+      2,
+      "Regular voiding and hydration are reasonable supportive measures; symptoms require evaluation."
+    ],
+    "keyIdea": "Pregnancy requires attention to urinary symptoms and recommended screening for asymptomatic bacteriuria.",
+    "keyIdeaAr": "يتطلب الحمل الاهتمام بالأعراض البولية والفحص الموصى به للبيلة الجرثومية عديمة الأعراض.",
+    "rationales": [
+      "Fluid restriction is not routine prevention.",
+      "Prolonged urine holding is not helpful.",
+      "Regular voiding and hydration are reasonable supportive measures; symptoms require evaluation.",
+      "Unprescribed antibiotics may be inappropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 837 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Voiding after intercourse is low-risk advice but is not a guaranteed preventive measure; fever or flank pain requires prompt review.",
+      "التبول بعد الجماع نصيحة منخفضة المخاطر لكنه ليس وقاية مضمونة؛ وتستلزم الحمى أو ألم الخاصرة مراجعة سريعة."
+    ]
+  },
+  {
+    "id": "nf-2659",
+    "number": 2659,
+    "title": "Question 2659",
+    "topic": "maternity",
+    "question": [
+      "For a singleton pregnancy with a prepregnancy BMI of 22 kg/m², which total gestational weight gain range is generally recommended?",
+      [
+        "2–4 kg",
+        "20–30 kg for all patients",
+        "No weight gain throughout pregnancy",
+        "Approximately 11.5–16 kg"
+      ],
+      3,
+      "Normal prepregnancy BMI corresponds to the usual recommendation of about 25–35 lb."
+    ],
+    "keyIdea": "Use prepregnancy BMI and pregnancy plurality to determine the recommended range.",
+    "keyIdeaAr": "استخدم مؤشر كتلة الجسم قبل الحمل وعدد الأجنة لتحديد النطاق الموصى به.",
+    "rationales": [
+      "Two to four kilograms is below the usual range.",
+      "The range is individualized by BMI and plurality.",
+      "No gain is not the routine recommendation.",
+      "Normal prepregnancy BMI corresponds to the usual recommendation of about 25–35 lb."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 838 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC pregnancy weight gain",
+        "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/",
+    "answerDistinction": [
+      "Underweight, overweight, obesity and multiple pregnancy have different recommendations.",
+      "لنقص الوزن وزيادته والسمنة والحمل المتعدد توصيات مختلفة."
+    ]
+  },
+  {
+    "id": "nf-2660",
+    "number": 2660,
+    "title": "Question 2660",
+    "topic": "maternity",
+    "question": [
+      "A patient reports malodorous yellow-green frothy vaginal discharge and vulvar irritation. Which infection is classically associated with this pattern?",
+      [
+        "Trichomoniasis",
+        "Uncomplicated candidiasis",
+        "Genital herpes without lesions",
+        "Syphilis with an isolated chancre"
+      ],
+      0,
+      "Trichomoniasis can cause yellow-green malodorous discharge and irritation."
+    ],
+    "keyIdea": "Symptoms suggest a differential diagnosis; confirm with appropriate testing.",
+    "keyIdeaAr": "تشير الأعراض إلى تشخيصات تفريقية؛ أكد بالفحوص المناسبة.",
+    "rationales": [
+      "Trichomoniasis can cause yellow-green malodorous discharge and irritation.",
+      "Candidiasis more typically causes itching and thick discharge.",
+      "Herpes commonly causes painful lesions rather than this characteristic discharge.",
+      "A chancre is not the described vaginitis pattern."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 839 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC trichomoniasis",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm"
+      }
+    ],
+    "reference": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm",
+    "answerDistinction": [
+      "Bacterial vaginosis can cause malodor and thin discharge, while candidiasis often causes marked itching; presentations can overlap.",
+      "قد يسبب التهاب المهبل الجرثومي رائحة وإفرازات رقيقة بينما تسبب المبيضات حكة واضحة غالباً؛ وقد تتداخل الأعراض."
+    ]
+  },
+  {
+    "id": "nf-2661",
+    "number": 2661,
+    "title": "Question 2661",
+    "topic": "maternity",
+    "question": [
+      "A low-risk patient is in active labor with reassuring fetal and maternal findings. Which nursing intervention is appropriate?",
+      [
+        "Require prolonged flat supine positioning without indication",
+        "Support preferred movement and position changes, provide comfort measures and monitor labor progress and fetal status",
+        "Stop monitoring once active labor begins",
+        "Discourage all comfort measures until birth"
+      ],
+      1,
+      "Movement, comfort and appropriate monitoring support labor and safety."
+    ],
+    "keyIdea": "Individualize labor support based on preferences, analgesia, monitoring needs and clinical status.",
+    "keyIdeaAr": "خصص دعم المخاض وفق التفضيلات والتسكين واحتياجات المراقبة والحالة السريرية.",
+    "rationales": [
+      "Supine positioning can be uncomfortable and impair venous return.",
+      "Movement, comfort and appropriate monitoring support labor and safety.",
+      "Monitoring remains necessary.",
+      "Comfort measures support patient-centered care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 841 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax first stage of labor",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/18-1-nursing-care-during-the-first-stage-of-labor"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/18-1-nursing-care-during-the-first-stage-of-labor",
+    "answerDistinction": [
+      "Maternal instability, abnormal fetal monitoring or other complications require reassessment and modified management.",
+      "يتطلب عدم استقرار الأم أو مراقبة جنينية غير طبيعية أو مضاعفات أخرى إعادة التقييم وتعديل التدبير."
+    ]
+  },
+  {
+    "id": "nf-2662",
+    "number": 2662,
+    "title": "Question 2662",
+    "topic": "maternity",
+    "question": [
+      "Which ovarian hormone primarily transforms the estrogen-primed endometrium into a secretory lining suitable for implantation?",
+      [
+        "Follicle-stimulating hormone",
+        "Prolactin",
+        "Progesterone",
+        "Adrenaline"
+      ],
+      2,
+      "Progesterone from the corpus luteum supports secretory endometrial transformation."
+    ],
+    "keyIdea": "Estrogen promotes proliferative growth; progesterone supports receptivity after ovulation.",
+    "keyIdeaAr": "يعزز الإستروجين النمو التكاثري؛ ويدعم البروجسترون تقبل بطانة الرحم بعد الإباضة.",
+    "rationales": [
+      "FSH promotes follicular development.",
+      "Prolactin supports lactation.",
+      "Progesterone from the corpus luteum supports secretory endometrial transformation.",
+      "Adrenaline is not the primary endometrial secretory hormone."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 843 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Human chorionic gonadotropin maintains corpus luteum function early in pregnancy, supporting progesterone production.",
+      "يحافظ هرمون موجهة الغدد التناسلية المشيمائية على وظيفة الجسم الأصفر مبكراً في الحمل ويدعم إنتاج البروجسترون."
+    ]
+  },
+  {
+    "id": "nf-2663",
+    "number": 2663,
+    "title": "Question 2663",
+    "topic": "maternity",
+    "question": [
+      "Which statement best defines endometriosis?",
+      [
+        "Normal endometrium lining the uterine cavity",
+        "Acute infection of the cervix by definition",
+        "A malignant tumor in every case",
+        "Endometrial-like tissue present outside the uterus"
+      ],
+      3,
+      "Endometriosis involves endometrial-like tissue outside the uterus."
+    ],
+    "keyIdea": "Endometriosis may cause pelvic pain, dysmenorrhea and infertility, but symptoms vary.",
+    "keyIdeaAr": "قد يسبب الانتباذ البطاني الرحمي ألم الحوض وعسر الطمث والعقم؛ لكن الأعراض تختلف.",
+    "rationales": [
+      "Normal intrauterine endometrium is not endometriosis.",
+      "The condition is not defined as cervical infection.",
+      "It is not by definition malignant.",
+      "Endometriosis involves endometrial-like tissue outside the uterus."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 844 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+    "answerDistinction": [
+      "Adenomyosis involves endometrial-like tissue within the uterine muscle and is a distinct condition.",
+      "يتضمن العضال الغدي نسيجاً شبيهاً ببطانة الرحم داخل عضلة الرحم وهو حالة مختلفة."
+    ]
+  },
+  {
+    "id": "nf-2664",
+    "number": 2664,
+    "title": "Question 2664",
+    "topic": "maternity",
+    "question": [
+      "A patient has mild diffuse perineal swelling after vaginal birth, with stable vital signs and no severe or disproportionate pain. Which comfort measure is appropriate in the early postpartum period?",
+      [
+        "Apply a wrapped cold pack intermittently according to policy",
+        "Apply ice directly to skin continuously for hours",
+        "Massage a rapidly expanding painful vulvar mass",
+        "Ignore increasing pain and swelling"
+      ],
+      0,
+      "Protected intermittent cooling may reduce discomfort and edema."
+    ],
+    "keyIdea": "Assess the perineum before applying routine comfort measures.",
+    "keyIdeaAr": "قيّم العجان قبل تطبيق تدابير الراحة الروتينية.",
+    "rationales": [
+      "Protected intermittent cooling may reduce discomfort and edema.",
+      "Prolonged direct ice contact can injure skin.",
+      "An expanding mass may indicate hematoma and should not be massaged.",
+      "Worsening symptoms need assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 846 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax fourth stage of labor",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/18-4-nursing-care-during-the-fourth-stage-of-labor"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/18-4-nursing-care-during-the-fourth-stage-of-labor",
+    "answerDistinction": [
+      "Severe pain, unilateral expanding swelling or instability suggests possible hematoma and requires urgent assessment.",
+      "يشير الألم الشديد أو التورم المتزايد أحادي الجانب أو عدم الاستقرار إلى احتمال ورم دموي يستدعي تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2665",
+    "number": 2665,
+    "title": "Question 2665",
+    "topic": "maternity",
+    "question": [
+      "During oxytocin-augmented labor, recurrent late fetal heart rate decelerations occur while maternal oxygen saturation is normal. Which response is appropriate?",
+      [
+        "Give routine supplemental oxygen solely because of late decelerations despite normal maternal oxygenation",
+        "Reposition laterally, assess maternal and fetal status, reduce or stop oxytocin as indicated and promptly escalate",
+        "Increase oxytocin to shorten labor without reassessment",
+        "Wait until delivery without reviewing the tracing"
+      ],
+      1,
+      "Repositioning and correction of contributing factors support fetal oxygenation and urgent evaluation."
+    ],
+    "keyIdea": "Assess the complete fetal tracing, uterine activity and maternal condition rather than responding to a single number.",
+    "keyIdeaAr": "قيّم التخطيط الجنيني الكامل ونشاط الرحم وحالة الأم بدلاً من الاستجابة لرقم واحد.",
+    "rationales": [
+      "Routine maternal oxygen for fetal resuscitation is not recommended in a normoxic mother.",
+      "Repositioning and correction of contributing factors support fetal oxygenation and urgent evaluation.",
+      "Increasing uterine activity may worsen compromise.",
+      "Recurrent late decelerations require timely assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 851 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG229 fetal monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations",
+    "answerDistinction": [
+      "Maternal hypoxemia is a separate indication for oxygen; persistent abnormal tracing may require expedited birth.",
+      "نقص أكسجة الأم استطباب مستقل للأكسجين؛ وقد يتطلب التخطيط غير الطبيعي المستمر تسريع الولادة."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
