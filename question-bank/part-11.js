@@ -1965,6 +1965,1748 @@ const items=[
       "For estimated MAP at a normal heart rate use diastolic pressure plus one third of pulse pressure, about 83 mmHg here. If the question asks for systolic pressure, it is 120.",
       "لتقدير متوسط الضغط عند معدل قلب طبيعي أضف ثلث ضغط النبض إلى الانبساطي، أي نحو 83 هنا. وإذا سأل عن الانقباضي فهو 120."
     ]
+  },
+  {
+    "id": "nf-2103",
+    "number": 2103,
+    "title": "Question 2103",
+    "topic": "cardiac",
+    "question": [
+      "A patient admitted with worsening heart failure develops hypotension, cool extremities, confusion and declining urine output. What should the nurse do first?",
+      [
+        "Encourage ambulation",
+        "Wait for routine morning rounds",
+        "Activate urgent clinical response and assess airway, breathing, circulation and perfusion",
+        "Independently start dopamine at a fixed dose"
+      ],
+      2,
+      "These findings suggest shock and require immediate assessment and escalation."
+    ],
+    "keyIdea": "Cardiogenic shock is inadequate organ perfusion due to cardiac pump dysfunction. Recognize it early and support urgent cause-directed treatment.",
+    "keyIdeaAr": "الصدمة القلبية هي عدم كفاية تروية الأعضاء بسبب خلل ضخ القلب. تعرّف عليها مبكراً وادعم العلاج العاجل الموجّه للسبب.",
+    "rationales": [
+      "Activity can worsen instability.",
+      "Delay risks organ injury.",
+      "These findings suggest shock and require immediate assessment and escalation.",
+      "Vasoactive drug selection and dose require clinician direction; dopamine is not universally first-line."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 38 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACC 2025 cardiogenic shock consensus",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.02.018"
+      }
+    ],
+    "reference": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.02.018",
+    "answerDistinction": [
+      "If a clinician prescribes a vasopressor for hypotensive cardiogenic shock, norepinephrine is often preferred; an inotrope may be needed depending on output. The recall's dopamine answer is not a universal rule.",
+      "إذا وصف الطبيب رافع ضغط في الصدمة القلبية المصحوبة بهبوط الضغط فقد يفضل النورإبينفرين، وقد يلزم مقوٍّ للانقباض حسب النتاج القلبي. الدوبامين ليس قاعدة عامة."
+    ]
+  },
+  {
+    "id": "nf-2104",
+    "number": 2104,
+    "title": "Question 2104",
+    "topic": "cardiac",
+    "question": [
+      "During the early period after an acute MI, which ongoing nursing intervention helps identify developing cardiogenic shock promptly?",
+      [
+        "Avoid reassessment while the patient sleeps",
+        "Trend vital signs, mental status, urine output and peripheral perfusion",
+        "Check visual acuity once per day",
+        "Measure height every shift"
+      ],
+      1,
+      "Serial perfusion findings detect deterioration and support rapid intervention."
+    ],
+    "keyIdea": "Monitoring detects shock rather than directly preventing it. Treating ischemia and its complications promptly helps reduce risk.",
+    "keyIdeaAr": "المراقبة تكشف الصدمة ولا تمنعها مباشرة. يساعد علاج نقص التروية ومضاعفاته مبكراً على تقليل الخطر.",
+    "rationales": [
+      "Deterioration can occur during sleep and monitoring should follow acuity.",
+      "Serial perfusion findings detect deterioration and support rapid intervention.",
+      "Visual acuity is not a routine shock indicator.",
+      "Height cannot detect hemodynamic decline."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 42 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACC 2025 cardiogenic shock consensus",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.02.018"
+      },
+      {
+        "label": "ACC/AHA 2025 ACS guideline",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309"
+      }
+    ],
+    "reference": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.02.018",
+    "answerDistinction": [
+      "If hypotension, confusion or oliguria appears, escalate immediately instead of continuing routine monitoring alone. If pulseless, start resuscitation.",
+      "إذا ظهر هبوط الضغط أو اضطراب الوعي أو قلة البول فصعّد فوراً بدلاً من المراقبة الروتينية وحدها. عند غياب النبض ابدأ الإنعاش."
+    ]
+  },
+  {
+    "id": "nf-2105",
+    "number": 2105,
+    "title": "Question 2105",
+    "topic": "cardiac",
+    "question": [
+      "A stable adult without orthopnea needs an apical pulse assessment. Which position is reasonable for routine auscultation?",
+      [
+        "Supine or comfortably semi-recumbent",
+        "Prone with the chest inaccessible",
+        "Standing on one leg",
+        "Trendelenburg regardless of symptoms"
+      ],
+      0,
+      "A supported supine or semi-recumbent position permits access to the cardiac apex."
+    ],
+    "keyIdea": "Use a comfortable, supported position that exposes the appropriate apical landmark and accommodates the patient's respiratory status.",
+    "keyIdeaAr": "استخدم وضعاً مريحاً ومدعوماً يكشف موضع قمة القلب ويراعي الحالة التنفسية للمريض.",
+    "rationales": [
+      "A supported supine or semi-recumbent position permits access to the cardiac apex.",
+      "Prone positioning obstructs access.",
+      "Standing on one leg introduces unnecessary fall risk.",
+      "Head-down positioning is not required for this assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 50 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN cardiovascular assessment",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596723/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596723/",
+    "answerDistinction": [
+      "If the apex is difficult to hear, left lateral decubitus may improve audibility. A dyspneic patient may need a more upright position.",
+      "إذا صعب سماع القمة فقد يساعد الاستلقاء على الجانب الأيسر. وقد يحتاج المصاب بضيق النفس إلى وضع أكثر انتصاباً."
+    ]
+  },
+  {
+    "id": "nf-2106",
+    "number": 2106,
+    "title": "Question 2106",
+    "topic": "cardiac",
+    "question": [
+      "After an MI, a patient has a pulse of 120/min and reports new palpitations. Which complication should the nurse specifically evaluate with continuous monitoring and a rhythm tracing?",
+      [
+        "Chronic cataract",
+        "Uncomplicated appendicitis",
+        "Otitis externa",
+        "Cardiac arrhythmia"
+      ],
+      3,
+      "New palpitations and tachycardia after MI warrant rhythm assessment."
+    ],
+    "keyIdea": "Ischemia can trigger rhythm disturbances. Tachycardia alone does not identify the rhythm; obtain ECG evidence and assess other causes.",
+    "keyIdeaAr": "قد يسبب نقص التروية اضطرابات النظم. تسرع النبض وحده لا يحدد النظم؛ احصل على تخطيط وقيّم الأسباب الأخرى.",
+    "rationales": [
+      "Cataract does not explain the acute pulse change.",
+      "Appendicitis is not the targeted post-MI complication.",
+      "External ear infection is unrelated to the rhythm finding.",
+      "New palpitations and tachycardia after MI warrant rhythm assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 52 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACC/AHA 2025 ACS guideline",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309"
+      }
+    ],
+    "reference": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+    "answerDistinction": [
+      "Sinus tachycardia may reflect pain, hypovolemia or infection. Hypotension or altered consciousness requires urgent escalation regardless of rhythm label.",
+      "قد ينجم التسرع الجيبي عن الألم أو نقص الحجم أو العدوى. هبوط الضغط أو اضطراب الوعي يتطلب التصعيد بغض النظر عن اسم النظم."
+    ]
+  },
+  {
+    "id": "nf-2107",
+    "number": 2107,
+    "title": "Question 2107",
+    "topic": "cardiac",
+    "question": [
+      "A patient treated for proximal DVT asks whether compression stockings are necessary to prevent long-term post-thrombotic syndrome. What is the best response?",
+      [
+        "They replace prescribed anticoagulants",
+        "They should be used without checking limb circulation or fit",
+        "They are not routinely required for prevention but may be prescribed for leg symptoms after assessment",
+        "Every patient must wear them lifelong"
+      ],
+      2,
+      "Evidence does not support routine stockings for prevention in all DVT patients; selected symptomatic patients may benefit."
+    ],
+    "keyIdea": "Distinguish symptom relief from prevention of recurrent thrombosis or post-thrombotic syndrome. Follow the individualized anticoagulation and compression plan.",
+    "keyIdeaAr": "ميّز تخفيف الأعراض عن الوقاية من تكرر الخثار أو متلازمة ما بعد الخثار. اتبع الخطة الفردية لمضادات التخثر والضغط.",
+    "rationales": [
+      "Compression does not replace anticoagulation.",
+      "Appropriate fitting and perfusion assessment are important.",
+      "Evidence does not support routine stockings for prevention in all DVT patients; selected symptomatic patients may benefit.",
+      "Lifelong routine use is not universally indicated."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 60 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CHEST VTE guideline",
+        "url": "https://journal.chestnet.org/article/S0012-3692%2821%2901507-5/fulltext"
+      }
+    ],
+    "reference": "https://journal.chestnet.org/article/S0012-3692%2821%2901507-5/fulltext",
+    "answerDistinction": [
+      "If bothersome edema persists and arterial circulation is adequate, prescribed compression may help symptoms. New chest pain or dyspnea requires urgent PE assessment.",
+      "إذا استمرت الوذمة المزعجة وكانت التروية الشريانية كافية فقد يفيد الضغط الموصوف في الأعراض. ألم الصدر أو ضيق النفس الجديد يتطلب تقييم الانصمام الرئوي عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2108",
+    "number": 2108,
+    "title": "Question 2108",
+    "topic": "cardiac",
+    "question": [
+      "On a documented 0–4+ peripheral pulse scale, the nurse palpates a weak, diminished pulse that is difficult to feel. Which grade best describes it?",
+      [
+        "4+",
+        "1+",
+        "0",
+        "2+"
+      ],
+      1,
+      "A 1+ pulse is diminished or weak on this scale."
+    ],
+    "keyIdea": "Pulse strength is graded using the institution's specified scale. Compare corresponding limbs and document site and associated perfusion findings.",
+    "keyIdeaAr": "تقيّم قوة النبض وفق المقياس المحدد في المؤسسة. قارن الطرفين ووثّق الموقع وعلامات التروية المصاحبة.",
+    "rationales": [
+      "4+ denotes a bounding pulse.",
+      "A 1+ pulse is diminished or weak on this scale.",
+      "Zero denotes an absent palpable pulse.",
+      "2+ generally denotes a normal pulse."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 62 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN cardiovascular assessment",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596723/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596723/",
+    "answerDistinction": [
+      "If no pulse is palpable, document 0 on this scale and assess with Doppler if indicated. Sudden pulse loss with a cold painful limb requires urgent escalation.",
+      "إذا لم يُجس النبض فوثّق 0 وفق هذا المقياس وقيّمه بالدوبلر عند الحاجة. فقد النبض المفاجئ مع برودة وألم يستلزم التصعيد العاجل."
+    ]
+  },
+  {
+    "id": "nf-2109",
+    "number": 2109,
+    "title": "Question 2109",
+    "topic": "cardiac",
+    "question": [
+      "An adult reports new chest pressure but the rhythm strip shows normal sinus rhythm. What should the nurse conclude about myocardial perfusion?",
+      [
+        "Normal sinus rhythm does not exclude myocardial ischemia; continue urgent chest pain evaluation",
+        "Normal sinus rhythm rules out ACS",
+        "A normal rhythm proves adequate coronary blood flow",
+        "No further assessment is needed unless an arrhythmia occurs"
+      ],
+      0,
+      "Rhythm regularity does not establish coronary perfusion; symptoms require prompt assessment."
+    ],
+    "keyIdea": "A rhythm strip is not equivalent to a diagnostic 12-lead ECG or a complete ACS assessment. Avoid inferring a specific perfusion diagnosis from rhythm alone.",
+    "keyIdeaAr": "شريط النظم لا يعادل تخطيطاً تشخيصياً بـ12 اشتقاقاً أو تقييماً كاملاً للمتلازمة التاجية. لا تستنتج تشخيص التروية من النظم وحده.",
+    "rationales": [
+      "Rhythm regularity does not establish coronary perfusion; symptoms require prompt assessment.",
+      "ACS can occur in sinus rhythm.",
+      "Electrical rhythm alone does not quantify perfusion.",
+      "A dangerous ischemic event may occur without arrhythmia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 63 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACC/AHA 2025 ACS guideline",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309"
+      }
+    ],
+    "reference": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+    "answerDistinction": [
+      "Diagnostic ST changes, serial troponin and clinical assessment help identify ACS. If the patient becomes pulseless, switch to cardiac arrest management.",
+      "تساعد تغيرات ST التشخيصية والتروبونين المتسلسل والتقييم السريري في كشف المتلازمة التاجية. إذا غاب النبض انتقل إلى تدبير توقف القلب."
+    ]
+  },
+  {
+    "id": "nf-2110",
+    "number": 2110,
+    "title": "Question 2110",
+    "topic": "cardiac",
+    "question": [
+      "During lower-limb assessment for peripheral artery disease, which finding most strongly suggests reduced arterial perfusion?",
+      [
+        "Symmetric warm feet with normal pulses",
+        "Normal capillary refill bilaterally",
+        "Mild dependent swelling with preserved arterial pulses",
+        "Weak or absent pedal pulses"
+      ],
+      3,
+      "Diminished pulses support arterial flow impairment and need evaluation."
+    ],
+    "keyIdea": "Assess pulse symmetry, temperature, color, sensation and symptoms together. Chronic PAD may require physiological testing.",
+    "keyIdeaAr": "قيّم تناظر النبض والحرارة واللون والإحساس والأعراض معاً. قد يحتاج مرض الشرايين المزمن إلى اختبارات وظيفية.",
+    "rationales": [
+      "Warm feet with normal pulses are less suggestive of arterial obstruction.",
+      "Normal refill is generally reassuring though not definitive.",
+      "Edema with preserved pulses may have a venous or other cause.",
+      "Diminished pulses support arterial flow impairment and need evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 64 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACC/AHA 2024 PAD guideline",
+        "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad"
+      }
+    ],
+    "reference": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
+    "answerDistinction": [
+      "Acute onset of pain, pallor, coolness or pulse loss suggests threatened limb ischemia rather than routine chronic PAD follow-up.",
+      "البدء الحاد للألم أو الشحوب أو البرودة أو فقد النبض يوحي بنقص تروية يهدد الطرف بدلاً من المتابعة الروتينية للمرض المزمن."
+    ]
+  },
+  {
+    "id": "nf-2111",
+    "number": 2111,
+    "title": "Question 2111",
+    "topic": "community",
+    "question": [
+      "Which community intervention reduces dengue transmission by targeting Aedes mosquito breeding?",
+      [
+        "Close all hospitals",
+        "Increase uncovered water storage",
+        "Empty or cover water-holding containers and remove stagnant-water breeding sites",
+        "Give antibiotics to all residents"
+      ],
+      2,
+      "Removing larval habitats reduces opportunities for vector breeding."
+    ],
+    "keyIdea": "Dengue prevention includes source reduction, bite prevention and coordinated vector control.",
+    "keyIdeaAr": "تشمل الوقاية من حمى الضنك إزالة أماكن التكاثر والوقاية من اللدغ ومكافحة النواقل بصورة منسقة.",
+    "rationales": [
+      "Hospital closure does not target the vector.",
+      "Uncovered water containers may support breeding.",
+      "Removing larval habitats reduces opportunities for vector breeding.",
+      "Antibiotics do not prevent a viral mosquito-borne infection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 72 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO dengue and severe dengue",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "answerDistinction": [
+      "If the question asks about personal protection, repellents, suitable clothing and screens are relevant. For community vector control, prioritize breeding-site management and local public-health guidance.",
+      "إذا سأل عن الحماية الفردية فتناسب طاردات الحشرات والملابس والشبكات. أما مكافحة الناقل مجتمعياً فتعتمد على إدارة أماكن التكاثر وإرشادات الصحة العامة."
+    ]
+  },
+  {
+    "id": "nf-2112",
+    "number": 2112,
+    "title": "Question 2112",
+    "topic": "community",
+    "question": [
+      "A public health nurse examines disease distribution by person, place and time to guide population-level interventions. Which process is being used?",
+      [
+        "Routine bedside bathing",
+        "Epidemiologic process",
+        "Individual wound dressing",
+        "Medication reconciliation for one patient"
+      ],
+      1,
+      "Epidemiology studies distribution and determinants of health events in populations."
+    ],
+    "keyIdea": "Population-focused nursing uses epidemiologic data to identify risks and plan interventions.",
+    "keyIdeaAr": "يستخدم التمريض الموجّه للسكان البيانات الوبائية لتحديد المخاطر وتخطيط التدخلات.",
+    "rationales": [
+      "Bathing does not analyze population patterns.",
+      "Epidemiology studies distribution and determinants of health events in populations.",
+      "Wound care is individual clinical care.",
+      "Medication reconciliation focuses on a patient's medicines."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 73 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC field epidemiology",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html",
+    "answerDistinction": [
+      "If the nurse identifies one patient's response to illness and sets individual goals, the individual nursing process is the better description.",
+      "إذا حدد الممرض استجابة مريض واحد للمرض ووضع أهدافاً فردية، فالعملية التمريضية الفردية هي الوصف الأنسب."
+    ]
+  },
+  {
+    "id": "nf-2113",
+    "number": 2113,
+    "title": "Question 2113",
+    "topic": "community",
+    "question": [
+      "A nurse teaches eligible adults why recommended cervical cancer screening is important. Which general nursing goal is addressed?",
+      [
+        "Health maintenance and preventive care",
+        "Treatment of confirmed metastatic cancer",
+        "Postoperative wound management",
+        "Acute airway stabilization"
+      ],
+      0,
+      "Screening education supports preventive healthcare and informed participation."
+    ],
+    "keyIdea": "Screening detects changes before symptoms. The test and interval depend on age, risk, results and applicable guidelines.",
+    "keyIdeaAr": "يكشف التحري التغيرات قبل ظهور الأعراض. يعتمد الفحص والفاصل الزمني على العمر والخطر والنتائج والإرشادات المعتمدة.",
+    "rationales": [
+      "Screening education supports preventive healthcare and informed participation.",
+      "No cancer diagnosis or treatment is described.",
+      "There is no postoperative wound.",
+      "No acute airway issue exists."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 74 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NCI cervical cancer screening",
+        "url": "https://www.cancer.gov/types/cervical/screening"
+      },
+      {
+        "label": "OpenStax health promotion and disease prevention",
+        "url": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention"
+      }
+    ],
+    "reference": "https://www.cancer.gov/types/cervical/screening",
+    "answerDistinction": [
+      "If asked for the level of prevention, screening is secondary prevention. HPV vaccination is primary prevention; abnormal bleeding requires diagnostic assessment.",
+      "إذا سأل عن مستوى الوقاية فالتحري وقاية ثانوية. لقاح HPV وقاية أولية، والنزف غير الطبيعي يحتاج تقييماً تشخيصياً."
+    ]
+  },
+  {
+    "id": "nf-2114",
+    "number": 2114,
+    "title": "Question 2114",
+    "topic": "community",
+    "question": [
+      "A community nurse teaches older adults about home fire safety. Which recommendation provides an early warning of a residential fire?",
+      [
+        "Use candles as night-lights",
+        "Disable smoke alarms when cooking",
+        "Store combustible items next to heaters",
+        "Install and regularly test working smoke alarms"
+      ],
+      3,
+      "Functional alarms provide early warning and should be maintained."
+    ],
+    "keyIdea": "Early warning, accessible escape plans and safe cooking and heating practices are especially important for people with limited mobility.",
+    "keyIdeaAr": "الإنذار المبكر وخطط الخروج الميسرة وسلامة الطبخ والتدفئة مهمة خصوصاً لمن لديهم محدودية الحركة.",
+    "rationales": [
+      "Open flames increase fire risk.",
+      "Disabling alarms removes protection.",
+      "Combustible materials near heat increase fire risk.",
+      "Functional alarms provide early warning and should be maintained."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 75 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "US Fire Administration older adult fire safety checklist",
+        "url": "https://www.usfa.fema.gov/downloads/fief/up_in_smoke_older_adult_checklist.pdf"
+      }
+    ],
+    "reference": "https://www.usfa.fema.gov/downloads/fief/up_in_smoke_older_adult_checklist.pdf",
+    "answerDistinction": [
+      "If hearing impairment is present, consider accessible alarm devices with suitable visual or tactile alerts. If a fire is occurring, evacuate safely and call emergency services.",
+      "عند ضعف السمع فكر في أجهزة إنذار ميسرة بتنبيهات بصرية أو لمسية مناسبة. عند حدوث حريق غادر بأمان واتصل بالطوارئ."
+    ]
+  },
+  {
+    "id": "nf-2115",
+    "number": 2115,
+    "title": "Question 2115",
+    "topic": "community",
+    "question": [
+      "Which outcome best demonstrates successful community organizing for a local health problem?",
+      [
+        "Residents are excluded from planning",
+        "A report is filed but no community involvement occurs",
+        "Residents actively identify priorities and participate in implementing solutions",
+        "The nurse makes all decisions without community input"
+      ],
+      2,
+      "Meaningful participation reflects community ownership and collective action."
+    ],
+    "keyIdea": "Community organizing builds the ability of residents to identify needs, mobilize resources and influence decisions.",
+    "keyIdeaAr": "يبني التنظيم المجتمعي قدرة السكان على تحديد الاحتياجات وحشد الموارد والتأثير في القرارات.",
+    "rationales": [
+      "Exclusion conflicts with organizing.",
+      "Documentation alone does not show participation.",
+      "Meaningful participation reflects community ownership and collective action.",
+      "Unilateral decisions do not demonstrate community empowerment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 76 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax public health intervention wheel",
+        "url": "https://openstax.org/books/population-health/pages/a-assessment-tools"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/a-assessment-tools",
+    "answerDistinction": [
+      "If the goal is program evaluation, measured changes in outcomes may be needed. If the question concerns coalition building, collaboration among organizations is the key feature.",
+      "إذا كان الهدف تقييم البرنامج فقد يلزم قياس تغير النتائج. وإذا سأل عن بناء التحالفات فالتعاون بين المؤسسات هو العنصر الأساسي."
+    ]
+  },
+  {
+    "id": "nf-2116",
+    "number": 2116,
+    "title": "Question 2116",
+    "topic": "community",
+    "question": [
+      "A newly married couple meets privately with a nurse to explore reproductive goals, options and concerns and make their own informed decision. Which intervention is this?",
+      [
+        "Compulsory treatment",
+        "Counseling",
+        "Mass screening",
+        "Disease surveillance"
+      ],
+      1,
+      "Individualized discussion supporting informed decisions is counseling."
+    ],
+    "keyIdea": "Counseling is interactive and individualized; health teaching provides information and may form part of counseling.",
+    "keyIdeaAr": "الإرشاد عملية تفاعلية وفردية، بينما يقدم التثقيف الصحي المعلومات وقد يكون جزءاً من الإرشاد.",
+    "rationales": [
+      "Counseling respects autonomy rather than imposing treatment.",
+      "Individualized discussion supporting informed decisions is counseling.",
+      "Screening identifies possible disease or risk.",
+      "Surveillance monitors health trends."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 77 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax public health intervention wheel",
+        "url": "https://openstax.org/books/population-health/pages/a-assessment-tools"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/a-assessment-tools",
+    "answerDistinction": [
+      "A lecture to many couples is primarily health education. Collection of laboratory samples to detect disease is screening.",
+      "المحاضرة لعدد من الأزواج تعد تثقيفاً صحياً بالدرجة الأولى. جمع العينات لكشف المرض يعد تحرياً."
+    ]
+  },
+  {
+    "id": "nf-2117",
+    "number": 2117,
+    "title": "Question 2117",
+    "topic": "community",
+    "question": [
+      "A community nurse designs a systematic study to determine why hypertension cases are increasing, collects data and analyzes the results. Which nursing role is most directly demonstrated?",
+      [
+        "Researcher",
+        "Bedside procedural nurse",
+        "Discharge transport coordinator",
+        "Medication dispenser"
+      ],
+      0,
+      "Systematic investigation and analysis of a defined research question demonstrate the researcher role."
+    ],
+    "keyIdea": "The original recall merely describes reporting cases, which can represent surveillance or advocacy. A structured investigation makes the researcher role clear.",
+    "keyIdeaAr": "يصف الاسترجاع الأصلي مجرد الإبلاغ عن الحالات، وقد يمثل الترصد أو المناصرة. البحث المنظم يجعل دور الباحث واضحاً.",
+    "rationales": [
+      "Systematic investigation and analysis of a defined research question demonstrate the researcher role.",
+      "No bedside procedure is described.",
+      "Transport is unrelated to the study.",
+      "Medication dispensing is not the main activity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 78 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC field epidemiology",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html"
+      },
+      {
+        "label": "OpenStax public health intervention wheel",
+        "url": "https://openstax.org/books/population-health/pages/a-assessment-tools"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html",
+    "answerDistinction": [
+      "If the nurse uses existing findings to request resources, advocacy is the better answer. Routine collection of case counts is surveillance.",
+      "إذا استخدم الممرض النتائج الحالية للمطالبة بالموارد فالمناصرة هي الجواب الأنسب. جمع أعداد الحالات دورياً هو الترصد."
+    ]
+  },
+  {
+    "id": "nf-2118",
+    "number": 2118,
+    "title": "Question 2118",
+    "topic": "community",
+    "question": [
+      "Which activity best defines public health surveillance?",
+      [
+        "A single informal conversation with one patient",
+        "A one-time physical examination with no follow-up",
+        "Recording data without reviewing or using it",
+        "Ongoing systematic collection, analysis, interpretation and communication of health data for action"
+      ],
+      3,
+      "Surveillance involves continuing data collection and interpretation to guide action."
+    ],
+    "keyIdea": "Surveillance helps identify trends, detect outbreaks and assess public-health interventions.",
+    "keyIdeaAr": "يساعد الترصد على تحديد الاتجاهات واكتشاف الفاشيات وتقييم تدخلات الصحة العامة.",
+    "rationales": [
+      "A conversation alone is not a population surveillance system.",
+      "An isolated exam is not ongoing surveillance.",
+      "Uninterpreted data do not complete the surveillance process.",
+      "Surveillance involves continuing data collection and interpretation to guide action."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 79 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC field epidemiology",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/defining-field-epi.html",
+    "answerDistinction": [
+      "Active surveillance involves actively seeking reports or cases. Passive surveillance relies on routine reporting by healthcare sources.",
+      "يتضمن الترصد النشط البحث عن البلاغات أو الحالات، بينما يعتمد الترصد السلبي على الإبلاغ الروتيني من المصادر الصحية."
+    ]
+  },
+  {
+    "id": "nf-2119",
+    "number": 2119,
+    "title": "Question 2119",
+    "topic": "community",
+    "question": [
+      "An adult has a positive validated chlamydia test during screening but reports no symptoms. Which description best fits this infection?",
+      [
+        "No infection because symptoms are absent",
+        "Recovery confirmed without assessment",
+        "Asymptomatic or subclinical infection",
+        "Clinical disease with obvious symptoms"
+      ],
+      2,
+      "A pathogen can be present without recognizable symptoms."
+    ],
+    "keyIdea": "Subclinical infection can still lead to complications or transmission. Arrange treatment and partner management according to the applicable guideline.",
+    "keyIdeaAr": "قد تؤدي العدوى تحت السريرية إلى مضاعفات أو انتقال العدوى. رتّب العلاج وتدبير الشركاء وفق الإرشادات المعتمدة.",
+    "rationales": [
+      "Absence of symptoms does not exclude infection.",
+      "A positive test is not proof of recovery.",
+      "A pathogen can be present without recognizable symptoms.",
+      "The stem explicitly lacks symptoms."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 80 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC chlamydial infections",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+      }
+    ],
+    "reference": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+    "answerDistinction": [
+      "If symptoms are present, clinical infection is the better description. The incubation period specifically refers to the interval between infection and symptom onset.",
+      "إذا ظهرت الأعراض فالوصف الأنسب هو العدوى السريرية. وتشير فترة الحضانة تحديداً إلى الزمن بين العدوى وظهور الأعراض."
+    ]
+  },
+  {
+    "id": "nf-2120",
+    "number": 2120,
+    "title": "Question 2120",
+    "topic": "community",
+    "question": [
+      "A caregiver asks which vaccine protects against measles, mumps and rubella. Which abbreviation is correct?",
+      [
+        "Hib",
+        "MMR",
+        "BCG",
+        "IPV"
+      ],
+      1,
+      "MMR combines measles, mumps and rubella antigens."
+    ],
+    "keyIdea": "Know the diseases represented by common vaccine abbreviations; schedules and eligibility depend on local recommendations.",
+    "keyIdeaAr": "اعرف الأمراض التي تمثلها اختصارات اللقاحات الشائعة؛ تعتمد المواعيد والأهلية على التوصيات المحلية.",
+    "rationales": [
+      "Hib targets Haemophilus influenzae type b.",
+      "MMR combines measles, mumps and rubella antigens.",
+      "BCG targets tuberculosis-related protection.",
+      "IPV is inactivated poliovirus vaccine."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 81 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC MMR vaccination",
+        "url": "https://www.cdc.gov/vaccines/hcp/by-disease/mmr.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines/hcp/by-disease/mmr.html",
+    "answerDistinction": [
+      "MMRV also includes varicella protection. If asked about polio, select the appropriate polio vaccine rather than MMR.",
+      "يشمل MMRV أيضاً الوقاية من الحماق. وإذا سأل عن شلل الأطفال فاختر لقاح شلل الأطفال المناسب لا MMR."
+    ]
+  },
+  {
+    "id": "nf-2121",
+    "number": 2121,
+    "title": "Question 2121",
+    "topic": "community",
+    "question": [
+      "A malaria-control program identifies mosquito larvae in local water habitats. Which intervention directly targets these immature vectors?",
+      [
+        "Appropriate larval source management alongside other vector-control measures",
+        "Administer antibacterial drugs to every household",
+        "Increase mosquito breeding habitats",
+        "Rely on hand hygiene alone"
+      ],
+      0,
+      "Targeted source reduction or larval control can reduce breeding where appropriate."
+    ],
+    "keyIdea": "Malaria vector control targets Anopheles mosquitoes; the best combination depends on local ecology and epidemiology. Historical Saudi program specifics are not established by this recall alone.",
+    "keyIdeaAr": "تستهدف مكافحة الملاريا بعوض الأنوفيلس؛ وتعتمد مجموعة التدخلات على البيئة والوبائيات المحلية. لا يكفي الاسترجاع وحده لإثبات التفاصيل التاريخية للبرنامج السعودي.",
+    "rationales": [
+      "Targeted source reduction or larval control can reduce breeding where appropriate.",
+      "Antibacterials do not prevent malaria transmission.",
+      "Increasing habitats favors breeding.",
+      "Hand hygiene alone does not interrupt mosquito-borne transmission."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 82 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC malaria larval management",
+        "url": "https://www.cdc.gov/malaria/php/public-health-strategy/larval-management.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/malaria/php/public-health-strategy/larval-management.html",
+    "answerDistinction": [
+      "For personal nighttime bite prevention, insecticide-treated nets may be relevant. Diagnosed malaria requires species- and setting-appropriate treatment.",
+      "للوقاية الشخصية من اللدغ الليلي قد تفيد الناموسيات المعالجة بالمبيد. أما الملاريا المشخّصة فتحتاج علاجاً مناسباً للنوع والسياق."
+    ]
+  },
+  {
+    "id": "nf-2122",
+    "number": 2122,
+    "title": "Question 2122",
+    "topic": "community",
+    "question": [
+      "A school nurse identifies unmet asthma-related needs and asks health authorities to provide resources and family education. Which role is most evident?",
+      [
+        "Laboratory technician",
+        "Anesthesia provider",
+        "Hospital billing clerk",
+        "Community advocate"
+      ],
+      3,
+      "Seeking resources and support for affected children represents advocacy."
+    ],
+    "keyIdea": "Advocacy promotes access to services and addresses barriers for individuals and populations.",
+    "keyIdeaAr": "تعزز المناصرة الوصول إلى الخدمات وتعالج العوائق أمام الأفراد والسكان.",
+    "rationales": [
+      "No laboratory testing is described.",
+      "No anesthesia is involved.",
+      "The nurse is not processing charges.",
+      "Seeking resources and support for affected children represents advocacy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 85 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax advocacy in population health",
+        "url": "https://openstax.org/books/population-health/pages/33-2-advocacy-in-population-health"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/33-2-advocacy-in-population-health",
+    "answerDistinction": [
+      "If the nurse directly teaches inhaler technique, the educator role is more prominent. If coordinating multiple service providers, the collaborator role may also apply.",
+      "إذا علّم الممرض تقنية استخدام البخاخ مباشرة يبرز دور المثقف. وإذا نسق بين مقدمي خدمات متعددين فقد يبرز دور المتعاون أيضاً."
+    ]
+  },
+  {
+    "id": "nf-2123",
+    "number": 2123,
+    "title": "Question 2123",
+    "topic": "community",
+    "question": [
+      "A patient who smokes heavily attends a routine community clinic. Which nursing intervention best supports reducing tobacco-related harm?",
+      [
+        "Shame the patient into quitting",
+        "Avoid discussing smoking unless disease develops",
+        "Advise cessation, assess readiness and offer evidence-based cessation support",
+        "Recommend changing to an unregulated tobacco product"
+      ],
+      2,
+      "Clear advice plus practical support helps patients attempt and sustain cessation."
+    ],
+    "keyIdea": "Use a respectful, patient-centered approach to smoking cessation and offer behavioral and appropriate medication support.",
+    "keyIdeaAr": "استخدم نهجاً محترماً يركز على المريض للإقلاع عن التدخين، واعرض الدعم السلوكي والدوائي المناسب.",
+    "rationales": [
+      "Shame can damage trust.",
+      "Prevention is valuable before symptoms develop.",
+      "Clear advice plus practical support helps patients attempt and sustain cessation.",
+      "Unregulated products are not an evidence-based cessation plan."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 86 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC quit smoking",
+        "url": "https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/index.html",
+    "answerDistinction": [
+      "If the patient is not ready, explore ambivalence and offer future follow-up. If ready, help plan a quit attempt and connect to cessation resources.",
+      "إذا لم يكن المريض مستعداً فاستكشف التردد واعرض المتابعة. وإذا كان مستعداً فساعده على وضع خطة للإقلاع وربطه بالخدمات."
+    ]
+  },
+  {
+    "id": "nf-2124",
+    "number": 2124,
+    "title": "Question 2124",
+    "topic": "community",
+    "question": [
+      "A patient with a chronic condition lives far from a hospital and consults a clinician through a secure live video visit. Which delivery method is used?",
+      [
+        "Laboratory surveillance",
+        "Telehealth",
+        "Inpatient admission",
+        "Direct home surgery"
+      ],
+      1,
+      "Remote video consultation is a form of telehealth."
+    ],
+    "keyIdea": "Telehealth uses communication technology to deliver suitable health services at a distance, with attention to privacy and clinical suitability.",
+    "keyIdeaAr": "تستخدم الرعاية الصحية عن بعد تقنيات الاتصال لتقديم خدمات مناسبة عن بعد مع مراعاة الخصوصية والملاءمة السريرية.",
+    "rationales": [
+      "No population laboratory monitoring is described.",
+      "Remote video consultation is a form of telehealth.",
+      "The patient is not admitted to a facility.",
+      "No surgery is occurring."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 89 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "HHS telehealth",
+        "url": "https://telehealth.hhs.gov/patients/"
+      }
+    ],
+    "reference": "https://telehealth.hhs.gov/patients/",
+    "answerDistinction": [
+      "If the patient needs emergency resuscitation, a video visit does not replace in-person emergency care. Remote device data transmission is remote patient monitoring.",
+      "إذا احتاج المريض إلى إنعاش إسعافي فلا تحل زيارة الفيديو محل الرعاية الطارئة الحضورية. نقل بيانات الأجهزة عن بعد يعد مراقبة للمريض عن بعد."
+    ]
+  },
+  {
+    "id": "nf-2125",
+    "number": 2125,
+    "title": "Question 2125",
+    "topic": "community",
+    "question": [
+      "Annual malaria case counts are 20, 5000, 100, 80, 60, 70, 40, 60 and 80. Which measure of central tendency best describes a typical year without being heavily influenced by the extreme value?",
+      [
+        "Median (70)",
+        "Arithmetic mean (approximately 612)",
+        "Range (4980)",
+        "Maximum (5000)"
+      ],
+      0,
+      "The sorted middle value is 70, which is less sensitive to the extreme count."
+    ],
+    "keyIdea": "Sort the nine values: 20, 40, 60, 60, 70, 80, 80, 100, 5000. The fifth value is the median.",
+    "keyIdeaAr": "رتب القيم التسع: 20، 40، 60، 60، 70، 80، 80، 100، 5000. القيمة الخامسة هي الوسيط.",
+    "rationales": [
+      "The sorted middle value is 70, which is less sensitive to the extreme count.",
+      "The mean is strongly influenced by 5000.",
+      "Range measures spread, not central tendency.",
+      "The maximum is an extreme value, not a typical year."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 94 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC describing epidemiologic data",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+    "answerDistinction": [
+      "For a roughly symmetric distribution without influential outliers, the mean may be appropriate. If asked for the most frequent values here, both 60 and 80 are modes.",
+      "إذا كان التوزيع متناظراً تقريباً دون قيم شاذة مؤثرة فقد يناسب المتوسط الحسابي. وإذا سأل عن الأكثر تكراراً هنا فالمنوالان 60 و80."
+    ]
+  },
+  {
+    "id": "nf-2126",
+    "number": 2126,
+    "title": "Question 2126",
+    "topic": "community",
+    "question": [
+      "A nurse uses documented community hypertension rates to petition administrators for accessible screening and treatment services. Which role is demonstrated most directly?",
+      [
+        "Researcher collecting new experimental data",
+        "Operating-room scrub nurse",
+        "Medication transcriptionist",
+        "Advocate"
+      ],
+      3,
+      "Using evidence to seek improved services is advocacy."
+    ],
+    "keyIdea": "A nurse may use surveillance findings to advocate for changes in policy or resources; the purpose of the report distinguishes the role.",
+    "keyIdeaAr": "قد يستخدم الممرض نتائج الترصد للمناصرة من أجل تغيير السياسة أو الموارد؛ يحدد هدف التقرير الدور.",
+    "rationales": [
+      "No new research study is described.",
+      "No operation occurs.",
+      "The activity is not transcription.",
+      "Using evidence to seek improved services is advocacy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 95 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax advocacy in population health",
+        "url": "https://openstax.org/books/population-health/pages/33-2-advocacy-in-population-health"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/33-2-advocacy-in-population-health",
+    "answerDistinction": [
+      "If the nurse systematically studies causes and generates new evidence, researcher fits. If simply gathering routine disease counts, surveillance fits.",
+      "إذا درس الممرض الأسباب بصورة منهجية وأنتج أدلة جديدة فيناسب دور الباحث. وإذا جمع أعداد المرض دورياً فيناسب الترصد."
+    ]
+  },
+  {
+    "id": "nf-2127",
+    "number": 2127,
+    "title": "Question 2127",
+    "topic": "community",
+    "question": [
+      "Which disability framework emphasizes stigma, discrimination, inaccessible environments and unequal social participation rather than locating the problem solely within the individual's body?",
+      [
+        "Germ theory",
+        "Acute trauma model",
+        "Social or sociopolitical model",
+        "Strictly biomedical model"
+      ],
+      2,
+      "The social approach emphasizes barriers imposed by environments and society."
+    ],
+    "keyIdea": "Disability can arise through interaction between health conditions and environmental or social barriers. The recall uses the term sociopolitical model.",
+    "keyIdeaAr": "قد تنشأ الإعاقة من التفاعل بين الحالة الصحية والعوائق البيئية أو الاجتماعية. يستخدم الاسترجاع مصطلح النموذج الاجتماعي السياسي.",
+    "rationales": [
+      "Germ theory addresses infectious disease causation.",
+      "Acute trauma describes injury, not a disability framework.",
+      "The social approach emphasizes barriers imposed by environments and society.",
+      "A narrowly biomedical model focuses on impairment and pathology."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 96 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO disability and health",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/disability-and-health"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/disability-and-health",
+    "answerDistinction": [
+      "If the question focuses on diagnosis, pathology and correcting impairments, the medical model is more relevant. Accessibility and anti-discrimination interventions align with the social model.",
+      "إذا ركز السؤال على التشخيص والمرض وتصحيح القصور فالنموذج الطبي أنسب. أما تيسير الوصول ومكافحة التمييز فيتوافقان مع النموذج الاجتماعي."
+    ]
+  },
+  {
+    "id": "nf-2128",
+    "number": 2128,
+    "title": "Question 2128",
+    "topic": "community",
+    "question": [
+      "A district has low childhood vaccine uptake because caregivers report misinformation and difficulty reaching clinics. Which program best addresses both barriers?",
+      [
+        "Distribute inaccurate safety claims to increase attendance",
+        "Community education plus accessible vaccination services and reminder or outreach systems",
+        "Education only while closing clinics",
+        "Withhold vaccines until every caregiver requests them independently"
+      ],
+      1,
+      "Education and service access address both confidence and practical barriers."
+    ],
+    "keyIdea": "Effective immunization programs address confidence, convenience, availability and equity rather than relying on information alone.",
+    "keyIdeaAr": "تعالج برامج التحصين الفعالة الثقة والسهولة والتوفر والإنصاف بدلاً من الاعتماد على المعلومات وحدها.",
+    "rationales": [
+      "Misinformation undermines informed consent and trust.",
+      "Education and service access address both confidence and practical barriers.",
+      "Closing clinics worsens access.",
+      "Passive waiting misses children with barriers."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 98 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC talking with parents about vaccines",
+        "url": "https://www.cdc.gov/vaccines-children/hcp/conversation-tips/"
+      },
+      {
+        "label": "OpenStax population health",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/4-6-population-health"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines-children/hcp/conversation-tips/",
+    "answerDistinction": [
+      "If the only documented barrier is misinformation, targeted counseling may be most appropriate. If transport is the barrier, outreach and accessible clinics directly address it.",
+      "إذا كان العائق الوحيد هو المعلومات الخاطئة فقد يناسب الإرشاد الموجّه. وإذا كان النقل هو العائق فإن الوصول الميسر والعيادات المتنقلة يعالجانه مباشرة."
+    ]
+  },
+  {
+    "id": "nf-2129",
+    "number": 2129,
+    "title": "Question 2129",
+    "topic": "community",
+    "question": [
+      "Which school nursing service is preventive rather than treatment of an established acute illness?",
+      [
+        "Routine health screening, age-appropriate counseling and follow-up",
+        "Emergency treatment of status asthmaticus",
+        "Suturing a deep traumatic wound",
+        "Treating acute dehydration requiring emergency care"
+      ],
+      0,
+      "Screening and counseling identify needs and support prevention."
+    ],
+    "keyIdea": "School health services include prevention, health promotion, early identification and coordination of follow-up.",
+    "keyIdeaAr": "تشمل خدمات الصحة المدرسية الوقاية وتعزيز الصحة والكشف المبكر وتنسيق المتابعة.",
+    "rationales": [
+      "Screening and counseling identify needs and support prevention.",
+      "Status asthmaticus requires acute treatment.",
+      "Suturing treats an existing injury.",
+      "Acute dehydration management is treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 99 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC school nutrition and physical activity",
+        "url": "https://www.cdc.gov/assessing-improving-school-health/nutrition-pa/"
+      },
+      {
+        "label": "OpenStax health promotion and disease prevention",
+        "url": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention"
+      }
+    ],
+    "reference": "https://www.cdc.gov/assessing-improving-school-health/nutrition-pa/",
+    "answerDistinction": [
+      "Vaccination and injury-prevention education are primary prevention; screening is secondary prevention. Emergency treatment is not the same as routine preventive service.",
+      "التطعيم والتثقيف للوقاية من الإصابات وقاية أولية، والتحري وقاية ثانوية. العلاج الإسعافي ليس الخدمة الوقائية الروتينية نفسها."
+    ]
+  },
+  {
+    "id": "nf-2130",
+    "number": 2130,
+    "title": "Question 2130",
+    "topic": "community",
+    "question": [
+      "A village reports an unusual cluster of suspected measles cases. Which epidemiologic task is important at the beginning of investigation while immediate infection-control actions proceed?",
+      [
+        "Wait until all cases recover before reporting",
+        "Declare the source without collecting evidence",
+        "Stop all surveillance activities",
+        "Verify the diagnosis and assess whether cases exceed expected occurrence"
+      ],
+      3,
+      "Verification establishes the health event and whether an outbreak exists."
+    ],
+    "keyIdea": "Early outbreak investigation includes confirming the event, defining cases and collecting data. Urgent controls may proceed concurrently.",
+    "keyIdeaAr": "يشمل التحقيق المبكر في الفاشية تأكيد الحدث وتعريف الحالات وجمع البيانات. وقد تبدأ إجراءات المكافحة العاجلة بالتزامن.",
+    "rationales": [
+      "Delay can allow transmission.",
+      "Source attribution requires evidence.",
+      "Surveillance supports case finding.",
+      "Verification establishes the health event and whether an outbreak exists."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 100 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC conducting a field investigation",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/field-investigation.html"
+      },
+      {
+        "label": "CDC measles clinical overview",
+        "url": "https://www.cdc.gov/measles/hcp/clinical-overview/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/field-investigation.html",
+    "answerDistinction": [
+      "If the question asks the immediate action for a suspected measles patient in a facility, initiate airborne precautions and notify appropriate authorities; do not wait for laboratory confirmation.",
+      "إذا سأل عن الإجراء الفوري لمريض مشتبه بالحصبة داخل منشأة، فابدأ احتياطات الانتقال الهوائي وأبلغ الجهات المعنية دون انتظار التأكيد المخبري."
+    ]
+  },
+  {
+    "id": "nf-2131",
+    "number": 2131,
+    "title": "Question 2131",
+    "topic": "community",
+    "question": [
+      "A nurse conducts a group session for newly married couples on nutrition, available reproductive health services and preparing for parenthood. Which intervention is primarily demonstrated?",
+      [
+        "Mandatory genetic testing",
+        "Disease notification",
+        "Health education",
+        "Individual psychotherapy"
+      ],
+      2,
+      "A structured group session conveying health information is health education."
+    ],
+    "keyIdea": "Health education builds knowledge and skills; individualized counseling assists personal decision-making.",
+    "keyIdeaAr": "يبني التثقيف الصحي المعرفة والمهارات، بينما يساعد الإرشاد الفردي في اتخاذ القرارات الشخصية.",
+    "rationales": [
+      "No compulsory tests are performed.",
+      "No notifiable disease is being reported.",
+      "A structured group session conveying health information is health education.",
+      "Psychotherapy is not described."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 101 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax public health intervention wheel",
+        "url": "https://openstax.org/books/population-health/pages/a-assessment-tools"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/a-assessment-tools",
+    "answerDistinction": [
+      "A private interactive discussion of one couple's values and options is counseling. Testing asymptomatic people for specific conditions is screening.",
+      "المناقشة الخاصة التفاعلية لقيم زوجين وخياراتهما تعد إرشاداً. فحص أشخاص بلا أعراض لأمراض محددة يعد تحرياً."
+    ]
+  },
+  {
+    "id": "nf-2132",
+    "number": 2132,
+    "title": "Question 2132",
+    "topic": "community",
+    "question": [
+      "A parent of nine children reports financial strain and difficulty meeting family health needs, and asks about family planning. What is the most appropriate community nursing response?",
+      [
+        "Require the parent to accept sterilization before assistance",
+        "Provide nonjudgmental counseling and coordinate referrals to appropriate health and social services",
+        "Choose a contraceptive method without consent",
+        "Dismiss the family's financial concerns"
+      ],
+      1,
+      "Counseling and coordinated support address the stated needs while preserving autonomy."
+    ],
+    "keyIdea": "Family-centered care integrates health education, informed choices and support for social determinants of health.",
+    "keyIdeaAr": "تدمج الرعاية المتمحورة حول الأسرة التثقيف الصحي والاختيارات المستنيرة والدعم لمعالجة المحددات الاجتماعية للصحة.",
+    "rationales": [
+      "Coercion violates reproductive autonomy.",
+      "Counseling and coordinated support address the stated needs while preserving autonomy.",
+      "Contraceptive decisions require informed choice.",
+      "Financial barriers are relevant to care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 103 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax population health",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/4-6-population-health"
+      },
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/4-6-population-health",
+    "answerDistinction": [
+      "An immediate safety or medical emergency takes priority over routine counseling. Specific contraception depends on preferences, medical eligibility and informed consent.",
+      "الطارئ الطبي أو المتعلق بالسلامة يتقدم على الإرشاد الروتيني. يعتمد اختيار وسيلة منع الحمل على التفضيلات والأهلية الطبية والموافقة المستنيرة."
+    ]
+  },
+  {
+    "id": "nf-2133",
+    "number": 2133,
+    "title": "Question 2133",
+    "topic": "community",
+    "question": [
+      "A school health team wants to prevent excess weight gain across the elementary-school population. Which intervention is the best primary-prevention approach?",
+      [
+        "Create inclusive opportunities for daily physical activity and improve the nutritional quality of school meals",
+        "Publicly identify children with high BMI",
+        "Focus only on treating established obesity",
+        "Remove all physical activity from the school day"
+      ],
+      0,
+      "School-wide changes support healthy behavior before disease develops."
+    ],
+    "keyIdea": "A supportive school environment promotes activity and healthy eating without stigmatizing individual students.",
+    "keyIdeaAr": "تعزز البيئة المدرسية الداعمة النشاط والأكل الصحي دون وصم الطلاب فرادى.",
+    "rationales": [
+      "School-wide changes support healthy behavior before disease develops.",
+      "Public labeling can stigmatize children.",
+      "Treatment alone does not provide population-wide primary prevention.",
+      "Removing activity conflicts with prevention."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 104 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC school nutrition and physical activity",
+        "url": "https://www.cdc.gov/assessing-improving-school-health/nutrition-pa/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/assessing-improving-school-health/nutrition-pa/",
+    "answerDistinction": [
+      "BMI screening is secondary prevention when appropriately implemented. Treatment of established complications is not primary prevention.",
+      "يعد تحري مؤشر كتلة الجسم وقاية ثانوية عند تطبيقه بصورة مناسبة. علاج المضاعفات القائمة ليس وقاية أولية."
+    ]
+  },
+  {
+    "id": "nf-2134",
+    "number": 2134,
+    "title": "Question 2134",
+    "topic": "community",
+    "question": [
+      "A former smoker has remained tobacco-free for eight months and continues to use relapse-prevention strategies. In the conventional Transtheoretical Model, which stage best fits?",
+      [
+        "Precontemplation",
+        "Contemplation",
+        "Preparation",
+        "Maintenance"
+      ],
+      3,
+      "Sustained behavior change beyond approximately six months with relapse prevention is maintenance."
+    ],
+    "keyIdea": "The usual model differentiates preparation, action and maintenance using implementation and duration. The recall's vague 'several months' is clarified to eight months.",
+    "keyIdeaAr": "يميز النموذج المعتاد بين الاستعداد والعمل والمحافظة بحسب بدء السلوك ومدته. تم توضيح عبارة عدة أشهر المبهمة إلى ثمانية أشهر.",
+    "rationales": [
+      "Precontemplation involves no current intention to change.",
+      "Contemplation involves considering change without implementation.",
+      "Preparation involves planning near-term action.",
+      "Sustained behavior change beyond approximately six months with relapse prevention is maintenance."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 105 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax health promotion and disease prevention",
+        "url": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention",
+    "answerDistinction": [
+      "If the person quit two weeks ago, action is more appropriate. If planning to quit next month without starting, preparation fits.",
+      "إذا أقلع الشخص قبل أسبوعين فمرحلة العمل أنسب. وإذا كان يخطط للإقلاع الشهر القادم دون البدء فمرحلة الاستعداد أنسب."
+    ]
+  },
+  {
+    "id": "nf-2135",
+    "number": 2135,
+    "title": "Question 2135",
+    "topic": "community",
+    "question": [
+      "Parents express fear about routine childhood vaccination. Which initial response best supports informed decision-making?",
+      [
+        "Guarantee that no vaccine ever has adverse effects",
+        "Threaten the family instead of explaining",
+        "Ask about their specific concerns, listen respectfully and provide accurate benefit and safety information",
+        "Dismiss their questions as unimportant"
+      ],
+      2,
+      "Listening and accurate information promote trust and informed choices."
+    ],
+    "keyIdea": "A clear vaccine recommendation can be combined with empathetic discussion of concerns, expected effects and serious warning signs.",
+    "keyIdeaAr": "يمكن الجمع بين توصية واضحة بالتطعيم ونقاش متعاطف للمخاوف والآثار المتوقعة وعلامات الإنذار الخطرة.",
+    "rationales": [
+      "No medical intervention is entirely risk-free.",
+      "Threats do not support respectful counseling.",
+      "Listening and accurate information promote trust and informed choices.",
+      "Dismissal can worsen distrust."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 106 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC talking with parents about vaccines",
+        "url": "https://www.cdc.gov/vaccines-children/hcp/conversation-tips/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines-children/hcp/conversation-tips/",
+    "answerDistinction": [
+      "If a true contraindication is identified, defer or modify vaccination according to the applicable guideline. If concerns persist, document the discussion and revisit appropriately.",
+      "إذا تبين مانع حقيقي للتطعيم فأجله أو عدّله وفق الإرشادات. وإذا استمرت المخاوف فوثق النقاش وأعد تناوله عند الحاجة."
+    ]
+  },
+  {
+    "id": "nf-2136",
+    "number": 2136,
+    "title": "Question 2136",
+    "topic": "community",
+    "question": [
+      "A measles outbreak occurs in a village. Which coordinated public health action is most appropriate to interrupt transmission?",
+      [
+        "Exclude every child indefinitely regardless of exposure or immunity",
+        "Isolate infectious cases, identify susceptible contacts and arrange indicated vaccination or post-exposure prophylaxis under public-health guidance",
+        "Give antibiotics to all healthy children",
+        "Wait for spontaneous disappearance without investigation"
+      ],
+      1,
+      "Measles control requires case isolation, contact management and timely preventive measures."
+    ],
+    "keyIdea": "Measles is highly contagious and spreads through the air. Case management, notification, immunization and exposure assessment are essential.",
+    "keyIdeaAr": "الحصبة شديدة العدوى وتنتقل عبر الهواء. تدبير الحالات والإبلاغ والتحصين وتقييم التعرض إجراءات أساسية.",
+    "rationales": [
+      "Restrictions should be targeted and follow public-health rules.",
+      "Measles control requires case isolation, contact management and timely preventive measures.",
+      "Antibiotics do not prevent measles virus infection.",
+      "Waiting permits ongoing transmission."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 107 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC measles clinical overview",
+        "url": "https://www.cdc.gov/measles/hcp/clinical-overview/index.html"
+      },
+      {
+        "label": "CDC MMR vaccination",
+        "url": "https://www.cdc.gov/vaccines/hcp/by-disease/mmr.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/measles/hcp/clinical-overview/index.html",
+    "answerDistinction": [
+      "For a susceptible exposed contact, MMR or immune globulin may be indicated depending on timing and eligibility. A patient in a healthcare facility needs airborne precautions.",
+      "للمخالط غير المحصن قد يلزم MMR أو الغلوبولين المناعي بحسب التوقيت والأهلية. يحتاج المريض داخل المنشأة الصحية إلى احتياطات الانتقال الهوائي."
+    ]
+  },
+  {
+    "id": "nf-2137",
+    "number": 2137,
+    "title": "Question 2137",
+    "topic": "community",
+    "question": [
+      "A home-care patient with diabetes has missed two scheduled appointments. The nurse has no evidence of an immediate emergency. What is the best initial response?",
+      [
+        "Contact the patient respectfully, assess barriers and jointly arrange follow-up",
+        "Discharge the patient automatically",
+        "Label the patient noncompliant without assessment",
+        "Call relatives and disclose health information without permission"
+      ],
+      0,
+      "Understanding barriers enables practical, patient-centered follow-up."
+    ],
+    "keyIdea": "Missed visits may reflect transport, cost, timing, health literacy or other barriers rather than unwillingness.",
+    "keyIdeaAr": "قد تعكس المواعيد الفائتة مشكلات النقل أو التكلفة أو التوقيت أو الثقافة الصحية أو عوائق أخرى، لا عدم الرغبة.",
+    "rationales": [
+      "Understanding barriers enables practical, patient-centered follow-up.",
+      "Automatic discharge may leave needs unmet.",
+      "Labeling without assessment can harm the relationship.",
+      "Family involvement should respect consent and confidentiality."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 108 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax population health",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/4-6-population-health"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/4-6-population-health",
+    "answerDistinction": [
+      "If the patient reports severe symptoms or dangerous glucose readings, triage urgently. With consent, family or community support may help address routine barriers.",
+      "إذا أبلغ المريض عن أعراض شديدة أو قراءات سكر خطرة فقيّمه عاجلاً. وبالموافقة قد يساعد دعم الأسرة أو المجتمع في معالجة العوائق المعتادة."
+    ]
+  },
+  {
+    "id": "nf-2138",
+    "number": 2138,
+    "title": "Question 2138",
+    "topic": "community",
+    "question": [
+      "A community nurse provides family-planning education to an adult who prefers simple explanations and has limited health literacy. Which communication method is best?",
+      [
+        "Use technical terminology without explanation",
+        "Give lengthy written instructions only",
+        "Ask only whether the patient understands and end the session",
+        "Use plain language, short explanations and teach-back"
+      ],
+      3,
+      "Plain language and teach-back assess whether the explanation was effective."
+    ],
+    "keyIdea": "Teach-back asks the learner to explain the information in their own words and tests the quality of the nurse's explanation, not the person's intelligence.",
+    "keyIdeaAr": "يطلب الاسترجاع التعليمي من المتعلم شرح المعلومات بكلماته ويختبر جودة شرح الممرض لا ذكاء الشخص.",
+    "rationales": [
+      "Jargon may obscure meaning.",
+      "Written materials alone may not address learning needs.",
+      "A yes/no question may not identify misunderstandings.",
+      "Plain language and teach-back assess whether the explanation was effective."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 109 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ teach-back",
+        "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+    "answerDistinction": [
+      "If language is a barrier, use a qualified interpreter and suitable translated materials. Demonstration and return demonstration suit practical skills.",
+      "إذا كانت اللغة عائقاً فاستخدم مترجماً مؤهلاً ومواد مترجمة مناسبة. يناسب العرض وإعادة الأداء المهارات العملية."
+    ]
+  },
+  {
+    "id": "nf-2139",
+    "number": 2139,
+    "title": "Question 2139",
+    "topic": "community",
+    "question": [
+      "A person with terminal cancer chooses home care. The spouse reports being overwhelmed by caregiving. Which intervention best supports both patient and caregiver?",
+      [
+        "Leave the family without contact until a crisis",
+        "Tell the spouse to manage every task alone",
+        "Arrange regular individualized home follow-up, palliative support and assessment of caregiver needs",
+        "Require hospitalization solely because the spouse feels overwhelmed"
+      ],
+      2,
+      "Coordinated palliative home support addresses symptoms, goals and caregiver burden."
+    ],
+    "keyIdea": "Palliative care supports quality of life for patients and families, including caregiver assessment and access to resources.",
+    "keyIdeaAr": "تدعم الرعاية التلطيفية جودة حياة المرضى وأسرهم، بما في ذلك تقييم مقدم الرعاية والوصول إلى الموارد.",
+    "rationales": [
+      "Lack of follow-up can increase distress and unmet needs.",
+      "Unsupported caregiving can be unsafe and exhausting.",
+      "Coordinated palliative home support addresses symptoms, goals and caregiver burden.",
+      "Admission may be needed in some situations but is not automatically required."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 110 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO palliative care",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/palliative-care"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/palliative-care",
+    "answerDistinction": [
+      "Uncontrolled symptoms or an unsafe home situation may require urgent reassessment or another care setting. Respite support may help if caregiver exhaustion is the primary issue.",
+      "قد تتطلب الأعراض غير المضبوطة أو المنزل غير الآمن إعادة تقييم عاجلة أو مكان رعاية آخر. وقد تساعد خدمات الرعاية البديلة المؤقتة عند إرهاق مقدم الرعاية."
+    ]
+  },
+  {
+    "id": "nf-2140",
+    "number": 2140,
+    "title": "Question 2140",
+    "topic": "community",
+    "question": [
+      "A school nurse meets a student with asthma, the family and school staff to document individualized health needs, routine management and response to symptoms. What is this written nursing plan called?",
+      [
+        "Generic school attendance record",
+        "Individualized healthcare plan (IHP)",
+        "Population mortality register",
+        "Hospital operating list"
+      ],
+      1,
+      "An IHP documents individualized healthcare needs and nursing interventions in school."
+    ],
+    "keyIdea": "A school IHP supports safe ongoing management of a student's condition and coordinates roles and communication.",
+    "keyIdeaAr": "تدعم خطة الرعاية الصحية الفردية التدبير الآمن المستمر لحالة الطالب وتنسق الأدوار والتواصل.",
+    "rationales": [
+      "Attendance does not describe healthcare management.",
+      "An IHP documents individualized healthcare needs and nursing interventions in school.",
+      "Mortality registers track deaths.",
+      "An operating list schedules surgery."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 115 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC asthma in schools",
+        "url": "https://www.cdc.gov/school-health-conditions/chronic/asthma.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/school-health-conditions/chronic/asthma.html",
+    "answerDistinction": [
+      "A condition-specific asthma action plan specifies symptom-based medication and escalation instructions; it may be part of the broader IHP. An educational accommodation plan serves a different purpose.",
+      "تحدد خطة الربو الخاصة بالحالة تعليمات الأدوية والتصعيد حسب الأعراض وقد تكون جزءاً من الخطة الفردية الأوسع. تخدم خطة التيسيرات التعليمية غرضاً مختلفاً."
+    ]
+  },
+  {
+    "id": "nf-2141",
+    "number": 2141,
+    "title": "Question 2141",
+    "topic": "community",
+    "question": [
+      "Which statement best describes community-based nursing practice?",
+      [
+        "Nursing services are delivered in settings where people live, learn or work, as well as other community settings",
+        "Nursing occurs exclusively in operating rooms",
+        "Only laboratory research is performed",
+        "Every service requires inpatient admission"
+      ],
+      0,
+      "Community-based practice reaches people in everyday settings and addresses their health needs."
+    ],
+    "keyIdea": "Community-based nursing often provides individual and family services in community settings; population-focused nursing also addresses health outcomes across groups.",
+    "keyIdeaAr": "يقدم التمريض المجتمعي خدمات للأفراد والأسر في بيئات المجتمع، بينما يهتم التمريض الموجه للسكان أيضاً بالنتائج الصحية على مستوى المجموعات.",
+    "rationales": [
+      "Community-based practice reaches people in everyday settings and addresses their health needs.",
+      "Operating rooms are only one specialized setting.",
+      "Community nursing involves direct care and prevention, not laboratory research alone.",
+      "Community services need not require admission."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 116 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice",
+    "answerDistinction": [
+      "If the question emphasizes improving outcomes for an entire population, population-focused public health nursing is the more specific term.",
+      "إذا ركز السؤال على تحسين النتائج الصحية لسكان كاملين، فالتمريض الصحي العام الموجه للسكان هو المصطلح الأكثر تحديداً."
+    ]
+  },
+  {
+    "id": "nf-2142",
+    "number": 2142,
+    "title": "Question 2142",
+    "topic": "community",
+    "question": [
+      "Which intervention is an example of tertiary prevention for a person with an established stroke-related disability?",
+      [
+        "Vaccination before disease occurs",
+        "Screening asymptomatic adults for hypertension",
+        "Teaching healthy eating to prevent initial disease",
+        "Rehabilitation to improve function and reduce complications"
+      ],
+      3,
+      "Rehabilitation after established illness aims to reduce disability and improve function."
+    ],
+    "keyIdea": "Tertiary prevention reduces the impact of established disease and supports function and quality of life.",
+    "keyIdeaAr": "تقلل الوقاية الثالثية أثر المرض القائم وتدعم الوظيفة وجودة الحياة.",
+    "rationales": [
+      "Vaccination is primary prevention.",
+      "Screening is secondary prevention.",
+      "Prevention before disease develops is primary prevention.",
+      "Rehabilitation after established illness aims to reduce disability and improve function."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 118 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax health promotion and disease prevention",
+        "url": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention",
+    "answerDistinction": [
+      "If the intervention detects disease early before symptoms, it is secondary prevention. If it prevents initial disease onset, it is primary prevention.",
+      "إذا كشف التدخل المرض مبكراً قبل الأعراض فهو وقاية ثانوية. وإذا منع بدء المرض فهو وقاية أولية."
+    ]
+  },
+  {
+    "id": "nf-2143",
+    "number": 2143,
+    "title": "Question 2143",
+    "topic": "community",
+    "question": [
+      "After analyzing a community's morbidity, mortality and service-access data, the nurse identifies and states its priority health problems. Which stage of the community nursing process is this?",
+      [
+        "Evaluation",
+        "Termination",
+        "Community diagnosis",
+        "Implementation"
+      ],
+      2,
+      "Formulating a prioritized problem statement from assessment data is community diagnosis."
+    ],
+    "keyIdea": "Assessment gathers evidence; diagnosis interprets it into identified community problems; planning sets goals and interventions.",
+    "keyIdeaAr": "يجمع التقييم الأدلة، ويحوّل التشخيص هذه الأدلة إلى مشكلات مجتمعية محددة، ثم يحدد التخطيط الأهداف والتدخلات.",
+    "rationales": [
+      "Evaluation measures results against objectives.",
+      "Termination concludes an intervention or relationship.",
+      "Formulating a prioritized problem statement from assessment data is community diagnosis.",
+      "Implementation carries out planned actions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 119 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice",
+    "answerDistinction": [
+      "If the nurse is still collecting mortality data, the stage is assessment. If carrying out a planned screening program, it is implementation.",
+      "إذا كان الممرض لا يزال يجمع بيانات الوفيات فالمرحلة هي التقييم. وإذا نفذ برنامج تحرٍّ مخططاً فهي التنفيذ."
+    ]
+  },
+  {
+    "id": "nf-2144",
+    "number": 2144,
+    "title": "Question 2144",
+    "topic": "community",
+    "question": [
+      "What is the principal goal of routine antenatal education for a group of pregnant women?",
+      [
+        "Provide information only after childbirth",
+        "Promote informed healthy behaviors, early recognition of warning signs and reduction of preventable maternal and fetal risks",
+        "Guarantee that no pregnancy complication can occur",
+        "Replace all prenatal clinical assessments"
+      ],
+      1,
+      "Education helps people reduce modifiable risks and recognize problems early."
+    ],
+    "keyIdea": "Antenatal education complements ongoing maternity care and empowers families to recognize when professional assessment is needed.",
+    "keyIdeaAr": "يكمل التثقيف أثناء الحمل الرعاية المستمرة للأم ويساعد الأسر على معرفة متى يلزم التقييم المهني.",
+    "rationales": [
+      "Antenatal education occurs before birth.",
+      "Education helps people reduce modifiable risks and recognize problems early.",
+      "Education cannot guarantee complication-free pregnancy.",
+      "Prenatal clinical assessment remains essential."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 121 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax health promotion and disease prevention",
+        "url": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention"
+      },
+      {
+        "label": "OpenStax community health nursing",
+        "url": "https://openstax.org/books/population-health/pages/3-3-public-community-health-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention",
+    "answerDistinction": [
+      "If the patient has heavy bleeding, severe headache or reduced fetal movement, prompt clinical assessment is more important than routine group education.",
+      "إذا ظهر نزف غزير أو صداع شديد أو انخفاض حركة الجنين، فالتقييم السريري العاجل أهم من التثقيف الجماعي الروتيني."
+    ]
+  },
+  {
+    "id": "nf-2145",
+    "number": 2145,
+    "title": "Question 2145",
+    "topic": "community",
+    "question": [
+      "A mother requests confidential advice about contraception and family circumstances. Which educational method best allows exploration of her personal preferences and medical eligibility?",
+      [
+        "Individual counseling",
+        "A public lecture about her private history",
+        "A generic poster without discussion",
+        "Selecting a method without consulting her"
+      ],
+      0,
+      "Individual counseling allows private, tailored discussion and informed choice."
+    ],
+    "keyIdea": "Tailor reproductive health counseling to the individual's goals, preferences, health literacy and clinical circumstances.",
+    "keyIdeaAr": "خصص الإرشاد الإنجابي لأهداف الشخص وتفضيلاته وثقافته الصحية وظروفه السريرية.",
+    "rationales": [
+      "Individual counseling allows private, tailored discussion and informed choice.",
+      "Public disclosure violates confidentiality.",
+      "A poster may supplement but not replace personalized assessment.",
+      "Unilateral selection does not respect autonomy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 122 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax public health intervention wheel",
+        "url": "https://openstax.org/books/population-health/pages/a-assessment-tools"
+      },
+      {
+        "label": "AHRQ teach-back",
+        "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"
+      }
+    ],
+    "reference": "https://openstax.org/books/population-health/pages/a-assessment-tools",
+    "answerDistinction": [
+      "Group education suits general information for many people; private counseling is better for individualized decisions and sensitive information.",
+      "يناسب التثقيف الجماعي المعلومات العامة لعدد من الأشخاص، بينما يناسب الإرشاد الخاص القرارات الفردية والمعلومات الحساسة."
+    ]
+  },
+  {
+    "id": "nf-2146",
+    "number": 2146,
+    "title": "Question 2146",
+    "topic": "community",
+    "question": [
+      "A child is diagnosed with active tuberculosis. Which public health action is appropriate in coordination with the TB program?",
+      [
+        "Assume every household member is uninfected if asymptomatic",
+        "Give all contacts the same treatment without assessment",
+        "Avoid informing the public health team",
+        "Investigate household and other relevant close contacts for infection or disease and possible source cases"
+      ],
+      3,
+      "Contact investigation identifies exposed people, possible source cases and those needing evaluation or preventive treatment."
+    ],
+    "keyIdea": "Children with TB may have acquired infection from a contagious household or other close contact; contact assessment protects vulnerable people.",
+    "keyIdeaAr": "قد يكتسب الأطفال السل من مخالط معدٍ داخل المنزل أو خارجه؛ ويحمي تقييم المخالطين الأشخاص الأكثر عرضة.",
+    "rationales": [
+      "TB infection may be asymptomatic.",
+      "Management depends on exposure, age, findings and local guidance.",
+      "Public health coordination is essential.",
+      "Contact investigation identifies exposed people, possible source cases and those needing evaluation or preventive treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 123 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC TB contact investigations",
+        "url": "https://www.cdc.gov/tb/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/",
+    "answerDistinction": [
+      "If a contact has cough, fever or other symptoms, assess for active TB promptly. Preventive treatment decisions follow exclusion of active disease and local protocols.",
+      "إذا كان لدى المخالط سعال أو حمى أو أعراض أخرى فقيّمه سريعاً للسل النشط. تتبع قرارات العلاج الوقائي استبعاد المرض النشط والبروتوكولات المحلية."
+    ]
+  },
+  {
+    "id": "nf-2147",
+    "number": 2147,
+    "title": "Question 2147",
+    "topic": "community",
+    "question": [
+      "Which groups commonly need age-specific fall-prevention assessment in the community?",
+      [
+        "Only newborns who cannot move independently",
+        "No age groups if homes are clean",
+        "Toddlers and older adults",
+        "Only healthy middle-aged adults"
+      ],
+      2,
+      "Toddlers have developing coordination and hazard awareness, while older adults may have balance, medication and mobility risks."
+    ],
+    "keyIdea": "Fall prevention should account for developmental stage, mobility, environment, medications and individual history.",
+    "keyIdeaAr": "تراعي الوقاية من السقوط المرحلة النمائية والحركة والبيئة والأدوية والتاريخ الفردي.",
+    "rationales": [
+      "Mobile toddlers have distinct risks; newborn injury prevention is also important.",
+      "A clean home can still contain fall hazards.",
+      "Toddlers have developing coordination and hazard awareness, while older adults may have balance, medication and mobility risks.",
+      "Risk is not limited to healthy middle-aged adults."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 124 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC older adult fall prevention",
+        "url": "https://www.cdc.gov/falls/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/falls/",
+    "answerDistinction": [
+      "If an older adult has recent falls or orthostatic symptoms, prioritize individualized assessment. In toddlers, stairs, windows and supervision are key environmental issues.",
+      "إذا سقط المسن حديثاً أو ظهرت أعراض انتصابية فأعط الأولوية للتقييم الفردي. لدى الأطفال الصغار تعد السلالم والنوافذ والإشراف مسائل بيئية مهمة."
+    ]
+  },
+  {
+    "id": "nf-2148",
+    "number": 2148,
+    "title": "Question 2148",
+    "topic": "community",
+    "question": [
+      "During a disease outbreak, 12 of 240 identified cases die from that disease. Which epidemiological measure describes 12 divided by 240, multiplied by 100?",
+      [
+        "Crude population mortality rate",
+        "Case-fatality proportion (5%)",
+        "Population incidence rate",
+        "Point prevalence"
+      ],
+      1,
+      "Case-fatality proportion is the percentage of identified cases that die from the disease; 12/240 = 5%."
+    ],
+    "keyIdea": "Case fatality describes severity among cases, not the chance of becoming infected in the entire population.",
+    "keyIdeaAr": "تصف إماتة الحالات شدة المرض بين المصابين، لا احتمال الإصابة في مجموع السكان.",
+    "rationales": [
+      "Crude mortality uses deaths in the total population over a period.",
+      "Case-fatality proportion is the percentage of identified cases that die from the disease; 12/240 = 5%.",
+      "Incidence uses new cases and a population at risk or person-time denominator.",
+      "Prevalence measures existing cases in a population."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 126 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC describing epidemiologic data",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+    "answerDistinction": [
+      "If the denominator is the entire population rather than cases, the measure may be disease-specific mortality. If counting new cases, consider incidence.",
+      "إذا كان المقام جميع السكان لا الحالات فقد يكون المقياس معدل الوفيات الخاص بالمرض. وإذا كان البسط الحالات الجديدة ففكر في الحدوث."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
