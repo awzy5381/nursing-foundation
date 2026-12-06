@@ -5723,7 +5723,7 @@
       "pdfSource": "SNLE 2026 recall patterns, item 179",
       "clinicalReferences": [
         {
-          "label": "NICE NG123: Urinary incontinence and pelvic organ prolapse in women",
+          "label": "NICE CG171: Urinary incontinence in women",
           "url": "https://www.nice.org.uk/guidance/ng123"
         }
       ],
@@ -5824,6 +5824,5766 @@
         }
       ],
       "reference": "https://medlineplus.gov/ency/article/002947.htm"
+    },
+    {
+      "id": "nf-1870",
+      "number": 1870,
+      "title": "Question 1870",
+      "topic": "pediatric",
+      "question": [
+        "Approximately how many bones does a child have?",
+        [
+          "150",
+          "270",
+          "206",
+          "350"
+        ],
+        1,
+        "Children have more bones than adults (about 270 in early childhood, roughly 300 at birth), because many fuse as they grow."
+      ],
+      "keyIdea": "Children have more separate bones than adults (about 270 in childhood, around 300 at birth), and they fuse to 206 in adulthood.",
+      "rationales": [
+        "Far too few; the skeleton never has this few bones.",
+        "Children have more bones than adults (about 270 in early childhood, roughly 300 at birth), because many fuse as they grow.",
+        "206 is the adult number after fusion is complete, not the child number.",
+        "Too many; even at birth the count is about 300."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 183",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Bones",
+          "url": "https://medlineplus.gov/bones.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/bones.html"
+    },
+    {
+      "id": "nf-1871",
+      "number": 1871,
+      "title": "Question 1871",
+      "topic": "pediatric",
+      "question": [
+        "A child fell on an outstretched hand and has wrist pain. What is the most likely fracture?",
+        [
+          "Finger fracture",
+          "Forearm fracture (Colles fracture)",
+          "Clavicle fracture",
+          "Humerus fracture"
+        ],
+        1,
+        "A fall on an outstretched hand loads the distal radius, giving a wrist/forearm fracture (Colles-type)."
+      ],
+      "keyIdea": "A fall on an outstretched hand typically fractures the distal forearm (radius), the classic Colles-type wrist injury.",
+      "rationales": [
+        "The impact travels up the arm, so an isolated finger fracture is less likely with wrist pain.",
+        "A fall on an outstretched hand loads the distal radius, giving a wrist/forearm fracture (Colles-type).",
+        "Clavicle fractures usually follow a direct blow to the shoulder or a fall onto it, with shoulder pain.",
+        "Humerus fractures cause upper-arm pain and are less typical for isolated wrist pain."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 184",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1872",
+      "number": 1872,
+      "title": "Question 1872",
+      "topic": "emergency",
+      "question": [
+        "What is a complication of leaving a tourniquet on for too long?",
+        [
+          "Limb ischaemia",
+          "Low blood back flow",
+          "Air embolism",
+          "Hypoglycemia"
+        ],
+        0,
+        "Prolonged occlusion cuts off arterial supply, causing ischaemia, nerve damage and possible tissue death or limb loss."
+      ],
+      "keyIdea": "A tourniquet left on too long stops arterial supply and causes ischaemia, nerve injury and possible limb loss; note the time applied.",
+      "rationales": [
+        "Prolonged occlusion cuts off arterial supply, causing ischaemia, nerve damage and possible tissue death or limb loss.",
+        "Reduced venous back flow is the intended effect while the tourniquet is on, not a lasting complication.",
+        "Air embolism relates to IV lines or central access, not a tourniquet.",
+        "A tourniquet does not affect blood glucose."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 185",
+      "clinicalReferences": [
+        {
+          "label": "Stop the Bleed (American College of Surgeons)",
+          "url": "https://www.stopthebleed.org/"
+        }
+      ],
+      "reference": "https://www.stopthebleed.org/"
+    },
+    {
+      "id": "nf-1873",
+      "number": 1873,
+      "title": "Question 1873",
+      "topic": "medical",
+      "question": [
+        "A patient has a hip or femoral fracture. What should be monitored during the early post-traumatic period?",
+        [
+          "Fever",
+          "Hypertension",
+          "Acute pain",
+          "Hematuria"
+        ],
+        2,
+        "Severe acute pain is the dominant early problem and needs ongoing assessment and relief, which also guides neurovascular and complication checks."
+      ],
+      "keyIdea": "After a hip or femur fracture, acute pain is the main early problem to assess and manage, alongside neurovascular checks.",
+      "rationales": [
+        "Fever is a later sign of infection or inflammation, not a main early concern.",
+        "Pain and blood loss tend to cause tachycardia and hypotension, not hypertension as a key concern.",
+        "Severe acute pain is the dominant early problem and needs ongoing assessment and relief, which also guides neurovascular and complication checks.",
+        "Hematuria is not a typical early finding of a femoral fracture."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 186",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hip Fractures",
+          "url": "https://medlineplus.gov/hipfractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hipfractures.html"
+    },
+    {
+      "id": "nf-1874",
+      "number": 1874,
+      "title": "Question 1874",
+      "topic": "fundamentals",
+      "question": [
+        "A patient has difficulty walking because of pain from rheumatoid arthritis. Which NANDA nursing diagnosis is the most appropriate?",
+        [
+          "Activity intolerance",
+          "Acute pain",
+          "Impaired physical mobility",
+          "Risk for falls"
+        ],
+        2,
+        "Limited ability to move independently because of joint pain and stiffness is impaired physical mobility."
+      ],
+      "keyIdea": "When a condition limits independent movement such as walking, the best fit is Impaired physical mobility.",
+      "rationales": [
+        "Activity intolerance describes insufficient energy for activity (e.g. dyspnea or fatigue), not joint-pain-limited walking.",
+        "Pain is present, but the stem emphasizes the functional limitation in walking; acute pain does not capture it.",
+        "Limited ability to move independently because of joint pain and stiffness is impaired physical mobility.",
+        "Risk for falls is a risk diagnosis; no fall or balance problem is described."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 187",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Rheumatoid Arthritis",
+          "url": "https://medlineplus.gov/rheumatoidarthritis.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/rheumatoidarthritis.html"
+    },
+    {
+      "id": "nf-1875",
+      "number": 1875,
+      "title": "Question 1875",
+      "topic": "emergency",
+      "question": [
+        "A patient in the emergency department complains of knee pain. On assessment, the foot and knee are externally rotated. What is the likely injury?",
+        [
+          "Femur fracture",
+          "Patellar dislocation",
+          "Fibula dislocation or injury",
+          "Ankle sprain"
+        ],
+        0,
+        "Pain referred to the knee with the whole limb externally rotated is a classic sign of a femoral (hip/shaft) fracture."
+      ],
+      "keyIdea": "An externally rotated limb with knee pain suggests a femur (or hip) fracture; pain can be referred to the knee.",
+      "rationales": [
+        "Pain referred to the knee with the whole limb externally rotated is a classic sign of a femoral (hip/shaft) fracture.",
+        "A patellar dislocation deforms the knee itself but does not externally rotate the whole limb.",
+        "A fibula injury causes lateral leg or ankle pain and does not rotate the limb.",
+        "An ankle sprain is local to the ankle and does not rotate the knee and foot."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 188",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1876",
+      "number": 1876,
+      "title": "Question 1876",
+      "topic": "emergency",
+      "question": [
+        "A boy was riding his bike to school when he hit the curb, fell, and hurt his leg. The school nurse finds him alert and conscious but in severe pain with a possible fracture of the right femur. What is the first action the nurse should take?",
+        [
+          "Immobilize the affected limb with a splint",
+          "Check the pedal pulse and blanching sign in both legs",
+          "Have the boy stand to test whether he can bear weight",
+          "Apply a warm compress to the thigh"
+        ],
+        1,
+        "Assessing pedal pulse and capillary refill (blanching) in both legs first gives a baseline for circulation and allows comparison with the uninjured leg."
+      ],
+      "keyIdea": "Assess neurovascular status (pulse, capillary refill, sensation) of both limbs before and after immobilizing a suspected fracture.",
+      "rationales": [
+        "Splinting is important but should follow a baseline neurovascular check and be followed by another one.",
+        "Assessing pedal pulse and capillary refill (blanching) in both legs first gives a baseline for circulation and allows comparison with the uninjured leg.",
+        "Weight-bearing could displace the fracture and damage vessels and nerves.",
+        "Heat increases swelling and bleeding in acute injury."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 189",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures (broken bones)",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1877",
+      "number": 1877,
+      "title": "Question 1877",
+      "topic": "fundamentals",
+      "question": [
+        "A patient will ambulate with a three-tipped cane. What should the health assistant ensure about how the cane is held before the patient walks?",
+        [
+          "The cane is 15 cm away from the patient's leg",
+          "The tip of the cane is nonskid and flat on the floor",
+          "The cane is held on the strong side",
+          "The cane is held on the weak side"
+        ],
+        2,
+        "The cane is held on the stronger side so that, with the weaker leg, it shares the body weight."
+      ],
+      "keyIdea": "A cane is held on the stronger side and advanced with the weaker leg so weight is shared across the weak side.",
+      "rationales": [
+        "The cane should be kept close to the body, not far from the leg; too wide a distance reduces stability.",
+        "A nonskid, flat tip is a good safety check but is not the question about how the cane is held.",
+        "The cane is held on the stronger side so that, with the weaker leg, it shares the body weight.",
+        "Holding it on the weak side makes the patient lean toward the injury and is unsafe."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 190",
+      "clinicalReferences": [
+        {
+          "label": "AAOS OrthoInfo: Crutches, Canes and Walkers",
+          "url": "https://orthoinfo.aaos.org/en/recovery/crutches-canes-and-walkers/"
+        }
+      ],
+      "reference": "https://orthoinfo.aaos.org/en/recovery/crutches-canes-and-walkers/"
+    },
+    {
+      "id": "nf-1878",
+      "number": 1878,
+      "title": "Question 1878",
+      "topic": "fundamentals",
+      "question": [
+        "A patient has knee edema. Which intervention can help reduce the edema?",
+        [
+          "Keep the leg dependent",
+          "Elevate the affected leg",
+          "Avoid all movement permanently",
+          "Apply tight shoes"
+        ],
+        1,
+        "Elevating the limb above heart level uses gravity to improve venous and lymphatic return and lower edema."
+      ],
+      "keyIdea": "Elevating the swollen limb above heart level reduces edema; avoid dependent positioning and constrictive clothing.",
+      "rationales": [
+        "A dependent leg lets fluid pool and worsens swelling.",
+        "Elevating the limb above heart level uses gravity to improve venous and lymphatic return and lower edema.",
+        "Permanent immobility causes stiffness and clots; gentle movement helps drainage.",
+        "Tight footwear restricts venous return and increases swelling."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 191",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Edema",
+          "url": "https://medlineplus.gov/edema.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/edema.html"
+    },
+    {
+      "id": "nf-1879",
+      "number": 1879,
+      "title": "Question 1879",
+      "topic": "emergency",
+      "question": [
+        "A patient comes to the Emergency Department after a fall. The nurse notices that the patient's left leg is externally rotated and shorter than the right leg. The patient cannot move the left leg and complains of severe pain. What is the most likely cause of these symptoms?",
+        [
+          "A dislocated patella",
+          "A fractured left hip",
+          "A fractured left tibia",
+          "A dislocated left fibula"
+        ],
+        1,
+        "A shortened, externally rotated leg with severe pain and inability to move it is the classic presentation of hip (femoral neck) fracture."
+      ],
+      "keyIdea": "A shortened, externally rotated leg after a fall is the classic sign of a hip fracture.",
+      "rationales": [
+        "A patellar dislocation affects the kneecap and does not shorten and rotate the whole leg.",
+        "A shortened, externally rotated leg with severe pain and inability to move it is the classic presentation of hip (femoral neck) fracture.",
+        "A tibial fracture causes lower-leg deformity and pain, not shortening with external rotation of the whole limb.",
+        "The fibula is a non-weight-bearing bone; dislocation would not cause these signs."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 192",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hip Fractures",
+          "url": "https://medlineplus.gov/hipfractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hipfractures.html"
+    },
+    {
+      "id": "nf-1880",
+      "number": 1880,
+      "title": "Question 1880",
+      "topic": "fundamentals",
+      "question": [
+        "A nurse is providing health teaching to a client on the proper use of a cane during ambulation. Which of the following should the nurse include as the correct use of the cane?",
+        [
+          "The patient moves the stronger leg forward to the cane",
+          "The patient holds the cane on the strong side of the body",
+          "The patient leans on the cane to provide support to the weaker side",
+          "The patient moves the cane forward about 4 inches to the strong side"
+        ],
+        1,
+        "The cane is held on the strong side, opposite the weak leg, which gives balanced support."
+      ],
+      "keyIdea": "Hold the cane on the strong side and move it forward together with the weaker leg.",
+      "rationales": [
+        "The weaker leg, not the stronger one, moves forward together with the cane.",
+        "The cane is held on the strong side, opposite the weak leg, which gives balanced support.",
+        "Leaning on the cane is unsafe and tips the patient; the cane should support, not carry, the body.",
+        "The cane is advanced about 6-10 inches forward, not to the side, and moves with the weaker leg."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 193",
+      "clinicalReferences": [
+        {
+          "label": "AAOS OrthoInfo: Crutches, Canes and Walkers",
+          "url": "https://orthoinfo.aaos.org/en/recovery/crutches-canes-and-walkers/"
+        }
+      ],
+      "reference": "https://orthoinfo.aaos.org/en/recovery/crutches-canes-and-walkers/"
+    },
+    {
+      "id": "nf-1881",
+      "number": 1881,
+      "title": "Question 1881",
+      "topic": "emergency",
+      "question": [
+        "After a cast was loosened, a patient reports pain and numbness that continue to worsen, and he cannot feel his toes. What does this most likely indicate?",
+        [
+          "Compartment syndrome",
+          "Pressure ulcer from the cast",
+          "Normal swelling after casting",
+          "Deep vein thrombosis"
+        ],
+        0,
+        "Worsening pain, numbness and loss of sensation despite loosening the cast signal rising pressure in the muscle compartment, an emergency."
+      ],
+      "keyIdea": "Worsening pain and numbness despite loosening the cast indicates compartment syndrome; report immediately.",
+      "rationales": [
+        "Worsening pain, numbness and loss of sensation despite loosening the cast signal rising pressure in the muscle compartment, an emergency.",
+        "A pressure ulcer causes localized skin pain or odor and does not cause progressive loss of toe sensation.",
+        "Normal swelling improves with elevation and loosening, not worsening numbness.",
+        "DVT causes calf pain, warmth and swelling but not progressive numbness of the toes."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 194",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Compartment syndrome",
+          "url": "https://medlineplus.gov/ency/article/001224.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/001224.htm"
+    },
+    {
+      "id": "nf-1882",
+      "number": 1882,
+      "title": "Question 1882",
+      "topic": "medical",
+      "question": [
+        "A patient has a below-knee amputation. Which intervention promotes circulation?",
+        [
+          "Elevate on a pillow temporarily",
+          "Apply ice",
+          "Give pain medication only",
+          "Restrict movement"
+        ],
+        0,
+        "Short-term elevation of the residual limb reduces swelling and improves venous return in the first 24-48 hours."
+      ],
+      "keyIdea": "Elevate the residual limb temporarily early after surgery to reduce edema, then stop to prevent hip and knee contractures.",
+      "rationales": [
+        "Short-term elevation of the residual limb reduces swelling and improves venous return in the first 24-48 hours.",
+        "Ice causes vasoconstriction and reduces circulation to a healing stump.",
+        "Analgesia relieves pain but does not itself promote circulation.",
+        "Restricting movement slows circulation and risks contractures; gentle prescribed exercise is encouraged."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 195",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Amputations and Prostheses",
+          "url": "https://medlineplus.gov/amputationsandprostheses.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/amputationsandprostheses.html"
+    },
+    {
+      "id": "nf-1883",
+      "number": 1883,
+      "title": "Question 1883",
+      "topic": "pharmacology",
+      "question": [
+        "A patient with rheumatoid arthritis takes an antimalarial medication (hydroxychloroquine). What is a common side effect?",
+        [
+          "Tinnitus",
+          "Visual changes",
+          "Gastrointestinal upset",
+          "Persistent dry cough"
+        ],
+        2,
+        "Nausea, abdominal cramps and diarrhea are the most common side effects; taking it with food helps."
+      ],
+      "keyIdea": "Hydroxychloroquine commonly causes GI upset (take with food) and needs periodic eye exams for rare retinal toxicity.",
+      "rationales": [
+        "Tinnitus is characteristic of salicylate (aspirin) toxicity, not of antimalarial DMARDs.",
+        "Retinal toxicity can occur with long-term use and needs eye exams, but it is a rare serious effect rather than the most common one.",
+        "Nausea, abdominal cramps and diarrhea are the most common side effects; taking it with food helps.",
+        "Persistent dry cough is typical of ACE inhibitors."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 196",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hydroxychloroquine",
+          "url": "https://medlineplus.gov/druginfo/meds/a601240.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/druginfo/meds/a601240.html"
+    },
+    {
+      "id": "nf-1884",
+      "number": 1884,
+      "title": "Question 1884",
+      "topic": "emergency",
+      "question": [
+        "A patient has a suspected fracture. What is the best action?",
+        [
+          "Apply heat and massage the area",
+          "Immobilize the affected part",
+          "Ask the patient to walk to test the limb",
+          "Realign the bone ends before moving the patient"
+        ],
+        1,
+        "Immobilizing the part in the position found, including the joints above and below, prevents further injury and reduces pain."
+      ],
+      "keyIdea": "Immobilize a suspected fracture in the position found, check circulation, and avoid testing or realigning it.",
+      "rationales": [
+        "Heat and massage increase swelling, bleeding and pain and can displace fragments.",
+        "Immobilizing the part in the position found, including the joints above and below, prevents further injury and reduces pain.",
+        "Walking on a suspected fracture can worsen the injury and damage nerves and vessels.",
+        "Realignment by a nurse in the field risks neurovascular damage; it is for trained clinicians only if circulation is absent."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 197",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1885",
+      "number": 1885,
+      "title": "Question 1885",
+      "topic": "medical",
+      "question": [
+        "A patient was admitted to the hospital with a hip fracture and underwent surgery with external fixation. The patient reports pain of 3 out of 10 and numbness in the limbs. What is the most appropriate nursing intervention for the pain?",
+        [
+          "Give the patient a placebo analgesic",
+          "Teach the patient to take five deep breaths",
+          "Give the patient a local anesthetic",
+          "Allow his family to stay beside him"
+        ],
+        1,
+        "For mild pain (3/10), a nonpharmacologic relaxation technique such as slow deep breathing is appropriate first."
+      ],
+      "keyIdea": "Mild pain (about 3/10) can be eased with nonpharmacologic measures such as relaxation and slow deep breathing.",
+      "rationales": [
+        "Placebos are unethical without informed consent and are not a nursing intervention.",
+        "For mild pain (3/10), a nonpharmacologic relaxation technique such as slow deep breathing is appropriate first.",
+        "A local anesthetic is a provider-ordered medication and would mask numbness and neurovascular changes.",
+        "Family presence comforts but does not directly relieve pain."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 198",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hip Fractures",
+          "url": "https://medlineplus.gov/hipfractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hipfractures.html"
+    },
+    {
+      "id": "nf-1886",
+      "number": 1886,
+      "title": "Question 1886",
+      "topic": "medical",
+      "question": [
+        "A patient with a cast develops redness, swelling, and discoloration of the toes. What should the nurse suspect?",
+        [
+          "A normal reaction to the cast drying",
+          "An allergic reaction to the padding",
+          "A fungal skin infection",
+          "Impaired circulation"
+        ],
+        3,
+        "Swelling and discoloration of the toes distal to a cast indicate compromised circulation, which needs urgent assessment and reporting."
+      ],
+      "keyIdea": "Swelling and color change in the toes below a cast signal impaired circulation; check the five Ps and report promptly.",
+      "rationales": [
+        "Drying causes warmth, not swelling and discoloration of the toes.",
+        "An allergy gives itching and a rash under the cast, not toe swelling and discoloration.",
+        "A fungal infection develops over time with itching and odor, not acutely with toe discoloration.",
+        "Swelling and discoloration of the toes distal to a cast indicate compromised circulation, which needs urgent assessment and reporting."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 199",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1887",
+      "number": 1887,
+      "title": "Question 1887",
+      "topic": "medical",
+      "question": [
+        "A patient has a femur fracture. His vital signs are normal and his breathing is good. Which finding is expected?",
+        [
+          "Pain and redness",
+          "Peripheral cyanosis",
+          "Pallor with a cold, pulseless leg",
+          "Sudden shortness of breath with petechiae"
+        ],
+        0,
+        "Local pain and inflammatory changes such as redness and swelling are expected after the injury."
+      ],
+      "keyIdea": "An uncomplicated femur fracture causes local pain and swelling, with redness or bruising; ischaemia and fat embolism are complications.",
+      "rationales": [
+        "Local pain and inflammatory changes such as redness and swelling are expected after the injury.",
+        "Peripheral cyanosis points to poor oxygenation or perfusion, not an uncomplicated fracture with normal vitals.",
+        "A pale, cold, pulseless leg indicates arterial injury, a complication, not an expected finding.",
+        "Sudden dyspnea with petechiae suggests fat embolism, a complication; breathing here is normal."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 200",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1888",
+      "number": 1888,
+      "title": "Question 1888",
+      "topic": "medical",
+      "question": [
+        "An external fixator is used for which type of fracture?",
+        [
+          "Open or comminuted fractures with soft tissue injury",
+          "Simple closed fractures",
+          "Greenstick fractures",
+          "Stable hairline fractures"
+        ],
+        0,
+        "External fixation stabilizes the bone while allowing access to the wound, so it suits open or comminuted fractures with soft tissue damage."
+      ],
+      "keyIdea": "External fixators stabilize open or comminuted fractures with soft tissue injury while keeping the wound accessible.",
+      "rationales": [
+        "External fixation stabilizes the bone while allowing access to the wound, so it suits open or comminuted fractures with soft tissue damage.",
+        "Simple closed fractures usually heal with a cast or internal fixation.",
+        "Greenstick fractures in children are treated with casting.",
+        "Stable hairline fractures need only rest or a brace and do not need fixators."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 201",
+      "clinicalReferences": [
+        {
+          "label": "AAOS OrthoInfo: External Fixation",
+          "url": "https://orthoinfo.aaos.org/en/treatment/external-fixation/"
+        }
+      ],
+      "reference": "https://orthoinfo.aaos.org/en/treatment/external-fixation/"
+    },
+    {
+      "id": "nf-1889",
+      "number": 1889,
+      "title": "Question 1889",
+      "topic": "pediatric",
+      "question": [
+        "A 9-year-old child sustains a fracture while playing sports. The parents ask how long bone healing will take. The nurse explains that healing varies with the fracture type, location, and overall health, and that children generally heal faster than adults. Which age group is represented by this child?",
+        [
+          "1-2 years",
+          "3-5 years",
+          "9-11 years",
+          "16-18 years"
+        ],
+        2,
+        "A 9-year-old falls in the 9-11 year (school-age) group, whose bones still heal faster than adult bone."
+      ],
+      "keyIdea": "Age grouping places a 9-year-old in the school-age (9-11 years) group; children heal faster than adults because of thick, highly vascular periosteum.",
+      "rationales": [
+        "A 9-year-old is far older than a toddler; this group would be toddlers.",
+        "A 9-year-old is older than a preschooler; this range describes preschool children.",
+        "A 9-year-old falls in the 9-11 year (school-age) group, whose bones still heal faster than adult bone.",
+        "A 9-year-old is not an adolescent; 16-18 years describes late adolescence."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 202",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1890",
+      "number": 1890,
+      "title": "Question 1890",
+      "topic": "pediatric",
+      "question": [
+        "A 9-year-old child has a femur fracture. Approximately how long will it need to heal?",
+        [
+          "2-3 weeks",
+          "About 4 weeks",
+          "6-8 weeks",
+          "12 weeks or more"
+        ],
+        2,
+        "Femoral fractures in a school-age child typically need about 6-8 weeks to unite."
+      ],
+      "keyIdea": "Healing time rises with age and bone size; a school-age femur fracture needs about 6-8 weeks.",
+      "rationales": [
+        "Two to three weeks is too short for a large weight-bearing bone like the femur; this fits small bones or infants.",
+        "Four weeks is typical for younger children or small bones, not for a school-age femur.",
+        "Femoral fractures in a school-age child typically need about 6-8 weeks to unite.",
+        "Twelve weeks or more is expected in adults or with complications such as delayed union, not typical for a child."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 203",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1891",
+      "number": 1891,
+      "title": "Question 1891",
+      "topic": "fundamentals",
+      "question": [
+        "A stable patient after hip replacement is being helped to walk for the first time. The nurse tells him to sit on the side of the bed and lower his legs before standing. What is the reason for this instruction?",
+        [
+          "Hypotension",
+          "Muscle injury",
+          "Arrhythmia",
+          "Wound infection"
+        ],
+        0,
+        "Dangling lets blood pressure adjust after lying down, preventing orthostatic hypotension, dizziness and falls."
+      ],
+      "keyIdea": "After bed rest, move gradually (dangle) to prevent orthostatic hypotension.",
+      "rationales": [
+        "Dangling lets blood pressure adjust after lying down, preventing orthostatic hypotension, dizziness and falls.",
+        "Muscle injury is not prevented by dangling; it relates to technique and strengthening.",
+        "Arrhythmia is not the concern with a position change after hip surgery.",
+        "Wound infection is prevented by aseptic care, not by sitting at the bed edge."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 204",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Low Blood Pressure",
+          "url": "https://medlineplus.gov/lowbloodpressure.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/lowbloodpressure.html"
+    },
+    {
+      "id": "nf-1892",
+      "number": 1892,
+      "title": "Question 1892",
+      "topic": "fundamentals",
+      "question": [
+        "A 71-year-old woman in a long-term nursing home fell while walking down the stairs. The nurse finds her sitting motionless on the stairs. She is alert and oriented but wishes to rest. Her medications include metformin, loratadine, warfarin and diclofenac. Which finding is of greatest concern and should the nurse be alert for?",
+        [
+          "Bleeding",
+          "Bone fracture",
+          "Brain concussion",
+          "Hypoglycemia"
+        ],
+        0,
+        "Warfarin plus an NSAID (diclofenac) markedly raises bleeding risk, including internal and intracranial bleeding after a fall."
+      ],
+      "keyIdea": "Anticoagulant plus NSAID after a fall means watch for internal or head bleeding first.",
+      "rationales": [
+        "Warfarin plus an NSAID (diclofenac) markedly raises bleeding risk, including internal and intracranial bleeding after a fall.",
+        "Fracture is possible after a fall but is not made more likely by her medicines.",
+        "Concussion is possible, but she is alert and oriented, and the drug list points to bleeding as the greater danger.",
+        "Metformin rarely causes hypoglycemia alone and a fall does not suggest it."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 205",
+      "clinicalReferences": [
+        {
+          "label": "CDC STEADI: Older Adult Fall Prevention",
+          "url": "https://www.cdc.gov/steadi/"
+        }
+      ],
+      "reference": "https://www.cdc.gov/steadi/"
+    },
+    {
+      "id": "nf-1893",
+      "number": 1893,
+      "title": "Question 1893",
+      "topic": "assessment",
+      "question": [
+        "A trauma patient who is immobilized has intense hip and knee pain. Which fracture should the clinician suspect?",
+        [
+          "Disruption and fracture of the femoral neck",
+          "Nondisplaced fibular shaft fracture",
+          "Severe ligamentous inversion sprain of the ankle",
+          "Closed fracture of the distal radius"
+        ],
+        0,
+        "A femoral neck fracture causes severe hip pain that is often referred to the knee."
+      ],
+      "keyIdea": "Hip fractures can present with knee pain from referred pain; always examine the hip.",
+      "rationales": [
+        "A femoral neck fracture causes severe hip pain that is often referred to the knee.",
+        "A fibular shaft fracture causes lower leg pain, not hip pain.",
+        "An ankle inversion sprain causes pain at the ankle.",
+        "A distal radius fracture is in the wrist and does not cause hip or knee pain."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 206",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hip Injuries and Disorders",
+          "url": "https://medlineplus.gov/hipinjuriesanddisorders.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hipinjuriesanddisorders.html"
+    },
+    {
+      "id": "nf-1894",
+      "number": 1894,
+      "title": "Question 1894",
+      "topic": "emergency",
+      "question": [
+        "What is the top priority and immediate emergency action for a patient with a femur fracture?",
+        [
+          "Immobilize the limb",
+          "Apply heat to the thigh",
+          "Massage the thigh to relieve pain",
+          "Encourage the patient to walk to test weight bearing"
+        ],
+        0,
+        "Immobilizing the limb reduces pain, bleeding and further soft-tissue or vascular injury."
+      ],
+      "keyIdea": "Immobilize the limb in the position found before any other movement of a suspected fracture.",
+      "rationales": [
+        "Immobilizing the limb reduces pain, bleeding and further soft-tissue or vascular injury.",
+        "Heat increases swelling and bleeding; cold would be used instead.",
+        "Massage can move bone fragments and worsen damage or cause emboli.",
+        "Walking on a fractured femur causes more injury and is unsafe."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 207",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG37: Fractures (complex): assessment and management",
+          "url": "https://www.nice.org.uk/guidance/ng37"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng37"
+    },
+    {
+      "id": "nf-1895",
+      "number": 1895,
+      "title": "Question 1895",
+      "topic": "medical",
+      "question": [
+        "While caring for a patient in skeletal traction, the nurse sees pus at the pin site. What should the nurse do first?",
+        [
+          "Inform the doctor before cleaning the pus",
+          "Clean the pin site with antiseptic and cover it",
+          "Remove the pin",
+          "Apply antibiotic ointment"
+        ],
+        0,
+        "Purulent drainage indicates pin-site infection; report it to the doctor first so a culture and treatment can be ordered before the evidence is removed."
+      ],
+      "keyIdea": "Report signs of pin-site infection to the prescriber before cleaning so a culture can be taken.",
+      "rationales": [
+        "Purulent drainage indicates pin-site infection; report it to the doctor first so a culture and treatment can be ordered before the evidence is removed.",
+        "Cleaning first removes the exudate needed for culture and delays treatment.",
+        "Removing the pin is a medical decision; a nurse must not remove traction pins.",
+        "Topical antibiotic needs a prescription and does not replace reporting the infection."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 208",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG37: Fractures (complex): assessment and management",
+          "url": "https://www.nice.org.uk/guidance/ng37"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng37"
+    },
+    {
+      "id": "nf-1896",
+      "number": 1896,
+      "title": "Question 1896",
+      "topic": "medical",
+      "question": [
+        "What is the main goal of treatment, including increased fluid intake, in a patient with gout?",
+        [
+          "Promote excretion of uric acid",
+          "Prevent hypercalcemia",
+          "Lower the blood glucose",
+          "Increase bone density"
+        ],
+        0,
+        "Fluids and urate-lowering treatment help the kidneys excrete uric acid and prevent crystal deposition and stones."
+      ],
+      "keyIdea": "Gout is hyperuricemia; fluids and treatment aim to increase uric acid excretion.",
+      "rationales": [
+        "Fluids and urate-lowering treatment help the kidneys excrete uric acid and prevent crystal deposition and stones.",
+        "Gout is not related to calcium levels.",
+        "Blood glucose control is a goal in diabetes, not gout.",
+        "Bone density is a goal in osteoporosis."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 209",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Gout",
+          "url": "https://medlineplus.gov/gout.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/gout.html"
+    },
+    {
+      "id": "nf-1897",
+      "number": 1897,
+      "title": "Question 1897",
+      "topic": "emergency",
+      "question": [
+        "A client has an open fracture with bone protrusion and active bleeding. What is the priority first-aid action?",
+        [
+          "Push the bone back into place",
+          "Apply a tourniquet immediately before attempting a dressing",
+          "Apply a sterile dressing over the exposed bone and wound without repositioning it, and control bleeding with direct pressure",
+          "Splint tightly directly over the exposed bone"
+        ],
+        2,
+        "A sterile dressing protects against infection and direct pressure around the wound controls bleeding without moving the bone."
+      ],
+      "keyIdea": "Cover an open fracture with sterile dressing, control bleeding with direct pressure and do not reduce the bone.",
+      "rationales": [
+        "Pushing the bone back drives contaminants into the wound and risks further injury.",
+        "A tourniquet is a last resort when direct pressure fails for life-threatening limb bleeding, not the first step.",
+        "A sterile dressing protects against infection and direct pressure around the wound controls bleeding without moving the bone.",
+        "Tight splinting over the bone causes pressure and pain; splint the limb in the position found without pressing on the bone."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 210",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG37: Fractures (complex): assessment and management",
+          "url": "https://www.nice.org.uk/guidance/ng37"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng37"
+    },
+    {
+      "id": "nf-1898",
+      "number": 1898,
+      "title": "Question 1898",
+      "topic": "medical",
+      "question": [
+        "A patient with Paget's disease of bone, particularly during prolonged immobilization, is at risk for which condition?",
+        [
+          "Hypercalcemia",
+          "Hypocalcemia",
+          "Hypokalemia",
+          "Hyponatremia"
+        ],
+        0,
+        "Rapid bone turnover plus immobilization releases calcium from bone and can cause hypercalcemia."
+      ],
+      "keyIdea": "Increased bone resorption, worsened by immobility, raises serum calcium.",
+      "rationales": [
+        "Rapid bone turnover plus immobilization releases calcium from bone and can cause hypercalcemia.",
+        "Hypocalcemia is not the expected risk; calcium is released, not lost.",
+        "Hypokalemia is not related to bone remodeling in Paget's disease.",
+        "Hyponatremia is not related to Paget's disease."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 211",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Paget Disease of Bone",
+          "url": "https://medlineplus.gov/pagetsdiseaseofbone.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/pagetsdiseaseofbone.html"
+    },
+    {
+      "id": "nf-1899",
+      "number": 1899,
+      "title": "Question 1899",
+      "topic": "medical",
+      "question": [
+        "Which statement about systemic lupus erythematosus (SLE) should the nurse include when teaching a group?",
+        [
+          "Hypertension must be anticipated",
+          "Hypertension is not common with SLE",
+          "The symptoms will exacerbate more in winter and spring",
+          "Symptoms improve with sun exposure"
+        ],
+        0,
+        "Lupus nephritis and corticosteroid therapy make hypertension common, so monitor blood pressure."
+      ],
+      "keyIdea": "SLE affects the kidneys and often causes hypertension; sun exposure triggers flares.",
+      "rationales": [
+        "Lupus nephritis and corticosteroid therapy make hypertension common, so monitor blood pressure.",
+        "Hypertension is common with SLE because of renal involvement.",
+        "Flares are more common with sun exposure (summer), not winter.",
+        "Sunlight (UV) triggers flares; patients should use sun protection."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 212",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Lupus",
+          "url": "https://medlineplus.gov/lupus.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/lupus.html"
+    },
+    {
+      "id": "nf-1900",
+      "number": 1900,
+      "title": "Question 1900",
+      "topic": "fundamentals",
+      "question": [
+        "A patient preparing to walk after hip replacement is told by the nurse to lower his legs first and sit on the edge of the bed. What is the reason?",
+        [
+          "To avoid a drop in blood pressure",
+          "To prevent dislocation of the prosthesis",
+          "To reduce pain at the incision",
+          "To prevent deep vein thrombosis"
+        ],
+        0,
+        "Sitting gives the blood pressure time to adjust and prevents orthostatic hypotension."
+      ],
+      "keyIdea": "Dangle before standing to prevent orthostatic hypotension.",
+      "rationales": [
+        "Sitting gives the blood pressure time to adjust and prevents orthostatic hypotension.",
+        "Prosthesis dislocation is prevented by hip precautions, not by dangling.",
+        "Pain is managed with analgesics, not by dangling.",
+        "DVT prevention uses anticoagulants, compression and early ambulation."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 213",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Low Blood Pressure",
+          "url": "https://medlineplus.gov/lowbloodpressure.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/lowbloodpressure.html"
+    },
+    {
+      "id": "nf-1901",
+      "number": 1901,
+      "title": "Question 1901",
+      "topic": "pediatric",
+      "question": [
+        "What is the typical timing for bone healing in a child 5 years of age?",
+        [
+          "3-5 weeks",
+          "4-6 weeks",
+          "7-9 weeks",
+          "10-12 weeks"
+        ],
+        0,
+        "Preschool children usually heal in about 3-5 weeks because of rapid bone growth and strong periosteum."
+      ],
+      "keyIdea": "The younger the child, the faster the fracture heals.",
+      "rationales": [
+        "Preschool children usually heal in about 3-5 weeks because of rapid bone growth and strong periosteum.",
+        "Four to six weeks is closer to older school-age children.",
+        "Seven to nine weeks is longer than expected for this age.",
+        "Ten to twelve weeks is typical of adults or complicated fractures."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 214",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1902",
+      "number": 1902,
+      "title": "Question 1902",
+      "topic": "pediatric",
+      "question": [
+        "A child has a fracture of the forearm. According to its anatomical location, into which group does this fracture fall?",
+        [
+          "Upper limb (arm) fracture",
+          "Lower limb (leg) fracture",
+          "Axial skeleton fracture (skull, spine, ribs)",
+          "Pelvic girdle fracture"
+        ],
+        0,
+        "The forearm (radius and ulna) is part of the upper limb."
+      ],
+      "keyIdea": "Forearm bones (radius, ulna) are upper limb bones.",
+      "rationales": [
+        "The forearm (radius and ulna) is part of the upper limb.",
+        "The lower limb includes the femur, tibia, fibula and foot.",
+        "The axial skeleton includes the skull, vertebrae and ribs, not the arm.",
+        "The pelvic girdle includes the hip bones and sacrum."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 215",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1903",
+      "number": 1903,
+      "title": "Question 1903",
+      "topic": "assessment",
+      "question": [
+        "A patient has undergone hip replacement surgery. The nurse cannot feel the popliteal pulse. What is the most appropriate nursing action?",
+        [
+          "Raise the patient's knee.",
+          "Perform a capillary refill test.",
+          "Palpate for the pedal pulse.",
+          "Immediately call the physician."
+        ],
+        2,
+        "The popliteal pulse is deep and hard to feel; checking the pedal pulse confirms distal circulation."
+      ],
+      "keyIdea": "A popliteal pulse is hard to palpate; check the pedal pulses to assess perfusion.",
+      "rationales": [
+        "Raising the knee changes the hip position and does not assess circulation; it may violate hip precautions.",
+        "Capillary refill is useful, but the next step is to palpate a more distal pulse.",
+        "The popliteal pulse is deep and hard to feel; checking the pedal pulse confirms distal circulation.",
+        "Calling the physician is premature if the pedal pulse is present."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 216",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hip Injuries and Disorders",
+          "url": "https://medlineplus.gov/hipinjuriesanddisorders.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hipinjuriesanddisorders.html"
+    },
+    {
+      "id": "nf-1904",
+      "number": 1904,
+      "title": "Question 1904",
+      "topic": "assessment",
+      "question": [
+        "During the assessment of an injury for a possible fracture, which manifestation would make you most suspicious that a fracture has occurred?",
+        [
+          "Impaired sensation",
+          "Loss of function",
+          "Hotness",
+          "Pointed tenderness"
+        ],
+        3,
+        "Localized bony point tenderness over the injured site is the most specific sign of fracture."
+      ],
+      "keyIdea": "Point tenderness over bone is the most specific sign of a fracture.",
+      "rationales": [
+        "Impaired sensation suggests nerve involvement, not specifically a fracture.",
+        "Loss of function occurs with sprains and strains too.",
+        "Hotness suggests inflammation or infection.",
+        "Localized bony point tenderness over the injured site is the most specific sign of fracture."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 217",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1905",
+      "number": 1905,
+      "title": "Question 1905",
+      "topic": "assessment",
+      "question": [
+        "A nurse assessing a patient finds a difference in leg length. Which condition is most likely?",
+        [
+          "Hip fracture",
+          "Fibula dislocation",
+          "Muscle strain",
+          "Ligament tear"
+        ],
+        0,
+        "A hip fracture typically leaves the leg shortened and externally rotated."
+      ],
+      "keyIdea": "Shortened, externally rotated leg suggests hip fracture.",
+      "rationales": [
+        "A hip fracture typically leaves the leg shortened and externally rotated.",
+        "Fibula dislocation does not change leg length.",
+        "Muscle strain causes pain and swelling, not shortening.",
+        "A ligament tear causes instability, not shortening."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 218",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hip Injuries and Disorders",
+          "url": "https://medlineplus.gov/hipinjuriesanddisorders.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hipinjuriesanddisorders.html"
+    },
+    {
+      "id": "nf-1906",
+      "number": 1906,
+      "title": "Question 1906",
+      "topic": "assessment",
+      "question": [
+        "A patient has a foot fracture. What should the nurse prioritize in the assessment?",
+        [
+          "Edema",
+          "Skin color",
+          "Pain",
+          "Sensation"
+        ],
+        1,
+        "Skin color (with temperature, pulses and capillary refill) shows circulation to the foot; compromise threatens the limb."
+      ],
+      "keyIdea": "Check circulation (color, warmth, pulses) first in a fractured limb.",
+      "rationales": [
+        "Edema is expected but is not the first sign of vascular compromise.",
+        "Skin color (with temperature, pulses and capillary refill) shows circulation to the foot; compromise threatens the limb.",
+        "Pain is expected with a fracture and is not the priority.",
+        "Sensation is important, but circulation is assessed first."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 219",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fractures",
+          "url": "https://medlineplus.gov/fractures.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fractures.html"
+    },
+    {
+      "id": "nf-1907",
+      "number": 1907,
+      "title": "Question 1907",
+      "topic": "assessment",
+      "question": [
+        "A patient presents with a suspected left shoulder dislocation. Which assessment finding may indicate dislocation?",
+        [
+          "Left arm appears longer than the right arm.",
+          "Equal shoulder height.",
+          "Normal range of motion without pain.",
+          "Symmetrical shoulder contour."
+        ],
+        0,
+        "Apparent lengthening of the arm with an abnormal contour is a classic exam finding in shoulder dislocation."
+      ],
+      "keyIdea": "Dislocation causes deformity, asymmetry and severe pain with limited motion.",
+      "rationales": [
+        "Apparent lengthening of the arm with an abnormal contour is a classic exam finding in shoulder dislocation.",
+        "Equal shoulder height suggests no dislocation.",
+        "Normal painless motion excludes dislocation.",
+        "A symmetrical contour is normal; dislocation causes a squared-off or deformed shoulder."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 220",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Shoulder Injuries and Disorders",
+          "url": "https://medlineplus.gov/shoulderinjuriesanddisorders.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/shoulderinjuriesanddisorders.html"
+    },
+    {
+      "id": "nf-1908",
+      "number": 1908,
+      "title": "Question 1908",
+      "topic": "medical",
+      "question": [
+        "A patient with a suspected shoulder dislocation reports severe pain and has limited arm movement. What should the nurse do?",
+        [
+          "Attempt to reduce the dislocation independently.",
+          "Immobilize the affected arm and arrange medical assessment.",
+          "Massage the shoulder forcefully.",
+          "Encourage full shoulder movement."
+        ],
+        1,
+        "Splinting or sling support in the position of comfort limits further damage and allows prompt medical assessment and imaging."
+      ],
+      "keyIdea": "Immobilize a suspected dislocation in the position found and get it assessed; never force reduction or movement.",
+      "rationales": [
+        "Reduction is done by a trained clinician after imaging; a nurse attempting it risks nerve, vessel and fracture injury.",
+        "Splinting or sling support in the position of comfort limits further damage and allows prompt medical assessment and imaging.",
+        "Forceful massage increases pain and can worsen soft-tissue, nerve or vascular injury around the joint.",
+        "Moving the joint through its full range can displace it further and damage the axillary nerve or artery."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 221",
+      "clinicalReferences": [
+        {
+          "label": "AAOS OrthoInfo: Shoulder Dislocation",
+          "url": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-dislocation/"
+        }
+      ],
+      "reference": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-dislocation/"
+    },
+    {
+      "id": "nf-1909",
+      "number": 1909,
+      "title": "Question 1909",
+      "topic": "medical",
+      "question": [
+        "What is the term for an abnormal lateral (sideways) curvature of the spine?",
+        [
+          "Lordosis",
+          "Kyphosis",
+          "Scoliosis",
+          "Torticollis"
+        ],
+        2,
+        "Scoliosis is a sideways, often S- or C-shaped, curvature of the spine, usually with rotation of the vertebrae."
+      ],
+      "keyIdea": "Scoliosis = lateral spinal curvature; kyphosis = excessive forward rounding; lordosis = excessive inward lumbar curve.",
+      "rationales": [
+        "Lordosis is an exaggerated inward curve of the lumbar spine, not a sideways curve.",
+        "Kyphosis is an exaggerated outward (forward-rounding) curve of the thoracic spine.",
+        "Scoliosis is a sideways, often S- or C-shaped, curvature of the spine, usually with rotation of the vertebrae.",
+        "Torticollis is a twisted neck caused by muscle shortening, not a spinal curvature."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 222",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Scoliosis",
+          "url": "https://medlineplus.gov/scoliosis.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/scoliosis.html"
+    },
+    {
+      "id": "nf-1910",
+      "number": 1910,
+      "title": "Question 1910",
+      "topic": "medical",
+      "question": [
+        "A patient has had a right mastectomy. On which arm should the nurse measure the blood pressure?",
+        [
+          "Right brachial",
+          "Left brachial",
+          "Right popliteal",
+          "Left popliteal"
+        ],
+        1,
+        "The left (unaffected) arm is the safe site for BP, venipuncture and injections after a right mastectomy."
+      ],
+      "keyIdea": "After a mastectomy (especially with axillary node removal), avoid BP, needles and constriction on the affected arm to prevent lymphedema.",
+      "rationales": [
+        "The right arm is on the surgical side, where lymph drainage is impaired; pressure from the cuff raises lymphedema and injury risk.",
+        "The left (unaffected) arm is the safe site for BP, venipuncture and injections after a right mastectomy.",
+        "The popliteal (leg) site is not the routine alternative when an unaffected arm is available and gives different readings.",
+        "The leg is unnecessary because the left arm is usable, and leg readings are not interchangeable with brachial values."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 223",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Lymphedema (PDQ)",
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+    },
+    {
+      "id": "nf-1911",
+      "number": 1911,
+      "title": "Question 1911",
+      "topic": "medical",
+      "question": [
+        "A 32-year-old multigravida woman presents to the outpatient clinic with dysmenorrhea and menorrhagia. She has been diagnosed with uterine fibroids, and blood studies are ordered. Which result should the nurse report?",
+        [
+          "Hematocrit, 37%",
+          "Hemoglobin, 9 g/dL",
+          "White blood cell count, 10,000 cells/mm3",
+          "Platelet count, 300,000 platelets/microliter"
+        ],
+        1,
+        "Hemoglobin of 9 g/dL is well below normal (about 12-15), indicating anemia from chronic heavy menstrual blood loss, which needs reporting."
+      ],
+      "keyIdea": "Fibroids cause heavy menstrual bleeding, so look for low hemoglobin/iron-deficiency anemia.",
+      "rationales": [
+        "A hematocrit of 37% is within the normal range for adult women (about 36-46%).",
+        "Hemoglobin of 9 g/dL is well below normal (about 12-15), indicating anemia from chronic heavy menstrual blood loss, which needs reporting.",
+        "A WBC of 10,000 is at the upper normal limit and is not expected from fibroid bleeding.",
+        "A platelet count of 300,000 is normal (150,000-450,000) and does not reflect blood loss."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 224",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Fibroids",
+          "url": "https://www.nhs.uk/conditions/fibroids/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/fibroids/"
+    },
+    {
+      "id": "nf-1912",
+      "number": 1912,
+      "title": "Question 1912",
+      "topic": "medical",
+      "question": [
+        "A patient is admitted to the oncology unit for diagnosis of suspected Hodgkin's disease. Which symptom is typical of Hodgkin's disease?",
+        [
+          "Painful cervical lymph nodes",
+          "Night sweats and fatigue",
+          "Nausea and vomiting",
+          "Weight gain"
+        ],
+        1,
+        "Night sweats, fatigue, fever and weight loss (B symptoms) are typical systemic features of Hodgkin lymphoma."
+      ],
+      "keyIdea": "Hodgkin lymphoma: painless lymphadenopathy plus B symptoms (fever, drenching night sweats, weight loss) and fatigue.",
+      "rationales": [
+        "Hodgkin lymph nodes are classically painless, rubbery and enlarged; painful nodes suggest infection.",
+        "Night sweats, fatigue, fever and weight loss (B symptoms) are typical systemic features of Hodgkin lymphoma.",
+        "Nausea and vomiting are not typical presenting features unless there is advanced abdominal or chemotherapy-related disease.",
+        "Unexplained weight loss, not gain, is characteristic of the disease."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 225",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Hodgkin lymphoma",
+          "url": "https://www.nhs.uk/conditions/hodgkin-lymphoma/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/hodgkin-lymphoma/"
+    },
+    {
+      "id": "nf-1913",
+      "number": 1913,
+      "title": "Question 1913",
+      "topic": "medical",
+      "question": [
+        "A 38-year-old woman attends the outpatient clinic with recurrent lower-limb deep vein thrombosis (DVT). Over 2 years all episodes were unprovoked. She is physically active, has migraine, and takes warfarin. Examination shows a lace-like, mottled purplish rash (livedo reticularis) on the legs and forearm. BMI 29, platelets 100 x10^9/L, WBC 6, Hb 130 g/L, ANA negative. What is the most likely diagnosis?",
+        [
+          "Systemic lupus erythematosus",
+          "Heparin-induced thrombocytopenia",
+          "Factor V Leiden mutation",
+          "Antiphospholipid syndrome"
+        ],
+        3,
+        "Recurrent unprovoked venous clots, livedo reticularis, migraine and mild thrombocytopenia with a negative ANA point to antiphospholipid syndrome."
+      ],
+      "keyIdea": "Antiphospholipid syndrome: unprovoked/recurrent thrombosis, livedo reticularis, thrombocytopenia, migraine; warfarin (not DOACs) is the long-term treatment.",
+      "rationales": [
+        "SLE is less likely with a negative ANA, which is almost always positive in lupus.",
+        "HIT needs recent heparin exposure; she is on warfarin and the picture is of recurrent clots with livedo, not new clotting after heparin.",
+        "Factor V Leiden causes recurrent clots but not livedo reticularis, migraine association or thrombocytopenia.",
+        "Recurrent unprovoked venous clots, livedo reticularis, migraine and mild thrombocytopenia with a negative ANA point to antiphospholipid syndrome."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 226",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Antiphospholipid syndrome",
+          "url": "https://www.nhs.uk/conditions/antiphospholipid-syndrome/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/antiphospholipid-syndrome/"
+    },
+    {
+      "id": "nf-1914",
+      "number": 1914,
+      "title": "Question 1914",
+      "topic": "medical",
+      "question": [
+        "A pregnant woman with sickle cell trait is concerned about passing the condition to her baby. What should the nurse do initially?",
+        [
+          "Discuss the chances of genetic transmission and offer appropriate genetic counseling/testing",
+          "Tell her the trait can never be inherited",
+          "Tell her the fetus is definitely affected",
+          "Ignore the concern"
+        ],
+        0,
+        "Explaining that inheritance depends on the partner's status and offering genetic counseling and testing gives accurate, supportive information."
+      ],
+      "keyIdea": "Address genetic concerns with accurate information on inheritance risk and refer for genetic counseling and partner testing.",
+      "rationales": [
+        "Explaining that inheritance depends on the partner's status and offering genetic counseling and testing gives accurate, supportive information.",
+        "The trait is inherited, so this statement is false and misleading.",
+        "The baby is affected only if the other parent also carries the gene, so 'definitely' is false and frightening.",
+        "Ignoring a patient's concern fails the nurse's duty to educate and support."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 227",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Sickle cell disease",
+          "url": "https://www.nhs.uk/conditions/sickle-cell-disease/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/sickle-cell-disease/"
+    },
+    {
+      "id": "nf-1915",
+      "number": 1915,
+      "title": "Question 1915",
+      "topic": "medical",
+      "question": [
+        "A 65-year-old woman stopped menstruating 3 years ago and now reports that vaginal bleeding has returned. What is the most likely cause?",
+        [
+          "Normal return of menstruation",
+          "Uterine fibroids",
+          "Endometrial cancer",
+          "Urinary tract infection"
+        ],
+        2,
+        "Postmenopausal bleeding must be considered endometrial cancer until proven otherwise and needs urgent evaluation."
+      ],
+      "keyIdea": "Any postmenopausal bleeding is endometrial cancer until proven otherwise; refer for prompt evaluation.",
+      "rationales": [
+        "Menstruation does not return after menopause; bleeding is abnormal.",
+        "Fibroids usually shrink after menopause and rarely start bleeding at this age.",
+        "Postmenopausal bleeding must be considered endometrial cancer until proven otherwise and needs urgent evaluation.",
+        "A UTI may cause hematuria that is mistaken for vaginal bleeding, but it is not the most likely source."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 228",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Postmenopausal bleeding",
+          "url": "https://www.nhs.uk/conditions/post-menopausal-bleeding/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/post-menopausal-bleeding/"
+    },
+    {
+      "id": "nf-1916",
+      "number": 1916,
+      "title": "Question 1916",
+      "topic": "medical",
+      "question": [
+        "A nurse is caring for a patient with a history of breast cancer. Which finding should be reported for further evaluation?",
+        [
+          "New breast dimpling or skin retraction",
+          "Symmetrical breasts without changes",
+          "Normal skin temperature",
+          "No palpable abnormalities"
+        ],
+        0,
+        "New dimpling or skin retraction can indicate recurrence or a new tumor pulling on the ligaments and needs evaluation."
+      ],
+      "keyIdea": "Report new breast changes (dimpling, retraction, lump, nipple discharge, skin changes) in anyone with a cancer history.",
+      "rationales": [
+        "New dimpling or skin retraction can indicate recurrence or a new tumor pulling on the ligaments and needs evaluation.",
+        "Symmetry without change is a reassuring finding.",
+        "Normal skin temperature suggests no inflammatory process.",
+        "Absence of palpable abnormalities is reassuring, though routine follow-up continues."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 229",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Breast cancer symptoms",
+          "url": "https://www.nhs.uk/conditions/breast-cancer/symptoms/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/breast-cancer/symptoms/"
+    },
+    {
+      "id": "nf-1917",
+      "number": 1917,
+      "title": "Question 1917",
+      "topic": "medical",
+      "question": [
+        "A patient with which condition may receive low-dose aspirin to reduce the risk of thrombosis?",
+        [
+          "Antiphospholipid syndrome",
+          "Hemophilia",
+          "Severe thrombocytopenia",
+          "Active bleeding"
+        ],
+        0,
+        "In antiphospholipid antibody-positive patients, low-dose aspirin may be used as primary prophylaxis against clots."
+      ],
+      "keyIdea": "Low-dose aspirin is used for thrombosis prevention in antiphospholipid syndrome (and antibody-positive carriers); it is contraindicated with bleeding.",
+      "rationales": [
+        "In antiphospholipid antibody-positive patients, low-dose aspirin may be used as primary prophylaxis against clots.",
+        "Hemophilia is a bleeding disorder; aspirin would worsen bleeding.",
+        "Severe thrombocytopenia carries bleeding risk, so antiplatelet therapy is avoided.",
+        "Active bleeding is a contraindication to aspirin."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 230",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Antiphospholipid syndrome",
+          "url": "https://www.nhs.uk/conditions/antiphospholipid-syndrome/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/antiphospholipid-syndrome/"
+    },
+    {
+      "id": "nf-1918",
+      "number": 1918,
+      "title": "Question 1918",
+      "topic": "medical",
+      "question": [
+        "A patient is being evaluated for a suspected abdominal cancer. The tumor cannot be detected or examined accurately by the usual examination and imaging. Which procedure allows direct visualization and biopsy?",
+        [
+          "Laparoscopy",
+          "MRI",
+          "Plain abdominal x-ray",
+          "Barium swallow"
+        ],
+        0,
+        "Laparoscopy allows direct viewing of abdominal organs and tissue biopsy for diagnosis and staging."
+      ],
+      "keyIdea": "Laparoscopy provides direct visualization and tissue sampling when non-invasive tests are inconclusive.",
+      "rationales": [
+        "Laparoscopy allows direct viewing of abdominal organs and tissue biopsy for diagnosis and staging.",
+        "MRI shows soft tissue but is an imaging test without direct visualization or biopsy.",
+        "A plain x-ray gives little soft-tissue detail and cannot identify most abdominal tumors.",
+        "A barium swallow only outlines the upper GI lumen and cannot examine a tumor outside it."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 231",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Laparoscopy (keyhole surgery)",
+          "url": "https://www.nhs.uk/conditions/laparoscopy/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/laparoscopy/"
+    },
+    {
+      "id": "nf-1919",
+      "number": 1919,
+      "title": "Question 1919",
+      "topic": "medical",
+      "question": [
+        "A patient receiving chemotherapy asks how to reduce the risk of oral complications. Which dental-care instruction should the nurse provide?",
+        [
+          "Use a soft-bristled toothbrush and maintain gentle oral hygiene",
+          "Use a hard toothbrush to remove plaque aggressively",
+          "Avoid oral care whenever the mouth is sore",
+          "Use alcohol-based mouthwash frequently"
+        ],
+        0,
+        "A soft brush with gentle, regular cleaning reduces plaque and infection without injuring fragile mucosa."
+      ],
+      "keyIdea": "During chemotherapy, keep the mouth clean with a soft brush and bland rinses; avoid irritants.",
+      "rationales": [
+        "A soft brush with gentle, regular cleaning reduces plaque and infection without injuring fragile mucosa.",
+        "A hard brush can traumatize gums and mucosa and cause bleeding or infection in immunosuppressed patients.",
+        "Skipping oral care allows bacteria to build up and worsens mucositis; gentle care is still needed.",
+        "Alcohol-based rinses dry and irritate the mucosa and worsen mucositis; bland rinses are preferred."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 232",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Mouth and Throat Problems (Oral Complications of Cancer Therapy)",
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat"
+    },
+    {
+      "id": "nf-1920",
+      "number": 1920,
+      "title": "Question 1920",
+      "topic": "medical",
+      "question": [
+        "After a mastectomy, why is the patient advised to raise the affected arm above the head every 2 hours?",
+        [
+          "Prevent wound infection",
+          "Prevent shoulder dislocation",
+          "Reduce lymphedema",
+          "Stimulate the cough reflex"
+        ],
+        2,
+        "Elevating the arm above heart level uses gravity to drain lymph fluid and reduce swelling after axillary node removal."
+      ],
+      "keyIdea": "Elevate the arm above heart level after mastectomy to promote lymph drainage and reduce lymphedema.",
+      "rationales": [
+        "Elevation does not prevent infection; wound care and hygiene do.",
+        "Elevation does not affect joint stability; shoulder exercises preserve mobility.",
+        "Elevating the arm above heart level uses gravity to drain lymph fluid and reduce swelling after axillary node removal.",
+        "Arm position has no role in stimulating cough; deep breathing and coughing exercises do."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 233",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Lymphedema (PDQ)",
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+    },
+    {
+      "id": "nf-1921",
+      "number": 1921,
+      "title": "Question 1921",
+      "topic": "medical",
+      "question": [
+        "A patient performing breast self-examination notices skin dimpling over the breast. What should the nurse explain about this finding?",
+        [
+          "It is a normal hormonal change",
+          "It may indicate an underlying breast malignancy",
+          "It is a normal sign of aging",
+          "It indicates breast milk production"
+        ],
+        1,
+        "A tumor can pull on suspensory ligaments and cause dimpling, so it needs prompt medical evaluation."
+      ],
+      "keyIdea": "New skin dimpling or puckering may signal an underlying tumor; advise prompt clinical evaluation.",
+      "rationales": [
+        "Hormonal changes cause cyclic tenderness or lumpiness, not new skin dimpling.",
+        "A tumor can pull on suspensory ligaments and cause dimpling, so it needs prompt medical evaluation.",
+        "Aging causes sagging, not new focal dimpling.",
+        "Milk production does not cause skin dimpling."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 234",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Breast cancer symptoms",
+          "url": "https://www.nhs.uk/conditions/breast-cancer/symptoms/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/breast-cancer/symptoms/"
+    },
+    {
+      "id": "nf-1922",
+      "number": 1922,
+      "title": "Question 1922",
+      "topic": "medical",
+      "question": [
+        "A patient who has had a mastectomy tells the nurse that she can still feel her nipples. What should the nurse do?",
+        [
+          "Talk with her about coping with the sensation",
+          "Tell her the sensation is imagined",
+          "Notify the surgeon at once about possible nerve damage",
+          "Refer her for psychiatric evaluation"
+        ],
+        0,
+        "Phantom breast sensations are common after mastectomy; explaining and discussing coping validates her experience."
+      ],
+      "keyIdea": "Phantom breast sensation is common and normal after mastectomy; reassure, educate and discuss coping.",
+      "rationales": [
+        "Phantom breast sensations are common after mastectomy; explaining and discussing coping validates her experience.",
+        "Calling it imagined dismisses a real, common phenomenon and damages trust.",
+        "Phantom sensation is expected and not an emergency; urgent surgeon notification is unnecessary unless pain is severe.",
+        "It is not a psychiatric symptom, so psychiatric referral is inappropriate."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 235",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Breast cancer",
+          "url": "https://www.nhs.uk/conditions/breast-cancer/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/breast-cancer/"
+    },
+    {
+      "id": "nf-1923",
+      "number": 1923,
+      "title": "Question 1923",
+      "topic": "medical",
+      "question": [
+        "What are the symptoms of thalassemia?",
+        [
+          "Pallor, fatigue, jaundice and an enlarged spleen from chronic hemolytic anemia",
+          "Excessive thirst, frequent urination and weight loss",
+          "Petechiae and easy bruising with a normal red cell count",
+          "Hypertension, edema and cola-colored urine"
+        ],
+        0,
+        "Thalassemia causes chronic hemolytic anemia with pallor, fatigue, jaundice and splenomegaly."
+      ],
+      "keyIdea": "Thalassemia: inherited defect in hemoglobin chain production leading to chronic hemolytic anemia, jaundice and splenomegaly.",
+      "rationales": [
+        "Thalassemia causes chronic hemolytic anemia with pallor, fatigue, jaundice and splenomegaly.",
+        "Thirst, polyuria and weight loss describe diabetes mellitus.",
+        "Petechiae and bruising with normal red cells point to a platelet disorder such as ITP.",
+        "Hypertension, edema and cola-colored urine suggest acute glomerulonephritis."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 236",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Thalassaemia",
+          "url": "https://www.nhs.uk/conditions/thalassaemia/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/thalassaemia/"
+    },
+    {
+      "id": "nf-1924",
+      "number": 1924,
+      "title": "Question 1924",
+      "topic": "medical",
+      "question": [
+        "A patient taking oral iron supplements shows no improvement in hemoglobin levels. Which nursing action is most appropriate?",
+        [
+          "Advise the patient to take iron with milk",
+          "Assess adherence, administration technique, and possible causes of poor absorption or ongoing blood loss",
+          "Tell the patient to stop taking iron",
+          "Recommend taking iron with calcium supplements"
+        ],
+        1,
+        "Checking adherence, timing, interacting foods or drugs and possible ongoing blood loss or malabsorption is the logical first step."
+      ],
+      "keyIdea": "If iron fails to raise hemoglobin, assess adherence, technique, absorption and ongoing bleeding before changing therapy.",
+      "rationales": [
+        "Milk and calcium bind iron and reduce absorption, so this would worsen the problem.",
+        "Checking adherence, timing, interacting foods or drugs and possible ongoing blood loss or malabsorption is the logical first step.",
+        "Stopping iron without finding the cause leaves the anemia untreated.",
+        "Calcium supplements impair iron absorption and should be separated from iron doses."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 237",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Iron deficiency anaemia",
+          "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+    },
+    {
+      "id": "nf-1925",
+      "number": 1925,
+      "title": "Question 1925",
+      "topic": "medical",
+      "question": [
+        "A 36-year-old man presents with difficulty breathing and fever. He had a liver transplant one year ago. He has generalized yellow discoloration of the skin. HR 102/min, RR 29/min, BP 110/80 mmHg, temperature 39.2 C, Hb 11, WBC 4, RBC 3.5. Which complication is most likely?",
+        [
+          "Bleeding",
+          "Embolism",
+          "Superinfection",
+          "Organ rejection"
+        ],
+        3,
+        "Fever, jaundice and graft dysfunction in a transplant recipient indicate organ rejection."
+      ],
+      "keyIdea": "Fever with new jaundice in a liver-transplant recipient suggests graft rejection; urgent liver tests and biopsy follow.",
+      "rationales": [
+        "Bleeding would cause hypotension and falling hemoglobin, not jaundice with fever.",
+        "An embolism would present with sudden dyspnea or limb signs but not generalized jaundice and fever.",
+        "Superinfection is possible in the immunosuppressed, but the whole-body jaundice from graft dysfunction points more specifically to rejection.",
+        "Fever, jaundice and graft dysfunction in a transplant recipient indicate organ rejection."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 238",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Liver transplant",
+          "url": "https://www.nhs.uk/conditions/liver-transplant/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/liver-transplant/"
+    },
+    {
+      "id": "nf-1926",
+      "number": 1926,
+      "title": "Question 1926",
+      "topic": "medical",
+      "question": [
+        "During a breast examination, which finding around the nipple should the nurse recognize as a potential abnormal finding requiring further assessment?",
+        [
+          "Normal areolar glands",
+          "Redness, warmth, or inflammation around the nipple",
+          "Symmetrical breast tissue",
+          "Normal nipple sensitivity"
+        ],
+        1,
+        "Redness, warmth or inflammation may indicate infection, inflammatory breast cancer or Paget's disease and requires further evaluation."
+      ],
+      "keyIdea": "Redness, warmth, swelling, scaling or discharge around the nipple needs further assessment.",
+      "rationales": [
+        "Areolar (Montgomery) glands are normal structures.",
+        "Redness, warmth or inflammation may indicate infection, inflammatory breast cancer or Paget's disease and requires further evaluation.",
+        "Symmetrical tissue is an expected finding.",
+        "Normal nipple sensitivity is expected."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 239",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Breast cancer symptoms",
+          "url": "https://www.nhs.uk/conditions/breast-cancer/symptoms/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/breast-cancer/symptoms/"
+    },
+    {
+      "id": "nf-1927",
+      "number": 1927,
+      "title": "Question 1927",
+      "topic": "medical",
+      "question": [
+        "A patient with lung cancer has started chemotherapy. He was eating well before, but now he no longer wants to finish his meals. What is the most likely reason?",
+        [
+          "Loss of taste (food has no flavor)",
+          "Difficulty swallowing",
+          "Dyspnea that worsens during meals",
+          "Hypoglycemia before meals"
+        ],
+        0,
+        "Chemotherapy commonly causes taste changes (dysgeusia), so food seems flavorless or metallic and intake falls soon after treatment starts."
+      ],
+      "keyIdea": "Chemotherapy often alters taste, which reduces appetite and meal completion; ask about taste changes early.",
+      "rationales": [
+        "Chemotherapy commonly causes taste changes (dysgeusia), so food seems flavorless or metallic and intake falls soon after treatment starts.",
+        "Dysphagia is not a typical early effect of chemotherapy for lung cancer and would not explain a sudden change in a man who was eating well.",
+        "Dyspnea can reduce intake in advanced lung disease, but nothing here shows breathing worsening; the new change began with chemotherapy.",
+        "Hypoglycemia is not expected in a non-diabetic cancer patient and would increase hunger, not reduce the wish to eat."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 240",
+      "clinicalReferences": [
+        {
+          "label": "NCI PDQ: Nutrition in Cancer Care (health professional version)",
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq"
+    },
+    {
+      "id": "nf-1928",
+      "number": 1928,
+      "title": "Question 1928",
+      "topic": "medical",
+      "question": [
+        "A patient with lung cancer has started chemotherapy and is unable to finish meals. What is the most likely cause of this decreased appetite?",
+        [
+          "Altered taste sensation",
+          "Difficulty swallowing",
+          "Nausea and vomiting",
+          "Dental problems"
+        ],
+        0,
+        "Taste changes are among the earliest and most common chemotherapy effects and lead directly to poor meal completion."
+      ],
+      "keyIdea": "Altered taste is the classic reason for poor intake early in chemotherapy.",
+      "rationales": [
+        "Taste changes are among the earliest and most common chemotherapy effects and lead directly to poor meal completion.",
+        "Swallowing difficulty is not the typical cause of reduced intake just after chemotherapy begins unless mucositis or esophagitis is described.",
+        "Nausea and vomiting do occur with chemotherapy, but they are usually controlled with antiemetics and the stem points to disinterest in food rather than vomiting.",
+        "Dental problems are not a direct, expected effect of starting chemotherapy and would not explain a sudden inability to finish meals."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 241",
+      "clinicalReferences": [
+        {
+          "label": "NCI PDQ: Nutrition in Cancer Care (health professional version)",
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq"
+    },
+    {
+      "id": "nf-1929",
+      "number": 1929,
+      "title": "Question 1929",
+      "topic": "medical",
+      "question": [
+        "A woman with breast cancer has had a left mastectomy and she is right-handed. An IV cannula is to be inserted. Which choice is correct for her?",
+        [
+          "Use the right hand",
+          "Use an area of soft skin",
+          "Use the most distal site on the limb",
+          "Avoid a joint area"
+        ],
+        0,
+        "Venipuncture should be done on the arm opposite the mastectomy to protect the limb at risk of lymphedema and infection; the right arm is the unaffected side."
+      ],
+      "keyIdea": "After mastectomy (axillary node surgery), avoid IV access, BP and blood draws on the affected arm; use the opposite arm.",
+      "rationales": [
+        "Venipuncture should be done on the arm opposite the mastectomy to protect the limb at risk of lymphedema and infection; the right arm is the unaffected side.",
+        "Soft skin is a general good practice for any cannulation but does not address the mastectomy side, which is the main concern here.",
+        "Choosing the most distal site is a general technique rule but would still place the cannula in the affected left arm if that arm were used.",
+        "Avoiding joints is generally sensible, yet it does not protect the left arm from the lymphedema risk."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 242",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Lymphedema (PDQ)",
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+    },
+    {
+      "id": "nf-1930",
+      "number": 1930,
+      "title": "Question 1930",
+      "topic": "medical",
+      "question": [
+        "A patient with anemia reports fatigue and weakness. Which nursing assessment is most appropriate?",
+        [
+          "Assess oxygenation and activity tolerance",
+          "Restrict activity completely",
+          "Encourage the patient to skip meals",
+          "Assess only skin temperature"
+        ],
+        0,
+        "Anemia reduces oxygen delivery, so fatigue is evaluated through oxygenation (SpO2, heart rate, breathing) and tolerance to activity."
+      ],
+      "keyIdea": "In anemia, assess oxygen delivery and activity tolerance, then pace activity with rest periods.",
+      "rationales": [
+        "Anemia reduces oxygen delivery, so fatigue is evaluated through oxygenation (SpO2, heart rate, breathing) and tolerance to activity.",
+        "Complete activity restriction is not an assessment and can cause deconditioning; activity is paced with rest instead.",
+        "Skipping meals worsens nutritional deficiency and is not an assessment.",
+        "Skin temperature alone gives too little information; pallor, perfusion, and vital signs matter more than temperature."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 243",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Anemia",
+          "url": "https://medlineplus.gov/anemia.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/anemia.html"
+    },
+    {
+      "id": "nf-1931",
+      "number": 1931,
+      "title": "Question 1931",
+      "topic": "medical",
+      "question": [
+        "A patient is scheduled for radiotherapy and asks which body structure is particularly sensitive to radiation because of its high rate of cell division. Which tissue is highly radiosensitive?",
+        [
+          "Bone marrow",
+          "Mature skeletal muscle",
+          "Mature cartilage",
+          "Tendons"
+        ],
+        0,
+        "Bone marrow cells divide rapidly, so radiation causes early myelosuppression (low WBC, hemoglobin, platelets)."
+      ],
+      "keyIdea": "Rapidly dividing tissues (bone marrow, GI mucosa, skin, gonads) are the most radiosensitive.",
+      "rationales": [
+        "Bone marrow cells divide rapidly, so radiation causes early myelosuppression (low WBC, hemoglobin, platelets).",
+        "Mature muscle cells divide very slowly and are relatively radioresistant.",
+        "Mature cartilage has low cell turnover and is radioresistant.",
+        "Tendons have few, slowly dividing cells and are radioresistant."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 244",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Radiation Therapy and You",
+          "url": "https://www.cancer.gov/publications/patient-education/radiation-therapy-and-you"
+        }
+      ],
+      "reference": "https://www.cancer.gov/publications/patient-education/radiation-therapy-and-you"
+    },
+    {
+      "id": "nf-1932",
+      "number": 1932,
+      "title": "Question 1932",
+      "topic": "medical",
+      "question": [
+        "A patient with iron deficiency anemia is not following the prescribed treatment. What may result if the non-adherence continues?",
+        [
+          "Polycythemia",
+          "Decreased cognitive function",
+          "Improved exercise tolerance",
+          "Increased bone density"
+        ],
+        1,
+        "Prolonged tissue hypoxia and iron depletion impair concentration, memory, and cognitive performance, along with fatigue and weakness."
+      ],
+      "keyIdea": "Untreated iron deficiency anemia leads to fatigue, poor concentration, and decreased cognitive function.",
+      "rationales": [
+        "Polycythemia is an excess of red cells; untreated iron deficiency does the opposite.",
+        "Prolonged tissue hypoxia and iron depletion impair concentration, memory, and cognitive performance, along with fatigue and weakness.",
+        "Without treatment, hemoglobin stays low and exercise tolerance gets worse, not better.",
+        "Iron deficiency is not associated with increased bone density."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 245",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Iron Deficiency Anemia",
+          "url": "https://medlineplus.gov/ency/article/000584.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/000584.htm"
+    },
+    {
+      "id": "nf-1933",
+      "number": 1933,
+      "title": "Question 1933",
+      "topic": "medical",
+      "question": [
+        "A patient has a tumor measuring approximately 3 cm. Which factor should the nurse consider when determining the appropriate management?",
+        [
+          "Tumor size and staging characteristics",
+          "The patient's marital status",
+          "The patient's blood type only",
+          "The patient's height only"
+        ],
+        0,
+        "Size, nodal involvement, and spread (TNM staging) guide whether surgery, radiation, or systemic therapy is appropriate."
+      ],
+      "keyIdea": "Cancer management is guided by tumor size and stage (TNM), along with tumor type and patient condition.",
+      "rationales": [
+        "Size, nodal involvement, and spread (TNM staging) guide whether surgery, radiation, or systemic therapy is appropriate.",
+        "Marital status does not determine the oncologic treatment plan.",
+        "Blood type matters for transfusion but does not decide tumor management.",
+        "Height alone has no bearing on tumor treatment choice."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 246",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Cancer Staging",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging"
+    },
+    {
+      "id": "nf-1934",
+      "number": 1934,
+      "title": "Question 1934",
+      "topic": "medical",
+      "question": [
+        "A patient is newly diagnosed with leukemia and admitted to the hospital. Which nursing assessment is the priority?",
+        [
+          "Assess CBC results, including WBC, hemoglobin and platelet levels",
+          "Assess visual acuity only",
+          "Assess skin color once a week",
+          "Encourage strenuous exercise"
+        ],
+        0,
+        "Leukemia disrupts normal blood cell production, so the CBC shows infection risk (WBC), anemia (hemoglobin), and bleeding risk (platelets)."
+      ],
+      "keyIdea": "In new leukemia, monitor CBC trends to anticipate infection, anemia, and bleeding.",
+      "rationales": [
+        "Leukemia disrupts normal blood cell production, so the CBC shows infection risk (WBC), anemia (hemoglobin), and bleeding risk (platelets).",
+        "Visual acuity alone does not address the life-threatening hematologic risks.",
+        "Weekly skin checks are too infrequent and incomplete for a patient at risk of bleeding and infection.",
+        "Strenuous exercise is unsafe with anemia and thrombocytopenia."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 247",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Leukemia",
+          "url": "https://www.cancer.gov/types/leukemia"
+        }
+      ],
+      "reference": "https://www.cancer.gov/types/leukemia"
+    },
+    {
+      "id": "nf-1935",
+      "number": 1935,
+      "title": "Question 1935",
+      "topic": "medical",
+      "question": [
+        "A child with burns has signs of possible infection. Which blood component is primarily involved in immune defense?",
+        [
+          "Red blood cells",
+          "White blood cells",
+          "Platelets",
+          "Hemoglobin"
+        ],
+        1,
+        "Leukocytes (neutrophils, lymphocytes) destroy pathogens and mount the immune response."
+      ],
+      "keyIdea": "White blood cells are the immune defense cells; a raised count suggests infection.",
+      "rationales": [
+        "Red cells carry oxygen and do not fight pathogens.",
+        "Leukocytes (neutrophils, lymphocytes) destroy pathogens and mount the immune response.",
+        "Platelets are responsible for clotting.",
+        "Hemoglobin is the oxygen-carrying protein inside red cells."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 248",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Blood Count Tests",
+          "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+        }
+      ],
+      "reference": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+    },
+    {
+      "id": "nf-1936",
+      "number": 1936,
+      "title": "Question 1936",
+      "topic": "medical",
+      "question": [
+        "A 45-year-old woman attends a breast-health education session. She asks the nurse how she should examine her breasts at home and identify possible abnormalities. Which statement by the woman indicates correct understanding?",
+        [
+          "\"I should examine my breasts regularly and report any new lump, skin change, nipple discharge, or change in shape.\"",
+          "\"I only need to examine my breasts when I experience pain.\"",
+          "\"A breast lump is always painful if it is cancerous.\"",
+          "\"If I perform self-examination, I will never need professional screening.\""
+        ],
+        0,
+        "Being familiar with her breasts and reporting new lumps, skin changes, nipple discharge, or shape changes is the correct approach."
+      ],
+      "keyIdea": "Know your breasts, report any change promptly, and continue professional screening.",
+      "rationales": [
+        "Being familiar with her breasts and reporting new lumps, skin changes, nipple discharge, or shape changes is the correct approach.",
+        "Pain is not a reliable sign; checking only when painful would miss most cancers.",
+        "Many cancerous lumps are painless, so absence of pain does not exclude cancer.",
+        "Self-examination does not replace clinical examination and mammography screening."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 249",
+      "clinicalReferences": [
+        {
+          "label": "CDC: Breast Cancer Symptoms",
+          "url": "https://www.cdc.gov/breast-cancer/symptoms/index.html"
+        }
+      ],
+      "reference": "https://www.cdc.gov/breast-cancer/symptoms/index.html"
+    },
+    {
+      "id": "nf-1937",
+      "number": 1937,
+      "title": "Question 1937",
+      "topic": "medical",
+      "question": [
+        "A patient with cancer has cachexia documented in the chart. Which finding does the nurse expect on assessment?",
+        [
+          "Muscle wasting",
+          "Increased subcutaneous fat",
+          "Rapid weight gain",
+          "Increased muscle bulk"
+        ],
+        0,
+        "Cachexia is a metabolic syndrome of ongoing loss of muscle (with or without fat), so wasting is expected."
+      ],
+      "keyIdea": "Cancer cachexia = involuntary weight loss with muscle wasting that nutrition alone does not reverse.",
+      "rationales": [
+        "Cachexia is a metabolic syndrome of ongoing loss of muscle (with or without fat), so wasting is expected.",
+        "Fat is lost, not gained, in cachexia.",
+        "Weight loss, not weight gain, characterizes cachexia.",
+        "Muscle mass decreases in cachexia."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 250",
+      "clinicalReferences": [
+        {
+          "label": "NCI PDQ: Nutrition in Cancer Care (health professional version)",
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq"
+    },
+    {
+      "id": "nf-1938",
+      "number": 1938,
+      "title": "Question 1938",
+      "topic": "medical",
+      "question": [
+        "A client who received a liver transplant shows signs that the body is not accepting the new organ. Which findings suggest transplant rejection?",
+        [
+          "Fever, jaundice, elevated liver enzymes, and abdominal pain",
+          "Improved liver function tests and normal bilirubin",
+          "Decreased liver enzymes only",
+          "No symptoms are expected"
+        ],
+        0,
+        "Fever, jaundice, rising liver enzymes, and right upper abdominal pain suggest graft injury from rejection."
+      ],
+      "keyIdea": "Rejection signs after liver transplant: fever, jaundice, raised liver enzymes, and abdominal pain or tenderness.",
+      "rationales": [
+        "Fever, jaundice, rising liver enzymes, and right upper abdominal pain suggest graft injury from rejection.",
+        "Improved liver tests and normal bilirubin indicate a functioning graft.",
+        "Falling enzymes also suggest recovery, not rejection.",
+        "Rejection can cause symptoms, and the nurse must not assume none are expected."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 251",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Liver Transplantation",
+          "url": "https://medlineplus.gov/livertransplantation.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/livertransplantation.html"
+    },
+    {
+      "id": "nf-1939",
+      "number": 1939,
+      "title": "Question 1939",
+      "topic": "medical",
+      "question": [
+        "A patient after mastectomy is being taught how to reduce lymphedema in the affected arm. Which instruction is correct?",
+        [
+          "Elevate the affected arm on pillows above heart level",
+          "Allow blood pressure and blood draws on the affected arm",
+          "Keep the arm hanging down at the side",
+          "Carry heavy bags on the affected side"
+        ],
+        0,
+        "Elevating the arm above heart level uses gravity to promote lymph drainage."
+      ],
+      "keyIdea": "Elevate the affected arm and avoid constriction, trauma, heavy loads, and needle procedures on that side.",
+      "rationales": [
+        "Elevating the arm above heart level uses gravity to promote lymph drainage.",
+        "BP cuffs and needle sticks on the affected arm can trigger or worsen lymphedema and infection.",
+        "A dependent arm lets fluid pool and increases swelling.",
+        "Heavy loads strain the compromised lymphatic drainage and increase swelling."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 252",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Lymphedema (PDQ)",
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+        }
+      ],
+      "reference": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+    },
+    {
+      "id": "nf-1940",
+      "number": 1940,
+      "title": "Question 1940",
+      "topic": "medical",
+      "question": [
+        "A patient has a markedly elevated white blood cell count (WBC). Which finding would most strongly support a suspected infection?",
+        [
+          "Leukocytosis",
+          "Decreased heart rate in every case",
+          "Low body temperature in every case",
+          "Increased hemoglobin"
+        ],
+        0,
+        "Leukocytosis is the increase in white cells that the bone marrow produces in response to infection."
+      ],
+      "keyIdea": "A raised WBC (leukocytosis) supports infection; interpret with fever, differential count, and clinical signs.",
+      "rationales": [
+        "Leukocytosis is the increase in white cells that the bone marrow produces in response to infection.",
+        "Infection usually raises, not lowers, heart rate, and 'in every case' makes this wrong.",
+        "Fever is more typical, and 'in every case' for low temperature is inaccurate.",
+        "Hemoglobin is a red cell measure and does not indicate infection."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 253",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: White Blood Count (WBC)",
+          "url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"
+        }
+      ],
+      "reference": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"
+    },
+    {
+      "id": "nf-1941",
+      "number": 1941,
+      "title": "Question 1941",
+      "topic": "medical",
+      "question": [
+        "A patient with long-standing type 1 diabetes mellitus is scheduled for surgical amputation of 4 gangrenous toes on the right foot. How would this surgical intervention be classified?",
+        [
+          "Palliative",
+          "Curative",
+          "Reconstructive",
+          "Diagnostic"
+        ],
+        1,
+        "Removing gangrenous tissue eliminates the source of infection and necrosis, so the procedure is curative."
+      ],
+      "keyIdea": "Surgery that removes diseased tissue to eliminate the problem is curative (ablative).",
+      "rationales": [
+        "Palliative surgery relieves symptoms without removing the cause; here the dead tissue is removed.",
+        "Removing gangrenous tissue eliminates the source of infection and necrosis, so the procedure is curative.",
+        "Reconstructive surgery restores form or function after injury, which is not the goal here.",
+        "Diagnostic surgery (e.g., biopsy) obtains information and is not the aim of amputation."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 254",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1942",
+      "number": 1942,
+      "title": "Question 1942",
+      "topic": "medical",
+      "question": [
+        "The nurse is preparing a patient for knee replacement surgery. During the physical examination, the nurse finds a pulsating mass in the epigastric area. The patient has high blood pressure. What is the first action for the nurse?",
+        [
+          "Continue the surgery preparation",
+          "Obtain an abdominal ultrasound",
+          "Refer the patient to an internist",
+          "Ignore the symptoms"
+        ],
+        2,
+        "A pulsatile epigastric mass in a hypertensive patient suggests an abdominal aortic aneurysm, so the finding must be reported for medical evaluation before surgery."
+      ],
+      "keyIdea": "A pulsatile abdominal mass is a possible aortic aneurysm; report it for medical evaluation and do not palpate deeply.",
+      "rationales": [
+        "Proceeding without evaluation risks operating on an unrecognized abdominal aortic aneurysm.",
+        "An imaging test requires a provider order; the nurse reports the finding rather than ordering it.",
+        "A pulsatile epigastric mass in a hypertensive patient suggests an abdominal aortic aneurysm, so the finding must be reported for medical evaluation before surgery.",
+        "Ignoring a possible aneurysm is unsafe and can lead to rupture."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 255",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Abdominal aortic aneurysm",
+          "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/"
+    },
+    {
+      "id": "nf-1943",
+      "number": 1943,
+      "title": "Question 1943",
+      "topic": "medical",
+      "question": [
+        "During surgery the cotton (sponge) count is different. What should the nurse do?",
+        [
+          "Close the operation",
+          "Notify the surgeon immediately and recount",
+          "Document the discrepancy and continue closing",
+          "Continue closing and recount after the operation"
+        ],
+        1,
+        "The surgeon must be told right away and a recount performed; if still unresolved, an X-ray or search follows per protocol."
+      ],
+      "keyIdea": "A count discrepancy must be reported at once and recounted before closure; image if unresolved.",
+      "rationales": [
+        "Closing with an unresolved count risks a retained surgical item.",
+        "The surgeon must be told right away and a recount performed; if still unresolved, an X-ray or search follows per protocol.",
+        "Documentation is needed but alone does not resolve the discrepancy before closure.",
+        "Delaying the recount until after closure increases the chance of a retained item and re-operation."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 256",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Guidelines for Safe Surgery 2009",
+          "url": "https://www.who.int/publications/i/item/9789241598590"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789241598590"
+    },
+    {
+      "id": "nf-1944",
+      "number": 1944,
+      "title": "Question 1944",
+      "topic": "medical",
+      "question": [
+        "A patient is scheduled for gastric bypass surgery. After teaching, which statement shows that she understood the procedure?",
+        [
+          "The surgeon will make my stomach smaller",
+          "The operation will remove the fat from my abdomen",
+          "I will be able to eat any amount of food after surgery",
+          "I will not need to change my eating habits afterward"
+        ],
+        0,
+        "Gastric bypass creates a small stomach pouch and reroutes the intestine, limiting intake and absorption."
+      ],
+      "keyIdea": "Gastric bypass makes a small pouch and reroutes the intestine; lifelong dietary changes follow.",
+      "rationales": [
+        "Gastric bypass creates a small stomach pouch and reroutes the intestine, limiting intake and absorption.",
+        "The operation is not liposuction and does not remove abdominal fat.",
+        "Eating large amounts causes pain, vomiting, or dumping syndrome after the surgery.",
+        "Lifelong changes in eating habits, small meals, and supplements are required."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 257",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Gastric Bypass Surgery",
+          "url": "https://medlineplus.gov/ency/article/007199.htm"
+        }
+      ],
+      "reference": "https://medlineplus.gov/ency/article/007199.htm"
+    },
+    {
+      "id": "nf-1945",
+      "number": 1945,
+      "title": "Question 1945",
+      "topic": "medical",
+      "question": [
+        "A patient presented with an aortic aneurysm and requires an urgent operation. What is the most important investigation to perform?",
+        [
+          "PT",
+          "PTT",
+          "Type and cross-match blood",
+          "Ultrasound"
+        ],
+        2,
+        "Aneurysm repair risks major blood loss, so blood must be typed and cross-matched and available before surgery."
+      ],
+      "keyIdea": "Before urgent aneurysm repair, type and cross-match blood because of the high risk of hemorrhage.",
+      "rationales": [
+        "PT assesses coagulation and may be useful but is not the most critical test before major vascular surgery.",
+        "PTT is likewise a secondary test unless the patient is on heparin.",
+        "Aneurysm repair risks major blood loss, so blood must be typed and cross-matched and available before surgery.",
+        "The aneurysm is already diagnosed, so ultrasound adds little before the urgent operation."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 258",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Abdominal aortic aneurysm",
+          "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/"
+    },
+    {
+      "id": "nf-1946",
+      "number": 1946,
+      "title": "Question 1946",
+      "topic": "fundamentals",
+      "question": [
+        "A patient is scheduled for a leg amputation, and the nurse has completed the pre-operative measurement. While being transferred to the operating room, the patient says he has changed his mind about the surgery. What should the nurse do?",
+        [
+          "Postpone the procedure and contact the operating room and the nurse manager",
+          "Proceed because the consent form is already signed",
+          "Sedate the patient and continue the transfer",
+          "Explain that the surgery is necessary and continue the transfer"
+        ],
+        0,
+        "Consent can be withdrawn at any time, so the transfer is stopped and the surgical team and nurse manager are notified so the surgeon can discuss the patient's concerns."
+      ],
+      "keyIdea": "Informed consent is an ongoing right: if a patient withdraws consent at any point, stop and escalate to the surgical team and nurse manager.",
+      "rationales": [
+        "Consent can be withdrawn at any time, so the transfer is stopped and the surgical team and nurse manager are notified so the surgeon can discuss the patient's concerns.",
+        "A signed form does not override a competent patient's later refusal; proceeding would be treatment without valid consent.",
+        "Sedating a patient to override his refusal is coercion and violates autonomy.",
+        "Pressuring the patient to continue ignores his right to refuse; the surgeon, not the transferring nurse, should counsel him."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 259",
+      "clinicalReferences": [
+        {
+          "label": "NCBI StatPearls: Informed Consent",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+    },
+    {
+      "id": "nf-1947",
+      "number": 1947,
+      "title": "Question 1947",
+      "topic": "fundamentals",
+      "question": [
+        "A 62-year-old man is admitted to the surgical ward and is scheduled for surgical removal of polyps from his descending colon under general anesthesia. He has had fatigue, abdominal pain and blood-streaked stools for a couple of months. He is worried about whether the bleeding in his stools will stop after surgery. What is the most appropriate response by the nurse to the patient's concern?",
+        [
+          "Surgery often relieves the symptoms",
+          "Let us have a detailed discussion with your physician",
+          "Your condition may or may not resolve, it depends",
+          "In fact, surgery is the only treatment for the problem"
+        ],
+        0,
+        "Removing bleeding polyps usually stops the bleeding and related symptoms, so this answers his concern honestly and gives realistic reassurance."
+      ],
+      "keyIdea": "Answer the patient's actual concern with honest, realistic reassurance rather than deflecting or giving vague or absolute statements.",
+      "rationales": [
+        "Removing bleeding polyps usually stops the bleeding and related symptoms, so this answers his concern honestly and gives realistic reassurance.",
+        "Deferring to the physician avoids the question; the nurse can give accurate general information about the expected outcome.",
+        "A vague answer increases anxiety and gives the patient nothing useful.",
+        "Surgery is not the only option in every case, and this statement is inaccurate and does not address his worry."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 260",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Bowel polyps",
+          "url": "https://www.nhs.uk/conditions/bowel-polyps/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/bowel-polyps/"
+    },
+    {
+      "id": "nf-1948",
+      "number": 1948,
+      "title": "Question 1948",
+      "topic": "emergency",
+      "question": [
+        "A client who had abdominal surgery coughs, and the nurse sees that the wound has opened with abdominal contents protruding. What is the priority action?",
+        [
+          "Push the organs back in gently",
+          "Apply a dry dressing and wait for morning rounds",
+          "Ask the patient to walk to reduce pressure",
+          "Cover the area with sterile saline-soaked gauze and notify the surgeon immediately"
+        ],
+        3,
+        "Moist sterile saline gauze protects the exposed viscera from drying and infection, and immediate notification gets the patient to surgery (stay with the patient, low Fowler's with knees bent)."
+      ],
+      "keyIdea": "Evisceration is a surgical emergency: cover with sterile saline-moistened dressing, keep the patient calm and still, and call the surgeon at once.",
+      "rationales": [
+        "Pushing organs back risks contamination, injury and ischemia of the bowel.",
+        "A dry dressing sticks to and dries out the exposed tissue, and waiting is dangerous for an emergency.",
+        "Walking increases abdominal pressure and may worsen the evisceration.",
+        "Moist sterile saline gauze protects the exposed viscera from drying and infection, and immediate notification gets the patient to surgery (stay with the patient, low Fowler's with knees bent)."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 261",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery (health topic)",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1949",
+      "number": 1949,
+      "title": "Question 1949",
+      "topic": "pharmacology",
+      "question": [
+        "Why is a beta blocker continued in the period before surgery?",
+        [
+          "To reduce myocardial oxygen demand and the risk of cardiac complications",
+          "To decrease postoperative pain",
+          "To prevent surgical site infection",
+          "To increase urine output"
+        ],
+        0,
+        "Beta blockers lower heart rate and contractility, decreasing myocardial oxygen demand; abrupt withdrawal can cause rebound tachycardia and ischemia."
+      ],
+      "keyIdea": "Patients already taking a beta blocker should continue it perioperatively to avoid rebound tachycardia and myocardial ischemia.",
+      "rationales": [
+        "Beta blockers lower heart rate and contractility, decreasing myocardial oxygen demand; abrupt withdrawal can cause rebound tachycardia and ischemia.",
+        "Beta blockers are not analgesics and do not treat postoperative pain.",
+        "Preventing infection is the role of prophylactic antibiotics, not beta blockers.",
+        "Beta blockers do not increase urine output; diuretics do."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 262",
+      "clinicalReferences": [
+        {
+          "label": "ACC/AHA: Guideline on Perioperative Cardiovascular Evaluation and Management (2014)",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000106"
+        }
+      ],
+      "reference": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000106"
+    },
+    {
+      "id": "nf-1950",
+      "number": 1950,
+      "title": "Question 1950",
+      "topic": "fundamentals",
+      "question": [
+        "What is the appropriate position for a patient immediately after a tonsillectomy?",
+        [
+          "Upright",
+          "Side-lying (lateral) with the upper leg flexed",
+          "Sitting",
+          "Supine with the neck extended"
+        ],
+        1,
+        "The lateral (recovery) position lets blood and secretions drain from the mouth and prevents aspiration while the patient is still drowsy."
+      ],
+      "keyIdea": "After tonsillectomy, place the patient in the lateral recovery position until fully awake so secretions and blood drain out.",
+      "rationales": [
+        "Upright positioning is used later for comfort, but immediately after surgery the airway is not protected from draining secretions.",
+        "The lateral (recovery) position lets blood and secretions drain from the mouth and prevents aspiration while the patient is still drowsy.",
+        "Sitting is not safe until the patient is fully awake with intact gag reflex.",
+        "Supine with the neck extended allows blood and secretions to pool in the throat and risks aspiration."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 263",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Tonsillectomy",
+          "url": "https://www.nhs.uk/conditions/tonsillectomy/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/tonsillectomy/"
+    },
+    {
+      "id": "nf-1951",
+      "number": 1951,
+      "title": "Question 1951",
+      "topic": "leadership",
+      "question": [
+        "The circulating nurse notices that a cotton swab is missing in the operating room. The surgeon insists there is no cotton inside the patient and tells the nurse to close the incision. What should the nurse do?",
+        [
+          "Assertively tell the surgeon to stop closing the incision",
+          "Ask the scrub nurse to recount the cotton swabs",
+          "Go outside to report to the nurse supervisor",
+          "Allow closure and document the discrepancy afterward"
+        ],
+        0,
+        "The nurse is the patient's advocate: closure must stop until the count is reconciled, because a retained item causes serious harm."
+      ],
+      "keyIdea": "An incorrect surgical count must be resolved before closure; the nurse advocates assertively to stop the surgeon.",
+      "rationales": [
+        "The nurse is the patient's advocate: closure must stop until the count is reconciled, because a retained item causes serious harm.",
+        "A recount is reasonable but only after closure has been stopped; on its own it lets closing continue.",
+        "Leaving the room abandons the patient and allows closure to proceed while the nurse is away.",
+        "Documenting afterward does not prevent a retained surgical item and breaches safe-count policy."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 264",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Guidelines for Safe Surgery 2009",
+          "url": "https://www.who.int/publications/i/item/9789241598590"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789241598590"
+    },
+    {
+      "id": "nf-1952",
+      "number": 1952,
+      "title": "Question 1952",
+      "topic": "fundamentals",
+      "question": [
+        "A nurse is completing the preoperative checklist for a patient who is wearing a ring. What is the most appropriate action?",
+        [
+          "Give the ring to the security office",
+          "Lock the ring with the patient's valuables",
+          "Call the patient's family to give them the ring",
+          "Respect the patient's choice and leave the ring on the patient's finger"
+        ],
+        1,
+        "Documenting the ring and securing it with the patient's valuables follows policy and protects the patient and the hospital from loss."
+      ],
+      "keyIdea": "Remove jewelry before surgery and secure it with documented valuables per hospital policy.",
+      "rationales": [
+        "Handing valuables to security is not the standard unit procedure and complicates retrieval.",
+        "Documenting the ring and securing it with the patient's valuables follows policy and protects the patient and the hospital from loss.",
+        "Calling family is not always feasible and delays preparation.",
+        "A ring can cause skin burns with electrocautery and impair circulation if the finger swells, so it should be removed unless it cannot be."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 265",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Guidelines for Safe Surgery 2009",
+          "url": "https://www.who.int/publications/i/item/9789241598590"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789241598590"
+    },
+    {
+      "id": "nf-1953",
+      "number": 1953,
+      "title": "Question 1953",
+      "topic": "pediatric",
+      "question": [
+        "A 6-year-old child has just returned from surgery following a tonsillectomy. To promote drainage of secretions and reduce the risk of aspiration, which position should the nurse place the child in immediately after surgery?",
+        [
+          "Supine",
+          "High Fowler's",
+          "Prone",
+          "Trendelenburg"
+        ],
+        2,
+        "Traditional exam teaching places the child prone (head turned to the side) so secretions drain by gravity out of the mouth."
+      ],
+      "keyIdea": "Immediately after tonsillectomy the airway is protected by a position that lets blood and secretions drain from the mouth.",
+      "rationales": [
+        "Supine allows blood and secretions to pool in the throat and be aspirated.",
+        "High Fowler's is used after the child is fully awake, not while the airway is unprotected.",
+        "Traditional exam teaching places the child prone (head turned to the side) so secretions drain by gravity out of the mouth.",
+        "Trendelenburg increases pressure and bleeding risk and does not protect the airway."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 266",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Tonsillectomy",
+          "url": "https://www.nhs.uk/conditions/tonsillectomy/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/tonsillectomy/"
+    },
+    {
+      "id": "nf-1954",
+      "number": 1954,
+      "title": "Question 1954",
+      "topic": "fundamentals",
+      "question": [
+        "A 75-year-old man with Alzheimer's disease and memory decline is scheduled for phacoemulsification (cataract) surgery. The nurse meets with the family for preoperative teaching. The family says his memory decline is increasing and his emotions are unstable. What is the patient expected to do during the operation?",
+        [
+          "Lie supine for 20 minutes",
+          "Sit without moving under the laser",
+          "Consistently speak clearly",
+          "Tolerate general anesthesia"
+        ],
+        0,
+        "Cataract surgery is brief, usually under topical or local anesthesia, and the patient must lie flat and still for about 20 minutes."
+      ],
+      "keyIdea": "For cataract surgery the patient lies still and supine for a short period under local anesthesia, so the ability to cooperate must be assessed.",
+      "rationales": [
+        "Cataract surgery is brief, usually under topical or local anesthesia, and the patient must lie flat and still for about 20 minutes.",
+        "Phacoemulsification uses ultrasound while the patient lies supine, not seated under a laser.",
+        "The patient need not talk; being able to follow simple commands and stay still is what matters.",
+        "Cataract surgery is normally done under local or topical anesthesia, not general."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 267",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Cataract surgery",
+          "url": "https://www.nhs.uk/conditions/cataract-surgery/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/cataract-surgery/"
+    },
+    {
+      "id": "nf-1955",
+      "number": 1955,
+      "title": "Question 1955",
+      "topic": "fundamentals",
+      "question": [
+        "The nurse is preparing a preoperative client for cholecystectomy and transfer to the operating room. Which action should the nurse take at this time?",
+        [
+          "Skin preparation",
+          "Patient identification",
+          "Offer the client a light snack",
+          "Administer a laxative"
+        ],
+        1,
+        "Verifying identity against the wristband, consent and chart is a core safety step before transfer to prevent wrong-patient errors."
+      ],
+      "keyIdea": "Confirm patient identity, consent and NPO status before sending the client to the operating room.",
+      "rationales": [
+        "Skin preparation is done in the operating room by the surgical team, not on the unit before transfer.",
+        "Verifying identity against the wristband, consent and chart is a core safety step before transfer to prevent wrong-patient errors.",
+        "The client must be NPO before surgery, so food increases aspiration risk.",
+        "A laxative is not routine for cholecystectomy and may dehydrate the client."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 268",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Guidelines for Safe Surgery 2009",
+          "url": "https://www.who.int/publications/i/item/9789241598590"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789241598590"
+    },
+    {
+      "id": "nf-1956",
+      "number": 1956,
+      "title": "Question 1956",
+      "topic": "fundamentals",
+      "question": [
+        "A client has just returned to the nursing unit after an above-knee amputation of the right leg. In which position should the nurse place the client?",
+        [
+          "Prone",
+          "Reverse Trendelenburg",
+          "Supine, with the amputated limb flat on the bed",
+          "Supine, with the amputated limb supported on pillows"
+        ],
+        3,
+        "Supporting the residual limb on a pillow in the first 24 hours reduces edema and pain, keeping the hip extended afterward."
+      ],
+      "keyIdea": "After an above-knee amputation, support the residual limb on a pillow for the first 24 hours to limit edema, then avoid prolonged hip flexion.",
+      "rationales": [
+        "Prone is used later to prevent hip flexion contracture, not immediately after surgery.",
+        "Reverse Trendelenburg does not control edema of the residual limb and is not indicated.",
+        "Lying flat allows swelling to build in the residual limb.",
+        "Supporting the residual limb on a pillow in the first 24 hours reduces edema and pain, keeping the hip extended afterward."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 269",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Amputation",
+          "url": "https://www.nhs.uk/conditions/amputation/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/amputation/"
+    },
+    {
+      "id": "nf-1957",
+      "number": 1957,
+      "title": "Question 1957",
+      "topic": "pediatric",
+      "question": [
+        "A child underwent cleft lip repair. Which is the most dangerous postoperative position?",
+        [
+          "Prone position",
+          "Supine position",
+          "Side-lying position",
+          "Semi-Fowler position"
+        ],
+        0,
+        "Prone lets the child rub the face on the bed, risking trauma to the suture line and complicating airway clearance."
+      ],
+      "keyIdea": "After cleft lip repair, avoid the prone position and anything that puts pressure on the suture line; supine or infant-seat positions are used.",
+      "rationales": [
+        "Prone lets the child rub the face on the bed, risking trauma to the suture line and complicating airway clearance.",
+        "Supine is the recommended position because it protects the repair from pressure.",
+        "Side-lying may be used with caution and is safe for secretions; it is not the most dangerous.",
+        "Semi-Fowler elevates the head and reduces swelling and is acceptable."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 270",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Cleft lip and palate",
+          "url": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+    },
+    {
+      "id": "nf-1958",
+      "number": 1958,
+      "title": "Question 1958",
+      "topic": "medical",
+      "question": [
+        "What is the correct position after thyroidectomy?",
+        [
+          "Lateral flexed",
+          "Semi-Fowler's with the head and neck supported",
+          "Trendelenburg",
+          "Prone"
+        ],
+        1,
+        "Semi-Fowler's reduces swelling and tension on the suture line, and supporting the head and neck with pillows or sandbags prevents strain."
+      ],
+      "keyIdea": "After thyroidectomy, use semi-Fowler's with the head and neck supported and avoid neck hyperextension or flexion.",
+      "rationales": [
+        "Lateral flexed positioning does not support the neck incision or reduce swelling.",
+        "Semi-Fowler's reduces swelling and tension on the suture line, and supporting the head and neck with pillows or sandbags prevents strain.",
+        "Trendelenburg increases venous congestion and swelling at the neck and impairs breathing.",
+        "Prone puts pressure on the neck wound and airway and is unsafe."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 271",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery (health topic)",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1959",
+      "number": 1959,
+      "title": "Question 1959",
+      "topic": "fundamentals",
+      "question": [
+        "Which patient characteristic is NOT ideal for minimally invasive surgery (MIS)?",
+        [
+          "Localized disease",
+          "Hemodynamic stability",
+          "Massive adhesions",
+          "Ability to tolerate general anesthesia"
+        ],
+        2,
+        "Massive adhesions limit the working space, increase the risk of organ injury and often force conversion to open surgery."
+      ],
+      "keyIdea": "Dense adhesions, instability and inability to tolerate anesthesia make laparoscopic surgery risky; localized disease in a stable patient is ideal.",
+      "rationales": [
+        "Localized disease is well suited because the target is small and reachable.",
+        "A hemodynamically stable patient can tolerate pneumoperitoneum and the procedure.",
+        "Massive adhesions limit the working space, increase the risk of organ injury and often force conversion to open surgery.",
+        "Tolerating general anesthesia is a requirement for most MIS, so this is a favorable characteristic."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 272",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Laparoscopy (keyhole surgery)",
+          "url": "https://www.nhs.uk/conditions/laparoscopy/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/laparoscopy/"
+    },
+    {
+      "id": "nf-1960",
+      "number": 1960,
+      "title": "Question 1960",
+      "topic": "fundamentals",
+      "question": [
+        "A patient is scheduled for a hemorrhoidectomy. In which position will the patient be placed during surgery?",
+        [
+          "Jackknife",
+          "Supine",
+          "Semi-Fowler's",
+          "Trendelenburg"
+        ],
+        0,
+        "The prone jackknife position exposes the perianal area for rectal and anal surgery."
+      ],
+      "keyIdea": "Anorectal surgery such as hemorrhoidectomy is commonly done in the prone jackknife position.",
+      "rationales": [
+        "The prone jackknife position exposes the perianal area for rectal and anal surgery.",
+        "Supine does not give surgical access to the anus.",
+        "Semi-Fowler's is a ward comfort position and not used for perineal access.",
+        "Trendelenburg is used for lower abdominal or pelvic surgery, not for anal surgery."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 273",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Piles (haemorrhoids)",
+          "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/piles-haemorrhoids/"
+    },
+    {
+      "id": "nf-1961",
+      "number": 1961,
+      "title": "Question 1961",
+      "topic": "pharmacology",
+      "question": [
+        "Which type of medication should usually be stopped before elective surgery?",
+        [
+          "Antiplatelets",
+          "Beta blockers",
+          "Statins",
+          "Antiepileptics"
+        ],
+        0,
+        "Antiplatelets impair clotting and increase bleeding risk, so they are usually held several days before surgery unless the surgeon or cardiologist advises otherwise (for example, a recent coronary stent)."
+      ],
+      "keyIdea": "Medications that raise bleeding risk (antiplatelets, anticoagulants) are usually held before surgery, while beta blockers, statins and antiepileptics are continued.",
+      "rationales": [
+        "Antiplatelets impair clotting and increase bleeding risk, so they are usually held several days before surgery unless the surgeon or cardiologist advises otherwise (for example, a recent coronary stent).",
+        "Beta blockers should be continued to avoid rebound tachycardia and ischemia.",
+        "Statins are continued perioperatively because they lower cardiac risk.",
+        "Antiepileptics are continued so that seizure control is not lost."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 274",
+      "clinicalReferences": [
+        {
+          "label": "ACC/AHA: Guideline on Perioperative Cardiovascular Evaluation and Management (2014)",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000106"
+        }
+      ],
+      "reference": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000106"
+    },
+    {
+      "id": "nf-1962",
+      "number": 1962,
+      "title": "Question 1962",
+      "topic": "fundamentals",
+      "question": [
+        "A patient is scheduled for a hysterectomy. Who is responsible for explaining the operation to her?",
+        [
+          "Staff nurse",
+          "Physician",
+          "Social worker",
+          "Surgical technologist"
+        ],
+        1,
+        "The physician who performs the procedure must explain the operation, its risks, benefits and alternatives so consent is informed."
+      ],
+      "keyIdea": "The physician explains the procedure, risks and alternatives; the nurse witnesses the signature and reinforces understanding.",
+      "rationales": [
+        "The nurse reinforces teaching and clarifies but does not explain the procedure, risks and alternatives.",
+        "The physician who performs the procedure must explain the operation, its risks, benefits and alternatives so consent is informed.",
+        "A social worker helps with social needs and resources, not procedural explanation.",
+        "A surgical technologist assists in the operating room and has no role in informed consent."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 275",
+      "clinicalReferences": [
+        {
+          "label": "NCBI StatPearls: Informed Consent",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+    },
+    {
+      "id": "nf-1963",
+      "number": 1963,
+      "title": "Question 1963",
+      "topic": "fundamentals",
+      "question": [
+        "A patient is going for hysterectomy surgery. Who is responsible for explaining the informed consent details?",
+        [
+          "The physician",
+          "The registered nurse",
+          "The charge nurse",
+          "The patient's family"
+        ],
+        0,
+        "The physician performing the surgery must give the information needed for informed consent: nature, risks, benefits and alternatives."
+      ],
+      "keyIdea": "Informed consent is the physician's responsibility; the nurse verifies understanding and witnesses the signature.",
+      "rationales": [
+        "The physician performing the surgery must give the information needed for informed consent: nature, risks, benefits and alternatives.",
+        "The registered nurse may witness the signature and clarify questions but is not responsible for explaining the procedure.",
+        "The charge nurse has a supervisory role and no consent responsibility for the procedure.",
+        "The family is not responsible for explaining consent; the competent patient decides."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 276",
+      "clinicalReferences": [
+        {
+          "label": "NCBI StatPearls: Informed Consent",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+    },
+    {
+      "id": "nf-1964",
+      "number": 1964,
+      "title": "Question 1964",
+      "topic": "fundamentals",
+      "question": [
+        "Which preservation solution is commonly used for organs in transplantation?",
+        [
+          "0.9% sodium chloride (normal saline) at room temperature",
+          "University of Wisconsin (UW) solution",
+          "5% dextrose in water",
+          "Lactated Ringer's solution at room temperature"
+        ],
+        1,
+        "UW solution is the classic cold-storage solution that limits cell swelling and ischemic injury, extending organ viability."
+      ],
+      "keyIdea": "Donor organs are flushed and stored cold in a special preservation solution, classically University of Wisconsin (UW) solution.",
+      "rationales": [
+        "Normal saline does not have the ionic and colloid composition needed to protect cells during cold storage.",
+        "UW solution is the classic cold-storage solution that limits cell swelling and ischemic injury, extending organ viability.",
+        "Dextrose in water is hypotonic and would cause cell swelling and damage.",
+        "Lactated Ringer's is an IV fluid and not designed for preserving organs."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 277",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Organ donation",
+          "url": "https://www.nhs.uk/conditions/organ-donation/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/organ-donation/"
+    },
+    {
+      "id": "nf-1965",
+      "number": 1965,
+      "title": "Question 1965",
+      "topic": "medical",
+      "question": [
+        "A patient has signed consent for an exploratory laparoscopy but mentions that the surgeon said the gallbladder will be removed if it is inflamed. What should the nurse do?",
+        [
+          "Proceed with the current consent",
+          "Cancel the surgery",
+          "Change the consent form to include a possible cholecystectomy",
+          "Inform the surgeon only"
+        ],
+        3,
+        "Correct: obtaining and amending informed consent is the surgeon's duty, so the nurse notifies the surgeon and holds the patient until it is clarified."
+      ],
+      "keyIdea": "Consent covers only what the surgeon has explained; the nurse's role is to flag a gap and notify the surgeon, not to amend consent.",
+      "rationales": [
+        "The signed form does not clearly cover removal of the gallbladder, so proceeding risks an invalid consent.",
+        "Cancelling is unnecessary; the issue can be resolved by the surgeon before the procedure.",
+        "The nurse must not alter the consent; the surgeon is responsible for explaining the procedure and obtaining the consent.",
+        "Correct: obtaining and amending informed consent is the surgeon's duty, so the nurse notifies the surgeon and holds the patient until it is clarified."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 278",
+      "clinicalReferences": [
+        {
+          "label": "StatPearls (NCBI Bookshelf): Informed Consent",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+    },
+    {
+      "id": "nf-1966",
+      "number": 1966,
+      "title": "Question 1966",
+      "topic": "medical",
+      "question": [
+        "What should a nurse who wears a hijab do when working in the operating room?",
+        [
+          "Wear her personal scarf uncovered",
+          "Tuck her personal scarf inside the surgical gown",
+          "Wear the operating cap instead of the scarf",
+          "Stay out of the operating room"
+        ],
+        2,
+        "Correct: a clean surgical cap (or hood-style cap) covers all hair and the head covering, meeting infection control while respecting her modesty."
+      ],
+      "keyIdea": "OR attire must be clean, facility-issued and cover all hair; a surgical cap can replace the personal scarf.",
+      "rationales": [
+        "An uncovered personal scarf is not sterile-area attire and can shed contaminants into the field.",
+        "Tucking the scarf inside the gown still leaves a street-worn cloth near the sterile field and may loosen during the case.",
+        "Correct: a clean surgical cap (or hood-style cap) covers all hair and the head covering, meeting infection control while respecting her modesty.",
+        "Religious dress does not bar her from the operating room; a compliant cap solves the issue."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 279",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Global guidelines for the prevention of surgical site infection",
+          "url": "https://www.who.int/publications/i/item/9789241549882"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789241549882"
+    },
+    {
+      "id": "nf-1967",
+      "number": 1967,
+      "title": "Question 1967",
+      "topic": "medical",
+      "question": [
+        "During surgery, after a repeat count and search of the field fail to find a missing sponge or instrument, what is the most appropriate action to locate it?",
+        [
+          "Close the incision immediately",
+          "Obtain a portable X-ray to locate the missing item",
+          "Continue the procedure without investigation",
+          "Ask the patient to identify the missing item"
+        ],
+        1,
+        "Correct: radiography locates radiopaque sponges and instruments before the wound is closed."
+      ],
+      "keyIdea": "An unresolved count discrepancy requires a recount, a field search and, if still unresolved, an X-ray before closure.",
+      "rationales": [
+        "Closing leaves a possible retained foreign body, a never event.",
+        "Correct: radiography locates radiopaque sponges and instruments before the wound is closed.",
+        "Ignoring the discrepancy risks a retained item and serious harm.",
+        "The anesthetized patient cannot identify anything, and this is not a valid method."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 280",
+      "clinicalReferences": [
+        {
+          "label": "AHRQ PSNet: Retained Surgical Items",
+          "url": "https://psnet.ahrq.gov/primer/retained-surgical-items"
+        }
+      ],
+      "reference": "https://psnet.ahrq.gov/primer/retained-surgical-items"
+    },
+    {
+      "id": "nf-1968",
+      "number": 1968,
+      "title": "Question 1968",
+      "topic": "medical",
+      "question": [
+        "A client had an exploratory laparotomy for blunt trauma and has a nasogastric tube to suction, two closed-wound Hemovac abdominal drains, IV Ringer's lactate and an epidural with continuous morphine. Twenty-four hours after surgery he develops hypotension, tachycardia, oliguria and severe nausea. Which is the priority nursing diagnosis?",
+        [
+          "Nausea",
+          "Risk for infection",
+          "Deficient fluid volume",
+          "Impaired urinary elimination"
+        ],
+        2,
+        "Correct: losses from NG suction and two drains with falling BP, rising pulse and low urine output indicate hypovolemia, a life-threatening problem."
+      ],
+      "keyIdea": "Hypotension, tachycardia and oliguria with ongoing drain and NG losses signal hypovolemia, the priority.",
+      "rationales": [
+        "Nausea is a symptom and a lower priority than the circulatory threat.",
+        "Infection risk is real after trauma surgery but does not explain the hypotension, tachycardia and oliguria.",
+        "Correct: losses from NG suction and two drains with falling BP, rising pulse and low urine output indicate hypovolemia, a life-threatening problem.",
+        "Oliguria here is a result of low perfusion; treating the volume deficit resolves it."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 281",
+      "clinicalReferences": [
+        {
+          "label": "StatPearls (NCBI Bookshelf): Hypovolemia",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK534765/"
+        }
+      ],
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK534765/"
+    },
+    {
+      "id": "nf-1969",
+      "number": 1969,
+      "title": "Question 1969",
+      "topic": "medical",
+      "question": [
+        "In organ preservation for transplantation, what is an advantage of static cold storage?",
+        [
+          "Expensive equipment is needed",
+          "It is simple, inexpensive and widely available",
+          "It allows unlimited preservation time",
+          "It causes no ischemic injury"
+        ],
+        1,
+        "Correct: organs are flushed and kept on ice in a cooler, which is low cost and available at almost any center."
+      ],
+      "keyIdea": "Cold storage slows metabolism using simple ice and a preservation solution, but the time is limited and ischemic injury still occurs.",
+      "rationales": [
+        "Needing costly equipment is a drawback of machine perfusion, not cold storage.",
+        "Correct: organs are flushed and kept on ice in a cooler, which is low cost and available at almost any center.",
+        "Cold storage has a limited window; ischemia time rises and graft quality falls over hours.",
+        "Cold slows metabolism but cannot eliminate ischemic and reperfusion injury."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 282",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Organ Donation and Transplantation",
+          "url": "https://medlineplus.gov/organdonationandtransplantation.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/organdonationandtransplantation.html"
+    },
+    {
+      "id": "nf-1970",
+      "number": 1970,
+      "title": "Question 1970",
+      "topic": "medical",
+      "question": [
+        "A patient is diagnosed with an aortic aneurysm that needs immediate intervention to prevent rupture. How should the surgery be classified?",
+        [
+          "Curative",
+          "Urgent",
+          "Emergency",
+          "Diagnostic"
+        ],
+        2,
+        "Correct: surgery needed at once to save life or prevent catastrophic loss is an emergency."
+      ],
+      "keyIdea": "Emergency surgery is performed immediately for a life-threatening condition; urgent allows hours to a couple of days.",
+      "rationales": [
+        "Curative describes the purpose (cure) rather than the urgency and is not a time category.",
+        "Urgent surgery is needed within about 24 to 48 hours, which is too slow for imminent rupture.",
+        "Correct: surgery needed at once to save life or prevent catastrophic loss is an emergency.",
+        "Diagnostic surgery is done to establish a diagnosis, not to prevent rupture."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 283",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Aortic Aneurysm",
+          "url": "https://medlineplus.gov/aorticaneurysm.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/aorticaneurysm.html"
+    },
+    {
+      "id": "nf-1971",
+      "number": 1971,
+      "title": "Question 1971",
+      "topic": "medical",
+      "question": [
+        "A patient is scheduled for a radical neck dissection that includes removal of the sternocleidomastoid muscle. What is the most common complication?",
+        [
+          "Infection",
+          "Bleeding",
+          "Air embolism",
+          "Wound dehiscence"
+        ],
+        1,
+        "Correct: the neck has major vessels and a rich blood supply, so hemorrhage or hematoma is the most common complication."
+      ],
+      "keyIdea": "Radical neck dissection is in a highly vascular area; monitor drains, dressing and neck swelling for bleeding.",
+      "rationales": [
+        "Infection can occur but is less common than bleeding in this highly vascular area.",
+        "Correct: the neck has major vessels and a rich blood supply, so hemorrhage or hematoma is the most common complication.",
+        "Air embolism is rare and tied to open large veins.",
+        "Dehiscence can occur, particularly after radiation, but is less frequent than bleeding."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 284",
+      "clinicalReferences": [
+        {
+          "label": "National Cancer Institute: Head and Neck Cancers",
+          "url": "https://www.cancer.gov/types/head-and-neck/head-neck-fact-sheet"
+        }
+      ],
+      "reference": "https://www.cancer.gov/types/head-and-neck/head-neck-fact-sheet"
+    },
+    {
+      "id": "nf-1972",
+      "number": 1972,
+      "title": "Question 1972",
+      "topic": "medical",
+      "question": [
+        "A patient is scheduled for surgery under general anesthesia. During the preoperative assessment, the nurse learns that the patient snores loudly during sleep. What should the nurse do?",
+        [
+          "Ignore the information",
+          "Inform the anesthesiologist because it may indicate obstructive sleep apnea",
+          "Cancel all medications",
+          "Tell the patient to eat before surgery"
+        ],
+        1,
+        "Correct: loud snoring suggests possible obstructive sleep apnea, which affects airway management and opioid dosing, so the anesthesiologist must know."
+      ],
+      "keyIdea": "Loud snoring may signal obstructive sleep apnea, so report it to the anesthesia team before surgery.",
+      "rationales": [
+        "Ignoring it risks missed airway difficulty and postoperative respiratory depression.",
+        "Correct: loud snoring suggests possible obstructive sleep apnea, which affects airway management and opioid dosing, so the anesthesiologist must know.",
+        "Stopping all medications is unsafe and not the nurse's decision.",
+        "Eating before surgery violates NPO rules and raises aspiration risk."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 285",
+      "clinicalReferences": [
+        {
+          "label": "NHLBI: Sleep Apnea",
+          "url": "https://www.nhlbi.nih.gov/health/sleep-apnea"
+        }
+      ],
+      "reference": "https://www.nhlbi.nih.gov/health/sleep-apnea"
+    },
+    {
+      "id": "nf-1973",
+      "number": 1973,
+      "title": "Question 1973",
+      "topic": "medical",
+      "question": [
+        "During surgery, the surgical instrument count does not match. What should the nurse do?",
+        [
+          "Tell the surgeon immediately and firmly state that a recount and search must be done before closure",
+          "Wait until the end of the surgery to recount",
+          "Document the miscount and continue closing",
+          "Assume the count is correct and proceed"
+        ],
+        0,
+        "Correct: the surgeon must be told at once so a recount and search are done before the wound is closed."
+      ],
+      "keyIdea": "Report any count discrepancy immediately and stop closure until a recount and search resolve it.",
+      "rationales": [
+        "Correct: the surgeon must be told at once so a recount and search are done before the wound is closed.",
+        "Delaying the recount lets closure advance and increases the risk of a retained item.",
+        "Documenting alone does not find the missing item; closing before resolution is unsafe.",
+        "Assuming the count is right ignores a patient-safety event."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 286",
+      "clinicalReferences": [
+        {
+          "label": "AHRQ PSNet: Retained Surgical Items",
+          "url": "https://psnet.ahrq.gov/primer/retained-surgical-items"
+        }
+      ],
+      "reference": "https://psnet.ahrq.gov/primer/retained-surgical-items"
+    },
+    {
+      "id": "nf-1974",
+      "number": 1974,
+      "title": "Question 1974",
+      "topic": "medical",
+      "question": [
+        "A postoperative patient is to be discharged and his temperature is 37.6 C at 0800. All other findings are normal. What should be done?",
+        [
+          "Inform the physician to delay discharge",
+          "Give the aspirin dose earlier than scheduled",
+          "Consider the temperature normal because of the time of day",
+          "Remeasure after 2 hours"
+        ],
+        3,
+        "Correct: 37.6 C is low-grade and often a normal variation, so recheck in 2 hours before deciding."
+      ],
+      "keyIdea": "A single mild temperature (<38 C) with normal findings should be rechecked, not treated or escalated.",
+      "rationales": [
+        "A reading under 38 C with otherwise normal findings does not by itself justify delaying discharge.",
+        "Giving an antipyretic early only masks a possible fever.",
+        "Temperature varies through the day, but the nurse should not assume; a recheck is needed to confirm.",
+        "Correct: 37.6 C is low-grade and often a normal variation, so recheck in 2 hours before deciding."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 287",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Fever",
+          "url": "https://medlineplus.gov/fever.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/fever.html"
+    },
+    {
+      "id": "nf-1975",
+      "number": 1975,
+      "title": "Question 1975",
+      "topic": "medical",
+      "question": [
+        "A patient tells the nurse, \"I am probably going to be itching after surgery.\" He explains that he was itchy after a previous surgery. His record notes no allergies. What should the nurse do?",
+        [
+          "Document no allergies",
+          "Contact the facility where he had the surgery",
+          "Reassure him that itching after surgery is common and take no further action",
+          "Wait to see whether itching develops before recording anything"
+        ],
+        1,
+        "Correct: the history is unclear and may be a drug or material reaction, so obtain the previous records to identify the cause."
+      ],
+      "keyIdea": "An unclear reaction history must be investigated; verify with the earlier facility and report findings.",
+      "rationales": [
+        "The record would be inaccurate if a possible reaction is ignored.",
+        "Correct: the history is unclear and may be a drug or material reaction, so obtain the previous records to identify the cause.",
+        "Reassuring without investigating may miss a true allergy, such as opioid, latex or antibiotic reaction.",
+        "Waiting risks exposure to the same trigger before it is identified."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 288",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Drug Allergy",
+          "url": "https://medlineplus.gov/drugallergy.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/drugallergy.html"
+    },
+    {
+      "id": "nf-1976",
+      "number": 1976,
+      "title": "Question 1976",
+      "topic": "medical",
+      "question": [
+        "A patient is in the recovery room after a thyroidectomy with a dressing over the neck wound. In the first 15 minutes the patient vomits and has diarrhea. During assessment for hemorrhage, where is bleeding most likely to be found?",
+        [
+          "Stool",
+          "Vomitus",
+          "Dressing",
+          "Back of the neck"
+        ],
+        3,
+        "Correct: in a supine patient, blood runs down and pools behind the neck and shoulders, so check beneath and behind the neck."
+      ],
+      "keyIdea": "After thyroidectomy, check behind and under the neck as well as the dressing, because blood pools posteriorly.",
+      "rationales": [
+        "Stool reflects the GI tract, not the neck wound.",
+        "Vomitus is not related to surgical site bleeding in the neck.",
+        "The front dressing may stay dry because blood can collect elsewhere.",
+        "Correct: in a supine patient, blood runs down and pools behind the neck and shoulders, so check beneath and behind the neck."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 289",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-1977",
+      "number": 1977,
+      "title": "Question 1977",
+      "topic": "medical",
+      "question": [
+        "After an operation, which activity should the nurse encourage as soon as it is safe to promote recovery and prevent complications?",
+        [
+          "Early ambulation",
+          "Prolonged bed rest",
+          "Restricting all oral fluids for several days",
+          "Avoiding deep breathing and coughing"
+        ],
+        0,
+        "Correct: early walking improves circulation, lowers the risk of clots, pneumonia and ileus, and speeds recovery."
+      ],
+      "keyIdea": "Early ambulation, once safe, reduces postoperative clots, pneumonia and ileus.",
+      "rationales": [
+        "Correct: early walking improves circulation, lowers the risk of clots, pneumonia and ileus, and speeds recovery.",
+        "Prolonged rest raises the risk of DVT, atelectasis and pressure injury.",
+        "Prolonged fluid restriction causes dehydration; oral intake is resumed as tolerated.",
+        "Deep breathing and coughing prevent atelectasis and pneumonia."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 290",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1978",
+      "number": 1978,
+      "title": "Question 1978",
+      "topic": "medical",
+      "question": [
+        "A patient scheduled for surgery has been smoking heavily. Why is smoking cessation encouraged before surgery?",
+        [
+          "To increase postoperative complications",
+          "To improve oxygenation and reduce pulmonary and wound complications",
+          "To increase mucus production",
+          "To prevent the patient from sleeping"
+        ],
+        1,
+        "Correct: quitting reduces carbon monoxide and improves tissue oxygen, lowering pneumonia, atelectasis and wound infection or poor healing."
+      ],
+      "keyIdea": "Stopping smoking before surgery improves oxygen delivery and lowers pulmonary and wound complications.",
+      "rationales": [
+        "Stopping smoking lowers, not raises, complications.",
+        "Correct: quitting reduces carbon monoxide and improves tissue oxygen, lowering pneumonia, atelectasis and wound infection or poor healing.",
+        "Quitting reduces mucus and airway irritation over time.",
+        "Sleep is unrelated to the reason for cessation."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 291",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Tobacco and postsurgical outcomes",
+          "url": "https://www.who.int/publications/i/item/9789240041073"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789240041073"
+    },
+    {
+      "id": "nf-1979",
+      "number": 1979,
+      "title": "Question 1979",
+      "topic": "medical",
+      "question": [
+        "A patient has undergone spinal surgery. Which assessment should the nurse prioritize?",
+        [
+          "Neurological function and lower-extremity movement and sensation",
+          "Appetite",
+          "Hair growth",
+          "Visual acuity only"
+        ],
+        0,
+        "Correct: swelling, hematoma or cord injury can cause new deficits, so check movement, sensation, strength and circulation in the legs often."
+      ],
+      "keyIdea": "After spinal surgery, frequent neurovascular checks of the limbs detect cord or nerve compromise early.",
+      "rationales": [
+        "Correct: swelling, hematoma or cord injury can cause new deficits, so check movement, sensation, strength and circulation in the legs often.",
+        "Appetite is not time-critical after spine surgery.",
+        "Hair growth is irrelevant.",
+        "Visual acuity is not the focus unless the surgery involved the cervical area and vision is directly affected."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 292",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Back Surgery",
+          "url": "https://medlineplus.gov/backsurgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/backsurgery.html"
+    },
+    {
+      "id": "nf-1980",
+      "number": 1980,
+      "title": "Question 1980",
+      "topic": "medical",
+      "question": [
+        "A patient is admitted to the Emergency Department with a broken nose and no other facial fractures or injuries. What category of surgery would the repair of the broken nose fall under?",
+        [
+          "Urgent",
+          "Elective",
+          "Emergency",
+          "Immediate"
+        ],
+        0,
+        "Correct: the repair is needed soon, usually within days once swelling settles, but it is not life-threatening, so it is urgent."
+      ],
+      "keyIdea": "Urgent surgery is needed soon (within a day or two) without being life-threatening.",
+      "rationales": [
+        "Correct: the repair is needed soon, usually within days once swelling settles, but it is not life-threatening, so it is urgent.",
+        "Elective surgery is planned at the patient's convenience, such as cosmetic surgery.",
+        "Emergency surgery is for life- or limb-threatening conditions needing action at once.",
+        "Immediate is not a standard class here; it describes the emergency end of the scale."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 293",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Nose Injuries and Disorders",
+          "url": "https://medlineplus.gov/noseinjuriesanddisorders.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/noseinjuriesanddisorders.html"
+    },
+    {
+      "id": "nf-1981",
+      "number": 1981,
+      "title": "Question 1981",
+      "topic": "medical",
+      "question": [
+        "A nurse is preparing a patient with impaired hearing for an operation. The patient wears a hearing aid and asks to keep it while going to the operating room. What is the best response?",
+        [
+          "Leave the patient wearing his hearing aid",
+          "Ask the operating room nursing staff",
+          "Say it is forbidden and he has to remove it",
+          "Tell him he does not need it because he will be given general anesthesia"
+        ],
+        0,
+        "Correct: keeping it helps him hear and understand instructions and reduces anxiety, and it is removed and stored safely once he is anesthetized, with handoff documented."
+      ],
+      "keyIdea": "Let a hearing-impaired patient keep his aid to communicate until anesthesia, then secure it and document it.",
+      "rationales": [
+        "Correct: keeping it helps him hear and understand instructions and reduces anxiety, and it is removed and stored safely once he is anesthetized, with handoff documented.",
+        "Asking is not wrong, but the patient needs an answer now and the aid may stay.",
+        "There is no rule forbidding a hearing aid in the preoperative phase.",
+        "He still needs to communicate before anesthesia, so this dismisses his needs."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 294",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hearing Aids",
+          "url": "https://medlineplus.gov/hearingaids.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hearingaids.html"
+    },
+    {
+      "id": "nf-1982",
+      "number": 1982,
+      "title": "Question 1982",
+      "topic": "medical",
+      "question": [
+        "A woman has had a very long gynecologic operation. Once her airway and vital signs are stable, which is the most important nursing action after the operation?",
+        [
+          "Control her pain",
+          "Encourage a full regular meal",
+          "Stop her IV fluids",
+          "Remove the urinary catheter immediately"
+        ],
+        0,
+        "Correct: after a long operation pain is expected and uncontrolled pain hinders breathing, ambulation and recovery."
+      ],
+      "keyIdea": "After stabilizing airway, breathing and circulation, adequate pain control is the key postoperative priority.",
+      "rationales": [
+        "Correct: after a long operation pain is expected and uncontrolled pain hinders breathing, ambulation and recovery.",
+        "A full regular meal is premature; diet is advanced gradually.",
+        "IV fluids are still needed until she tolerates oral intake.",
+        "The catheter is removed when no longer needed, not at once."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 295",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Pain",
+          "url": "https://medlineplus.gov/pain.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/pain.html"
+    },
+    {
+      "id": "nf-1983",
+      "number": 1983,
+      "title": "Question 1983",
+      "topic": "medical",
+      "question": [
+        "After surgery, a patient is to begin oral fluids. Which fluid is most appropriate to give first?",
+        [
+          "Filtered apple juice",
+          "Tomato juice",
+          "Tea with milk",
+          "Whole milk"
+        ],
+        0,
+        "Correct: clear, non-acidic, non-dairy fluids are easily absorbed and less likely to cause nausea."
+      ],
+      "keyIdea": "Start oral intake after surgery with clear liquids, then advance gradually as tolerated.",
+      "rationales": [
+        "Correct: clear, non-acidic, non-dairy fluids are easily absorbed and less likely to cause nausea.",
+        "Tomato juice is acidic and may irritate the stomach.",
+        "Milk in the tea is a dairy product that is harder to digest and can cause nausea.",
+        "Whole milk is heavy and may cause nausea and vomiting."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 296",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1984",
+      "number": 1984,
+      "title": "Question 1984",
+      "topic": "fundamentals",
+      "question": [
+        "During a surgical procedure, the nurse notices that the surgeon is preparing to operate without proper sterile technique. What should the nurse do?",
+        [
+          "Remain silent",
+          "Immediately stop or intervene to prevent the breach and notify the team",
+          "Wait until the procedure is completed",
+          "Document the event only after discharge"
+        ],
+        1,
+        "A break in sterile technique risks surgical site infection, so the nurse speaks up at once, stops the breach and informs the team."
+      ],
+      "keyIdea": "The nurse is the patient's advocate: a sterile technique breach is corrected immediately and communicated to the team, then documented.",
+      "rationales": [
+        "Silence lets a preventable contamination reach the open wound and breaches the nurse's duty as patient advocate.",
+        "A break in sterile technique risks surgical site infection, so the nurse speaks up at once, stops the breach and informs the team.",
+        "Waiting until the end allows the patient to be exposed to contamination for the whole operation.",
+        "Documentation is needed but doing it only after discharge does nothing to protect the patient now."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 297",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Guidelines for Safe Surgery 2009",
+          "url": "https://www.who.int/publications/i/item/9789241598590"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789241598590"
+    },
+    {
+      "id": "nf-1985",
+      "number": 1985,
+      "title": "Question 1985",
+      "topic": "fundamentals",
+      "question": [
+        "Which of the following is the primary hands-on role of the scrub nurse in assisting the surgeon during a surgical procedure?",
+        [
+          "Maintain the sterile field",
+          "Pass instruments to the surgeon",
+          "Count instruments and sponges before and after the procedure",
+          "Monitor for breaks in sterility"
+        ],
+        1,
+        "The scrub nurse works within the sterile field and anticipates and passes instruments, sutures and supplies to the surgeon."
+      ],
+      "keyIdea": "The scrub nurse's core task at the table is handling and passing instruments and supplies to the surgeon; the circulator manages non-sterile tasks.",
+      "rationales": [
+        "Maintaining the sterile field is a shared responsibility, not the scrub nurse's defining task.",
+        "The scrub nurse works within the sterile field and anticipates and passes instruments, sutures and supplies to the surgeon.",
+        "Counts are performed together with the circulating nurse and are a safety duty, not the primary task at the table.",
+        "Watching for sterility breaks is a duty of the whole team, including the circulator."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 298",
+      "clinicalReferences": [
+        {
+          "label": "AORN: Perioperative Guidelines",
+          "url": "https://www.aorn.org/guidelines"
+        }
+      ],
+      "reference": "https://www.aorn.org/guidelines"
+    },
+    {
+      "id": "nf-1986",
+      "number": 1986,
+      "title": "Question 1986",
+      "topic": "fundamentals",
+      "question": [
+        "A patient has just returned from surgery. The patient is drowsy but has stable vital signs and is responding appropriately. What should the nurse do?",
+        [
+          "Continue monitoring the patient's level of consciousness and vital signs",
+          "Assume that the patient is in a coma",
+          "Discharge the patient immediately",
+          "Ignore the patient's respiratory status"
+        ],
+        0,
+        "Mild drowsiness is expected as anesthesia wears off, so ongoing monitoring of consciousness and vital signs is appropriate."
+      ],
+      "keyIdea": "Expected drowsiness after anesthesia with stable vitals and appropriate responses calls for continued monitoring, not alarm or discharge.",
+      "rationales": [
+        "Mild drowsiness is expected as anesthesia wears off, so ongoing monitoring of consciousness and vital signs is appropriate.",
+        "A patient who responds appropriately is not comatose; this conclusion is unsupported by the findings.",
+        "Discharge after surgery requires meeting recovery criteria, not just stable vital signs on return.",
+        "Respiratory depression is a main postoperative risk, so respiratory status must never be ignored."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 299",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1987",
+      "number": 1987,
+      "title": "Question 1987",
+      "topic": "fundamentals",
+      "question": [
+        "A patient is scheduled for hemorrhoid surgery. Which preoperative nursing intervention is appropriate for this patient?",
+        [
+          "Complete the preoperative assessment and preparation",
+          "Allow unrestricted food intake immediately before surgery",
+          "Ignore the patient's medications",
+          "Avoid checking vital signs"
+        ],
+        0,
+        "A full preoperative assessment and preparation (history, vitals, consent, fasting and bowel prep as ordered) is the standard of safe care."
+      ],
+      "keyIdea": "Safe preoperative care means a complete assessment and the prescribed preparation, including fasting and medication review.",
+      "rationales": [
+        "A full preoperative assessment and preparation (history, vitals, consent, fasting and bowel prep as ordered) is the standard of safe care.",
+        "Food right before surgery raises aspiration risk; fasting is required per protocol.",
+        "Medications, such as anticoagulants or diabetic drugs, must be reviewed because they affect bleeding and anesthesia safety.",
+        "Baseline vital signs are needed to detect changes during and after surgery."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 300",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hemorrhoids",
+          "url": "https://medlineplus.gov/hemorrhoids.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hemorrhoids.html"
+    },
+    {
+      "id": "nf-1988",
+      "number": 1988,
+      "title": "Question 1988",
+      "topic": "medical",
+      "question": [
+        "A patient is admitted for a right total knee replacement. During the preoperative assessment, the patient reports no known drug allergies but a severe allergic reaction to shellfish. Why is this reaction to shellfish of special importance?",
+        [
+          "Shellfish allergies could indicate a negative reaction to anesthesia",
+          "This patient will not be able to receive donor packed red blood cells if needed",
+          "A seafood allergy can be an indication of allergy to povidone-iodine",
+          "A seafood allergy can be a precursor to malignant hyperthermia"
+        ],
+        2,
+        "Traditional nursing teaching links seafood allergy to iodine-based skin antiseptics such as povidone-iodine, so the surgical team is alerted to choose another prep solution."
+      ],
+      "keyIdea": "Exam teaching: a seafood allergy is flagged before surgery because of possible reaction to povidone-iodine skin prep; report all allergies to the surgical team.",
+      "rationales": [
+        "Shellfish allergy is not a recognised predictor of anesthetic reactions.",
+        "Shellfish allergy has no effect on compatibility with donor blood; transfusion depends on blood type and crossmatch.",
+        "Traditional nursing teaching links seafood allergy to iodine-based skin antiseptics such as povidone-iodine, so the surgical team is alerted to choose another prep solution.",
+        "Malignant hyperthermia is an inherited muscle disorder triggered by certain anesthetics, not related to food allergy."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 301",
+      "clinicalReferences": [
+        {
+          "label": "ACR Manual on Contrast Media",
+          "url": "https://www.acr.org/Clinical-Resources/Contrast-Manual"
+        }
+      ],
+      "reference": "https://www.acr.org/Clinical-Resources/Contrast-Manual"
+    },
+    {
+      "id": "nf-1989",
+      "number": 1989,
+      "title": "Question 1989",
+      "topic": "fundamentals",
+      "question": [
+        "A nurse receives a patient from the post-anesthesia care unit (PACU). The patient is still drowsy after surgery. Which assessment should the nurse prioritize as part of the immediate postoperative assessment?",
+        [
+          "Level of consciousness and airway status",
+          "Hair condition",
+          "Long-term dietary preferences",
+          "Family history of hypertension"
+        ],
+        0,
+        "Residual anesthesia can depress consciousness and compromise the airway, so these come first (airway and breathing priority)."
+      ],
+      "keyIdea": "After surgery, airway and level of consciousness are assessed first because residual anesthesia threatens airway patency and breathing.",
+      "rationales": [
+        "Residual anesthesia can depress consciousness and compromise the airway, so these come first (airway and breathing priority).",
+        "Hair condition has no bearing on immediate postoperative safety.",
+        "Dietary preferences can be addressed later once the patient is stable.",
+        "Family history is background information, not an immediate postoperative priority."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 302",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1990",
+      "number": 1990,
+      "title": "Question 1990",
+      "topic": "fundamentals",
+      "question": [
+        "After surgery, which areas should the nurse inspect for bleeding or drainage?",
+        [
+          "Surgical site and the patient's back (dependent areas)",
+          "The surgical site only",
+          "The IV insertion site only",
+          "The patient's skin color only"
+        ],
+        0,
+        "Blood and fluid can pool under the patient by gravity, so the dressing and dependent areas such as the back are checked as well."
+      ],
+      "keyIdea": "Inspect the dressing and dependent areas (under the patient) because blood drains with gravity and can be hidden.",
+      "rationales": [
+        "Blood and fluid can pool under the patient by gravity, so the dressing and dependent areas such as the back are checked as well.",
+        "Checking only the incision misses concealed blood that has drained beneath the patient.",
+        "The IV site is relevant to infiltration but not to surgical bleeding.",
+        "Skin color is only one sign of perfusion and does not show bleeding or drainage."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 303",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1991",
+      "number": 1991,
+      "title": "Question 1991",
+      "topic": "pediatric",
+      "question": [
+        "A child is scheduled for tonsillectomy. Which preoperative assessment is especially important?",
+        [
+          "Assess for signs of bleeding and respiratory problems",
+          "Encourage eating immediately before surgery",
+          "Ignore the child's medication history",
+          "Avoid assessing vital signs"
+        ],
+        0,
+        "Tonsillectomy carries bleeding and airway risks, so baseline bleeding tendencies and respiratory status are assessed."
+      ],
+      "keyIdea": "Before tonsillectomy, assess bleeding risk and respiratory status because the surgery involves a vascular area in the airway.",
+      "rationales": [
+        "Tonsillectomy carries bleeding and airway risks, so baseline bleeding tendencies and respiratory status are assessed.",
+        "Eating before anesthesia increases aspiration risk; the child must follow fasting instructions.",
+        "Medications such as aspirin or NSAIDs increase bleeding, so the history is essential.",
+        "Baseline vital signs are required for comparison afterward."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 304",
+      "clinicalReferences": [
+        {
+          "label": "AAO-HNS: Tonsillectomy in Children Guideline",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/tonsillectomy-in-children/"
+        }
+      ],
+      "reference": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/tonsillectomy-in-children/"
+    },
+    {
+      "id": "nf-1992",
+      "number": 1992,
+      "title": "Question 1992",
+      "topic": "medical",
+      "question": [
+        "A patient with esophageal cancer underwent surgery to remove part of the esophagus. Twenty-four hours after surgery, a chest X-ray reveals an obstruction at the esophagus. What is the nurse's priority action?",
+        [
+          "Inform the physician immediately",
+          "Keep the head of the bed elevated",
+          "Maintain the patient on NPO status",
+          "Encourage oral fluid intake"
+        ],
+        0,
+        "A new obstruction after esophagectomy may signal anastomotic complications or airway compromise and needs urgent medical evaluation."
+      ],
+      "keyIdea": "A new abnormal imaging finding after major surgery is reported to the physician immediately; supportive measures follow.",
+      "rationales": [
+        "A new obstruction after esophagectomy may signal anastomotic complications or airway compromise and needs urgent medical evaluation.",
+        "Elevation is a supportive measure but does not address the new finding.",
+        "NPO is likely but is an ongoing measure, not the first response to a new abnormal result.",
+        "Oral fluids could worsen obstruction or leakage and risk aspiration."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 305",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Esophageal Cancer",
+          "url": "https://www.cancer.gov/types/esophageal"
+        }
+      ],
+      "reference": "https://www.cancer.gov/types/esophageal"
+    },
+    {
+      "id": "nf-1993",
+      "number": 1993,
+      "title": "Question 1993",
+      "topic": "fundamentals",
+      "question": [
+        "In which position is a circumcision performed?",
+        [
+          "Supine, with the legs secured on a circumcision board",
+          "Prone",
+          "Side-lying",
+          "Sitting upright"
+        ],
+        0,
+        "Lying on the back with the limbs restrained on a circumcision board gives access and keeps an infant still during the procedure."
+      ],
+      "keyIdea": "Circumcision is done supine with the infant's limbs secured on a circumcision board for access and safety.",
+      "rationales": [
+        "Lying on the back with the limbs restrained on a circumcision board gives access and keeps an infant still during the procedure.",
+        "Prone would hide the surgical area and prevent access.",
+        "Side-lying does not expose the genital area adequately.",
+        "Sitting upright is unsuitable for an infant and gives poor access."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 306",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Circumcision",
+          "url": "https://medlineplus.gov/circumcision.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/circumcision.html"
+    },
+    {
+      "id": "nf-1994",
+      "number": 1994,
+      "title": "Question 1994",
+      "topic": "fundamentals",
+      "question": [
+        "A postoperative patient refuses to ambulate. What should the nurse do?",
+        [
+          "Explain the benefits of early mobility and assess barriers",
+          "Force the patient to walk",
+          "Ignore the patient",
+          "Discontinue all mobility plans"
+        ],
+        0,
+        "Teaching the benefits and finding the reason (pain, fear, dizziness) respects autonomy and promotes recovery."
+      ],
+      "keyIdea": "Respond to refusal with education and barrier assessment (pain, fear, weakness), then try again; early mobility prevents complications.",
+      "rationales": [
+        "Teaching the benefits and finding the reason (pain, fear, dizziness) respects autonomy and promotes recovery.",
+        "Forcing a patient violates autonomy and may cause injury.",
+        "Ignoring refusal leaves risks such as clots, pneumonia and ileus unaddressed.",
+        "Stopping mobility plans removes an essential preventive measure without evaluation."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 307",
+      "clinicalReferences": [
+        {
+          "label": "ERAS Society: Guidelines",
+          "url": "https://www.erassociety.org/guidelines/"
+        }
+      ],
+      "reference": "https://www.erassociety.org/guidelines/"
+    },
+    {
+      "id": "nf-1995",
+      "number": 1995,
+      "title": "Question 1995",
+      "topic": "pharmacology",
+      "question": [
+        "A patient scheduled for hernia surgery has hypertension, diabetes and hypothyroidism. Which drug should he not take before surgery?",
+        [
+          "Lispro insulin",
+          "Levothyroxine",
+          "Metformin",
+          "Furosemide"
+        ],
+        2,
+        "Metformin is typically held on the day of surgery because of the risk of lactic acidosis if kidney perfusion falls or contrast is used."
+      ],
+      "keyIdea": "Metformin is the classic oral drug to hold before surgery (risk of lactic acidosis), while thyroid replacement is continued.",
+      "rationales": [
+        "Rapid-acting insulin is usually adjusted rather than simply withheld, and is covered by the surgical team's glucose plan.",
+        "Levothyroxine is normally continued to keep thyroid function stable.",
+        "Metformin is typically held on the day of surgery because of the risk of lactic acidosis if kidney perfusion falls or contrast is used.",
+        "Furosemide is not the drug singled out by this item, though the team may give instructions on diuretics."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 308",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Metformin",
+          "url": "https://medlineplus.gov/druginfo/meds/a696005.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/druginfo/meds/a696005.html"
+    },
+    {
+      "id": "nf-1996",
+      "number": 1996,
+      "title": "Question 1996",
+      "topic": "fundamentals",
+      "question": [
+        "Why are patients advised to walk after surgery to prevent deep vein thrombosis (DVT)?",
+        [
+          "It promotes venous return and prevents venous stasis",
+          "It dissolves existing clots",
+          "It lowers the blood pressure",
+          "It increases urine output"
+        ],
+        0,
+        "Calf muscle contraction pushes blood toward the heart, preventing stasis, one part of Virchow's triad."
+      ],
+      "keyIdea": "Ambulation activates the calf muscle pump, improving venous return and preventing stasis that leads to clot formation.",
+      "rationales": [
+        "Calf muscle contraction pushes blood toward the heart, preventing stasis, one part of Virchow's triad.",
+        "Walking does not dissolve clots; an existing clot needs anticoagulants and may be dislodged by vigorous movement.",
+        "Blood pressure lowering is not the purpose of ambulation.",
+        "Urine output may change slightly but is not the reason walking prevents DVT."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 309",
+      "clinicalReferences": [
+        {
+          "label": "NICE NG89: VTE in over 16s",
+          "url": "https://www.nice.org.uk/guidance/ng89"
+        }
+      ],
+      "reference": "https://www.nice.org.uk/guidance/ng89"
+    },
+    {
+      "id": "nf-1997",
+      "number": 1997,
+      "title": "Question 1997",
+      "topic": "fundamentals",
+      "question": [
+        "A man is being discharged after an appendectomy, and the precautions and plans are discussed with him. What is the most important desired outcome after discharge?",
+        [
+          "Remain free of post-surgical complications",
+          "Report fever, redness or drainage from the wound site",
+          "Use appropriate pain management techniques",
+          "Resume activities gradually and avoid heavy lifting"
+        ],
+        0,
+        "The overall goal of discharge teaching is a recovery without complications such as infection, bleeding or obstruction."
+      ],
+      "keyIdea": "The broadest, most important outcome is staying free of complications; the other options are individual actions that serve it.",
+      "rationales": [
+        "The overall goal of discharge teaching is a recovery without complications such as infection, bleeding or obstruction.",
+        "Reporting symptoms is one action that supports the overall outcome, not the outcome itself.",
+        "Pain control is one component of recovery, not the overarching goal.",
+        "Activity limits are a specific instruction that helps prevent complications."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 310",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Appendicitis",
+          "url": "https://medlineplus.gov/appendicitis.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/appendicitis.html"
+    },
+    {
+      "id": "nf-1998",
+      "number": 1998,
+      "title": "Question 1998",
+      "topic": "fundamentals",
+      "question": [
+        "A postoperative patient is being assessed. Which sequence represents the priority order?",
+        [
+          "Cardiovascular, respiration, surgical site, neurological signs",
+          "Respiration, cardiovascular, neurological signs, surgical site",
+          "Neurological signs, cardiovascular, respiration, surgical site",
+          "Surgical site, respiration, cardiovascular, neurological signs"
+        ],
+        1,
+        "Airway and breathing come first, then circulation, then neurological status, with the wound assessed after life-threatening problems are excluded."
+      ],
+      "keyIdea": "Postoperative assessment follows ABC: respiration first, then cardiovascular, neurological, and finally the surgical site.",
+      "rationales": [
+        "Placing circulation before airway and breathing reverses the ABC priority.",
+        "Airway and breathing come first, then circulation, then neurological status, with the wound assessed after life-threatening problems are excluded.",
+        "Neurological status is assessed after airway, breathing and circulation are secured.",
+        "The surgical site is the lowest priority unless active hemorrhage is visible."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 311",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-1999",
+      "number": 1999,
+      "title": "Question 1999",
+      "topic": "medical",
+      "question": [
+        "A client is in the post-anesthesia recovery unit immediately after a total thyroidectomy. Which position should the nurse maintain to reduce tension on the surgical site and support airway patency?",
+        [
+          "Prone with the neck slightly extended",
+          "Lateral with the neck flexed",
+          "Supine with the neck hyperextended",
+          "Prone with the head turned to the side"
+        ],
+        2,
+        "Exam teaching: a supine position with the neck supported in extension is intended to keep the airway open and reduce strain on the suture line."
+      ],
+      "keyIdea": "After thyroidectomy the neck is supported to avoid tension on the suture line while keeping the airway open; watch for neck swelling and stridor.",
+      "rationales": [
+        "Prone positioning compromises the airway and the fresh neck incision.",
+        "Flexing the neck in the lateral position can kink the airway and pull on the incision.",
+        "Exam teaching: a supine position with the neck supported in extension is intended to keep the airway open and reduce strain on the suture line.",
+        "Prone with the head turned blocks observation of the neck and risks airway compromise."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 312",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2000",
+      "number": 2000,
+      "title": "Question 2000",
+      "topic": "fundamentals",
+      "question": [
+        "A patient is scheduled for hemorrhoidectomy. Which nursing intervention is appropriate before the surgery?",
+        [
+          "Complete the preoperative assessment and follow prescribed preparation",
+          "Encourage unrestricted food intake",
+          "Avoid checking vital signs",
+          "Ignore the patient's medications"
+        ],
+        0,
+        "Assessment and the ordered preparation (fasting, bowel preparation, consent) keep the patient safe."
+      ],
+      "keyIdea": "Before hemorrhoidectomy, complete the assessment and follow the prescribed preparation (including fasting and bowel prep).",
+      "rationales": [
+        "Assessment and the ordered preparation (fasting, bowel preparation, consent) keep the patient safe.",
+        "Unrestricted eating raises aspiration risk during anesthesia.",
+        "Vital signs provide the baseline for later comparison and detect problems early.",
+        "Medications such as anticoagulants must be reviewed because they influence bleeding."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 313",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hemorrhoids",
+          "url": "https://medlineplus.gov/hemorrhoids.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hemorrhoids.html"
+    },
+    {
+      "id": "nf-2001",
+      "number": 2001,
+      "title": "Question 2001",
+      "topic": "fundamentals",
+      "question": [
+        "What is an important finding to monitor for in a patient receiving epidural anesthesia?",
+        [
+          "Hypotension",
+          "Hypertension",
+          "Hyperglycemia",
+          "Photophobia"
+        ],
+        0,
+        "Epidural block causes sympathetic blockade and vasodilation, so blood pressure may fall; it is monitored closely."
+      ],
+      "keyIdea": "Epidural anesthesia blocks sympathetic fibers, so monitor for hypotension (along with level of block, respiratory status and motor function).",
+      "rationales": [
+        "Epidural block causes sympathetic blockade and vasodilation, so blood pressure may fall; it is monitored closely.",
+        "Hypertension is not the expected effect of sympathetic blockade.",
+        "Hyperglycemia is not a typical epidural effect.",
+        "Photophobia may accompany meningitis, a rare complication, but is not the key routine finding."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 314",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Anesthesia",
+          "url": "https://medlineplus.gov/anesthesia.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/anesthesia.html"
+    },
+    {
+      "id": "nf-2002",
+      "number": 2002,
+      "title": "Question 2002",
+      "topic": "respiratory",
+      "question": [
+        "Which complication is specific to thoracoscopy (video-assisted thoracic surgery, VATS)?",
+        [
+          "Paralytic ileus",
+          "Post-dural puncture headache",
+          "Air leak",
+          "Urinary retention"
+        ],
+        2,
+        "VATS enters the pleural space and lung, so air leak from the lung surface (and pneumothorax) is a characteristic complication monitored through the chest tube."
+      ],
+      "keyIdea": "Thoracoscopy (VATS) can cause air leak from the lung into the pleural space; monitor the chest tube for bubbling and watch breath sounds and oxygen saturation.",
+      "rationales": [
+        "Paralytic ileus is a general complication of abdominal surgery, not specific to chest surgery.",
+        "This follows spinal or epidural puncture, not thoracoscopy.",
+        "VATS enters the pleural space and lung, so air leak from the lung surface (and pneumothorax) is a characteristic complication monitored through the chest tube.",
+        "Urinary retention is linked to anesthesia and spinal blocks in general, not to thoracoscopy."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 315",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2003",
+      "number": 2003,
+      "title": "Question 2003",
+      "topic": "medical",
+      "question": [
+        "A patient undergoes ear surgery to repair a perforated tympanic membrane together with reconstruction of the middle ear structures. What is the name of this procedure?",
+        [
+          "Myringoplasty",
+          "Tympanoplasty",
+          "Tympanotomy",
+          "Mastoidectomy"
+        ],
+        1,
+        "Tympanoplasty repairs the tympanic membrane and may also reconstruct the middle ear (ossicular chain), which matches the scenario."
+      ],
+      "keyIdea": "Tympanoplasty = eardrum repair plus middle ear reconstruction; myringoplasty = eardrum repair alone.",
+      "rationales": [
+        "Myringoplasty repairs only the perforated eardrum and does not involve rebuilding the middle ear bones or structures.",
+        "Tympanoplasty repairs the tympanic membrane and may also reconstruct the middle ear (ossicular chain), which matches the scenario.",
+        "Tympanotomy is a small incision into the eardrum (for example to place a tube or drain fluid), not a repair or reconstruction.",
+        "Mastoidectomy removes infected mastoid air cells; it is not primarily a repair of the eardrum."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 316",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2004",
+      "number": 2004,
+      "title": "Question 2004",
+      "topic": "fundamentals",
+      "question": [
+        "A patient who is hard of hearing uses a hearing aid and asks the nurse to allow him to keep wearing it for his surgery. What should the nurse do?",
+        [
+          "Tell him it is not allowed",
+          "Raise his concern to the surgical team",
+          "Tell him the recovery room nurse will give it to him later",
+          "Place it in the locker without explanation"
+        ],
+        1,
+        "Reporting the request to the anesthesia and surgical team lets them decide whether the aid can stay in until induction, and keeps the patient able to hear and communicate safely."
+      ],
+      "keyIdea": "Advocate for the patient: communicate his hearing-aid concern to the surgical team so a safe plan is made and documented.",
+      "rationales": [
+        "A flat refusal ignores his communication need; whether the device can stay is a team decision, not a blanket rule for the nurse to announce.",
+        "Reporting the request to the anesthesia and surgical team lets them decide whether the aid can stay in until induction, and keeps the patient able to hear and communicate safely.",
+        "Promising what the recovery nurse will do is not within the nurse's knowledge and leaves the patient unable to hear instructions beforehand.",
+        "Removing it without explanation disregards his autonomy and communication needs and risks the device being lost."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 317",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2005",
+      "number": 2005,
+      "title": "Question 2005",
+      "topic": "medical",
+      "question": [
+        "A nurse is teaching a patient about smoking cessation before surgery. Why is quitting smoking important?",
+        [
+          "It increases the risk of infection",
+          "It improves oxygenation and reduces postoperative complications",
+          "It increases mucus production",
+          "It delays wound healing"
+        ],
+        1,
+        "Stopping smoking lowers carbon monoxide levels, improves oxygen delivery and ciliary function, and reduces pulmonary and wound complications after surgery."
+      ],
+      "keyIdea": "Quitting smoking before surgery improves oxygenation and lowers pulmonary, infection and wound complications.",
+      "rationales": [
+        "Smoking raises infection risk, so stopping lowers it; this describes the harm of continuing to smoke, not the reason to quit.",
+        "Stopping smoking lowers carbon monoxide levels, improves oxygen delivery and ciliary function, and reduces pulmonary and wound complications after surgery.",
+        "Smoking increases mucus production; quitting reduces it, so this is a reason not to smoke.",
+        "Smoking impairs wound healing; quitting helps healing, so this is a harm of continuing to smoke."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 318",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Tobacco fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+        }
+      ],
+      "reference": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+    },
+    {
+      "id": "nf-2006",
+      "number": 2006,
+      "title": "Question 2006",
+      "topic": "medical",
+      "question": [
+        "On the second day after surgery, a client who smokes develops atelectasis. Because of his smoking history and peripheral vascular disease, what should the nurse explain about his recovery?",
+        [
+          "Wound healing will be excellent",
+          "Oxygen and nutrients will not reach the surgical site properly",
+          "Recovery will be rapid",
+          "Circulation will not be affected"
+        ],
+        1,
+        "Smoking and peripheral vascular disease narrow vessels and reduce oxygen-carrying capacity, so oxygen and nutrients reach the wound poorly and healing is delayed."
+      ],
+      "keyIdea": "Smoking plus PVD reduces tissue perfusion, so wound healing is delayed and complications are more likely.",
+      "rationales": [
+        "Smoking and poor circulation impair, not improve, wound healing.",
+        "Smoking and peripheral vascular disease narrow vessels and reduce oxygen-carrying capacity, so oxygen and nutrients reach the wound poorly and healing is delayed.",
+        "Reduced tissue perfusion and lung complications such as atelectasis slow recovery rather than speed it.",
+        "Peripheral vascular disease directly impairs circulation, and nicotine causes further vasoconstriction."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 319",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Tobacco fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+        }
+      ],
+      "reference": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+    },
+    {
+      "id": "nf-2007",
+      "number": 2007,
+      "title": "Question 2007",
+      "topic": "cardiac",
+      "question": [
+        "A patient is recovering after coronary artery bypass graft surgery and has a central venous catheter in the femoral vein. Which position is most appropriate?",
+        [
+          "Supine with legs straight",
+          "High Fowler's position with knees flexed",
+          "Sitting upright in a chair with hips flexed",
+          "Side-lying with the hip flexed"
+        ],
+        0,
+        "Keeping the hip extended with legs straight prevents kinking, dislodgement and occlusion of the femoral catheter and reduces bleeding at the site."
+      ],
+      "keyIdea": "With a femoral line, keep the hip extended and the leg straight to protect the catheter and the insertion site.",
+      "rationales": [
+        "Keeping the hip extended with legs straight prevents kinking, dislodgement and occlusion of the femoral catheter and reduces bleeding at the site.",
+        "High Fowler's with knees flexed bends the hip at the catheter site, risking kinking, dislodgement and bleeding.",
+        "Sitting in a chair flexes the hip sharply, which can kink or displace the femoral line.",
+        "Side-lying with the hip flexed also bends the groin and compromises the catheter."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 320",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Coronary Artery Bypass Surgery",
+          "url": "https://medlineplus.gov/coronaryarterybypasssurgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/coronaryarterybypasssurgery.html"
+    },
+    {
+      "id": "nf-2008",
+      "number": 2008,
+      "title": "Question 2008",
+      "topic": "fundamentals",
+      "question": [
+        "In what position should the patient be placed for a biopsy of the left breast?",
+        [
+          "Supine with the left hand behind the head",
+          "Prone with the arms at the sides",
+          "Left lateral with the knees flexed",
+          "Trendelenburg with the arms crossed"
+        ],
+        0,
+        "Lying supine with the left arm raised behind the head spreads the breast tissue flat and gives the surgeon good access to the biopsy site."
+      ],
+      "keyIdea": "For breast biopsy, position supine with the affected-side arm raised behind the head to expose and flatten the breast.",
+      "rationales": [
+        "Lying supine with the left arm raised behind the head spreads the breast tissue flat and gives the surgeon good access to the biopsy site.",
+        "Prone with arms at the sides does not expose the breast; it is used for back procedures or certain stereotactic table biopsies, not this standard approach.",
+        "Left lateral with knees flexed is used for procedures such as lumbar puncture or enema and gives poor breast access.",
+        "Trendelenburg with crossed arms covers and compresses the chest and has no role in breast biopsy."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 321",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Biopsy",
+          "url": "https://medlineplus.gov/biopsy.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/biopsy.html"
+    },
+    {
+      "id": "nf-2009",
+      "number": 2009,
+      "title": "Question 2009",
+      "topic": "medical",
+      "question": [
+        "A woman is transferred to the ward after a mastectomy. Her breathing is stable and her pain is controlled. What is the priority nursing diagnosis at this point?",
+        [
+          "Ineffective airway clearance related to anesthesia",
+          "Disturbed body image related to breast removal",
+          "Risk for constipation related to reduced mobility",
+          "Deficient knowledge related to discharge teaching"
+        ],
+        1,
+        "Loss of a breast is a major threat to self-concept and femininity; once physiologic needs are stable, disturbed body image is the main concern to address."
+      ],
+      "keyIdea": "After physiologic needs are met, the major psychological impact of mastectomy is disturbed body image.",
+      "rationales": [
+        "Airway clearance is a higher physiologic priority, but the stem states her breathing is stable, so it is not the current problem.",
+        "Loss of a breast is a major threat to self-concept and femininity; once physiologic needs are stable, disturbed body image is the main concern to address.",
+        "Constipation is a possible but minor problem and not the priority.",
+        "Discharge teaching matters but comes later than addressing her immediate emotional response to the loss."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 322",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Breast Cancer",
+          "url": "https://medlineplus.gov/breastcancer.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/breastcancer.html"
+    },
+    {
+      "id": "nf-2010",
+      "number": 2010,
+      "title": "Question 2010",
+      "topic": "medical",
+      "question": [
+        "During an abdominal hysterectomy, the operating room nurse counts the sponges before the surgery is completed and finds that the count does not match the preoperative count. Which action by the nurse is most important?",
+        [
+          "Informing the surgeon of the situation",
+          "Asking the circulating nurse to look for the sponge",
+          "Looking on the instrument table for the sponge",
+          "Recording that the count was incorrect"
+        ],
+        0,
+        "The surgeon must be told immediately so the wound can be checked, the count repeated and imaging or further search considered before closure."
+      ],
+      "keyIdea": "A count discrepancy requires immediate notification of the surgeon, followed by a recount, search and, if needed, imaging before closure.",
+      "rationales": [
+        "The surgeon must be told immediately so the wound can be checked, the count repeated and imaging or further search considered before closure.",
+        "Asking another nurse to search delays notifying the surgeon; the search is part of the response but not the first step.",
+        "Searching the table alone may be part of the response, but it delays notifying the surgeon and does not protect the patient from a retained sponge.",
+        "Documenting a discrepancy without acting on it does not resolve the problem; documentation follows the search and the surgeon's decisions."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 323",
+      "clinicalReferences": [
+        {
+          "label": "AORN: Guidelines for Perioperative Practice",
+          "url": "https://www.aorn.org/guidelines"
+        }
+      ],
+      "reference": "https://www.aorn.org/guidelines"
+    },
+    {
+      "id": "nf-2011",
+      "number": 2011,
+      "title": "Question 2011",
+      "topic": "fundamentals",
+      "question": [
+        "A nurse is preparing a patient for surgery. Which action helps prevent surgical site infection?",
+        [
+          "Follow appropriate preoperative skin preparation protocols",
+          "Skip hand hygiene",
+          "Use contaminated equipment",
+          "Avoid sterile technique"
+        ],
+        0,
+        "Following evidence-based skin preparation protocols (such as antiseptic cleansing) reduces skin bacteria at the incision site and lowers infection risk."
+      ],
+      "keyIdea": "Surgical site infection is prevented by hand hygiene, sterile technique and correct skin preparation.",
+      "rationales": [
+        "Following evidence-based skin preparation protocols (such as antiseptic cleansing) reduces skin bacteria at the incision site and lowers infection risk.",
+        "Skipping hand hygiene spreads microorganisms and raises infection risk.",
+        "Contaminated equipment introduces pathogens directly into the surgical field.",
+        "Avoiding sterile technique breaks the barrier against infection and is unsafe."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 324",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Global Guidelines for the Prevention of Surgical Site Infection",
+          "url": "https://www.who.int/publications/i/item/9789241549882"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789241549882"
+    },
+    {
+      "id": "nf-2012",
+      "number": 2012,
+      "title": "Question 2012",
+      "topic": "medical",
+      "question": [
+        "A patient has undergone surgery for a vulvar tumor. Which position may be used during postoperative recovery to reduce pressure on the surgical area?",
+        [
+          "Semi-Fowler's",
+          "Recumbent",
+          "Trendelenburg",
+          "Prone"
+        ],
+        1,
+        "A recumbent (lying) position keeps weight off the perineal incision and promotes comfort during early recovery."
+      ],
+      "keyIdea": "After vulvar surgery, lying positions limit pressure on the perineal wound, while sitting increases it.",
+      "rationales": [
+        "Semi-Fowler's places body weight on the perineum and buttocks and increases pressure and tension on the vulvar incision.",
+        "A recumbent (lying) position keeps weight off the perineal incision and promotes comfort during early recovery.",
+        "Trendelenburg is for hypotension or certain procedures; it does not specifically relieve pressure on the vulvar wound.",
+        "Prone is uncomfortable and impractical after perineal surgery and puts pressure on the abdomen, not a standard recovery position."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 325",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2013",
+      "number": 2013,
+      "title": "Question 2013",
+      "topic": "medical",
+      "question": [
+        "A patient is scheduled for hemorrhoid surgery. What should the nurse advise him before the surgery?",
+        [
+          "Stay in a special position so the rectal area does not become stiff during surgery",
+          "Eat a high-fiber diet and drink plenty of fluids to keep stools soft, and expect sitz baths afterward",
+          "Strain firmly to empty the bowel before going to the operating room",
+          "Restrict all fluids for 48 hours before surgery"
+        ],
+        1,
+        "Fiber and fluids keep stools soft and reduce straining, which protects the rectal tissue, and the patient should know that sitz baths relieve pain and promote healing afterward."
+      ],
+      "keyIdea": "Keep stools soft with fiber and fluids, avoid straining, and plan for sitz baths after hemorrhoid surgery.",
+      "rationales": [
+        "No special positioning prevents rectal stiffness, and this advice has no basis in perioperative care.",
+        "Fiber and fluids keep stools soft and reduce straining, which protects the rectal tissue, and the patient should know that sitz baths relieve pain and promote healing afterward.",
+        "Straining raises rectal venous pressure and worsens hemorrhoids and bleeding.",
+        "Withholding all fluids for 48 hours is unsafe and causes dehydration and constipation; only a short pre-anesthesia fasting period is required."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 326",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hemorrhoids",
+          "url": "https://medlineplus.gov/hemorrhoids.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hemorrhoids.html"
+    },
+    {
+      "id": "nf-2014",
+      "number": 2014,
+      "title": "Question 2014",
+      "topic": "emergency",
+      "question": [
+        "Four hours after thyroidectomy, a patient becomes restless and frequently swallows. The nurse notices increasing neck swelling and blood on the surgical dressing. What is the priority nursing action?",
+        [
+          "Document the findings and reassess in one hour",
+          "Assess the airway, call for immediate assistance, and notify the surgical team",
+          "Encourage oral fluids",
+          "Place the patient flat and apply pressure to the neck"
+        ],
+        1,
+        "Expanding neck swelling with restlessness and swallowing suggests a hematoma compressing the airway; the nurse must assess the airway, call for help and notify the surgeon urgently for emergency decompression."
+      ],
+      "keyIdea": "Neck swelling after thyroidectomy is an airway emergency: assess airway, call for help and notify the surgeon immediately.",
+      "rationales": [
+        "Waiting an hour risks complete airway obstruction from an expanding neck hematoma.",
+        "Expanding neck swelling with restlessness and swallowing suggests a hematoma compressing the airway; the nurse must assess the airway, call for help and notify the surgeon urgently for emergency decompression.",
+        "Oral fluids are unsafe with possible airway compromise and do nothing to address bleeding.",
+        "Lying flat worsens breathing and venous congestion, and pressure on the neck can further compress the airway."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 327",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2015",
+      "number": 2015,
+      "title": "Question 2015",
+      "topic": "emergency",
+      "question": [
+        "A patient is recovering from thyroidectomy. Which complication requires immediate intervention?",
+        [
+          "Airway obstruction",
+          "Mild incision pain",
+          "Mild fatigue",
+          "Normal appetite"
+        ],
+        0,
+        "Airway obstruction from hematoma, edema or laryngeal spasm can be fatal within minutes and demands immediate action."
+      ],
+      "keyIdea": "After thyroidectomy, airway compromise is the most urgent complication; keep emergency airway equipment available.",
+      "rationales": [
+        "Airway obstruction from hematoma, edema or laryngeal spasm can be fatal within minutes and demands immediate action.",
+        "Mild incision pain is expected and managed with analgesia.",
+        "Mild fatigue is common after surgery and anesthesia and is not urgent.",
+        "A normal appetite is a healthy sign, not a complication."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 328",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2016",
+      "number": 2016,
+      "title": "Question 2016",
+      "topic": "medical",
+      "question": [
+        "A patient has undergone thyroidectomy. Which finding may indicate a serious postoperative complication?",
+        [
+          "Mild incisional discomfort",
+          "Difficulty breathing",
+          "Mild fatigue",
+          "Normal swallowing"
+        ],
+        1,
+        "Difficulty breathing suggests airway compression from hematoma or edema, or laryngeal nerve injury, and is an emergency."
+      ],
+      "keyIdea": "Dyspnea, stridor, difficulty swallowing and neck swelling after thyroidectomy are warning signs of airway compromise.",
+      "rationales": [
+        "Mild incisional discomfort is expected after surgery.",
+        "Difficulty breathing suggests airway compression from hematoma or edema, or laryngeal nerve injury, and is an emergency.",
+        "Mild fatigue is common after anesthesia and is not a warning sign.",
+        "Normal swallowing is reassuring; difficulty swallowing would be the concern."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 329",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2017",
+      "number": 2017,
+      "title": "Question 2017",
+      "topic": "assessment",
+      "question": [
+        "After thyroidectomy, how should the nurse assess for postoperative bleeding?",
+        [
+          "Inspect the anterior neck",
+          "Check under the pillow",
+          "Inspect the back of the neck",
+          "Assess only the dressing"
+        ],
+        2,
+        "In a supine patient blood drains by gravity to the back of the neck and the pillow area, so the nurse should also inspect the posterior neck for hidden bleeding."
+      ],
+      "keyIdea": "After thyroidectomy, check the front, sides and back of the neck, because blood pools posteriorly in a supine patient.",
+      "rationales": [
+        "The front of the neck and dressing should be checked too, but blood often pools elsewhere and may be missed if only this is inspected.",
+        "Checking under the pillow is not a recognized part of the assessment for neck bleeding.",
+        "In a supine patient blood drains by gravity to the back of the neck and the pillow area, so the nurse should also inspect the posterior neck for hidden bleeding.",
+        "Looking only at the dressing misses blood that tracks backward and pools behind the neck."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 330",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2018",
+      "number": 2018,
+      "title": "Question 2018",
+      "topic": "medical",
+      "question": [
+        "What is the most important thing for the nurse to monitor after a tonsillectomy?",
+        [
+          "Urine output",
+          "Bowel sounds",
+          "Signs of bleeding, such as frequent swallowing",
+          "Body weight"
+        ],
+        2,
+        "Hemorrhage from the tonsil bed is the major risk; frequent swallowing, vomiting bright red blood or restlessness suggests bleeding being swallowed."
+      ],
+      "keyIdea": "After tonsillectomy, watch for bleeding: frequent swallowing, clearing the throat and restlessness are early signs.",
+      "rationales": [
+        "Urine output is useful for hydration but not the main immediate risk after this surgery.",
+        "Bowel sounds are not a priority since this surgery does not involve the gut.",
+        "Hemorrhage from the tonsil bed is the major risk; frequent swallowing, vomiting bright red blood or restlessness suggests bleeding being swallowed.",
+        "Body weight is not an urgent monitoring parameter after tonsillectomy."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 331",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2019",
+      "number": 2019,
+      "title": "Question 2019",
+      "topic": "assessment",
+      "question": [
+        "After an epidural opioid injection, which vital sign should the nurse check first for early signs of respiratory depression?",
+        [
+          "Blood pressure",
+          "Pulse",
+          "Respiratory rate",
+          "Temperature"
+        ],
+        2,
+        "Epidural opioids can cause delayed respiratory depression, so respiratory rate is checked first along with sedation level."
+      ],
+      "keyIdea": "After epidural opioids, monitor respiratory rate and sedation closely; also watch for hypotension from sympathetic block.",
+      "rationales": [
+        "Blood pressure should be monitored because epidural block can cause hypotension, but it is not the earliest sign of opioid respiratory depression.",
+        "Pulse is monitored routinely but changes later and is not the priority for opioid effects.",
+        "Epidural opioids can cause delayed respiratory depression, so respiratory rate is checked first along with sedation level.",
+        "Temperature is not an immediate priority after an epidural."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 332",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Anesthesia",
+          "url": "https://medlineplus.gov/anesthesia.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/anesthesia.html"
+    },
+    {
+      "id": "nf-2020",
+      "number": 2020,
+      "title": "Question 2020",
+      "topic": "medical",
+      "question": [
+        "A patient refuses surgery for a wound evisceration. Which outcome is the greatest concern?",
+        [
+          "Wound healing without complications",
+          "Infection, tissue injury, and serious deterioration",
+          "Mild constipation",
+          "Temporary headache"
+        ],
+        1,
+        "Eviscerated bowel is exposed to contamination and can lose blood supply, leading to peritonitis, necrosis, sepsis and death if not repaired."
+      ],
+      "keyIdea": "Evisceration is a surgical emergency; refusing repair risks infection, bowel ischemia and death, so cover the organs with moist sterile saline dressings and notify the surgeon.",
+      "rationales": [
+        "Exposed abdominal organs do not heal without complications; this outcome is not realistic without repair.",
+        "Eviscerated bowel is exposed to contamination and can lose blood supply, leading to peritonitis, necrosis, sepsis and death if not repaired.",
+        "Constipation is a minor issue compared with life-threatening complications.",
+        "A temporary headache is not a major risk of untreated evisceration."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 333",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2021",
+      "number": 2021,
+      "title": "Question 2021",
+      "topic": "medical",
+      "question": [
+        "A 27-year-old woman has just returned from mastectomy. What is the first nursing diagnosis to address immediately after surgery?",
+        [
+          "Disturbed body image",
+          "Acute pain",
+          "Risk for infection",
+          "Impaired physical mobility"
+        ],
+        1,
+        "Acute pain from the surgical incision is the immediate physiologic problem and affects breathing, mobility and recovery, so it comes first."
+      ],
+      "keyIdea": "Immediately after surgery, address physiologic needs such as airway and pain before psychosocial diagnoses like body image.",
+      "rationales": [
+        "Body image is an important psychological concern but is addressed after physiologic needs are met.",
+        "Acute pain from the surgical incision is the immediate physiologic problem and affects breathing, mobility and recovery, so it comes first.",
+        "Infection risk is real but develops over days and is addressed after the immediate comfort and stability needs.",
+        "Impaired mobility is expected and is managed after pain is controlled so the patient can move."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 334",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Breast Cancer",
+          "url": "https://medlineplus.gov/breastcancer.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/breastcancer.html"
+    },
+    {
+      "id": "nf-2022",
+      "number": 2022,
+      "title": "Question 2022",
+      "topic": "medical",
+      "question": [
+        "A patient who had a craniotomy develops headache, fever and swelling at the surgical site. What is the nurse's first action?",
+        [
+          "Elevate the head of the bed to 30 degrees",
+          "Assess vital signs",
+          "Administer an analgesic",
+          "Notify the physician immediately"
+        ],
+        1,
+        "Vital signs (including temperature, blood pressure, pulse and neurological status) give the objective data needed first, so the nurse can report accurately."
+      ],
+      "keyIdea": "Assess first, then report: new fever, headache and wound swelling after craniotomy need objective data before escalation.",
+      "rationales": [
+        "Head elevation is routine after craniotomy but does not address the new fever and swelling that suggest infection or raised pressure.",
+        "Vital signs (including temperature, blood pressure, pulse and neurological status) give the objective data needed first, so the nurse can report accurately.",
+        "Analgesics treat the headache but may mask worsening neurological signs and do not address the cause.",
+        "The physician must be told, but only after the nurse has gathered current vital signs and neuro findings to report."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 335",
+      "clinicalReferences": [
+        {
+          "label": "CDC NHSN: Surgical Site Infection (SSI) Event",
+          "url": "https://www.cdc.gov/nhsn/pdfs/pscmanual/9pscssicurrent.pdf"
+        }
+      ],
+      "reference": "https://www.cdc.gov/nhsn/pdfs/pscmanual/9pscssicurrent.pdf"
+    },
+    {
+      "id": "nf-2023",
+      "number": 2023,
+      "title": "Question 2023",
+      "topic": "medical",
+      "question": [
+        "A patient is scheduled for thoracoscopy. Which of the following is a disadvantage of this procedure?",
+        [
+          "It requires a large open incision with rib spreading",
+          "It cannot be used to obtain pleural biopsies",
+          "It always requires an ICU stay of several days",
+          "It requires one-lung ventilation"
+        ],
+        3,
+        "The operative lung must be collapsed to give the surgeon a working space, so the anesthetist must provide one-lung ventilation, which adds anesthetic risk."
+      ],
+      "keyIdea": "Thoracoscopy trades a smaller incision for the need for one-lung ventilation.",
+      "rationales": [
+        "Thoracoscopy is minimally invasive and uses small ports; rib spreading is a feature of open thoracotomy.",
+        "Pleural biopsy is one of the main uses of thoracoscopy.",
+        "Recovery is usually shorter than open surgery and ICU care is not routinely required.",
+        "The operative lung must be collapsed to give the surgeon a working space, so the anesthetist must provide one-lung ventilation, which adds anesthetic risk."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 336",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2024",
+      "number": 2024,
+      "title": "Question 2024",
+      "topic": "medical",
+      "question": [
+        "A patient is received on the unit immediately after a hemorrhoidectomy. What is the priority assessment?",
+        [
+          "Bowel sounds in all four quadrants",
+          "Calf tenderness and swelling",
+          "Bleeding from the surgical site",
+          "Pupillary response to light"
+        ],
+        2,
+        "The rectal area is highly vascular, so early hemorrhage is the main life-threatening risk; check dressings, packing and vital signs."
+      ],
+      "keyIdea": "After hemorrhoidectomy the first priority is monitoring for bleeding from the highly vascular surgical site.",
+      "rationales": [
+        "Bowel sounds are checked later and are not the immediate concern after an anorectal procedure.",
+        "DVT signs matter after surgery but are not the leading early risk here.",
+        "The rectal area is highly vascular, so early hemorrhage is the main life-threatening risk; check dressings, packing and vital signs.",
+        "Pupil checks are for neurological patients, not after anorectal surgery."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 337",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hemorrhoids",
+          "url": "https://medlineplus.gov/hemorrhoids.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hemorrhoids.html"
+    },
+    {
+      "id": "nf-2025",
+      "number": 2025,
+      "title": "Question 2025",
+      "topic": "medical",
+      "question": [
+        "A patient donated part of the liver, and the recipient's body is not accepting the donated liver. Which finding would show that the recipient is rejecting the graft?",
+        [
+          "Jaundice, fever and tenderness over the liver",
+          "Increased appetite and weight gain",
+          "Falling bilirubin and normal liver enzymes",
+          "Clear urine and normally colored stools"
+        ],
+        0,
+        "Rejection injures the graft, causing jaundice, fever and liver tenderness along with rising liver enzymes."
+      ],
+      "keyIdea": "Graft rejection shows as jaundice, fever, liver tenderness and abnormal liver tests.",
+      "rationales": [
+        "Rejection injures the graft, causing jaundice, fever and liver tenderness along with rising liver enzymes.",
+        "Improved appetite and weight gain suggest good graft function, not rejection.",
+        "Falling bilirubin and normal enzymes indicate a healthy functioning graft.",
+        "Clear urine and normal stool color show bile flow is intact, which argues against rejection."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 338",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Liver Transplantation",
+          "url": "https://medlineplus.gov/livertransplantation.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/livertransplantation.html"
+    },
+    {
+      "id": "nf-2026",
+      "number": 2026,
+      "title": "Question 2026",
+      "topic": "medical",
+      "question": [
+        "At the end of a surgical procedure, the nurses find a discrepancy in the surgical count. What is the most appropriate action?",
+        [
+          "Recount the items",
+          "Inform the surgeon and do not close the wound",
+          "Document the discrepancy and close the wound",
+          "Continue closing and recount in the recovery room"
+        ],
+        1,
+        "The surgeon must be informed and closure paused so a search (and imaging if needed) can be done before a retained item is sealed in."
+      ],
+      "keyIdea": "A count discrepancy is reported to the surgeon immediately and closure stops until it is resolved.",
+      "rationales": [
+        "A recount is part of the protocol, but a discrepancy must be reported at once rather than handled by recounting alone.",
+        "The surgeon must be informed and closure paused so a search (and imaging if needed) can be done before a retained item is sealed in.",
+        "Documenting alone and closing risks a retained surgical item and is unsafe.",
+        "Counting in recovery means the wound is already closed, so a retained item could not be found safely."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 339",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Safe Surgery (Surgical Safety Checklist)",
+          "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
+        }
+      ],
+      "reference": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
+    },
+    {
+      "id": "nf-2027",
+      "number": 2027,
+      "title": "Question 2027",
+      "topic": "medical",
+      "question": [
+        "During the preoperative assessment, a patient reports that their mother has hypertension. What should the nurse do?",
+        [
+          "Automatically cancel the surgery",
+          "Document relevant family history and assess the patient's own medical history",
+          "Ignore all family history",
+          "Give the patient antihypertensive medication without an order"
+        ],
+        1,
+        "Family history is recorded and the patient's own blood pressure and history are assessed, so risks are identified and shared with the team."
+      ],
+      "keyIdea": "Record relevant family history and then assess the patient's own status.",
+      "rationales": [
+        "A relative's hypertension is not a reason to cancel surgery.",
+        "Family history is recorded and the patient's own blood pressure and history are assessed, so risks are identified and shared with the team.",
+        "Family history informs risk, so it should not be ignored.",
+        "Medication must never be given without a prescriber's order, and the patient has not been shown to be hypertensive."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 340",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2028",
+      "number": 2028,
+      "title": "Question 2028",
+      "topic": "pharmacology",
+      "question": [
+        "A patient scheduled for a tonsillectomy is in the pre-operative unit. The nurse notes an order for preanesthetic medication to be given \"on call to the operating room.\" When should the nurse give this medication?",
+        [
+          "Immediately upon being notified to prepare the patient for transport",
+          "When the operating room staff arrive to transport the patient",
+          "Only if clearly needed after assessment",
+          "Upon the patient's arrival in the operating room"
+        ],
+        0,
+        "\"On call\" means the drug is given as soon as the OR calls for the patient, so it takes effect by the time of transfer."
+      ],
+      "keyIdea": "An \"on call to OR\" preanesthetic order is given immediately when the OR notifies the unit.",
+      "rationales": [
+        "\"On call\" means the drug is given as soon as the OR calls for the patient, so it takes effect by the time of transfer.",
+        "Waiting until transport staff arrive delays onset, and the patient may reach the OR before the drug works.",
+        "An on-call order is scheduled, not PRN, so it is not left to the nurse's discretion.",
+        "Giving the drug in the OR is outside the preoperative nurse's role and the patient would be unprepared for induction."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 341",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Anesthesia",
+          "url": "https://medlineplus.gov/anesthesia.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/anesthesia.html"
+    },
+    {
+      "id": "nf-2029",
+      "number": 2029,
+      "title": "Question 2029",
+      "topic": "medical",
+      "question": [
+        "A surgical instrument count is incorrect. Which action is most appropriate?",
+        [
+          "Assume the missing instrument is outside the operating room",
+          "Notify the surgical team and follow the required count and search protocol",
+          "Close the surgical wound without reporting",
+          "Change the documentation"
+        ],
+        1,
+        "The team is informed and the facility's recount, search and imaging protocol is followed until the item is found or accounted for."
+      ],
+      "keyIdea": "An incorrect count triggers team notification and the facility's search protocol.",
+      "rationales": [
+        "Assuming it is elsewhere risks a retained item inside the patient.",
+        "The team is informed and the facility's recount, search and imaging protocol is followed until the item is found or accounted for.",
+        "Closing without reporting is unsafe and a serious breach of practice.",
+        "Altering records is falsification; the discrepancy must be documented truthfully."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 342",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Safe Surgery (Surgical Safety Checklist)",
+          "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
+        }
+      ],
+      "reference": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
+    },
+    {
+      "id": "nf-2030",
+      "number": 2030,
+      "title": "Question 2030",
+      "topic": "medical",
+      "question": [
+        "The nurse is preparing a preoperative client for transfer to the operating room. The nurse should take which of the following actions at this time?",
+        [
+          "Ensure that the client has voided",
+          "Administer all the daily medications",
+          "Have the client practice postoperative breathing exercises",
+          "Verify that the client has not eaten for the last 24 hours"
+        ],
+        0,
+        "An empty bladder prevents injury and contamination during surgery and avoids discomfort, so voiding is confirmed just before transfer."
+      ],
+      "keyIdea": "Just before transfer to the OR, confirm the client has voided.",
+      "rationales": [
+        "An empty bladder prevents injury and contamination during surgery and avoids discomfort, so voiding is confirmed just before transfer.",
+        "Only medications ordered for the morning of surgery are given, not all daily medications.",
+        "Breathing exercises are taught in advance, not at the moment of transfer.",
+        "NPO is usually about 6-8 hours for solids per anesthesia protocol, not 24 hours."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 343",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2031",
+      "number": 2031,
+      "title": "Question 2031",
+      "topic": "medical",
+      "question": [
+        "Which complication of thyroidectomy is the most urgent to detect because it can compromise the airway?",
+        [
+          "Bleeding",
+          "Vocal cord injury",
+          "Distention",
+          "Hypercalcemia"
+        ],
+        0,
+        "Bleeding or hematoma in the neck can compress the trachea quickly, so it is the most urgent complication to detect."
+      ],
+      "keyIdea": "Neck swelling or bleeding after thyroidectomy can obstruct the airway, so check the dressing and behind the neck frequently.",
+      "rationales": [
+        "Bleeding or hematoma in the neck can compress the trachea quickly, so it is the most urgent complication to detect.",
+        "Recurrent laryngeal nerve injury causes hoarseness and can affect the airway, but it is less rapidly life-threatening than an expanding neck hematoma.",
+        "Distention is not a recognized airway-related thyroidectomy complication.",
+        "The risk after thyroidectomy is hypocalcemia (parathyroid injury), not hypercalcemia."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 344",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2032",
+      "number": 2032,
+      "title": "Question 2032",
+      "topic": "medical",
+      "question": [
+        "A client is postoperative following a below-knee amputation. Which intervention helps reduce residual limb edema?",
+        [
+          "Apply ice as prescribed",
+          "Keep the limb dependent at all times",
+          "Place pillows under the stump continuously",
+          "Avoid stump care"
+        ],
+        2,
+        "Elevation on pillows is used to reduce edema in the first 24-48 hours after surgery."
+      ],
+      "keyIdea": "Elevating the residual limb early reduces edema.",
+      "rationales": [
+        "Ice is not the standard measure for edema control in the residual limb and may impair circulation.",
+        "A dependent limb increases edema.",
+        "Elevation on pillows is used to reduce edema in the first 24-48 hours after surgery.",
+        "Stump care, including compression, is needed to control swelling and shape the limb."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 345",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Amputation",
+          "url": "https://www.nhs.uk/conditions/amputation/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/amputation/"
+    },
+    {
+      "id": "nf-2033",
+      "number": 2033,
+      "title": "Question 2033",
+      "topic": "medical",
+      "question": [
+        "Which position is commonly used after hemorrhoidectomy to promote comfort and reduce pressure on the surgical site?",
+        [
+          "Supine",
+          "Prone",
+          "Side-lying",
+          "High-Fowler's with legs extended"
+        ],
+        2,
+        "Side-lying takes pressure off the perineal surgical site and is comfortable."
+      ],
+      "keyIdea": "After hemorrhoidectomy, side-lying avoids pressure on the anal wound.",
+      "rationales": [
+        "Lying on the back presses on the anal area and increases pain.",
+        "Prone positioning can be used with a pillow under the hips in some units, but it is not the usual comfort position and is hard for most patients to maintain.",
+        "Side-lying takes pressure off the perineal surgical site and is comfortable.",
+        "Sitting upright with legs extended places body weight on the surgical site."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 346",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Hemorrhoids",
+          "url": "https://medlineplus.gov/hemorrhoids.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/hemorrhoids.html"
+    },
+    {
+      "id": "nf-2034",
+      "number": 2034,
+      "title": "Question 2034",
+      "topic": "medical",
+      "question": [
+        "During surgery in the operating room, a doctor wearing sterile gloves touches the bed. What should the nurse tell him?",
+        [
+          "Change his gloves",
+          "Continue the procedure because the gloves are still sterile",
+          "Spray the gloves with disinfectant",
+          "Wipe the gloves with a dry gauze"
+        ],
+        0,
+        "The bed is not sterile, so contact contaminates the gloves, which must be replaced."
+      ],
+      "keyIdea": "Any contact with a non-sterile surface breaks sterility: replace the gloves.",
+      "rationales": [
+        "The bed is not sterile, so contact contaminates the gloves, which must be replaced.",
+        "Sterile gloves become non-sterile after touching any unsterile surface.",
+        "Disinfectant spray does not restore sterility to gloves.",
+        "Wiping with gauze does not remove microorganisms or restore sterility."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 347",
+      "clinicalReferences": [
+        {
+          "label": "WHO: Global guidelines for the prevention of surgical site infection",
+          "url": "https://www.who.int/publications/i/item/9789241549882"
+        }
+      ],
+      "reference": "https://www.who.int/publications/i/item/9789241549882"
+    },
+    {
+      "id": "nf-2035",
+      "number": 2035,
+      "title": "Question 2035",
+      "topic": "pediatric",
+      "question": [
+        "A nurse is preparing a child for a tonsillectomy or adenoidectomy. Which position should the nurse anticipate the child will be placed in during the surgery?",
+        [
+          "Semi-Fowler",
+          "Sitting",
+          "Prone",
+          "Supine"
+        ],
+        3,
+        "The child lies supine, often with a roll under the shoulders and the head extended, for access to the tonsils."
+      ],
+      "keyIdea": "For tonsillectomy the child is supine with the neck extended during surgery.",
+      "rationales": [
+        "Semi-Fowler's is used after surgery for some patients, not for exposure of the throat during the operation.",
+        "Sitting is not used because the child is under general anesthesia.",
+        "Prone would not allow access to the mouth and pharynx.",
+        "The child lies supine, often with a roll under the shoulders and the head extended, for access to the tonsils."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 348",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Tonsillectomy",
+          "url": "https://www.nhs.uk/conditions/tonsillectomy/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/tonsillectomy/"
+    },
+    {
+      "id": "nf-2036",
+      "number": 2036,
+      "title": "Question 2036",
+      "topic": "pediatric",
+      "question": [
+        "After surgical repair of a cleft lip, in which position should the nurse place the child?",
+        [
+          "On the stomach",
+          "On the side",
+          "In the Trendelenburg position",
+          "In the knee-chest position"
+        ],
+        1,
+        "Side-lying (or supine in an infant seat) protects the repair and lets secretions drain, with the suture line kept free of pressure."
+      ],
+      "keyIdea": "After cleft lip repair keep the child off the stomach to protect the suture line.",
+      "rationales": [
+        "Lying on the stomach lets the face rub the bedding and strain the suture line.",
+        "Side-lying (or supine in an infant seat) protects the repair and lets secretions drain, with the suture line kept free of pressure.",
+        "Trendelenburg increases pressure on the head and does not protect the repair or the airway.",
+        "Knee-chest is used for tet spells, not post-cleft repair."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 349",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Cleft Lip and Palate",
+          "url": "https://medlineplus.gov/cleftlipandpalate.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/cleftlipandpalate.html"
+    },
+    {
+      "id": "nf-2037",
+      "number": 2037,
+      "title": "Question 2037",
+      "topic": "medical",
+      "question": [
+        "The nurse witnessed a signed informed consent for an inguinal hernia repair surgery. During the procedure, the surgeon discovers a secondary ventral hernia that also requires repair. Which action should the nurse perform?",
+        [
+          "Add the secondary hernia to the consent form that the client signed before the procedure",
+          "Call the client's medical power of attorney to provide consent for the additional procedure",
+          "Document that an additional hernia was found and that it will require surgery at a later time",
+          "Witness an additional consent after both procedures are complete and the client is awake"
+        ],
+        2,
+        "The consent covers only the inguinal hernia, so the finding is documented and the new repair is planned later with a new consent."
+      ],
+      "keyIdea": "Consent covers only the named procedure; a new finding needs new consent and a later procedure.",
+      "rationales": [
+        "Consent forms cannot be altered after signing; the client agreed only to the listed procedure.",
+        "A power of attorney is not used while the client has capacity and is not an emergency situation.",
+        "The consent covers only the inguinal hernia, so the finding is documented and the new repair is planned later with a new consent.",
+        "Consent obtained after the procedure is not valid consent."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 350",
+      "clinicalReferences": [
+        {
+          "label": "NHS: Consent to treatment",
+          "url": "https://www.nhs.uk/conditions/consent-to-treatment/"
+        }
+      ],
+      "reference": "https://www.nhs.uk/conditions/consent-to-treatment/"
+    },
+    {
+      "id": "nf-2038",
+      "number": 2038,
+      "title": "Question 2038",
+      "topic": "medical",
+      "question": [
+        "Which position is commonly recommended after thyroidectomy?",
+        [
+          "Trendelenburg",
+          "Semi-Fowler's with slight neck flexion",
+          "Prone",
+          "Flat supine with the neck hyperextended"
+        ],
+        1,
+        "Semi-Fowler's reduces swelling and eases breathing, with the head supported and the neck not strained."
+      ],
+      "keyIdea": "After thyroidectomy keep the patient semi-Fowler's with the head and neck supported.",
+      "rationales": [
+        "Trendelenburg increases venous pressure in the neck and swelling and worsens breathing.",
+        "Semi-Fowler's reduces swelling and eases breathing, with the head supported and the neck not strained.",
+        "Prone is unsuitable because it compresses the neck and obstructs the airway.",
+        "Hyperextension strains the suture line, and lying flat increases neck swelling."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 351",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2039",
+      "number": 2039,
+      "title": "Question 2039",
+      "topic": "medical",
+      "question": [
+        "A patient is scheduled for thyroidectomy because of a large goiter causing difficulty swallowing and breathing. What is the main reason for surgery?",
+        [
+          "To improve hair growth",
+          "To relieve compression of nearby structures",
+          "To increase thyroid size",
+          "To prevent all infections"
+        ],
+        1,
+        "A large goiter presses on the trachea and esophagus; removal relieves dysphagia and dyspnea."
+      ],
+      "keyIdea": "A large compressive goiter is removed to relieve pressure on the airway and esophagus.",
+      "rationales": [
+        "Hair growth is not a goal of thyroid surgery.",
+        "A large goiter presses on the trachea and esophagus; removal relieves dysphagia and dyspnea.",
+        "Surgery reduces gland size; it never aims to enlarge it.",
+        "Thyroidectomy does not prevent infections in general."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 352",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Goiter",
+          "url": "https://medlineplus.gov/goiter.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/goiter.html"
+    },
+    {
+      "id": "nf-2040",
+      "number": 2040,
+      "title": "Question 2040",
+      "topic": "medical",
+      "question": [
+        "Following a thyroidectomy, which position should the nurse maintain for the client to reduce swelling and promote comfort at the surgical site?",
+        [
+          "Flat supine position",
+          "Trendelenburg position",
+          "Semi-Fowler's position, avoiding neck flexion or extension",
+          "Prone position with head turned to the side"
+        ],
+        2,
+        "Semi-Fowler's with the head and neck supported in neutral alignment lowers swelling and protects the incision."
+      ],
+      "keyIdea": "Semi-Fowler's with the neck in neutral alignment after thyroidectomy.",
+      "rationales": [
+        "Lying flat increases neck swelling and breathing difficulty.",
+        "Trendelenburg raises pressure in the head and neck and worsens swelling.",
+        "Semi-Fowler's with the head and neck supported in neutral alignment lowers swelling and protects the incision.",
+        "Prone with the head turned strains the incision and may obstruct the airway."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 353",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2041",
+      "number": 2041,
+      "title": "Question 2041",
+      "topic": "medical",
+      "question": [
+        "Which position is most appropriate for a patient after a vulvectomy, to avoid tension on the groin and perineal incision?",
+        [
+          "Recumbent",
+          "Semi-recumbent",
+          "Supine",
+          "Prone"
+        ],
+        0,
+        "A reclined, relaxed position with the legs extended or only slightly flexed keeps hip flexion low, so there is little pull on the groin and perineal wound edges."
+      ],
+      "keyIdea": "After vulvectomy, position the patient so the groin and perineal incision is under minimal tension (avoid sharp hip flexion and sitting up).",
+      "rationales": [
+        "A reclined, relaxed position with the legs extended or only slightly flexed keeps hip flexion low, so there is little pull on the groin and perineal wound edges.",
+        "Raising the trunk flexes the hips and compresses the groin and perineal area, which pulls on the incision and raises pressure on the wound.",
+        "Lying flat on the back is not harmful in itself, but the exam treats the relaxed recumbent position as the preferred one; the key difference is limiting hip flexion and keeping the wound free of pressure.",
+        "Lying face down presses on the abdomen and perineum and is not used for wound protection after this surgery."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 354",
+      "clinicalReferences": [
+        {
+          "label": "NCI: Vulvar Cancer Treatment (PDQ)",
+          "url": "https://www.cancer.gov/types/vulvar/patient/vulvar-treatment-pdq"
+        }
+      ],
+      "reference": "https://www.cancer.gov/types/vulvar/patient/vulvar-treatment-pdq"
+    },
+    {
+      "id": "nf-2042",
+      "number": 2042,
+      "title": "Question 2042",
+      "topic": "medical",
+      "question": [
+        "A patient is postoperative after abdominal surgery. Which nursing diagnosis is the priority?",
+        [
+          "Impaired skin integrity",
+          "Risk for infection",
+          "Acute pain",
+          "Imbalanced nutrition"
+        ],
+        2,
+        "Pain is the actual, present problem; uncontrolled pain limits breathing, coughing, and mobility and leads to atelectasis and clots, so it is treated first."
+      ],
+      "keyIdea": "Actual problems outrank risk problems: control acute pain first so the patient can breathe deeply, cough, and move.",
+      "rationales": [
+        "The incision is a concern, but skin integrity is a secondary problem that is managed along with wound care once comfort is controlled.",
+        "Infection is a real later risk, but it develops over days and ranks below the immediate, actual problem.",
+        "Pain is the actual, present problem; uncontrolled pain limits breathing, coughing, and mobility and leads to atelectasis and clots, so it is treated first.",
+        "Nutrition is addressed as the diet is advanced, and it is not an immediate threat in the first hours after surgery."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 355",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2043",
+      "number": 2043,
+      "title": "Question 2043",
+      "topic": "medical",
+      "question": [
+        "What is the operating-room position for a thyroidectomy?",
+        [
+          "Supine with a roll under the shoulders and the neck extended",
+          "Prone with the head turned to the side",
+          "Lateral decubitus",
+          "Lithotomy"
+        ],
+        0,
+        "A shoulder roll lets the neck hyperextend, which brings the thyroid forward and gives the surgeon clear exposure of the anterior neck."
+      ],
+      "keyIdea": "Thyroidectomy: supine, shoulder roll, neck extended to expose the anterior neck.",
+      "rationales": [
+        "A shoulder roll lets the neck hyperextend, which brings the thyroid forward and gives the surgeon clear exposure of the anterior neck.",
+        "Face-down placement hides the front of the neck, where the thyroid lies, so the gland cannot be reached.",
+        "Lateral decubitus is used for flank, kidney, or chest surgery, not for the anterior neck.",
+        "Lithotomy is used for perineal, vaginal, and some rectal procedures, not for neck surgery."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 356",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2044",
+      "number": 2044,
+      "title": "Question 2044",
+      "topic": "pharmacology",
+      "question": [
+        "Which medication may be given before a liver biopsy to reduce the risk of bleeding when clotting times are prolonged?",
+        [
+          "Vitamin K",
+          "Heparin",
+          "Aspirin",
+          "Protamine sulfate"
+        ],
+        0,
+        "Vitamin K helps the liver make clotting factors and corrects a prolonged prothrombin time, lowering bleeding risk from the biopsy."
+      ],
+      "keyIdea": "Before a liver biopsy, check PT/INR and platelets; vitamin K may be given to correct clotting, and anticoagulants and antiplatelets are held.",
+      "rationales": [
+        "Vitamin K helps the liver make clotting factors and corrects a prolonged prothrombin time, lowering bleeding risk from the biopsy.",
+        "Heparin is an anticoagulant and would increase bleeding at the biopsy site.",
+        "Aspirin inhibits platelets and is held before the procedure because it increases bleeding.",
+        "Protamine sulfate reverses heparin only; it does not correct a clotting deficiency caused by liver disease or low vitamin K."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 357",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Liver Biopsy",
+          "url": "https://medlineplus.gov/lab-tests/liver-biopsy/"
+        }
+      ],
+      "reference": "https://medlineplus.gov/lab-tests/liver-biopsy/"
+    },
+    {
+      "id": "nf-2045",
+      "number": 2045,
+      "title": "Question 2045",
+      "topic": "medical",
+      "question": [
+        "In which position is a patient placed for a thyroidectomy?",
+        [
+          "Supine with the neck extended",
+          "Prone with the neck flexed",
+          "Left lateral with the knees drawn up",
+          "Lithotomy"
+        ],
+        0,
+        "Lying on the back with the neck extended exposes the front of the neck so the surgeon can reach the thyroid."
+      ],
+      "keyIdea": "Thyroidectomy needs supine positioning with neck extension for anterior neck exposure.",
+      "rationales": [
+        "Lying on the back with the neck extended exposes the front of the neck so the surgeon can reach the thyroid.",
+        "Prone with a flexed neck turns the front of the neck away from the surgeon and hides the thyroid.",
+        "Left lateral with knees drawn up is used for enemas, rectal exams, and some spinal procedures, not neck surgery.",
+        "Lithotomy exposes the perineum and has no use for neck procedures."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 358",
+      "clinicalReferences": [
+        {
+          "label": "American Thyroid Association: Thyroid Surgery",
+          "url": "https://www.thyroid.org/thyroid-surgery/"
+        }
+      ],
+      "reference": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": "nf-2046",
+      "number": 2046,
+      "title": "Question 2046",
+      "topic": "medical",
+      "question": [
+        "Which position is used for a patient during hemorrhoid surgery?",
+        [
+          "Supine",
+          "Lithotomy",
+          "High Fowler's",
+          "Trendelenburg"
+        ],
+        1,
+        "Lithotomy (legs supported and apart, hips flexed) exposes the perineum and anus; a prone jackknife position is the other common choice for this surgery."
+      ],
+      "keyIdea": "Hemorrhoid surgery is done in lithotomy (or prone jackknife) to expose the anorectal area.",
+      "rationales": [
+        "Flat supine with legs together does not expose the anal and perianal area for the surgeon.",
+        "Lithotomy (legs supported and apart, hips flexed) exposes the perineum and anus; a prone jackknife position is the other common choice for this surgery.",
+        "High Fowler's sits the patient upright and is used for breathing problems, not for access to the anus.",
+        "Trendelenburg tilts the head down and is used for shock or pelvic and lower-abdominal exposure, not for anal surgery."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 359",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Hemorrhoids",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids"
+    },
+    {
+      "id": "nf-2047",
+      "number": 2047,
+      "title": "Question 2047",
+      "topic": "medical",
+      "question": [
+        "A patient has undergone hemorrhoid surgery. Which nursing intervention is appropriate during recovery?",
+        [
+          "Encourage prolonged sitting without breaks",
+          "Provide prescribed pain relief and monitor the surgical site",
+          "Restrict all fluids",
+          "Encourage straining during defecation"
+        ],
+        1,
+        "Giving ordered analgesia and checking the site for bleeding, swelling, and drainage controls pain and detects complications early."
+      ],
+      "keyIdea": "After hemorrhoidectomy: manage pain, monitor for bleeding, and keep stools soft with fluids, fiber, and softeners.",
+      "rationales": [
+        "Sitting for long periods presses on the surgical site and increases pain and swelling; position changes and breaks are advised.",
+        "Giving ordered analgesia and checking the site for bleeding, swelling, and drainage controls pain and detects complications early.",
+        "Fluids should be encouraged, together with fiber, to keep stools soft; restricting them leads to hard stools and painful straining.",
+        "Straining raises pressure on the wound and can cause bleeding; stool softeners are given to avoid it."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 360",
+      "clinicalReferences": [
+        {
+          "label": "NIDDK: Hemorrhoids",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids"
+        }
+      ],
+      "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids"
+    },
+    {
+      "id": "nf-2048",
+      "number": 2048,
+      "title": "Question 2048",
+      "topic": "medical",
+      "question": [
+        "Which of the following does NOT need to be monitored every 15 minutes in the immediate postoperative period?",
+        [
+          "Urine output",
+          "Vital signs",
+          "Pain",
+          "Neurological status"
+        ],
+        0,
+        "Urine output is usually measured hourly or when the bladder is emptied, so it is not part of the 15-minute checks."
+      ],
+      "keyIdea": "In the immediate postoperative period, vital signs, pain, and neuro status are checked about every 15 minutes; urine output is tracked hourly.",
+      "rationales": [
+        "Urine output is usually measured hourly or when the bladder is emptied, so it is not part of the 15-minute checks.",
+        "Vital signs are checked every 15 minutes early after surgery to catch bleeding, shock, and respiratory problems.",
+        "Pain is reassessed frequently in the recovery period to guide analgesia and detect complications.",
+        "Level of consciousness and neurological status are checked often as the patient emerges from anesthesia."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 361",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
+    },
+    {
+      "id": "nf-2049",
+      "number": 2049,
+      "title": "Question 2049",
+      "topic": "medical",
+      "question": [
+        "How should the nurse teach the patient to perform postoperative leg exercises?",
+        [
+          "Start at the hips and move down to the toes, once only",
+          "Start with forceful knee bends against resistance, 20 times",
+          "Start at the toes and move up to the ankles, 5 to 6 times",
+          "Start with deep squats, 10 times each hour"
+        ],
+        2,
+        "Moving the toes and ankles in a gentle sequence, repeated 5 to 6 times, promotes venous return and helps prevent deep vein thrombosis."
+      ],
+      "keyIdea": "Postoperative leg exercises start gently at the toes and ankles and are repeated several times to improve circulation and prevent clots.",
+      "rationales": [
+        "Leg exercises do not begin at the hips, and a single repetition does not improve circulation enough to reduce clot risk.",
+        "Forceful resisted knee bends strain the patient and the surgical area and are not part of routine leg exercises.",
+        "Moving the toes and ankles in a gentle sequence, repeated 5 to 6 times, promotes venous return and helps prevent deep vein thrombosis.",
+        "Deep squats are unsafe after surgery and are not recommended; leg exercises are gentle and done lying down."
+      ],
+      "pdfSource": "SNLE 2026 recall patterns, item 362",
+      "clinicalReferences": [
+        {
+          "label": "MedlinePlus: Surgery",
+          "url": "https://medlineplus.gov/surgery.html"
+        }
+      ],
+      "reference": "https://medlineplus.gov/surgery.html"
     }
   ];
   if(typeof module!=='undefined'&&module.exports)module.exports=items;else (globalThis.nursingImportedBank??=[]).push(...items);
