@@ -11517,6 +11517,1042 @@ const items=[
       "When symptoms resolve, dietary variety may expand as tolerated under the care plan.",
       "عند زوال الأعراض يمكن توسيع الغذاء حسب التحمل وخطة الرعاية."
     ]
+  },
+  {
+    "id": "nf-2359",
+    "number": 2359,
+    "title": "Question 2359",
+    "topic": "medical",
+    "question": [
+      "An adult reports diarrhea, abdominal pain and active nosebleeding. Which initial nursing action takes priority over obtaining a detailed travel history?",
+      [
+        "Ask only about travel to one specific region",
+        "Give an antidiarrheal before assessment",
+        "Assume uncomplicated gastroenteritis",
+        "Assess airway, circulation, bleeding severity and vital signs"
+      ],
+      3,
+      "Active bleeding and possible instability require initial severity assessment."
+    ],
+    "keyIdea": "Use the ABC approach before investigating exposure history.",
+    "keyIdeaAr": "استخدم منهج تقييم مجرى الهواء والتنفس والدوران قبل استقصاء التعرضات.",
+    "rationales": [
+      "Travel is useful after immediate safety is addressed.",
+      "Treatment before assessment may be unsafe.",
+      "Bleeding requires consideration of additional causes.",
+      "Active bleeding and possible instability require initial severity assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 402 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO basic emergency care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "If stable, obtain travel, food, medication and infectious exposure history; geography should not be restricted to a single region.",
+      "إذا استقرت الحالة فاستقص السفر والغذاء والأدوية والتعرض للعدوى دون حصرها بمنطقة واحدة."
+    ]
+  },
+  {
+    "id": "nf-2360",
+    "number": 2360,
+    "title": "Question 2360",
+    "topic": "medical",
+    "question": [
+      "A patient recovering from vagotomy with gastric drainage surgery reports postmeal cramping and diarrhea consistent with dumping syndrome. Which dietary advice is appropriate?",
+      [
+        "Eat small frequent meals and take most fluids between meals",
+        "Drink large amounts of sweetened liquid with meals",
+        "Eat three very large meals",
+        "Avoid all fluids throughout the day"
+      ],
+      0,
+      "Small meals and separating liquids from food can reduce dumping symptoms."
+    ],
+    "keyIdea": "Fluid replacement is important but the timing of intake may affect dumping symptoms.",
+    "keyIdeaAr": "تعويض السوائل مهم لكن توقيت تناولها قد يؤثر في أعراض الإفراغ السريع.",
+    "rationales": [
+      "Small meals and separating liquids from food can reduce dumping symptoms.",
+      "Concentrated sugars may worsen symptoms.",
+      "Large meals can worsen rapid gastric delivery.",
+      "Avoiding fluids increases dehydration risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 412 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK dumping syndrome diet",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/dumping-syndrome/eating-diet-nutrition"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/dumping-syndrome/eating-diet-nutrition",
+    "answerDistinction": [
+      "Persistent diarrhea or dizziness warrants assessment for dehydration and other causes rather than dietary advice alone.",
+      "الإسهال المستمر أو الدوار يستلزم تقييم الجفاف والأسباب الأخرى وليس الاكتفاء بالنصيحة الغذائية."
+    ]
+  },
+  {
+    "id": "nf-2361",
+    "number": 2361,
+    "title": "Question 2361",
+    "topic": "medical",
+    "question": [
+      "A patient has a biliary T-tube following common bile duct exploration. Drainage gradually decreases while vital signs remain stable and there is no pain or jaundice. What should the nurse do?",
+      [
+        "Clamp the tube without an order",
+        "Document and trend output, maintaining the prescribed drainage setup",
+        "Remove the tube independently",
+        "Increase suction without an order"
+      ],
+      1,
+      "A changing drainage trend must be interpreted alongside symptoms and the prescribed plan."
+    ],
+    "keyIdea": "Do not assume every decrease is normal; check the system and patient.",
+    "keyIdeaAr": "لا تفترض أن كل انخفاض طبيعي؛ افحص نظام التصريف والمريض.",
+    "rationales": [
+      "Unordered clamping may impair drainage.",
+      "A changing drainage trend must be interpreted alongside symptoms and the prescribed plan.",
+      "Removal requires an authorized plan.",
+      "Suction changes may be inappropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 417 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "An abrupt stop with fever, pain or jaundice raises concern for obstruction or another complication and warrants prompt escalation.",
+      "التوقف المفاجئ مع الحمى أو الألم أو اليرقان يثير احتمال انسداد أو مضاعفة ويستلزم التصعيد."
+    ]
+  },
+  {
+    "id": "nf-2362",
+    "number": 2362,
+    "title": "Question 2362",
+    "topic": "medical",
+    "question": [
+      "A hemodynamically stable patient reports current epigastric pain rated 7/10 after eating. No emergency warning signs are identified on initial assessment. Which nursing diagnosis most directly addresses the present symptom?",
+      [
+        "Risk for falls as the only concern",
+        "Impaired verbal communication",
+        "Acute pain",
+        "Disturbed body image"
+      ],
+      2,
+      "The patient reports significant current pain."
+    ],
+    "keyIdea": "A nursing diagnosis describes the patient's response, not an unconfirmed medical cause.",
+    "keyIdeaAr": "يصف التشخيص التمريضي استجابة المريض لا سبباً طبياً غير مؤكد.",
+    "rationales": [
+      "Fall risk does not directly describe the symptom.",
+      "No communication impairment is described.",
+      "The patient reports significant current pain.",
+      "No body image disturbance is described."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 418 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If pain accompanies shock, chest pressure or peritoneal signs, urgent assessment and stabilization take priority.",
+      "إذا ترافق الألم مع صدمة أو ضغط صدري أو علامات صفاقية فالأولوية للتقييم والإنعاش العاجل."
+    ]
+  },
+  {
+    "id": "nf-2363",
+    "number": 2363,
+    "title": "Question 2363",
+    "topic": "medical",
+    "question": [
+      "A stable patient awaiting surgery for appendicitis asks for a comfortable resting position. Which position may help reduce abdominal wall tension?",
+      [
+        "Forced prone positioning on the abdomen",
+        "Repeated jumping",
+        "Rigidly extending the legs despite discomfort",
+        "Side-lying or supine with knees gently flexed as tolerated"
+      ],
+      3,
+      "Gentle hip and knee flexion can reduce abdominal muscle tension."
+    ],
+    "keyIdea": "Comfort positioning supplements prescribed analgesia and surgical care.",
+    "keyIdeaAr": "وضعية الراحة تكمل التسكين الموصوف والرعاية الجراحية.",
+    "rationales": [
+      "Pressure on the abdomen may increase discomfort.",
+      "Movement can worsen pain.",
+      "Forced extension may increase discomfort.",
+      "Gentle hip and knee flexion can reduce abdominal muscle tension."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 420 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "New generalized pain, rigidity or instability requires urgent reassessment, not repositioning alone.",
+      "الألم المعمم الجديد أو تيبس البطن أو عدم الاستقرار يستلزم إعادة تقييم عاجلة لا تغيير الوضعية فقط."
+    ]
+  },
+  {
+    "id": "nf-2364",
+    "number": 2364,
+    "title": "Question 2364",
+    "topic": "medical",
+    "question": [
+      "A nurse prepares a gravity-administered large-volume cleansing enema. How should the height of the container be determined?",
+      [
+        "Use the procedure-specific height in the facility protocol and regulate flow for tolerance",
+        "Raise it as high as possible",
+        "Place the bag below the rectum",
+        "Use one fixed height for every type of enema"
+      ],
+      0,
+      "Height affects hydrostatic pressure and infusion speed; follow the procedure and patient tolerance."
+    ],
+    "keyIdea": "A universal 20 cm answer is not appropriate without identifying the procedure and protocol.",
+    "keyIdeaAr": "لا يصح اعتماد ارتفاع 20 سم للجميع دون تحديد الإجراء والبروتوكول.",
+    "rationales": [
+      "Height affects hydrostatic pressure and infusion speed; follow the procedure and patient tolerance.",
+      "Excessive height increases pressure and discomfort.",
+      "A bag below the insertion site may not provide forward gravity flow.",
+      "Enema type and patient factors affect technique."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 421 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN administration of enteral medications",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK593215/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593215/",
+    "answerDistinction": [
+      "Small prefilled enemas are administered differently; stop for significant pain, bleeding or resistance.",
+      "تختلف طريقة الحقن الشرجية الصغيرة الجاهزة؛ توقف عند الألم الشديد أو النزف أو المقاومة."
+    ]
+  },
+  {
+    "id": "nf-2365",
+    "number": 2365,
+    "title": "Question 2365",
+    "topic": "medical",
+    "question": [
+      "A patient receives prescribed enteral nutrition. A colleague says that gastric residual volume must be measured before every feed in all settings. Which response is best?",
+      [
+        "Check residual volume every hour in all patients",
+        "Follow the setting-specific protocol and assess clinical tolerance rather than relying on residual volume alone",
+        "Use residual volume as the sole marker of aspiration",
+        "Stop all nutrition whenever any residual is present"
+      ],
+      1,
+      "Residual monitoring practices differ by setting and clinical condition."
+    ],
+    "keyIdea": "Assess abdominal symptoms, vomiting, distension and aspiration risk along with the ordered feeding plan.",
+    "keyIdeaAr": "قيّم أعراض البطن والقيء والانتفاخ وخطر الشفط مع خطة التغذية الموصوفة.",
+    "rationales": [
+      "Universal hourly monitoring is not appropriate.",
+      "Residual monitoring practices differ by setting and clinical condition.",
+      "Residual alone does not determine aspiration risk.",
+      "Some gastric contents are expected."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 422 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN enteral tube management",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK593216/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593216/",
+    "answerDistinction": [
+      "In critically ill adults routine residual monitoring may not be required; local policy and specific clinical concerns guide practice.",
+      "قد لا يلزم قياس البقايا روتينياً لدى البالغين ذوي الحالات الحرجة؛ تحدد السياسة المحلية والمخاوف السريرية الممارسة."
+    ]
+  },
+  {
+    "id": "nf-2366",
+    "number": 2366,
+    "title": "Question 2366",
+    "topic": "medical",
+    "question": [
+      "An older adult has several days of constipation followed by small amounts of watery stool leaking around retained stool. What should the nurse suspect?",
+      [
+        "Normal resolution of constipation in every case",
+        "Complete recovery of bowel function",
+        "Fecal impaction with overflow",
+        "Isolated lactose intolerance as the only possibility"
+      ],
+      2,
+      "Liquid stool can pass around an impacted fecal mass."
+    ],
+    "keyIdea": "Overflow diarrhea can mimic ordinary diarrhea; assess the bowel history and abdomen.",
+    "keyIdeaAr": "قد يشبه الإسهال الفيضي الإسهال العادي؛ قيّم تاريخ التبرز والبطن.",
+    "rationales": [
+      "Leakage does not prove constipation has resolved.",
+      "Retained stool may remain.",
+      "Liquid stool can pass around an impacted fecal mass.",
+      "Lactose intolerance does not best explain prolonged constipation with leakage."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 423 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Severe distension, vomiting or acute pain raises concern for obstruction and requires urgent assessment before laxatives.",
+      "الانتفاخ الشديد أو القيء أو الألم الحاد يثير احتمال الانسداد ويتطلب تقييماً عاجلاً قبل الملينات."
+    ]
+  },
+  {
+    "id": "nf-2367",
+    "number": 2367,
+    "title": "Question 2367",
+    "topic": "medical",
+    "question": [
+      "During a gravity cleansing enema a patient reports mild cramping. Which immediate response is appropriate?",
+      [
+        "Increase bag height",
+        "Force the remaining solution rapidly",
+        "Ignore the symptom",
+        "Pause the flow and assess discomfort before cautiously resuming if resolved"
+      ],
+      3,
+      "Pausing reduces the stimulus and allows assessment."
+    ],
+    "keyIdea": "Mild transient cramps may improve after reducing or pausing flow.",
+    "keyIdeaAr": "قد يتحسن المغص الخفيف العابر بعد خفض الجريان أو إيقافه مؤقتاً.",
+    "rationales": [
+      "Raising the bag increases flow pressure.",
+      "Rapid administration can worsen cramps.",
+      "Symptoms should be assessed.",
+      "Pausing reduces the stimulus and allows assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 424 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN administration of enteral medications",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK593215/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593215/",
+    "answerDistinction": [
+      "Severe or persistent pain, bleeding or resistance means stop the procedure and seek assessment.",
+      "الألم الشديد أو المستمر أو النزف أو المقاومة يعني إيقاف الإجراء وطلب التقييم."
+    ]
+  },
+  {
+    "id": "nf-2368",
+    "number": 2368,
+    "title": "Question 2368",
+    "topic": "medical",
+    "question": [
+      "A caregiver is learning home gastrostomy feeding. Which statement requires correction?",
+      [
+        "I can reuse a syringe labelled single-use regardless of its instructions",
+        "I will wash my hands before handling supplies",
+        "I will follow the equipment manufacturer's cleaning instructions",
+        "I will contact the team if the tube is displaced"
+      ],
+      0,
+      "Single-use products should not be reused contrary to instructions."
+    ],
+    "keyIdea": "Syringe replacement depends on device labelling and home-care policy; changing every feed is not automatically wrong.",
+    "keyIdeaAr": "يعتمد تبديل المحقنة على تعليمات الجهاز وسياسة الرعاية المنزلية؛ ليس التبديل بعد كل تغذية خطأ بالضرورة.",
+    "rationales": [
+      "Single-use products should not be reused contrary to instructions.",
+      "Hand hygiene reduces contamination.",
+      "Cleaning should follow manufacturer and care-team instructions.",
+      "Displacement requires prompt advice."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 425 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN enteral tube management",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK593216/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593216/",
+    "answerDistinction": [
+      "Reusable enteral equipment may be cleaned and replaced on a defined schedule when explicitly approved.",
+      "يمكن تنظيف المعدات المعوية القابلة لإعادة الاستخدام وتبديلها وفق جدول محدد عند السماح بذلك."
+    ]
+  },
+  {
+    "id": "nf-2369",
+    "number": 2369,
+    "title": "Question 2369",
+    "topic": "medical",
+    "question": [
+      "Which statement demonstrates understanding of sleeve gastrectomy?",
+      [
+        "My entire small intestine will be removed",
+        "A large portion of my stomach is removed, leaving a smaller tubular stomach",
+        "The procedure is fully reversible by removing a band",
+        "No nutritional follow-up is needed"
+      ],
+      1,
+      "Sleeve gastrectomy reduces stomach capacity by removing a portion of the stomach."
+    ],
+    "keyIdea": "The sleeve changes gastric anatomy and physiology without routine intestinal bypass.",
+    "keyIdeaAr": "يغير التكميم تشريح المعدة ووظيفتها دون تجاوز الأمعاء عادة.",
+    "rationales": [
+      "The small intestine is not routinely removed.",
+      "Sleeve gastrectomy reduces stomach capacity by removing a portion of the stomach.",
+      "Sleeve surgery is not an adjustable gastric band.",
+      "Nutritional monitoring remains important."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 426 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Endotext postoperative bariatric care",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK481901/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK481901/",
+    "answerDistinction": [
+      "Roux-en-Y gastric bypass creates a small pouch and reroutes part of the small intestine; the procedures are not equivalent.",
+      "يُنشئ تحويل المسار جيباً صغيراً ويعيد توجيه جزء من الأمعاء الدقيقة؛ العمليتان ليستا متماثلتين."
+    ]
+  },
+  {
+    "id": "nf-2370",
+    "number": 2370,
+    "title": "Question 2370",
+    "topic": "medical",
+    "question": [
+      "A patient with a recently created colostomy develops irritation from stool contacting the skin. Which pouching intervention helps protect peristomal skin?",
+      [
+        "Cut a very large opening exposing surrounding skin",
+        "Apply adhesive directly across the stoma opening",
+        "Measure the stoma and fit the skin barrier closely according to product instructions",
+        "Leave leaking appliances in place"
+      ],
+      2,
+      "A close-fitting barrier reduces skin exposure to effluent."
+    ],
+    "keyIdea": "Stoma size changes during postoperative healing; remeasure and adjust the barrier as needed.",
+    "keyIdeaAr": "يتغير حجم الفغرة خلال الالتئام بعد الجراحة؛ أعد القياس واضبط الحاجز حسب الحاجة.",
+    "rationales": [
+      "A large opening exposes the skin.",
+      "The stoma must remain unobstructed.",
+      "A close-fitting barrier reduces skin exposure to effluent.",
+      "Leakage can damage the skin."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 427 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS ileostomy complications",
+        "url": "https://www.nhs.uk/tests-and-treatments/ileostomy/complications/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/tests-and-treatments/ileostomy/complications/",
+    "answerDistinction": [
+      "Persistent leakage or skin injury needs review by a stoma nurse; convexity or accessories may be appropriate.",
+      "التسرب المستمر أو أذية الجلد يحتاج مراجعة ممرض الفغرة؛ قد تلزم ملحقات أو حاجز محدب."
+    ]
+  },
+  {
+    "id": "nf-2371",
+    "number": 2371,
+    "title": "Question 2371",
+    "topic": "medical",
+    "question": [
+      "A patient has an enterocutaneous fistula with substantial intestinal drainage. Which nursing priority applies while the multidisciplinary team determines the nutrition and treatment plan?",
+      [
+        "Apply unprescribed high suction to every fistula",
+        "Assume oral feeding must be withheld permanently",
+        "Ignore output if the dressing absorbs it",
+        "Measure output, protect skin and monitor fluid and electrolyte status"
+      ],
+      3,
+      "High-output fistulas can cause significant fluid and electrolyte losses and skin damage."
+    ],
+    "keyIdea": "Fistula care depends on location, output, sepsis risk and nutritional needs.",
+    "keyIdeaAr": "تعتمد رعاية الناسور على موضعه وكمية مفرزاته وخطر الإنتان والاحتياجات الغذائية.",
+    "rationales": [
+      "Suction depends on anatomy and specialist orders.",
+      "Nutrition is individualized, not universally prohibited.",
+      "Unmeasured output prevents accurate fluid assessment.",
+      "High-output fistulas can cause significant fluid and electrolyte losses and skin damage."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 429 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Instability, peritonitis or infection signs require urgent escalation; enteral or parenteral nutrition is selected by the team.",
+      "عدم الاستقرار أو علامات التهاب الصفاق أو العدوى تتطلب التصعيد العاجل؛ يحدد الفريق طريق التغذية."
+    ]
+  },
+  {
+    "id": "nf-2372",
+    "number": 2372,
+    "title": "Question 2372",
+    "topic": "medical",
+    "question": [
+      "A severely undernourished child has bilateral pitting edema and hair changes. Which nutritional syndrome is classically associated with this presentation?",
+      [
+        "Kwashiorkor",
+        "Uncomplicated obesity",
+        "Isolated mild dehydration",
+        "Simple iron deficiency without other findings"
+      ],
+      0,
+      "Edematous severe malnutrition is classically termed kwashiorkor."
+    ],
+    "keyIdea": "Edema can mask low body weight; severe malnutrition requires specialized assessment and careful nutritional management.",
+    "keyIdeaAr": "قد تخفي الوذمة انخفاض الوزن؛ يحتاج سوء التغذية الشديد تقييماً متخصصاً وتدبيراً غذائياً حذراً.",
+    "rationales": [
+      "Edematous severe malnutrition is classically termed kwashiorkor.",
+      "Obesity does not explain this malnutrition pattern.",
+      "Dehydration alone does not explain bilateral edema.",
+      "Iron deficiency alone does not explain the full syndrome."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 431 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Severe wasting without edema is classically associated with marasmus; edema also has renal, hepatic and cardiac causes.",
+      "الهزال الشديد دون وذمة يرتبط تقليدياً بالماراسموس؛ وللوذمة أيضاً أسباب كلوية وكبدية وقلبية."
+    ]
+  },
+  {
+    "id": "nf-2373",
+    "number": 2373,
+    "title": "Question 2373",
+    "topic": "medical",
+    "question": [
+      "An adult develops jaundice, dark urine, pale stools and itching with a cholestatic laboratory pattern. Which condition should be investigated?",
+      [
+        "Isolated uncomplicated constipation",
+        "Biliary obstruction",
+        "Tension headache",
+        "Simple muscle strain"
+      ],
+      1,
+      "Impaired bile flow can cause conjugated hyperbilirubinemia and pale stools."
+    ],
+    "keyIdea": "The combination suggests cholestasis but imaging and laboratory assessment are needed to identify the cause.",
+    "keyIdeaAr": "ترجح مجموعة العلامات الركود الصفراوي لكن تحديد السبب يحتاج تصويراً وتحاليل.",
+    "rationales": [
+      "Constipation alone does not cause cholestasis.",
+      "Impaired bile flow can cause conjugated hyperbilirubinemia and pale stools.",
+      "Headache does not explain these findings.",
+      "Muscle strain does not explain jaundice."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 432 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK digestive diseases",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases",
+    "answerDistinction": [
+      "Fever, right upper quadrant pain and jaundice raise concern for acute cholangitis requiring urgent treatment.",
+      "الحمى وألم الربع العلوي الأيمن واليرقان تثير احتمال التهاب الأقنية الصفراوية الحاد الذي يحتاج علاجاً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2374",
+    "number": 2374,
+    "title": "Question 2374",
+    "topic": "medical",
+    "question": [
+      "Which colonic segment generally contains more formed feces after progressively absorbing water along the colon?",
+      [
+        "Duodenum",
+        "Jejunum",
+        "Descending colon",
+        "Stomach"
+      ],
+      2,
+      "Distal colonic contents are generally more formed after water absorption."
+    ],
+    "keyIdea": "Stool consistency changes progressively, not at one exact anatomical boundary.",
+    "keyIdeaAr": "يتغير قوام البراز تدريجياً وليس عند حد تشريحي واحد.",
+    "rationales": [
+      "The duodenum contains relatively liquid chyme.",
+      "The jejunum handles nutrient absorption and liquid contents.",
+      "Distal colonic contents are generally more formed after water absorption.",
+      "The stomach does not form feces."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 434 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Rapid transit or diarrhea can result in liquid stool even in the distal colon.",
+      "قد يؤدي العبور السريع أو الإسهال إلى براز سائل حتى في القولون البعيد."
+    ]
+  },
+  {
+    "id": "nf-2375",
+    "number": 2375,
+    "title": "Question 2375",
+    "topic": "medical",
+    "question": [
+      "Before starting prescribed gravity gastrostomy feeding, the nurse has verified the tube and hung the formula bag. What should happen before formula is delivered to the patient?",
+      [
+        "Open the clamp fully without priming or regulating flow",
+        "Connect the feeding line to an IV catheter",
+        "Force air through the tube to check placement",
+        "Prime the tubing, connect to the verified enteral tube and regulate the prescribed rate"
+      ],
+      3,
+      "Priming and correct enteral connection prepare safe controlled delivery."
+    ],
+    "keyIdea": "Follow the enteral checklist, including positioning, tube checks and ordered flushes.",
+    "keyIdeaAr": "اتبع قائمة التحقق المعوية بما يشمل الوضعية وفحص الأنبوب والغسل الموصوف.",
+    "rationales": [
+      "Unregulated unprimed flow is inappropriate.",
+      "Enteral formula must never be connected to intravenous access.",
+      "Air insufflation is not a reliable position verification method.",
+      "Priming and correct enteral connection prepare safe controlled delivery."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 435 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN enteral tube management",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK593216/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593216/",
+    "answerDistinction": [
+      "A pump-based feeding uses programmed delivery instead of a gravity clamp; verify connections in both methods.",
+      "تستخدم التغذية بالمضخة معدلاً مبرمجاً بدلاً من مشبك الجاذبية؛ تحقق من الوصلات في الطريقتين."
+    ]
+  },
+  {
+    "id": "nf-2376",
+    "number": 2376,
+    "title": "Question 2376",
+    "topic": "medical",
+    "question": [
+      "Which finding in a stable patient with cirrhosis is more suggestive of portal hypertension than isolated low blood pressure?",
+      [
+        "Splenomegaly with thrombocytopenia",
+        "An isolated low blood pressure reading",
+        "A normal visual acuity test",
+        "A sprained ankle"
+      ],
+      0,
+      "Splenic congestion and platelet sequestration can accompany portal hypertension."
+    ],
+    "keyIdea": "Portal hypertension is increased pressure within the portal venous system, not synonymous with systemic hypotension.",
+    "keyIdeaAr": "فرط ضغط الوريد البابي ارتفاع الضغط ضمن الجهاز الوريدي البابي وليس مرادفاً لهبوط الضغط الجهازي.",
+    "rationales": [
+      "Splenic congestion and platelet sequestration can accompany portal hypertension.",
+      "Hypotension alone is nonspecific and not a reliable early sign.",
+      "Visual acuity is unrelated.",
+      "An ankle sprain does not indicate portal hypertension."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 437 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK cirrhosis treatment",
+        "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment",
+    "answerDistinction": [
+      "Hypotension with hematemesis or melena may indicate hemorrhagic shock and demands emergency care.",
+      "هبوط الضغط مع قيء دموي أو براز أسود قد يدل على صدمة نزفية ويستدعي رعاية طارئة."
+    ]
+  },
+  {
+    "id": "nf-2377",
+    "number": 2377,
+    "title": "Question 2377",
+    "topic": "medical",
+    "question": [
+      "An adult with dysphagia has been assessed and cleared for oral intake. Which general feeding position is appropriate unless the individualized swallowing plan specifies otherwise?",
+      [
+        "Flat supine",
+        "Upright sitting with supported head and trunk",
+        "Head hanging backwards",
+        "Trendelenburg position"
+      ],
+      1,
+      "Upright supported positioning generally facilitates safer oral feeding."
+    ],
+    "keyIdea": "Follow the assessed texture, pacing and posture plan.",
+    "keyIdeaAr": "اتبع خطة القوام والسرعة والوضعية المحددة بتقييم البلع.",
+    "rationales": [
+      "Supine feeding may increase aspiration risk.",
+      "Upright supported positioning generally facilitates safer oral feeding.",
+      "Neck extension is not a universal safe posture.",
+      "Head-down positioning is inappropriate for routine oral feeding."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 439 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ASHA adult dysphagia",
+        "url": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/"
+      }
+    ],
+    "reference": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+    "answerDistinction": [
+      "If the patient cannot maintain safe positioning or develops coughing or choking, stop and reassess.",
+      "إذا تعذر الحفاظ على الوضعية الآمنة أو ظهر سعال أو اختناق فتوقف وأعد التقييم."
+    ]
+  },
+  {
+    "id": "nf-2378",
+    "number": 2378,
+    "title": "Question 2378",
+    "topic": "medical",
+    "question": [
+      "A patient is recovering from new ileostomy surgery. Which statement about the onset of stoma function is most accurate?",
+      [
+        "The stoma must produce formed stool within one hour",
+        "No output for weeks is expected in every patient",
+        "Output often starts in the early postoperative days, but timing varies and must be monitored",
+        "Absent output with vomiting is always harmless"
+      ],
+      2,
+      "Return of intestinal function varies with surgery and recovery."
+    ],
+    "keyIdea": "Monitor stoma output, color, hydration and abdominal symptoms rather than relying on an exact day.",
+    "keyIdeaAr": "راقب مخرجات الفغرة ولونها والإماهة وأعراض البطن بدلاً من الاعتماد على يوم محدد.",
+    "rationales": [
+      "Ileostomy output is usually liquid to pasty, not formed immediately.",
+      "Prolonged absence of output requires assessment.",
+      "Return of intestinal function varies with surgery and recovery.",
+      "Vomiting with absent output can indicate obstruction or ileus."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 440 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS ileostomy complications",
+        "url": "https://www.nhs.uk/tests-and-treatments/ileostomy/complications/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/tests-and-treatments/ileostomy/complications/",
+    "answerDistinction": [
+      "Absent output accompanied by increasing pain, distension or vomiting warrants urgent evaluation.",
+      "غياب المخرجات مع تزايد الألم أو الانتفاخ أو القيء يستلزم تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2379",
+    "number": 2379,
+    "title": "Question 2379",
+    "topic": "medical",
+    "question": [
+      "A patient with cirrhosis remains unresponsive despite treatment for suspected hepatic encephalopathy and a falling ammonia level. Which medication exposure should be reviewed as a possible contributor?",
+      [
+        "An ordinary prescribed topical emollient",
+        "A saline skin rinse",
+        "A nonmedicated dressing",
+        "Benzodiazepines"
+      ],
+      3,
+      "Benzodiazepines can depress consciousness and aggravate encephalopathy."
+    ],
+    "keyIdea": "Ammonia trends alone do not establish neurological recovery; assess other causes and protect the airway.",
+    "keyIdeaAr": "اتجاه الأمونيا وحده لا يثبت التعافي العصبي؛ قيّم الأسباب الأخرى واحم مجرى الهواء.",
+    "rationales": [
+      "A topical emollient is not a typical cause of coma.",
+      "A skin rinse is not a sedative.",
+      "A dressing does not cause central sedation.",
+      "Benzodiazepines can depress consciousness and aggravate encephalopathy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 442 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "2026 ACG hepatic encephalopathy guideline",
+        "url": "https://doi.org/10.14309/ajg.0000000000003899"
+      }
+    ],
+    "reference": "https://doi.org/10.14309/ajg.0000000000003899",
+    "answerDistinction": [
+      "Hypoglycemia, sepsis, intracranial pathology and other drugs also need consideration; medication exposure cannot be inferred from ammonia alone.",
+      "يجب أيضاً بحث نقص السكر والإنتان وأمراض داخل القحف والأدوية الأخرى؛ لا يمكن استنتاج التعرض للدواء من الأمونيا وحدها."
+    ]
+  },
+  {
+    "id": "nf-2380",
+    "number": 2380,
+    "title": "Question 2380",
+    "topic": "medical",
+    "question": [
+      "A conscious adult who can cooperate is preparing for NG tube insertion. Which initial position is generally appropriate?",
+      [
+        "High Fowler's position if tolerated",
+        "Flat prone",
+        "Trendelenburg",
+        "Head hanging over the bed edge"
+      ],
+      0,
+      "Upright positioning facilitates insertion and observation of the airway."
+    ],
+    "keyIdea": "Position for safety and comfort; verify tube location by approved methods before use.",
+    "keyIdeaAr": "اختر وضعية آمنة ومريحة؛ تحقق من موضع الأنبوب بوسائل معتمدة قبل الاستخدام.",
+    "rationales": [
+      "Upright positioning facilitates insertion and observation of the airway.",
+      "Prone positioning makes routine insertion difficult.",
+      "Head-down tilt is inappropriate for routine insertion.",
+      "Unsupported positioning is unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 444 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN enteral tube management",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK593216/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593216/",
+    "answerDistinction": [
+      "Trauma, reduced consciousness or inability to sit may require a different plan and skilled assistance.",
+      "الرضوض أو انخفاض الوعي أو عدم القدرة على الجلوس قد تتطلب خطة أخرى ومساعدة متخصصة."
+    ]
+  },
+  {
+    "id": "nf-2381",
+    "number": 2381,
+    "title": "Question 2381",
+    "topic": "medical",
+    "question": [
+      "A caregiver asks how to care for a healed gastrostomy site at home. Which instruction is appropriate?",
+      [
+        "Use harsh chemicals on the site daily without instruction",
+        "Clean and dry the site as taught and inspect for leakage, redness or pain",
+        "Ignore increasing redness",
+        "Pull on the tube during every cleaning"
+      ],
+      1,
+      "Routine gentle hygiene and inspection help detect complications."
+    ],
+    "keyIdea": "Follow the specific device and stoma care plan; newly placed tubes have special precautions.",
+    "keyIdeaAr": "اتبع خطة العناية بالجهاز والفغرة؛ للأنابيب الحديثة احتياطات خاصة.",
+    "rationales": [
+      "Harsh products may irritate the skin.",
+      "Routine gentle hygiene and inspection help detect complications.",
+      "Increasing redness may indicate infection or irritation.",
+      "Traction can cause displacement or injury."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 445 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN enteral tube management",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK593216/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK593216/",
+    "answerDistinction": [
+      "New severe pain, displacement or fever requires clinical advice rather than routine cleaning alone.",
+      "الألم الشديد الجديد أو الانزياح أو الحمى يتطلب مشورة سريرية لا التنظيف وحده."
+    ]
+  },
+  {
+    "id": "nf-2382",
+    "number": 2382,
+    "title": "Question 2382",
+    "topic": "medical",
+    "question": [
+      "A patient asks about nutritional care after sleeve gastrectomy. Which statement is accurate?",
+      [
+        "Only vitamin C is needed for everyone",
+        "No supplements are ever necessary",
+        "Long-term prescribed vitamin and mineral supplementation and laboratory monitoring are needed, including attention to vitamin B12",
+        "Stop all monitoring once weight stabilizes"
+      ],
+      2,
+      "Bariatric surgery can produce multiple micronutrient deficiencies requiring ongoing prevention and monitoring."
+    ],
+    "keyIdea": "B12 is important but not the only nutrient requiring attention after sleeve surgery.",
+    "keyIdeaAr": "فيتامين ب12 مهم لكنه ليس العنصر الوحيد الذي يحتاج متابعة بعد التكميم.",
+    "rationales": [
+      "Vitamin C alone is insufficient.",
+      "Reduced intake and altered physiology increase deficiency risk.",
+      "Bariatric surgery can produce multiple micronutrient deficiencies requiring ongoing prevention and monitoring.",
+      "Deficiencies can develop years later."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 446 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Endotext postoperative bariatric care",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK481901/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK481901/",
+    "answerDistinction": [
+      "Supplement doses and routes depend on procedure, laboratory findings and the bariatric team's protocol.",
+      "تعتمد جرعات المكملات وطرقها على الإجراء والتحاليل وبروتوكول فريق جراحة السمنة."
+    ]
+  },
+  {
+    "id": "nf-2383",
+    "number": 2383,
+    "title": "Question 2383",
+    "topic": "community",
+    "question": [
+      "Which exposure can transmit HIV when infectious blood enters another person's bloodstream?",
+      [
+        "Shaking hands",
+        "Sharing a toilet seat",
+        "Hugging",
+        "Sharing contaminated injection equipment"
+      ],
+      3,
+      "Contaminated injection equipment can transfer infectious blood."
+    ],
+    "keyIdea": "HIV transmission requires specific infectious body fluids and a route of entry; casual social contact is not a risk.",
+    "keyIdeaAr": "يتطلب انتقال فيروس نقص المناعة سوائل معدية محددة وطريق دخول؛ المخالطة الاجتماعية العادية ليست خطراً.",
+    "rationales": [
+      "Handshakes do not transmit HIV.",
+      "Ordinary toilet use does not transmit HIV.",
+      "Hugging does not transmit HIV.",
+      "Contaminated injection equipment can transfer infectious blood."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 451 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC HIV causes and transmission",
+        "url": "https://www.cdc.gov/hiv/causes/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hiv/causes/index.html",
+    "answerDistinction": [
+      "Occupational needlestick exposure requires immediate reporting and urgent assessment for postexposure prophylaxis.",
+      "التعرض المهني لوخز إبرة يتطلب الإبلاغ الفوري وتقييماً عاجلاً للوقاية بعد التعرض."
+    ]
+  },
+  {
+    "id": "nf-2384",
+    "number": 2384,
+    "title": "Question 2384",
+    "topic": "community",
+    "question": [
+      "An inpatient has chronic hepatitis B without another transmissible infection and is not undergoing hemodialysis. Which routine infection-control precautions apply?",
+      [
+        "Standard precautions",
+        "Airborne isolation for hepatitis B alone",
+        "Droplet isolation for hepatitis B alone",
+        "No precautions when handling blood"
+      ],
+      0,
+      "Standard precautions protect against bloodborne exposure."
+    ],
+    "keyIdea": "Use hand hygiene, risk-based PPE, safe sharps handling and exposure reporting.",
+    "keyIdeaAr": "استخدم نظافة اليدين ومعدات الوقاية حسب الخطر والتعامل الآمن مع الأدوات الحادة والإبلاغ عن التعرض.",
+    "rationales": [
+      "Standard precautions protect against bloodborne exposure.",
+      "Hepatitis B is not routinely airborne.",
+      "Droplet precautions are not required for hepatitis B alone.",
+      "Blood exposure always requires appropriate precautions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 454 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC isolation precautions appendix A",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html",
+    "answerDistinction": [
+      "Hemodialysis units have additional HBV-specific procedures; other infections may require transmission-based precautions.",
+      "لوحدات غسيل الكلى إجراءات إضافية خاصة بالتهاب الكبد ب؛ وقد تتطلب العدوى الأخرى احتياطات انتقالية."
+    ]
+  },
+  {
+    "id": "nf-2385",
+    "number": 2385,
+    "title": "Question 2385",
+    "topic": "community",
+    "question": [
+      "A returning traveler develops fever and chills after travel to a malaria-endemic region. Which illness is transmitted by infected female Anopheles mosquitoes?",
+      [
+        "Hepatitis A",
+        "Malaria",
+        "Pulmonary tuberculosis",
+        "Scabies"
+      ],
+      1,
+      "Anopheles mosquitoes transmit malaria parasites."
+    ],
+    "keyIdea": "Travel-associated fever requires prompt evaluation for malaria when exposure is possible.",
+    "keyIdeaAr": "الحمى المرتبطة بالسفر تتطلب تقييماً سريعاً للملاريا عند احتمال التعرض.",
+    "rationales": [
+      "Hepatitis A spreads mainly by the fecal-oral route.",
+      "Anopheles mosquitoes transmit malaria parasites.",
+      "Tuberculosis spreads via airborne particles.",
+      "Scabies spreads primarily through close skin contact."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 456 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC malaria transmission",
+        "url": "https://www.cdc.gov/malaria/causes/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/malaria/causes/index.html",
+    "answerDistinction": [
+      "Mosquito exposure alone does not establish malaria; other vector-borne diseases are possible and diagnostic testing is needed.",
+      "التعرض للبعوض وحده لا يثبت الملاريا؛ توجد أمراض أخرى منقولة بالنواقل ويلزم الفحص التشخيصي."
+    ]
+  },
+  {
+    "id": "nf-2386",
+    "number": 2386,
+    "title": "Question 2386",
+    "topic": "community",
+    "question": [
+      "A clinician suspects very recent HIV infection in a patient with compatible symptoms and a negative initial antigen/antibody test. Which additional laboratory test can detect HIV earlier than antibody-only testing?",
+      [
+        "Routine complete blood count",
+        "Urine culture",
+        "HIV nucleic acid test",
+        "Chest radiograph"
+      ],
+      2,
+      "A nucleic acid test detects viral genetic material and has a shorter usual detection window."
+    ],
+    "keyIdea": "Testing depends on exposure timing, test type and antiretroviral use; no test detects infection immediately.",
+    "keyIdeaAr": "يعتمد الفحص على توقيت التعرض ونوع الاختبار واستخدام مضادات الفيروسات؛ لا يكشف أي اختبار العدوى فوراً.",
+    "rationales": [
+      "A CBC cannot diagnose HIV.",
+      "A urine culture detects urinary pathogens.",
+      "A nucleic acid test detects viral genetic material and has a shorter usual detection window.",
+      "A radiograph cannot identify HIV infection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 459 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC HIV clinical testing guidance",
+        "url": "https://www.cdc.gov/hivnexus/hcp/diagnosis-testing/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hivnexus/hcp/diagnosis-testing/",
+    "answerDistinction": [
+      "For routine screening, a laboratory antigen/antibody test is generally appropriate; recent exposure may require repeat testing or NAT under the diagnostic algorithm.",
+      "للفحص الروتيني يناسب عادة اختبار المستضد والأجسام المضادة المخبري؛ قد يتطلب التعرض الحديث إعادة الفحص أو اختبار الحمض النووي وفق الخوارزمية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
