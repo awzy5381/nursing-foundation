@@ -13811,6 +13811,1227 @@ const items=[
       "Immunocompromised patients may require airborne precautions for the duration of illness.",
       "قد يحتاج ناقصو المناعة احتياطات هوائية طوال مدة المرض."
     ]
+  },
+  {
+    "id": "nf-2421",
+    "number": 2421,
+    "title": "Question 2421",
+    "topic": "community",
+    "question": [
+      "A bag containing regulated infectious waste has a damaged exterior and is leaking. Which action is appropriate?",
+      [
+        "Overfill the original bag and carry it against the uniform",
+        "Contain it using an approved secondary leakproof container according to policy",
+        "Place loose needles into a second flexible bag",
+        "Ignore the leak if the waste is being moved a short distance"
+      ],
+      1,
+      "Secondary containment prevents leakage during handling."
+    ],
+    "keyIdea": "Double containment is used when needed for integrity and leakage, not simply because a bag is full.",
+    "keyIdeaAr": "يستخدم الاحتواء المزدوج عند الحاجة لسلامة الحاوية ومنع التسرب، وليس لمجرد امتلاء الكيس.",
+    "rationales": [
+      "Overfilling and contact increase exposure.",
+      "Secondary containment prevents leakage during handling.",
+      "Sharps require an approved puncture-resistant container.",
+      "Even short transport can contaminate the environment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 502 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "An intact correctly closed bag may not need secondary bagging; follow the specific waste policy.",
+      "قد لا يحتاج الكيس السليم المغلق بشكل صحيح إلى كيس ثانٍ؛ اتبع سياسة النفايات المحددة."
+    ]
+  },
+  {
+    "id": "nf-2422",
+    "number": 2422,
+    "title": "Question 2422",
+    "topic": "community",
+    "question": [
+      "Which occupational exposure is particularly relevant to transmission of hepatitis C?",
+      [
+        "Sharing a waiting room",
+        "Talking to an infected patient",
+        "A needlestick involving blood from a person with active HCV infection",
+        "Touching intact skin during a greeting"
+      ],
+      2,
+      "HCV is primarily transmitted through exposure to infectious blood."
+    ],
+    "keyIdea": "Infected humans are the reservoir; blood is the important vehicle of transmission.",
+    "keyIdeaAr": "الإنسان المصاب هو المستودع؛ والدم وسيلة مهمة لانتقال الفيروس.",
+    "rationales": [
+      "Ordinary proximity does not transmit HCV.",
+      "Talking is not a typical transmission route.",
+      "HCV is primarily transmitted through exposure to infectious blood.",
+      "Casual intact skin contact is not a blood exposure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 503 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC hepatitis C clinical overview",
+        "url": "https://www.cdc.gov/hepatitis-c/hcp/clinical-overview/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/hepatitis-c/hcp/clinical-overview/index.html",
+    "answerDistinction": [
+      "After a needlestick, report promptly and follow occupational HCV testing guidance; there is no recommended HCV postexposure prophylactic medication.",
+      "بعد وخز الإبرة أبلغ فوراً واتبع إرشادات فحص التعرض المهني؛ لا يوجد دواء وقائي موصى به بعد التعرض لفيروس ج."
+    ]
+  },
+  {
+    "id": "nf-2423",
+    "number": 2423,
+    "title": "Question 2423",
+    "topic": "community",
+    "question": [
+      "A vaccine refrigerator has an approved storage range of 2°C to 8°C for its contents. Which target temperature is approximately the midpoint of that range?",
+      [
+        "0°C",
+        "10°C",
+        "−20°C",
+        "5°C"
+      ],
+      3,
+      "Five degrees is the midpoint and provides a margin from both boundaries."
+    ],
+    "keyIdea": "Target settings do not replace continuous temperature monitoring and product-specific instructions.",
+    "keyIdeaAr": "لا تغني درجة الضبط المستهدفة عن المراقبة المستمرة وتعليمات المستحضر.",
+    "rationales": [
+      "Zero is below the specified range.",
+      "Ten exceeds the upper limit.",
+      "Minus twenty is a freezer temperature.",
+      "Five degrees is the midpoint and provides a margin from both boundaries."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 504 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC vaccine storage and handling",
+        "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines/hcp/storage-handling/index.html",
+    "answerDistinction": [
+      "Vaccines requiring frozen or ultracold storage have different requirements; quarantine affected stock after an excursion pending guidance.",
+      "للقاحات التي تحتاج التجميد أو التبريد الفائق متطلبات مختلفة؛ اعزل المخزون المتأثر بتجاوز الحرارة حتى ورود التوجيه."
+    ]
+  },
+  {
+    "id": "nf-2424",
+    "number": 2424,
+    "title": "Question 2424",
+    "topic": "community",
+    "question": [
+      "A patient has confirmed primary syphilis without neurological or ocular involvement and no contraindication to penicillin. Which medication is the standard preferred treatment?",
+      [
+        "Benzathine penicillin G",
+        "Oseltamivir",
+        "Fluconazole",
+        "Acyclovir"
+      ],
+      0,
+      "Benzathine penicillin G is preferred for primary syphilis in this setting."
+    ],
+    "keyIdea": "Syphilis treatment depends on stage and clinical involvement; the correct penicillin preparation matters.",
+    "keyIdeaAr": "يعتمد علاج الزهري على المرحلة والإصابة السريرية؛ ويهم اختيار مستحضر البنسلين الصحيح.",
+    "rationales": [
+      "Benzathine penicillin G is preferred for primary syphilis in this setting.",
+      "Oseltamivir treats influenza.",
+      "Fluconazole is an antifungal.",
+      "Acyclovir treats susceptible herpesviruses."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 505 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC syphilis treatment guidelines",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      }
+    ],
+    "reference": "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm",
+    "answerDistinction": [
+      "Neurosyphilis requires a different penicillin regimen; pregnancy with penicillin allergy requires specialist-directed desensitization and penicillin.",
+      "يتطلب الزهري العصبي نظام بنسلين مختلفاً؛ ويتطلب الحمل مع حساسية البنسلين إزالة التحسس بإشراف متخصص."
+    ]
+  },
+  {
+    "id": "nf-2425",
+    "number": 2425,
+    "title": "Question 2425",
+    "topic": "community",
+    "question": [
+      "A patient has seasonal influenza A(H1N1). Which mechanism is most important in its usual person-to-person transmission?",
+      [
+        "Mosquito bites",
+        "Exposure to infectious respiratory particles",
+        "Contaminated blood transfusion as the usual route",
+        "Eating adequately cooked food"
+      ],
+      1,
+      "Influenza spreads mainly through respiratory particles."
+    ],
+    "keyIdea": "Use respiratory hygiene and indicated healthcare transmission precautions.",
+    "keyIdeaAr": "استخدم آداب التنفس واحتياطات الانتقال المناسبة في الرعاية الصحية.",
+    "rationales": [
+      "Mosquitoes are not the usual vector.",
+      "Influenza spreads mainly through respiratory particles.",
+      "Blood transfusion is not the usual route.",
+      "Properly cooked food is not the usual route."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 509 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC influenza spread",
+        "url": "https://www.cdc.gov/flu/spread/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/flu/spread/index.html",
+    "answerDistinction": [
+      "Aerosol-generating procedures may require additional respiratory protection according to facility policy.",
+      "قد تتطلب الإجراءات المولدة للهباء حماية تنفسية إضافية حسب سياسة المنشأة."
+    ]
+  },
+  {
+    "id": "nf-2426",
+    "number": 2426,
+    "title": "Question 2426",
+    "topic": "fundamentals",
+    "question": [
+      "A hospital implements computerized provider order entry. Which contribution best represents the clinical nurse informaticist's role during implementation?",
+      [
+        "Independently prescribe all medications",
+        "Replace the technical team without consultation",
+        "Connect clinical users with technical teams to improve workflow and safe system use",
+        "Eliminate bedside user feedback"
+      ],
+      2,
+      "The informaticist translates clinical needs into usable technical solutions."
+    ],
+    "keyIdea": "Nursing informatics integrates nursing knowledge, information and technology.",
+    "keyIdeaAr": "تدمج المعلوماتية التمريضية المعرفة التمريضية والمعلومات والتقنية.",
+    "rationales": [
+      "Prescribing depends on separate professional authority.",
+      "Implementation requires collaboration.",
+      "The informaticist translates clinical needs into usable technical solutions.",
+      "User feedback is important for usability and safety."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 511 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "A software developer may implement technical code; the informaticist helps ensure it supports clinical workflow and safety.",
+      "قد ينفذ المطور البرمجة التقنية؛ ويساعد مختص المعلوماتية في ضمان ملاءمتها لسير العمل السريري والسلامة."
+    ]
+  },
+  {
+    "id": "nf-2427",
+    "number": 2427,
+    "title": "Question 2427",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse teaches a patient's chosen family members how to help with safe daily care and supports their voluntary participation. Which concept does this illustrate?",
+      [
+        "Coercion",
+        "Abandonment of nursing accountability",
+        "Paternalism",
+        "Empowerment"
+      ],
+      3,
+      "Empowerment builds knowledge and confidence to participate in decisions and care."
+    ],
+    "keyIdea": "Family participation should respect the patient's preferences, consent and safety.",
+    "keyIdeaAr": "يجب أن تحترم مشاركة الأسرة تفضيلات المريض وموافقته وسلامته.",
+    "rationales": [
+      "Coercion removes voluntary choice.",
+      "The nurse retains professional accountability.",
+      "Paternalism limits the person's decision-making role.",
+      "Empowerment builds knowledge and confidence to participate in decisions and care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 512 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the patient declines family participation, respect that choice unless a lawful exception applies.",
+      "إذا رفض المريض مشاركة الأسرة فاحترم اختياره ما لم ينطبق استثناء قانوني."
+    ]
+  },
+  {
+    "id": "nf-2428",
+    "number": 2428,
+    "title": "Question 2428",
+    "topic": "fundamentals",
+    "question": [
+      "A study reports Pearson's r = −0.87 and a two-sided p-value of 0.002 for testing zero correlation. At alpha = 0.05, which interpretation is correct?",
+      [
+        "Strong negative linear correlation that is statistically significant",
+        "Strong positive correlation",
+        "No evidence against zero correlation",
+        "Proof that one variable causes the other"
+      ],
+      0,
+      "The coefficient is strongly negative and the p-value is below 0.05."
+    ],
+    "keyIdea": "The coefficient describes direction and strength; the p-value assesses evidence under a specified null hypothesis.",
+    "keyIdeaAr": "يصف المعامل الاتجاه والقوة؛ وتقيس قيمة الاحتمال الدليل وفق فرضية العدم المحددة.",
+    "rationales": [
+      "The coefficient is strongly negative and the p-value is below 0.05.",
+      "The sign is negative, not positive.",
+      "The p-value supports rejecting zero correlation under the test assumptions.",
+      "Correlation does not prove causation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 513 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/introductory-statistics-2e",
+    "answerDistinction": [
+      "A positive coefficient changes direction; a large p-value may indicate insufficient evidence despite an observed association.",
+      "المعامل الموجب يغير الاتجاه؛ وقد تشير قيمة احتمال كبيرة إلى عدم كفاية الدليل رغم الارتباط الملحوظ."
+    ]
+  },
+  {
+    "id": "nf-2429",
+    "number": 2429,
+    "title": "Question 2429",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse reflects on personal strengths, limitations and emotional responses before leading a difficult team discussion. Which skill is demonstrated?",
+      [
+        "Denial",
+        "Self-awareness",
+        "Task delegation",
+        "Avoidance"
+      ],
+      1,
+      "Self-awareness involves recognizing one's own characteristics and reactions."
+    ],
+    "keyIdea": "Self-awareness supports reflection, professional growth and emotional regulation.",
+    "keyIdeaAr": "يدعم الوعي الذاتي التأمل والنمو المهني وتنظيم الانفعالات.",
+    "rationales": [
+      "Denial rejects recognition.",
+      "Self-awareness involves recognizing one's own characteristics and reactions.",
+      "Delegation assigns tasks.",
+      "Avoidance evades the discussion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 514 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "Self-regulation involves managing the reactions after recognizing them; empathy focuses on understanding others.",
+      "يتضمن التنظيم الذاتي إدارة ردود الفعل بعد إدراكها؛ ويركز التعاطف على فهم الآخرين."
+    ]
+  },
+  {
+    "id": "nf-2430",
+    "number": 2430,
+    "title": "Question 2430",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse wants a literature database search to retrieve records containing both diabetes and hypertension. Which Boolean operator combines the concepts?",
+      [
+        "OR",
+        "NOT",
+        "AND",
+        "A wildcard alone"
+      ],
+      2,
+      "AND retrieves the intersection of the concepts."
+    ],
+    "keyIdea": "Use AND between distinct concepts and OR between synonyms when constructing a search.",
+    "keyIdeaAr": "استخدم AND بين المفاهيم المختلفة وOR بين المرادفات عند بناء البحث.",
+    "rationales": [
+      "OR retrieves either concept or both.",
+      "NOT excludes a term.",
+      "AND retrieves the intersection of the concepts.",
+      "A wildcard expands word variants rather than requiring both concepts."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 515 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "PubMed user guide",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/help/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/help/",
+    "answerDistinction": [
+      "To broaden a search to either diabetes or hypertension, use OR; NOT may unintentionally exclude relevant studies.",
+      "لتوسيع البحث ليشمل أياً من المصطلحين استخدم OR؛ وقد يستبعد NOT دراسات ذات صلة دون قصد."
+    ]
+  },
+  {
+    "id": "nf-2431",
+    "number": 2431,
+    "title": "Question 2431",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse uses an electronic clinical decision-support reminder to implement a ventilator-care intervention. Which QSEN competency specifically addresses the use of information and technology to support care?",
+      [
+        "Patient-centered care alone",
+        "Teamwork alone",
+        "Professional dress",
+        "Informatics"
+      ],
+      3,
+      "Informatics uses information and technology to support decision-making and improve care."
+    ],
+    "keyIdea": "Informatics can also support evidence-based practice, safety and quality improvement; the stem emphasizes technology.",
+    "keyIdeaAr": "قد تدعم المعلوماتية الممارسة المبنية على الدليل والسلامة وتحسين الجودة؛ يركز السؤال على التقنية.",
+    "rationales": [
+      "Patient-centered care focuses on patient needs and values.",
+      "Teamwork focuses on collaborative practice.",
+      "Dress is not the competency described.",
+      "Informatics uses information and technology to support decision-making and improve care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 516 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "QSEN competencies",
+        "url": "https://www.qsen.org/competencies"
+      }
+    ],
+    "reference": "https://www.qsen.org/competencies",
+    "answerDistinction": [
+      "If the question emphasizes comparing research evidence rather than using technology, evidence-based practice may be the better answer.",
+      "إذا ركز السؤال على مقارنة الأدلة البحثية لا استخدام التقنية فقد تكون الممارسة المبنية على الدليل أنسب."
+    ]
+  },
+  {
+    "id": "nf-2432",
+    "number": 2432,
+    "title": "Question 2432",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse organizes patient audit records into groups based on predefined criteria before analysis. What activity is being performed?",
+      [
+        "Sorting and classification",
+        "Randomization of treatment allocation",
+        "Blinding participants",
+        "Drawing a causal conclusion"
+      ],
+      0,
+      "Sorting organizes data according to defined characteristics."
+    ],
+    "keyIdea": "Use consistent categories and preserve the confidentiality and integrity of records.",
+    "keyIdeaAr": "استخدم فئات متسقة وحافظ على سرية السجلات وسلامتها.",
+    "rationales": [
+      "Sorting organizes data according to defined characteristics.",
+      "Randomization assigns participants by chance.",
+      "Blinding masks information about allocation or assessment.",
+      "Classification alone cannot establish causality."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 517 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the nurse instead selects a subset to represent a population, that is sampling rather than sorting.",
+      "إذا اختار الممرض مجموعة فرعية تمثل المجتمع فذلك أخذ عينات لا فرز."
+    ]
+  },
+  {
+    "id": "nf-2433",
+    "number": 2433,
+    "title": "Question 2433",
+    "topic": "fundamentals",
+    "question": [
+      "A review finds that a diagnostic test is repeatedly ordered despite clear evidence that it is not indicated for the particular patients. Which quality problem does this represent?",
+      [
+        "Underuse",
+        "Overuse",
+        "Appropriate necessary care",
+        "Accidental omission alone"
+      ],
+      1,
+      "Overuse means providing care when potential harms or costs outweigh the expected benefit."
+    ],
+    "keyIdea": "Appropriateness depends on clinical indication, not merely the number of tests ordered.",
+    "keyIdeaAr": "تعتمد الملاءمة على الاستطباب السريري وليس عدد الفحوص وحده.",
+    "rationales": [
+      "Underuse means failing to provide beneficial indicated care.",
+      "Overuse means providing care when potential harms or costs outweigh the expected benefit.",
+      "The premise states that testing is not indicated.",
+      "An omission means failing to perform an action."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 518 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety event investigation",
+        "url": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events",
+    "answerDistinction": [
+      "Troponin testing is appropriate when acute coronary syndrome is suspected; chest pain alone cannot establish that testing is unnecessary.",
+      "فحص التروبونين مناسب عند الاشتباه بمتلازمة تاجية حادة؛ ولا يكفي ألم الصدر وحده للحكم بعدم الحاجة للفحص."
+    ]
+  },
+  {
+    "id": "nf-2434",
+    "number": 2434,
+    "title": "Question 2434",
+    "topic": "fundamentals",
+    "question": [
+      "A stable patient becomes upset because a routine X-ray was postponed. A nursing assistant cannot resolve the scheduling concern independently. What should the assistant do?",
+      [
+        "Promise a new appointment without authorization",
+        "Argue with the patient",
+        "Listen respectfully and inform the responsible nurse",
+        "Dismiss the concern"
+      ],
+      2,
+      "Listening and escalating within scope supports safe communication."
+    ],
+    "keyIdea": "Acknowledge feelings and communicate the issue to the team rather than guessing.",
+    "keyIdeaAr": "اعترف بالمشاعر وانقل المشكلة للفريق بدلاً من التخمين.",
+    "rationales": [
+      "An unauthorized promise may be inaccurate.",
+      "Arguing escalates conflict.",
+      "Listening and escalating within scope supports safe communication.",
+      "Dismissing concerns damages trust."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 519 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the patient develops new urgent symptoms, immediately alert clinical staff rather than treating the issue as routine scheduling.",
+      "إذا ظهرت أعراض عاجلة جديدة فأبلغ الطاقم السريري فوراً بدلاً من اعتبارها مشكلة مواعيد روتينية."
+    ]
+  },
+  {
+    "id": "nf-2435",
+    "number": 2435,
+    "title": "Question 2435",
+    "topic": "fundamentals",
+    "question": [
+      "A family asks to play a quiet Qur'an recitation for an ICU patient who welcomes the practice. Which response is most appropriate?",
+      [
+        "Prohibit every religious practice",
+        "Play it loudly regardless of other patients",
+        "Assume every patient of the same religion wants the same practice",
+        "Support the request when compatible with safety, patient preferences and unit policy"
+      ],
+      3,
+      "Respectful spiritual support can be accommodated without compromising care."
+    ],
+    "keyIdea": "Culturally responsive care asks about individual preferences and supports safe practices.",
+    "keyIdeaAr": "تستفسر الرعاية المستجيبة ثقافياً عن التفضيلات الفردية وتدعم الممارسات الآمنة.",
+    "rationales": [
+      "A blanket prohibition disregards spiritual needs.",
+      "Noise must be managed respectfully.",
+      "Individual preferences differ.",
+      "Respectful spiritual support can be accommodated without compromising care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 520 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the patient declines or the activity interferes with urgent treatment, adapt the plan respectfully.",
+      "إذا رفض المريض أو تعارض النشاط مع العلاج العاجل فعدّل الخطة باحترام."
+    ]
+  },
+  {
+    "id": "nf-2436",
+    "number": 2436,
+    "title": "Question 2436",
+    "topic": "fundamentals",
+    "question": [
+      "A charge nurse encourages staff to maintain professional competence through continuing education, certifications and reflection throughout their careers. Which concept is being promoted?",
+      [
+        "Lifelong learning",
+        "One-time orientation",
+        "Punitive supervision",
+        "Avoidance of professional development"
+      ],
+      0,
+      "Lifelong learning continues throughout professional practice."
+    ],
+    "keyIdea": "Continuing competence requires ongoing learning, practice reflection and application of evidence.",
+    "keyIdeaAr": "تتطلب الكفاءة المستمرة التعلم المتواصل والتأمل في الممارسة وتطبيق الأدلة.",
+    "rationales": [
+      "Lifelong learning continues throughout professional practice.",
+      "Orientation is limited to initial familiarization.",
+      "Punishment does not describe continuing learning.",
+      "Avoidance conflicts with the activity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 521 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If the activity focuses specifically on preparing a nurse for a new role, role orientation or targeted competency training may be the better term.",
+      "إذا ركز النشاط على إعداد الممرض لدور جديد فقد يكون التهيئة للدور أو تدريب الكفاءة المحدد أدق."
+    ]
+  },
+  {
+    "id": "nf-2437",
+    "number": 2437,
+    "title": "Question 2437",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse respectfully tells a supervisor, 'I cannot safely work another three hours today, but I can help arrange a handover.' Which communication style is demonstrated?",
+      [
+        "Aggressive",
+        "Assertive",
+        "Passive",
+        "Passive-aggressive"
+      ],
+      1,
+      "Assertive communication expresses needs and limits clearly while respecting others."
+    ],
+    "keyIdea": "Assertiveness combines clear boundaries, respect and attention to safety.",
+    "keyIdeaAr": "يجمع التواصل الحازم بين الحدود الواضحة والاحترام والانتباه للسلامة.",
+    "rationales": [
+      "Aggression attacks or disregards others.",
+      "Assertive communication expresses needs and limits clearly while respecting others.",
+      "Passive communication avoids expressing one's needs.",
+      "Passive-aggression expresses opposition indirectly."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 522 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "Threatening or insulting the supervisor would be aggressive; silently agreeing despite an inability to work safely would be passive.",
+      "تهديد المشرف أو إهانته عدواني؛ والموافقة الصامتة رغم عدم القدرة على العمل بأمان سلبية."
+    ]
+  },
+  {
+    "id": "nf-2438",
+    "number": 2438,
+    "title": "Question 2438",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse discovers that prescribed VTE prophylaxis was omitted for two days. Which action is most appropriate?",
+      [
+        "Give all missed doses together",
+        "Alter the past medication record to indicate administration",
+        "Assess the patient, promptly clarify the current order with the prescriber and report the omission according to policy",
+        "Wait for the next shift without reporting"
+      ],
+      2,
+      "Assessment and timely clarification address potential harm; reporting supports investigation."
+    ],
+    "keyIdea": "Medication omissions require patient assessment, clinical notification, accurate documentation and safety reporting.",
+    "keyIdeaAr": "يتطلب إغفال الدواء تقييم المريض وإبلاغ الفريق والتوثيق الدقيق والإبلاغ عن السلامة.",
+    "rationales": [
+      "Giving accumulated doses can cause harm.",
+      "False documentation is unsafe and unethical.",
+      "Assessment and timely clarification address potential harm; reporting supports investigation.",
+      "Delay can prolong the risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 523 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety event investigation",
+        "url": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events",
+    "answerDistinction": [
+      "Suspected pulmonary embolism or major bleeding requires emergency assessment; never assume a missed dose should be doubled.",
+      "يستلزم الاشتباه بالانصمام الرئوي أو النزف الكبير تقييماً طارئاً؛ لا تفترض مضاعفة الجرعة الفائتة."
+    ]
+  },
+  {
+    "id": "nf-2439",
+    "number": 2439,
+    "title": "Question 2439",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse interviews the parents of a child admitted with dehydration. Which question is most likely to elicit a detailed initial history?",
+      [
+        "Did your child vomit, yes or no?",
+        "Is the child three years old?",
+        "Did you arrive at 9 a.m.?",
+        "Can you describe what happened before your child became unwell?"
+      ],
+      3,
+      "An open-ended question invites a fuller narrative."
+    ],
+    "keyIdea": "Use open-ended questions to explore concerns and focused questions to clarify essential details.",
+    "keyIdeaAr": "استخدم الأسئلة المفتوحة لاستكشاف المخاوف والأسئلة المركزة لتوضيح التفاصيل الضرورية.",
+    "rationales": [
+      "A yes-or-no question restricts the response.",
+      "Age confirmation is closed-ended.",
+      "Arrival-time confirmation is closed-ended.",
+      "An open-ended question invites a fuller narrative."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 526 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "When urgent deterioration occurs, focused questions and immediate assessment may be needed before a full history.",
+      "عند التدهور العاجل قد تلزم أسئلة مركزة وتقييم فوري قبل القصة الكاملة."
+    ]
+  },
+  {
+    "id": "nf-2440",
+    "number": 2440,
+    "title": "Question 2440",
+    "topic": "fundamentals",
+    "question": [
+      "An adult with HIV is undergoing assessment and expresses concern that acquaintances may learn the diagnosis. Which nursing action is appropriate?",
+      [
+        "Protect confidential information and explore the patient's preferred sources of support",
+        "Discuss the diagnosis with visitors without permission",
+        "Post the diagnosis publicly",
+        "Assume the patient must disclose to every acquaintance"
+      ],
+      0,
+      "Confidentiality and patient-directed support are central to respectful care."
+    ],
+    "keyIdea": "Share information only with authorized individuals for legitimate care or lawful purposes.",
+    "keyIdeaAr": "شارك المعلومات فقط مع الأشخاص المخولين لأغراض رعاية مشروعة أو لأغراض قانونية.",
+    "rationales": [
+      "Confidentiality and patient-directed support are central to respectful care.",
+      "Unauthorized disclosure violates privacy.",
+      "Public posting is inappropriate.",
+      "Disclosure requirements depend on applicable law and circumstances."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 527 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Mandatory public health reporting or specific legal duties may apply; follow local law without unnecessary disclosure.",
+      "قد ينطبق الإبلاغ الإلزامي للصحة العامة أو واجبات قانونية محددة؛ اتبع القانون المحلي دون إفصاح غير ضروري."
+    ]
+  },
+  {
+    "id": "nf-2441",
+    "number": 2441,
+    "title": "Question 2441",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse receives four patients at shift handover. Which patient needs the earliest routine assessment when no one has an identified immediate ABC emergency?",
+      [
+        "A stable patient awaiting routine discharge teaching",
+        "A patient newly returned from anesthesia who requires postoperative observations",
+        "A stable patient requesting an extra blanket",
+        "A patient with no new symptoms awaiting a scheduled dressing change"
+      ],
+      1,
+      "Recent anesthesia creates risk of airway, respiratory and circulatory complications and requires timely observations."
+    ],
+    "keyIdea": "Prioritize instability, time-sensitive risk and reassessment needs rather than relying on diagnosis alone.",
+    "keyIdeaAr": "رتب الأولويات حسب عدم الاستقرار والخطر الحساس للوقت واحتياجات إعادة التقييم لا حسب التشخيص وحده.",
+    "rationales": [
+      "Discharge teaching can generally wait briefly.",
+      "Recent anesthesia creates risk of airway, respiratory and circulatory complications and requires timely observations.",
+      "A blanket is a lower-acuity need.",
+      "A stable scheduled dressing is less urgent."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 528 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "Any patient with airway compromise, severe bleeding or acute instability takes priority over a stable postoperative patient.",
+      "أي مريض لديه انسداد مجرى الهواء أو نزف شديد أو عدم استقرار حاد يتقدم على مريض مستقر بعد الجراحة."
+    ]
+  },
+  {
+    "id": "nf-2442",
+    "number": 2442,
+    "title": "Question 2442",
+    "topic": "fundamentals",
+    "question": [
+      "A frightened five-year-old with a forearm fracture is withdrawn and avoids answering questions. Which initial communication approach is appropriate?",
+      [
+        "Demand immediate answers",
+        "Threaten the child with punishment",
+        "Introduce yourself gently at the child's eye level using simple age-appropriate language",
+        "Ask leading questions about who caused every bruise"
+      ],
+      2,
+      "A calm developmentally appropriate approach supports trust."
+    ],
+    "keyIdea": "Treat pain and assess safety while using nonleading communication and following safeguarding procedures if injury patterns raise concern.",
+    "keyIdeaAr": "عالج الألم وقيّم السلامة مع تواصل غير موجه واتبع إجراءات حماية الطفل عند وجود نمط إصابات مقلق.",
+    "rationales": [
+      "Demands may worsen fear.",
+      "Threats are inappropriate.",
+      "A calm developmentally appropriate approach supports trust.",
+      "Leading questions can distort a safeguarding history."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 530 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Suspected abuse requires safeguarding assessment and reporting according to law and policy; reassurance alone is not sufficient.",
+      "يستلزم الاشتباه بالإساءة تقييم الحماية والإبلاغ وفق القانون والسياسة؛ لا يكفي الاطمئنان وحده."
+    ]
+  },
+  {
+    "id": "nf-2443",
+    "number": 2443,
+    "title": "Question 2443",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse notices that a colleague records a medication as administered before actually giving it. What is the appropriate response?",
+      [
+        "Copy the same documentation practice",
+        "Delete records without authorization",
+        "Assume the dose was given because the chart says so",
+        "Address the immediate safety risk, verify administration status and escalate according to policy"
+      ],
+      3,
+      "Premature documentation creates a risk of omissions or duplicate doses and requires correction."
+    ],
+    "keyIdea": "Document medication administration accurately after the action, using approved correction procedures.",
+    "keyIdeaAr": "وثق إعطاء الدواء بدقة بعد الإجراء وباستخدام إجراءات التصحيح المعتمدة.",
+    "rationales": [
+      "Repeating the practice increases risk.",
+      "Unauthorized deletion compromises record integrity.",
+      "The documentation may not reflect actual administration.",
+      "Premature documentation creates a risk of omissions or duplicate doses and requires correction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 532 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety event investigation",
+        "url": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events",
+    "answerDistinction": [
+      "If a dose may already have been given, verify before repeating it and seek clinical guidance when uncertain.",
+      "إذا كان الدواء قد أُعطي بالفعل فتحقق قبل تكراره واطلب التوجيه السريري عند الشك."
+    ]
+  },
+  {
+    "id": "nf-2444",
+    "number": 2444,
+    "title": "Question 2444",
+    "topic": "fundamentals",
+    "question": [
+      "Which patient should a nurse assess first when receiving simultaneous requests for assistance?",
+      [
+        "A patient with new severe dyspnea and inability to speak full sentences",
+        "A stable patient requesting a meal menu",
+        "A patient awaiting routine education",
+        "A patient with unchanged mild chronic joint discomfort"
+      ],
+      0,
+      "New severe dyspnea may reflect threatened breathing and requires immediate assessment."
+    ],
+    "keyIdea": "Use airway, breathing and circulation priorities when identifying acute deterioration.",
+    "keyIdeaAr": "استخدم أولويات مجرى الهواء والتنفس والدوران لتحديد التدهور الحاد.",
+    "rationales": [
+      "New severe dyspnea may reflect threatened breathing and requires immediate assessment.",
+      "Meal selection is not urgent.",
+      "Routine education can wait.",
+      "Unchanged mild discomfort is lower acuity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 533 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "Cardiac arrest or complete airway obstruction would require immediate resuscitation rather than routine triage assessment.",
+      "يستلزم توقف القلب أو انسداد مجرى الهواء الكامل إنعاشاً فورياً لا تقييماً روتينياً للفرز."
+    ]
+  },
+  {
+    "id": "nf-2445",
+    "number": 2445,
+    "title": "Question 2445",
+    "topic": "fundamentals",
+    "question": [
+      "Parents of a child with Wilms tumor receive an explanation of treatment options, risks, benefits and alternatives, and are given time to ask questions before deciding. Which process is being supported?",
+      [
+        "Coercion",
+        "Informed decision-making and consent",
+        "Implied consent for every future treatment",
+        "Withholding information"
+      ],
+      1,
+      "Disclosure and voluntary deliberation support informed consent."
+    ],
+    "keyIdea": "Valid consent requires appropriate information, capacity or authorized decision-making, and voluntariness.",
+    "keyIdeaAr": "تتطلب الموافقة الصحيحة معلومات مناسبة وأهلية أو اتخاذ قرار مخولاً والطوعية.",
+    "rationales": [
+      "Coercion undermines voluntariness.",
+      "Disclosure and voluntary deliberation support informed consent.",
+      "Consent is not unlimited.",
+      "Information is being provided rather than withheld."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 534 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "A child may also provide age-appropriate assent; emergency and legal exceptions vary by jurisdiction.",
+      "قد يقدم الطفل أيضاً موافقة مناسبة لعمره؛ وتختلف استثناءات الطوارئ والقانون حسب الجهة التنظيمية."
+    ]
+  },
+  {
+    "id": "nf-2446",
+    "number": 2446,
+    "title": "Question 2446",
+    "topic": "fundamentals",
+    "question": [
+      "A hospitalized patient has a valid documented do-not-resuscitate order. How should the nurse interpret the order?",
+      [
+        "Stop all medications and nursing care automatically",
+        "Ignore the order and perform CPR in every arrest",
+        "Verify its applicability and continue indicated care while respecting the specified limits on CPR",
+        "Assume the order means the patient has refused every intervention"
+      ],
+      2,
+      "DNR specifies limits on resuscitation and does not by itself prohibit other care."
+    ],
+    "keyIdea": "Clarify the scope of goals-of-care orders and follow local law and policy.",
+    "keyIdeaAr": "وضح نطاق أوامر أهداف الرعاية واتبع القانون والسياسة المحلية.",
+    "rationales": [
+      "Other indicated care remains appropriate.",
+      "A valid applicable order must be respected.",
+      "DNR specifies limits on resuscitation and does not by itself prohibit other care.",
+      "DNR is not a blanket refusal of treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 535 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Other documented treatment limitations may change escalation or ventilation plans; do not infer them solely from DNR.",
+      "قد تغير قيود العلاج الموثقة الأخرى خطط التصعيد أو التهوية؛ لا تستنتجها من أمر عدم الإنعاش وحده."
+    ]
+  },
+  {
+    "id": "nf-2447",
+    "number": 2447,
+    "title": "Question 2447",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse manager anticipates needing more staff next year. Before beginning recruitment, which management step is most appropriate?",
+      [
+        "Hire without identifying staffing requirements",
+        "Select applicants before positions are approved",
+        "Remove all experienced staff to create vacancies",
+        "Assess staffing needs, workload, skill mix and approved workforce budget"
+      ],
+      3,
+      "Workforce planning identifies what positions and competencies are needed."
+    ],
+    "keyIdea": "Recruitment attracts applicants after staffing needs and authorization have been established.",
+    "keyIdeaAr": "يستقطب التوظيف المتقدمين بعد تحديد احتياجات القوى العاملة والحصول على الموافقة.",
+    "rationales": [
+      "Hiring without planning may misalign resources.",
+      "Selection follows an appropriate recruitment process.",
+      "Removing experienced staff does not establish need.",
+      "Workforce planning identifies what positions and competencies are needed."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 536 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If a vacancy is already approved and its requirements defined, recruitment is the appropriate next step.",
+      "إذا كانت الوظيفة الشاغرة معتمدة ومتطلباتها محددة فاستقطاب المتقدمين هو الخطوة التالية."
+    ]
+  },
+  {
+    "id": "nf-2448",
+    "number": 2448,
+    "title": "Question 2448",
+    "topic": "fundamentals",
+    "question": [
+      "Which task is appropriate for a registered nurse to delegate to a trained nursing assistant caring for a stable patient, after assessment and clear instructions?",
+      [
+        "Assist with routine repositioning according to the established care plan",
+        "Perform the initial comprehensive nursing assessment",
+        "Independently develop the nursing diagnosis",
+        "Evaluate new unexplained respiratory distress"
+      ],
+      0,
+      "Routine repositioning can be delegated when patient condition and competence allow."
+    ],
+    "keyIdea": "Use the five rights of delegation; the RN remains responsible for appropriate supervision and evaluation.",
+    "keyIdeaAr": "استخدم الحقوق الخمسة للتفويض؛ ويبقى الممرض المسجل مسؤولاً عن الإشراف والتقييم المناسبين.",
+    "rationales": [
+      "Routine repositioning can be delegated when patient condition and competence allow.",
+      "Comprehensive assessment requires nursing judgment.",
+      "Nursing diagnoses require professional judgment.",
+      "New deterioration requires licensed clinical assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 537 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing standards of delegation",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-4-nursing-standards-of-delegation"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/15-4-nursing-standards-of-delegation",
+    "answerDistinction": [
+      "Unstable patients or complex positioning restrictions may require direct licensed nursing involvement.",
+      "قد تتطلب الحالة غير المستقرة أو قيود الوضعية المعقدة مشاركة مباشرة من ممرض مرخص."
+    ]
+  },
+  {
+    "id": "nf-2449",
+    "number": 2449,
+    "title": "Question 2449",
+    "topic": "fundamentals",
+    "question": [
+      "A patient scheduled for open reduction and internal fixation asks the nurse for details of operative risks and alternatives before signing consent. What is the best response?",
+      [
+        "Invent risk estimates",
+        "Provide appropriate nursing education and arrange for the responsible procedural clinician to answer unresolved consent questions",
+        "Tell the patient to sign before asking questions",
+        "Guarantee the surgery will be successful"
+      ],
+      1,
+      "The nurse can reinforce education while ensuring the responsible clinician addresses procedure-specific consent questions."
+    ],
+    "keyIdea": "The nurse supports understanding and advocates for clarification within professional scope.",
+    "keyIdeaAr": "يدعم الممرض الفهم ويطالب بالتوضيح ضمن نطاق الممارسة المهني.",
+    "rationales": [
+      "Invented estimates undermine informed consent.",
+      "The nurse can reinforce education while ensuring the responsible clinician addresses procedure-specific consent questions.",
+      "Consent must be voluntary and informed.",
+      "No outcome can be guaranteed."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 538 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Routine preoperative preparation can be explained by the nurse; unresolved material risks or alternatives require the responsible clinician.",
+      "يمكن للممرض شرح التحضير الروتيني قبل الجراحة؛ وتتطلب المخاطر الجوهرية أو البدائل غير الموضحة الرجوع للممارس المسؤول."
+    ]
+  },
+  {
+    "id": "nf-2450",
+    "number": 2450,
+    "title": "Question 2450",
+    "topic": "fundamentals",
+    "question": [
+      "Researchers evaluate whether a new questionnaire actually measures the theoretical concept of anxiety rather than a different construct. Which measurement property are they examining?",
+      [
+        "Test-retest reliability alone",
+        "Interrater agreement alone",
+        "Construct validity",
+        "Sample size"
+      ],
+      2,
+      "Construct validity concerns whether scores represent the intended theoretical construct."
+    ],
+    "keyIdea": "A measurement can be reliable without measuring the intended concept accurately.",
+    "keyIdeaAr": "قد تكون الأداة موثوقة دون أن تقيس المفهوم المقصود بدقة.",
+    "rationales": [
+      "Test-retest reliability measures stability.",
+      "Interrater agreement measures consistency between raters.",
+      "Construct validity concerns whether scores represent the intended theoretical construct.",
+      "Sample size does not define validity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 540 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/introductory-statistics-2e",
+    "answerDistinction": [
+      "Content validity concerns coverage of relevant content; criterion validity concerns relation to an appropriate external criterion.",
+      "تتعلق صلاحية المحتوى بتغطية عناصره؛ وتتعلق الصلاحية المعيارية بالارتباط بمعيار خارجي مناسب."
+    ]
+  },
+  {
+    "id": "nf-2451",
+    "number": 2451,
+    "title": "Question 2451",
+    "topic": "fundamentals",
+    "question": [
+      "Nurses, physicians, respiratory therapists and pharmacists jointly plan care with shared goals and complementary expertise. Which concept best describes this practice?",
+      [
+        "Independent parallel work without coordination",
+        "Unilateral delegation of every decision",
+        "Competition between professions",
+        "Interprofessional collaboration"
+      ],
+      3,
+      "Interprofessional collaboration combines expertise toward a shared patient goal."
+    ],
+    "keyIdea": "Collaboration requires clear roles, communication and respect for professional expertise.",
+    "keyIdeaAr": "يتطلب التعاون وضوح الأدوار والتواصل واحترام الخبرات المهنية.",
+    "rationales": [
+      "Uncoordinated parallel work lacks integration.",
+      "Delegation is not equivalent to shared collaboration.",
+      "Competition undermines the stated joint goal.",
+      "Interprofessional collaboration combines expertise toward a shared patient goal."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 542 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "A message sent from a nurse to a supervisor may be upward communication; it does not necessarily establish collaboration.",
+      "قد تكون الرسالة من الممرض إلى المشرف تواصلاً صاعداً؛ ولا تثبت بالضرورة وجود تعاون."
+    ]
+  },
+  {
+    "id": "nf-2452",
+    "number": 2452,
+    "title": "Question 2452",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse manager wants to organize possible contributors to a rise in IV-related infections into categories such as people, equipment, environment and processes. Which quality tool is best?",
+      [
+        "Fishbone cause-and-effect diagram",
+        "Histogram of patient ages",
+        "Pie chart of staff birthdays",
+        "Medication administration record alone"
+      ],
+      0,
+      "A fishbone diagram organizes hypotheses about contributing causes."
+    ],
+    "keyIdea": "A fishbone diagram supports cause exploration but does not prove causation.",
+    "keyIdeaAr": "يدعم مخطط عظم السمكة استكشاف الأسباب لكنه لا يثبت السببية.",
+    "rationales": [
+      "A fishbone diagram organizes hypotheses about contributing causes.",
+      "A histogram shows a numerical distribution.",
+      "The pie chart is unrelated to the investigation.",
+      "A medication record alone cannot organize system causes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 543 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ root cause analysis",
+        "url": "https://www.ahrq.gov/evidencenow/tools/root-cause-analysis.html"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/evidencenow/tools/root-cause-analysis.html",
+    "answerDistinction": [
+      "Use a run chart or control chart to examine changes over time, and a Pareto chart to rank categories by frequency.",
+      "استخدم مخطط الاتجاه أو الضبط لدراسة التغير مع الوقت ومخطط باريتو لترتيب الفئات حسب التكرار."
+    ]
+  },
+  {
+    "id": "nf-2453",
+    "number": 2453,
+    "title": "Question 2453",
+    "topic": "fundamentals",
+    "question": [
+      "A competent adult aged 19 is scheduled for elective surgery in a jurisdiction where the patient is legally authorized to consent. From whom should informed consent ordinarily be obtained?",
+      [
+        "Any visiting relative regardless of the patient's wishes",
+        "The patient",
+        "The assigned nursing assistant",
+        "Another patient on the ward"
+      ],
+      1,
+      "A legally authorized adult with decision-making capacity ordinarily makes their own informed choices."
+    ],
+    "keyIdea": "Confirm capacity, voluntariness, disclosure and the jurisdiction-specific consent process.",
+    "keyIdeaAr": "تحقق من الأهلية والطوعية والإفصاح وإجراءات الموافقة الخاصة بالجهة التنظيمية.",
+    "rationales": [
+      "Relatives cannot override a competent patient's decision.",
+      "A legally authorized adult with decision-making capacity ordinarily makes their own informed choices.",
+      "The assistant is not the patient's authorized surrogate.",
+      "Another patient has no authority."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 544 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If capacity is absent, an authorized surrogate or other lawful decision-making process may be needed.",
+      "عند غياب الأهلية قد يلزم بديل مخول أو إجراء قانوني آخر لاتخاذ القرار."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
