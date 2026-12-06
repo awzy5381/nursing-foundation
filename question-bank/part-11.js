@@ -31164,6 +31164,450 @@ const items=[
       "An out-of-range result needs timely follow-up testing; symptoms or a strong family history may justify evaluation even after an in-range result.",
       "تتطلب النتيجة خارج النطاق فحوص متابعة في الوقت المناسب؛ وقد تستدعي الأعراض أو التاريخ العائلي القوي التقييم حتى بعد نتيجة ضمن النطاق."
     ]
+  },
+  {
+    "id": "nf-2890",
+    "number": 2890,
+    "title": "Question 2890",
+    "topic": "maternity",
+    "question": [
+      "A healthy term newborn is stable and maintaining normal temperature after birth. Under WHO guidance, when should the first routine bath ideally occur?",
+      [
+        "Immediately before skin-to-skin care",
+        "At least 24 hours after birth",
+        "Within the first 15 minutes",
+        "Only after six weeks"
+      ],
+      1,
+      "WHO recommends delaying the first bath for at least 24 hours."
+    ],
+    "keyIdea": "Delaying the first bath helps reduce heat loss and supports early skin-to-skin contact and feeding.",
+    "keyIdeaAr": "يساعد تأخير الحمام الأول على تقليل فقدان الحرارة ودعم التلامس الجلدي والرضاعة المبكرة.",
+    "rationales": [
+      "Immediate bathing may disrupt temperature regulation and early contact.",
+      "WHO recommends delaying the first bath for at least 24 hours.",
+      "A bath in the first minutes is unnecessary for routine care.",
+      "A six-week delay is not the standard recommendation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1485 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Caring for a newborn",
+        "url": "https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns"
+      }
+    ],
+    "reference": "https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns",
+    "answerDistinction": [
+      "If the infant is unstable or hypothermic, defer routine bathing until clinically appropriate. Follow infection-control precautions when specific exposures require them.",
+      "إذا كان الرضيع غير مستقر أو منخفض الحرارة فأجّل الحمام الروتيني حتى يصبح مناسباً سريرياً، واتبع احتياطات مكافحة العدوى عند وجود تعرضات خاصة."
+    ]
+  },
+  {
+    "id": "nf-2891",
+    "number": 2891,
+    "title": "Question 2891",
+    "topic": "maternity",
+    "question": [
+      "A newborn with known congenital diaphragmatic hernia requires respiratory support at birth. The specialist resuscitation team is present. Which routine approach should the team avoid when feasible?",
+      [
+        "Prepared endotracheal airway management",
+        "Gastric decompression according to the specialist plan",
+        "Positive-pressure ventilation through a face mask",
+        "Continuous assessment of oxygenation and perfusion"
+      ],
+      2,
+      "Mask ventilation may inflate herniated bowel and compromise lung expansion."
+    ],
+    "keyIdea": "In congenital diaphragmatic hernia, gastrointestinal distension may further compress the lungs; airway management follows a specialized neonatal pathway.",
+    "keyIdeaAr": "في الفتق الحجابي الخلقي قد يزيد تمدد الجهاز الهضمي من ضغط الرئتين؛ ويُدبّر مجرى الهواء وفق مسار تخصصي لحديثي الولادة.",
+    "rationales": [
+      "An endotracheal airway is generally preferred when ventilation is needed.",
+      "Gastric decompression helps limit bowel distension.",
+      "Mask ventilation may inflate herniated bowel and compromise lung expansion.",
+      "Monitoring is essential during stabilization."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1486 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ANZCOR: Newborn resuscitation in special circumstances",
+        "url": "https://www.anzcor.org/home/neonatal-resuscitation/guideline-13-8-the-resuscitation-of-the-newborn-in-special-circumstances"
+      }
+    ],
+    "reference": "https://www.anzcor.org/home/neonatal-resuscitation/guideline-13-8-the-resuscitation-of-the-newborn-in-special-circumstances",
+    "answerDistinction": [
+      "This is an exception to routine newborn mask ventilation. If the airway cannot be established, the resuscitation team must balance immediate oxygenation and ventilation needs against the risk of gastric inflation.",
+      "هذه حالة استثنائية من التهوية الروتينية بالقناع؛ وإذا تعذر تأمين مجرى الهواء فعلى فريق الإنعاش موازنة الحاجة الفورية للأكسجة والتهوية مع خطر تمدد المعدة."
+    ]
+  },
+  {
+    "id": "nf-2892",
+    "number": 2892,
+    "title": "Question 2892",
+    "topic": "maternity",
+    "question": [
+      "A newborn is suspected of having congenital cytomegalovirus infection. Which laboratory approach is appropriate to establish congenital infection?",
+      [
+        "Maternal blood glucose measurement",
+        "Wait until six months to obtain the first CMV sample",
+        "Saliva CMV PCR within the first three weeks, with urine PCR confirmation",
+        "A routine bacterial throat culture alone"
+      ],
+      2,
+      "Early saliva PCR with urine confirmation is an accepted approach."
+    ],
+    "keyIdea": "Congenital CMV diagnosis requires appropriately timed viral testing, generally within 21 days of birth.",
+    "keyIdeaAr": "يتطلب تشخيص عدوى الفيروس المضخم للخلايا الخلقية فحصاً فيروسياً في الوقت المناسب، عادة خلال 21 يوماً من الولادة.",
+    "rationales": [
+      "Glucose testing does not detect CMV.",
+      "Late testing may not distinguish congenital from postnatal infection.",
+      "Early saliva PCR with urine confirmation is an accepted approach.",
+      "A bacterial culture does not identify CMV DNA."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1489 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Laboratory testing for congenital CMV",
+        "url": "https://www.cdc.gov/cytomegalovirus/php/laboratories/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/cytomegalovirus/php/laboratories/index.html",
+    "answerDistinction": [
+      "Saliva specimens should be collected more than one hour after breastfeeding to reduce contamination risk. A positive saliva result requires urine confirmation.",
+      "تُجمع عينة اللعاب بعد أكثر من ساعة من الرضاعة الطبيعية لتقليل خطر التلوث، وتحتاج نتيجة اللعاب الإيجابية إلى تأكيد بعينة البول."
+    ]
+  },
+  {
+    "id": "nf-2893",
+    "number": 2893,
+    "title": "Question 2893",
+    "topic": "leadership",
+    "question": [
+      "A researcher reports a positive Pearson correlation coefficient without giving its numerical magnitude, and a two-sided p-value of 0.002 for testing zero correlation. At alpha = 0.05, what can be concluded?",
+      [
+        "The correlation must be strong",
+        "There is evidence of a positive linear association, but its strength cannot be determined from the information provided",
+        "The relationship is negative",
+        "The result proves that one variable causes the other"
+      ],
+      1,
+      "The reported sign gives direction, and the p-value supports statistical significance under the test assumptions."
+    ],
+    "keyIdea": "The sign of r describes direction, the absolute value describes linear association strength, and the p-value addresses evidence against the null hypothesis.",
+    "keyIdeaAr": "تحدد إشارة معامل الارتباط اتجاه العلاقة، وتحدد قيمته المطلقة قوة العلاقة الخطية، بينما تعكس القيمة الاحتمالية الدليل ضد الفرضية الصفرية.",
+    "rationales": [
+      "The coefficient magnitude is needed to assess strength.",
+      "The reported sign gives direction, and the p-value supports statistical significance under the test assumptions.",
+      "The reported coefficient is positive.",
+      "Correlation does not establish causation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1493 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Penn State: Correlation and regression",
+        "url": "https://online.stat.psu.edu/stat200/Lesson12"
+      }
+    ],
+    "reference": "https://online.stat.psu.edu/stat200/Lesson12",
+    "answerDistinction": [
+      "A large sample can produce a small p-value for a weak association. Clinical importance, uncertainty and potential confounding must be evaluated separately.",
+      "قد تنتج عينة كبيرة قيمة احتمالية صغيرة لعلاقة ضعيفة؛ ويجب تقييم الأهمية السريرية وعدم اليقين والعوامل المربكة بصورة منفصلة."
+    ]
+  },
+  {
+    "id": "nf-2894",
+    "number": 2894,
+    "title": "Question 2894",
+    "topic": "leadership",
+    "question": [
+      "A nurse researcher wants to test whether observed counts across mutually exclusive categories agree with a specified expected distribution. Observations are independent and expected counts are adequate. Which test is appropriate?",
+      [
+        "Paired t-test",
+        "Pearson correlation",
+        "Chi-square goodness-of-fit test",
+        "Kaplan–Meier survival analysis"
+      ],
+      2,
+      "The goodness-of-fit test compares observed with expected category counts."
+    ],
+    "keyIdea": "Chi-square goodness-of-fit evaluates whether observed categorical frequencies differ from a specified distribution.",
+    "keyIdeaAr": "يقيّم اختبار كاي تربيع لحسن المطابقة ما إذا كانت التكرارات الفئوية المرصودة تختلف عن توزيع محدد.",
+    "rationales": [
+      "A paired t-test compares paired numerical measurements.",
+      "Correlation assesses association between quantitative variables.",
+      "The goodness-of-fit test compares observed with expected category counts.",
+      "Survival analysis evaluates time-to-event data."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1497 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIST: Chi-square goodness-of-fit",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35f.htm"
+      }
+    ],
+    "reference": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35f.htm",
+    "answerDistinction": [
+      "For association between two categorical variables, use a chi-square test of independence when assumptions hold. Sparse counts may require another appropriate method.",
+      "لدراسة العلاقة بين متغيرين فئويين يُستخدم اختبار كاي تربيع للاستقلال عند تحقق الافتراضات؛ وقد تتطلب التكرارات الصغيرة طريقة أخرى مناسبة."
+    ]
+  },
+  {
+    "id": "nf-2895",
+    "number": 2895,
+    "title": "Question 2895",
+    "topic": "medical",
+    "question": [
+      "A child develops superficial sores around the nose and mouth that rupture and leave golden, honey-colored crusts. Which condition is most consistent with the findings?",
+      [
+        "Impetigo",
+        "Psoriasis",
+        "Vitiligo",
+        "Uncomplicated acne"
+      ],
+      0,
+      "Honey-colored crusting is characteristic of nonbullous impetigo."
+    ],
+    "keyIdea": "Impetigo is a contagious superficial bacterial skin infection, often involving Staphylococcus aureus or group A streptococcus.",
+    "keyIdeaAr": "القوباء عدوى جلدية جرثومية سطحية معدية، غالباً ما ترتبط بالمكورات العنقودية الذهبية أو العقديات من المجموعة أ.",
+    "rationales": [
+      "Honey-colored crusting is characteristic of nonbullous impetigo.",
+      "Psoriasis usually produces well-defined scaly plaques.",
+      "Vitiligo causes pigment loss rather than crusted sores.",
+      "Acne usually involves comedones and inflammatory follicles."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1499 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Clinical guidance for impetigo",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html",
+    "answerDistinction": [
+      "Spreading erythema, fever or systemic illness warrants reassessment for more extensive infection. Treatment depends on extent and local guidance.",
+      "يستلزم الاحمرار المنتشر أو الحمى أو المرض الجهازي إعادة تقييم لاحتمال عدوى أوسع؛ ويعتمد العلاج على مدى الإصابة والإرشادات المحلية."
+    ]
+  },
+  {
+    "id": "nf-2896",
+    "number": 2896,
+    "title": "Question 2896",
+    "topic": "leadership",
+    "question": [
+      "Researchers assess the same children at age four, then repeat assessments of those children at ages seven and ten to examine change. Which design feature best describes the study?",
+      [
+        "Cross-sectional measurement at one time point",
+        "Longitudinal follow-up",
+        "A single case report",
+        "A laboratory assay without participant follow-up"
+      ],
+      1,
+      "Repeated assessment across time is longitudinal."
+    ],
+    "keyIdea": "Longitudinal designs measure change or outcomes over time, often by repeatedly assessing the same participants.",
+    "keyIdeaAr": "تقيس الدراسات الطولية التغير أو النتائج عبر الزمن، وغالباً من خلال تقييم المشاركين أنفسهم بصورة متكررة.",
+    "rationales": [
+      "A cross-sectional study provides a snapshot at one time point.",
+      "Repeated assessment across time is longitudinal.",
+      "A case report describes an individual case.",
+      "The study follows participants over time."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1502 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Longitudinal methods in health behavior and nursing research",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8459825/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8459825/",
+    "answerDistinction": [
+      "A longitudinal design can be observational or interventional; it does not by itself demonstrate causation. Loss to follow-up can introduce bias.",
+      "قد يكون التصميم الطولي رصدياً أو تدخلياً؛ ولا يثبت السببية بحد ذاته، وقد يؤدي فقدان المتابعة إلى التحيز."
+    ]
+  },
+  {
+    "id": "nf-2897",
+    "number": 2897,
+    "title": "Question 2897",
+    "topic": "medical",
+    "question": [
+      "A patient sees nearby objects clearly without correction but distant road signs appear blurred. Which refractive error is most consistent with this finding?",
+      [
+        "Myopia",
+        "Hyperopia as the defining explanation",
+        "Color vision deficiency",
+        "Presbyopia causing isolated difficulty seeing near objects"
+      ],
+      0,
+      "Myopia typically makes distant objects appear blurred."
+    ],
+    "keyIdea": "Myopia occurs when light focuses in front of the retina rather than on it, reducing distance clarity.",
+    "keyIdeaAr": "يحدث قصر النظر عندما تتجمع الأشعة أمام الشبكية بدلاً من سطحها، مما يقلل وضوح الرؤية البعيدة.",
+    "rationales": [
+      "Myopia typically makes distant objects appear blurred.",
+      "Hyperopia often affects near focus, depending on accommodation.",
+      "Color vision deficiency affects color discrimination.",
+      "Presbyopia primarily affects near focusing with age."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1509 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "National Eye Institute: Myopia",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia"
+      }
+    ],
+    "reference": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia",
+    "answerDistinction": [
+      "Sudden visual loss, new flashes or a curtain across vision requires urgent eye assessment rather than routine refractive correction.",
+      "يستلزم فقدان الرؤية المفاجئ أو الومضات الجديدة أو ظهور ستار على الرؤية تقييماً عاجلاً للعين بدلاً من تصحيح انكساري روتيني."
+    ]
+  },
+  {
+    "id": "nf-2898",
+    "number": 2898,
+    "title": "Question 2898",
+    "topic": "medical",
+    "question": [
+      "A patient with a presumed conjunctivitis develops marked photophobia and eye pain. Which nursing action is most appropriate?",
+      [
+        "Advise a dark room as the only treatment",
+        "Arrange urgent eye assessment because the symptoms may indicate a more serious condition",
+        "Recommend borrowing someone else's steroid eye drops",
+        "Reassure that severe photophobia is always harmless"
+      ],
+      1,
+      "Significant photophobia and eye pain are red flags requiring urgent evaluation."
+    ],
+    "keyIdea": "A painful red eye with marked light sensitivity can indicate keratitis, uveitis or another condition requiring urgent assessment.",
+    "keyIdeaAr": "قد يشير احمرار العين المؤلم مع الحساسية الشديدة للضوء إلى التهاب القرنية أو العنبية أو حالة أخرى تتطلب تقييماً عاجلاً.",
+    "rationales": [
+      "Reducing light may improve comfort but does not address serious causes.",
+      "Significant photophobia and eye pain are red flags requiring urgent evaluation.",
+      "Unsupervised steroid drops may worsen some ocular infections.",
+      "Severe photophobia cannot be assumed benign."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1517 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Red eye",
+        "url": "https://www.nhs.uk/symptoms/red-eye/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/symptoms/red-eye/",
+    "answerDistinction": [
+      "Mild itching and watery discharge without pain, vision change or marked photophobia may fit uncomplicated allergic conjunctivitis. Contact lens use increases concern for keratitis.",
+      "قد تتوافق الحكة الخفيفة والإفرازات المائية دون ألم أو تغير الرؤية أو رهاب الضوء الشديد مع التهاب ملتحمة تحسسي بسيط؛ ويزيد ارتداء العدسات اللاصقة الاشتباه بالتهاب القرنية."
+    ]
+  },
+  {
+    "id": "nf-2899",
+    "number": 2899,
+    "title": "Question 2899",
+    "topic": "leadership",
+    "question": [
+      "In a qualitative interview study using an approach where saturation is appropriate, additional interviews no longer generate relevant new themes. Which concept is being described?",
+      [
+        "Random allocation",
+        "Data or thematic saturation",
+        "Statistical power",
+        "Blinding"
+      ],
+      1,
+      "Saturation describes redundancy or lack of meaningful new findings under an appropriate qualitative design."
+    ],
+    "keyIdea": "Qualitative saturation is a reasoned assessment of whether further data add relevant insights or themes, not a fixed number of interviews.",
+    "keyIdeaAr": "تشبع البيانات النوعية تقييم مبرر لما إذا كانت البيانات الإضافية تضيف رؤى أو موضوعات ذات صلة، وليس عدداً ثابتاً من المقابلات.",
+    "rationales": [
+      "Random allocation concerns assignment to study groups.",
+      "Saturation describes redundancy or lack of meaningful new findings under an appropriate qualitative design.",
+      "Statistical power concerns detecting effects in quantitative research.",
+      "Blinding reduces certain biases by concealing information."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1518 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "BMJ Evidence-Based Nursing: Data saturation",
+        "url": "https://doi.org/10.1136/ebnurs-2026-104609"
+      }
+    ],
+    "reference": "https://doi.org/10.1136/ebnurs-2026-104609",
+    "answerDistinction": [
+      "Not all qualitative methodologies use saturation. Researchers should explain their sampling rationale and how adequacy was assessed.",
+      "لا تستخدم جميع المنهجيات النوعية التشبع؛ وينبغي للباحثين شرح مبررات اختيار العينة وكيفية تقييم كفايتها."
+    ]
+  },
+  {
+    "id": "nf-2900",
+    "number": 2900,
+    "title": "Question 2900",
+    "topic": "medical",
+    "question": [
+      "One week after corneal transplantation, a patient reports a newly red eye, increasing light sensitivity and blurred vision. What should the nurse advise?",
+      [
+        "Wait until the next routine follow-up",
+        "Stop prescribed eye drops without contacting the surgeon",
+        "Seek urgent ophthalmology assessment for possible graft rejection or infection",
+        "Rub the eye to relieve discomfort"
+      ],
+      2,
+      "These symptoms may indicate graft rejection or another urgent postoperative complication."
+    ],
+    "keyIdea": "New redness, pain, photophobia or reduced vision after a corneal transplant requires urgent specialist assessment.",
+    "keyIdeaAr": "يستلزم الاحمرار أو الألم أو رهاب الضوء أو انخفاض الرؤية حديث الظهور بعد زرع القرنية تقييماً تخصصياً عاجلاً.",
+    "rationales": [
+      "Delaying assessment may threaten the graft.",
+      "Medication changes require specialist advice.",
+      "These symptoms may indicate graft rejection or another urgent postoperative complication.",
+      "Rubbing the eye may damage healing tissues."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1521 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Moorfields Eye Hospital: Corneal transplantation",
+        "url": "https://www.moorfields.nhs.uk/for-patients/information-hub/corneal-transplantation-penetrating-keratoplasty"
+      }
+    ],
+    "reference": "https://www.moorfields.nhs.uk/for-patients/information-hub/corneal-transplantation-penetrating-keratoplasty",
+    "answerDistinction": [
+      "Redness alone does not confirm rejection; infection and other postoperative complications can present similarly. Continue prescribed care unless advised otherwise by the ophthalmology team.",
+      "لا يؤكد الاحمرار وحده الرفض؛ فقد تظهر العدوى ومضاعفات أخرى بصورة مشابهة. استمر في الرعاية الموصوفة ما لم يوجه فريق العيون بخلاف ذلك."
+    ]
+  },
+  {
+    "id": "nf-2901",
+    "number": 2901,
+    "title": "Question 2901",
+    "topic": "medical",
+    "question": [
+      "A previously dry school-aged child develops new bedwetting, excessive thirst, frequent daytime urination and weight loss. Which action is most appropriate?",
+      [
+        "Assume the symptoms are behavioral",
+        "Arrange urgent assessment for possible type 1 diabetes and blood glucose testing",
+        "Restrict fluid intake until symptoms stop",
+        "Wait several weeks before reporting the changes"
+      ],
+      1,
+      "Polyuria, polydipsia and weight loss warrant urgent diabetes evaluation."
+    ],
+    "keyIdea": "New enuresis may reflect osmotic diuresis from hyperglycemia, particularly when accompanied by thirst and weight loss.",
+    "keyIdeaAr": "قد يعكس التبول اللاإرادي حديث الظهور إدرار البول التناضحي الناجم عن فرط سكر الدم، خصوصاً إذا ترافق مع العطش وفقدان الوزن.",
+    "rationales": [
+      "The combination suggests a possible medical cause.",
+      "Polyuria, polydipsia and weight loss warrant urgent diabetes evaluation.",
+      "Fluid restriction can worsen dehydration.",
+      "Delayed recognition risks progression to diabetic ketoacidosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1530 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Type 1 diabetes symptoms",
+        "url": "https://www.nhs.uk/conditions/type-1-diabetes/symptoms/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/type-1-diabetes/symptoms/",
+    "answerDistinction": [
+      "Vomiting, abdominal pain, deep or rapid breathing, or reduced consciousness raises concern for DKA and requires emergency assessment.",
+      "يثير القيء أو ألم البطن أو التنفس العميق أو السريع أو انخفاض الوعي الاشتباه بالحماض الكيتوني السكري ويستلزم تقييماً إسعافياً."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
