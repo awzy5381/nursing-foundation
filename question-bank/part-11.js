@@ -22876,6 +22876,1042 @@ const items=[
       "Maternal hypoxemia is a separate indication for oxygen; persistent abnormal tracing may require expedited birth.",
       "نقص أكسجة الأم استطباب مستقل للأكسجين؛ وقد يتطلب التخطيط غير الطبيعي المستمر تسريع الولادة."
     ]
+  },
+  {
+    "id": "nf-2666",
+    "number": 2666,
+    "title": "Question 2666",
+    "topic": "maternity",
+    "question": [
+      "A patient at 36 weeks of pregnancy plans a six-hour flight. Which counseling should the nurse prioritize?",
+      [
+        "Guarantee that travel is safe because hydration prevents all complications",
+        "Recommend remaining seated without moving for the entire flight",
+        "Review obstetric risk and airline restrictions with the maternity team before travel; discuss mobility and hydration if travel is appropriate",
+        "Advise ignoring contractions or fluid leakage until arrival"
+      ],
+      2,
+      "Late gestation and prolonged travel require individual assessment and awareness of airline rules."
+    ],
+    "keyIdea": "Air travel guidance depends on gestational age, complications, flight length and access to care.",
+    "keyIdeaAr": "تعتمد إرشادات السفر الجوي على عمر الحمل والمضاعفات ومدة الرحلة وإمكانية الوصول للرعاية.",
+    "rationales": [
+      "Hydration cannot eliminate obstetric or thrombotic risk.",
+      "Prolonged immobility increases venous stasis.",
+      "Late gestation and prolonged travel require individual assessment and awareness of airline rules.",
+      "Signs of labor or membrane rupture require assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 842 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACOG air travel during pregnancy",
+        "url": "https://www.acog.org/womens-health/faqs/travel-during-pregnancy"
+      }
+    ],
+    "reference": "https://www.acog.org/womens-health/faqs/travel-during-pregnancy",
+    "answerDistinction": [
+      "Bleeding, suspected labor or significant complications may make travel inappropriate; obtain clinical advice before departure.",
+      "قد يجعل النزف أو اشتباه المخاض أو المضاعفات المهمة السفر غير مناسب؛ اطلب المشورة السريرية قبل المغادرة."
+    ]
+  },
+  {
+    "id": "nf-2667",
+    "number": 2667,
+    "title": "Question 2667",
+    "topic": "maternity",
+    "question": [
+      "A woman has recurrent external genital warts but no other cervical cancer risk factors or abnormal screening results. What should the nurse explain about cervical screening?",
+      [
+        "Repeat cervical cytology every month solely because warts recur",
+        "Stop cervical screening permanently",
+        "Assume all genital warts indicate cervical cancer",
+        "Follow the age-appropriate local screening schedule; external warts alone do not require more frequent screening"
+      ],
+      3,
+      "External genital warts alone do not justify shorter screening intervals."
+    ],
+    "keyIdea": "Cervical screening intervals depend on age, test method, risk and prior results.",
+    "keyIdeaAr": "تعتمد فواصل فحص عنق الرحم على العمر وطريقة الفحص والخطورة والنتائج السابقة.",
+    "rationales": [
+      "Monthly screening is not routine.",
+      "Cervical screening remains indicated according to eligibility.",
+      "Most genital warts are associated with low-risk HPV types.",
+      "External genital warts alone do not justify shorter screening intervals."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 845 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC anogenital warts",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm"
+      }
+    ],
+    "reference": "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
+    "answerDistinction": [
+      "Immunosuppression or abnormal prior cervical results may require a different schedule.",
+      "قد يتطلب تثبيط المناعة أو نتائج عنق الرحم السابقة غير الطبيعية جدولاً مختلفاً."
+    ]
+  },
+  {
+    "id": "nf-2668",
+    "number": 2668,
+    "title": "Question 2668",
+    "topic": "maternity",
+    "question": [
+      "How are pregnancy trimesters conventionally divided by gestational age?",
+      [
+        "First through 13 weeks 6 days; second 14 through 27 weeks 6 days; third from 28 weeks",
+        "Each lasts exactly ten weeks",
+        "The third begins at 20 weeks",
+        "The first ends at 28 weeks"
+      ],
+      0,
+      "These are commonly used trimester boundaries."
+    ],
+    "keyIdea": "A trimester is an approximate third of pregnancy rather than an identical fixed length.",
+    "keyIdeaAr": "الثلث فترة تقارب ثلث الحمل وليس مدة متطابقة ثابتة.",
+    "rationales": [
+      "These are commonly used trimester boundaries.",
+      "Ten weeks each would not encompass a typical pregnancy.",
+      "Twenty weeks is within the second trimester.",
+      "Twenty-eight weeks marks the beginning of the third trimester."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 848 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Use the stated gestational-week convention when a particular institution uses different boundary terminology.",
+      "استخدم اصطلاح أسابيع الحمل المحدد عندما تستعمل المنشأة حدوداً مختلفة."
+    ]
+  },
+  {
+    "id": "nf-2669",
+    "number": 2669,
+    "title": "Question 2669",
+    "topic": "maternity",
+    "question": [
+      "During labor the fetal heart rate suddenly falls to 100 beats/min and remains low. Which initial response is appropriate?",
+      [
+        "Assume the rate is normal regardless of duration and tracing",
+        "Reposition the mother away from supine, check maternal pulse and fetal tracing, assess causes and call for prompt obstetric review",
+        "Increase oxytocin without checking contractions",
+        "Wait until the next scheduled observation"
+      ],
+      1,
+      "Persistent acute slowing requires prompt evaluation and measures to address reversible causes."
+    ],
+    "keyIdea": "Distinguish a brief deceleration from prolonged bradycardia and verify that the monitor is tracking the fetal rather than maternal pulse.",
+    "keyIdeaAr": "فرّق بين التباطؤ القصير وبطء القلب المطول وتحقق من أن الجهاز يتتبع نبض الجنين لا الأم.",
+    "rationales": [
+      "One hundred is below the usual baseline range.",
+      "Persistent acute slowing requires prompt evaluation and measures to address reversible causes.",
+      "Increasing contractions can worsen compromise.",
+      "Delay can be dangerous."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 849 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG229 fetal monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations",
+    "answerDistinction": [
+      "Persistent acute bradycardia or a prolonged deceleration may require expedited birth; follow the urgent fetal-monitoring protocol.",
+      "قد يتطلب بطء القلب الحاد المستمر أو التباطؤ المطول تسريع الولادة؛ اتبع بروتوكول المراقبة الجنينية العاجل."
+    ]
+  },
+  {
+    "id": "nf-2670",
+    "number": 2670,
+    "title": "Question 2670",
+    "topic": "maternity",
+    "question": [
+      "Approximately when does blastocyst implantation begin after fertilization?",
+      [
+        "Within one hour of fertilization",
+        "Exactly 24 hours after fertilization",
+        "About six to seven days after fertilization",
+        "Only after eight weeks"
+      ],
+      2,
+      "Implantation usually begins around day six or seven."
+    ],
+    "keyIdea": "Implantation is a process that begins around day six or seven and continues over subsequent days.",
+    "keyIdeaAr": "الانغراس عملية تبدأ نحو اليوم السادس أو السابع وتستمر خلال الأيام التالية.",
+    "rationales": [
+      "Fertilization precedes cleavage and blastocyst development.",
+      "The embryo has not normally reached implantation readiness at 24 hours.",
+      "Implantation usually begins around day six or seven.",
+      "Implantation occurs much earlier than eight weeks."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 850 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "If the question asks when implantation is largely complete rather than begins, roughly days 10–12 may be appropriate.",
+      "إذا سأل السؤال عن اكتمال الانغراس إلى حد كبير بدلاً من بدايته فقد تناسب الأيام 10–12 تقريباً."
+    ]
+  },
+  {
+    "id": "nf-2671",
+    "number": 2671,
+    "title": "Question 2671",
+    "topic": "maternity",
+    "question": [
+      "After fertilization in the fallopian tube, when does the developing embryo usually reach the uterine cavity?",
+      [
+        "Immediately as a one-cell zygote",
+        "Exactly 24 days later",
+        "After the first trimester",
+        "Approximately three to four days later, around the morula stage"
+      ],
+      3,
+      "Cleavage occurs during tubal transit and the embryo typically enters the uterus around days three to four."
+    ],
+    "keyIdea": "Distinguish fertilization, tubal transport, blastocyst development and implantation.",
+    "keyIdeaAr": "فرّق بين الإخصاب والنقل عبر الأنبوب وتطور الكيسة الأريمية والانغراس.",
+    "rationales": [
+      "Fertilization ordinarily occurs in the tube.",
+      "Twenty-four days is far too late.",
+      "The embryo normally implants in early pregnancy.",
+      "Cleavage occurs during tubal transit and the embryo typically enters the uterus around days three to four."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 852 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Implantation begins later, usually around day six or seven after fertilization.",
+      "يبدأ الانغراس لاحقاً عادة نحو اليوم السادس أو السابع بعد الإخصاب."
+    ]
+  },
+  {
+    "id": "nf-2672",
+    "number": 2672,
+    "title": "Question 2672",
+    "topic": "maternity",
+    "question": [
+      "A mother with HIV has not achieved viral suppression during pregnancy and asks about infant feeding. Under NIH perinatal guidance, which approach is recommended when safe replacement feeding is available?",
+      [
+        "Use properly prepared formula or banked pasteurized donor milk and coordinate specialist infant prophylaxis and follow-up",
+        "Breastfeed without antiretroviral treatment or follow-up",
+        "Assume breast milk transmission is impossible",
+        "Delay infant HIV assessment until school age"
+      ],
+      0,
+      "Replacement feeding avoids transmission through breast milk in this high-risk setting."
+    ],
+    "keyIdea": "Infant feeding counseling depends on maternal treatment, viral suppression, resources and national guidance.",
+    "keyIdeaAr": "تعتمد مشورة تغذية الرضع على علاج الأم والكبت الفيروسي والموارد والإرشادات الوطنية.",
+    "rationales": [
+      "Replacement feeding avoids transmission through breast milk in this high-risk setting.",
+      "Unsuppressed HIV increases transmission risk.",
+      "Breast milk transmission remains possible.",
+      "Infant prophylaxis and testing are time-sensitive."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 853 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH perinatal HIV infant feeding",
+        "url": "https://clinicalinfo.hiv.gov/en/guidelines/perinatal/preventing-transmission-infant-feeding"
+      }
+    ],
+    "reference": "https://clinicalinfo.hiv.gov/en/guidelines/perinatal/preventing-transmission-infant-feeding",
+    "answerDistinction": [
+      "With sustained viral suppression on ART, NIH supports counseling about feeding options; breastfeeding risk is low but not zero, and local guidance may differ.",
+      "مع الكبت الفيروسي المستدام بالعلاج تدعم إرشادات NIH مناقشة خيارات التغذية؛ وخطر الرضاعة منخفض لكنه غير معدوم وقد تختلف الإرشادات المحلية."
+    ]
+  },
+  {
+    "id": "nf-2673",
+    "number": 2673,
+    "title": "Question 2673",
+    "topic": "maternity",
+    "question": [
+      "In a typical singleton pregnancy at approximately 36 weeks, where is the uterine fundus often located?",
+      [
+        "Below the pubic symphysis",
+        "Near the xiphoid process",
+        "At the umbilicus in all pregnancies",
+        "Within the pelvis"
+      ],
+      1,
+      "The fundus often approaches its highest anatomical position near the xiphoid around 36 weeks."
+    ],
+    "keyIdea": "Anatomical fundal landmarks are approximate and influenced by fetal position and maternal characteristics.",
+    "keyIdeaAr": "معالم قاع الرحم التشريحية تقريبية وتتأثر بوضع الجنين وخصائص الأم.",
+    "rationales": [
+      "The uterus has expanded well beyond the pelvis.",
+      "The fundus often approaches its highest anatomical position near the xiphoid around 36 weeks.",
+      "The umbilicus is a conventional landmark around 20 weeks.",
+      "The uterus is abdominal at this stage."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 854 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Near term, engagement of the presenting part may lower the fundus; abnormal growth trends require evaluation.",
+      "قرب تمام الحمل قد ينخفض القاع بسبب نزول الجزء المتقدم؛ وتتطلب اتجاهات النمو غير الطبيعية التقييم."
+    ]
+  },
+  {
+    "id": "nf-2674",
+    "number": 2674,
+    "title": "Question 2674",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient asks which investigation can assess fetal anatomy, growth and placental location. Which is most appropriate?",
+      [
+        "Maternal urine dipstick alone",
+        "A routine maternal chest radiograph",
+        "Obstetric ultrasonography",
+        "A maternal hemoglobin measurement alone"
+      ],
+      2,
+      "Ultrasound evaluates fetal anatomy and growth and placental location."
+    ],
+    "keyIdea": "No single test establishes every aspect of fetal wellbeing; choose testing for the clinical indication.",
+    "keyIdeaAr": "لا يحدد اختبار واحد جميع جوانب سلامة الجنين؛ اختر الفحص حسب الاستطباب السريري.",
+    "rationales": [
+      "Urinalysis assesses maternal urinary findings.",
+      "Chest radiography is not a routine fetal anatomy test.",
+      "Ultrasound evaluates fetal anatomy and growth and placental location.",
+      "Hemoglobin measures maternal anemia, not fetal anatomy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 855 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Reduced fetal movements or suspected compromise may require fetal heart assessment, cardiotocography or other targeted investigations.",
+      "قد يتطلب نقص حركات الجنين أو الاشتباه بتأثره تقييم النبض أو التخطيط القلبي الرحمي أو فحوصاً موجهة أخرى."
+    ]
+  },
+  {
+    "id": "nf-2675",
+    "number": 2675,
+    "title": "Question 2675",
+    "topic": "maternity",
+    "question": [
+      "Shortly after birth a patient becomes hypotensive, pale and tachycardic. Which action is the priority?",
+      [
+        "Use steep Trendelenburg positioning as the only treatment",
+        "Encourage the patient to walk to the bathroom",
+        "Wait until the next routine vital-sign check",
+        "Activate urgent maternal assessment and hemorrhage response, assess bleeding and uterine tone and support circulation"
+      ],
+      3,
+      "Postpartum hypotension with tachycardia may reflect hemorrhage or another serious cause requiring emergency management."
+    ],
+    "keyIdea": "Assess airway, breathing and circulation, quantify blood loss and activate the appropriate emergency protocol.",
+    "keyIdeaAr": "قيّم مجرى الهواء والتنفس والدوران وقدّر فقد الدم وفعّل بروتوكول الطوارئ المناسب.",
+    "rationales": [
+      "Positioning alone does not treat shock.",
+      "Ambulation risks collapse.",
+      "Delay may worsen the outcome.",
+      "Postpartum hypotension with tachycardia may reflect hemorrhage or another serious cause requiring emergency management."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 856 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "Even limited visible bleeding does not exclude concealed hemorrhage; consider alternative causes of shock as well.",
+      "حتى النزف الظاهر المحدود لا يستبعد النزف الخفي؛ ضع أسباب الصدمة البديلة في الاعتبار أيضاً."
+    ]
+  },
+  {
+    "id": "nf-2676",
+    "number": 2676,
+    "title": "Question 2676",
+    "topic": "maternity",
+    "question": [
+      "At a routine 34-week antenatal visit, a fetal heart rate of 120 beats/min is confirmed with no other concerning findings. At the previous visit it was 160. How should this be interpreted?",
+      [
+        "Both values are within the usual fetal baseline range; assess the current clinical context rather than diagnosing bradycardia from the difference alone",
+        "The current rate always establishes severe fetal bradycardia",
+        "The previous rate proves fetal tachycardia",
+        "Immediate birth is required solely because the two measurements differ"
+      ],
+      0,
+      "The usual baseline range is 110–160 beats/min, and separate spot measurements do not establish an acute tracing change."
+    ],
+    "keyIdea": "Interpret fetal heart rate alongside gestational age, movements, duration and other findings.",
+    "keyIdeaAr": "فسر نبض الجنين مع عمر الحمل والحركات والمدة والنتائج الأخرى.",
+    "rationales": [
+      "The usual baseline range is 110–160 beats/min, and separate spot measurements do not establish an acute tracing change.",
+      "A confirmed rate of 120 is within the usual range.",
+      "A rate of 160 is at the upper end of the usual range.",
+      "The difference alone does not establish an indication for birth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 857 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG229 fetal monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations",
+    "answerDistinction": [
+      "A sustained intrapartum baseline change, abnormal variability or decelerations may warrant escalation even when the rate lies within the usual range.",
+      "قد يستدعي تغير الخط الأساسي المستمر أثناء المخاض أو التباين غير الطبيعي أو التباطؤات تصعيداً حتى إذا كان المعدل ضمن النطاق المعتاد."
+    ]
+  },
+  {
+    "id": "nf-2677",
+    "number": 2677,
+    "title": "Question 2677",
+    "topic": "maternity",
+    "question": [
+      "A stable patient has just given birth. How should the nurse determine the frequency of maternal vital signs during the immediate postpartum period?",
+      [
+        "Measure vital signs only once at discharge",
+        "Use the approved postbirth observation schedule and increase monitoring when bleeding, anesthesia or other risks warrant it",
+        "Assume every hospital follows an identical fixed schedule",
+        "Stop observations if the first blood pressure is normal"
+      ],
+      1,
+      "Immediate postpartum monitoring must follow local standards and clinical risk."
+    ],
+    "keyIdea": "Monitor vital signs, uterine tone, bleeding and overall clinical status during early recovery.",
+    "keyIdeaAr": "راقب العلامات الحيوية وتوتر الرحم والنزف والحالة السريرية العامة خلال التعافي المبكر.",
+    "rationales": [
+      "A single discharge measurement misses early deterioration.",
+      "Immediate postpartum monitoring must follow local standards and clinical risk.",
+      "Schedules vary by facility and circumstances.",
+      "Normal initial findings do not exclude later complications."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 858 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Many protocols use 15-minute checks initially; instability requires more frequent or continuous assessment and urgent intervention.",
+      "تستخدم بروتوكولات كثيرة فحوصاً كل 15 دقيقة في البداية؛ ويتطلب عدم الاستقرار تقييماً أكثر تكراراً أو مستمراً وتدخلاً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2678",
+    "number": 2678,
+    "title": "Question 2678",
+    "topic": "maternity",
+    "question": [
+      "A patient in the second stage of labor has difficulty bearing down despite full cervical dilation. What should the nurse assess before selecting the next intervention?",
+      [
+        "Assume the patient is refusing to cooperate",
+        "Apply fundal pressure routinely without assessment",
+        "Fetal descent and position, maternal condition, contraction pattern, analgesia and fetal wellbeing",
+        "Increase oxytocin independently without reviewing the tracing"
+      ],
+      2,
+      "Assessment identifies potential causes of ineffective pushing and guides safe management."
+    ],
+    "keyIdea": "Second-stage management depends on progress, fetal status, contractions and maternal factors.",
+    "keyIdeaAr": "يعتمد تدبير المرحلة الثانية على التقدم وحالة الجنين والتقلصات وعوامل الأم.",
+    "rationales": [
+      "Difficulty pushing may have physiological or clinical causes.",
+      "Routine fundal pressure is not appropriate.",
+      "Assessment identifies potential causes of ineffective pushing and guides safe management.",
+      "Oxytocin decisions require appropriate evaluation and authorization."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 859 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "Abnormal fetal monitoring or maternal deterioration requires prompt escalation rather than prolonged routine coaching.",
+      "تتطلب المراقبة الجنينية غير الطبيعية أو تدهور الأم تصعيداً سريعاً بدلاً من التدريب الروتيني المطول."
+    ]
+  },
+  {
+    "id": "nf-2679",
+    "number": 2679,
+    "title": "Question 2679",
+    "topic": "maternity",
+    "question": [
+      "A patient at 12 weeks develops vaginal bleeding after a motor vehicle collision. What is the safest initial interpretation?",
+      [
+        "Diagnose inevitable miscarriage from bleeding alone",
+        "Assume pregnancy is unaffected because bleeding is mild",
+        "Avoid evaluating the patient until fetal movements are perceived",
+        "Assess trauma and maternal stability, then investigate pregnancy viability and the cause of bleeding before diagnosing a miscarriage subtype"
+      ],
+      3,
+      "Bleeding after trauma requires maternal assessment and investigation; it does not establish a specific miscarriage type."
+    ],
+    "keyIdea": "Trauma care prioritizes maternal stabilization and appropriate obstetric assessment.",
+    "keyIdeaAr": "تعطي رعاية الإصابات الأولوية لاستقرار الأم والتقييم التوليدي المناسب.",
+    "rationales": [
+      "Inevitable miscarriage cannot be diagnosed from bleeding alone.",
+      "Apparently mild bleeding may still be clinically important.",
+      "Fetal movements are not a reliable assessment at this gestation.",
+      "Bleeding after trauma requires maternal assessment and investigation; it does not establish a specific miscarriage type."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 861 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 ectopic pregnancy and miscarriage",
+        "url": "https://www.nice.org.uk/guidance/ng126"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng126",
+    "answerDistinction": [
+      "Cervical findings and ultrasound may distinguish threatened miscarriage, ongoing loss and other causes after stabilization.",
+      "قد تميز نتائج عنق الرحم والتصوير بين الإجهاض المنذر والفقد الجاري والأسباب الأخرى بعد الاستقرار."
+    ]
+  },
+  {
+    "id": "nf-2680",
+    "number": 2680,
+    "title": "Question 2680",
+    "topic": "maternity",
+    "question": [
+      "An infant is born to a mother whose diabetes was poorly controlled during pregnancy. Which growth finding is a recognized possible consequence?",
+      [
+        "Large-for-gestational-age birth weight or macrosomia",
+        "Guaranteed severe growth restriction in every case",
+        "Absence of any glucose-related neonatal risk",
+        "An inevitable congenital infection"
+      ],
+      0,
+      "Maternal hyperglycemia can stimulate fetal insulin production and excessive growth."
+    ],
+    "keyIdea": "Infants exposed to maternal diabetes may require glucose monitoring and assessment of birth-related risks.",
+    "keyIdeaAr": "قد يحتاج الرضع المعرضون لسكري الأم مراقبة الغلوكوز وتقييم مخاطر الولادة.",
+    "rationales": [
+      "Maternal hyperglycemia can stimulate fetal insulin production and excessive growth.",
+      "Not all infants have growth restriction.",
+      "Neonatal hypoglycemia is also a recognized risk.",
+      "Diabetes is not a congenital infection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 862 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Maternal vascular disease or placental insufficiency can instead contribute to growth restriction; fetal growth must be assessed individually.",
+      "قد يساهم مرض الأوعية لدى الأم أو قصور المشيمة في تقييد النمو بدلاً من ذلك؛ يجب تقييم النمو فردياً."
+    ]
+  },
+  {
+    "id": "nf-2681",
+    "number": 2681,
+    "title": "Question 2681",
+    "topic": "maternity",
+    "question": [
+      "A patient says, 'I love my children, but I am unsure whether I want another pregnancy.' Which emotional response does this illustrate?",
+      [
+        "Psychosis by definition",
+        "Ambivalence",
+        "Complete absence of attachment",
+        "An established diagnosis of postpartum depression"
+      ],
+      1,
+      "Ambivalence describes simultaneous conflicting feelings about a situation."
+    ],
+    "keyIdea": "Mixed feelings can occur during pregnancy; respond without judgment and assess support needs.",
+    "keyIdeaAr": "قد تحدث مشاعر متضاربة أثناء الحمل؛ استجب دون حكم وقيّم احتياجات الدعم.",
+    "rationales": [
+      "Conflicting feelings alone do not establish psychosis.",
+      "Ambivalence describes simultaneous conflicting feelings about a situation.",
+      "The statement does not establish absent attachment.",
+      "Depression requires further assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 863 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Persistent severe distress, suicidal thoughts or impaired functioning require further clinical assessment.",
+      "يستلزم الضيق الشديد المستمر أو الأفكار الانتحارية أو ضعف الأداء تقييماً سريرياً إضافياً."
+    ]
+  },
+  {
+    "id": "nf-2682",
+    "number": 2682,
+    "title": "Question 2682",
+    "topic": "maternity",
+    "question": [
+      "In Rubin's traditional postpartum role-adaptation framework, which phase involves integrating the infant and changed family roles into the mother's ongoing life?",
+      [
+        "Taking-in phase",
+        "Taking-hold phase",
+        "Letting-go phase",
+        "First stage of labor"
+      ],
+      2,
+      "Letting-go describes adaptation to changed roles and expectations."
+    ],
+    "keyIdea": "This historical model is a teaching framework, not a rigid developmental timetable or diagnosis.",
+    "keyIdeaAr": "هذا النموذج التاريخي إطار تعليمي وليس جدولاً نمائياً صارماً أو تشخيصاً.",
+    "rationales": [
+      "Taking-in emphasizes recovery and early birth experience.",
+      "Taking-hold emphasizes increasing participation and learning infant care.",
+      "Letting-go describes adaptation to changed roles and expectations.",
+      "Labor stages describe birth physiology."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 865 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "A question emphasizing active learning of infant care may point to taking-hold rather than letting-go.",
+      "قد يشير السؤال الذي يركز على التعلم النشط لرعاية الرضيع إلى مرحلة الأخذ بالمسؤولية بدلاً من التكيف مع الأدوار المتغيرة."
+    ]
+  },
+  {
+    "id": "nf-2683",
+    "number": 2683,
+    "title": "Question 2683",
+    "topic": "maternity",
+    "question": [
+      "A patient with a previous miscarriage asks whether sexual intercourse must be avoided in an otherwise uncomplicated current pregnancy. Which answer is appropriate?",
+      [
+        "Every previous miscarriage requires abstinence throughout all future pregnancies",
+        "Intercourse is always safe regardless of bleeding or ruptured membranes",
+        "Intercourse invariably causes miscarriage",
+        "Intercourse is generally safe in uncomplicated pregnancy, but specific symptoms or obstetric conditions may require restrictions"
+      ],
+      3,
+      "A prior loss alone does not automatically contraindicate intercourse."
+    ],
+    "keyIdea": "Discuss individual obstetric risk and symptoms rather than giving an unconditional guarantee.",
+    "keyIdeaAr": "ناقش الخطورة التوليدية الفردية والأعراض بدلاً من إعطاء ضمان غير مشروط.",
+    "rationales": [
+      "Restrictions depend on current clinical circumstances.",
+      "Some pregnancy complications require individualized advice.",
+      "Intercourse does not invariably cause pregnancy loss.",
+      "A prior loss alone does not automatically contraindicate intercourse."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 867 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Bleeding, membrane rupture or specific placental or preterm labor concerns warrant individualized maternity advice.",
+      "يستدعي النزف أو تمزق الأغشية أو مخاوف المشيمة أو المخاض المبكر المحددة مشورة توليدية فردية."
+    ]
+  },
+  {
+    "id": "nf-2684",
+    "number": 2684,
+    "title": "Question 2684",
+    "topic": "maternity",
+    "question": [
+      "Which instruction is appropriate during prenatal education about personal hygiene?",
+      [
+        "Use gentle external perineal cleansing and safe bathing or showering, avoiding irritating internal products",
+        "Perform routine vaginal douching with disinfectant",
+        "Avoid all bathing throughout pregnancy",
+        "Use strong perfumed products internally to prevent infection"
+      ],
+      0,
+      "Gentle external hygiene supports comfort without disrupting the vaginal environment."
+    ],
+    "keyIdea": "Discuss safe water temperature, slip prevention and individualized hygiene needs.",
+    "keyIdeaAr": "ناقش درجة حرارة الماء الآمنة والوقاية من الانزلاق واحتياجات النظافة الفردية.",
+    "rationales": [
+      "Gentle external hygiene supports comfort without disrupting the vaginal environment.",
+      "Douching can disrupt flora and irritate tissues.",
+      "Routine bathing is generally appropriate.",
+      "Internal perfumed products may cause irritation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 871 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Suspected rupture of membranes or infection requires clinical advice rather than relying on routine hygiene measures.",
+      "يتطلب الاشتباه بتمزق الأغشية أو العدوى مشورة سريرية بدلاً من الاعتماد على تدابير النظافة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2685",
+    "number": 2685,
+    "title": "Question 2685",
+    "topic": "maternity",
+    "question": [
+      "Why can fall risk increase as pregnancy advances?",
+      [
+        "The center of gravity remains completely unchanged",
+        "A shifting center of gravity and changes in joint stability and balance",
+        "Pregnancy eliminates joint mobility",
+        "All pregnant patients develop a neurological disorder"
+      ],
+      1,
+      "Postural changes and ligamentous laxity can affect balance."
+    ],
+    "keyIdea": "Encourage appropriate footwear, environmental safety and gradual position changes.",
+    "keyIdeaAr": "شجع الأحذية المناسبة والسلامة البيئية وتغيير الوضعية تدريجياً.",
+    "rationales": [
+      "Body mechanics change as the uterus grows.",
+      "Postural changes and ligamentous laxity can affect balance.",
+      "Joint laxity may increase rather than disappear.",
+      "Neurological disease is not a universal pregnancy finding."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 872 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Dizziness, fainting or neurological symptoms need clinical evaluation rather than attribution to normal pregnancy balance changes.",
+      "تحتاج الدوخة أو الإغماء أو الأعراض العصبية تقييماً سريرياً بدلاً من نسبها لتغيرات التوازن الطبيعية."
+    ]
+  },
+  {
+    "id": "nf-2686",
+    "number": 2686,
+    "title": "Question 2686",
+    "topic": "maternity",
+    "question": [
+      "After vaginal birth, the uterine fundus is displaced to the right and the bladder appears distended. The patient is stable. Which intervention is appropriate?",
+      [
+        "Ignore the finding because deviation is always normal",
+        "Continue forceful uterine massage without assessing the bladder",
+        "Assist the patient to empty the bladder safely and reassess fundal position, tone and bleeding",
+        "Restrict voiding until the following day"
+      ],
+      2,
+      "A distended bladder can displace the uterus and interfere with effective contraction."
+    ],
+    "keyIdea": "Reassess after bladder emptying; a boggy uterus and excessive bleeding require urgent hemorrhage management.",
+    "keyIdeaAr": "أعد التقييم بعد إفراغ المثانة؛ يتطلب الرحم الرخو والنزف المفرط تدبير النزف العاجل.",
+    "rationales": [
+      "Persistent deviation warrants assessment.",
+      "Bladder distension is a possible contributing factor.",
+      "A distended bladder can displace the uterus and interfere with effective contraction.",
+      "Delayed voiding can worsen distension."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 874 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "If the patient cannot void or is unstable, use the appropriate assisted bladder management and emergency pathway.",
+      "إذا تعذر التبول أو كانت المريضة غير مستقرة فاستخدم تدبير المثانة المساعد ومسار الطوارئ المناسبين."
+    ]
+  },
+  {
+    "id": "nf-2687",
+    "number": 2687,
+    "title": "Question 2687",
+    "topic": "maternity",
+    "question": [
+      "At a postpartum home visit, a mother says she is learning infant care, attending to her own needs and asking for help when necessary. Which interpretation is appropriate?",
+      [
+        "Asking for help establishes maternal failure",
+        "Learning infant care indicates psychosis",
+        "Self-care should be discouraged after birth",
+        "These behaviors suggest constructive adaptation to the parenting role"
+      ],
+      3,
+      "Learning, self-care and appropriate help-seeking support adjustment."
+    ],
+    "keyIdea": "Assess adaptation in the context of individual needs, support, recovery and mental health.",
+    "keyIdeaAr": "قيّم التكيف ضمن احتياجات الفرد والدعم والتعافي والصحة النفسية.",
+    "rationales": [
+      "Help-seeking is a positive support strategy.",
+      "Learning a new role is not evidence of psychosis.",
+      "Maternal self-care supports wellbeing.",
+      "Learning, self-care and appropriate help-seeking support adjustment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 876 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Severe persistent distress, inability to function or safety concerns warrant further assessment even if some adaptive behaviors are present.",
+      "يستدعي الضيق الشديد المستمر أو تعذر الأداء أو مخاوف السلامة تقييماً إضافياً حتى مع وجود بعض سلوكيات التكيف."
+    ]
+  },
+  {
+    "id": "nf-2688",
+    "number": 2688,
+    "title": "Question 2688",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient gains 4.3 kg over two weeks. Which nursing action is appropriate?",
+      [
+        "Verify the measurement, assess blood pressure and symptoms such as sudden swelling or headache, and arrange timely clinical review",
+        "Assume the gain is normal for every prepregnancy BMI",
+        "Recommend drastic weight loss without assessment",
+        "Ignore the change until after delivery"
+      ],
+      0,
+      "Rapid weight gain may reflect fluid retention or other factors and warrants assessment."
+    ],
+    "keyIdea": "Weight trends should be interpreted with blood pressure, symptoms and nutritional and clinical assessment.",
+    "keyIdeaAr": "يجب تفسير اتجاهات الوزن مع ضغط الدم والأعراض والتقييم الغذائي والسريري.",
+    "rationales": [
+      "Rapid weight gain may reflect fluid retention or other factors and warrants assessment.",
+      "Expected gain depends on pregnancy characteristics.",
+      "Unsupervised drastic restriction is inappropriate.",
+      "A rapid change can be a warning sign."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 877 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Severe headache, visual disturbance, epigastric pain or hypertension warrants urgent assessment for hypertensive disorders.",
+      "يستدعي الصداع الشديد أو اضطراب الرؤية أو ألم الشرسوف أو ارتفاع الضغط تقييماً عاجلاً لاضطرابات ارتفاع الضغط."
+    ]
+  },
+  {
+    "id": "nf-2689",
+    "number": 2689,
+    "title": "Question 2689",
+    "topic": "maternity",
+    "question": [
+      "A patient with early pregnancy bleeding and cramping has an open cervix and pregnancy tissue has not yet been expelled. Which traditional miscarriage classification best fits the findings?",
+      [
+        "Threatened miscarriage with a closed cervix",
+        "Inevitable miscarriage",
+        "Complete miscarriage after tissue expulsion",
+        "Missed miscarriage with retained nonviable tissue and a closed cervix"
+      ],
+      1,
+      "An open cervix with ongoing bleeding and no completed expulsion is consistent with the traditional inevitable miscarriage category."
+    ],
+    "keyIdea": "Confirm pregnancy location and viability using appropriate assessment; the subtype does not replace safety evaluation.",
+    "keyIdeaAr": "أكد موقع الحمل وحيويته بالتقييم المناسب؛ ولا يغني النوع الفرعي عن تقييم السلامة.",
+    "rationales": [
+      "Threatened miscarriage generally involves a closed cervix.",
+      "An open cervix with ongoing bleeding and no completed expulsion is consistent with the traditional inevitable miscarriage category.",
+      "Complete loss requires evidence that the tissue has passed.",
+      "Missed loss is retained nonviable pregnancy, often with a closed cervix."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 878 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 ectopic pregnancy and miscarriage",
+        "url": "https://www.nice.org.uk/guidance/ng126"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng126",
+    "answerDistinction": [
+      "An open cervix alone should not substitute for obstetric evaluation, particularly if gestational age or viability is uncertain.",
+      "لا ينبغي أن يغني انفتاح عنق الرحم وحده عن التقييم التوليدي خصوصاً إذا كان عمر الحمل أو الحيوية غير مؤكدين."
+    ]
+  },
+  {
+    "id": "nf-2690",
+    "number": 2690,
+    "title": "Question 2690",
+    "topic": "maternity",
+    "question": [
+      "A patient at 24 weeks with recent cocaine exposure presents with vaginal bleeding and abdominal pain. What is the priority nursing response?",
+      [
+        "Delay notification until the patient admits drug use",
+        "Assume a painless benign cause without examination",
+        "Assess maternal stability and fetal status as appropriate and urgently notify the obstetric team for possible placental abruption",
+        "Perform a routine digital vaginal examination before excluding placental contraindications"
+      ],
+      2,
+      "Cocaine exposure is a risk factor for abruption, and painful bleeding requires urgent evaluation."
+    ],
+    "keyIdea": "Use nonjudgmental assessment and prioritize maternal and fetal safety in antepartum bleeding.",
+    "keyIdeaAr": "استخدم تقييماً غير قائم على الحكم وأعط الأولوية لسلامة الأم والجنين في النزف السابق للولادة.",
+    "rationales": [
+      "Clinical care must not depend on disclosure of substance use.",
+      "The cause cannot be assumed.",
+      "Cocaine exposure is a risk factor for abruption, and painful bleeding requires urgent evaluation.",
+      "Digital examination may be unsafe until placenta previa is excluded."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 879 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Heavy bleeding, shock or fetal compromise requires immediate emergency response; concealed abruption may have limited visible bleeding.",
+      "يتطلب النزف الشديد أو الصدمة أو تأثر الجنين استجابة طارئة فورية؛ وقد يكون النزف الظاهر محدوداً في الانفصال الخفي."
+    ]
+  },
+  {
+    "id": "nf-2691",
+    "number": 2691,
+    "title": "Question 2691",
+    "topic": "maternity",
+    "question": [
+      "A patient reports possible rupture of membranes. Which statement about vaginal fluid pH testing is accurate?",
+      [
+        "A positive nitrazine result always proves rupture",
+        "A negative pH result excludes rupture in every case",
+        "Nitrazine directly measures fetal oxygen saturation",
+        "Nitrazine testing can suggest amniotic fluid but may yield false results; clinical assessment and appropriate confirmatory methods are needed"
+      ],
+      3,
+      "Vaginal pH testing has limitations and is not definitive on its own."
+    ],
+    "keyIdea": "Use the local diagnostic pathway, gestational age and sterile speculum findings when assessing suspected membrane rupture.",
+    "keyIdeaAr": "استخدم مسار التشخيص المحلي وعمر الحمل ونتائج المنظار المعقم عند تقييم اشتباه تمزق الأغشية.",
+    "rationales": [
+      "Blood, semen and other factors can produce false positives.",
+      "False negatives can occur.",
+      "Nitrazine measures pH, not oxygenation.",
+      "Vaginal pH testing has limitations and is not definitive on its own."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 880 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "For suspected preterm rupture, some guidelines recommend specific biochemical tests when pooling is absent rather than nitrazine alone.",
+      "في اشتباه التمزق المبكر قبل الأوان توصي بعض الإرشادات بفحوص كيميائية حيوية محددة عند غياب تجمع السائل بدلاً من النيترازين وحده."
+    ]
+  },
+  {
+    "id": "nf-2692",
+    "number": 2692,
+    "title": "Question 2692",
+    "topic": "maternity",
+    "question": [
+      "On the first postpartum day a mother focuses on rest and talking about her birth experience. In Rubin's traditional framework, which phase is described?",
+      [
+        "Taking-in",
+        "Taking-hold",
+        "Letting-go",
+        "Transition phase of labor"
+      ],
+      0,
+      "Taking-in describes early recovery and focus on the birth experience."
+    ],
+    "keyIdea": "Traditional postpartum adaptation phases are descriptive and do not define normality for every parent.",
+    "keyIdeaAr": "مراحل التكيف التقليدية بعد الولادة وصفية ولا تحدد الطبيعي لكل والد.",
+    "rationales": [
+      "Taking-in describes early recovery and focus on the birth experience.",
+      "Taking-hold emphasizes increasing caregiving confidence and learning.",
+      "Letting-go involves adapting to changed roles.",
+      "Transition is a labor term."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 881 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "A request for rest alone does not diagnose a phase or depression; assess recovery, support and mood individually.",
+      "لا يشخص طلب الراحة وحده مرحلة أو اكتئاباً؛ قيّم التعافي والدعم والمزاج فردياً."
+    ]
+  },
+  {
+    "id": "nf-2693",
+    "number": 2693,
+    "title": "Question 2693",
+    "topic": "maternity",
+    "question": [
+      "A newborn dies from a severe congenital anomaly. After providing immediate bereavement support, what referral can help the parents understand recurrence risks in future pregnancies?",
+      [
+        "Guarantee that the anomaly will never recur",
+        "Genetic counseling with review of the available diagnostic findings",
+        "Advise the couple never to have another pregnancy",
+        "Assume the anomaly was caused by parental behavior"
+      ],
+      1,
+      "Genetic counseling helps clarify potential causes, recurrence risks and reproductive options."
+    ],
+    "keyIdea": "Offer sensitive counseling and appropriate follow-up without assigning blame.",
+    "keyIdeaAr": "قدم مشورة حساسة ومتابعة مناسبة دون إلقاء اللوم.",
+    "rationales": [
+      "Recurrence risk depends on the cause and cannot be guaranteed.",
+      "Genetic counseling helps clarify potential causes, recurrence risks and reproductive options.",
+      "Reproductive decisions belong to the informed parents.",
+      "Many congenital conditions have multifactorial or unknown causes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 883 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "If the anomaly has a known nongenetic cause, counseling and preventive planning may differ; diagnostic review is still useful.",
+      "إذا كان للتشوه سبب غير وراثي معروف فقد تختلف المشورة والتخطيط الوقائي؛ وتظل مراجعة التشخيص مفيدة."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
