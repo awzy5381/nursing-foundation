@@ -27057,6 +27057,154 @@ const items=[
       "If someone is in immediate danger, safe rescue takes priority. If the alarm has not been activated, alert the emergency response system promptly. If smoke prevents safe containment, withdraw and follow emergency instructions.",
       "إذا كان شخص في خطر مباشر، تكون الأولوية للإنقاذ الآمن. وإذا لم يُفعّل الإنذار، فعّل نظام الطوارئ بسرعة. وإذا منع الدخان الاحتواء الآمن، فابتعد واتبع تعليمات الطوارئ."
     ]
+  },
+  {
+    "id": "nf-2779",
+    "number": 2779,
+    "title": "Question 2779",
+    "topic": "medical",
+    "question": [
+      "An adult presents with fever, dry cough, fatigue and diarrhea during circulation of respiratory viruses. Which interpretation is most appropriate?",
+      [
+        "These findings establish COVID-19 without testing",
+        "These symptoms are compatible with COVID-19, but assessment and appropriate testing are needed to distinguish it from other infections",
+        "Diarrhea excludes COVID-19",
+        "The absence of sputum rules out influenza"
+      ],
+      1,
+      "COVID-19 can cause respiratory and gastrointestinal symptoms, which overlap with other illnesses."
+    ],
+    "keyIdea": "Recognize compatible symptoms without treating a symptom cluster as a definitive diagnosis.",
+    "keyIdeaAr": "تعرّف على الأعراض المتوافقة مع كوفيد-19 دون اعتبار مجموعة الأعراض تشخيصاً مؤكداً.",
+    "rationales": [
+      "Symptoms alone cannot establish the specific cause.",
+      "COVID-19 can cause respiratory and gastrointestinal symptoms, which overlap with other illnesses.",
+      "Gastrointestinal symptoms may occur with COVID-19.",
+      "Influenza can present with a dry cough."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 464 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Symptoms of COVID-19",
+        "url": "https://www.cdc.gov/covid/signs-symptoms/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/covid/signs-symptoms/",
+    "answerDistinction": [
+      "If severe dyspnea, hypoxemia or altered consciousness develops, prioritize urgent clinical assessment and stabilization rather than waiting for a test. A negative antigen test may need repeat or molecular testing according to guidance.",
+      "إذا حدث ضيق نفس شديد أو نقص أكسجة أو تغير في الوعي، فالأولوية للتقييم العاجل والتثبيت دون انتظار الفحص. وقد يتطلب اختبار المستضد السلبي إعادة الاختبار أو إجراء فحص جزيئي وفق الإرشادات."
+    ]
+  },
+  {
+    "id": "nf-2780",
+    "number": 2780,
+    "title": "Question 2780",
+    "topic": "medical",
+    "question": [
+      "Which exposure poses a recognized risk of Ebola transmission when caring for a symptomatic patient with Ebola disease?",
+      [
+        "Touching the patient's blood or vomit without appropriate protection",
+        "Walking outdoors near the hospital without contact",
+        "Being bitten by a mosquito outside the hospital",
+        "Eating a sealed meal that has not been contaminated"
+      ],
+      0,
+      "Infected blood and body fluids can transmit Ebola through mucous membranes or broken skin."
+    ],
+    "keyIdea": "Ebola transmission is strongly associated with exposure to infectious body fluids and contaminated materials; use the designated high-risk pathogen precautions.",
+    "keyIdeaAr": "يرتبط انتقال الإيبولا بالتعرض لسوائل الجسم المعدية والمواد الملوثة؛ لذا يجب تطبيق احتياطات مسببات الأمراض عالية الخطورة.",
+    "rationales": [
+      "Infected blood and body fluids can transmit Ebola through mucous membranes or broken skin.",
+      "Proximity outdoors without relevant exposure is not a typical transmission route.",
+      "Mosquito bites are not a recognized Ebola transmission route.",
+      "Uncontaminated sealed food is not a typical exposure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 480 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Ebola Disease Basics",
+        "url": "https://www.cdc.gov/ebola/about/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/ebola/about/index.html",
+    "answerDistinction": [
+      "If the question asks what to do when Ebola is suspected, immediately isolate the patient, notify infection prevention and use the facility's specialized protocol, rather than treating routine contact precautions alone as sufficient.",
+      "إذا سأل السؤال عن التصرف عند الاشتباه بالإيبولا، فاعزل المريض فوراً وأبلغ فريق مكافحة العدوى واتبع بروتوكول المنشأة المتخصص؛ ولا تكتفِ باحتياطات التلامس الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2781",
+    "number": 2781,
+    "title": "Question 2781",
+    "topic": "medical",
+    "question": [
+      "A patient with HIV has confirmed inactive tuberculosis infection and no evidence of active TB after evaluation. Why is preventive treatment particularly important?",
+      [
+        "HIV eliminates the risk of TB disease",
+        "HIV increases the risk that inactive TB will progress to active disease",
+        "Inactive TB is always contagious",
+        "Antiretroviral therapy alone reliably eliminates all TB bacteria"
+      ],
+      1,
+      "People with HIV and inactive TB have an increased risk of progression to active TB disease."
+    ],
+    "keyIdea": "HIV-associated immune compromise increases the risk of progression from TB infection to active TB disease; coordinate appropriate evaluation and preventive therapy.",
+    "keyIdeaAr": "يزيد ضعف المناعة المرتبط بفيروس HIV من احتمال تحول عدوى السل الكامنة إلى مرض سل نشط؛ لذا يلزم تنسيق التقييم والعلاج الوقائي المناسبين.",
+    "rationales": [
+      "HIV-associated immune suppression increases, rather than eliminates, risk.",
+      "People with HIV and inactive TB have an increased risk of progression to active TB disease.",
+      "Inactive TB itself is not infectious.",
+      "HIV therapy does not replace indicated TB preventive treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 481 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: TB Risk and People with HIV",
+        "url": "https://www.cdc.gov/tb/risk-factors/hiv.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/tb/risk-factors/hiv.html",
+    "answerDistinction": [
+      "If active pulmonary TB is suspected, initiate indicated airborne precautions and diagnostic evaluation; preventive monotherapy is not appropriate for active TB disease. Regimen selection must account for antiretroviral interactions.",
+      "إذا اشتُبه بسل رئوي نشط، فطبّق احتياطات الانتقال عبر الهواء عند استطبابها وابدأ التقييم التشخيصي؛ ولا يصلح العلاج الوقائي الأحادي للسل النشط. ويجب مراعاة التداخلات مع مضادات الفيروسات القهقرية."
+    ]
+  },
+  {
+    "id": "nf-2782",
+    "number": 2782,
+    "title": "Question 2782",
+    "topic": "medical",
+    "question": [
+      "A child with confirmed group A streptococcal pharyngitis is receiving prescribed antibiotics. Which finding most strongly supports clinical improvement?",
+      [
+        "New drooling and inability to swallow saliva",
+        "Progressive neck swelling with respiratory distress",
+        "Decreasing fever and improved ability to swallow fluids",
+        "Worsening throat pain with dehydration"
+      ],
+      2,
+      "Improving temperature and oral intake suggest a favorable clinical response."
+    ],
+    "keyIdea": "Evaluate response to treatment by symptom trends, hydration and airway safety, not by fever alone.",
+    "keyIdeaAr": "قيّم الاستجابة للعلاج من خلال تغير الأعراض والإماهة وسلامة مجرى الهواء، وليس الحرارة وحدها.",
+    "rationales": [
+      "New inability to manage secretions is a warning sign.",
+      "Respiratory distress and swelling require urgent assessment.",
+      "Improving temperature and oral intake suggest a favorable clinical response.",
+      "Worsening symptoms and dehydration require reassessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 491 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Group A Streptococcal Pharyngitis",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+    "answerDistinction": [
+      "If drooling, stridor, respiratory distress or inability to swallow develops, urgent airway and clinical assessment takes priority. Improvement does not mean the prescribed antibiotic course should be stopped early.",
+      "إذا ظهر سيلان اللعاب أو الصرير أو ضيق النفس أو تعذر البلع، فالأولوية للتقييم العاجل لمجرى الهواء والحالة السريرية. ولا يعني التحسن إيقاف المضاد الحيوي الموصوف قبل إكمال مدته."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
