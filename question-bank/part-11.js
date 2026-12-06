@@ -7871,6 +7871,1284 @@ const items=[
       "Hypertension or fluid retention may require sodium advice; kidney disease or severe hypertriglyceridemia may alter individualized nutrition priorities.",
       "قد يحتاج ارتفاع الضغط أو احتباس السوائل نصائح الصوديوم؛ وقد تغير أمراض الكلى أو فرط الدهون الثلاثية الشديد الأولويات الغذائية."
     ]
+  },
+  {
+    "id": "nf-2261",
+    "number": 2261,
+    "title": "Question 2261",
+    "topic": "fundamentals",
+    "question": [
+      "A raised, circumscribed skin lesion contains visible purulent material. What is the correct morphological term?",
+      [
+        "Macule",
+        "Wheal",
+        "Pustule",
+        "Vesicle"
+      ],
+      2,
+      "A pustule contains purulent material."
+    ],
+    "keyIdea": "Describe lesions by content, elevation and morphology rather than assuming every white-headed lesion is acne.",
+    "keyIdeaAr": "صف الآفة بحسب محتواها وارتفاعها وشكلها بدلاً من افتراض أن كل آفة ذات رأس أبيض هي حب الشباب.",
+    "rationales": [
+      "A macule is flat discoloration.",
+      "A wheal is transient raised edema.",
+      "A pustule contains purulent material.",
+      "A vesicle contains clear or serous fluid."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 280 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN integumentary assessment",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596743/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596743/",
+    "answerDistinction": [
+      "Clear fluid suggests a vesicle; a flat color change suggests a macule. A deep collection of pus may indicate an abscess.",
+      "السائل الصافي يوحي بحويصلة؛ تغير اللون المسطح يوحي بلطخة. تجمع القيح العميق قد يدل على خراج."
+    ]
+  },
+  {
+    "id": "nf-2262",
+    "number": 2262,
+    "title": "Question 2262",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse caring for a patient with MI has completed assessment and identified acute pain. Which action belongs to the outcomes/planning phase?",
+      [
+        "Compare the later pain score with the target",
+        "Agree on a measurable pain goal and select interventions",
+        "Obtain the initial pain history",
+        "Administer the prescribed medication"
+      ],
+      1,
+      "Goals and interventions form the plan."
+    ],
+    "keyIdea": "In ADPIE, planning includes measurable outcomes; frameworks with six steps separate outcome identification from planning.",
+    "keyIdeaAr": "في ADPIE يشمل التخطيط النتائج القابلة للقياس؛ وتفصل بعض الأطر ذات الخطوات الست تحديد النتائج عن التخطيط.",
+    "rationales": [
+      "Comparing outcomes is evaluation.",
+      "Goals and interventions form the plan.",
+      "Collecting history is assessment.",
+      "Giving treatment is implementation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 282 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN nursing process",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK610818/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK610818/",
+    "answerDistinction": [
+      "If asked specifically about a six-step framework, setting the goal is outcomes identification and selecting interventions is planning.",
+      "إذا حدد السؤال إطاراً من ست خطوات فإن تحديد الهدف هو تحديد النتائج واختيار التدخلات هو التخطيط."
+    ]
+  },
+  {
+    "id": "nf-2263",
+    "number": 2263,
+    "title": "Question 2263",
+    "topic": "fundamentals",
+    "question": [
+      "An adult with deeply pigmented skin is being assessed for possible jaundice. Which sites should be inspected for yellow discoloration?",
+      [
+        "Sclerae and oral mucosa such as the hard palate",
+        "Only the dorsal forearm",
+        "Only the hair",
+        "Only the fingernail length"
+      ],
+      0,
+      "Scleral and oral mucosal inspection can reveal yellow discoloration less apparent on pigmented skin."
+    ],
+    "keyIdea": "Clinical jaundice is a clue to elevated bilirubin, not a quantitative measurement; use appropriate lighting and laboratory evaluation.",
+    "keyIdeaAr": "اليرقان علامة على ارتفاع البيليروبين لا قياس كمي له؛ استخدم إضاءة مناسبة والتحاليل.",
+    "rationales": [
+      "Scleral and oral mucosal inspection can reveal yellow discoloration less apparent on pigmented skin.",
+      "Forearm color alone can miss jaundice.",
+      "Hair is not a reliable site.",
+      "Nail length does not assess bilirubin."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 283 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN integumentary assessment",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596743/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596743/",
+    "answerDistinction": [
+      "For central cyanosis assess oral mucosa and tongue for bluish discoloration rather than yellowing. In newborns bilirubin measurement is especially important.",
+      "للزرقة المركزية افحص مخاطية الفم واللسان بحثاً عن اللون المزرق لا الاصفرار. لدى حديثي الولادة قياس البيليروبين مهم خاصة."
+    ]
+  },
+  {
+    "id": "nf-2264",
+    "number": 2264,
+    "title": "Question 2264",
+    "topic": "fundamentals",
+    "question": [
+      "At what angle should a nurse insert the needle for a correctly selected adult intramuscular vaccination site?",
+      [
+        "15 degrees",
+        "A shallow 10-degree angle",
+        "Parallel to the skin",
+        "90 degrees to the skin"
+      ],
+      3,
+      "A perpendicular approach delivers an IM vaccine into muscle with suitable needle length."
+    ],
+    "keyIdea": "Needle length and injection site depend on the adult's anatomy and vaccine instructions.",
+    "keyIdeaAr": "يعتمد طول الإبرة وموقع الحقن على تشريح البالغ وتعليمات اللقاح.",
+    "rationales": [
+      "A shallow angle is used for certain intradermal procedures.",
+      "Ten degrees is too shallow for intended IM delivery.",
+      "Parallel placement will not reliably reach muscle.",
+      "A perpendicular approach delivers an IM vaccine into muscle with suitable needle length."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 284 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC vaccine administration",
+        "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html",
+    "answerDistinction": [
+      "A subcutaneous vaccine may use a 45-degree approach according to its instructions; intradermal injection uses a much shallower angle.",
+      "قد يستخدم اللقاح تحت الجلد زاوية 45 درجة حسب التعليمات؛ أما الحقن داخل الأدمة فبزاوية أصغر بكثير."
+    ]
+  },
+  {
+    "id": "nf-2265",
+    "number": 2265,
+    "title": "Question 2265",
+    "topic": "fundamentals",
+    "question": [
+      "Which sequence correctly represents the conventional five-step ADPIE nursing process?",
+      [
+        "Implementation, evaluation, assessment, planning, diagnosis",
+        "Diagnosis, evaluation, implementation, assessment, planning",
+        "Assessment, diagnosis, planning, implementation, evaluation",
+        "Planning, assessment, evaluation, diagnosis, implementation"
+      ],
+      2,
+      "ADPIE moves from information gathering to problem identification, planning, action and evaluation."
+    ],
+    "keyIdea": "The CSV's PLCO wording is unclear. The standard ADPIE sequence is used instead; outcome identification may be separate in a six-step framework.",
+    "keyIdeaAr": "صياغة PLCO في الملف غير واضحة. يستخدم تسلسل ADPIE المعياري بدلاً منها؛ وقد يفصل تحديد النتائج في إطار من ست خطوات.",
+    "rationales": [
+      "Implementation follows a plan rather than preceding assessment.",
+      "Evaluation follows intervention and informs reassessment.",
+      "ADPIE moves from information gathering to problem identification, planning, action and evaluation.",
+      "Planning requires assessment and diagnosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 286 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN nursing process",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK610818/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK610818/",
+    "answerDistinction": [
+      "In an emergency, lifesaving assessment and intervention may occur simultaneously. The care process is cyclical, not a reason to delay emergency treatment.",
+      "في الطوارئ قد يجري التقييم والتدخل المنقذ للحياة معاً. العملية دورية وليست سبباً لتأخير علاج الطوارئ."
+    ]
+  },
+  {
+    "id": "nf-2266",
+    "number": 2266,
+    "title": "Question 2266",
+    "topic": "fundamentals",
+    "question": [
+      "Before initiating prescribed 0.9% sodium chloride IV therapy, which check helps verify that the solution is safe to use?",
+      [
+        "Use a leaking bag if the liquid looks clear",
+        "Verify the order, solution identity, expiry, integrity and appearance",
+        "Use any bag with a similar color label",
+        "Ignore expiry if the bag is unopened"
+      ],
+      1,
+      "Identity, expiry and container integrity are essential safety checks."
+    ],
+    "keyIdea": "IV therapy requires order verification, patient identification, solution checks and aseptic technique; expiry is one component, not the only safety step.",
+    "keyIdeaAr": "يتطلب العلاج الوريدي التحقق من الأمر وهوية المريض والمحلول والتقنية المعقمة؛ الصلاحية جزء من السلامة وليست العامل الوحيد.",
+    "rationales": [
+      "Leakage compromises integrity.",
+      "Identity, expiry and container integrity are essential safety checks.",
+      "Similar labels do not establish correct contents.",
+      "An unopened bag can still be expired."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 289 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax medication administration",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+    "answerDistinction": [
+      "If the bag is cloudy, damaged or mismatched, do not use it. In emergencies use verified supplies without unnecessary delay.",
+      "إذا كان الكيس عكراً أو تالفاً أو غير مطابق فلا تستخدمه. في الطوارئ استخدم مستلزمات متحققة دون تأخير غير ضروري."
+    ]
+  },
+  {
+    "id": "nf-2267",
+    "number": 2267,
+    "title": "Question 2267",
+    "topic": "fundamentals",
+    "question": [
+      "An adult weighed 73 kg six months ago and now weighs 65 kg without trying to lose weight. Under NICE CG32, does the weight change alone meet the greater-than-10% unintentional weight loss criterion?",
+      [
+        "Yes, the loss is approximately 11%",
+        "No, because it is only 8%",
+        "No, because weight loss must exceed 20%",
+        "Yes, because all weight loss automatically establishes malnutrition"
+      ],
+      0,
+      "8 divided by 73 × 100 is about 10.96%."
+    ],
+    "keyIdea": "The NICE criterion is more than 10% over 3–6 months; smaller losses can still warrant assessment, especially with low BMI or reduced intake.",
+    "keyIdeaAr": "معيار NICE هو فقدان أكثر من 10% خلال 3–6 أشهر؛ وقد يستلزم فقد أقل التقييم خصوصاً مع انخفاض مؤشر الكتلة أو قلة المدخول.",
+    "rationales": [
+      "8 divided by 73 × 100 is about 10.96%.",
+      "Eight kilograms is not eight percent of 73 kg.",
+      "NICE includes loss greater than 10% over 3–6 months.",
+      "Not every weight loss establishes malnutrition; assess context."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 290 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG32 nutrition support",
+        "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
+    "answerDistinction": [
+      "At 69 kg the loss is about 5.5%; a BMI below 20 with more than 5% loss also meets another NICE criterion. Edema can mask weight loss.",
+      "عند 69 كغ يكون الفقد نحو 5.5%؛ انخفاض مؤشر الكتلة عن 20 مع فقد أكثر من 5% يحقق معياراً آخر. قد تخفي الوذمة فقد الوزن."
+    ]
+  },
+  {
+    "id": "nf-2268",
+    "number": 2268,
+    "title": "Question 2268",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse has administered an antibiotic but not documented it when another patient reports new severe pain with possible clinical deterioration. Which response is safest?",
+      [
+        "Complete all routine charting before assessing any emergency",
+        "Never document the antibiotic",
+        "Record a second antibiotic dose that was not given",
+        "Arrange prompt assessment of the urgent patient and ensure accurate timely medication documentation without delaying emergency care"
+      ],
+      3,
+      "Urgent patient needs and accurate medication records must both be addressed; delegate help if available."
+    ],
+    "keyIdea": "Documentation should be prompt and accurate; clinical urgency determines whether immediate assessment or a brief documentation step can safely occur first.",
+    "keyIdeaAr": "يجب أن يكون التوثيق سريعاً ودقيقاً؛ تحدد شدة الحالة ما إذا كان التقييم الفوري أو خطوة توثيق قصيرة يمكن أن تسبق بأمان.",
+    "rationales": [
+      "Emergency assessment should not wait for routine paperwork.",
+      "Omission risks duplicate dosing.",
+      "False documentation is unsafe.",
+      "Urgent patient needs and accurate medication records must both be addressed; delegate help if available."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 291 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax documentation",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/14-5-guidelines-for-effective-documentation"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/14-5-guidelines-for-effective-documentation",
+    "answerDistinction": [
+      "If the second patient has a life threat, respond immediately and arrange coverage; if stable and help is available, record the actual administered dose promptly.",
+      "إذا كان المريض الثاني مهدداً للحياة فاستجب فوراً ورتب التغطية؛ وإذا استقر وتوفرت المساعدة فوثق الجرعة المعطاة فعلاً بسرعة."
+    ]
+  },
+  {
+    "id": "nf-2269",
+    "number": 2269,
+    "title": "Question 2269",
+    "topic": "fundamentals",
+    "question": [
+      "An adult with a UTI has temperature 39.7°C and chills while awaiting prompt clinical review. Which comfort measure is appropriate during active shivering?",
+      [
+        "Use numerous heavy blankets indefinitely",
+        "Ignore the high temperature because BP is normal",
+        "Offer a light blanket for comfort while monitoring and assessing deterioration",
+        "Apply ice directly to provoke further shivering"
+      ],
+      2,
+      "A light blanket may reduce discomfort during chills while assessment proceeds."
+    ],
+    "keyIdea": "Fever with rigors warrants clinical assessment and treatment of its cause. Comfort measures do not replace sepsis assessment.",
+    "keyIdeaAr": "الحمى مع الرعشة تستلزم التقييم وعلاج السبب. تدابير الراحة لا تحل محل تقييم الإنتان.",
+    "rationales": [
+      "Excess insulation may impede heat loss after chills stop.",
+      "Normal BP does not exclude serious infection.",
+      "A light blanket may reduce discomfort during chills while assessment proceeds.",
+      "Cold exposure can worsen shivering."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 293 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax vital signs",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs"
+      },
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/7-2-how-to-perform-vital-signs",
+    "answerDistinction": [
+      "If shivering stops and the patient feels hot, remove excess coverings. New confusion, hypotension or respiratory distress requires urgent escalation.",
+      "إذا توقفت الرعشة وشعر المريض بالحر أزل الأغطية الزائدة. الارتباك أو هبوط الضغط أو الضائقة التنفسية الجديدة تستلزم التصعيد العاجل."
+    ]
+  },
+  {
+    "id": "nf-2270",
+    "number": 2270,
+    "title": "Question 2270",
+    "topic": "fundamentals",
+    "question": [
+      "An older adult cannot safely bear weight and needs transfer from bed to chair. Which equipment provides appropriate full-body support?",
+      [
+        "Manual lifting by one staff member",
+        "A suitable mechanical full-body lift with trained staff",
+        "A gait belt alone",
+        "A walking cane alone"
+      ],
+      1,
+      "A full-body lift supports a patient unable to bear weight."
+    ],
+    "keyIdea": "Choose transfer equipment according to weight-bearing ability, cooperation, size and the facility's safe-handling assessment.",
+    "keyIdeaAr": "اختر معدات النقل حسب القدرة على تحمل الوزن والتعاون والحجم وتقييم النقل الآمن.",
+    "rationales": [
+      "Manual lifting creates injury risk.",
+      "A full-body lift supports a patient unable to bear weight.",
+      "A gait belt is not a lifting device for a fully dependent patient.",
+      "A cane requires functional weight bearing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 295 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OSHA safe patient handling",
+        "url": "https://www.osha.gov/etools/hospitals/patient-care-unit/work-related-musculoskeletal-disorders"
+      }
+    ],
+    "reference": "https://www.osha.gov/etools/hospitals/patient-care-unit/work-related-musculoskeletal-disorders",
+    "answerDistinction": [
+      "If a patient can reliably bear some weight, a sit-to-stand device may be appropriate. Independent walkers may need less assistance.",
+      "إذا استطاع المريض تحمل بعض الوزن بموثوقية فقد يناسب جهاز المساعدة على الوقوف. يحتاج القادر على المشي باستقلال إلى مساعدة أقل."
+    ]
+  },
+  {
+    "id": "nf-2271",
+    "number": 2271,
+    "title": "Question 2271",
+    "topic": "fundamentals",
+    "question": [
+      "Using a unit's pain scale categories of 1–3 mild, 4–6 moderate and 7–10 severe, how should a self-reported score of 6/10 be categorized?",
+      [
+        "Moderate pain",
+        "No pain",
+        "Mild pain",
+        "Severe pain under the specified categories"
+      ],
+      0,
+      "Six falls within the stated moderate range."
+    ],
+    "keyIdea": "Pain is subjective. The categories are explicitly specified because cutoffs can vary; treatment depends on function, cause, preferences and clinical assessment.",
+    "keyIdeaAr": "الألم ذاتي. حددت الفئات صراحة لأن الحدود قد تختلف؛ يعتمد العلاج على الوظيفة والسبب والتفضيلات والتقييم.",
+    "rationales": [
+      "Six falls within the stated moderate range.",
+      "Zero indicates no pain.",
+      "Mild is 1–3 in this framework.",
+      "Severe begins at 7 in this framework."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 296 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing assessment",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+    "answerDistinction": [
+      "A score of 7 belongs to severe pain on this scale. Sudden ischemic chest pain or other dangerous symptoms need urgent evaluation regardless of score.",
+      "درجة 7 تقع ضمن الألم الشديد على هذا المقياس. ألم الصدر الإقفاري المفاجئ أو الأعراض الخطرة تحتاج تقييماً عاجلاً بغض النظر عن الدرجة."
+    ]
+  },
+  {
+    "id": "nf-2272",
+    "number": 2272,
+    "title": "Question 2272",
+    "topic": "fundamentals",
+    "question": [
+      "Before a genital examination of a competent adult, which nursing action protects dignity and autonomy?",
+      [
+        "Expose the patient before explaining the procedure",
+        "Assume consent from admission alone",
+        "Allow unrelated visitors to observe",
+        "Explain the examination, obtain consent, arrange privacy and offer a chaperone according to policy"
+      ],
+      3,
+      "Explanation, consent and privacy support respectful intimate examination."
+    ],
+    "keyIdea": "Intimate examinations need sensitive communication, appropriate draping and consent throughout the procedure.",
+    "keyIdeaAr": "تحتاج الفحوص الحميمة تواصلاً حساساً وتغطية مناسبة وموافقة مستمرة أثناء الإجراء.",
+    "rationales": [
+      "Unnecessary exposure violates dignity.",
+      "Admission does not provide blanket consent for intimate examinations.",
+      "Observers require appropriate consent and purpose.",
+      "Explanation, consent and privacy support respectful intimate examination."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 299 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing assessment",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+    "answerDistinction": [
+      "If the patient declines, stop and discuss alternatives unless a lawful exceptional emergency framework applies. Chaperone requirements depend on policy.",
+      "إذا رفض المريض فتوقف وناقش البدائل ما لم ينطبق إطار طارئ قانوني استثنائي. تعتمد متطلبات المرافق على السياسة."
+    ]
+  },
+  {
+    "id": "nf-2273",
+    "number": 2273,
+    "title": "Question 2273",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse removes small choking hazards from a young child's bed to avoid preventable injury. Which ethical principle most directly addresses avoiding harm?",
+      [
+        "Justice",
+        "Veracity",
+        "Nonmaleficence",
+        "Autonomy"
+      ],
+      2,
+      "Nonmaleficence concerns avoiding or minimizing harm."
+    ],
+    "keyIdea": "Preventing foreseeable injury illustrates nonmaleficence; age-appropriate bed safety and supervision remain important.",
+    "keyIdeaAr": "توضح الوقاية من الإصابة المتوقعة مبدأ عدم الإضرار؛ وتبقى سلامة السرير المناسبة للعمر والإشراف مهمة.",
+    "rationales": [
+      "Justice concerns fairness.",
+      "Veracity concerns truthfulness.",
+      "Nonmaleficence concerns avoiding or minimizing harm.",
+      "Autonomy concerns informed self-determination."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 300 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax individual and environmental safety",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+    "answerDistinction": [
+      "If the focus is actively promoting benefit, beneficence is relevant. Respecting a patient's informed choice illustrates autonomy.",
+      "إذا كان التركيز على تحقيق منفعة فالإحسان مناسب. احترام الاختيار المستنير للمريض يوضح الاستقلالية."
+    ]
+  },
+  {
+    "id": "nf-2274",
+    "number": 2274,
+    "title": "Question 2274",
+    "topic": "fundamentals",
+    "question": [
+      "The electronic medication system becomes unavailable during an urgent medication order. Which action supports safe administration?",
+      [
+        "Document only from memory after recovery",
+        "Follow the approved downtime workflow, verify the order and patient, use designated paper records and coordinate with pharmacy",
+        "Give an unverified verbal dose from memory",
+        "Wait indefinitely for the system without escalating urgent needs"
+      ],
+      1,
+      "Downtime procedures preserve essential verification and documentation."
+    ],
+    "keyIdea": "Electronic safeguards may be unavailable during downtime; use the approved alternative and reconcile records after restoration.",
+    "keyIdeaAr": "قد تتعطل وسائل الأمان الإلكترونية؛ استخدم البديل المعتمد وطابق السجلات بعد عودة النظام.",
+    "rationales": [
+      "Contemporaneous records reduce omission and duplication.",
+      "Downtime procedures preserve essential verification and documentation.",
+      "Memory alone is unsafe.",
+      "Urgent care requires an alternative approved pathway."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 301 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "EHR downtime and recovery procedure",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10322225/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10322225/",
+    "answerDistinction": [
+      "If an emergency verbal order is allowed, use read-back and document per policy. When systems return, reconcile doses to prevent duplication.",
+      "إذا سمح بأمر شفهي طارئ فاستخدم إعادة القراءة ووثق حسب السياسة. عند عودة النظام طابق الجرعات لمنع تكرارها."
+    ]
+  },
+  {
+    "id": "nf-2275",
+    "number": 2275,
+    "title": "Question 2275",
+    "topic": "fundamentals",
+    "question": [
+      "In a conventional paper chart, which record commonly summarizes repeated observations such as vital signs and fluid intake/output in a tabular format?",
+      [
+        "Graphic or flowsheet record",
+        "Operative consent form",
+        "Discharge prescription",
+        "Single incident report"
+      ],
+      0,
+      "Flowsheets record serial observations efficiently."
+    ],
+    "keyIdea": "Electronic records may split these items into separate flowsheets; the recalled graphic sheet is a conventional paper-chart term.",
+    "keyIdeaAr": "قد تقسم السجلات الإلكترونية هذه البيانات إلى جداول منفصلة؛ ورقة الرسم البياني المسترجعة مصطلح ورقي تقليدي.",
+    "rationales": [
+      "Flowsheets record serial observations efficiently.",
+      "Consent documents authorization.",
+      "Prescriptions list medications.",
+      "Incident reports record specific safety events."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 302 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax documentation",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/14-5-guidelines-for-effective-documentation"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/14-5-guidelines-for-effective-documentation",
+    "answerDistinction": [
+      "If asked where a narrative change in condition is recorded, progress notes may be appropriate. Medication doses belong in the MAR.",
+      "إذا سأل عن توثيق تغير الحالة سردياً فقد تناسب ملاحظات التقدم. توثق جرعات الأدوية في سجل إعطائها."
+    ]
+  },
+  {
+    "id": "nf-2276",
+    "number": 2276,
+    "title": "Question 2276",
+    "topic": "fundamentals",
+    "question": [
+      "An older adult living alone reports recurrent dizziness when standing. Which assessment is particularly relevant to reducing medication-related falls?",
+      [
+        "Review only the brand of shoes",
+        "Assume every medication is safe because it is prescribed",
+        "Stop all medications independently",
+        "Review prescribed and nonprescribed medicines that may cause sedation or orthostatic hypotension"
+      ],
+      3,
+      "Medication review can identify agents contributing to dizziness or impaired balance."
+    ],
+    "keyIdea": "Falls risk is multifactorial; assess medication effects, BP, vision, mobility and home hazards.",
+    "keyIdeaAr": "خطر السقوط متعدد العوامل؛ قيّم آثار الأدوية والضغط والبصر والحركة ومخاطر المنزل.",
+    "rationales": [
+      "Shoes matter but do not address drug-related causes.",
+      "Prescribed drugs can still have adverse effects.",
+      "Abrupt unsupervised withdrawal can cause harm.",
+      "Medication review can identify agents contributing to dizziness or impaired balance."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 303 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG249 falls assessment and prevention",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+    "answerDistinction": [
+      "New syncope, chest pain or focal deficits need urgent evaluation. A clinician should individualize medication adjustments.",
+      "الإغماء أو ألم الصدر أو العجز البؤري الجديد يحتاج تقييماً عاجلاً. ينبغي تخصيص تعديل الأدوية طبياً."
+    ]
+  },
+  {
+    "id": "nf-2277",
+    "number": 2277,
+    "title": "Question 2277",
+    "topic": "fundamentals",
+    "question": [
+      "After identifying a suitable vein and completing identification, hand hygiene and equipment preparation, what is a standard step before routine venipuncture?",
+      [
+        "Apply a tourniquet distal to the site to obstruct arterial flow",
+        "Leave the tourniquet tight throughout all specimen handling",
+        "Apply a tourniquet proximal to the intended puncture site before skin preparation and insertion",
+        "Insert the needle before confirming the site"
+      ],
+      2,
+      "Proximal venous constriction assists vein filling for collection."
+    ],
+    "keyIdea": "Use the local collection sequence and limit tourniquet time; release it as appropriate during collection.",
+    "keyIdeaAr": "اتبع تسلسل السحب المحلي وحد من مدة العاصبة؛ حررها حسب الإجراء أثناء السحب.",
+    "rationales": [
+      "Routine venipuncture does not aim to occlude arterial flow.",
+      "Prolonged application affects specimens and comfort.",
+      "Proximal venous constriction assists vein filling for collection.",
+      "Confirming the site is necessary before insertion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 305 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi Society for Clinical Chemistry: venous blood collection guideline, 2nd edition",
+        "url": "https://sscc.med.sa/wp-content/uploads/2025/05/GUIDELINES-FOR-VENOUS-BLOOD-COLLECTION-2ND-EDITION.pdf"
+      }
+    ],
+    "reference": "https://sscc.med.sa/wp-content/uploads/2025/05/GUIDELINES-FOR-VENOUS-BLOOD-COLLECTION-2ND-EDITION.pdf",
+    "answerDistinction": [
+      "If a limb is unsuitable because of an access device or other restriction, select an approved alternative. Difficult access may need specialist assistance.",
+      "إذا كان الطرف غير مناسب بسبب جهاز وصول أو قيد آخر فاختر بديلاً معتمداً. قد يتطلب صعب الوصول مساعدة اختصاصية."
+    ]
+  },
+  {
+    "id": "nf-2278",
+    "number": 2278,
+    "title": "Question 2278",
+    "topic": "fundamentals",
+    "question": [
+      "Which behavior helps protect confidentiality when a nurse uses a shared electronic health-record workstation?",
+      [
+        "Access records of unrelated patients out of curiosity",
+        "Use an individual authorized login and lock or sign out before leaving",
+        "Share passwords for convenience",
+        "Leave records open for anyone nearby"
+      ],
+      1,
+      "Individual credentials and session security help prevent unauthorized access."
+    ],
+    "keyIdea": "Protect health data through access controls, minimum necessary use and secure workstation practices.",
+    "keyIdeaAr": "احم البيانات الصحية بضوابط الوصول والحد الضروري من الاستخدام وممارسات المحطة الآمنة.",
+    "rationales": [
+      "Access must have an authorized care or work purpose.",
+      "Individual credentials and session security help prevent unauthorized access.",
+      "Password sharing undermines access control and accountability.",
+      "An open session can expose confidential information."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 306 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing assessment",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment"
+      },
+      {
+        "label": "OpenStax documentation",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/14-5-guidelines-for-effective-documentation"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+    "answerDistinction": [
+      "A suspected unauthorized disclosure should be reported through the institution's privacy process. Emergency access must follow authorized procedures.",
+      "ينبغي الإبلاغ عن الإفشاء غير المصرح المشتبه عبر إجراءات الخصوصية. يتبع الوصول الطارئ الإجراءات المعتمدة."
+    ]
+  },
+  {
+    "id": "nf-2279",
+    "number": 2279,
+    "title": "Question 2279",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse falls at work, sustains a bleeding wound and applies initial first aid. What should happen next?",
+      [
+        "Obtain appropriate clinical assessment and report the occupational injury through the designated process",
+        "Hide the injury to avoid paperwork",
+        "Continue working regardless of injury severity",
+        "Document it as a patient incident without identifying it as a staff injury"
+      ],
+      0,
+      "Clinical evaluation and timely reporting support treatment and prevention."
+    ],
+    "keyIdea": "The recall says inform the head nurse; the complete response includes appropriate treatment and institutional occupational-health reporting.",
+    "keyIdeaAr": "يذكر الاسترجاع إبلاغ رئيس التمريض؛ تشمل الاستجابة الكاملة العلاج المناسب والإبلاغ عبر الصحة المهنية.",
+    "rationales": [
+      "Clinical evaluation and timely reporting support treatment and prevention.",
+      "Concealment delays care and system learning.",
+      "Continuing despite injury may be unsafe.",
+      "Staff injuries have their own reporting pathways."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 308 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax individual and environmental safety",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+    "answerDistinction": [
+      "If bleeding is uncontrolled or serious injury is suspected, emergency care takes priority over administrative reporting.",
+      "إذا لم يضبط النزف أو اشتبه بإصابة خطرة فتتقدم الرعاية الإسعافية على الإبلاغ الإداري."
+    ]
+  },
+  {
+    "id": "nf-2280",
+    "number": 2280,
+    "title": "Question 2280",
+    "topic": "fundamentals",
+    "question": [
+      "A tired patient says that loud family conversations prevent her from resting. What should the nurse do?",
+      [
+        "Order her spouse to remove everyone without asking her",
+        "Ignore the concern because visitors are entitled to make noise",
+        "Prohibit all future family visits automatically",
+        "Ask the patient about her wishes and respectfully coordinate quieter visits or a rest period"
+      ],
+      3,
+      "Patient-centered discussion respects preferences and supports rest."
+    ],
+    "keyIdea": "Balance rest, emotional support and patient preferences using respectful communication and visitation policy.",
+    "keyIdeaAr": "وازن بين الراحة والدعم العاطفي وتفضيلات المريض بالتواصل المحترم وسياسة الزيارات.",
+    "rationales": [
+      "The spouse should not automatically override the patient's wishes.",
+      "Noise can interfere with recovery and sleep.",
+      "A blanket ban may be disproportionate.",
+      "Patient-centered discussion respects preferences and supports rest."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 309 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN communication",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK610828/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK610828/",
+    "answerDistinction": [
+      "If the patient wants all visitors to leave, support that choice. If visitors threaten safety, follow escalation procedures.",
+      "إذا أراد المريض مغادرة جميع الزوار فادعم اختياره. إذا هدد الزوار السلامة فاتبع إجراءات التصعيد."
+    ]
+  },
+  {
+    "id": "nf-2281",
+    "number": 2281,
+    "title": "Question 2281",
+    "topic": "fundamentals",
+    "question": [
+      "A patient who cannot safely walk independently repeatedly gets out of bed to retrieve magazines because she is reluctant to ask for help. Which preventive action best addresses this barrier?",
+      [
+        "Scold the patient for getting up",
+        "Use restraints automatically",
+        "Keep frequently used items and the call bell within reach and encourage requesting assistance",
+        "Place desired items farther away to encourage exercise"
+      ],
+      2,
+      "Accessibility reduces unnecessary unsafe transfers and supportive teaching addresses reluctance."
+    ],
+    "keyIdea": "Tailor fall-prevention interventions to why the patient attempts unsafe movement.",
+    "keyIdeaAr": "خصص تدخلات الوقاية من السقوط لسبب محاولة المريض الحركة غير الآمنة.",
+    "rationales": [
+      "Blame does not address the barrier.",
+      "Restraints are not routine fall prevention.",
+      "Accessibility reduces unnecessary unsafe transfers and supportive teaching addresses reluctance.",
+      "Moving items away increases exposure to the hazard."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 310 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG249 falls assessment and prevention",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+    "answerDistinction": [
+      "If urgent toileting is the trigger, scheduled assistance or accessible toileting may help. New dizziness needs clinical evaluation.",
+      "إذا كانت الحاجة الملحة للتبول السبب فقد تفيد المساعدة المجدولة أو تيسير المرحاض. الدوار الجديد يحتاج تقييماً سريرياً."
+    ]
+  },
+  {
+    "id": "nf-2282",
+    "number": 2282,
+    "title": "Question 2282",
+    "topic": "fundamentals",
+    "question": [
+      "A hospitalized patient with dementia and a hip fracture has fallen twice despite the existing prevention plan. After immediate assessment for injury, what should the nurse do?",
+      [
+        "Repeat the unchanged plan without review",
+        "Reassess individual risk factors and revise the multidisciplinary fall-prevention plan",
+        "Label the patient noncompliant as the main intervention",
+        "Use restraints automatically"
+      ],
+      1,
+      "Recurrent falls indicate a need to identify causes and adapt prevention."
+    ],
+    "keyIdea": "The recall recommends a noncompliance diagnosis; current fall management emphasizes assessment, contributing factors and tailored interventions.",
+    "keyIdeaAr": "يوصي الاسترجاع بتشخيص عدم الامتثال؛ تركز إدارة السقوط الحديثة على التقييم والعوامل المساهمة والتدخلات الفردية.",
+    "rationales": [
+      "An ineffective plan needs reassessment.",
+      "Recurrent falls indicate a need to identify causes and adapt prevention.",
+      "Cognitive impairment may limit understanding; blame does not prevent falls.",
+      "Routine restraint use may cause harm."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 311 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG249 falls assessment and prevention",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+    "answerDistinction": [
+      "If the patient is on the floor after a new fall, assess ABCs, injuries and need for emergency help first. After stabilization update the plan.",
+      "إذا كان المريض على الأرض بعد سقوط جديد فقيّم الوظائف الحيوية والإصابات والحاجة للطوارئ أولاً. بعد التثبيت حدّث الخطة."
+    ]
+  },
+  {
+    "id": "nf-2283",
+    "number": 2283,
+    "title": "Question 2283",
+    "topic": "fundamentals",
+    "question": [
+      "A trained nurse assists a weight-bearing patient with a planned transfer after assessing that a gait belt and staff support are appropriate. Which body-mechanics principle supports balance?",
+      [
+        "Maintain a broad base of support and avoid twisting",
+        "Keep feet together and twist the trunk",
+        "Lift with a flexed back alone",
+        "Hold the patient as far from the body as possible"
+      ],
+      0,
+      "A broad stance improves stability and avoiding twisting reduces strain."
+    ],
+    "keyIdea": "Body mechanics complement, but do not replace, safe patient-handling equipment and assessment.",
+    "keyIdeaAr": "تكمل ميكانيكا الجسم معدات النقل الآمن وتقييمه لكنها لا تحل محلهما.",
+    "rationales": [
+      "A broad stance improves stability and avoiding twisting reduces strain.",
+      "A narrow base and twisting reduce safety.",
+      "Back-only lifting increases injury risk.",
+      "Holding weight away increases leverage and strain."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 316 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OSHA safe patient handling",
+        "url": "https://www.osha.gov/etools/hospitals/patient-care-unit/work-related-musculoskeletal-disorders"
+      }
+    ],
+    "reference": "https://www.osha.gov/etools/hospitals/patient-care-unit/work-related-musculoskeletal-disorders",
+    "answerDistinction": [
+      "A non-weight-bearing or dependent patient may need a mechanical lift instead of manual assistance. Use the assessed transfer plan.",
+      "قد يحتاج المريض غير القادر على تحمل الوزن أو المعتمد كلياً إلى رافعة ميكانيكية بدلاً من المساعدة اليدوية. اتبع خطة النقل المقيمة."
+    ]
+  },
+  {
+    "id": "nf-2284",
+    "number": 2284,
+    "title": "Question 2284",
+    "topic": "fundamentals",
+    "question": [
+      "An older adult can bear weight and cooperate but requires steadying assistance during ambulation. Which device may be appropriate after assessment?",
+      [
+        "Full-body sling used as a walking belt",
+        "A tight strap around the neck",
+        "A restraint tied to the bed",
+        "Gait belt used by trained staff"
+      ],
+      3,
+      "A gait belt offers an appropriate handhold for selected ambulatory patients."
+    ],
+    "keyIdea": "A gait belt is for assisted mobility, not for lifting a completely dependent patient.",
+    "keyIdeaAr": "حزام المشي للمساعدة على الحركة وليس لرفع مريض معتمد كلياً.",
+    "rationales": [
+      "A lift sling is used according to its device purpose.",
+      "A neck strap is dangerous.",
+      "A bed restraint is not a walking aid.",
+      "A gait belt offers an appropriate handhold for selected ambulatory patients."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 317 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OSHA safe patient handling",
+        "url": "https://www.osha.gov/etools/hospitals/patient-care-unit/work-related-musculoskeletal-disorders"
+      }
+    ],
+    "reference": "https://www.osha.gov/etools/hospitals/patient-care-unit/work-related-musculoskeletal-disorders",
+    "answerDistinction": [
+      "If the patient cannot bear weight or cooperate safely, choose a suitable lift or other equipment. Recent surgery or tubes may affect belt placement.",
+      "إذا لم يستطع المريض تحمل الوزن أو التعاون بأمان فاختر رافعة أو معدات مناسبة. قد تؤثر الجراحة الحديثة أو الأنابيب في موضع الحزام."
+    ]
+  },
+  {
+    "id": "nf-2285",
+    "number": 2285,
+    "title": "Question 2285",
+    "topic": "fundamentals",
+    "question": [
+      "A patient involuntarily urinates during a procedure and appears embarrassed. Which nursing response is appropriate?",
+      [
+        "Leave wet linen until the next shift",
+        "Criticize the patient for losing control",
+        "Reassure the patient without blame, provide privacy and promptly clean and change wet linens",
+        "Discuss the incident loudly with visitors"
+      ],
+      2,
+      "Respectful reassurance and hygiene preserve dignity and skin integrity."
+    ],
+    "keyIdea": "Respond to incontinence respectfully and assess the cause and skin-care needs when appropriate.",
+    "keyIdeaAr": "استجب للسلس باحترام وقيّم السبب واحتياجات العناية بالجلد عند الملاءمة.",
+    "rationales": [
+      "Prolonged moisture increases discomfort and skin risk.",
+      "Blame is harmful and unhelpful.",
+      "Respectful reassurance and hygiene preserve dignity and skin integrity.",
+      "Public discussion violates privacy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 320 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG179 pressure ulcers",
+        "url": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations"
+      },
+      {
+        "label": "Open RN communication",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK610828/"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations",
+    "answerDistinction": [
+      "New urinary incontinence with neurologic symptoms or retention may require urgent evaluation; chronic incontinence needs an individualized continence plan.",
+      "قد يتطلب السلس الجديد مع أعراض عصبية أو احتباس تقييماً عاجلاً؛ يحتاج السلس المزمن خطة فردية."
+    ]
+  },
+  {
+    "id": "nf-2286",
+    "number": 2286,
+    "title": "Question 2286",
+    "topic": "fundamentals",
+    "question": [
+      "A patient is distressed because housekeeping repeatedly enters without warning. Which response protects privacy while allowing necessary care?",
+      [
+        "Tell the patient that privacy is impossible in hospital",
+        "Coordinate with staff to knock and wait for permission before routine entry, respecting privacy and policy",
+        "Post the patient's diagnosis publicly on the door",
+        "Ban essential cleaning indefinitely"
+      ],
+      1,
+      "Knocking and coordinating routine entry respect dignity."
+    ],
+    "keyIdea": "Communicate privacy preferences to relevant staff without exposing sensitive health details.",
+    "keyIdeaAr": "أبلغ الطاقم المعني بتفضيلات الخصوصية دون كشف تفاصيل صحية حساسة.",
+    "rationales": [
+      "Privacy can be supported in hospital.",
+      "Knocking and coordinating routine entry respect dignity.",
+      "Public diagnosis disclosure can breach confidentiality.",
+      "Necessary environmental cleaning still matters."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 322 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing assessment",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/12-1-the-nurses-role-in-assessment",
+    "answerDistinction": [
+      "Emergency access may be necessary without waiting for permission when immediate safety is threatened. Routine housekeeping should respect the agreed approach.",
+      "قد يلزم الدخول الطارئ دون انتظار الإذن عند وجود تهديد فوري للسلامة. ينبغي أن يحترم التنظيف الروتيني النهج المتفق عليه."
+    ]
+  },
+  {
+    "id": "nf-2287",
+    "number": 2287,
+    "title": "Question 2287",
+    "topic": "fundamentals",
+    "question": [
+      "A stable patient with a chronic illness is preparing for discharge and is independently mobile and eating normally. Which nursing activity is important before departure?",
+      [
+        "Provide individualized discharge teaching and confirm understanding of medications, follow-up and warning signs",
+        "Omit teaching because the patient can walk",
+        "Provide a prescription without explaining changes",
+        "Assume the family will explain everything later"
+      ],
+      0,
+      "Discharge teaching supports safe transitions and self-management."
+    ],
+    "keyIdea": "Discharge readiness includes knowledge, access to medicines, follow-up and an appropriate support plan.",
+    "keyIdeaAr": "يشمل الاستعداد للخروج المعرفة والوصول للأدوية والمتابعة وخطة دعم مناسبة.",
+    "rationales": [
+      "Discharge teaching supports safe transitions and self-management.",
+      "Mobility does not establish understanding.",
+      "Medication changes need clarification.",
+      "Family involvement does not replace patient-centered education."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 323 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN nursing process",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK610818/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK610818/",
+    "answerDistinction": [
+      "If vital signs or symptoms become unstable, reassess discharge readiness before education alone. If literacy or language barriers exist, adapt teaching.",
+      "إذا أصبحت العلامات أو الأعراض غير مستقرة فأعد تقييم الاستعداد للخروج قبل الاكتفاء بالتثقيف. إذا وجدت عوائق لغوية أو ثقافية صحية فعدّل التعليم."
+    ]
+  },
+  {
+    "id": "nf-2288",
+    "number": 2288,
+    "title": "Question 2288",
+    "topic": "fundamentals",
+    "question": [
+      "A nurse discovers that an infusion device is malfunctioning but can safely transfer the patient to a working device. What should be done with the defective equipment?",
+      [
+        "Return it to the general equipment pool",
+        "Attempt unauthorized repair while in use",
+        "Leave it unmarked for the next shift",
+        "Remove it from service, label it appropriately and report through the maintenance and safety process"
+      ],
+      3,
+      "Isolation and reporting prevent reuse and support inspection."
+    ],
+    "keyIdea": "Maintain patient therapy safely first, then quarantine defective equipment according to institutional procedure.",
+    "keyIdeaAr": "حافظ أولاً على علاج المريض بأمان ثم اعزل المعدات المعيبة حسب الإجراء المؤسسي.",
+    "rationales": [
+      "Returning it risks further harm.",
+      "Unauthorized repairs can be unsafe.",
+      "Unmarked equipment may be reused.",
+      "Isolation and reporting prevent reuse and support inspection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 324 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax individual and environmental safety",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+    "answerDistinction": [
+      "If the device failure is causing immediate harm, stop or replace it safely and activate urgent clinical support before routine reporting.",
+      "إذا كان العطل يسبب ضرراً فورياً فأوقف الجهاز أو استبدله بأمان وفعّل الدعم السريري العاجل قبل الإبلاغ الروتيني."
+    ]
+  },
+  {
+    "id": "nf-2289",
+    "number": 2289,
+    "title": "Question 2289",
+    "topic": "fundamentals",
+    "question": [
+      "Four patients are assigned to a nurse. Which patient should receive early postoperative assessment if all other patients are stable without urgent symptoms?",
+      [
+        "Stable patient requesting a nonurgent prescription copy",
+        "Stable patient awaiting routine discharge transport",
+        "Patient returned from gastrectomy one hour ago",
+        "Stable patient awaiting routine dietary education"
+      ],
+      2,
+      "Immediate postoperative patients require close monitoring for airway, bleeding and other complications."
+    ],
+    "keyIdea": "Recent major surgery increases the need for early assessment; priority is determined by acuity and actual findings.",
+    "keyIdeaAr": "تزيد الجراحة الكبرى الحديثة الحاجة للتقييم المبكر؛ تحدد الأولوية بالشدة والعلامات الفعلية.",
+    "rationales": [
+      "A prescription copy is administrative.",
+      "Routine transport is lower acuity.",
+      "Immediate postoperative patients require close monitoring for airway, bleeding and other complications.",
+      "Routine education is less time-sensitive."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 325 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241513081",
+    "answerDistinction": [
+      "If any other patient develops respiratory distress, shock or an acute neurologic deficit, that immediate threat may take priority.",
+      "إذا ظهرت لدى مريض آخر ضائقة تنفسية أو صدمة أو عجز عصبي حاد فقد يتقدم ذلك التهديد الفوري."
+    ]
+  },
+  {
+    "id": "nf-2290",
+    "number": 2290,
+    "title": "Question 2290",
+    "topic": "fundamentals",
+    "question": [
+      "An older inpatient with nocturia can transfer safely with assistance but the distant bathroom increases nighttime fall risk. Which item may help?",
+      [
+        "A loose rug next to the bed",
+        "A bedside commode with appropriate assistance and lighting",
+        "A distant toilet without assistance",
+        "An indwelling urinary catheter solely for convenience"
+      ],
+      1,
+      "A commode can shorten the walking distance when appropriate."
+    ],
+    "keyIdea": "Match toileting assistance and equipment to mobility, continence and nighttime safety needs.",
+    "keyIdeaAr": "طابق مساعدة التبول والمعدات مع الحركة والتحكم البولي واحتياجات السلامة الليلية.",
+    "rationales": [
+      "Loose rugs create hazards.",
+      "A commode can shorten the walking distance when appropriate.",
+      "Unassisted distant toileting may increase risk.",
+      "Convenience alone does not justify catheterization."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 326 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG249 falls assessment and prevention",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+    "answerDistinction": [
+      "If transfers are unsafe, a bedpan or other individualized approach may be necessary. New nocturia warrants assessment of possible causes.",
+      "إذا لم تكن التنقلات آمنة فقد يلزم وعاء السرير أو نهج فردي آخر. التبول الليلي الجديد يستدعي تقييم الأسباب المحتملة."
+    ]
+  },
+  {
+    "id": "nf-2291",
+    "number": 2291,
+    "title": "Question 2291",
+    "topic": "fundamentals",
+    "question": [
+      "During perfusion assessment, the nurse sees irregular patchy, purplish discoloration of the knees and lower limbs. What is the descriptive term?",
+      [
+        "Mottling",
+        "Jaundice",
+        "Pustules",
+        "Petechiae as the term for all patchy discoloration"
+      ],
+      0,
+      "Mottling is a patchy or marbled color pattern that may accompany altered skin perfusion."
+    ],
+    "keyIdea": "Mottling may be associated with impaired perfusion or other causes; interpret alongside temperature, pulses, mental status and hemodynamics.",
+    "keyIdeaAr": "قد يرتبط التبقع بضعف التروية أو أسباب أخرى؛ فسّره مع الحرارة والنبض والوعي والدورة الدموية.",
+    "rationales": [
+      "Mottling is a patchy or marbled color pattern that may accompany altered skin perfusion.",
+      "Jaundice is yellow discoloration.",
+      "Pustules contain purulent material.",
+      "Petechiae are small nonblanching hemorrhagic spots."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 327 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN integumentary assessment",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596743/"
+      },
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/9789241513081"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596743/",
+    "answerDistinction": [
+      "New mottling with hypotension or altered awareness warrants urgent shock evaluation. Cold-related transient mottling may resolve after warming.",
+      "التبقع الجديد مع هبوط الضغط أو اضطراب الوعي يستلزم تقييم الصدمة عاجلاً. قد يزول التبقع العابر المرتبط بالبرد بعد التدفئة."
+    ]
+  },
+  {
+    "id": "nf-2292",
+    "number": 2292,
+    "title": "Question 2292",
+    "topic": "fundamentals",
+    "question": [
+      "A patient has swelling of the legs, hands and face. What is needed before assigning a numerical pitting edema grade?",
+      [
+        "Assign 3+ solely from the number of body areas affected",
+        "Assign 4+ to every patient with facial swelling",
+        "Use body temperature alone to assign a grade",
+        "Assess whether pressure leaves an indentation and use the institution's depth/recovery grading scale"
+      ],
+      3,
+      "Pitting grades depend on the defined indentation and recovery assessment, not distribution alone."
+    ],
+    "keyIdea": "The recall assigns 3+ based on distribution alone. Document edema location and extent separately from pitting grade; grading scales vary.",
+    "keyIdeaAr": "يعين الاسترجاع 3+ حسب التوزع فقط. وثق موقع الوذمة وامتدادها منفصلين عن درجة الانطباع؛ تختلف المقاييس.",
+    "rationales": [
+      "Distribution does not establish 3+ severity.",
+      "Facial swelling alone cannot determine a pitting grade.",
+      "Temperature is not the numerical grading method.",
+      "Pitting grades depend on the defined indentation and recovery assessment, not distribution alone."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 328 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN integumentary assessment",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596743/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596743/",
+    "answerDistinction": [
+      "If edema is nonpitting, document that instead of forcing a pitting grade. Acute generalized swelling with dyspnea needs urgent assessment.",
+      "إذا كانت الوذمة غير انطباعية فوثق ذلك بدلاً من فرض درجة انطباع. التورم العام الحاد مع ضيق النفس يحتاج تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2293",
+    "number": 2293,
+    "title": "Question 2293",
+    "topic": "fundamentals",
+    "question": [
+      "After a bed bath for an immobile patient at risk of pressure injury, which additional action protects skin integrity?",
+      [
+        "Leave moisture trapped in skin folds",
+        "Use lotion instead of all repositioning",
+        "Pat skin dry gently, especially folds, and use appropriate moisture management",
+        "Rub bony prominences vigorously"
+      ],
+      2,
+      "Gentle drying reduces prolonged moisture exposure and friction."
+    ],
+    "keyIdea": "Pressure injury prevention includes pressure redistribution, skin assessment and moisture management.",
+    "keyIdeaAr": "تشمل الوقاية من إصابات الضغط إعادة توزيع الضغط وتقييم الجلد وضبط الرطوبة.",
+    "rationales": [
+      "Trapped moisture promotes skin damage.",
+      "Lotion does not replace offloading and repositioning.",
+      "Gentle drying reduces prolonged moisture exposure and friction.",
+      "Vigorous rubbing can injure vulnerable tissue."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 331 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG179 pressure ulcers",
+        "url": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations",
+    "answerDistinction": [
+      "If incontinence causes repeated exposure, use a suitable barrier and continence plan. Nonblanching redness requires prompt assessment and offloading.",
+      "إذا سبب السلس تعرضاً متكرراً فاستخدم حاجزاً مناسباً وخطة للتحكم. الاحمرار غير المبيض بالضغط يحتاج تقييماً وتخفيف ضغط سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2294",
+    "number": 2294,
+    "title": "Question 2294",
+    "topic": "fundamentals",
+    "question": [
+      "An older patient has reduced mobility and difficulty managing everyday tasks. Which assessment best helps plan the level of assistance needed?",
+      [
+        "Height alone",
+        "Ability to perform activities of daily living and specific limitations",
+        "Hair color",
+        "Preferred television channel alone"
+      ],
+      1,
+      "ADL assessment identifies which self-care activities require support."
+    ],
+    "keyIdea": "Assess actual function, mobility, cognition, support and patient goals to develop individualized care.",
+    "keyIdeaAr": "قيّم الوظيفة الفعلية والحركة والإدراك والدعم وأهداف المريض لوضع رعاية فردية.",
+    "rationales": [
+      "Height does not assess functional independence.",
+      "ADL assessment identifies which self-care activities require support.",
+      "Hair color does not measure function.",
+      "Entertainment preferences do not establish assistance needs."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 332 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN nursing process",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK610818/"
+      },
+      {
+        "label": "NICE NG249 falls assessment and prevention",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK610818/",
+    "answerDistinction": [
+      "An acute decline from baseline may require evaluation for illness or delirium before assuming long-term dependence.",
+      "قد يتطلب التراجع الحاد عن الحالة الأساسية تقييم المرض أو الهذيان قبل افتراض الاعتماد طويل الأمد."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
