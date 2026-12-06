@@ -31608,6 +31608,487 @@ const items=[
       "Vomiting, abdominal pain, deep or rapid breathing, or reduced consciousness raises concern for DKA and requires emergency assessment.",
       "يثير القيء أو ألم البطن أو التنفس العميق أو السريع أو انخفاض الوعي الاشتباه بالحماض الكيتوني السكري ويستلزم تقييماً إسعافياً."
     ]
+  },
+  {
+    "id": "nf-2902",
+    "number": 2902,
+    "title": "Question 2902",
+    "topic": "medical",
+    "question": [
+      "A clinically stable 18.2 kg child needs routine full maintenance IV fluids. Using the Holliday–Segar daily formula, what is the calculated volume?",
+      [
+        "1,000 mL/day",
+        "1,410 mL/day",
+        "1,820 mL/day",
+        "2,000 mL/day"
+      ],
+      1,
+      "1,000 + (8.2 × 50) = 1,410 mL/day."
+    ],
+    "keyIdea": "The daily formula assigns 100 mL/kg to the first 10 kg, 50 to the next 10 kg and 20 to each kilogram above 20.",
+    "keyIdeaAr": "تخصص معادلة الصيانة اليومية 100 مل/كغ لأول 10 كغ، و50 مل/كغ للعشرة التالية، و20 مل/كغ لكل كيلوغرام فوق 20.",
+    "rationales": [
+      "This covers only the first 10 kg.",
+      "1,000 + (8.2 × 50) = 1,410 mL/day.",
+      "This applies 100 mL/kg to the entire weight incorrectly.",
+      "This overestimates the calculated maintenance requirement."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1534 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG29",
+        "url": "https://www.nice.org.uk/guidance/ng29/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng29/chapter/recommendations",
+    "answerDistinction": [
+      "This is routine full maintenance, not a resuscitation bolus or replacement of ongoing losses. Illness and fluid status may require restriction and monitoring.",
+      "هذه كمية الصيانة الكاملة الروتينية وليست دفعة إنعاش أو تعويضاً للفقد المستمر؛ وقد تتطلب حالة المرض والسوائل تقليل الكمية والمراقبة."
+    ]
+  },
+  {
+    "id": "nf-2903",
+    "number": 2903,
+    "title": "Question 2903",
+    "topic": "medical",
+    "question": [
+      "A child with confirmed Hirschsprung disease has not yet undergone definitive repair. Which chronic findings are consistent with the disorder?",
+      [
+        "Persistent constipation and poor weight gain",
+        "Frequent painless watery stools with normal growth in every case",
+        "Excessive thirst as the defining finding",
+        "Isolated itchy skin"
+      ],
+      0,
+      "Impaired bowel propulsion can cause chronic constipation, distension and poor growth."
+    ],
+    "keyIdea": "Absence of enteric ganglion cells impairs intestinal propulsion and can cause functional obstruction.",
+    "keyIdeaAr": "يؤدي غياب الخلايا العقدية المعوية إلى ضعف حركة الأمعاء وقد يسبب انسداداً وظيفياً.",
+    "rationales": [
+      "Impaired bowel propulsion can cause chronic constipation, distension and poor growth.",
+      "This is not the usual chronic obstructive presentation.",
+      "Thirst is not a defining finding.",
+      "Skin itching is unrelated to the underlying bowel disorder."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1537 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Hirschsprung disease",
+        "url": "https://www.nhs.uk/conditions/hirschsprungs-disease/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/hirschsprungs-disease/",
+    "answerDistinction": [
+      "Fever, increasing distension and explosive diarrhea may suggest Hirschsprung-associated enterocolitis and require urgent assessment.",
+      "قد تشير الحمى وزيادة انتفاخ البطن والإسهال الانفجاري إلى التهاب الأمعاء والقولون المرتبط بالمرض وتستلزم تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2904",
+    "number": 2904,
+    "title": "Question 2904",
+    "topic": "nutrition",
+    "question": [
+      "A severely malnourished 2-year-old has bilateral pitting edema of the feet, abdominal distension and altered hair pigmentation. What is the classic term for this edematous form of severe malnutrition?",
+      [
+        "Marasmus without edema",
+        "Kwashiorkor",
+        "Simple obesity",
+        "Iron deficiency alone"
+      ],
+      1,
+      "Kwashiorkor describes edematous severe malnutrition."
+    ],
+    "keyIdea": "Bilateral nutritional pitting edema is a major marker of severe acute malnutrition; edema may conceal low body mass.",
+    "keyIdeaAr": "تُعد الوذمة التغذوية الانطباعية الثنائية علامة مهمة لسوء التغذية الحاد الشديد؛ وقد تخفي الوذمة انخفاض كتلة الجسم.",
+    "rationales": [
+      "Nonedematous marasmus is characterized primarily by wasting.",
+      "Kwashiorkor describes edematous severe malnutrition.",
+      "Edema is not equivalent to excess adipose tissue.",
+      "Iron deficiency alone does not explain this pattern."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1538 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Wasting and nutritional edema",
+        "url": "https://www.who.int/publications/i/item/9789240082830"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789240082830",
+    "answerDistinction": [
+      "Severe wasting and edema can coexist. Renal, hepatic and cardiac causes of edema also require consideration; nutritional edema needs specialized management.",
+      "قد يترافق الهزال الشديد مع الوذمة. ويجب أيضاً النظر في الأسباب الكلوية والكبدية والقلبية؛ وتحتاج الوذمة التغذوية إلى تدبير متخصص."
+    ]
+  },
+  {
+    "id": "nf-2905",
+    "number": 2905,
+    "title": "Question 2905",
+    "topic": "fundamentals",
+    "question": [
+      "A student records a heart rate of 165/min in a 4-month-old infant who has just been crying. What is the registered nurse's most appropriate response?",
+      [
+        "Document the value without checking",
+        "Diagnose an arrhythmia solely from the recorded rate",
+        "Repeat the measurement with appropriate technique and assess the infant's condition",
+        "Ignore the result because all infants have the same heart rate"
+      ],
+      2,
+      "Verification and assessment distinguish transient changes from illness."
+    ],
+    "keyIdea": "Pediatric vital signs must be interpreted in context, with appropriate repeat measurement and assessment of perfusion and other signs.",
+    "keyIdeaAr": "يجب تفسير العلامات الحيوية للأطفال وفق السياق، مع إعادة القياس بالطريقة المناسبة وتقييم التروية والعلامات الأخرى.",
+    "rationales": [
+      "Unexpected readings should be assessed in context.",
+      "A single heart rate does not establish an arrhythmia.",
+      "Verification and assessment distinguish transient changes from illness.",
+      "Age, activity and clinical status influence heart rate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1540 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG143: Clinical assessment",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
+    "answerDistinction": [
+      "If the infant has respiratory distress, poor perfusion or altered responsiveness, escalate immediately rather than delaying urgent care to repeat routine measurements.",
+      "إذا كان الرضيع يعاني ضيق التنفس أو ضعف التروية أو تغير الاستجابة، فصعّد الرعاية فوراً بدلاً من تأخيرها لإعادة القياسات الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2906",
+    "number": 2906,
+    "title": "Question 2906",
+    "topic": "community",
+    "question": [
+      "Which vaccine is specifically used to prevent chickenpox in eligible children?",
+      [
+        "Hepatitis B vaccine",
+        "Varicella vaccine",
+        "Inactivated poliovirus vaccine",
+        "Pneumococcal conjugate vaccine"
+      ],
+      1,
+      "Varicella vaccination protects against chickenpox."
+    ],
+    "keyIdea": "Varicella-zoster virus causes chickenpox; varicella vaccination is used for eligible susceptible individuals.",
+    "keyIdeaAr": "يسبب فيروس الحماق النطاقي جدري الماء؛ ويستخدم لقاح الحماق للأشخاص القابلين للإصابة والمؤهلين للتطعيم.",
+    "rationales": [
+      "Hepatitis B vaccine targets hepatitis B virus.",
+      "Varicella vaccination protects against chickenpox.",
+      "Poliovirus vaccination targets polio.",
+      "Pneumococcal vaccine targets pneumococcal disease."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1552 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Varicella vaccine",
+        "url": "https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/",
+    "answerDistinction": [
+      "The vaccine is live attenuated; eligibility, contraindications and dose timing depend on the immunization schedule and immune status.",
+      "اللقاح حي مضعف؛ وتعتمد الأهلية وموانع الاستعمال وتوقيت الجرعات على جدول التطعيم والحالة المناعية."
+    ]
+  },
+  {
+    "id": "nf-2907",
+    "number": 2907,
+    "title": "Question 2907",
+    "topic": "nutrition",
+    "question": [
+      "A severely undernourished child has marked muscle and subcutaneous fat loss without nutritional edema. Which traditional term best describes this presentation?",
+      [
+        "Kwashiorkor with edema",
+        "Marasmus",
+        "Overweight",
+        "Isolated vitamin C deficiency"
+      ],
+      1,
+      "Marasmus is severe nonedematous wasting associated with inadequate energy and nutrient intake."
+    ],
+    "keyIdea": "Marasmus describes severe wasting without edema, associated with inadequate energy and nutrient intake.",
+    "keyIdeaAr": "يصف السغل الهزال الشديد دون وذمة، ويرتبط بعدم كفاية الطاقة والعناصر الغذائية.",
+    "rationales": [
+      "Edematous malnutrition is not the presentation described.",
+      "Marasmus is severe nonedematous wasting associated with inadequate energy and nutrient intake.",
+      "Loss of muscle and fat is not overweight.",
+      "Vitamin C deficiency alone does not define severe generalized wasting."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1557 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Acute malnutrition",
+        "url": "https://www.who.int/publications/i/item/9789240082830"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789240082830",
+    "answerDistinction": [
+      "Use standardized anthropometry and assess for bilateral pitting edema; treatment of severe acute malnutrition follows a specialized protocol, not unrestricted rapid feeding.",
+      "استخدم القياسات الجسمية المعيارية وقيّم الوذمة الانطباعية الثنائية؛ ويُعالج سوء التغذية الحاد الشديد وفق بروتوكول متخصص وليس بتغذية سريعة غير مقيدة."
+    ]
+  },
+  {
+    "id": "nf-2908",
+    "number": 2908,
+    "title": "Question 2908",
+    "topic": "nutrition",
+    "question": [
+      "A 9-month-old infant's serial weights show a sustained downward crossing of growth centiles. What is the appropriate nursing response?",
+      [
+        "Diagnose neglect without further assessment",
+        "Assess feeding, plot growth measurements and arrange evaluation for faltering growth",
+        "Wait until school age",
+        "Recommend a restrictive diet"
+      ],
+      1,
+      "Serial growth and feeding assessment help identify faltering growth."
+    ],
+    "keyIdea": "Faltering growth is assessed using growth trajectories, feeding history, clinical findings and appropriate growth standards.",
+    "keyIdeaAr": "يُقيّم تعثر النمو باستخدام مسار النمو والتاريخ الغذائي والعلامات السريرية ومعايير النمو المناسبة.",
+    "rationales": [
+      "Growth concerns have many possible causes.",
+      "Serial growth and feeding assessment help identify faltering growth.",
+      "Assessment should not be delayed.",
+      "Restriction may worsen inadequate growth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1559 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG75",
+        "url": "https://www.nice.org.uk/guidance/ng75/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng75/chapter/recommendations",
+    "answerDistinction": [
+      "A single low weight does not establish the cause. Acute lethargy, dehydration or serious illness requires prompt medical evaluation.",
+      "لا تحدد قراءة وزن منخفضة منفردة السبب؛ ويستلزم الخمول الحاد أو الجفاف أو المرض الخطير تقييماً طبياً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2909",
+    "number": 2909,
+    "title": "Question 2909",
+    "topic": "medical",
+    "question": [
+      "Using the daily Holliday–Segar formula, what is the routine full maintenance fluid volume for a stable 35 kg child?",
+      [
+        "1,500 mL/day",
+        "1,800 mL/day",
+        "2,250 mL/day",
+        "3,500 mL/day"
+      ],
+      1,
+      "1,000 + 500 + (15 × 20) = 1,800 mL/day."
+    ],
+    "keyIdea": "For weight above 20 kg, add 20 mL/day per additional kilogram to 1,500 mL/day.",
+    "keyIdeaAr": "للوزن فوق 20 كغ، أضف 20 مل يومياً لكل كيلوغرام إضافي إلى 1500 مل يومياً.",
+    "rationales": [
+      "This accounts for only the first 20 kg.",
+      "1,000 + 500 + (15 × 20) = 1,800 mL/day.",
+      "This overestimates the formula result.",
+      "The first-tier rate cannot be applied to all 35 kg."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1561 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG29",
+        "url": "https://www.nice.org.uk/guidance/ng29/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng29/chapter/recommendations",
+    "answerDistinction": [
+      "Postoperative patients may need less than full maintenance due to water retention risk. Assess the prescription, electrolytes and fluid balance separately from the formula.",
+      "قد يحتاج مرضى ما بعد الجراحة إلى أقل من الصيانة الكاملة بسبب خطر احتباس الماء؛ قيّم الوصفة والشوارد وتوازن السوائل بصورة منفصلة عن المعادلة."
+    ]
+  },
+  {
+    "id": "nf-2910",
+    "number": 2910,
+    "title": "Question 2910",
+    "topic": "medical",
+    "question": [
+      "A 12 kg 2-year-old with gastroenteritis has clinical dehydration but no shock and can tolerate oral rehydration. Under NICE CG84, how much oral rehydration solution is prescribed for deficit replacement over the first four hours, excluding maintenance?",
+      [
+        "120 mL",
+        "600 mL",
+        "1,200 mL",
+        "2,400 mL"
+      ],
+      1,
+      "50 mL/kg × 12 kg = 600 mL."
+    ],
+    "keyIdea": "The NICE regimen uses 50 mL/kg over four hours for the deficit, in addition to maintenance fluid.",
+    "keyIdeaAr": "يستخدم نظام NICE مقدار 50 مل/كغ خلال أربع ساعات لتعويض العجز بالإضافة إلى سوائل الصيانة.",
+    "rationales": [
+      "This is only 10 mL/kg.",
+      "50 mL/kg × 12 kg = 600 mL.",
+      "This is 100 mL/kg, not the specified NICE regimen.",
+      "This exceeds the specified deficit-replacement calculation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1562 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG84",
+        "url": "https://www.nice.org.uk/guidance/cg84/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg84/chapter/recommendations",
+    "answerDistinction": [
+      "Other protocols may use different volumes. Shock, deterioration or failure to tolerate ORS changes the treatment pathway; severe malnutrition requires specialized fluid management.",
+      "قد تستخدم بروتوكولات أخرى كميات مختلفة. وتغير الصدمة أو التدهور أو عدم تحمل محلول الإماهة مسار العلاج؛ ويتطلب سوء التغذية الشديد تدبيراً متخصصاً للسوائل."
+    ]
+  },
+  {
+    "id": "nf-2911",
+    "number": 2911,
+    "title": "Question 2911",
+    "topic": "fundamentals",
+    "question": [
+      "A hospitalized toddler is distressed when separated from the parents. Which nursing intervention best supports adjustment?",
+      [
+        "Restrict parental contact to teach independence",
+        "Encourage caregiver presence and familiar routines when possible",
+        "Punish crying",
+        "Avoid explaining care to the family"
+      ],
+      1,
+      "Familiar caregivers can provide reassurance and support coping."
+    ],
+    "keyIdea": "Developmentally appropriate preparation and familiar caregiver support can reduce hospital-related distress.",
+    "keyIdeaAr": "يمكن للتحضير الملائم للعمر ودعم مقدم الرعاية المألوف تقليل الضيق المرتبط بالمستشفى.",
+    "rationales": [
+      "Unnecessary separation may increase distress.",
+      "Familiar caregivers can provide reassurance and support coping.",
+      "Crying communicates distress and should not be punished.",
+      "Family involvement supports child-centered care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1563 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Royal Children's Hospital: Procedure management",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Procedural_pain_management/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Procedural_pain_management/",
+    "answerDistinction": [
+      "If parents cannot stay, agree on familiar comfort items and communication routines; adapt to the child's preferences and clinical safety requirements.",
+      "إذا تعذر بقاء الوالدين، فاتفق على أشياء مألوفة للراحة وروتين للتواصل، مع مراعاة تفضيلات الطفل ومتطلبات السلامة السريرية."
+    ]
+  },
+  {
+    "id": "nf-2912",
+    "number": 2912,
+    "title": "Question 2912",
+    "topic": "pharmacology",
+    "question": [
+      "A 9-month-old with fever is uncomfortable but has no emergency warning signs after assessment. Which medication approach is appropriate under NICE guidance?",
+      [
+        "Give aspirin routinely",
+        "Use appropriately weight-dosed paracetamol for distress if suitable",
+        "Alternate medicines automatically regardless of symptoms",
+        "Give antipyretics only to normalize the thermometer reading"
+      ],
+      1,
+      "Paracetamol is an option for a distressed child when appropriately dosed."
+    ],
+    "keyIdea": "Antipyretic treatment is directed at distress; assess the underlying illness and use age- and weight-appropriate medication.",
+    "keyIdeaAr": "يهدف خافض الحرارة إلى تخفيف الضيق؛ قيّم المرض المسبب واستخدم دواءً مناسباً للعمر والوزن.",
+    "rationales": [
+      "Routine aspirin is not appropriate in children with fever.",
+      "Paracetamol is an option for a distressed child when appropriately dosed.",
+      "Automatic alternating is not routinely recommended.",
+      "Comfort rather than temperature normalization is the goal."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1565 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG143",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
+    "answerDistinction": [
+      "Serious illness signs, poor feeding, dehydration or reduced responsiveness need assessment regardless of temperature response. Ibuprofen may be an alternative when suitable.",
+      "تحتاج علامات المرض الخطير أو ضعف التغذية أو الجفاف أو انخفاض الاستجابة إلى تقييم بغض النظر عن استجابة الحرارة؛ وقد يكون الإيبوبروفين بديلاً عند ملاءمته."
+    ]
+  },
+  {
+    "id": "nf-2913",
+    "number": 2913,
+    "title": "Question 2913",
+    "topic": "medical",
+    "question": [
+      "A child develops acute asymmetric flaccid limb weakness and reduced tendon reflexes. Which vaccine-preventable infection is an important differential diagnosis requiring urgent investigation?",
+      [
+        "Poliomyelitis",
+        "Uncomplicated chickenpox rash",
+        "Impetigo",
+        "Allergic rhinitis"
+      ],
+      0,
+      "Acute asymmetric flaccid paralysis can occur with paralytic poliomyelitis."
+    ],
+    "keyIdea": "Paralytic poliomyelitis affects motor neurons and can cause acute flaccid weakness with diminished reflexes.",
+    "keyIdeaAr": "يصيب شلل الأطفال الشللي العصبونات الحركية وقد يسبب ضعفاً رخواً حاداً مع انخفاض المنعكسات.",
+    "rationales": [
+      "Acute asymmetric flaccid paralysis can occur with paralytic poliomyelitis.",
+      "An uncomplicated rash does not explain this neurological pattern.",
+      "Impetigo is a superficial skin infection.",
+      "Allergic rhinitis does not explain paralysis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1572 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Clinical overview of polio",
+        "url": "https://www.cdc.gov/polio/hcp/clinical-overview/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/polio/hcp/clinical-overview/",
+    "answerDistinction": [
+      "Other causes of acute flaccid paralysis include Guillain–Barré syndrome and acute flaccid myelitis. Urgent assessment, respiratory monitoring and public health notification are important when polio is suspected.",
+      "تشمل الأسباب الأخرى للشلل الرخو الحاد متلازمة غيلان باريه والتهاب النخاع الرخو الحاد. ويهم التقييم العاجل ومراقبة التنفس والإبلاغ للصحة العامة عند الاشتباه بشلل الأطفال."
+    ]
+  },
+  {
+    "id": "nf-2914",
+    "number": 2914,
+    "title": "Question 2914",
+    "topic": "fundamentals",
+    "question": [
+      "A school-age child is anxious before a clinically necessary painful procedure. Which additional intervention can help reduce distress alongside appropriate analgesia?",
+      [
+        "Offer a choice of a favorite video, toy or breathing exercise",
+        "Promise the procedure cannot hurt",
+        "Withhold analgesia because distraction is available",
+        "Force the child to watch the procedure"
+      ],
+      0,
+      "Age-appropriate distraction and meaningful choices support coping."
+    ],
+    "keyIdea": "Child-centered procedural support combines preparation, appropriate analgesia, comfort positioning and preferred distraction.",
+    "keyIdeaAr": "يجمع دعم الطفل أثناء الإجراءات بين التحضير وتسكين الألم المناسب ووضعية الراحة ووسيلة الإلهاء التي يفضلها.",
+    "rationales": [
+      "Age-appropriate distraction and meaningful choices support coping.",
+      "False reassurance may reduce trust.",
+      "Distraction supplements rather than replaces analgesia.",
+      "Forcing observation disregards the child's preferences."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1580 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Royal Children's Hospital: Procedure management",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Procedural_pain_management/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Procedural_pain_management/",
+    "answerDistinction": [
+      "Some children prefer to observe rather than be distracted. Offer only real choices, and adapt the plan to developmental level and urgency.",
+      "يفضل بعض الأطفال المشاهدة بدلاً من الإلهاء؛ قدم خيارات حقيقية فقط وكيّف الخطة وفق المرحلة النمائية ودرجة الاستعجال."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
