@@ -18436,6 +18436,1042 @@ const items=[
       "When the system returns, use the approved reconciliation process to prevent duplicate entries or medication administration.",
       "عند عودة النظام استخدم إجراءات التسوية المعتمدة لمنع الإدخالات المكررة أو تكرار إعطاء الدواء."
     ]
+  },
+  {
+    "id": "nf-2546",
+    "number": 2546,
+    "title": "Question 2546",
+    "topic": "leadership",
+    "question": [
+      "A patient who is alert after a traffic accident repeatedly asks about a spouse who died in the accident. The nurse confirms the information with the team. Which response is appropriate?",
+      [
+        "Invent a reassuring story that the spouse is recovering",
+        "Avoid the question indefinitely",
+        "Arrange timely, truthful and compassionate disclosure with the appropriate clinician and support the patient",
+        "Disclose unverified details abruptly in a public area"
+      ],
+      2,
+      "Coordinated compassionate disclosure respects the patient and reduces the risk of misinformation."
+    ],
+    "keyIdea": "Assess readiness, privacy, clinical status and available emotional support when communicating devastating news.",
+    "keyIdeaAr": "قيّم الاستعداد والخصوصية والحالة السريرية والدعم العاطفي المتاح عند إبلاغ أخبار مؤلمة.",
+    "rationales": [
+      "False reassurance is deceptive.",
+      "Indefinite avoidance undermines trust.",
+      "Coordinated compassionate disclosure respects the patient and reduces the risk of misinformation.",
+      "Privacy and verification are essential."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 663 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If the patient is unstable or lacks capacity, coordinate timing and approach with the treating team rather than making false statements.",
+      "إذا كان المريض غير مستقر أو فاقد الأهلية فنسق التوقيت والأسلوب مع الفريق المعالج بدلاً من تقديم معلومات كاذبة."
+    ]
+  },
+  {
+    "id": "nf-2547",
+    "number": 2547,
+    "title": "Question 2547",
+    "topic": "leadership",
+    "question": [
+      "A manager regularly seeks staff opinions before decisions, communicates upward and downward and retains responsibility for the final decision. Which management style is most specifically described?",
+      [
+        "Strictly autocratic management",
+        "Laissez-faire management",
+        "Management by intimidation",
+        "Consultative management"
+      ],
+      3,
+      "Consultative managers solicit input while retaining final decision authority."
+    ],
+    "keyIdea": "Consultation differs from a fully shared decision-making process because the manager retains final authority.",
+    "keyIdeaAr": "تختلف الاستشارة عن اتخاذ القرار المشترك بالكامل لأن المدير يحتفظ بسلطة القرار النهائي.",
+    "rationales": [
+      "Autocratic managers generally make decisions with limited consultation.",
+      "Laissez-faire approaches provide minimal direction.",
+      "Intimidation is not a constructive consultative practice.",
+      "Consultative managers solicit input while retaining final decision authority."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 665 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If the team itself shares decision authority, a participative or shared-governance model may be more precise.",
+      "إذا شارك الفريق نفسه في سلطة اتخاذ القرار فقد يكون النموذج التشاركي أو الحوكمة المشتركة أدق."
+    ]
+  },
+  {
+    "id": "nf-2548",
+    "number": 2548,
+    "title": "Question 2548",
+    "topic": "leadership",
+    "question": [
+      "A patient returns after cardiac surgery with complications and says they stopped all prescribed medicines because they felt better. After addressing immediate clinical risks, what should the nurse do first to address nonadherence?",
+      [
+        "Explore the patient's understanding, reasons and barriers to taking medication",
+        "Label the patient irresponsible",
+        "Repeat the discharge instructions without listening",
+        "Tell the patient to restart every drug at the previous dose without review"
+      ],
+      0,
+      "Understanding the reasons allows individualized education and problem-solving."
+    ],
+    "keyIdea": "Nonadherence may reflect misconceptions, adverse effects, cost or access barriers; assess before selecting an intervention.",
+    "keyIdeaAr": "قد يعكس عدم الالتزام مفاهيم خاطئة أو آثاراً جانبية أو عوائق التكلفة أو الوصول؛ قيّم قبل اختيار التدخل.",
+    "rationales": [
+      "Understanding the reasons allows individualized education and problem-solving.",
+      "Judgmental labeling discourages disclosure.",
+      "Generic teaching may not address the barriers.",
+      "Medication reconciliation and clinical review are needed before resumption."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 666 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the patient is unstable, urgent assessment and treatment precede detailed adherence counseling.",
+      "إذا كان المريض غير مستقر فإن التقييم والعلاج العاجلين يسبقان استشارة الالتزام التفصيلية."
+    ]
+  },
+  {
+    "id": "nf-2549",
+    "number": 2549,
+    "title": "Question 2549",
+    "topic": "leadership",
+    "question": [
+      "A hospital unit reports an increase in workplace violence. Which management strategy is most appropriate?",
+      [
+        "Offer self-defense training as the only measure",
+        "Assess incidents and hazards, implement a multidisciplinary prevention plan, train staff in de-escalation and evaluate outcomes",
+        "Discourage reporting to improve the unit's statistics",
+        "Require staff to manage every violent event alone"
+      ],
+      1,
+      "A comprehensive prevention program addresses environmental, organizational and behavioral risks."
+    ],
+    "keyIdea": "Workplace violence prevention includes risk assessment, reporting, environmental controls, training and follow-up support.",
+    "keyIdeaAr": "تشمل الوقاية من العنف في مكان العمل تقييم المخاطر والإبلاغ والضوابط البيئية والتدريب والدعم اللاحق.",
+    "rationales": [
+      "Training alone does not correct system hazards.",
+      "A comprehensive prevention program addresses environmental, organizational and behavioral risks.",
+      "Underreporting obscures risks.",
+      "Staff need assistance and appropriate emergency response procedures."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 669 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OSHA healthcare workplace violence",
+        "url": "https://www.osha.gov/healthcare/workplace-violence"
+      }
+    ],
+    "reference": "https://www.osha.gov/healthcare/workplace-violence",
+    "answerDistinction": [
+      "An active threat requires immediate emergency response and protection of patients and staff before routine prevention activities.",
+      "يتطلب التهديد القائم استجابة طارئة فورية وحماية المرضى والعاملين قبل أنشطة الوقاية الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2550",
+    "number": 2550,
+    "title": "Question 2550",
+    "topic": "leadership",
+    "question": [
+      "A unit plans to introduce an evidence-based intervention, but several nurses are reluctant to adopt it. Which approach is most likely to support implementation?",
+      [
+        "Mandate adoption without explaining the purpose",
+        "Dismiss all concerns as resistance",
+        "Involve staff, explain the evidence, identify barriers and provide practical support and feedback",
+        "Introduce the change without monitoring its impact"
+      ],
+      2,
+      "Engagement and support address barriers and promote sustained adoption."
+    ],
+    "keyIdea": "Effective change management combines evidence, staff engagement, training and evaluation.",
+    "keyIdeaAr": "تجمع إدارة التغيير الفعالة بين الأدلة وإشراك العاملين والتدريب والتقييم.",
+    "rationales": [
+      "A mandate alone may not build understanding or competence.",
+      "Concerns may reveal legitimate implementation risks.",
+      "Engagement and support address barriers and promote sustained adoption.",
+      "Monitoring helps identify benefits and unintended effects."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 670 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "An urgent safety change may need immediate implementation, with communication and support occurring concurrently.",
+      "قد يحتاج تغيير عاجل للسلامة تنفيذاً فورياً مع التواصل والدعم بالتوازي."
+    ]
+  },
+  {
+    "id": "nf-2551",
+    "number": 2551,
+    "title": "Question 2551",
+    "topic": "leadership",
+    "question": [
+      "A newly hired nurse reports that an unusually heavy workload is preventing completion of time-sensitive care. What should the charge nurse do?",
+      [
+        "Tell the nurse to work faster without assessing the assignments",
+        "Assign additional patients to build resilience",
+        "Wait until the shift ends before addressing the concern",
+        "Assess acuity and workload, redistribute tasks as needed and help establish safe priorities"
+      ],
+      3,
+      "Acuity-based workload review and immediate support reduce patient risk."
+    ],
+    "keyIdea": "Coaching on prioritization should accompany practical workload relief when assignments are unsafe.",
+    "keyIdeaAr": "ينبغي أن يصاحب تدريب ترتيب الأولويات تخفيف عملي لعبء العمل عند عدم أمان التكليفات.",
+    "rationales": [
+      "Speed alone does not resolve unsafe staffing.",
+      "Additional work may worsen the risk.",
+      "Time-sensitive care cannot always wait.",
+      "Acuity-based workload review and immediate support reduce patient risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 672 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If a patient is deteriorating, arrange immediate experienced assistance before conducting a detailed workload discussion.",
+      "إذا كان المريض يتدهور فرتب مساعدة فورية من ممارس خبير قبل مناقشة عبء العمل بالتفصيل."
+    ]
+  },
+  {
+    "id": "nf-2552",
+    "number": 2552,
+    "title": "Question 2552",
+    "topic": "leadership",
+    "question": [
+      "A father asks what administrative steps are required for his child's planned hospital admission. The child is stable and admission has been authorized. What should the nurse do?",
+      [
+        "Explain the relevant admission process and direct him to the appropriate admissions service for required formalities",
+        "Tell him to leave without instructions",
+        "Invent requirements that have not been verified",
+        "Refuse to answer because the question is administrative"
+      ],
+      0,
+      "Clear guidance supports access to care and appropriate completion of admission procedures."
+    ],
+    "keyIdea": "Give accurate information within scope and direct families to the responsible service when necessary.",
+    "keyIdeaAr": "قدم معلومات دقيقة ضمن نطاق الممارسة ووجه الأسر إلى الخدمة المسؤولة عند الحاجة.",
+    "rationales": [
+      "Clear guidance supports access to care and appropriate completion of admission procedures.",
+      "Leaving without guidance creates barriers.",
+      "Unverified requirements may mislead.",
+      "Nurses can facilitate navigation to the appropriate service."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 674 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the child has an emergency condition, urgent assessment and treatment must not be delayed solely for administrative formalities.",
+      "إذا كان لدى الطفل حالة طارئة فلا ينبغي تأخير التقييم والعلاج العاجلين لمجرد الإجراءات الإدارية."
+    ]
+  },
+  {
+    "id": "nf-2553",
+    "number": 2553,
+    "title": "Question 2553",
+    "topic": "leadership",
+    "question": [
+      "Which statement represents a measurable departmental improvement objective?",
+      [
+        "Provide excellent service someday",
+        "Increase the proportion of patients reporting satisfactory discharge education from 70% to 85% within six months",
+        "Our department values kindness",
+        "The hospital has four inpatient units"
+      ],
+      1,
+      "This statement identifies a target, baseline and time frame."
+    ],
+    "keyIdea": "SMART objectives are specific, measurable, achievable, relevant and time-bound.",
+    "keyIdeaAr": "تتميز أهداف SMART بأنها محددة وقابلة للقياس والتحقيق وذات صلة ومحددة زمنياً.",
+    "rationales": [
+      "The statement is vague and not measurable.",
+      "This statement identifies a target, baseline and time frame.",
+      "This is a value statement.",
+      "This is a factual description, not an improvement objective."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 676 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "A broad goal may state a desired direction without precise metrics; an operational objective specifies how progress will be measured.",
+      "قد يحدد الهدف العام اتجاهاً مرغوباً دون مقاييس دقيقة؛ ويحدد الهدف التشغيلي كيفية قياس التقدم."
+    ]
+  },
+  {
+    "id": "nf-2554",
+    "number": 2554,
+    "title": "Question 2554",
+    "topic": "leadership",
+    "question": [
+      "A charge nurse must assign a newly admitted patient with rapid atrial fibrillation and a need for frequent assessment. A new graduate has not yet demonstrated competence in this level of care. What is the safest assignment?",
+      [
+        "Assign the patient independently to the new graduate without support",
+        "Allocate care randomly regardless of acuity or competence",
+        "Assign an experienced competent nurse or arrange appropriate direct supervision and support for the new graduate",
+        "Leave the patient unassigned until the next shift"
+      ],
+      2,
+      "Assignments should match patient acuity with demonstrated competence and available supervision."
+    ],
+    "keyIdea": "Safe staffing considers acuity, skill mix, competence and supervision.",
+    "keyIdeaAr": "يراعي التوظيف الآمن شدة الحالات ومزيج المهارات والكفاءة والإشراف.",
+    "rationales": [
+      "Unsupported care may be unsafe.",
+      "Random assignment ignores relevant clinical needs.",
+      "Assignments should match patient acuity with demonstrated competence and available supervision.",
+      "Leaving the patient unassigned delays care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 677 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "A stable patient with routine needs may be appropriate for a new graduate within established competency and orientation limits.",
+      "قد يكون المريض المستقر ذو الاحتياجات الروتينية مناسباً للخريج الجديد ضمن حدود الكفاءة والتهيئة المعتمدة."
+    ]
+  },
+  {
+    "id": "nf-2555",
+    "number": 2555,
+    "title": "Question 2555",
+    "topic": "leadership",
+    "question": [
+      "Two staff members begin a loud argument at a patient's bedside, making the patient visibly distressed. What should the supervising nurse do first?",
+      [
+        "Let the argument continue until a winner emerges",
+        "Ask the patient to decide which staff member is right",
+        "Publicly disclose unrelated staff performance problems",
+        "Stop the argument, ensure the patient's immediate care and move the discussion to an appropriate private setting"
+      ],
+      3,
+      "Stopping the disruptive interaction protects dignity and safety."
+    ],
+    "keyIdea": "Resolve staff disagreements away from the bedside while ensuring clinical information remains accurate and care continues.",
+    "keyIdeaAr": "حل خلافات العاملين بعيداً عن السرير مع ضمان دقة المعلومات السريرية واستمرار الرعاية.",
+    "rationales": [
+      "Continuing increases distress.",
+      "The patient should not be burdened with resolving staff conflict.",
+      "Public disclosure is inappropriate.",
+      "Stopping the disruptive interaction protects dignity and safety."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 678 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ TeamSTEPPS",
+        "url": "https://www.ahrq.gov/teamstepps-program/index.html"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/teamstepps-program/index.html",
+    "answerDistinction": [
+      "If the disagreement concerns an imminent safety hazard, clarify and act on the urgent risk before deferring the remaining discussion.",
+      "إذا تعلق الخلاف بخطر سلامة وشيك فوضح الخطر العاجل وتعامل معه قبل تأجيل بقية النقاش."
+    ]
+  },
+  {
+    "id": "nf-2556",
+    "number": 2556,
+    "title": "Question 2556",
+    "topic": "leadership",
+    "question": [
+      "A manager notices that inpatient falls have increased over several months. After ensuring affected patients receive appropriate assessment, what should be done first to guide unit-wide prevention?",
+      [
+        "Verify fall data and analyze contributing factors with the team before selecting and monitoring targeted interventions",
+        "Repeat generic teaching without examining the incidents",
+        "Stop documenting falls to improve the rate",
+        "Assume every fall was caused by the same staff member"
+      ],
+      0,
+      "Validating data and analyzing circumstances identifies opportunities for effective prevention."
+    ],
+    "keyIdea": "Use fall surveillance and patient-specific and system-level risk assessment to guide prevention.",
+    "keyIdeaAr": "استخدم ترصد السقوط وتقييم المخاطر الخاصة بالمريض والنظام لتوجيه الوقاية.",
+    "rationales": [
+      "Validating data and analyzing circumstances identifies opportunities for effective prevention.",
+      "Generic education may miss the actual causes.",
+      "Concealment undermines safety improvement.",
+      "Unsupported attribution ignores system factors."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 679 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ Preventing Falls in Hospitals",
+        "url": "https://www.ahrq.gov/patient-safety/settings/hospital/fall-prevention/toolkit/index.html"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/patient-safety/settings/hospital/fall-prevention/toolkit/index.html",
+    "answerDistinction": [
+      "An immediate environmental hazard should be corrected at once, even while a broader investigation is underway.",
+      "يجب تصحيح الخطر البيئي الفوري حالاً حتى أثناء التحقيق الأشمل."
+    ]
+  },
+  {
+    "id": "nf-2557",
+    "number": 2557,
+    "title": "Question 2557",
+    "topic": "leadership",
+    "question": [
+      "A pediatric ICU nurse feels overwhelmed after an infant dies despite resuscitation. Which initial response by a colleague is most supportive?",
+      [
+        "You need to forget about it immediately.",
+        "I am here to listen. Would you like to tell me what you are experiencing?",
+        "Everyone experiences this, so it is not important.",
+        "You should never return to clinical work."
+      ],
+      1,
+      "An invitation to talk offers presence and acknowledges distress."
+    ],
+    "keyIdea": "Offer compassionate peer support, encourage appropriate debriefing and identify further support when needed.",
+    "keyIdeaAr": "قدم دعماً متعاطفاً من الزملاء وشجع المراجعة المناسبة وحدد الدعم الإضافي عند الحاجة.",
+    "rationales": [
+      "Forcing suppression of feelings is not supportive.",
+      "An invitation to talk offers presence and acknowledges distress.",
+      "Normalization should not minimize the person's experience.",
+      "A colleague cannot determine permanent fitness for work from this disclosure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 680 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the nurse cannot work safely or expresses an immediate safety concern, arrange timely relief and appropriate professional assistance.",
+      "إذا تعذر على الممرض العمل بأمان أو عبّر عن مخاوف سلامة فورية فرتب إعفاءً مناسباً ومساعدة مهنية في الوقت المناسب."
+    ]
+  },
+  {
+    "id": "nf-2558",
+    "number": 2558,
+    "title": "Question 2558",
+    "topic": "leadership",
+    "question": [
+      "An alert mechanically ventilated adult has decision-making capacity but cannot speak because of the endotracheal tube. How should the nurse support informed consent?",
+      [
+        "Assume inability to speak means incapacity",
+        "Ask relatives to consent automatically despite the patient's capacity",
+        "Provide suitable communication aids, confirm understanding and facilitate the patient's own decision",
+        "Obtain agreement without verifying comprehension"
+      ],
+      2,
+      "Alternative communication can support autonomous decisions when understanding and capacity are intact."
+    ],
+    "keyIdea": "Use individualized writing, communication boards or reliable signals and document the method according to policy.",
+    "keyIdeaAr": "استخدم الكتابة أو لوحات التواصل أو الإشارات الموثوقة بصورة فردية ووثق الطريقة حسب السياسة.",
+    "rationales": [
+      "Speech impairment does not establish incapacity.",
+      "A capable adult generally makes their own decisions.",
+      "Alternative communication can support autonomous decisions when understanding and capacity are intact.",
+      "Consent requires understanding and voluntariness."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 682 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If capacity is genuinely impaired, use the applicable assessment and authorized surrogate process.",
+      "إذا كانت الأهلية مختلة فعلاً فاستخدم إجراءات التقييم والبديل المخول المعمول بها."
+    ]
+  },
+  {
+    "id": "nf-2559",
+    "number": 2559,
+    "title": "Question 2559",
+    "topic": "leadership",
+    "question": [
+      "A mother is crying after witnessing resuscitation of her critically ill child. The child is receiving ongoing care. Which response is most therapeutic?",
+      [
+        "You must stop crying to help your child.",
+        "I promise your child will be completely fine.",
+        "Do not ask any questions until tomorrow.",
+        "That was a frightening experience. Would you like to talk about what you are feeling?"
+      ],
+      3,
+      "Acknowledging the distress and inviting expression supports coping."
+    ],
+    "keyIdea": "Provide empathetic presence, clear verified updates and individualized family support.",
+    "keyIdeaAr": "قدم حضوراً متعاطفاً وتحديثات واضحة متحققة ودعماً فردياً للأسرة.",
+    "rationales": [
+      "Suppressing emotions may increase distress.",
+      "Recovery cannot be guaranteed.",
+      "Questions and support should be facilitated as appropriate.",
+      "Acknowledging the distress and inviting expression supports coping."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 689 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the mother becomes faint or medically unwell, ensure her immediate assessment and safety before extended discussion.",
+      "إذا أصيبت الأم بالإغماء أو تدهورت صحياً فاضمن تقييمها وسلامتها الفورية قبل النقاش المطول."
+    ]
+  },
+  {
+    "id": "nf-2560",
+    "number": 2560,
+    "title": "Question 2560",
+    "topic": "leadership",
+    "question": [
+      "A hospitalized patient's valuable item was reported missing and later recovered. What should the nurse include in the response to this incident?",
+      [
+        "Document verified facts, time, recovery and notifications, and follow the organization's security and incident procedures",
+        "Accuse a particular employee of theft without established evidence",
+        "Delete the original report because the item was recovered",
+        "Include unrelated clinical details in a public notice"
+      ],
+      0,
+      "Factual documentation and appropriate security referral support investigation."
+    ],
+    "keyIdea": "Separate observations from conclusions and use authorized property and security reporting processes.",
+    "keyIdeaAr": "افصل الملاحظات عن الاستنتاجات واستخدم إجراءات الإبلاغ المعتمدة للممتلكات والأمن.",
+    "rationales": [
+      "Factual documentation and appropriate security referral support investigation.",
+      "Unsupported accusations are inappropriate.",
+      "Recovery does not erase the event.",
+      "Unnecessary disclosure breaches privacy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 690 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety event investigation",
+        "url": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events",
+    "answerDistinction": [
+      "If an item remains missing, follow the same reporting pathway and document its status accurately; avoid promising recovery.",
+      "إذا بقيت القطعة مفقودة فاتبع مسار الإبلاغ نفسه ووثق حالتها بدقة وتجنب ضمان استعادتها."
+    ]
+  },
+  {
+    "id": "nf-2561",
+    "number": 2561,
+    "title": "Question 2561",
+    "topic": "leadership",
+    "question": [
+      "An organizational chart is explicitly drawn from left to right, with the highest authority on the far left and successive subordinate levels extending to the right. Where would the lowest level appear?",
+      [
+        "Always at the top center regardless of layout",
+        "At the far right of the relevant reporting branch",
+        "At the highest-authority box on the left",
+        "Outside the chart because subordinate roles cannot be shown"
+      ],
+      1,
+      "In this specified layout, authority levels progress toward the right."
+    ],
+    "keyIdea": "Read reporting lines and orientation rather than assuming one universal chart layout.",
+    "keyIdeaAr": "اقرأ خطوط التبعية واتجاه المخطط بدلاً من افتراض تخطيط عالمي واحد.",
+    "rationales": [
+      "A top-center position is typical of some vertical charts.",
+      "In this specified layout, authority levels progress toward the right.",
+      "The leftmost box represents the highest authority here.",
+      "Subordinate positions can be represented."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 691 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "In a conventional top-down chart, the lower authority levels usually appear beneath higher levels.",
+      "في المخطط التقليدي من الأعلى إلى الأسفل تظهر مستويات السلطة الأدنى عادة أسفل المستويات الأعلى."
+    ]
+  },
+  {
+    "id": "nf-2562",
+    "number": 2562,
+    "title": "Question 2562",
+    "topic": "leadership",
+    "question": [
+      "A ward uses a nursing care delivery model in which one staff member performs medication rounds, another completes dressings and others perform hygiene tasks across multiple patients. Which model is described?",
+      [
+        "Primary nursing",
+        "Total patient care by one nurse",
+        "Functional nursing",
+        "Individual case management alone"
+      ],
+      2,
+      "Functional nursing organizes care around specific tasks performed for multiple patients."
+    ],
+    "keyIdea": "Functional nursing can improve task efficiency but requires coordination to avoid fragmented care.",
+    "keyIdeaAr": "قد يزيد التمريض الوظيفي كفاءة المهام لكنه يتطلب التنسيق لتجنب تجزئة الرعاية.",
+    "rationales": [
+      "Primary nursing emphasizes continuity and accountability for a patient's overall care plan.",
+      "Total patient care assigns comprehensive care to an individual nurse during a shift.",
+      "Functional nursing organizes care around specific tasks performed for multiple patients.",
+      "Case management coordinates broader care needs and resources."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 692 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If a nurse provides comprehensive care for assigned patients during a shift, total patient care is a more appropriate description.",
+      "إذا قدم الممرض رعاية شاملة لمرضاه المكلف بهم خلال الوردية فإن الرعاية الكلية للمريض وصف أنسب."
+    ]
+  },
+  {
+    "id": "nf-2563",
+    "number": 2563,
+    "title": "Question 2563",
+    "topic": "leadership",
+    "question": [
+      "A researcher asks a charge nurse who is not trained or authorized under the research protocol to obtain a patient's study consent. What should the charge nurse do?",
+      [
+        "Obtain the signature without explaining the study",
+        "Tell the patient participation is required for treatment",
+        "Sign the form on the patient's behalf without authorization",
+        "Refer consent to an appropriately trained and authorized research team member and protect voluntary participation"
+      ],
+      3,
+      "Research consent must be obtained through the approved protocol by authorized personnel."
+    ],
+    "keyIdea": "Research consent is distinct from routine clinical consent and must follow ethics approval and applicable requirements.",
+    "keyIdeaAr": "تختلف موافقة البحث عن الموافقة السريرية الروتينية ويجب أن تتبع الموافقة الأخلاقية والمتطلبات المعمول بها.",
+    "rationales": [
+      "A signature alone does not establish informed consent.",
+      "Participation must be voluntary.",
+      "Unauthorized surrogate signing is inappropriate.",
+      "Research consent must be obtained through the approved protocol by authorized personnel."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 695 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "A nurse formally delegated and trained under the approved research protocol may be authorized to conduct the consent process.",
+      "قد يكون الممرض المفوض رسمياً والمدرب وفق بروتوكول البحث المعتمد مخولاً بإجراء عملية الموافقة."
+    ]
+  },
+  {
+    "id": "nf-2564",
+    "number": 2564,
+    "title": "Question 2564",
+    "topic": "leadership",
+    "question": [
+      "A hospital discovers that several clinical policies have not been reviewed for years. Which management action is most appropriate?",
+      [
+        "Prioritize policies by risk, review current evidence and requirements with relevant stakeholders, approve updates and monitor implementation",
+        "Replace every policy with an unreviewed internet document",
+        "Continue outdated policies indefinitely",
+        "Change policies without communicating revisions to staff"
+      ],
+      0,
+      "Structured review supports current, safe and implementable policies."
+    ],
+    "keyIdea": "Policy updates need evidence appraisal, governance approval, dissemination and evaluation.",
+    "keyIdeaAr": "تحتاج تحديثات السياسات إلى تقييم الأدلة وموافقة الحوكمة والتعميم والتقييم.",
+    "rationales": [
+      "Structured review supports current, safe and implementable policies.",
+      "Unreviewed material may not fit local practice.",
+      "Outdated requirements may cause harm.",
+      "Staff need access to and education about revised policies."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 696 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "An obsolete policy creating immediate danger requires prompt interim risk controls while formal revision proceeds.",
+      "تتطلب السياسة القديمة التي تسبب خطراً فورياً ضوابط مؤقتة عاجلة أثناء المراجعة الرسمية."
+    ]
+  },
+  {
+    "id": "nf-2565",
+    "number": 2565,
+    "title": "Question 2565",
+    "topic": "leadership",
+    "question": [
+      "A capable adult refuses insertion of a peripheral IV after receiving understandable information about its benefits and risks. Which ethical principle supports respecting this decision?",
+      [
+        "Paternalism",
+        "Autonomy",
+        "Fidelity to an unauthorized order",
+        "Distributive justice alone"
+      ],
+      1,
+      "Autonomy supports informed choices, including refusal of treatment."
+    ],
+    "keyIdea": "Assess capacity, clarify the consequences, respect informed refusal and document appropriately.",
+    "keyIdeaAr": "قيّم الأهلية ووضح العواقب واحترم الرفض المستنير ووثق بصورة مناسبة.",
+    "rationales": [
+      "Paternalism substitutes another person's judgment.",
+      "Autonomy supports informed choices, including refusal of treatment.",
+      "An order does not remove a capable patient's right to refuse.",
+      "Justice concerns fairness rather than the primary principle in this example."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 697 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If capacity is absent or an emergency legal exception applies, follow the relevant decision-making and consent procedures.",
+      "إذا غابت الأهلية أو انطبق استثناء قانوني للطوارئ فاتبع إجراءات اتخاذ القرار والموافقة ذات الصلة."
+    ]
+  },
+  {
+    "id": "nf-2566",
+    "number": 2566,
+    "title": "Question 2566",
+    "topic": "leadership",
+    "question": [
+      "A unit has declining patient satisfaction and low staff morale. The manager wants to initiate improvement. Which approach is most appropriate?",
+      [
+        "Introduce unrelated changes without assessing the problems",
+        "Set a target without assigning responsibilities or resources",
+        "Assess baseline data and stakeholder concerns, then develop a prioritized action plan with measurable goals",
+        "Blame staff morale for every patient complaint"
+      ],
+      2,
+      "Assessment and structured planning link interventions to identified needs."
+    ],
+    "keyIdea": "Strategic planning includes situation analysis, goals, actions, implementation and evaluation.",
+    "keyIdeaAr": "يشمل التخطيط الاستراتيجي تحليل الوضع والأهداف والإجراءات والتنفيذ والتقييم.",
+    "rationales": [
+      "Unrelated changes may not address causes.",
+      "An effective plan identifies actions, ownership and resources.",
+      "Assessment and structured planning link interventions to identified needs.",
+      "Complaints may have multiple causes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 699 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "Immediate threats to care require prompt correction in parallel with longer-term strategic planning.",
+      "تتطلب التهديدات الفورية للرعاية تصحيحاً سريعاً بالتوازي مع التخطيط الاستراتيجي طويل الأمد."
+    ]
+  },
+  {
+    "id": "nf-2567",
+    "number": 2567,
+    "title": "Question 2567",
+    "topic": "leadership",
+    "question": [
+      "A researcher follows the same group of children at ages two, four and six to study changes in development. Which study approach is described?",
+      [
+        "Cross-sectional study with a single observation",
+        "Single case report",
+        "Laboratory experiment by definition",
+        "Longitudinal study"
+      ],
+      3,
+      "Longitudinal studies collect observations over time from the same cohort."
+    ],
+    "keyIdea": "Longitudinal designs can examine change over time but may be affected by attrition and confounding.",
+    "keyIdeaAr": "يمكن للتصاميم الطولية دراسة التغير عبر الزمن لكنها قد تتأثر بفقد المشاركين والعوامل المربكة.",
+    "rationales": [
+      "A cross-sectional study generally observes a population at one time.",
+      "A single case report does not describe a cohort.",
+      "Repeated observation does not necessarily involve experimentation.",
+      "Longitudinal studies collect observations over time from the same cohort."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 700 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/introductory-statistics-2e",
+    "answerDistinction": [
+      "Comparing different age groups at one time is cross-sectional, even if the groups differ in age.",
+      "تعد مقارنة مجموعات عمرية مختلفة في وقت واحد دراسة مقطعية حتى إذا اختلفت أعمارها."
+    ]
+  },
+  {
+    "id": "nf-2568",
+    "number": 2568,
+    "title": "Question 2568",
+    "topic": "leadership",
+    "question": [
+      "A hospital introduces an electronic health system and suspects that staff have different levels of computer competence. What should management do before designing training?",
+      [
+        "Perform a learning needs assessment to identify competency gaps and appropriate training priorities",
+        "Provide the same advanced course to everyone without assessment",
+        "Assume all experienced nurses have identical digital skills",
+        "Evaluate only the cost of computers"
+      ],
+      0,
+      "A needs assessment identifies current skills, required skills and gaps."
+    ],
+    "keyIdea": "Target education to demonstrated competency gaps and assess performance after training.",
+    "keyIdeaAr": "وجه التعليم إلى فجوات الكفاءة المثبتة وقيّم الأداء بعد التدريب.",
+    "rationales": [
+      "A needs assessment identifies current skills, required skills and gaps.",
+      "Uniform advanced training may not match needs.",
+      "Clinical experience does not guarantee digital competence.",
+      "Equipment cost does not measure staff learning needs."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 701 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If an urgent system rollout is unavoidable, provide immediate baseline support and refine training using ongoing assessment.",
+      "إذا تعذر تأجيل إطلاق النظام فقدم دعماً أساسياً فورياً وحسن التدريب بالتقييم المستمر."
+    ]
+  },
+  {
+    "id": "nf-2569",
+    "number": 2569,
+    "title": "Question 2569",
+    "topic": "leadership",
+    "question": [
+      "A patient presents a medication regimen generated by an AI chatbot and calls it a prescription. It has not been issued by an authorized prescriber. What should the nurse do?",
+      [
+        "Dispense every listed drug without verification",
+        "Explain that AI-generated text is not an authorized prescription, assess any medication already taken and arrange appropriate clinical review",
+        "Sign the AI document on behalf of a prescriber",
+        "Dismiss the patient without determining whether harm may have occurred"
+      ],
+      1,
+      "Medication orders require appropriate authorization and clinical assessment."
+    ],
+    "keyIdea": "Review digital advice respectfully and verify its safety through the appropriate clinical pathway.",
+    "keyIdeaAr": "راجع النصيحة الرقمية باحترام وتحقق من سلامتها عبر المسار السريري المناسب.",
+    "rationales": [
+      "Unverified drugs may be unsafe.",
+      "Medication orders require appropriate authorization and clinical assessment.",
+      "The nurse cannot impersonate another prescriber.",
+      "The patient may already have taken inappropriate medication."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 702 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "Suspected overdose, adverse reactions or acute symptoms require urgent assessment rather than routine appointment advice.",
+      "يتطلب الاشتباه بجرعة زائدة أو آثار جانبية أو أعراض حادة تقييماً عاجلاً بدلاً من نصيحة موعد روتيني."
+    ]
+  },
+  {
+    "id": "nf-2570",
+    "number": 2570,
+    "title": "Question 2570",
+    "topic": "leadership",
+    "question": [
+      "A receiving nurse calls another unit at night for essential missing handover information. The responding nurse is irritated. Which reply is most appropriate?",
+      [
+        "I will stop asking even though essential information is missing.",
+        "You are incompetent for answering this way.",
+        "I understand the timing is difficult. I need to clarify these specific items to ensure a safe handover.",
+        "I will guess the missing medication details."
+      ],
+      2,
+      "Calm, specific communication maintains focus on patient safety."
+    ],
+    "keyIdea": "Use structured communication and escalate unresolved safety-critical information gaps.",
+    "keyIdeaAr": "استخدم التواصل المنظم وصعّد فجوات المعلومات الحرجة للسلامة غير المحلولة.",
+    "rationales": [
+      "Essential information must be obtained.",
+      "Insults escalate conflict.",
+      "Calm, specific communication maintains focus on patient safety.",
+      "Guessing clinical information is unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 709 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ TeamSTEPPS",
+        "url": "https://www.ahrq.gov/teamstepps-program/index.html"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/teamstepps-program/index.html",
+    "answerDistinction": [
+      "If the missing information creates an imminent risk, seek immediate supervisory or clinical assistance rather than waiting for routine handover.",
+      "إذا شكلت المعلومات الناقصة خطراً وشيكاً فاطلب مساعدة إشرافية أو سريرية فورية بدلاً من انتظار التسليم الروتيني."
+    ]
+  },
+  {
+    "id": "nf-2571",
+    "number": 2571,
+    "title": "Question 2571",
+    "topic": "leadership",
+    "question": [
+      "A school nurse notices that a new employee appears anxious while working with children. There is no observed immediate safety threat. Which initial management action is most appropriate?",
+      [
+        "Assume the employee is unfit without assessment",
+        "Discuss the concern publicly with children",
+        "Ignore all signs of difficulty",
+        "Speak privately, explore the employee's concerns and offer appropriate orientation or support"
+      ],
+      3,
+      "Private supportive discussion identifies potential training and adjustment needs."
+    ],
+    "keyIdea": "Assess actual performance and needs without making unsupported assumptions about the employee.",
+    "keyIdeaAr": "قيّم الأداء والاحتياجات الفعلية دون افتراضات غير مدعومة عن الموظف.",
+    "rationales": [
+      "Anxiety alone does not establish unfitness.",
+      "Public discussion may harm privacy and confidence.",
+      "Support may prevent problems from escalating.",
+      "Private supportive discussion identifies potential training and adjustment needs."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 711 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If an unsafe action is observed, protect the children immediately and follow appropriate supervisory procedures.",
+      "إذا لوحظ إجراء غير آمن فاحم الأطفال فوراً واتبع الإجراءات الإشرافية المناسبة."
+    ]
+  },
+  {
+    "id": "nf-2572",
+    "number": 2572,
+    "title": "Question 2572",
+    "topic": "leadership",
+    "question": [
+      "An experienced nurse loudly protests an assignment involving a ventilated patient. Which response should the charge nurse take after ensuring immediate patient coverage?",
+      [
+        "Discuss the concern calmly, assess competence and workload issues, and arrange appropriate assistance",
+        "Assume experience guarantees competence with every ventilator",
+        "Force the assignment without examining the concern",
+        "Remove all supervision because the nurse is senior"
+      ],
+      0,
+      "Exploring the concern and ensuring support protects both staff and patients."
+    ],
+    "keyIdea": "Assignment decisions should be based on current competence, acuity and safe workload, not seniority alone.",
+    "keyIdeaAr": "يجب أن تستند قرارات التكليف إلى الكفاءة الحالية وشدة الحالات وعبء العمل الآمن لا الأقدمية وحدها.",
+    "rationales": [
+      "Exploring the concern and ensuring support protects both staff and patients.",
+      "Experience does not guarantee competence in every specialty.",
+      "Ignoring a legitimate concern may create risk.",
+      "Supervision should match the clinical circumstances."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 713 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing: leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If the patient has an immediate airway or ventilator emergency, provide competent urgent care before discussing the assignment.",
+      "إذا واجه المريض طارئاً فورياً في مجرى الهواء أو جهاز التنفس فقدم رعاية عاجلة كفؤة قبل مناقشة التكليف."
+    ]
+  },
+  {
+    "id": "nf-2573",
+    "number": 2573,
+    "title": "Question 2573",
+    "topic": "leadership",
+    "question": [
+      "A time-sensitive preoperative antibiotic is due, but the electronic order system is unavailable. Which nursing action is appropriate?",
+      [
+        "Administer an antibiotic selected from memory without a valid order",
+        "Use the approved downtime ordering and medication documentation process, verify the authorized order and reconcile afterward",
+        "Cancel the dose automatically until the electronic system returns",
+        "Document a dose as given without administering it"
+      ],
+      1,
+      "Approved downtime workflows support safe authorized medication administration and accurate records."
+    ],
+    "keyIdea": "Downtime procedures maintain verification, allergy checks and documentation despite system disruption.",
+    "keyIdeaAr": "تحافظ إجراءات التعطل على التحقق وفحص الحساسية والتوثيق رغم اضطراب النظام.",
+    "rationales": [
+      "Medication selection requires appropriate authorization.",
+      "Approved downtime workflows support safe authorized medication administration and accurate records.",
+      "Unnecessary delay may compromise prophylaxis.",
+      "False documentation is unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 714 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If an authorized order cannot be confirmed, contact the responsible clinician promptly through the approved contingency process.",
+      "إذا تعذر تأكيد أمر مخول فاتصل بالممارس المسؤول بسرعة عبر إجراءات الطوارئ المعتمدة."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
