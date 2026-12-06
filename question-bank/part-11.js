@@ -33828,6 +33828,117 @@ const items=[
       "A drain disconnected from its system differs from a drain pulled out of the chest. Do not blindly reinsert a dislodged drain; follow the emergency protocol and urgently escalate respiratory deterioration.",
       "يختلف انفصال المصرف عن جهاز التصريف عن خروجه من الصدر. لا تعد إدخال المصرف المنزوع عشوائياً؛ اتبع بروتوكول الطوارئ وصعّد فوراً عند تدهور التنفس."
     ]
+  },
+  {
+    "id": "nf-2962",
+    "number": 2962,
+    "title": "Question 2962",
+    "topic": "maternity",
+    "question": [
+      "A patient has heavy vaginal bleeding shortly after birth, a rapid pulse and falling blood pressure. Initial hemoglobin is within the reference range. What is the most appropriate interpretation?",
+      [
+        "Normal hemoglobin excludes significant blood loss",
+        "Postpartum hemorrhage can cause hypovolemic shock; initiate the hemorrhage response based on clinical findings",
+        "Hypovolemic shock and postpartum hemorrhage cannot coexist",
+        "Wait for repeat hemoglobin before escalating care"
+      ],
+      1,
+      "Postpartum hemorrhage is a potential cause of hemorrhagic hypovolemic shock; clinical deterioration requires urgent action."
+    ],
+    "keyIdea": "Postpartum hemorrhage and hypovolemic shock are not mutually exclusive; assess measured blood loss and hemodynamics and activate the indicated response without waiting for anemia.",
+    "keyIdeaAr": "نزف ما بعد الولادة والصدمة بنقص الحجم ليسا حالتين متنافيتين؛ قيّم فقد الدم المقاس والدورة الدموية وفعّل الاستجابة اللازمة دون انتظار ظهور فقر الدم.",
+    "rationales": [
+      "Hemoglobin may not immediately reflect acute blood loss.",
+      "Postpartum hemorrhage is a potential cause of hemorrhagic hypovolemic shock; clinical deterioration requires urgent action.",
+      "Hemorrhage and hypovolemic shock can occur together.",
+      "Waiting for laboratory changes may delay lifesaving treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 231 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Consolidated postpartum haemorrhage guideline",
+        "url": "https://www.who.int/publications/i/item/9789240115637/"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789240115637/",
+    "answerDistinction": [
+      "Hemoglobin trends help assess anemia and guide treatment but do not rule out early hemorrhage. Shock without visible bleeding also warrants evaluation for concealed hemorrhage or other causes.",
+      "تساعد اتجاهات الهيموغلوبين في تقييم فقر الدم وتوجيه العلاج لكنها لا تستبعد النزف المبكر. وتستدعي الصدمة دون نزف ظاهر البحث عن نزف خفي أو أسباب أخرى."
+    ]
+  },
+  {
+    "id": "nf-2963",
+    "number": 2963,
+    "title": "Question 2963",
+    "topic": "fundamentals",
+    "question": [
+      "A patient receiving immunosuppressive chemotherapy is already on a ward. A new patient with suspected transmissible respiratory infection needs admission. What should guide the nurse manager's room assignment?",
+      [
+        "Share the room automatically because both patients need a bed",
+        "Assume every chemotherapy patient requires a negative-pressure room",
+        "Use the infection-control assessment, transmission-based precautions and the vulnerable patient's immune status to arrange appropriate placement",
+        "Ignore symptoms until laboratory confirmation"
+      ],
+      2,
+      "Placement should reflect transmission risk, immune status and facility infection-control guidance."
+    ],
+    "keyIdea": "Room assignment depends on infection risk and patient vulnerability, not chemotherapy alone.",
+    "keyIdeaAr": "يعتمد تخصيص الغرف على خطر انتقال العدوى وقابلية المريض للإصابة، وليس على العلاج الكيميائي وحده.",
+    "rationales": [
+      "Potential transmission to vulnerable patients must be assessed.",
+      "Negative pressure is used for airborne isolation, not to protect all chemotherapy patients.",
+      "Placement should reflect transmission risk, immune status and facility infection-control guidance.",
+      "Precautions may be indicated before laboratory confirmation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 497 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Isolation precautions recommendations",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html",
+    "answerDistinction": [
+      "An allogeneic hematopoietic stem cell transplant recipient may need a designated protective environment. Suspected airborne infection requires appropriate airborne isolation; these are different engineering goals.",
+      "قد يحتاج متلقي زراعة الخلايا الجذعية المكونة للدم من متبرع إلى بيئة وقائية مخصصة. تتطلب العدوى المشتبه بانتقالها عبر الهواء عزلاً هوائياً مناسباً؛ وهذان هدفان هندسيان مختلفان."
+    ]
+  },
+  {
+    "id": "nf-2964",
+    "number": 2964,
+    "title": "Question 2964",
+    "topic": "pharmacology",
+    "question": [
+      "A patient has a confirmed MRSA infection. A student asks whether intravenous vancomycin is required for every MRSA infection. Which response is most accurate?",
+      [
+        "Yes, every MRSA infection requires intravenous vancomycin",
+        "No, all MRSA infections should be treated with oral amoxicillin",
+        "No, the appropriate treatment depends on infection site, severity, susceptibility and whether drainage or other source control is needed",
+        "Antibiotics are never indicated for MRSA"
+      ],
+      2,
+      "Clinical context, susceptibility and source control guide therapy."
+    ],
+    "keyIdea": "MRSA is a resistance phenotype, not a single treatment indication. Therapy depends on the clinical syndrome and microbiology.",
+    "keyIdeaAr": "المكورات العنقودية الذهبية المقاومة للميثيسيلين نمط مقاومة وليست استطباباً علاجياً واحداً؛ يعتمد العلاج على المتلازمة السريرية والنتائج الميكروبيولوجية.",
+    "rationales": [
+      "Vancomycin is an option for certain serious infections but is not universal.",
+      "MRSA is resistant to most conventional beta-lactams, including amoxicillin.",
+      "Clinical context, susceptibility and source control guide therapy.",
+      "Some MRSA infections require systemic antimicrobial treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 507 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Clinical overview of MRSA",
+        "url": "https://www.cdc.gov/mrsa/hcp/clinical-overview/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/mrsa/hcp/clinical-overview/",
+    "answerDistinction": [
+      "A drainable skin abscess may primarily need incision and drainage, whereas bacteremia or another invasive infection requires urgent specialist-directed systemic therapy.",
+      "قد يحتاج خراج الجلد القابل للتصريف أساساً إلى الشق والتصريف، بينما تستلزم تجرثم الدم أو عدوى غازية أخرى علاجاً جهازياً عاجلاً بتوجيه اختصاصي."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
