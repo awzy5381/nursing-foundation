@@ -32089,6 +32089,413 @@ const items=[
       "Some children prefer to observe rather than be distracted. Offer only real choices, and adapt the plan to developmental level and urgency.",
       "يفضل بعض الأطفال المشاهدة بدلاً من الإلهاء؛ قدم خيارات حقيقية فقط وكيّف الخطة وفق المرحلة النمائية ودرجة الاستعجال."
     ]
+  },
+  {
+    "id": "nf-2915",
+    "number": 2915,
+    "title": "Question 2915",
+    "topic": "medical",
+    "question": [
+      "A 3-year-old has persistent fever, bilateral nonpurulent conjunctival redness, a rash and swollen hands. Which oral finding supports suspected Kawasaki disease?",
+      [
+        "Honey-colored crust around the mouth",
+        "Strawberry tongue with red or cracked lips",
+        "Isolated dental caries",
+        "A painless black tongue"
+      ],
+      1,
+      "Strawberry tongue and inflamed lips are characteristic mucosal findings."
+    ],
+    "keyIdea": "Kawasaki disease is a systemic inflammatory illness that can affect the coronary arteries; prolonged fever and mucocutaneous findings require prompt evaluation.",
+    "keyIdeaAr": "داء كاواساكي مرض التهابي جهازي قد يصيب الشرايين التاجية؛ وتستلزم الحمى المستمرة والعلامات المخاطية الجلدية تقييماً سريعاً.",
+    "rationales": [
+      "Honey-colored crust suggests impetigo.",
+      "Strawberry tongue and inflamed lips are characteristic mucosal findings.",
+      "Dental caries is not a diagnostic feature.",
+      "Black tongue is not characteristic."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1581 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Kawasaki disease",
+        "url": "https://www.cdc.gov/kawasaki/about/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/kawasaki/about/index.html",
+    "answerDistinction": [
+      "Strawberry tongue can also occur in scarlet fever. It is not diagnostic alone; evaluate the full syndrome and consider incomplete Kawasaki disease.",
+      "قد يظهر لسان الفراولة أيضاً في الحمى القرمزية؛ ولا يكفي وحده للتشخيص، بل يجب تقييم الصورة السريرية الكاملة والنظر في داء كاواساكي غير المكتمل."
+    ]
+  },
+  {
+    "id": "nf-2916",
+    "number": 2916,
+    "title": "Question 2916",
+    "topic": "medical",
+    "question": [
+      "A 5-month-old is being assessed for suspected coarctation of the aorta. Which finding supports the diagnosis?",
+      [
+        "Lower limb blood pressure markedly higher than upper limb pressure",
+        "Higher upper extremity pressure with weak femoral pulses",
+        "Equal strong peripheral pulses in every case",
+        "Isolated low temperature without circulatory changes"
+      ],
+      1,
+      "An upper-to-lower limb pressure gradient with weak femoral pulses supports coarctation."
+    ],
+    "keyIdea": "Aortic narrowing can increase pressure proximal to the obstruction and reduce lower-body perfusion.",
+    "keyIdeaAr": "قد يؤدي تضيق الأبهر إلى ارتفاع الضغط قبل موضع التضيق وانخفاض تروية الجزء السفلي من الجسم.",
+    "rationales": [
+      "A typical obstruction limits pressure and flow distal to the narrowing.",
+      "An upper-to-lower limb pressure gradient with weak femoral pulses supports coarctation.",
+      "Normal pulses do not establish coarctation.",
+      "Isolated temperature does not identify the defect."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1590 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "American Heart Association: Coarctation of the aorta",
+        "url": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/coarctation-of-the-aorta-coa"
+      }
+    ],
+    "reference": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/coarctation-of-the-aorta-coa",
+    "answerDistinction": [
+      "Severe neonatal coarctation may present with shock as the ductus closes, rather than a clear pressure gradient. Urgent specialist assessment is needed for poor perfusion.",
+      "قد يظهر التضيق الشديد عند حديثي الولادة بصدمة عند انغلاق القناة الشريانية بدلاً من فرق ضغط واضح؛ ويستلزم ضعف التروية تقييماً تخصصياً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2917",
+    "number": 2917,
+    "title": "Question 2917",
+    "topic": "medical",
+    "question": [
+      "A child with scaly patches of scalp hair loss has confirmed tinea capitis. Which parent teaching is appropriate?",
+      [
+        "Topical moisturizer alone eradicates the infection",
+        "Avoid sharing combs and hats and follow the prescribed oral antifungal regimen",
+        "The condition proves that the home is unhygienic",
+        "Use antibiotics left over from a previous illness"
+      ],
+      1,
+      "Avoiding shared items reduces spread, and prescribed systemic therapy treats the infected hair."
+    ],
+    "keyIdea": "Tinea capitis is a contagious fungal infection involving scalp hair; systemic antifungal medication is generally required.",
+    "keyIdeaAr": "سعفة الرأس عدوى فطرية معدية تصيب شعر فروة الرأس، وتحتاج عادة إلى علاج مضاد للفطريات جهازي.",
+    "rationales": [
+      "Scalp dermatophyte infection usually needs systemic antifungal treatment.",
+      "Avoiding shared items reduces spread, and prescribed systemic therapy treats the infected hair.",
+      "The diagnosis does not establish poor hygiene.",
+      "Antibiotics do not treat dermatophytes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1594 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Ringworm",
+        "url": "https://www.nhs.uk/conditions/ringworm/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/ringworm/",
+    "answerDistinction": [
+      "Localized ringworm on glabrous skin may respond to topical treatment. Scalp infection differs, and adjunctive antifungal shampoo may reduce transmission.",
+      "قد تستجيب سعفة الجلد غير المشعر الموضعية للعلاج الموضعي، لكن إصابة فروة الرأس تختلف وقد يساعد الشامبو المضاد للفطريات في تقليل الانتقال."
+    ]
+  },
+  {
+    "id": "nf-2918",
+    "number": 2918,
+    "title": "Question 2918",
+    "topic": "medical",
+    "question": [
+      "A child with acute gastroenteritis has lethargy, weak peripheral pulses, prolonged capillary refill and cool extremities. The emergency team suspects hypovolemic shock. Which intervention is the priority alongside immediate ABC assessment?",
+      [
+        "Delay care until the child drinks a full cup of water",
+        "Establish IV or intraosseous access and give protocol-directed isotonic fluid with frequent reassessment",
+        "Give only routine daily maintenance fluids",
+        "Offer a large meal"
+      ],
+      1,
+      "Rapid vascular access and carefully reassessed isotonic resuscitation treat circulatory compromise."
+    ],
+    "keyIdea": "Suspected shock requires urgent escalation, resuscitation and reassessment rather than routine oral rehydration alone.",
+    "keyIdeaAr": "يتطلب الاشتباه بالصدمة تصعيداً عاجلاً وإنعاشاً وإعادة تقييم بدلاً من الاكتفاء بالإماهة الفموية الروتينية.",
+    "rationales": [
+      "Oral fluids alone are inappropriate in shock.",
+      "Rapid vascular access and carefully reassessed isotonic resuscitation treat circulatory compromise.",
+      "Maintenance fluid is not shock resuscitation.",
+      "Food does not restore circulating volume urgently."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1599 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG84: Gastroenteritis",
+        "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+    "answerDistinction": [
+      "A stable child without shock usually receives enteral rehydration first. Severe malnutrition, cardiac disease or other special conditions require adjusted fluid protocols.",
+      "عادة يتلقى الطفل المستقر دون صدمة الإماهة المعوية أولاً؛ ويتطلب سوء التغذية الشديد أو أمراض القلب أو الحالات الخاصة بروتوكولات سوائل معدلة."
+    ]
+  },
+  {
+    "id": "nf-2919",
+    "number": 2919,
+    "title": "Question 2919",
+    "topic": "medical",
+    "question": [
+      "A child with fever, cough, coryza and conjunctivitis has tiny white spots on the buccal mucosa. Which term describes this finding in suspected measles?",
+      [
+        "Koplik spots",
+        "Osler nodes",
+        "Pitting edema",
+        "Mongolian spots"
+      ],
+      0,
+      "Koplik spots are characteristic oral lesions of measles."
+    ],
+    "keyIdea": "Koplik spots may appear before the measles rash and support the clinical suspicion of rubeola.",
+    "keyIdeaAr": "قد تظهر بقع كوبليك قبل طفح الحصبة وتدعم الاشتباه السريري بالحصبة.",
+    "rationales": [
+      "Koplik spots are characteristic oral lesions of measles.",
+      "Osler nodes are associated with infective endocarditis.",
+      "Pitting edema is tissue fluid accumulation.",
+      "Congenital dermal melanocytosis is a skin finding."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1602 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Measles clinical diagnosis",
+        "url": "https://www.cdc.gov/measles/hcp/communication-resources/clinical-diagnosis-fact-sheet.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/measles/hcp/communication-resources/clinical-diagnosis-fact-sheet.html",
+    "answerDistinction": [
+      "Absence of Koplik spots does not exclude measles. Suspected measles requires immediate airborne infection-control precautions and public-health evaluation.",
+      "لا ينفي غياب بقع كوبليك الحصبة؛ ويتطلب الاشتباه بها احتياطات العدوى المحمولة بالهواء فوراً وتقييماً من الصحة العامة."
+    ]
+  },
+  {
+    "id": "nf-2920",
+    "number": 2920,
+    "title": "Question 2920",
+    "topic": "medical",
+    "question": [
+      "A caregiver reports that an infant repeatedly has a white pupillary reflex in photographs. The nurse also detects an abnormal red reflex. What is the appropriate action?",
+      [
+        "Wait until the child is school-aged",
+        "Arrange prompt specialist ophthalmology assessment",
+        "Assume every white reflex is a camera artifact",
+        "Cover the affected eye indefinitely without evaluation"
+      ],
+      1,
+      "Leukocoria requires ophthalmic evaluation to establish its cause."
+    ],
+    "keyIdea": "Leukocoria can reflect cataract, retinoblastoma or other serious ocular disorders and requires prompt evaluation.",
+    "keyIdeaAr": "قد يعكس ابيضاض الحدقة الساد أو الورم الأرومي الشبكي أو اضطرابات عينية خطيرة أخرى ويستلزم تقييماً سريعاً.",
+    "rationales": [
+      "Delayed assessment risks missing serious disease.",
+      "Leukocoria requires ophthalmic evaluation to establish its cause.",
+      "An abnormal reflex cannot safely be dismissed.",
+      "Patching is not a substitute for diagnosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1607 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAPOS: Leukocoria",
+        "url": "https://aapos.org/browse/glossary/entry?GlossaryKey=4ceda21f-e251-41f1-a904-771e20ad1d24"
+      }
+    ],
+    "reference": "https://aapos.org/browse/glossary/entry?GlossaryKey=4ceda21f-e251-41f1-a904-771e20ad1d24",
+    "answerDistinction": [
+      "Ultrasound and other investigations may be selected by the ophthalmologist; no single test universally establishes the cause.",
+      "قد يختار طبيب العيون التصوير بالموجات فوق الصوتية وفحوصاً أخرى؛ ولا يوجد فحص واحد يحدد السبب في جميع الحالات."
+    ]
+  },
+  {
+    "id": "nf-2921",
+    "number": 2921,
+    "title": "Question 2921",
+    "topic": "medical",
+    "question": [
+      "Which feature is central to cerebral palsy?",
+      [
+        "A primary disorder of movement and posture associated with the developing brain",
+        "A bacterial skin infection",
+        "Progressive loss of vision as the defining feature",
+        "An acquired renal disorder"
+      ],
+      0,
+      "Cerebral palsy affects movement, posture and motor control."
+    ],
+    "keyIdea": "Cerebral palsy is a group of motor disorders associated with abnormal development or injury of the developing brain; manifestations and support needs vary.",
+    "keyIdeaAr": "الشلل الدماغي مجموعة اضطرابات حركية ترتبط باضطراب نمو الدماغ النامي أو إصابته، وتختلف مظاهره واحتياجات الدعم بين الأطفال.",
+    "rationales": [
+      "Cerebral palsy affects movement, posture and motor control.",
+      "Skin infection is unrelated.",
+      "Visual impairment can coexist but does not define cerebral palsy.",
+      "Renal disease does not define cerebral palsy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1611 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: About cerebral palsy",
+        "url": "https://www.cdc.gov/cerebral-palsy/about/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/cerebral-palsy/about/index.html",
+    "answerDistinction": [
+      "The underlying brain disturbance is nonprogressive, although clinical manifestations can change with growth. New loss of acquired skills warrants evaluation for other causes.",
+      "الاضطراب الدماغي الأساسي غير مترقٍ، لكن المظاهر السريرية قد تتغير مع النمو؛ ويستلزم فقدان مهارات مكتسبة حديثاً تقييم أسباب أخرى."
+    ]
+  },
+  {
+    "id": "nf-2922",
+    "number": 2922,
+    "title": "Question 2922",
+    "topic": "medical",
+    "question": [
+      "A 5-week-old infant has progressively forceful nonbilious vomiting after feeding. Which abdominal observation can support suspected hypertrophic pyloric stenosis?",
+      [
+        "Visible gastric peristaltic waves across the upper abdomen",
+        "Generalized bruising over the flanks",
+        "Visible intestinal bleeding through intact skin",
+        "Absent abdominal movement as the required diagnostic finding"
+      ],
+      0,
+      "Prominent gastric peristalsis may accompany gastric outlet obstruction."
+    ],
+    "keyIdea": "Gastric outlet obstruction from pyloric hypertrophy may produce visible gastric peristalsis, usually moving toward the pylorus.",
+    "keyIdeaAr": "قد يؤدي انسداد مخرج المعدة بسبب تضخم البواب إلى ظهور موجات التمعج المعدي المتجهة عادة نحو البواب.",
+    "rationales": [
+      "Prominent gastric peristalsis may accompany gastric outlet obstruction.",
+      "Flank bruising is not characteristic.",
+      "Bleeding through intact skin is unrelated.",
+      "Absence of visible waves does not exclude the disorder."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1612 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Pyloric stenosis",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_Stenosis/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_Stenosis/",
+    "answerDistinction": [
+      "Visible waves and a palpable pyloric mass may be absent early. Ultrasound supports diagnosis, and fluid and electrolyte disturbances require correction before surgery.",
+      "قد تغيب الموجات المرئية والكتلة البوابية المحسوسة في البداية؛ ويدعم التصوير بالموجات فوق الصوتية التشخيص، كما يجب تصحيح اضطرابات السوائل والشوارد قبل الجراحة."
+    ]
+  },
+  {
+    "id": "nf-2923",
+    "number": 2923,
+    "title": "Question 2923",
+    "topic": "medical",
+    "question": [
+      "A clinically stable child with gastroenteritis and moderate dehydration refuses to drink oral rehydration solution. The child has no shock and enteral administration remains safe. Which option should the team consider before automatically starting IV therapy?",
+      [
+        "Nasogastric administration of oral rehydration solution",
+        "No fluid replacement for 24 hours",
+        "Concentrated salt solution by mouth",
+        "Immediate unrestricted IV fluid administration without assessment"
+      ],
+      0,
+      "Nasogastric ORS is an option when oral intake is inadequate but enteral therapy remains appropriate."
+    ],
+    "keyIdea": "Moderate dehydration does not automatically require IV treatment; oral or nasogastric rehydration is often appropriate in stable children.",
+    "keyIdeaAr": "لا يستلزم الجفاف المتوسط تلقائياً العلاج الوريدي؛ فالإماهة الفموية أو عبر الأنبوب الأنفي المعدي مناسبة غالباً للأطفال المستقرين.",
+    "rationales": [
+      "Nasogastric ORS is an option when oral intake is inadequate but enteral therapy remains appropriate.",
+      "Delaying rehydration can worsen dehydration.",
+      "Concentrated salt solutions are unsafe.",
+      "IV fluid requires an appropriate indication, prescription and monitoring."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1613 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG84",
+        "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+    "answerDistinction": [
+      "Shock, deterioration despite enteral therapy, or persistent vomiting despite oral and nasogastric ORS may indicate IV treatment.",
+      "قد تستدعي الصدمة أو التدهور رغم العلاج المعوي أو القيء المستمر رغم الإماهة الفموية والأنفية المعدية العلاج الوريدي."
+    ]
+  },
+  {
+    "id": "nf-2924",
+    "number": 2924,
+    "title": "Question 2924",
+    "topic": "nutrition",
+    "question": [
+      "An 8-month-old has recovered from gastroenteritis and is rehydrated. Which discharge instruction is appropriate?",
+      [
+        "Withhold breast milk for several days",
+        "Resume usual age-appropriate feeding and offer oral rehydration solution for ongoing losses as advised",
+        "Replace all feeds with carbonated drinks",
+        "Avoid seeking care even if urine output falls"
+      ],
+      1,
+      "Normal feeding after rehydration and appropriate replacement of ongoing losses support recovery."
+    ],
+    "keyIdea": "Continue breastfeeding and resume age-appropriate feeding after rehydration; caregivers should recognize dehydration warning signs.",
+    "keyIdeaAr": "استمر في الرضاعة الطبيعية واستأنف التغذية المناسبة للعمر بعد الإماهة؛ ويجب أن يتعرف مقدمو الرعاية على علامات الجفاف التحذيرية.",
+    "rationales": [
+      "Breastfeeding should generally continue.",
+      "Normal feeding after rehydration and appropriate replacement of ongoing losses support recovery.",
+      "Carbonated drinks are not appropriate rehydration fluids.",
+      "Reduced urine output may indicate recurrent dehydration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1617 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG84",
+        "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+    "answerDistinction": [
+      "Persistent vomiting, reduced responsiveness, reduced urine output or other red flags require reassessment. Fluid advice may differ for underlying medical conditions.",
+      "يستلزم القيء المستمر أو انخفاض الاستجابة أو قلة البول أو العلامات التحذيرية الأخرى إعادة التقييم؛ وقد تختلف نصائح السوائل في الحالات الطبية المصاحبة."
+    ]
+  },
+  {
+    "id": "nf-2925",
+    "number": 2925,
+    "title": "Question 2925",
+    "topic": "medical",
+    "question": [
+      "A school-aged child has recurrent urinary tract infections. Which parent teaching is most appropriate?",
+      [
+        "Encourage adequate fluid intake and regular voiding, address constipation and attend planned medical follow-up",
+        "Encourage the child to hold urine all day",
+        "Use leftover antibiotics for each episode without assessment",
+        "Replace prescribed treatment with herbal remedies"
+      ],
+      0,
+      "Hydration, regular voiding, bowel management and appropriate evaluation support prevention."
+    ],
+    "keyIdea": "Recurrent pediatric UTI warrants evaluation and individualized prevention, including management of constipation or dysfunctional elimination.",
+    "keyIdeaAr": "تستدعي عدوى المسالك البولية المتكررة لدى الأطفال تقييماً ووقاية فردية تشمل تدبير الإمساك أو اضطراب الإطراح.",
+    "rationales": [
+      "Hydration, regular voiding, bowel management and appropriate evaluation support prevention.",
+      "Delayed voiding can contribute to urinary problems.",
+      "Recurrent symptoms need appropriate assessment and treatment.",
+      "Herbal products do not replace evidence-based treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1624 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG224",
+        "url": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations",
+    "answerDistinction": [
+      "Fever, flank pain, vomiting or systemic illness may suggest upper UTI and require prompt evaluation. Preventive antibiotics are a specialist decision.",
+      "قد تشير الحمى أو ألم الخاصرة أو القيء أو المرض الجهازي إلى عدوى المسالك العلوية وتستلزم تقييماً سريعاً؛ ويقرر الاختصاصي المضادات الوقائية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
