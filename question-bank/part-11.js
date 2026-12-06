@@ -10703,6 +10703,820 @@ const items=[
       "Frozen or ultra-cold products have different requirements. After a temperature excursion, segregate and label affected vaccine and seek appropriate guidance before use.",
       "للمنتجات المجمدة أو فائقة البرودة متطلبات مختلفة. بعد تجاوز نطاق الحرارة اعزل اللقاح المتأثر ووسمه واطلب التوجيه المناسب قبل استخدامه."
     ]
+  },
+  {
+    "id": "nf-2337",
+    "number": 2337,
+    "title": "Question 2337",
+    "topic": "medical",
+    "question": [
+      "A patient with recurrent aspiration has been cleared for oral feeding and prescribed a chin-down maneuver by the swallowing specialist. What should the nurse do?",
+      [
+        "Extend the neck",
+        "Use the prescribed chin-down posture during swallowing",
+        "Feed while supine",
+        "Always use a straw"
+      ],
+      1,
+      "The assessed maneuver is part of this patient's safe feeding plan."
+    ],
+    "keyIdea": "Chin-down is an individualized compensatory technique, not a universal aspiration precaution.",
+    "keyIdeaAr": "وضع الذقن للأسفل مناورة تعويضية فردية وليس احتياطاً عاماً لكل حالات الشفط.",
+    "rationales": [
+      "Extension may impair airway protection.",
+      "The assessed maneuver is part of this patient's safe feeding plan.",
+      "Supine feeding increases aspiration risk.",
+      "Straws are not appropriate for every swallowing disorder."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 393 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ASHA adult dysphagia",
+        "url": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/"
+      }
+    ],
+    "reference": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+    "answerDistinction": [
+      "If a safe oral plan is absent or new choking occurs, stop feeding and seek reassessment.",
+      "إذا غابت خطة تغذية فموية آمنة أو ظهر اختناق جديد فأوقف التغذية واطلب إعادة التقييم."
+    ]
+  },
+  {
+    "id": "nf-2338",
+    "number": 2338,
+    "title": "Question 2338",
+    "topic": "medical",
+    "question": [
+      "An adult has recurrent abdominal pain for months associated with defecation and alternating hard and loose stools, without alarm features. Which diagnosis fits best?",
+      [
+        "Acute appendicitis",
+        "Complete bowel obstruction",
+        "Irritable bowel syndrome",
+        "Acute GI hemorrhage"
+      ],
+      2,
+      "IBS involves recurrent abdominal pain and altered bowel habits."
+    ],
+    "keyIdea": "IBS is a chronic disorder of gut-brain interaction; acute severe vomiting is not a defining feature.",
+    "keyIdeaAr": "القولون العصبي اضطراب مزمن في تفاعل الأمعاء والدماغ؛ القيء الحاد الشديد ليس سمة تشخيصية له.",
+    "rationales": [
+      "Appendicitis usually presents acutely.",
+      "Complete obstruction impairs passage of stool and gas.",
+      "IBS involves recurrent abdominal pain and altered bowel habits.",
+      "Bleeding does not explain this chronic pattern."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 394 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK irritable bowel syndrome",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome",
+    "answerDistinction": [
+      "Bleeding, fever, weight loss or persistent vomiting requires investigation rather than assuming IBS.",
+      "النزف أو الحمى أو نقص الوزن أو القيء المستمر يستلزم البحث عن سبب آخر."
+    ]
+  },
+  {
+    "id": "nf-2339",
+    "number": 2339,
+    "title": "Question 2339",
+    "topic": "medical",
+    "question": [
+      "A patient with a new ileostomy asks how to reduce food-related blockage during recovery. Which advice is best?",
+      [
+        "Eat large amounts of popcorn immediately",
+        "Swallow whole nuts",
+        "Restrict all fluids",
+        "Chew thoroughly and reintroduce higher-fibre foods gradually as advised"
+      ],
+      3,
+      "Thorough chewing and gradual progression reduce blockage risk."
+    ],
+    "keyIdea": "Early postoperative advice differs from long-term diet; follow the stoma team's plan.",
+    "keyIdeaAr": "تختلف إرشادات الغذاء بعد الجراحة مباشرة عن الغذاء طويل الأمد؛ اتبع خطة فريق الفغرة.",
+    "rationales": [
+      "Popcorn may be difficult to digest early after surgery.",
+      "Whole nuts may contribute to blockage.",
+      "Fluid restriction can worsen dehydration.",
+      "Thorough chewing and gradual progression reduce blockage risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 395 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS ileostomy recovery",
+        "url": "https://www.nhs.uk/tests-and-treatments/ileostomy/recovery/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/tests-and-treatments/ileostomy/recovery/",
+    "answerDistinction": [
+      "Absent output with pain, swelling or vomiting warrants urgent assessment, not simply diet changes.",
+      "انقطاع الخروج مع ألم أو تورم أو قيء يستدعي تقييماً عاجلاً لا تعديل الغذاء فقط."
+    ]
+  },
+  {
+    "id": "nf-2340",
+    "number": 2340,
+    "title": "Question 2340",
+    "topic": "medical",
+    "question": [
+      "A stable adolescent with severe right lower quadrant pain, fever and rebound tenderness is awaiting urgent surgical assessment for suspected appendicitis. Which order should the nurse anticipate?",
+      [
+        "Keep the patient NPO",
+        "Give a stimulant laxative",
+        "Provide a solid meal",
+        "Administer a cleansing enema"
+      ],
+      0,
+      "Potential surgery or anesthesia requires appropriate fasting."
+    ],
+    "keyIdea": "Suspected appendicitis requires timely assessment, monitoring and analgesia; NPO is not a substitute for escalation.",
+    "keyIdeaAr": "يحتاج الاشتباه بالتهاب الزائدة تقييماً ومراقبة وتسكيناً مناسباً؛ منع الأكل والشرب لا يغني عن التصعيد.",
+    "rationales": [
+      "Potential surgery or anesthesia requires appropriate fasting.",
+      "Laxatives are inappropriate in a suspected acute surgical abdomen.",
+      "A meal may interfere with anesthesia preparation.",
+      "An enema is inappropriate for suspected appendicitis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 396 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax gastrointestinal structures and functions",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions",
+    "answerDistinction": [
+      "If breathing or circulation becomes unstable, resuscitation and emergency escalation take priority.",
+      "إذا أصبح التنفس أو الدوران غير مستقر فالأولوية للإنعاش والتصعيد الطارئ."
+    ]
+  },
+  {
+    "id": "nf-2341",
+    "number": 2341,
+    "title": "Question 2341",
+    "topic": "medical",
+    "question": [
+      "Where do prolapsing internal hemorrhoids originate?",
+      [
+        "Below the dentate line only",
+        "Above the dentate line",
+        "In the sigmoid colon",
+        "In the small intestine"
+      ],
+      1,
+      "Internal hemorrhoids originate proximal to the dentate line."
+    ],
+    "keyIdea": "Prolapse does not change the anatomical origin; sensory innervation differs across the dentate line.",
+    "keyIdeaAr": "التدلي لا يغير المنشأ التشريحي؛ يختلف التعصيب الحسي على جانبي الخط المسنن.",
+    "rationales": [
+      "External hemorrhoids arise distally.",
+      "Internal hemorrhoids originate proximal to the dentate line.",
+      "The sigmoid colon is not their origin.",
+      "Hemorrhoids are anorectal structures."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 397 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax gastrointestinal structures and functions",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions",
+    "answerDistinction": [
+      "A painful bluish lump below the line suggests a thrombosed external hemorrhoid; bleeding still needs assessment.",
+      "كتلة مزرقة مؤلمة أسفل الخط ترجح باسوراً خارجياً متخثراً؛ ويظل النزف بحاجة للتقييم."
+    ]
+  },
+  {
+    "id": "nf-2342",
+    "number": 2342,
+    "title": "Question 2342",
+    "topic": "medical",
+    "question": [
+      "An adult with uncomplicated acute diarrhea tolerates oral intake. Which advice is appropriate?",
+      [
+        "Avoid all fluids",
+        "Use only sugary soft drinks for rehydration",
+        "Replace fluids and electrolytes and continue tolerated nutritious foods",
+        "Fast for several days"
+      ],
+      2,
+      "Fluid and electrolyte replacement is central to care."
+    ],
+    "keyIdea": "Assess hydration and losses instead of prescribing a rigid restrictive diet.",
+    "keyIdeaAr": "قيّم الإماهة والفقد بدلاً من فرض حمية صارمة.",
+    "rationales": [
+      "Avoiding fluids worsens dehydration.",
+      "Highly sugary drinks may worsen diarrhea.",
+      "Fluid and electrolyte replacement is central to care.",
+      "Prolonged fasting is generally unnecessary."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 398 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax specialized diets",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets",
+    "answerDistinction": [
+      "Severe dehydration, bloody stools, persistent vomiting or altered consciousness needs prompt assessment.",
+      "الجفاف الشديد أو الدم في البراز أو القيء المستمر أو اضطراب الوعي يتطلب تقييماً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2343",
+    "number": 2343,
+    "title": "Question 2343",
+    "topic": "medical",
+    "question": [
+      "A clinician diagnoses uncomplicated hemorrhoids. Which non-drug intervention may reduce local discomfort?",
+      [
+        "Very hot heating pad",
+        "Repeated straining",
+        "Vigorous scrubbing",
+        "Comfortably warm sitz bath"
+      ],
+      3,
+      "A warm sitz bath may soothe local discomfort."
+    ],
+    "keyIdea": "Comfort measures complement stool-softening strategies and avoidance of straining.",
+    "keyIdeaAr": "تتكامل إجراءات الراحة مع تليين البراز وتجنب الحزق.",
+    "rationales": [
+      "Excessive heat risks burns.",
+      "Straining may worsen symptoms.",
+      "Scrubbing can irritate tissue.",
+      "A warm sitz bath may soothe local discomfort."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 399 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax gastrointestinal structures and functions",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions",
+    "answerDistinction": [
+      "Heavy bleeding, fever or severe new pain warrants reassessment.",
+      "النزف الغزير أو الحمى أو الألم الشديد الجديد يستدعي إعادة التقييم."
+    ]
+  },
+  {
+    "id": "nf-2344",
+    "number": 2344,
+    "title": "Question 2344",
+    "topic": "medical",
+    "question": [
+      "A patient with a reducible abdominal hernia asks about the danger if trapped bowel loses its blood supply. What complication is this?",
+      [
+        "Strangulation with bowel ischemia",
+        "Improved intestinal perfusion",
+        "Increased nutrient absorption",
+        "Guaranteed spontaneous closure"
+      ],
+      0,
+      "Strangulation compromises blood flow and may cause necrosis."
+    ],
+    "keyIdea": "Incarceration means trapped contents; strangulation adds impaired blood supply.",
+    "keyIdeaAr": "الانحشار يعني احتباس محتوى الفتق؛ أما الاختناق فيضيف نقص التروية.",
+    "rationales": [
+      "Strangulation compromises blood flow and may cause necrosis.",
+      "Blood flow is reduced.",
+      "Nutrient absorption is not the relevant complication.",
+      "Adult hernias do not reliably close spontaneously."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 400 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus hernia",
+        "url": "https://medlineplus.gov/ency/article/000960.htm"
+      }
+    ],
+    "reference": "https://medlineplus.gov/ency/article/000960.htm",
+    "answerDistinction": [
+      "A painful irreducible bulge with vomiting requires emergency assessment.",
+      "كتلة مؤلمة غير قابلة للرد مع قيء تستلزم تقييماً طارئاً."
+    ]
+  },
+  {
+    "id": "nf-2345",
+    "number": 2345,
+    "title": "Question 2345",
+    "topic": "medical",
+    "question": [
+      "A stable adult starts prescribed enteral feeding through a verified gastric tube. Why may feeding start at a lower rate and advance according to tolerance?",
+      [
+        "To remove the need for position checks",
+        "To assess tolerance while delivering nutrition safely",
+        "To guarantee zero aspiration risk",
+        "To avoid tracking fluid balance"
+      ],
+      1,
+      "Gradual advancement allows assessment of intolerance."
+    ],
+    "keyIdea": "Rate advancement depends on route, clinical status, prescription and refeeding risk.",
+    "keyIdeaAr": "تعتمد زيادة المعدل على الطريق والحالة والوصفة وخطر إعادة التغذية.",
+    "rationales": [
+      "Position checks remain essential.",
+      "Gradual advancement allows assessment of intolerance.",
+      "Aspiration remains possible.",
+      "Fluid balance still matters."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 401 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax enteral nutrition",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-3-parenteral-and-enteral-nutrition"
+      }
+    ],
+    "reference": "https://openstax.org/books/medical-surgical-nursing/pages/19-3-parenteral-and-enteral-nutrition",
+    "answerDistinction": [
+      "High refeeding risk requires a specific plan including electrolyte and thiamine management.",
+      "ارتفاع خطر إعادة التغذية يتطلب خطة محددة تشمل تدبير الشوارد والثيامين."
+    ]
+  },
+  {
+    "id": "nf-2346",
+    "number": 2346,
+    "title": "Question 2346",
+    "topic": "medical",
+    "question": [
+      "A patient with uncomplicated constipation and no fluid or fibre restriction asks which snack may help regularity. Which choice is best?",
+      [
+        "Hard candy and butter",
+        "Plain cheese only",
+        "Prunes and figs",
+        "Fibre-free gelatin dessert"
+      ],
+      2,
+      "Prunes and figs contain fibre; prunes also contain sorbitol."
+    ],
+    "keyIdea": "Fibre, adequate fluid and physical activity support bowel regularity.",
+    "keyIdeaAr": "تساعد الألياف والسوائل الكافية والنشاط على انتظام التبرز.",
+    "rationales": [
+      "These provide little fibre.",
+      "Cheese provides little fibre.",
+      "Prunes and figs contain fibre; prunes also contain sorbitol.",
+      "Gelatin is not a significant fibre source."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 403 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax gastrointestinal structures and functions",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions",
+    "answerDistinction": [
+      "Suspected obstruction, severe pain or vomiting requires assessment before increasing fibre or using laxatives.",
+      "اشتباه الانسداد أو الألم الشديد أو القيء يستلزم التقييم قبل زيادة الألياف أو استخدام الملينات."
+    ]
+  },
+  {
+    "id": "nf-2347",
+    "number": 2347,
+    "title": "Question 2347",
+    "topic": "medical",
+    "question": [
+      "A patient treated for an H. pylori-associated peptic ulcer asks how to reduce recurrence. Which instruction is most important?",
+      [
+        "Use a bland diet instead of antibiotics",
+        "Restart unnecessary NSAIDs daily",
+        "Stop treatment when pain improves",
+        "Complete eradication therapy and attend recommended testing to confirm cure"
+      ],
+      3,
+      "Successful eradication addresses the underlying cause."
+    ],
+    "keyIdea": "Prevent recurrence by addressing the cause, not relying on nutrition alone.",
+    "keyIdeaAr": "تكون الوقاية من النكس بمعالجة السبب وليس بالاعتماد على الغذاء وحده.",
+    "rationales": [
+      "Diet alone does not eradicate H. pylori.",
+      "NSAIDs may injure gastric mucosa.",
+      "Stopping early can cause treatment failure.",
+      "Successful eradication addresses the underlying cause."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 404 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK peptic ulcers",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers",
+    "answerDistinction": [
+      "An NSAID-associated ulcer without H. pylori requires medication review and appropriate acid suppression rather than eradication antibiotics.",
+      "القرحة المرتبطة بمضادات الالتهاب دون الجرثومة تستلزم مراجعة الأدوية وتثبيط الحمض المناسب لا مضادات الاستئصال."
+    ]
+  },
+  {
+    "id": "nf-2348",
+    "number": 2348,
+    "title": "Question 2348",
+    "topic": "medical",
+    "question": [
+      "A caregiver notices new leakage around a gastrostomy tube and pain during feeding. What is the safest immediate action?",
+      [
+        "Stop feeding and contact the clinical team for assessment",
+        "Increase the feeding rate",
+        "Force the tube further into the tract",
+        "Continue feeding despite pain"
+      ],
+      0,
+      "Pain and new leakage may indicate tube or tract complications."
+    ],
+    "keyIdea": "Assess possible tube complications before resuming feeding.",
+    "keyIdeaAr": "قيّم مضاعفات الأنبوب المحتملة قبل استئناف التغذية.",
+    "rationales": [
+      "Pain and new leakage may indicate tube or tract complications.",
+      "Increasing the rate may worsen leakage.",
+      "Untrained manipulation can cause injury or displacement.",
+      "Continuing despite symptoms may be unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 405 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax enteral nutrition",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-3-parenteral-and-enteral-nutrition"
+      }
+    ],
+    "reference": "https://openstax.org/books/medical-surgical-nursing/pages/19-3-parenteral-and-enteral-nutrition",
+    "answerDistinction": [
+      "Severe pain, rigidity, fever or suspected displacement, particularly with a new tract, warrants urgent assessment.",
+      "الألم الشديد أو تيبس البطن أو الحمى أو اشتباه الانزياح خاصة في مسار حديث يستدعي تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2349",
+    "number": 2349,
+    "title": "Question 2349",
+    "topic": "medical",
+    "question": [
+      "A patient is prescribed a clear-liquid diet with no additional colour restrictions. Which beverage is appropriate?",
+      [
+        "Orange juice with pulp",
+        "Clear apple juice without pulp",
+        "Whole milk",
+        "Fruit smoothie"
+      ],
+      1,
+      "Pulp-free transparent apple juice qualifies as a clear liquid."
+    ],
+    "keyIdea": "Clear liquids exclude opaque drinks and solid particles and are generally for short-term use.",
+    "keyIdeaAr": "تستبعد السوائل الصافية المشروبات المعتمة والجزيئات الصلبة وتستخدم عادة لفترة قصيرة.",
+    "rationales": [
+      "Pulp contains solid particles.",
+      "Pulp-free transparent apple juice qualifies as a clear liquid.",
+      "Milk is opaque.",
+      "Smoothies contain suspended solids."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 406 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax specialized diets",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets",
+    "answerDistinction": [
+      "A full-liquid diet may include milk; preparation for a particular procedure may impose stricter restrictions.",
+      "قد تسمح حمية السوائل الكاملة بالحليب؛ وقد يفرض التحضير لإجراء معين قيوداً إضافية."
+    ]
+  },
+  {
+    "id": "nf-2350",
+    "number": 2350,
+    "title": "Question 2350",
+    "topic": "medical",
+    "question": [
+      "Compared with a distal colostomy, what output consistency is generally expected from a transverse colostomy?",
+      [
+        "Always hard dry pellets",
+        "Clear gastric fluid only",
+        "Soft to semi-formed stool",
+        "No output is expected"
+      ],
+      2,
+      "Less colon is available for water absorption, so stool is generally softer."
+    ],
+    "keyIdea": "Stool generally becomes more formed along the colon; consistency varies.",
+    "keyIdeaAr": "يزداد تماسك البراز عادة باتجاه القولون البعيد لكن القوام يختلف.",
+    "rationales": [
+      "Hard pellets are not the characteristic output.",
+      "A colostomy drains intestinal contents.",
+      "Less colon is available for water absorption, so stool is generally softer.",
+      "A functioning colostomy produces output."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 407 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax gastrointestinal structures and functions",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions",
+    "answerDistinction": [
+      "Ileostomy output is usually more liquid; sudden absent output with pain or vomiting requires evaluation.",
+      "محتوى فغر اللفائفي عادة أكثر سيولة؛ انقطاع الخروج مع ألم أو قيء يحتاج تقييماً."
+    ]
+  },
+  {
+    "id": "nf-2351",
+    "number": 2351,
+    "title": "Question 2351",
+    "topic": "medical",
+    "question": [
+      "A conscious adult gags during NG tube insertion but has no respiratory distress. After pausing and checking safety, which instruction may facilitate pharyngeal passage if insertion remains appropriate?",
+      [
+        "Hyperextend the neck throughout",
+        "Hold the breath while the tube is forced onward",
+        "Drink water even if swallowing is unsafe",
+        "Slightly flex the chin and swallow when instructed"
+      ],
+      3,
+      "Flexion and coordinated swallowing can facilitate passage in suitable patients."
+    ],
+    "keyIdea": "Cooperation and approved position confirmation are necessary; never force the tube.",
+    "keyIdeaAr": "يلزم تعاون المريض والتأكد من الموضع بطريقة معتمدة؛ لا تدفع الأنبوب بالقوة.",
+    "rationales": [
+      "Persistent extension is not the appropriate maneuver.",
+      "Forceful insertion risks injury or misplacement.",
+      "Oral water is unsafe for some dysphagic patients.",
+      "Flexion and coordinated swallowing can facilitate passage in suitable patients."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 408 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax clinical nursing skills: specialized diets",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets"
+      }
+    ],
+    "reference": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+    "answerDistinction": [
+      "Respiratory distress, desaturation or suspected airway entry requires stopping and withdrawing as appropriate.",
+      "الضائقة التنفسية أو نقص الأكسجة أو اشتباه دخول مجرى الهواء يستدعي التوقف والسحب حسب الحالة."
+    ]
+  },
+  {
+    "id": "nf-2352",
+    "number": 2352,
+    "title": "Question 2352",
+    "topic": "medical",
+    "question": [
+      "A patient has severe colicky abdominal pain, vomiting and distension with suspected bowel obstruction. Which nursing action is appropriate?",
+      [
+        "Assess vital signs and abdominal findings, keep NPO and urgently escalate",
+        "Give a stimulant laxative",
+        "Encourage a high-fibre meal",
+        "Wait until the next bowel movement"
+      ],
+      0,
+      "Potential obstruction requires urgent assessment and withholding oral intake."
+    ],
+    "keyIdea": "Obstruction is a potential surgical emergency; monitor perfusion and fluid losses.",
+    "keyIdeaAr": "الانسداد طارئ جراحي محتمل؛ راقب التروية وفقد السوائل.",
+    "rationales": [
+      "Potential obstruction requires urgent assessment and withholding oral intake.",
+      "Laxatives may be unsafe.",
+      "Food can worsen symptoms.",
+      "Delay can allow ischemia or perforation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 409 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax gastrointestinal structures and functions",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions",
+    "answerDistinction": [
+      "Shock or peritonitis requires immediate emergency resuscitation and surgical escalation.",
+      "الصدمة أو التهاب الصفاق يستلزمان الإنعاش والتصعيد الجراحي الفوري."
+    ]
+  },
+  {
+    "id": "nf-2353",
+    "number": 2353,
+    "title": "Question 2353",
+    "topic": "medical",
+    "question": [
+      "Which complication of portal hypertension results from formation of portosystemic collateral vessels?",
+      [
+        "Mitral stenosis",
+        "Esophageal varices",
+        "Angle-closure glaucoma",
+        "Calf DVT as a defining sign"
+      ],
+      1,
+      "Varices form as blood seeks alternative pathways around increased portal resistance."
+    ],
+    "keyIdea": "Portal hypertension may cause varices capable of severe bleeding.",
+    "keyIdeaAr": "قد يسبب فرط ضغط الوريد البابي دوالي يمكن أن تنزف بشدة.",
+    "rationales": [
+      "Mitral stenosis is a cardiac valve disorder.",
+      "Varices form as blood seeks alternative pathways around increased portal resistance.",
+      "Glaucoma involves intraocular pressure.",
+      "Calf DVT is not a defining collateral manifestation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 410 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK cirrhosis treatment",
+        "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment",
+    "answerDistinction": [
+      "Hematemesis or melena in cirrhosis warrants emergency evaluation for possible variceal bleeding.",
+      "القيء الدموي أو البراز الأسود في التليف يستدعي تقييماً طارئاً لاحتمال نزف الدوالي."
+    ]
+  },
+  {
+    "id": "nf-2354",
+    "number": 2354,
+    "title": "Question 2354",
+    "topic": "medical",
+    "question": [
+      "A patient with cirrhosis has splenomegaly, ascites and thrombocytopenia. Which underlying complication best explains this combination?",
+      [
+        "Isolated acute gastritis",
+        "Uncomplicated hemorrhoids",
+        "Portal hypertension",
+        "Simple reflux"
+      ],
+      2,
+      "Elevated portal pressure contributes to splenic congestion and ascites; sequestration can lower platelets."
+    ],
+    "keyIdea": "Use the constellation of findings rather than edema alone.",
+    "keyIdeaAr": "استخدم مجموعة العلامات وليس الوذمة وحدها.",
+    "rationales": [
+      "Gastritis does not explain systemic findings.",
+      "Hemorrhoids alone do not explain splenomegaly.",
+      "Elevated portal pressure contributes to splenic congestion and ascites; sequestration can lower platelets.",
+      "Reflux does not produce this pattern."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 411 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK cirrhosis treatment",
+        "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment",
+    "answerDistinction": [
+      "Jugular venous distension and right-heart dysfunction suggest cardiac congestion as another possible cause of ascites.",
+      "احتقان أوردة الرقبة وخلل القلب الأيمن يرجحان الاحتقان القلبي كسبب آخر محتمل للاستسقاء."
+    ]
+  },
+  {
+    "id": "nf-2355",
+    "number": 2355,
+    "title": "Question 2355",
+    "topic": "medical",
+    "question": [
+      "A nurse suspects jaundice in a patient with darker skin pigmentation. Which site is especially useful to inspect in good lighting?",
+      [
+        "Hair shafts",
+        "Fingernail tips alone",
+        "External ear canal",
+        "Sclerae of the eyes"
+      ],
+      3,
+      "Scleral yellowing may be easier to appreciate than skin changes."
+    ],
+    "keyIdea": "Jaundice reflects bilirubin accumulation; confirm the cause with clinical and laboratory assessment.",
+    "keyIdeaAr": "ينجم اليرقان عن تراكم البيليروبين؛ ويحدد السبب بالتقييم السريري والمخبري.",
+    "rationales": [
+      "Hair colour does not reliably reflect bilirubin.",
+      "Nails alone are not the preferred site.",
+      "The ear canal is not the preferred site.",
+      "Scleral yellowing may be easier to appreciate than skin changes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 413 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax gastrointestinal structures and functions",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/27-1-gastrointestinal-tract-structures-and-functions",
+    "answerDistinction": [
+      "Yellow skin with spared sclerae may suggest carotenemia rather than true jaundice.",
+      "اصفرار الجلد مع سلامة لون الصلبة قد يرجح فرط الكاروتين بدلاً من اليرقان."
+    ]
+  },
+  {
+    "id": "nf-2356",
+    "number": 2356,
+    "title": "Question 2356",
+    "topic": "medical",
+    "question": [
+      "After abdominal surgery a patient with an NG decompression tube has nausea and reduced drainage. Which initial equipment check is appropriate while assessing the patient?",
+      [
+        "Inspect tubing for kinks, connections and prescribed suction settings",
+        "Forcefully irrigate with large volumes of water",
+        "Advance the tube blindly",
+        "Give an oral meal"
+      ],
+      0,
+      "External equipment checks precede tube manipulation."
+    ],
+    "keyIdea": "Reduced drainage may indicate obstruction or displacement; follow the specific surgical orders.",
+    "keyIdeaAr": "قد يشير انخفاض التصريف إلى انسداد الأنبوب أو انزياحه؛ اتبع أوامر الجراحة المحددة.",
+    "rationales": [
+      "External equipment checks precede tube manipulation.",
+      "Unprescribed forceful irrigation may cause harm.",
+      "Blind advancement risks injury or displacement.",
+      "Oral intake may worsen symptoms or violate NPO orders."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 414 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax clinical nursing skills: specialized diets",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets"
+      }
+    ],
+    "reference": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+    "answerDistinction": [
+      "If external checks fail, notify the team; irrigate only if authorized with the specified solution and volume.",
+      "إذا لم تنجح الفحوص الخارجية أبلغ الفريق؛ ولا تغسل الأنبوب إلا بإذن وبالمحلول والحجم المحددين."
+    ]
+  },
+  {
+    "id": "nf-2357",
+    "number": 2357,
+    "title": "Question 2357",
+    "topic": "medical",
+    "question": [
+      "A patient with a stabilized jaw fracture cannot chew and has been assessed as safe to swallow liquids. Which diet addresses the mechanical limitation?",
+      [
+        "Raw carrots",
+        "Nutritionally adequate liquid diet as prescribed",
+        "Dry crackers",
+        "Tough grilled meat"
+      ],
+      1,
+      "Liquid nutrition does not require chewing."
+    ],
+    "keyIdea": "Jaw injury may limit chewing despite safe swallowing; nutritional adequacy remains important.",
+    "keyIdeaAr": "قد تحد إصابة الفك من المضغ رغم سلامة البلع؛ تبقى كفاية التغذية مهمة.",
+    "rationales": [
+      "Raw carrots require chewing.",
+      "Liquid nutrition does not require chewing.",
+      "Crackers require chewing.",
+      "Tough meat requires significant chewing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 415 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax specialized diets",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets",
+    "answerDistinction": [
+      "If swallowing or airway protection is unsafe, oral liquids are not automatically appropriate and the route must be reassessed.",
+      "إذا كان البلع أو حماية مجرى الهواء غير آمنين فلا تكون السوائل الفموية مناسبة تلقائياً ويجب إعادة تقييم الطريق."
+    ]
+  },
+  {
+    "id": "nf-2358",
+    "number": 2358,
+    "title": "Question 2358",
+    "topic": "medical",
+    "question": [
+      "A patient is prescribed a temporary low-fat diet after cholecystectomy because fatty meals trigger symptoms. Which food should be replaced with a lower-fat alternative?",
+      [
+        "Plain boiled rice",
+        "Steamed carrots without added fat",
+        "Whole milk",
+        "Skim milk"
+      ],
+      2,
+      "Whole milk has more fat than skim milk."
+    ],
+    "keyIdea": "Post-cholecystectomy diet is individualized; permanent severe fat restriction is not routinely necessary.",
+    "keyIdeaAr": "يخصص الغذاء بعد استئصال المرارة حسب التحمل؛ ولا يلزم عادة تقييد الدهون بشدة مدى الحياة.",
+    "rationales": [
+      "Plain rice is low in fat.",
+      "Plain steamed carrots are low in fat.",
+      "Whole milk has more fat than skim milk.",
+      "Skim milk is already a lower-fat alternative."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 419 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax specialized diets",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets",
+    "answerDistinction": [
+      "When symptoms resolve, dietary variety may expand as tolerated under the care plan.",
+      "عند زوال الأعراض يمكن توسيع الغذاء حسب التحمل وخطة الرعاية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
