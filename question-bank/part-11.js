@@ -35089,6 +35089,228 @@ const items=[
       "Assess environmental factors without assuming they explain the temperature. An unwell newborn requires urgent evaluation even without fever.",
       "قيّم العوامل البيئية دون افتراض أنها تفسر الحرارة. يحتاج حديث الولادة المعتل إلى تقييم عاجل حتى دون حمى."
     ]
+  },
+  {
+    "id": "nf-2995",
+    "number": 2995,
+    "title": "Question 2995",
+    "topic": "maternity",
+    "question": [
+      "A parent preparing for discharge says their well newborn cries frequently in the evening. The infant feeds normally and settles when held. Which response by the nurse is most appropriate?",
+      [
+        "Explain that evening crying can be normal, review feeding and comfort needs, and discuss signs that require assessment",
+        "Tell the parent that all crying means serious disease",
+        "Advise ignoring crying until morning",
+        "Recommend an unprescribed sedative"
+      ],
+      0,
+      "Evening crying can be developmentally normal in a well infant; responsive care and safety-net advice are appropriate."
+    ],
+    "keyIdea": "Newborn crying is communication and can cluster in the evening; assess needs and teach safe coping.",
+    "keyIdeaAr": "بكاء حديث الولادة وسيلة للتواصل وقد يزداد مساءً؛ قيّم احتياجاته وعلّم الوالدين طرق التهدئة الآمنة.",
+    "rationales": [
+      "Evening crying can be developmentally normal in a well infant; responsive care and safety-net advice are appropriate.",
+      "Crying alone does not establish disease.",
+      "Newborns need responsive feeding and comfort at night.",
+      "Sedatives without a prescription are unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1413 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Soothing a crying baby",
+        "url": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+    "answerDistinction": [
+      "Persistent unusual crying, fever, poor feeding or breathing difficulty requires prompt medical assessment, not reassurance alone.",
+      "البكاء غير المعتاد المستمر أو الحمى أو ضعف الرضاعة أو صعوبة التنفس يستدعي تقييماً طبياً سريعاً وليس الطمأنة فقط."
+    ]
+  },
+  {
+    "id": "nf-2996",
+    "number": 2996,
+    "title": "Question 2996",
+    "topic": "maternity",
+    "question": [
+      "Which infectious illness is less likely in infants who receive breast milk, although protection is not complete?",
+      [
+        "Congenital cytomegalovirus infection",
+        "Gastrointestinal infection causing diarrhea and vomiting",
+        "Inherited cystic fibrosis",
+        "Developmental dysplasia of the hip"
+      ],
+      1,
+      "Breastfeeding is associated with lower rates of gastrointestinal infections."
+    ],
+    "keyIdea": "Breastfeeding provides immune and nutritional benefits and reduces the risk of gastrointestinal infections.",
+    "keyIdeaAr": "توفر الرضاعة الطبيعية فوائد مناعية وغذائية وتقلل خطر عدوى الجهاز الهضمي.",
+    "rationales": [
+      "Congenital CMV is acquired before birth; breast milk does not prevent an established congenital infection.",
+      "Breastfeeding is associated with lower rates of gastrointestinal infections.",
+      "Cystic fibrosis is inherited, not prevented by breastfeeding.",
+      "Hip dysplasia is not an infectious illness."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1481 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: About breastfeeding",
+        "url": "https://www.cdc.gov/breastfeeding/php/about/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/breastfeeding/php/about/",
+    "answerDistinction": [
+      "A breastfed infant who develops vomiting or diarrhea still needs assessment for dehydration and other warning signs.",
+      "يحتاج الرضيع الذي يرضع طبيعياً ويصاب بالقيء أو الإسهال إلى تقييم الجفاف وعلامات الخطر رغم فوائد الرضاعة."
+    ]
+  },
+  {
+    "id": "nf-2997",
+    "number": 2997,
+    "title": "Question 2997",
+    "topic": "maternity",
+    "question": [
+      "A stable newborn has a white, waxy coating on the skin immediately after birth. What is an important function of this substance?",
+      [
+        "It indicates bacterial skin infection",
+        "It proves that the infant is post-term",
+        "It protects and supports the developing skin barrier",
+        "It prevents all neonatal heat loss"
+      ],
+      2,
+      "Vernix helps protect the skin from the intrauterine environment and supports barrier function."
+    ],
+    "keyIdea": "Vernix caseosa is a normal protective coating that supports neonatal skin barrier development.",
+    "keyIdeaAr": "الطلاء الدهني الجنيني مادة طبيعية واقية تدعم تطور الحاجز الجلدي لحديث الولادة.",
+    "rationales": [
+      "Vernix is a normal newborn finding.",
+      "The presence of vernix does not establish gestational age.",
+      "Vernix helps protect the skin from the intrauterine environment and supports barrier function.",
+      "Vernix does not replace drying and thermal care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1487 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Newborn infant skin: physiology, development, and care",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25889127/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/25889127/",
+    "answerDistinction": [
+      "Purulent drainage, spreading redness or systemic illness requires assessment; normal vernix does not require aggressive removal.",
+      "الإفرازات القيحية أو الاحمرار المنتشر أو الاعتلال العام تستدعي التقييم؛ أما الطلاء الدهني الطبيعي فلا يحتاج إلى إزالة عنيفة."
+    ]
+  },
+  {
+    "id": "nf-2998",
+    "number": 2998,
+    "title": "Question 2998",
+    "topic": "maternity",
+    "question": [
+      "During a newborn examination, one leg appears shorter than the other. Which condition should be considered and evaluated further?",
+      [
+        "Physiologic jaundice",
+        "Developmental dysplasia of the hip",
+        "Transient tachypnea",
+        "Neonatal hypoglycemia"
+      ],
+      1,
+      "Limb-length discrepancy can be a sign of developmental dysplasia of the hip and warrants examination."
+    ],
+    "keyIdea": "An apparent leg-length difference is a possible sign of hip dysplasia, not a definitive diagnosis.",
+    "keyIdeaAr": "قد يشير اختلاف طول الساقين إلى خلل التنسج النمائي للورك ولكنه لا يؤكد التشخيص.",
+    "rationales": [
+      "Jaundice affects skin and scleral color rather than limb length.",
+      "Limb-length discrepancy can be a sign of developmental dysplasia of the hip and warrants examination.",
+      "Transient tachypnea causes respiratory signs.",
+      "Hypoglycemia does not explain a unilateral limb-length difference."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1488 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Hip dysplasia",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/orthopedic/Pages/Hip-Dysplasia.aspx"
+      }
+    ],
+    "reference": "https://www.healthychildren.org/English/health-issues/conditions/orthopedic/Pages/Hip-Dysplasia.aspx",
+    "answerDistinction": [
+      "Limited hip abduction or instability increases concern; a trained examiner and age-appropriate imaging or referral may be needed.",
+      "يزيد محدودية تبعيد الورك أو عدم ثباته من الشك؛ وقد يلزم فحص مختص وتصوير مناسب للعمر أو إحالة."
+    ]
+  },
+  {
+    "id": "nf-2999",
+    "number": 2999,
+    "title": "Question 2999",
+    "topic": "maternity",
+    "question": [
+      "A healthy term newborn passes the first stool on the day of birth. Which appearance is expected?",
+      [
+        "White or clay-colored stool",
+        "Bright red bloody stool",
+        "Clear watery stool",
+        "Dark green-black sticky meconium"
+      ],
+      3,
+      "Meconium is normally dark green-black and sticky."
+    ],
+    "keyIdea": "Meconium is the first newborn stool; it transitions in color and texture as feeding progresses.",
+    "keyIdeaAr": "العقي هو أول براز لحديث الولادة ويتغير لونه وقوامه مع تقدم الرضاعة.",
+    "rationales": [
+      "Pale or clay-colored stool warrants clinical review.",
+      "Visible blood requires assessment.",
+      "Clear watery stool is not the usual first stool.",
+      "Meconium is normally dark green-black and sticky."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1490 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: How to change your baby's nappy",
+        "url": "https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/",
+    "answerDistinction": [
+      "Failure to pass meconium or abdominal distension and vomiting requires evaluation; black stool later in infancy may have a different significance.",
+      "تأخر خروج العقي أو انتفاخ البطن مع القيء يستدعي التقييم؛ وقد يحمل البراز الأسود في عمر لاحق دلالة مختلفة."
+    ]
+  },
+  {
+    "id": "nf-3000",
+    "number": 3000,
+    "title": "Question 3000",
+    "topic": "maternity",
+    "question": [
+      "At which routine times after birth is the Apgar score assigned to a newborn?",
+      [
+        "At 1 and 5 minutes",
+        "Only at 30 minutes",
+        "At 1 and 5 hours",
+        "Only before the first feeding"
+      ],
+      0,
+      "The routine Apgar assessments are at one and five minutes after birth."
+    ],
+    "keyIdea": "Apgar describes newborn transition using heart rate, respiration, tone, reflex response and color.",
+    "keyIdeaAr": "يصف مقياس أبغار تكيف حديث الولادة باستخدام النبض والتنفس والتوتر العضلي والاستجابة الانعكاسية واللون.",
+    "rationales": [
+      "The routine Apgar assessments are at one and five minutes after birth.",
+      "Waiting until 30 minutes misses the standard assessments.",
+      "Apgar assessments are measured in minutes, not hours.",
+      "Feeding does not determine Apgar timing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1491 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Initial evaluation of the healthy term newborn",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/care-of-newborns-and-infants/initial-evaluation-and-preventive-care-in-the-healthy-term-newborn"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/care-of-newborns-and-infants/initial-evaluation-and-preventive-care-in-the-healthy-term-newborn",
+    "answerDistinction": [
+      "If immediate resuscitation is needed, begin it without waiting for the Apgar assessment; additional scores may be required for a low five-minute score.",
+      "إذا لزم الإنعاش الفوري فابدأ دون انتظار تقييم أبغار؛ وقد يلزم تكرار التقييم عند انخفاض درجة الدقيقة الخامسة."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
