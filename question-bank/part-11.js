@@ -25059,6 +25059,1042 @@ const items=[
       "Severe dehydration, electrolyte disturbance or inability to retain oral treatment may warrant urgent inpatient or ambulatory medical management.",
       "قد يتطلب الجفاف الشديد أو اضطراب الشوارد أو تعذر الاحتفاظ بالعلاج الفموي تدبيراً طبياً عاجلاً في المستشفى أو الرعاية النهارية."
     ]
+  },
+  {
+    "id": "nf-2725",
+    "number": 2725,
+    "title": "Question 2725",
+    "topic": "maternity",
+    "question": [
+      "A patient reports recurrent irritability and mood changes before menstruation that resolve soon after it begins. Which condition should be considered?",
+      [
+        "Menopause by definition",
+        "Premenstrual syndrome",
+        "Primary amenorrhea",
+        "Ectopic pregnancy"
+      ],
+      1,
+      "A recurring luteal-phase symptom pattern suggests PMS."
+    ],
+    "keyIdea": "Track symptoms across cycles and assess functional impact.",
+    "keyIdeaAr": "تتبّع الأعراض عبر الدورات وقيّم تأثيرها على الأداء.",
+    "rationales": [
+      "Menopause involves cessation of menstruation.",
+      "A recurring luteal-phase symptom pattern suggests PMS.",
+      "Primary amenorrhea means absence of menarche.",
+      "Ectopic pregnancy is not defined by cyclical mood symptoms."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 928 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Marked functional impairment or severe mood symptoms may suggest PMDD or another disorder requiring assessment.",
+      "قد يشير التأثر الوظيفي الشديد أو أعراض المزاج الشديدة إلى اضطراب ما قبل الطمث الاكتئابي أو اضطراب آخر يستدعي التقييم."
+    ]
+  },
+  {
+    "id": "nf-2726",
+    "number": 2726,
+    "title": "Question 2726",
+    "topic": "maternity",
+    "question": [
+      "Which complication can develop if cervical Chlamydia trachomatis infection remains untreated?",
+      [
+        "Gestational hypertension",
+        "Endometriosis in every case",
+        "Pelvic inflammatory disease",
+        "Ovarian torsion by definition"
+      ],
+      2,
+      "Ascending chlamydial infection can cause PID."
+    ],
+    "keyIdea": "Prompt treatment and partner management reduce complications and reinfection.",
+    "keyIdeaAr": "يقلل العلاج السريع وتدبير الشركاء المضاعفات وإعادة العدوى.",
+    "rationales": [
+      "Hypertension is not the typical infectious complication.",
+      "Endometriosis is a different condition.",
+      "Ascending chlamydial infection can cause PID.",
+      "Torsion is twisting of the adnexa."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 930 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC chlamydial infections",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+      }
+    ],
+    "reference": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+    "answerDistinction": [
+      "PID can lead to tubal infertility and ectopic pregnancy; pelvic pain or fever warrants prompt assessment.",
+      "قد يؤدي التهاب الحوض إلى عقم أنبوبي وحمل خارج الرحم؛ يستدعي ألم الحوض أو الحمى تقييماً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2727",
+    "number": 2727,
+    "title": "Question 2727",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient has nocturia without dysuria, fever or other concerning findings. Which advice may help her sleep?",
+      [
+        "Restrict fluids throughout the day",
+        "Take an antibiotic without evaluation",
+        "Avoid urinating before sleep",
+        "Shift more fluid intake to daytime while maintaining adequate overall hydration"
+      ],
+      3,
+      "Adjusting timing may reduce nocturia without causing dehydration."
+    ],
+    "keyIdea": "Urinary frequency can be physiological during pregnancy.",
+    "keyIdeaAr": "قد يكون تكرار التبول طبيعياً أثناء الحمل.",
+    "rationales": [
+      "Overall hydration remains important.",
+      "Antibiotics require appropriate assessment.",
+      "Emptying the bladder before sleep may help.",
+      "Adjusting timing may reduce nocturia without causing dehydration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 931 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Dysuria, fever, flank pain or new urinary symptoms require evaluation for infection or other causes.",
+      "يستدعي عسر التبول أو الحمى أو ألم الخاصرة أو الأعراض البولية الجديدة تقييم العدوى أو أسباب أخرى."
+    ]
+  },
+  {
+    "id": "nf-2728",
+    "number": 2728,
+    "title": "Question 2728",
+    "topic": "maternity",
+    "question": [
+      "A postpartum mother is exhausted and asks for help caring for her newborn. Which nursing response is appropriate?",
+      [
+        "Arrange safe supervised infant care with her agreement and help her obtain rest",
+        "Insist she remain awake regardless of exhaustion",
+        "Leave the infant unattended on an adult bed",
+        "Automatically separate mother and infant without discussion"
+      ],
+      0,
+      "Practical support promotes maternal recovery and infant safety."
+    ],
+    "keyIdea": "Balance rest, feeding preferences, safe sleep and available family or staff support.",
+    "keyIdeaAr": "وازن بين الراحة وتفضيلات التغذية والنوم الآمن ودعم الأسرة أو الطاقم المتاح.",
+    "rationales": [
+      "Practical support promotes maternal recovery and infant safety.",
+      "Extreme fatigue can impair safe care.",
+      "An adult bed is not a safe unattended infant sleep surface.",
+      "Support should be individualized and consensual."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 932 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG194 postnatal care",
+        "url": "https://www.nice.org.uk/guidance/ng194"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng194",
+    "answerDistinction": [
+      "If she has severe mood symptoms, confusion or inability to care safely, arrange urgent assessment and additional support.",
+      "إذا ظهرت أعراض مزاجية شديدة أو ارتباك أو عجز عن الرعاية الآمنة فرتب تقييماً عاجلاً ودعماً إضافياً."
+    ]
+  },
+  {
+    "id": "nf-2729",
+    "number": 2729,
+    "title": "Question 2729",
+    "topic": "maternity",
+    "question": [
+      "Four hours after treatment of postpartum hemorrhage, a patient asks to walk to the bathroom. Her current mobility tolerance has not been assessed. What is the safest initial action?",
+      [
+        "Allow independent walking without assessment",
+        "Reassess vital signs, bleeding and symptoms, then provide appropriate assisted toileting",
+        "Require permanent bed rest",
+        "Assume absence of visible bleeding excludes circulatory compromise"
+      ],
+      1,
+      "Recent blood loss can increase orthostatic symptoms and fall risk."
+    ],
+    "keyIdea": "Assess stability and mobility before assisting a patient after significant blood loss.",
+    "keyIdeaAr": "قيّم الاستقرار والقدرة على الحركة قبل مساعدة المريضة بعد فقد دم ملحوظ.",
+    "rationales": [
+      "Independent walking may be unsafe.",
+      "Recent blood loss can increase orthostatic symptoms and fall risk.",
+      "Activity restrictions should be individualized.",
+      "Concealed bleeding and anemia remain possible."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 933 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG194 postnatal care",
+        "url": "https://www.nice.org.uk/guidance/ng194"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng194",
+    "answerDistinction": [
+      "New dizziness, tachycardia or hypotension requires prompt reassessment for recurrent bleeding or shock.",
+      "تتطلب الدوخة الجديدة أو تسرع القلب أو انخفاض الضغط إعادة تقييم سريعة لاحتمال تكرر النزف أو الصدمة."
+    ]
+  },
+  {
+    "id": "nf-2730",
+    "number": 2730,
+    "title": "Question 2730",
+    "topic": "maternity",
+    "question": [
+      "Which physiological change contributes directly to constipation during pregnancy?",
+      [
+        "Complete absence of intestinal water absorption",
+        "Increased intestinal peristalsis in every patient",
+        "Reduced intestinal motility associated with hormonal changes",
+        "Increased fetal swallowing of amniotic fluid"
+      ],
+      2,
+      "Reduced gastrointestinal motility can slow stool transit."
+    ],
+    "keyIdea": "Hydration, fiber and appropriate activity can help uncomplicated constipation.",
+    "keyIdeaAr": "قد تساعد السوائل والألياف والنشاط المناسب في الإمساك غير المعقد.",
+    "rationales": [
+      "Water absorption continues.",
+      "Faster transit would not explain the typical constipation mechanism.",
+      "Reduced gastrointestinal motility can slow stool transit.",
+      "Fetal swallowing does not determine maternal bowel motility."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 936 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Iron therapy can also contribute; severe pain, vomiting or inability to pass stool or gas warrants assessment.",
+      "قد يساهم علاج الحديد أيضاً؛ ويستدعي الألم الشديد أو القيء أو تعذر إخراج البراز أو الغازات التقييم."
+    ]
+  },
+  {
+    "id": "nf-2731",
+    "number": 2731,
+    "title": "Question 2731",
+    "topic": "maternity",
+    "question": [
+      "Which symptom is least characteristic of isolated uterine prolapse?",
+      [
+        "Pelvic pressure",
+        "A vaginal bulge",
+        "A feeling of pelvic heaviness",
+        "Vulvovaginal itching as the only complaint"
+      ],
+      3,
+      "Itching alone is not a typical defining symptom of prolapse."
+    ],
+    "keyIdea": "Pelvic organ prolapse can cause bulge, pressure and urinary or bowel symptoms.",
+    "keyIdeaAr": "قد يسبب هبوط أعضاء الحوض بروزاً وضغطاً وأعراضاً بولية أو معوية.",
+    "rationales": [
+      "Pelvic pressure is common.",
+      "A bulge is characteristic.",
+      "Heaviness may occur.",
+      "Itching alone is not a typical defining symptom of prolapse."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 937 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Itching or abnormal discharge may suggest an additional vulvovaginal condition requiring assessment.",
+      "قد تشير الحكة أو الإفرازات غير الطبيعية إلى حالة فرجية مهبلية إضافية تستدعي التقييم."
+    ]
+  },
+  {
+    "id": "nf-2732",
+    "number": 2732,
+    "title": "Question 2732",
+    "topic": "maternity",
+    "question": [
+      "An asymptomatic premenopausal patient has a simple, thin-walled 4-cm ovarian cyst on ultrasound with no concerning features. What management is generally appropriate?",
+      [
+        "Conservative management; routine repeat imaging may not be necessary depending on guidance",
+        "Immediate removal of both ovaries",
+        "Chemotherapy without tissue diagnosis",
+        "Emergency surgery solely because the cyst is 4 cm"
+      ],
+      0,
+      "Small simple cysts in premenopausal patients commonly resolve and often need no intervention."
+    ],
+    "keyIdea": "Management depends on menopausal status, morphology, size and symptoms.",
+    "keyIdeaAr": "يعتمد التدبير على حالة سن اليأس وشكل الكيس وحجمه وأعراضه.",
+    "rationales": [
+      "Small simple cysts in premenopausal patients commonly resolve and often need no intervention.",
+      "Bilateral surgery is not routinely indicated.",
+      "A simple cyst does not establish cancer.",
+      "Size alone in this context does not justify emergency surgery."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 941 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCOG ovarian cysts before menopause",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/ovarian-cysts-before-the-menopause/"
+      }
+    ],
+    "reference": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/ovarian-cysts-before-the-menopause/",
+    "answerDistinction": [
+      "Complex features, persistent growth or acute severe pain change the assessment and may require urgent specialist review.",
+      "تغير السمات المعقدة أو النمو المستمر أو الألم الحاد الشديد التقييم وقد تستدعي مراجعة تخصصية عاجلة."
+    ]
+  },
+  {
+    "id": "nf-2733",
+    "number": 2733,
+    "title": "Question 2733",
+    "topic": "maternity",
+    "question": [
+      "A patient reports heavy menstrual bleeding, pelvic pressure and urinary frequency. Which condition can produce this combination through uterine enlargement?",
+      [
+        "Uncomplicated otitis media",
+        "Uterine fibroids",
+        "Primary amenorrhea",
+        "Isolated vulvar dermatitis"
+      ],
+      1,
+      "Fibroids may cause heavy bleeding and pressure on adjacent structures."
+    ],
+    "keyIdea": "Fibroid symptoms depend on size and location; pelvic assessment and imaging help establish the diagnosis.",
+    "keyIdeaAr": "تعتمد أعراض الأورام الليفية على حجمها وموقعها؛ ويساعد تقييم الحوض والتصوير على التشخيص.",
+    "rationales": [
+      "Otitis does not explain pelvic symptoms.",
+      "Fibroids may cause heavy bleeding and pressure on adjacent structures.",
+      "Amenorrhea is absence of menstruation.",
+      "Dermatitis does not typically cause uterine enlargement."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 942 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Severe bleeding, pregnancy possibility or sudden pain requires evaluation for other urgent causes.",
+      "يتطلب النزف الشديد أو احتمال الحمل أو الألم المفاجئ تقييم أسباب عاجلة أخرى."
+    ]
+  },
+  {
+    "id": "nf-2734",
+    "number": 2734,
+    "title": "Question 2734",
+    "topic": "maternity",
+    "question": [
+      "A patient with early pregnancy loss has passed some tissue, but ultrasound and clinical assessment confirm retained pregnancy tissue. Which miscarriage subtype is described?",
+      [
+        "Complete miscarriage",
+        "Threatened miscarriage with ongoing viability",
+        "Incomplete miscarriage",
+        "Missed miscarriage without any expulsion"
+      ],
+      2,
+      "Partial expulsion with retained tissue defines incomplete miscarriage."
+    ],
+    "keyIdea": "Assess bleeding, pain, stability and infection risk in addition to the subtype.",
+    "keyIdeaAr": "قيّم النزف والألم والاستقرار وخطر العدوى إضافة إلى النوع الفرعي.",
+    "rationales": [
+      "Complete miscarriage means pregnancy tissue has passed.",
+      "Threatened miscarriage describes bleeding with a potentially viable pregnancy.",
+      "Partial expulsion with retained tissue defines incomplete miscarriage.",
+      "Missed miscarriage typically describes retained nonviable pregnancy before expulsion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 943 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 ectopic pregnancy and miscarriage",
+        "url": "https://www.nice.org.uk/guidance/ng126"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng126",
+    "answerDistinction": [
+      "Heavy bleeding or instability warrants emergency management, regardless of subtype.",
+      "يستدعي النزف الشديد أو عدم الاستقرار تدبيراً طارئاً بغض النظر عن النوع الفرعي."
+    ]
+  },
+  {
+    "id": "nf-2735",
+    "number": 2735,
+    "title": "Question 2735",
+    "topic": "maternity",
+    "question": [
+      "An early pregnant patient has light bleeding, a closed cervical os and ultrasound-confirmed viable intrauterine pregnancy. Which traditional classification applies?",
+      [
+        "Incomplete miscarriage",
+        "Complete miscarriage",
+        "Confirmed missed miscarriage",
+        "Threatened miscarriage"
+      ],
+      3,
+      "Bleeding with a closed cervix and ongoing viable pregnancy fits threatened miscarriage."
+    ],
+    "keyIdea": "Threatened miscarriage does not mean pregnancy loss is inevitable.",
+    "keyIdeaAr": "لا يعني الإجهاض المنذر أن فقد الحمل حتمي.",
+    "rationales": [
+      "Incomplete miscarriage involves partial tissue expulsion.",
+      "Complete miscarriage follows expulsion.",
+      "Missed miscarriage requires confirmed nonviability.",
+      "Bleeding with a closed cervix and ongoing viable pregnancy fits threatened miscarriage."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 944 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 ectopic pregnancy and miscarriage",
+        "url": "https://www.nice.org.uk/guidance/ng126"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng126",
+    "answerDistinction": [
+      "Uncertain viability or pregnancy location needs appropriate further evaluation; severe pain or instability requires urgent assessment.",
+      "يحتاج عدم التأكد من الحيوية أو موقع الحمل إلى تقييم إضافي مناسب؛ ويتطلب الألم الشديد أو عدم الاستقرار تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2736",
+    "number": 2736,
+    "title": "Question 2736",
+    "topic": "maternity",
+    "question": [
+      "On postpartum day three a patient reports increased urine output without dysuria, fever or difficulty emptying her bladder. What is the most appropriate interpretation?",
+      [
+        "Physiological postpartum diuresis may occur as excess pregnancy fluid is mobilized",
+        "Urinary tract infection is confirmed",
+        "Acute renal failure is established",
+        "All fluids should be stopped"
+      ],
+      0,
+      "Postpartum fluid shifts can increase urine output."
+    ],
+    "keyIdea": "Assess urine output, hydration and symptoms rather than labeling all frequent urination abnormal.",
+    "keyIdeaAr": "قيّم إدرار البول والترطيب والأعراض بدلاً من اعتبار كل تكرار للتبول غير طبيعي.",
+    "rationales": [
+      "Postpartum fluid shifts can increase urine output.",
+      "Infection requires assessment of symptoms and findings.",
+      "Increased urine output alone does not establish renal failure.",
+      "Routine fluid restriction is inappropriate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 945 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG194 postnatal care",
+        "url": "https://www.nice.org.uk/guidance/ng194"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng194",
+    "answerDistinction": [
+      "Dysuria, fever, retention or excessive thirst and polyuria may require further assessment.",
+      "قد يستدعي عسر التبول أو الحمى أو الاحتباس أو العطش المفرط وكثرة البول تقييماً إضافياً."
+    ]
+  },
+  {
+    "id": "nf-2737",
+    "number": 2737,
+    "title": "Question 2737",
+    "topic": "maternity",
+    "question": [
+      "Birth is imminent and the designated delivery room is unavailable. What is the priority nursing response?",
+      [
+        "Transfer the patient regardless of imminent birth",
+        "Activate the obstetric emergency plan, summon qualified help and prepare the safest available equipped location without unsafe transfer delay",
+        "Send the patient home to await room availability",
+        "Delay all neonatal preparation until a delivery room opens"
+      ],
+      1,
+      "Imminent delivery requires timely skilled assistance and a safe setting."
+    ],
+    "keyIdea": "Use the facility's emergency birth pathway and assess whether transfer is clinically safe.",
+    "keyIdeaAr": "استخدم مسار الولادة الطارئة في المنشأة وقيّم أمان النقل سريرياً.",
+    "rationales": [
+      "Transfer may be unsafe if birth is imminent.",
+      "Imminent delivery requires timely skilled assistance and a safe setting.",
+      "Discharge is unsafe.",
+      "Prepare neonatal and maternal emergency resources promptly."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 946 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "If birth is not imminent and transfer is safe, coordinate an appropriate equipped obstetric location.",
+      "إذا لم تكن الولادة وشيكة وكان النقل آمناً فنسق موقعاً توليدياً مجهزاً ومناسباً."
+    ]
+  },
+  {
+    "id": "nf-2738",
+    "number": 2738,
+    "title": "Question 2738",
+    "topic": "maternity",
+    "question": [
+      "Approximately how common is hyperemesis gravidarum according to RCOG guidance?",
+      [
+        "Exactly 13% of pregnancies in every population",
+        "More than 90% of pregnancies",
+        "Roughly 1–3% of pregnancies, with estimates varying",
+        "It occurs in no pregnancies"
+      ],
+      2,
+      "Severe hyperemesis affects a small minority of pregnancies."
+    ],
+    "keyIdea": "RCOG reports estimates around 0.3–3.6%, depending on population and definition.",
+    "keyIdeaAr": "تذكر الكلية الملكية تقديرات نحو 0.3–3.6٪ حسب المجتمع والتعريف.",
+    "rationales": [
+      "The estimate is not universally 13%.",
+      "Ordinary nausea and vomiting are much more common than hyperemesis.",
+      "Severe hyperemesis affects a small minority of pregnancies.",
+      "Hyperemesis is a recognized condition."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 947 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCOG hyperemesis guidance",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-nausea-and-vomiting-of-pregnancy-and-hyperemesis-gravidarum-green-top-guideline-no-69"
+      }
+    ],
+    "reference": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-nausea-and-vomiting-of-pregnancy-and-hyperemesis-gravidarum-green-top-guideline-no-69",
+    "answerDistinction": [
+      "Do not confuse prevalence of all pregnancy nausea and vomiting with prevalence of hyperemesis.",
+      "لا تخلط بين انتشار جميع حالات غثيان وقيء الحمل وانتشار القيء الحملي المفرط."
+    ]
+  },
+  {
+    "id": "nf-2739",
+    "number": 2739,
+    "title": "Question 2739",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient has prolonged severe vomiting and cannot maintain fluid intake. Which complication requires monitoring?",
+      [
+        "Guaranteed hyperkalemia in every case",
+        "Increased circulating volume without treatment",
+        "Absence of nutritional risk",
+        "Dehydration and electrolyte disturbances such as hypokalemia"
+      ],
+      3,
+      "Vomiting and poor intake may cause dehydration and electrolyte depletion."
+    ],
+    "keyIdea": "Monitor hydration, electrolytes and nutritional status; consider thiamine needs with prolonged vomiting.",
+    "keyIdeaAr": "راقب الترطيب والشوارد والحالة الغذائية؛ وراع احتياجات الثيامين مع القيء المطول.",
+    "rationales": [
+      "Electrolyte patterns vary and require testing.",
+      "Fluid loss may reduce circulating volume.",
+      "Prolonged poor intake creates nutritional risk.",
+      "Vomiting and poor intake may cause dehydration and electrolyte depletion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 948 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCOG hyperemesis guidance",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-nausea-and-vomiting-of-pregnancy-and-hyperemesis-gravidarum-green-top-guideline-no-69"
+      }
+    ],
+    "reference": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-nausea-and-vomiting-of-pregnancy-and-hyperemesis-gravidarum-green-top-guideline-no-69",
+    "answerDistinction": [
+      "Severe dehydration, abnormal electrolytes or inability to tolerate treatment may require urgent medical management.",
+      "قد يتطلب الجفاف الشديد أو اضطراب الشوارد أو تعذر تحمل العلاج تدبيراً طبياً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-2740",
+    "number": 2740,
+    "title": "Question 2740",
+    "topic": "maternity",
+    "question": [
+      "At an early antenatal examination, uterine size appears substantially larger than expected for the recorded gestational age. Which action is appropriate?",
+      [
+        "Verify dates and arrange appropriate obstetric assessment and ultrasound",
+        "Recommend ambulation as the only response",
+        "Assume every discrepancy proves multiple pregnancy",
+        "Ignore the finding until delivery"
+      ],
+      0,
+      "Dating error, multiple gestation and other conditions may explain a discrepancy."
+    ],
+    "keyIdea": "Interpret uterine size in context and use ultrasound when clinically indicated.",
+    "keyIdeaAr": "فسر حجم الرحم ضمن السياق واستخدم التصوير بالموجات فوق الصوتية عند الاستطباب.",
+    "rationales": [
+      "Dating error, multiple gestation and other conditions may explain a discrepancy.",
+      "Ambulation does not establish the cause.",
+      "Multiple pregnancy is only one possibility.",
+      "A significant discrepancy deserves assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 951 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Later pregnancy discrepancies may indicate altered fetal growth or amniotic fluid volume and require a different assessment.",
+      "قد تشير الفروق في أواخر الحمل إلى تغير نمو الجنين أو حجم السائل الأمنيوسي وتحتاج تقييماً مختلفاً."
+    ]
+  },
+  {
+    "id": "nf-2741",
+    "number": 2741,
+    "title": "Question 2741",
+    "topic": "maternity",
+    "question": [
+      "A woman who previously had regular menstruation has had no periods for five months. Which descriptive term applies after pregnancy is considered?",
+      [
+        "Primary amenorrhea",
+        "Secondary amenorrhea",
+        "Dysmenorrhea",
+        "Polymenorrhea"
+      ],
+      1,
+      "Secondary amenorrhea is cessation of previously established menstruation."
+    ],
+    "keyIdea": "Evaluate pregnancy possibility, nutritional status, exercise, medications and endocrine causes.",
+    "keyIdeaAr": "قيّم احتمال الحمل والحالة الغذائية والتمارين والأدوية والأسباب الصماء.",
+    "rationales": [
+      "Primary amenorrhea describes absent menarche.",
+      "Secondary amenorrhea is cessation of previously established menstruation.",
+      "Dysmenorrhea means painful menstruation.",
+      "Polymenorrhea describes frequent menstruation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 953 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Breastfeeding may cause physiological amenorrhea, but ovulation can occur before the first postpartum period.",
+      "قد تسبب الرضاعة انقطاع طمث طبيعياً لكن الإباضة قد تحدث قبل أول حيض بعد الولادة."
+    ]
+  },
+  {
+    "id": "nf-2742",
+    "number": 2742,
+    "title": "Question 2742",
+    "topic": "maternity",
+    "question": [
+      "Which explanation best describes the purpose of prenatal education?",
+      [
+        "Guarantee that pregnancy complications cannot occur",
+        "Replace all antenatal assessments",
+        "Help patients recognize expected changes and warning signs, make informed decisions and prepare for pregnancy, birth and newborn care",
+        "Require every patient to choose the same birth plan"
+      ],
+      2,
+      "Education supports informed participation and timely help-seeking."
+    ],
+    "keyIdea": "Tailor prenatal education to gestational age, health literacy, risk and patient priorities.",
+    "keyIdeaAr": "خصص التثقيف السابق للولادة حسب عمر الحمل ومحو الأمية الصحية والخطورة وأولويات المريضة.",
+    "rationales": [
+      "Education cannot prevent every complication.",
+      "Clinical monitoring remains essential.",
+      "Education supports informed participation and timely help-seeking.",
+      "Plans should reflect individual preferences and clinical needs."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 955 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "High-risk pregnancy may require additional condition-specific education and follow-up.",
+      "قد يتطلب الحمل عالي الخطورة تثقيفاً إضافياً خاصاً بالحالة ومتابعة."
+    ]
+  },
+  {
+    "id": "nf-2743",
+    "number": 2743,
+    "title": "Question 2743",
+    "topic": "maternity",
+    "question": [
+      "Which pain mechanism predominates during the first stage of labor?",
+      [
+        "Somatic perineal stretching as the only mechanism throughout early labor",
+        "Pain from fetal lung expansion",
+        "Pain confined to the upper arm in every patient",
+        "Visceral pain from uterine contractions and cervical dilation, often felt in the lower abdomen or back"
+      ],
+      3,
+      "First-stage pain is predominantly visceral from uterine and cervical activity."
+    ],
+    "keyIdea": "First-stage visceral pain differs from the increasing somatic perineal component of late labor.",
+    "keyIdeaAr": "يختلف الألم الحشوي في المرحلة الأولى عن المكون الجسدي العجاني المتزايد في المخاض المتأخر.",
+    "rationales": [
+      "Perineal stretching becomes more prominent in the second stage.",
+      "Fetal lung expansion does not explain maternal contraction pain.",
+      "Pain location varies and is commonly abdominal or back-related.",
+      "First-stage pain is predominantly visceral from uterine and cervical activity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 959 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Severe continuous pain between contractions or new abnormal findings require assessment for complications.",
+      "يستدعي الألم المستمر الشديد بين التقلصات أو النتائج الجديدة غير الطبيعية تقييم المضاعفات."
+    ]
+  },
+  {
+    "id": "nf-2744",
+    "number": 2744,
+    "title": "Question 2744",
+    "topic": "maternity",
+    "question": [
+      "Why can excessive uterine contraction frequency or duration compromise fetal oxygenation during labor?",
+      [
+        "It reduces the time available for uteroplacental reperfusion between contractions",
+        "It always raises fetal hemoglobin immediately",
+        "It increases placental oxygen delivery without limit",
+        "It eliminates the need for fetal assessment"
+      ],
+      0,
+      "Excessive uterine activity can reduce intervillous blood flow and recovery between contractions."
+    ],
+    "keyIdea": "Evaluate uterine activity together with the fetal heart tracing.",
+    "keyIdeaAr": "قيّم نشاط الرحم مع تخطيط نبض الجنين.",
+    "rationales": [
+      "Excessive uterine activity can reduce intervillous blood flow and recovery between contractions.",
+      "Hemoglobin does not increase immediately.",
+      "Oxygen delivery can be impaired.",
+      "Fetal and maternal assessment is required."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 960 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG229 fetal monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations",
+    "answerDistinction": [
+      "If excessive contractions occur with oxytocin, reduce or stop it as indicated and escalate according to the clinical protocol.",
+      "إذا حدثت تقلصات مفرطة مع الأوكسيتوسين فخفّضه أو أوقفه حسب الاستطباب وصعّد وفق البروتوكول السريري."
+    ]
+  },
+  {
+    "id": "nf-2745",
+    "number": 2745,
+    "title": "Question 2745",
+    "topic": "maternity",
+    "question": [
+      "Before administering a prescribed systemic opioid for labor analgesia, which nursing assessment is particularly important?",
+      [
+        "Assess fetal status only and ignore maternal breathing",
+        "Assess maternal respiratory status, fetal status, labor progress and anticipated timing of birth",
+        "Give the medication without reviewing the order",
+        "Assume systemic opioids cannot affect the newborn"
+      ],
+      1,
+      "Systemic opioids may affect maternal respiration and neonatal respiratory adaptation, especially near birth."
+    ],
+    "keyIdea": "Choose and monitor analgesia according to the medication, timing, clinical status and local protocol.",
+    "keyIdeaAr": "اختر وراقب التسكين وفق الدواء والتوقيت والحالة السريرية والبروتوكول المحلي.",
+    "rationales": [
+      "Both maternal and fetal safety matter.",
+      "Systemic opioids may affect maternal respiration and neonatal respiratory adaptation, especially near birth.",
+      "The order and contraindications must be verified.",
+      "Placental transfer can affect the newborn."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 961 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "Regional analgesia has different monitoring requirements, including maternal blood pressure and sensory or motor effects.",
+      "للتسكين الناحي متطلبات مراقبة مختلفة تشمل ضغط الأم والتأثيرات الحسية أو الحركية."
+    ]
+  },
+  {
+    "id": "nf-2746",
+    "number": 2746,
+    "title": "Question 2746",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient reports recurrent vaginal spotting over several days. What should the nurse advise?",
+      [
+        "Recommend lying on her back with elevated legs as definitive treatment",
+        "Ignore recurrent bleeding if it is painless",
+        "Arrange timely maternity assessment and explain urgent warning signs such as heavy bleeding, severe pain or fainting",
+        "Insert a tampon to monitor the blood loss"
+      ],
+      2,
+      "Recurrent bleeding needs evaluation to determine its cause."
+    ],
+    "keyIdea": "Bleeding assessment depends on gestation, severity, pain, stability and pregnancy location.",
+    "keyIdeaAr": "يعتمد تقييم النزف على عمر الحمل والشدة والألم والاستقرار وموقع الحمل.",
+    "rationales": [
+      "Positioning alone does not diagnose or treat the cause.",
+      "Painless bleeding can still be significant.",
+      "Recurrent bleeding needs evaluation to determine its cause.",
+      "A pad is preferable for observing bleeding; avoid unnecessary vaginal insertion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 962 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG126 ectopic pregnancy and miscarriage",
+        "url": "https://www.nice.org.uk/guidance/ng126"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng126",
+    "answerDistinction": [
+      "Heavy bleeding, collapse or severe pain requires emergency assessment rather than routine follow-up.",
+      "يتطلب النزف الشديد أو الانهيار أو الألم الشديد تقييماً طارئاً بدلاً من المتابعة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2747",
+    "number": 2747,
+    "title": "Question 2747",
+    "topic": "maternity",
+    "question": [
+      "Why might a high-risk pregnant patient have more frequent antenatal appointments than a low-risk patient?",
+      [
+        "Every high-risk patient must follow one identical schedule",
+        "Routine contacts are unnecessary in low-risk pregnancy",
+        "Additional assessment always means immediate delivery",
+        "Surveillance is individualized according to maternal and fetal risk and clinical findings"
+      ],
+      3,
+      "Risk-based follow-up allows earlier detection and management of complications."
+    ],
+    "keyIdea": "Use condition-specific guidance and the individual care plan to determine follow-up.",
+    "keyIdeaAr": "استخدم الإرشادات الخاصة بالحالة وخطة الرعاية الفردية لتحديد المتابعة.",
+    "rationales": [
+      "Specific conditions require different surveillance.",
+      "Routine care remains important.",
+      "Extra monitoring does not automatically indicate birth.",
+      "Risk-based follow-up allows earlier detection and management of complications."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 963 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Acute warning signs require unscheduled assessment rather than waiting for the next planned contact.",
+      "تتطلب علامات الإنذار الحادة تقييماً غير مجدول بدلاً من انتظار الاتصال التالي."
+    ]
+  },
+  {
+    "id": "nf-2748",
+    "number": 2748,
+    "title": "Question 2748",
+    "topic": "maternity",
+    "question": [
+      "How can breastfeeding contribute to uterine involution after childbirth?",
+      [
+        "Nipple stimulation promotes oxytocin release and uterine contractions",
+        "It directly stops all postpartum bleeding permanently",
+        "It suppresses all uterine contractions",
+        "It prevents every case of postpartum hemorrhage"
+      ],
+      0,
+      "Endogenous oxytocin supports uterine contraction during feeding."
+    ],
+    "keyIdea": "Oxytocin-mediated afterpains may occur during breastfeeding.",
+    "keyIdeaAr": "قد تحدث تقلصات ما بعد الولادة المتواسطة بالأوكسيتوسين أثناء الرضاعة.",
+    "rationales": [
+      "Endogenous oxytocin supports uterine contraction during feeding.",
+      "Bleeding still requires monitoring.",
+      "Oxytocin promotes rather than suppresses contraction.",
+      "Breastfeeding cannot prevent every hemorrhage."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 964 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "A boggy uterus with excessive bleeding requires urgent hemorrhage assessment and treatment, not breastfeeding alone.",
+      "يتطلب الرحم الرخو مع النزف المفرط تقييم النزف وعلاجه عاجلاً لا الرضاعة وحدها."
+    ]
+  },
+  {
+    "id": "nf-2749",
+    "number": 2749,
+    "title": "Question 2749",
+    "topic": "maternity",
+    "question": [
+      "Which statement about episiotomy during vaginal birth is appropriate?",
+      [
+        "Perform routinely in every primiparous patient",
+        "Use selectively when a clinical indication exists rather than routinely for every first birth",
+        "Never use even when clinically indicated",
+        "Perform without explanation or analgesia in routine circumstances"
+      ],
+      1,
+      "Restrictive use is recommended rather than routine episiotomy."
+    ],
+    "keyIdea": "Episiotomy decisions should reflect clinical need and applicable guidance.",
+    "keyIdeaAr": "ينبغي أن تستند قرارات شق العجان إلى الحاجة السريرية والإرشادات المعمول بها.",
+    "rationales": [
+      "First birth alone is not an indication.",
+      "Restrictive use is recommended rather than routine episiotomy.",
+      "Selected circumstances may justify it.",
+      "Consent, communication and appropriate analgesia are important."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 969 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "Instrumental birth or suspected fetal compromise may create a clinical indication; assess individually.",
+      "قد تشكل الولادة بالأدوات أو الاشتباه بتأثر الجنين استطباباً سريرياً؛ قيّم الحالة فردياً."
+    ]
+  },
+  {
+    "id": "nf-2750",
+    "number": 2750,
+    "title": "Question 2750",
+    "topic": "maternity",
+    "question": [
+      "Which adverse effect should the nurse monitor for during an oxytocin infusion used to augment labor?",
+      [
+        "Complete absence of uterine response in every patient",
+        "Guaranteed prevention of fetal heart abnormalities",
+        "Excessive uterine contractions or tachysystole with possible fetal compromise",
+        "Permanent paralysis of the maternal legs"
+      ],
+      2,
+      "Oxytocin can increase contraction frequency and strength excessively."
+    ],
+    "keyIdea": "Monitor contractions and fetal status using the appropriate infusion protocol.",
+    "keyIdeaAr": "راقب التقلصات وحالة الجنين باستخدام بروتوكول التسريب المناسب.",
+    "rationales": [
+      "Response varies.",
+      "Excessive activity can impair fetal oxygenation.",
+      "Oxytocin can increase contraction frequency and strength excessively.",
+      "Paralysis is not a typical oxytocin effect."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 975 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "answerDistinction": [
+      "If tachysystole or concerning fetal changes occur, reduce or stop oxytocin as indicated and obtain prompt clinical review.",
+      "إذا حدث تسرع تقلصات الرحم أو تغيرات جنينية مقلقة فخفّض الأوكسيتوسين أو أوقفه حسب الاستطباب واطلب مراجعة سريرية سريعة."
+    ]
+  },
+  {
+    "id": "nf-2751",
+    "number": 2751,
+    "title": "Question 2751",
+    "topic": "maternity",
+    "question": [
+      "Which maternal or pregnancy characteristic is associated with an increased risk of hypertensive disorders of pregnancy?",
+      [
+        "Normal blood pressure before conception as the only finding",
+        "Previous uncomplicated pregnancy as the only finding",
+        "Routine antenatal education",
+        "Multifetal pregnancy"
+      ],
+      3,
+      "Multiple gestation is a recognized risk factor for hypertensive complications."
+    ],
+    "keyIdea": "Risk assessment also considers history of hypertensive disease, chronic illness, age and other factors.",
+    "keyIdeaAr": "يراعي تقييم الخطورة أيضاً تاريخ اضطرابات ارتفاع الضغط والأمراض المزمنة والعمر وعوامل أخرى.",
+    "rationales": [
+      "Normal baseline pressure does not itself confer the specified risk.",
+      "A previous uncomplicated pregnancy alone is not a major risk factor.",
+      "Education does not cause hypertension.",
+      "Multiple gestation is a recognized risk factor for hypertensive complications."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 980 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG133 hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations",
+    "answerDistinction": [
+      "New hypertension after 20 weeks requires assessment for gestational hypertension or preeclampsia according to findings.",
+      "يتطلب ارتفاع الضغط الجديد بعد الأسبوع 20 تقييم ارتفاع ضغط الحمل أو مقدمات الارتعاج حسب النتائج."
+    ]
+  },
+  {
+    "id": "nf-2752",
+    "number": 2752,
+    "title": "Question 2752",
+    "topic": "maternity",
+    "question": [
+      "A patient reports bothersome abnormal vaginal discharge. Which nursing action is appropriate?",
+      [
+        "Assess discharge characteristics, associated symptoms and relevant history, and arrange appropriate examination or testing",
+        "Diagnose candidiasis solely from the amount of discharge",
+        "Recommend routine douching",
+        "Give antibiotics without an authorized diagnosis or order"
+      ],
+      0,
+      "Discharge can have physiological, infectious and other causes."
+    ],
+    "keyIdea": "Ask about odor, itching, pain, bleeding, pregnancy and possible STI exposure respectfully.",
+    "keyIdeaAr": "اسأل باحترام عن الرائحة والحكة والألم والنزف والحمل واحتمال التعرض لعدوى منقولة جنسياً.",
+    "rationales": [
+      "Discharge can have physiological, infectious and other causes.",
+      "Amount alone cannot establish candidiasis.",
+      "Douching can disrupt vaginal flora.",
+      "Treatment depends on assessment and appropriate authority."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 982 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Maternal Newborn Nursing",
+        "url": "https://openstax.org/details/books/maternal-newborn-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/maternal-newborn-nursing",
+    "answerDistinction": [
+      "Pregnancy with watery leakage or pelvic pain and fever requires timely evaluation for additional complications.",
+      "يتطلب الحمل مع تسرب سائل مائي أو ألم حوضي وحمى تقييماً سريعاً لمضاعفات إضافية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
