@@ -34481,6 +34481,310 @@ const items=[
       "Red cells may result from a traumatic lumbar puncture or intracranial bleeding. Do not diagnose the cause from the red cell count alone; interpret with the clinical findings and laboratory results.",
       "قد تنتج الكريات الحمراء عن بزل قطني رضّي أو نزف داخل القحف. لا تحدد السبب من عدد الكريات الحمراء وحده بل اربطه بالموجودات السريرية والمخبرية."
     ]
+  },
+  {
+    "id": "nf-2979",
+    "number": 2979,
+    "title": "Question 2979",
+    "topic": "medical",
+    "question": [
+      "A trained clinician needs to assess the corneal blink reflex in an unconscious patient without suspected ocular injury. Which instrument is appropriate for gentle corneal stimulation?",
+      [
+        "A sharp needle",
+        "A fine clean cotton wisp",
+        "A rigid tongue depressor",
+        "A tuning fork"
+      ],
+      1,
+      "A fine cotton wisp permits gentle stimulation."
+    ],
+    "keyIdea": "The corneal blink reflex uses trigeminal V1 sensory input and facial nerve VII motor output. Testing requires appropriate training and eye precautions.",
+    "keyIdeaAr": "يستخدم منعكس القرنية الفرع العيني للعصب الخامس للإحساس والعصب السابع للرمش. يتطلب الاختبار تدريباً مناسباً واحتياطات لحماية العين.",
+    "rationales": [
+      "A sharp instrument risks corneal injury.",
+      "A fine cotton wisp permits gentle stimulation.",
+      "A rigid tongue depressor can injure the eye.",
+      "A tuning fork tests vibration or hearing, not the corneal reflex."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1381 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Cranial nerve examination",
+        "url": "https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+    "answerDistinction": [
+      "Do not perform routine corneal contact when ocular injury is suspected. Sedation and other factors may alter the response; this test alone cannot establish brain death.",
+      "لا تلمس القرنية روتينياً عند الاشتباه بإصابة العين. قد تؤثر المهدئات وعوامل أخرى في الاستجابة، ولا يكفي هذا الاختبار وحده لتحديد الموت الدماغي."
+    ]
+  },
+  {
+    "id": "nf-2980",
+    "number": 2980,
+    "title": "Question 2980",
+    "topic": "pharmacology",
+    "question": [
+      "A patient has recently started carbamazepine. Which pair of adverse effects is commonly associated with the medication?",
+      [
+        "Dizziness and drowsiness",
+        "Persistent hypertension and euphoria",
+        "Productive cough and hemoptysis",
+        "Excessive urination and intense thirst as the typical initial effects"
+      ],
+      0,
+      "Dizziness and sedation are recognized common effects."
+    ],
+    "keyIdea": "Carbamazepine can cause dizziness, drowsiness and impaired coordination; assess fall risk and teach medication precautions.",
+    "keyIdeaAr": "قد يسبب الكاربامازيبين الدوار والنعاس واضطراب التناسق الحركي؛ قيّم خطر السقوط وعلّم المريض احتياطات الدواء.",
+    "rationales": [
+      "Dizziness and sedation are recognized common effects.",
+      "Hypertension and euphoria are not the typical pair.",
+      "Hemoptysis is not a routine expected effect.",
+      "Marked thirst and polyuria are not the typical initial effects."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1388 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed: Carbamazepine prescribing information",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c72a0668-7cd7-46a8-86d1-d3c17c4b900f"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c72a0668-7cd7-46a8-86d1-d3c17c4b900f",
+    "answerDistinction": [
+      "A new rash, fever, severe confusion or other concerning symptoms require prompt clinical review rather than reassurance. Do not abruptly discontinue antiseizure medication without medical guidance.",
+      "يستدعي الطفح الجديد أو الحمى أو الارتباك الشديد أو الأعراض المقلقة الأخرى تقييماً طبياً سريعاً بدلاً من الطمأنة. لا توقف مضاد الاختلاج فجأة دون توجيه طبي."
+    ]
+  },
+  {
+    "id": "nf-2981",
+    "number": 2981,
+    "title": "Question 2981",
+    "topic": "medical",
+    "question": [
+      "During a cranial nerve IX and X examination of a cooperative adult, which equipment helps the clinician inspect the palate while the patient says 'ah'?",
+      [
+        "Reflex hammer and tuning fork",
+        "Ophthalmoscope and Snellen chart",
+        "Penlight and tongue depressor",
+        "Glucometer and pulse oximeter"
+      ],
+      2,
+      "Light and a tongue depressor assist visualization of the palate."
+    ],
+    "keyIdea": "Inspect palatal movement and assess voice and swallowing as appropriate when evaluating glossopharyngeal and vagal function.",
+    "keyIdeaAr": "افحص حركة الحنك وقيّم الصوت والبلع عند الحاجة لتقييم وظيفة العصبين اللساني البلعومي والمبهم.",
+    "rationales": [
+      "These assess tendon reflexes, vibration or hearing.",
+      "These assess the eyes and visual acuity.",
+      "Light and a tongue depressor assist visualization of the palate.",
+      "These assess glucose and oxygenation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1392 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Cranial nerve examination",
+        "url": "https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+    "answerDistinction": [
+      "An absent gag reflex alone does not establish unsafe swallowing. Follow a validated swallowing assessment when dysphagia is suspected and avoid unnecessary gag stimulation.",
+      "غياب منعكس القيء وحده لا يثبت عدم أمان البلع. اتبع تقييماً معتمداً للبلع عند الاشتباه بعسره وتجنب إثارة منعكس القيء دون داعٍ."
+    ]
+  },
+  {
+    "id": "nf-2982",
+    "number": 2982,
+    "title": "Question 2982",
+    "topic": "maternity",
+    "question": [
+      "After demonstrating routine clean, dry umbilical cord care for a well newborn, how should the nurse assess whether the caregiver can perform it safely at home?",
+      [
+        "Ask whether the explanation was clear and end teaching",
+        "Provide a leaflet without checking understanding",
+        "Perform all cord care for the caregiver until discharge",
+        "Invite the caregiver to demonstrate the technique under supervision and provide supportive feedback"
+      ],
+      3,
+      "Observed return demonstration identifies misunderstandings and permits correction."
+    ],
+    "keyIdea": "Use return demonstration after teaching a practical skill. In routine dry cord care, keep the stump clean and dry and follow local guidance.",
+    "keyIdeaAr": "استخدم إعادة التطبيق العملي بعد تعليم المهارة. في العناية الجافة الروتينية بالحبل السري حافظ على نظافة الجذع وجفافه واتبع الإرشادات المحلية.",
+    "rationales": [
+      "Agreement does not demonstrate skill.",
+      "Written information can supplement but not replace assessment of technique.",
+      "Doing the task for the caregiver does not establish independent ability.",
+      "Observed return demonstration identifies misunderstandings and permits correction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1401 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ: Teach-back and show-me method",
+        "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"
+      },
+      {
+        "label": "NHS newborn cord care",
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/getting-to-know-your-newborn/"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+    "answerDistinction": [
+      "Spreading redness, pus or an unwell newborn needs prompt clinical assessment. A return demonstration verifies skill, whereas verbal teach-back verifies understanding.",
+      "يتطلب الاحمرار المنتشر أو القيح أو اعتلال حديث الولادة تقييماً طبياً سريعاً. يتحقق التطبيق العملي من المهارة، بينما يتحقق الشرح بكلمات المتعلم من الفهم."
+    ]
+  },
+  {
+    "id": "nf-2983",
+    "number": 2983,
+    "title": "Question 2983",
+    "topic": "maternity",
+    "question": [
+      "After normal neonatal lung expansion, pulmonary blood flow increases and left atrial pressure exceeds right atrial pressure. Which fetal communication functionally closes as a direct result?",
+      [
+        "Foramen ovale",
+        "Ductus arteriosus",
+        "Ductus venosus",
+        "Umbilical vein"
+      ],
+      0,
+      "The pressure difference brings the atrial septal flap against the septum."
+    ],
+    "keyIdea": "The foramen ovale permits fetal right-to-left atrial flow; reversal of the atrial pressure gradient after birth promotes functional closure.",
+    "keyIdeaAr": "تسمح الثقبة البيضوية بمرور الدم من الأذين الأيمن إلى الأيسر لدى الجنين؛ ويؤدي انعكاس فرق الضغط الأذيني بعد الولادة إلى انغلاقها الوظيفي.",
+    "rationales": [
+      "The pressure difference brings the atrial septal flap against the septum.",
+      "Ductal constriction involves oxygen tension and prostaglandin changes.",
+      "The ductus venosus is associated with the umbilical venous pathway.",
+      "The umbilical vein ceases carrying placental blood after cord separation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1409 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MSD Manual: Perinatal physiology",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/perinatal-physiology/perinatal-physiology"
+      }
+    ],
+    "reference": "https://www.msdmanuals.com/professional/pediatrics/perinatal-physiology/perinatal-physiology",
+    "answerDistinction": [
+      "Functional closure does not mean immediate anatomical fusion. Persistently elevated right-sided pressure may maintain or reopen right-to-left flow.",
+      "الانغلاق الوظيفي لا يعني الالتحام التشريحي الفوري. قد يحافظ ارتفاع الضغط في الجانب الأيمن أو يعيد فتح التحويلة من اليمين إلى اليسار."
+    ]
+  },
+  {
+    "id": "nf-2984",
+    "number": 2984,
+    "title": "Question 2984",
+    "topic": "maternity",
+    "question": [
+      "During routine examination, a well newborn has a soft, painless enlarged hemiscrotum. Which condition involving fluid around the testis could account for this finding?",
+      [
+        "Hypospadias",
+        "Hydrocele",
+        "Undescended testis",
+        "Balanitis"
+      ],
+      1,
+      "A hydrocele is a collection of fluid around the testis."
+    ],
+    "keyIdea": "Hydrocele may cause painless scrotal enlargement, but assessment must distinguish other causes including hernia and torsion.",
+    "keyIdeaAr": "قد تسبب القيلة المائية تضخماً غير مؤلم في الصفن، لكن التقييم يجب أن يميزها عن أسباب أخرى مثل الفتق والتواء الخصية.",
+    "rationales": [
+      "Hypospadias involves the urethral opening.",
+      "A hydrocele is a collection of fluid around the testis.",
+      "An undescended testis concerns testicular position.",
+      "Balanitis is inflammation of the glans."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1414 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Testicular and scrotal anomalies",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/testicular-and-scrotal-anomalies"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/testicular-and-scrotal-anomalies",
+    "answerDistinction": [
+      "A firm, discolored, acutely swollen scrotum requires urgent evaluation for torsion or other emergencies. Neonatal torsion may be painless, so absence of pain does not exclude it.",
+      "يتطلب الصفن المتصلب أو المتغير اللون أو المتورم حديثاً تقييماً عاجلاً لاحتمال الالتواء أو حالات طارئة أخرى. قد يكون التواء الخصية عند حديث الولادة غير مؤلم، فلا يستبعده غياب الألم."
+    ]
+  },
+  {
+    "id": "nf-2985",
+    "number": 2985,
+    "title": "Question 2985",
+    "topic": "maternity",
+    "question": [
+      "A newborn is undergoing circumcision with appropriate local anesthesia. Which additional measure may help reduce distress as part of the procedural pain plan?",
+      [
+        "Use oral sucrose instead of anesthesia",
+        "Withhold all pain assessment once anesthesia is given",
+        "Offer protocol-directed oral sucrose with non-nutritive sucking as an adjunct",
+        "Use physical restraint alone for pain relief"
+      ],
+      2,
+      "Sucrose and sucking may be adjunctive comfort measures."
+    ],
+    "keyIdea": "Newborn circumcision requires effective procedural anesthesia; comfort measures can supplement but not replace it.",
+    "keyIdeaAr": "يتطلب ختان حديث الولادة تخديراً إجرائياً فعالاً؛ ويمكن أن تدعم وسائل الراحة التخدير لكنها لا تحل محله.",
+    "rationales": [
+      "Sucrose alone is inadequate for circumcision pain.",
+      "Pain assessment remains necessary.",
+      "Sucrose and sucking may be adjunctive comfort measures.",
+      "Restraint does not provide analgesia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1398 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Canadian Urological Association: neonatal circumcision guideline",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5937397/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5937397/",
+    "answerDistinction": [
+      "For minor needle procedures, breastfeeding or sucrose may reduce pain. Circumcision is more invasive and requires an appropriate anesthetic plan.",
+      "في إجراءات الوخز البسيطة قد تخفف الرضاعة أو السكروز الألم. أما الختان فهو أكثر تدخلاً ويتطلب خطة تخدير مناسبة."
+    ]
+  },
+  {
+    "id": "nf-2986",
+    "number": 2986,
+    "title": "Question 2986",
+    "topic": "maternity",
+    "question": [
+      "After circumcision, a stable newborn has mild discomfort, no active bleeding and is ready to feed. Which family-led comfort measure is appropriate alongside pain assessment and the prescribed care plan?",
+      [
+        "Offer breastfeeding if feeding is appropriate",
+        "Delay feeds solely to prevent discomfort",
+        "Ignore persistent crying because pain is expected",
+        "Apply unprescribed topical anesthetic to the wound"
+      ],
+      0,
+      "Breastfeeding can provide comfort and support bonding."
+    ],
+    "keyIdea": "After a procedure, support appropriate feeding, holding and comfort while reassessing pain and monitoring for complications.",
+    "keyIdeaAr": "بعد الإجراء ادعم التغذية المناسبة والحمل والراحة مع إعادة تقييم الألم ومراقبة المضاعفات.",
+    "rationales": [
+      "Breastfeeding can provide comfort and support bonding.",
+      "Routine feed restriction for this reason is not warranted.",
+      "Persistent distress requires reassessment.",
+      "Unprescribed topical drugs may cause harm."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1412 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Canadian Paediatric Society: Managing pain in newborns",
+        "url": "https://cps.ca/en/documents/position/managing-pain-in-newborns"
+      },
+      {
+        "label": "Management of neonatal pain associated with circumcision (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39490072/"
+      }
+    ],
+    "reference": "https://cps.ca/en/documents/position/managing-pain-in-newborns",
+    "answerDistinction": [
+      "Comfort measures do not substitute for prescribed analgesia or evaluation of persistent pain, bleeding or difficulty urinating.",
+      "لا تحل وسائل الراحة محل تسكين الألم الموصوف أو تقييم الألم المستمر أو النزف أو صعوبة التبول."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
