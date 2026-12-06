@@ -35574,6 +35574,454 @@ const items=[
       "A restrictive diet that excludes multiple riboflavin sources without suitable alternatives warrants more detailed dietary assessment. Symptoms and laboratory evaluation may be needed to identify deficiency.",
       "يستدعي النظام الغذائي المقيد الذي يستبعد مصادر متعددة للريبوفلافين دون بدائل مناسبة تقييماً غذائياً أدق. وقد تلزم الأعراض والفحوص المخبرية لتحديد العوز."
     ]
+  },
+  {
+    "id": "nf-3008",
+    "number": 3008,
+    "title": "Question 3008",
+    "topic": "medical",
+    "question": [
+      "An adult has clinician-confirmed mild localized plaque psoriasis on the trunk without systemic illness. Which treatment approach is usually appropriate initially?",
+      [
+        "Immediate systemic chemotherapy",
+        "Prescribed site-appropriate topical treatment",
+        "Routine systemic antibiotics",
+        "Surgical excision of every plaque"
+      ],
+      1,
+      "Topical therapy is generally appropriate for localized mild plaque psoriasis."
+    ],
+    "keyIdea": "Treatment of localized psoriasis is tailored to severity and body site; topical therapies are commonly first-line.",
+    "keyIdeaAr": "يُحدد علاج الصدفية الموضعية حسب الشدة وموضع الإصابة؛ وغالباً ما تكون العلاجات الموضعية الخيار الأول.",
+    "rationales": [
+      "Systemic chemotherapy is not routine first-line care for localized mild psoriasis.",
+      "Topical therapy is generally appropriate for localized mild plaque psoriasis.",
+      "Psoriasis is inflammatory rather than a bacterial infection.",
+      "Routine excision does not treat the underlying inflammatory condition."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1494 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DermNet: Guidelines for the treatment of psoriasis",
+        "url": "https://dermnetnz.org/topics/guidelines-for-the-treatment-of-psoriasis"
+      }
+    ],
+    "reference": "https://dermnetnz.org/topics/guidelines-for-the-treatment-of-psoriasis",
+    "answerDistinction": [
+      "Skin folds and the face require particular caution with topical steroid potency and duration. An undiagnosed persistent plaque needs assessment before treatment.",
+      "تحتاج الثنيات الجلدية والوجه إلى الحذر بشأن قوة الستيرويد الموضعي ومدة استخدامه. وتحتاج اللويحة المستمرة غير المشخصة إلى تقييم قبل العلاج."
+    ]
+  },
+  {
+    "id": "nf-3009",
+    "number": 3009,
+    "title": "Question 3009",
+    "topic": "fundamentals",
+    "question": [
+      "A nursing student studies how heart failure alters normal cardiac function and causes pulmonary congestion. Which field is the student applying?",
+      [
+        "Anatomy",
+        "Epidemiology",
+        "Pathophysiology",
+        "Pharmacokinetics"
+      ],
+      2,
+      "Pathophysiology explains the functional alterations caused by disease."
+    ],
+    "keyIdea": "Pathophysiology connects a disease process with altered function and the resulting manifestations.",
+    "keyIdeaAr": "يربط علم الفيزيولوجيا المرضية بين عملية المرض والتغير في وظائف الجسم والمظاهر الناتجة عنها.",
+    "rationales": [
+      "Anatomy primarily describes structures.",
+      "Epidemiology examines health and disease patterns in populations.",
+      "Pathophysiology explains the functional alterations caused by disease.",
+      "Pharmacokinetics describes drug absorption, distribution, metabolism and elimination."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1500 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH NCATS: Pathophysiology",
+        "url": "https://toolkit.ncats.nih.gov/glossary/pathophysiology/"
+      }
+    ],
+    "reference": "https://toolkit.ncats.nih.gov/glossary/pathophysiology/",
+    "answerDistinction": [
+      "Normal cardiac function belongs to physiology; mechanisms of altered function in heart failure belong to pathophysiology.",
+      "تندرج وظيفة القلب الطبيعية ضمن علم وظائف الأعضاء؛ أما آليات اضطرابها في فشل القلب فتندرج ضمن الفيزيولوجيا المرضية."
+    ]
+  },
+  {
+    "id": "nf-3010",
+    "number": 3010,
+    "title": "Question 3010",
+    "topic": "leadership",
+    "question": [
+      "A nurse reads a diabetes drug trial and wants to decide whether its findings apply to the patients in her own clinic. Which research property is most directly relevant?",
+      [
+        "External validity (generalizability)",
+        "Inter-rater reliability",
+        "Allocation concealment alone",
+        "Statistical significance alone"
+      ],
+      0,
+      "External validity concerns applicability beyond the original study sample and setting."
+    ],
+    "keyIdea": "Compare the research population, setting, intervention and outcomes with the intended clinical population before applying results.",
+    "keyIdeaAr": "قارن مجتمع الدراسة وبيئتها والتدخل ونتائجها بالمجتمع السريري المستهدف قبل تطبيق النتائج.",
+    "rationales": [
+      "External validity concerns applicability beyond the original study sample and setting.",
+      "Inter-rater reliability concerns consistency between assessors.",
+      "Allocation concealment reduces selection bias but does not itself establish applicability.",
+      "A small p-value does not establish relevance to a different population."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1503 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ: Assessing applicability when comparing medical interventions",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21463926/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/21463926/",
+    "answerDistinction": [
+      "Internal validity concerns whether the study estimates its effect without important bias; external validity concerns applying those findings elsewhere.",
+      "تتعلق الصلاحية الداخلية بسلامة تقدير الأثر من التحيز المهم؛ أما الصلاحية الخارجية فتتعلق بإمكانية تطبيق النتائج في سياقات أخرى."
+    ]
+  },
+  {
+    "id": "nf-3011",
+    "number": 3011,
+    "title": "Question 3011",
+    "topic": "fundamentals",
+    "question": [
+      "During a home visit, an older adult who normally manages his own medication is newly confused and has missed several doses. What should the nurse prioritize?",
+      [
+        "Arrange routine medication reminders only",
+        "Tell him to double every missed dose",
+        "Wait for the next scheduled home-care appointment",
+        "Arrange urgent medical assessment of the acute confusion and review medication safety"
+      ],
+      3,
+      "Possible delirium requires urgent evaluation for underlying causes and medication risks."
+    ],
+    "keyIdea": "Acute confusion is a possible medical emergency. Identify and treat causes of delirium before relying on long-term adherence support.",
+    "keyIdeaAr": "الارتباك الحاد قد يشير إلى حالة طبية طارئة. ينبغي تحديد أسباب الهذيان وعلاجها قبل الاكتفاء بدعم الالتزام الدوائي طويل الأمد.",
+    "rationales": [
+      "Medication reminders alone do not address an acute change in cognition.",
+      "Doubling medications can cause serious harm.",
+      "New confusion requires timely evaluation.",
+      "Possible delirium requires urgent evaluation for underlying causes and medication risks."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1506 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Sudden confusion (delirium)",
+        "url": "https://www.nhs.uk/symptoms/confusion/"
+      },
+      {
+        "label": "NICE CG103: Delirium recommendations",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nhs.uk/symptoms/confusion/",
+    "answerDistinction": [
+      "After acute causes have been assessed and treated, persistent difficulties may justify home-care support, medication review and a safe administration plan.",
+      "بعد تقييم الأسباب الحادة وعلاجها قد تستدعي الصعوبات المستمرة دعماً منزلياً ومراجعة الأدوية ووضع خطة آمنة لإعطائها."
+    ]
+  },
+  {
+    "id": "nf-3012",
+    "number": 3012,
+    "title": "Question 3012",
+    "topic": "medical",
+    "question": [
+      "Which constitutional manifestations may occur in systemic lupus erythematosus (SLE), although they are not diagnostic on their own?",
+      [
+        "Fever and fatigue",
+        "Isolated painless earwax accumulation",
+        "Fixed unilateral pupil dilation as a defining sign",
+        "Persistent productive cough as a required diagnostic feature"
+      ],
+      0,
+      "Fever and fatigue can accompany SLE but are nonspecific."
+    ],
+    "keyIdea": "SLE is a systemic autoimmune disease with variable symptoms, including fatigue, fever, joint symptoms and skin manifestations.",
+    "keyIdeaAr": "الذئبة الحمامية الجهازية مرض مناعي ذاتي متعدد المظاهر وقد يشمل التعب والحمى وأعراض المفاصل والجلد.",
+    "rationales": [
+      "Fever and fatigue can accompany SLE but are nonspecific.",
+      "Earwax accumulation is not a typical constitutional manifestation of SLE.",
+      "Fixed pupil dilation requires separate urgent evaluation and is not a defining SLE feature.",
+      "Productive cough is not required for SLE diagnosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1507 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Symptoms of lupus",
+        "url": "https://www.cdc.gov/lupus/signs-symptoms/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/lupus/signs-symptoms/index.html",
+    "answerDistinction": [
+      "New fever in a patient with lupus, particularly during immunosuppressive treatment, requires evaluation for infection and other causes rather than assuming a flare.",
+      "تحتاج الحمى الجديدة لدى مريض الذئبة، خاصةً عند استخدام مثبطات المناعة، إلى تقييم العدوى والأسباب الأخرى بدلاً من افتراض نوبة نشاط المرض."
+    ]
+  },
+  {
+    "id": "nf-3013",
+    "number": 3013,
+    "title": "Question 3013",
+    "topic": "fundamentals",
+    "question": [
+      "Which description best defines the goal of regenerative medicine?",
+      [
+        "Suppressing all immune responses indefinitely",
+        "Repairing or replacing damaged cells, tissues or organs to restore function",
+        "Using antibiotics for every chronic illness",
+        "Measuring disease frequency in a population"
+      ],
+      1,
+      "Regenerative medicine seeks to restore lost biological function through repair or replacement strategies."
+    ],
+    "keyIdea": "Regenerative medicine includes approaches such as tissue engineering and selected cell-based strategies to restore damaged biological function.",
+    "keyIdeaAr": "يشمل الطب التجديدي أساليب مثل هندسة الأنسجة وبعض الاستراتيجيات الخلوية لاستعادة الوظائف الحيوية المتضررة.",
+    "rationales": [
+      "Immunosuppression is not the defining goal of regenerative medicine.",
+      "Regenerative medicine seeks to restore lost biological function through repair or replacement strategies.",
+      "Antibiotics treat susceptible bacterial infections.",
+      "Disease-frequency measurement is part of epidemiology."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1510 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH: Regenerative medicine overview",
+        "url": "https://research.nih.gov/research-at-nih/regenerative-medicine"
+      }
+    ],
+    "reference": "https://research.nih.gov/research-at-nih/regenerative-medicine",
+    "answerDistinction": [
+      "A treatment that merely relieves symptoms is not necessarily regenerative; investigational cell products are not automatically proven safe or effective.",
+      "العلاج الذي يخفف الأعراض فقط ليس بالضرورة علاجاً تجديدياً؛ ولا تُعد المنتجات الخلوية التجريبية آمنة أو فعالة تلقائياً."
+    ]
+  },
+  {
+    "id": "nf-3014",
+    "number": 3014,
+    "title": "Question 3014",
+    "topic": "medical",
+    "question": [
+      "Where are the characteristic well-demarcated scaly plaques of classic plaque psoriasis commonly found?",
+      [
+        "Only on the palms",
+        "Only on the soles",
+        "Extensor surfaces of the elbows and knees",
+        "Exclusively inside the mouth"
+      ],
+      2,
+      "Elbows and knees are common extensor sites of plaque psoriasis."
+    ],
+    "keyIdea": "Classic plaque psoriasis frequently affects the extensor elbows and knees, scalp and gluteal cleft.",
+    "keyIdeaAr": "غالباً ما تصيب الصدفية اللويحية التقليدية الأسطح الباسطة للمرفقين والركبتين وفروة الرأس والشق بين الأليتين.",
+    "rationales": [
+      "Palms may be affected but are not the exclusive classic sites.",
+      "Soles may be involved, but typical plaque psoriasis often affects other sites.",
+      "Elbows and knees are common extensor sites of plaque psoriasis.",
+      "Oral involvement is not the characteristic distribution of classic plaque psoriasis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1511 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DermNet: Guidelines for the treatment of psoriasis",
+        "url": "https://dermnetnz.org/topics/guidelines-for-the-treatment-of-psoriasis"
+      }
+    ],
+    "reference": "https://dermnetnz.org/topics/guidelines-for-the-treatment-of-psoriasis",
+    "answerDistinction": [
+      "Inverse psoriasis favors flexural skin folds and may have less scale; distribution alone does not confirm the diagnosis.",
+      "تصيب الصدفية العكسية الثنيات الجلدية وقد تكون أقل تقشراً؛ ولا يكفي توزع الآفات وحده لتأكيد التشخيص."
+    ]
+  },
+  {
+    "id": "nf-3015",
+    "number": 3015,
+    "title": "Question 3015",
+    "topic": "leadership",
+    "question": [
+      "While planning a quantitative study, the nurse researcher finds that the proposed sample is too small to achieve the prespecified statistical power. What is the appropriate next step?",
+      [
+        "Proceed unchanged and assume a nonsignificant result proves no effect",
+        "Change the significance threshold after seeing the results",
+        "Exclude participants with inconvenient outcomes",
+        "Reassess the sample-size calculation and recruitment feasibility with the research team before enrollment"
+      ],
+      3,
+      "Prospective recalculation and feasible recruitment planning address insufficient power."
+    ],
+    "keyIdea": "Quantitative sample-size planning considers the expected effect, variability, significance level, desired power and feasibility.",
+    "keyIdeaAr": "يراعي تخطيط حجم العينة الكمية حجم الأثر المتوقع والتباين ومستوى الدلالة والقوة الإحصائية المطلوبة وإمكانية التنفيذ.",
+    "rationales": [
+      "An underpowered study can miss a meaningful effect.",
+      "Changing the threshold after seeing data risks biased inference.",
+      "Selective exclusion can introduce bias.",
+      "Prospective recalculation and feasible recruitment planning address insufficient power."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1512 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ: Study size planning",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK126183/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK126183/",
+    "answerDistinction": [
+      "An ongoing study requires protocol-approved changes and appropriate statistical oversight; qualitative sample planning follows different principles.",
+      "تحتاج الدراسة الجارية إلى تعديلات معتمدة على البروتوكول وإشراف إحصائي مناسب؛ ويتبع تخطيط العينات النوعية مبادئ مختلفة."
+    ]
+  },
+  {
+    "id": "nf-3016",
+    "number": 3016,
+    "title": "Question 3016",
+    "topic": "medical",
+    "question": [
+      "An adult develops bilateral intensely itchy, watery eyes during pollen season, without eye pain, photophobia or visual changes. Which cause is most consistent with these findings?",
+      [
+        "Allergic conjunctivitis",
+        "Acute angle-closure glaucoma",
+        "Corneal ulcer",
+        "Retinal detachment"
+      ],
+      0,
+      "Bilateral itching, watering and seasonal allergen exposure favor allergic conjunctivitis."
+    ],
+    "keyIdea": "Allergic conjunctivitis often features prominent itching and watery discharge after allergen exposure.",
+    "keyIdeaAr": "غالباً ما يتميز التهاب الملتحمة التحسسي بحكة واضحة وإفراز مائي بعد التعرض لمسببات الحساسية.",
+    "rationales": [
+      "Bilateral itching, watering and seasonal allergen exposure favor allergic conjunctivitis.",
+      "Angle closure typically causes more severe symptoms such as pain and blurred vision.",
+      "Corneal ulcers can cause pain, photophobia and vision changes.",
+      "Retinal detachment often causes flashes, floaters or a visual-field defect rather than itchy watery eyes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1514 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "National Eye Institute: Pink eye",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/pink-eye"
+      }
+    ],
+    "reference": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/pink-eye",
+    "answerDistinction": [
+      "Pain, photophobia or reduced vision warrants urgent eye assessment. A steroid prescription alone does not establish the diagnosis; ocular steroids require appropriate professional supervision.",
+      "يستدعي الألم أو رهاب الضوء أو ضعف الرؤية تقييماً عاجلاً للعين. ولا تثبت وصفة الستيرويد التشخيص وحدها؛ وتتطلب الستيرويدات العينية إشرافاً متخصصاً مناسباً."
+    ]
+  },
+  {
+    "id": "nf-3017",
+    "number": 3017,
+    "title": "Question 3017",
+    "topic": "medical",
+    "question": [
+      "A clinician plans to destroy an appropriate abnormal tissue lesion using extreme cold. What is this procedure called?",
+      [
+        "Electrocardiography",
+        "Cryosurgery",
+        "Radiography",
+        "Hemodialysis"
+      ],
+      1,
+      "Cryosurgery destroys selected tissue by freezing."
+    ],
+    "keyIdea": "Cryosurgery uses controlled freezing to destroy selected abnormal tissue.",
+    "keyIdeaAr": "تستخدم الجراحة بالتبريد التجميد المضبوط لإتلاف أنسجة غير طبيعية محددة.",
+    "rationales": [
+      "Electrocardiography records cardiac electrical activity.",
+      "Cryosurgery destroys selected tissue by freezing.",
+      "Radiography uses imaging rather than freezing tissue.",
+      "Hemodialysis removes solutes and fluid from blood."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1515 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NCI: Cryosurgery",
+        "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cryosurgery"
+      }
+    ],
+    "reference": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cryosurgery",
+    "answerDistinction": [
+      "Heat-based tissue destruction is a different technique; the choice of procedure depends on the lesion and clinical indication.",
+      "يُعد إتلاف الأنسجة بالحرارة تقنية مختلفة؛ ويعتمد اختيار الإجراء على نوع الآفة والاستطباب السريري."
+    ]
+  },
+  {
+    "id": "nf-3018",
+    "number": 3018,
+    "title": "Question 3018",
+    "topic": "assessment",
+    "question": [
+      "An adult has a visible white opacity on the cornea. Which ophthalmic examination provides a magnified stereoscopic view of the cornea and anterior chamber?",
+      [
+        "Pure-tone audiometry",
+        "Spirometry",
+        "Slit-lamp examination",
+        "Electroencephalography"
+      ],
+      2,
+      "A slit lamp enables detailed examination of anterior eye structures."
+    ],
+    "keyIdea": "Slit-lamp biomicroscopy permits detailed assessment of structures such as the conjunctiva, cornea, anterior chamber, iris and lens.",
+    "keyIdeaAr": "يتيح الفحص بالمصباح الشقي تقييماً مفصلاً لبنى مثل الملتحمة والقرنية والحجرة الأمامية والقزحية والعدسة.",
+    "rationales": [
+      "Audiometry assesses hearing.",
+      "Spirometry assesses pulmonary function.",
+      "A slit lamp enables detailed examination of anterior eye structures.",
+      "Electroencephalography assesses brain electrical activity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1519 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Evaluation of the ophthalmologic patient",
+        "url": "https://www.merckmanuals.com/professional/eye-disorders/approach-to-the-ophthalmologic-patient/evaluation-of-the-ophthalmologic-patient"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/eye-disorders/approach-to-the-ophthalmologic-patient/evaluation-of-the-ophthalmologic-patient",
+    "answerDistinction": [
+      "An opacity behind the pupil or an abnormal red reflex requires appropriate further ophthalmic evaluation. Pain, photophobia or vision loss increases urgency.",
+      "تحتاج العتامة خلف الحدقة أو خلل المنعكس الأحمر إلى تقييم عيني إضافي مناسب. ويزيد الألم أو رهاب الضوء أو فقدان الرؤية من درجة الاستعجال."
+    ]
+  },
+  {
+    "id": "nf-3019",
+    "number": 3019,
+    "title": "Question 3019",
+    "topic": "leadership",
+    "question": [
+      "A nurse researcher wants an outcome instrument that can detect meaningful changes in a patient's functional status between baseline and follow-up. Which measurement property is being assessed?",
+      [
+        "Diagnostic specificity",
+        "Inter-rater reliability alone",
+        "Face validity alone",
+        "Responsiveness (sensitivity to change)"
+      ],
+      3,
+      "Responsiveness is the ability to detect changes over time in the measured construct."
+    ],
+    "keyIdea": "Responsiveness evaluates an instrument's ability to capture change in the construct being measured over time.",
+    "keyIdeaAr": "تقيّم الاستجابة للتغير قدرة أداة القياس على رصد تغير المفهوم المقاس بمرور الزمن.",
+    "rationales": [
+      "Diagnostic specificity is the ability to correctly classify people without the target condition.",
+      "Inter-rater reliability concerns consistency between assessors.",
+      "Face validity concerns whether an instrument appears appropriate for the construct.",
+      "Responsiveness is the ability to detect changes over time in the measured construct."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1522 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NCBI Bookshelf: Measurement of the core outcome set (COSMIN taxonomy)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK616589/?report=reader"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK616589/?report=reader",
+    "answerDistinction": [
+      "Diagnostic sensitivity refers to detecting people with a condition; distinguishing between individuals at one time is not the same as responsiveness to change over time.",
+      "تشير الحساسية التشخيصية إلى كشف المصابين بحالة معينة؛ والتمييز بين الأفراد في وقت واحد ليس هو الاستجابة للتغير بمرور الزمن."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
