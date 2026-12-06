@@ -33939,6 +33939,400 @@ const items=[
       "A drainable skin abscess may primarily need incision and drainage, whereas bacteremia or another invasive infection requires urgent specialist-directed systemic therapy.",
       "قد يحتاج خراج الجلد القابل للتصريف أساساً إلى الشق والتصريف، بينما تستلزم تجرثم الدم أو عدوى غازية أخرى علاجاً جهازياً عاجلاً بتوجيه اختصاصي."
     ]
+  },
+  {
+    "id": "nf-2965",
+    "number": 2965,
+    "title": "Question 2965",
+    "topic": "maternity",
+    "question": [
+      "A patient at 9 weeks has light vaginal bleeding. Ultrasound confirms a viable intrauterine pregnancy and the obstetric team diagnoses threatened miscarriage. She asks whether strict bed rest will prevent miscarriage. What should the nurse explain?",
+      [
+        "Strict bed rest reliably prevents miscarriage",
+        "Bed rest is not proven to prevent miscarriage; follow the individualized plan and seek reassessment for worsening symptoms",
+        "Exercise intensely to stop the bleeding",
+        "No follow-up is necessary even if bleeding worsens"
+      ],
+      1,
+      "Individualized follow-up and safety-net advice are appropriate."
+    ],
+    "keyIdea": "Threatened miscarriage is not an indication for routine strict bed rest. Follow the assessment and treatment plan and provide clear return precautions.",
+    "keyIdeaAr": "التهديد بالإجهاض ليس استطباباً للراحة السريرية الصارمة الروتينية. اتبع خطة التقييم والعلاج ووضح علامات تستدعي العودة للرعاية.",
+    "rationales": [
+      "Routine bed rest has not been shown to prevent early pregnancy loss.",
+      "Individualized follow-up and safety-net advice are appropriate.",
+      "Intense exercise is not a treatment for bleeding.",
+      "Worsening symptoms require reassessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1013 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACOG: Early Pregnancy Loss",
+        "url": "https://doi.org/10.1097/aog.0000000000002899"
+      },
+      {
+        "label": "NICE NG126",
+        "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage"
+      }
+    ],
+    "reference": "https://doi.org/10.1097/aog.0000000000002899",
+    "answerDistinction": [
+      "Severe pain, heavy bleeding, syncope or instability requires urgent assessment. If intrauterine location is unconfirmed, ectopic pregnancy must be considered. Under NICE, progesterone is offered to eligible patients with bleeding, previous miscarriage and ultrasound-confirmed intrauterine pregnancy.",
+      "يستلزم الألم الشديد أو النزف الغزير أو الإغماء أو عدم الاستقرار تقييماً عاجلاً. إذا لم يتأكد موقع الحمل داخل الرحم فيجب النظر في الحمل خارج الرحم. توصي NICE بالبروجستيرون لمن تستوفي شروط النزف والإجهاض السابق والحمل داخل الرحم المؤكد بالتصوير."
+    ]
+  },
+  {
+    "id": "nf-2966",
+    "number": 2966,
+    "title": "Question 2966",
+    "topic": "maternity",
+    "question": [
+      "At the 20-week scan, an asymptomatic patient is told her placenta is low lying. Which follow-up advice is appropriate under RCOG guidance?",
+      [
+        "Strict bed rest will move the placenta away from the cervix",
+        "A low-lying placenta always persists until birth",
+        "Attend the planned follow-up ultrasound around 32 weeks and contact the hospital promptly for bleeding, contractions or pain",
+        "Digital vaginal examinations at home can monitor placental location"
+      ],
+      2,
+      "Follow-up imaging and clear emergency precautions guide care."
+    ],
+    "keyIdea": "Follow-up ultrasound assesses placental location as pregnancy advances; bed rest does not prevent placenta previa.",
+    "keyIdeaAr": "يقيّم التصوير بالموجات فوق الصوتية موضع المشيمة مع تقدم الحمل؛ ولا تمنع الراحة السريرية المشيمة المنزاحة.",
+    "rationales": [
+      "Bed rest does not reposition the placenta.",
+      "Many low-lying placentas identified midpregnancy do not remain low lying.",
+      "Follow-up imaging and clear emergency precautions guide care.",
+      "Digital vaginal examination is unsafe when placenta previa is suspected."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1037 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCOG Green-top guideline 27a (2026)",
+        "url": "https://doi.org/10.1111/1471-0528.70239"
+      },
+      {
+        "label": "RCOG patient information",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/placenta-praevia-placenta-accreta-and-vasa-praevia/"
+      }
+    ],
+    "reference": "https://doi.org/10.1111/1471-0528.70239",
+    "answerDistinction": [
+      "Persistent low-lying placenta at follow-up changes delivery planning. Symptomatic patients require individualized urgent obstetric assessment and may need admission.",
+      "يغير استمرار انخفاض موضع المشيمة في المتابعة خطة الولادة. تحتاج المريضة ذات الأعراض إلى تقييم توليدي عاجل وفردي وقد تحتاج إلى الإدخال."
+    ]
+  },
+  {
+    "id": "nf-2967",
+    "number": 2967,
+    "title": "Question 2967",
+    "topic": "maternity",
+    "question": [
+      "A patient with preeclampsia without severe features has an individualized obstetric monitoring plan. Which teaching should the nurse prioritize?",
+      [
+        "Strict bed rest and salt elimination are sufficient treatment",
+        "Stop follow-up once the patient feels well",
+        "Increase salt intake to prevent seizures",
+        "Attend scheduled maternal and fetal assessments and promptly report severe headache, visual changes, or epigastric pain"
+      ],
+      3,
+      "Monitoring and prompt reporting of warning signs are essential."
+    ],
+    "keyIdea": "Preeclampsia requires maternal and fetal surveillance and appropriate treatment rather than strict bed rest or salt restriction alone.",
+    "keyIdeaAr": "يتطلب مقدمات الارتعاج مراقبة الأم والجنين والعلاج المناسب بدلاً من الراحة السريرية الصارمة أو تقييد الملح وحده.",
+    "rationales": [
+      "Diet and bed rest do not replace assessment or indicated treatment.",
+      "Preeclampsia can worsen even when symptoms are absent.",
+      "Salt loading does not prevent eclampsia.",
+      "Monitoring and prompt reporting of warning signs are essential."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1051 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG133",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+      },
+      {
+        "label": "WHO hypertension in pregnancy recommendations",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK140555/"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+    "answerDistinction": [
+      "Severe hypertension, neurological symptoms or upper abdominal pain may indicate deterioration requiring urgent assessment. Antihypertensives, magnesium sulfate and delivery decisions depend on clinical indications.",
+      "قد يدل ارتفاع الضغط الشديد أو الأعراض العصبية أو ألم أعلى البطن على تدهور يستلزم تقييماً عاجلاً. تعتمد خافضات الضغط وكبريتات المغنيسيوم وقرارات الولادة على الاستطبابات."
+    ]
+  },
+  {
+    "id": "nf-2968",
+    "number": 2968,
+    "title": "Question 2968",
+    "topic": "maternity",
+    "question": [
+      "A low-risk patient in spontaneous labor asks if a routine cleansing enema is necessary to shorten labor. What should the nurse explain?",
+      [
+        "Every patient must receive an enema before birth",
+        "Routine enemas have not been shown to shorten labor or provide clinical benefit and are not recommended for this purpose",
+        "An enema prevents every maternal infection",
+        "An enema replaces assessment of labor progress"
+      ],
+      1,
+      "WHO guidance does not support routine enemas to reduce labor augmentation."
+    ],
+    "keyIdea": "Routine enema administration is not recommended as an intervention to improve labor progress.",
+    "keyIdeaAr": "لا يوصى بإعطاء الحقنة الشرجية بصورة روتينية لتحسين تقدم المخاض.",
+    "rationales": [
+      "Routine administration is not recommended.",
+      "WHO guidance does not support routine enemas to reduce labor augmentation.",
+      "Enemas do not prevent all maternal infections.",
+      "Labor still requires appropriate assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1126 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO intrapartum care recommendations",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK615641/table/part1.tab52/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK615641/table/part1.tab52/",
+    "answerDistinction": [
+      "A separate bowel-related clinical indication is different from routine use in labor and requires individualized assessment.",
+      "يختلف الاستطباب السريري المتعلق بالأمعاء عن الاستخدام الروتيني في المخاض ويتطلب تقييماً فردياً."
+    ]
+  },
+  {
+    "id": "nf-2969",
+    "number": 2969,
+    "title": "Question 2969",
+    "topic": "pharmacology",
+    "question": [
+      "While checking a dispensed medication before administration, the nurse finds the prepared concentration differs from the verified prescription. The patient has not received the drug. What should the nurse do?",
+      [
+        "Administer it because pharmacy supplied it",
+        "Adjust the concentration without authorization",
+        "Withhold the discrepant preparation, contact pharmacy to clarify and obtain the correct medication, and follow reporting policy",
+        "Document it as administered while waiting for a replacement"
+      ],
+      2,
+      "Resolve the discrepancy before administration and report according to policy."
+    ],
+    "keyIdea": "Intercept a medication discrepancy before it reaches the patient; verify with pharmacy and the prescriber as needed.",
+    "keyIdeaAr": "اعترض التباين الدوائي قبل وصوله إلى المريض؛ وتحقق مع الصيدلية والواصف حسب الحاجة.",
+    "rationales": [
+      "A pharmacy label does not remove the nurse's verification responsibility.",
+      "Unauthorized adjustment may create further errors.",
+      "Resolve the discrepancy before administration and report according to policy.",
+      "Documentation must reflect actual administration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1144 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CBAHI medication safety standards (consultation text)",
+        "url": "https://istitlaa.scbc.gov.sa/en/health/cbahi/Seasonal/Pages/default.aspx"
+      }
+    ],
+    "reference": "https://istitlaa.scbc.gov.sa/en/health/cbahi/Seasonal/Pages/default.aspx",
+    "answerDistinction": [
+      "If the wrong medication was already administered, immediate patient assessment, clinical escalation and reporting are required. If only the brand name differs, confirm active ingredient, strength, formulation and substitution authorization before use.",
+      "إذا أُعطي الدواء الخاطئ بالفعل فيلزم تقييم المريض فوراً والتصعيد والإبلاغ. وإذا اختلف الاسم التجاري فقط فتحقق من المادة الفعالة والتركيز والشكل الصيدلاني والسماح بالاستبدال قبل الاستخدام."
+    ]
+  },
+  {
+    "id": "nf-2970",
+    "number": 2970,
+    "title": "Question 2970",
+    "topic": "pharmacology",
+    "question": [
+      "A time-sensitive prescribed medication is unavailable in ward stock. What is the nurse's safest response?",
+      [
+        "Obtain a similar-looking medication from another patient",
+        "Omit the dose without documentation",
+        "Substitute any drug in the same class independently",
+        "Contact pharmacy promptly for the approved supply pathway and inform the prescriber if delay or an alternative is needed"
+      ],
+      3,
+      "Coordinate supply or a prescribed alternative and document the action."
+    ],
+    "keyIdea": "Medication shortages require timely pharmacy and prescriber coordination, not unauthorized substitutions or silent omissions.",
+    "keyIdeaAr": "يتطلب نقص الأدوية تنسيقاً سريعاً مع الصيدلية والواصف، لا الاستبدال غير المصرح به أو إغفال الجرعات دون توثيق.",
+    "rationales": [
+      "Another patient's medicine is not an authorized supply source.",
+      "Unexplained omission can harm the patient.",
+      "Substitution requires authorized verification.",
+      "Coordinate supply or a prescribed alternative and document the action."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1156 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "FDA: Pharmacists help you use medicines safely",
+        "url": "https://www.fda.gov/consumers/consumer-updates/fda-pharmacists-help-you-use-medicines-safely"
+      },
+      {
+        "label": "CBAHI medication verification standards (consultation text)",
+        "url": "https://istitlaa.scbc.gov.sa/en/health/cbahi/Seasonal/Pages/default.aspx"
+      }
+    ],
+    "reference": "https://www.fda.gov/consumers/consumer-updates/fda-pharmacists-help-you-use-medicines-safely",
+    "answerDistinction": [
+      "An emergency stock process may be used if authorized by policy. Urgency and the harm of delayed treatment determine how quickly to escalate.",
+      "يمكن استخدام مسار مخزون الطوارئ إذا سمحت السياسة بذلك. تحدد درجة الاستعجال وضرر تأخير العلاج سرعة التصعيد."
+    ]
+  },
+  {
+    "id": "nf-2971",
+    "number": 2971,
+    "title": "Question 2971",
+    "topic": "pharmacology",
+    "question": [
+      "A handwritten medication order contains the abbreviation HS, and the intended administration time is unclear. What is the safest nursing action?",
+      [
+        "Assume it means half-strength",
+        "Clarify the order and request an unambiguous instruction such as 'at bedtime' if that is intended",
+        "Assume it always means at bedtime without verification",
+        "Give the medication twice daily instead"
+      ],
+      1,
+      "Clarification and plain-language timing reduce medication errors."
+    ],
+    "keyIdea": "HS can be confused with half-strength or bedtime; use explicit wording and clarify ambiguous orders.",
+    "keyIdeaAr": "قد يلتبس الاختصار HS بين نصف التركيز ووقت النوم؛ استخدم صياغة صريحة ووضح الأوامر الملتبسة.",
+    "rationales": [
+      "HS is ambiguous and must not be interpreted by assumption.",
+      "Clarification and plain-language timing reduce medication errors.",
+      "The abbreviation can be misinterpreted.",
+      "Twice-daily administration is a different schedule."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1165 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ PSNet: ISMP error-prone abbreviations",
+        "url": "https://psnet.ahrq.gov/issue/ismp-list-error-prone-abbreviations-symbols-and-dose-designations"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/issue/ismp-list-error-prone-abbreviations-symbols-and-dose-designations",
+    "answerDistinction": [
+      "If a verified order already explicitly states bedtime, administer according to that order and the patient's safety assessment. Do not infer timing from an unsafe abbreviation.",
+      "إذا نص الأمر المتحقق منه صراحةً على وقت النوم فأعط الدواء وفق الأمر وتقييم سلامة المريض. لا تستنتج التوقيت من اختصار غير آمن."
+    ]
+  },
+  {
+    "id": "nf-2972",
+    "number": 2972,
+    "title": "Question 2972",
+    "topic": "emergency",
+    "question": [
+      "During an IV antibiotic infusion, a patient suddenly develops wheezing, breathing difficulty and hypotension. What should the nurse do immediately?",
+      [
+        "Slow the infusion and observe for an hour",
+        "Finish the infusion before calling for help",
+        "Stop the suspected triggering infusion, activate emergency assistance and initiate the anaphylaxis response including prompt IM adrenaline according to protocol",
+        "Give an oral antihistamine alone and wait"
+      ],
+      2,
+      "Remove the trigger if feasible, assess ABCs and give first-line IM adrenaline promptly under the emergency protocol."
+    ],
+    "keyIdea": "Sudden airway, breathing or circulatory compromise during an infusion suggests anaphylaxis. Stop the trigger and start emergency treatment without delay.",
+    "keyIdeaAr": "يشير التدهور المفاجئ في المجرى الهوائي أو التنفس أو الدورة الدموية أثناء التسريب إلى التأق. أوقف المسبب وابدأ العلاج الطارئ دون تأخير.",
+    "rationales": [
+      "Continuing exposure may worsen anaphylaxis.",
+      "Do not delay emergency assessment or treatment.",
+      "Remove the trigger if feasible, assess ABCs and give first-line IM adrenaline promptly under the emergency protocol.",
+      "Antihistamines do not replace adrenaline for airway, breathing or circulatory compromise."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1171 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Resuscitation Council UK 2025: Special circumstances",
+        "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines"
+      }
+    ],
+    "reference": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines",
+    "answerDistinction": [
+      "Isolated mild itching without airway, breathing or circulatory compromise still warrants assessment but is not automatically anaphylaxis. Skin signs may be absent in severe anaphylaxis.",
+      "تستدعي الحكة الخفيفة المعزولة دون اضطراب المجرى الهوائي أو التنفس أو الدورة الدموية تقييماً لكنها ليست تأقاً تلقائياً. وقد تغيب العلامات الجلدية في التأق الشديد."
+    ]
+  },
+  {
+    "id": "nf-2973",
+    "number": 2973,
+    "title": "Question 2973",
+    "topic": "pharmacology",
+    "question": [
+      "After administering prescribed eye drops to a cooperative adult, which technique can reduce drainage into the nose and systemic absorption?",
+      [
+        "Ask the patient to rub the eye vigorously",
+        "Press directly on the eyeball",
+        "Keep the eye wide open and blink repeatedly",
+        "Gently close the eyelid and apply light pressure to the inner corner of the eye over the tear duct"
+      ],
+      3,
+      "Nasolacrimal occlusion reduces drainage and systemic exposure."
+    ],
+    "keyIdea": "Gentle punctal occlusion after instilling eye drops helps limit nasolacrimal drainage.",
+    "keyIdeaAr": "يساعد الضغط اللطيف على النقطة الدمعية بعد وضع قطرة العين في الحد من التصريف عبر القناة الأنفية الدمعية.",
+    "rationales": [
+      "Rubbing can irritate or injure the eye.",
+      "Pressure is applied near the tear duct, not on the globe.",
+      "Repeated blinking may promote drainage.",
+      "Nasolacrimal occlusion reduces drainage and systemic exposure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1172 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Moorfields Eye Hospital: Eye drop technique",
+        "url": "https://www.moorfields.nhs.uk/for-patients/information-hub/how-to-use-your-eye-drops"
+      },
+      {
+        "label": "Kent and Medway formulary",
+        "url": "https://kentandmedwayformulary.nhs.uk/therapeutic-sections/eye/"
+      }
+    ],
+    "reference": "https://www.moorfields.nhs.uk/for-patients/information-hub/how-to-use-your-eye-drops",
+    "answerDistinction": [
+      "Follow medication-specific instructions for duration and spacing. After eye surgery, avoid pressure on the globe or surgical wound and follow the ophthalmology plan.",
+      "اتبع تعليمات الدواء الخاصة بالمدة والفاصل الزمني. بعد جراحة العين تجنب الضغط على مقلة العين أو الجرح واتبع خطة اختصاصي العيون."
+    ]
+  },
+  {
+    "id": "nf-2974",
+    "number": 2974,
+    "title": "Question 2974",
+    "topic": "pharmacology",
+    "question": [
+      "A patient starting simvastatin asks whether grapefruit juice is safe with this medication. Which teaching is correct?",
+      [
+        "Avoid grapefruit juice because it can increase simvastatin exposure and the risk of muscle injury",
+        "Drink grapefruit juice to prevent statin adverse effects",
+        "Grapefruit interacts identically with every medicine",
+        "Stop all prescribed medicines whenever grapefruit is consumed"
+      ],
+      0,
+      "Grapefruit can increase exposure to simvastatin and the risk of myopathy."
+    ],
+    "keyIdea": "Grapefruit can inhibit intestinal drug metabolism and increase exposure to certain medicines, including simvastatin.",
+    "keyIdeaAr": "قد يثبط الجريب فروت استقلاب بعض الأدوية في الأمعاء ويزيد التعرض لها، ومنها السيمفاستاتين.",
+    "rationales": [
+      "Grapefruit can increase exposure to simvastatin and the risk of myopathy.",
+      "It can increase rather than prevent certain adverse effects.",
+      "Grapefruit interactions are drug specific.",
+      "Medication changes require clinical review."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1183 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "FDA grapefruit interactions",
+        "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      },
+      {
+        "label": "DailyMed simvastatin label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6d5fb21-a1a8-53e5-80d9-dde0eede5ef5"
+      }
+    ],
+    "reference": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+    "answerDistinction": [
+      "Do not generalize this interaction to all statins or drugs. Check the specific product information; report unexplained muscle pain, weakness or dark urine promptly.",
+      "لا تعمم هذا التداخل على جميع أدوية الستاتين أو الأدوية الأخرى. تحقق من معلومات المستحضر المحدد وأبلغ سريعاً عن ألم عضلي أو ضعف أو بول داكن غير مفسر."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
