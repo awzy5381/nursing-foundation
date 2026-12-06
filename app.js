@@ -359,6 +359,7 @@ function toggleFlag(id){if(state.flagged.includes(id))state.flagged=state.flagge
 function reportPanel(item){const box=add(el('section',undefined,'question-report'),el('h3','Report a question'),el('p','Choose the issue to open an email to support. Add details and send it from your email app. Do not include patient information.','meta'));for(const reason of ['Incorrect answer or explanation','Missing or unclear information','Reference or citation problem','Other issue']){const link=el('a',reason,'report-option');link.href='mailto:iculearningplatform@gmail.com?subject='+encodeURIComponent('Nursing Foundation — question '+item.id)+'&body='+encodeURIComponent('Question ID: '+item.id+'\nIssue: '+reason+'\n\nDetails: ');box.append(link);}return box;}
 // The first six source files have abbreviated titles in the original bank entries.
 const snleOriginalSourceFiles=[
+ "snle_remaining_questions.csv",
  'بدون الأجوبة RN. ZAHRA ACTIVITIES.pdf','شرح المذكرات بدون الأجوبة.pdf',
  'EKG Interpretation Cheat sheet .pdf','بدون الأجوبة EMS 1.pdf',
  'بدون الأجوبة EMS 2.pdf','تجميعات سعيد بدون الأجوبة.pdf'
