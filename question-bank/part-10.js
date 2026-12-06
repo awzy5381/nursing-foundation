@@ -3723,31 +3723,31 @@
       "title": "Question 1804",
       "topic": "pharmacology",
       "question": [
-        "A woman with bipolar disorder is taking carbamazepine. Which effect of this drug should the nurse be aware of?",
+        "A patient taking carbamazepine for bipolar disorder has a positive home pregnancy test. Which response by the nurse is most appropriate?",
         [
-          "False-positive pregnancy test",
-          "Sexual dysfunction",
-          "Weight gain",
-          "Hypertension"
+          "Arrange prompt pregnancy confirmation and prescriber review; do not assume a false positive",
+          "Dismiss the result as an expected effect of carbamazepine",
+          "Tell the patient to abruptly stop all medication",
+          "Reassure that hormonal contraception is always fully effective with carbamazepine"
         ],
         0,
-        "Carbamazepine is listed in drug references as a cause of false-positive pregnancy test results, so a positive result needs confirmation (and it also lowers the effect of hormonal contraceptives)."
+        "Confirm pregnancy and arrange prompt medication review because carbamazepine poses fetal risks and can reduce hormonal contraceptive effectiveness."
       ],
-      "keyIdea": "Carbamazepine can cause false-positive pregnancy tests, lowers sodium, and reduces the effect of hormonal contraceptives, so pregnancy status needs careful confirmation.",
+      "keyIdea": "Do not dismiss a positive pregnancy test as a medication artifact. Carbamazepine can interact with hormonal contraception and pregnancy warrants individualized prescriber review.",
       "rationales": [
-        "Carbamazepine is listed in drug references as a cause of false-positive pregnancy test results, so a positive result needs confirmation (and it also lowers the effect of hormonal contraceptives).",
-        "Sexual dysfunction is a recognised effect of some antiepileptics and mood stabilizers, but it is not the characteristic carbamazepine-specific effect this item tests.",
-        "Weight gain is more typical of lithium, valproate and several antipsychotics than of carbamazepine.",
-        "Carbamazepine does not typically cause hypertension; its notable monitoring concerns are blood counts, liver function and low sodium."
+        "Pregnancy confirmation and prompt review support informed, safe treatment decisions.",
+        "Do not assume that a positive result is false because of carbamazepine.",
+        "Abrupt unsupervised medication cessation can be harmful.",
+        "Carbamazepine can reduce the effectiveness of some hormonal contraceptives."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 117",
       "clinicalReferences": [
         {
-          "label": "MedlinePlus: Carbamazepine",
-          "url": "https://medlineplus.gov/druginfo/meds/a682237.html"
+          "label": "DailyMed: Carbamazepine prescribing information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c72a0668-7cd7-46a8-86d1-d3c17c4b900f"
         }
       ],
-      "reference": "https://medlineplus.gov/druginfo/meds/a682237.html"
+      "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c72a0668-7cd7-46a8-86d1-d3c17c4b900f"
     },
     {
       "id": "nf-1805",
