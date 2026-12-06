@@ -10,7 +10,7 @@ const root=__dirname;
 const arabicOnly=process.env.NURSING_ARABIC_ONLY==='1';
 const reviewRoot=arabicOnly?root:path.join(root,'review-dist');
 const media=JSON.parse(fs.readFileSync(path.join(root,'app.js'),'utf8').match(/const educationalMedia=(\{[^\n]*\});/)[1]);
-const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js','/curriculum.js','/question-ideas-ar/anatomy.js','/question-ideas-ar/part-01.js','/question-ideas-ar/part-02.js','/question-ideas-ar/part-03.js','/question-ideas-ar/part-04.js','/question-ideas-ar/part-05.js','/question-ideas-ar/part-06.js','/question-ideas-ar/part-07.js','/question-ideas-ar/part-08.js','/question-ideas-ar/part-09.js','/question-ideas-ar/part-10.js','/question-ideas-ar/part-11.js','/question-ideas-ar/part-12.js','/question-ideas-ar/part-13.js','/question-ideas-ar/part-14.js','/question-ideas-ar/part-15.js','/question-ideas-ar/part-16.js','/question-ideas-ar/original-lessons-01.js','/question-ideas-ar/original-lessons-02.js','/question-ideas-ar/original-bank-cases.js','/question-ideas-ar/original-revisions.js',...Array.from({length:9},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
+const allowed=new Set(['/','/index.html','/style.css','/content.js','/app.js','/i18n.js','/lessons-ar.js','/curriculum.js','/question-ideas-ar/anatomy.js','/question-ideas-ar/part-01.js','/question-ideas-ar/part-02.js','/question-ideas-ar/part-03.js','/question-ideas-ar/part-04.js','/question-ideas-ar/part-05.js','/question-ideas-ar/part-06.js','/question-ideas-ar/part-07.js','/question-ideas-ar/part-08.js','/question-ideas-ar/part-09.js','/question-ideas-ar/part-10.js','/question-ideas-ar/part-11.js','/question-ideas-ar/part-12.js','/question-ideas-ar/part-13.js','/question-ideas-ar/part-14.js','/question-ideas-ar/part-15.js','/question-ideas-ar/part-16.js','/question-ideas-ar/part-17.js','/question-ideas-ar/original-lessons-01.js','/question-ideas-ar/original-lessons-02.js','/question-ideas-ar/original-bank-cases.js','/question-ideas-ar/original-revisions.js',...Array.from({length:10},(_,i)=>'/question-bank/part-'+(i+1)+'.js'),...Object.values(media).map(item=>'/'+item.local)]);
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg'};
 if(!arabicOnly)for(const item of Object.values(media))assert.ok(fs.existsSync(path.join(reviewRoot,item.local)),'Run node build-review.js before browser testing: missing '+item.local);
 const server=http.createServer((req,res)=>{
@@ -80,7 +80,7 @@ async function testView(browser,engine,viewport,base){
   await sourceDisclosure.click();
   const listedSourceFiles=await page.locator('.snle-source-files li').allTextContents();
   eq(new Set(listedSourceFiles).size,listedSourceFiles.length,'distinct source filenames');
-  const namedSourceFiles=new Set([...require('./question-bank/part-8.js'),...require('./question-bank/part-9.js')]
+  const namedSourceFiles=new Set([...require('./question-bank/part-8.js'),...require('./question-bank/part-9.js'),...require('./question-bank/part-10.js')]
    .flatMap(q=>q.pdfSource.split(';').map(source=>source.trim().match(/^(.+?\.(?:pdf|docx))(?=,|$)/i)?.[1])).filter(Boolean));
   eq(listedSourceFiles.length,namedSourceFiles.size+6,'all cited files and six original files are listed');
   for(const source of namedSourceFiles)assert.ok(listedSourceFiles.includes(source),'missing disclaimer filename: '+source);
@@ -95,9 +95,9 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('#snle-mode input:checked').getAttribute('value'),'unanswered','unanswered-only default');
   await page.locator('#snle-topic').selectOption('pediatric');
   await page.locator('#snle-count').fill('200');
-  assert.ok((await page.locator('.snle-availability').textContent()).includes('134 in this session'),'topic caps session to available questions');checks++;
+  assert.ok((await page.locator('.snle-availability').textContent()).includes('157 in this session'),'topic caps session to available questions');checks++;
   await page.locator('#snle-topic').selectOption('all');
-  await visible(page.getByText('1687 matching questions available · 200 in this session',{exact:true}),'200-question session available');
+  await visible(page.getByText('1869 matching questions available · 200 in this session',{exact:true}),'200-question session available');
   await page.locator('#snle-count').fill('25');
 
 
@@ -191,7 +191,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Exit practice');
   // Arabic question-bank regression: Arabic digits, untouched stem/options and translated general idea.
   await page.locator('#language-switch').click();
-  const arabicImported=require('./question-bank/part-9.js').at(-1);
+  const arabicImported=require('./question-bank/part-10.js').at(-1);
   await page.getByRole('searchbox',{name:'البحث في بنك أسئلة التمريض'}).fill(arabicImported.number.toLocaleString('ar-SA',{useGrouping:false}));
   await click(page,'بحث');
   page.once('dialog',dialog=>dialog.dismiss());
@@ -209,7 +209,7 @@ async function testView(browser,engine,viewport,base){
   const arabicChoices=await page.locator('.answer').allTextContents();
   eq(JSON.stringify(arabicChoices.slice().sort()),JSON.stringify(arabicImported.question[1].slice().sort()),'Arabic mode answer choices unchanged');
   await click(page,arabicImported.question[1][arabicImported.question[2]]);
-  await visible(page.getByText(require('./question-ideas-ar/part-16.js')[arabicImported.id],{exact:true}),'Arabic bank explanation');
+  await visible(page.getByText(require('./question-ideas-ar/part-17.js')[arabicImported.id],{exact:true}),'Arabic bank explanation');
   await layout(page,tag+' Arabic bank feedback');
   await click(page,'إنهاء التدريب');
   await page.reload({waitUntil:'load'});
