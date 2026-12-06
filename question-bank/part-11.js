@@ -28130,6 +28130,339 @@ const items=[
       "In established first-stage low-risk labor, NICE specifies at least every 15 minutes; when continuous CTG is indicated, use that approach instead.",
       "في المرحلة الأولى المستقرة منخفضة الخطورة تحدد NICE الإصغاء كل 15 دقيقة على الأقل؛ وعند استطباب التخطيط المستمر لقلب الجنين يُستخدم بدلاً من ذلك."
     ]
+  },
+  {
+    "id": "nf-2808",
+    "number": 2808,
+    "title": "Question 2808",
+    "topic": "pharmacology",
+    "question": [
+      "A patient taking phenelzine asks which food to avoid because of tyramine-related hypertensive crisis. Which choice is most appropriate?",
+      [
+        "Fresh apple",
+        "Aged cheddar cheese",
+        "Plain cooked rice",
+        "Fresh cucumber"
+      ],
+      1,
+      "Aged cheese may contain substantial tyramine."
+    ],
+    "keyIdea": "Nonselective MAO inhibitors can interact with high-tyramine foods and precipitate severe hypertension.",
+    "keyIdeaAr": "قد تتفاعل مثبطات أكسيداز أحادي الأمين غير الانتقائية مع الأطعمة الغنية بالتيرامين وتسبب ارتفاع ضغط شديداً.",
+    "rationales": [
+      "Fresh fruit is generally low in tyramine.",
+      "Aged cheese may contain substantial tyramine.",
+      "Plain rice is not a typical high-tyramine food.",
+      "Fresh cucumber is not a typical high-tyramine food."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1139 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed: Phenelzine prescribing information",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=513a41d0-37d4-4355-8a6d-a2c643bce6fa"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=513a41d0-37d4-4355-8a6d-a2c643bce6fa",
+    "answerDistinction": [
+      "Severe headache, palpitations or chest pain after a suspected interaction requires urgent assessment; follow the specific medication's dietary guidance rather than assuming all dried fruit is prohibited.",
+      "يستلزم الصداع الشديد أو الخفقان أو ألم الصدر بعد تفاعل محتمل تقييماً عاجلاً؛ واتبع تعليمات الدواء المحدد بدلاً من افتراض منع جميع الفواكه المجففة."
+    ]
+  },
+  {
+    "id": "nf-2809",
+    "number": 2809,
+    "title": "Question 2809",
+    "topic": "pharmacology",
+    "question": [
+      "Which medication distribution system can improve access control and tracking when integrated with pharmacy-verified orders?",
+      [
+        "An unlocked communal medication drawer",
+        "A shared handwritten password list",
+        "A profiled automated dispensing cabinet",
+        "Unlabeled bedside stock"
+      ],
+      2,
+      "A profiled cabinet links access to patient orders and tracks transactions."
+    ],
+    "keyIdea": "Automated dispensing cabinets support medication safety when appropriately configured and used.",
+    "keyIdeaAr": "تدعم خزائن صرف الأدوية الآلية سلامة الدواء عند إعدادها واستخدامها بطريقة صحيحة.",
+    "rationales": [
+      "Uncontrolled access increases error and diversion risk.",
+      "Shared credentials defeat accountability.",
+      "A profiled cabinet links access to patient orders and tracks transactions.",
+      "Unlabeled stock is unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1140 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ: Automated medication dispensing devices",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26943/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK26943/",
+    "answerDistinction": [
+      "Cabinets do not replace bedside verification or barcode scanning. Overrides should be restricted to approved circumstances.",
+      "لا تغني الخزائن عن التحقق عند سرير المريض أو مسح الباركود؛ ويجب قصر تجاوز القيود على الحالات المعتمدة."
+    ]
+  },
+  {
+    "id": "nf-2810",
+    "number": 2810,
+    "title": "Question 2810",
+    "topic": "pharmacology",
+    "question": [
+      "Why does methenamine require an appropriately acidic urinary environment for its antibacterial activity?",
+      [
+        "It becomes insulin in alkaline urine",
+        "It acts only by increasing urine volume",
+        "It blocks renal glucose filtration",
+        "It is converted to formaldehyde in acidic urine"
+      ],
+      3,
+      "Acidic urine facilitates generation of antibacterial formaldehyde."
+    ],
+    "keyIdea": "Methenamine is used for selected recurrent UTI prevention regimens; review alkalinizing agents and individual instructions.",
+    "keyIdeaAr": "يستخدم الميثينامين في خطط مختارة للوقاية من تكرر عدوى المسالك البولية؛ راجع عوامل قلونة البول والتعليمات الفردية.",
+    "rationales": [
+      "Methenamine does not become insulin.",
+      "Its activity is not simply a diuretic effect.",
+      "It does not work by blocking glucose filtration.",
+      "Acidic urine facilitates generation of antibacterial formaldehyde."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1141 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed: Methenamine hippurate",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3eeacd4-1983-49ec-a60d-3abaf505ce57"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3eeacd4-1983-49ec-a60d-3abaf505ce57",
+    "answerDistinction": [
+      "Do not universally eliminate milk or independently acidify urine. Fever, flank pain or systemic illness requires assessment for active infection.",
+      "لا تمنع الحليب بشكل مطلق ولا تحمّض البول دون توجيه طبي؛ وتستلزم الحمى أو ألم الخاصرة أو المرض الجهازي تقييم العدوى النشطة."
+    ]
+  },
+  {
+    "id": "nf-2811",
+    "number": 2811,
+    "title": "Question 2811",
+    "topic": "pharmacology",
+    "question": [
+      "A patient wearing a fentanyl patch becomes difficult to arouse and has slow, shallow breathing. What is the priority response?",
+      [
+        "Apply an ice pack over the patch and wait",
+        "Activate emergency assistance, support breathing, remove the patch and administer opioid reversal according to protocol",
+        "Apply a heating pad",
+        "Leave the patient alone to sleep"
+      ],
+      1,
+      "Suspected overdose requires urgent ventilatory support, patch removal and reversal as indicated."
+    ],
+    "keyIdea": "Transdermal fentanyl can cause prolonged opioid toxicity; emergency evaluation and continued monitoring are essential even after patch removal.",
+    "keyIdeaAr": "قد يسبب الفنتانيل عبر الجلد سمية أفيونية مطولة؛ ويلزم التقييم الطارئ واستمرار المراقبة حتى بعد إزالة اللصقة.",
+    "rationales": [
+      "Cooling does not treat opioid respiratory depression.",
+      "Suspected overdose requires urgent ventilatory support, patch removal and reversal as indicated.",
+      "External heat can increase fentanyl absorption.",
+      "Unobserved respiratory depression can be fatal."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1146 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Fentanyl transdermal patch",
+        "url": "https://www.medlineplus.gov/druginfo/meds/a601202.html"
+      }
+    ],
+    "reference": "https://www.medlineplus.gov/druginfo/meds/a601202.html",
+    "answerDistinction": [
+      "Mild local irritation differs from overdose. Slow breathing or reduced consciousness requires emergency action, not routine skin care.",
+      "يختلف تهيج الجلد الخفيف عن الجرعة الزائدة؛ ويستلزم بطء التنفس أو انخفاض الوعي استجابة طارئة وليس عناية جلدية روتينية."
+    ]
+  },
+  {
+    "id": "nf-2812",
+    "number": 2812,
+    "title": "Question 2812",
+    "topic": "pharmacology",
+    "question": [
+      "An adult has received prednisone 40 mg daily for three weeks. Which scheduled vaccine requires particular review and usually deferral because of immunosuppression?",
+      [
+        "Inactivated injectable influenza vaccine",
+        "Recombinant hepatitis B vaccine",
+        "Live attenuated varicella vaccine",
+        "Tetanus toxoid-containing vaccine"
+      ],
+      2,
+      "High-dose prolonged systemic steroids raise safety concerns for live vaccines."
+    ],
+    "keyIdea": "Clinically significant immunosuppression can make live vaccines unsafe. Nonlive vaccines may still have reduced effectiveness.",
+    "keyIdeaAr": "قد يجعل تثبيط المناعة المهم سريرياً اللقاحات الحية غير آمنة؛ وقد تنخفض فعالية اللقاحات غير الحية أيضاً.",
+    "rationales": [
+      "Inactivated vaccines do not replicate.",
+      "Recombinant hepatitis B vaccine is nonlive.",
+      "High-dose prolonged systemic steroids raise safety concerns for live vaccines.",
+      "Tetanus toxoid is nonlive."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1149 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Altered immunocompetence",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html",
+    "answerDistinction": [
+      "Short courses or inhaled corticosteroids alone generally do not have the same restriction. CDC generally recommends waiting at least one month after stopping high-dose systemic steroids before live vaccination.",
+      "لا تخضع الدورات القصيرة أو الستيرويدات المستنشقة وحدها للقيد نفسه عادةً؛ وتوصي CDC عادةً بالانتظار شهراً على الأقل بعد إيقاف الجرعات الجهازية العالية قبل اللقاح الحي."
+    ]
+  },
+  {
+    "id": "nf-2813",
+    "number": 2813,
+    "title": "Question 2813",
+    "topic": "pharmacology",
+    "question": [
+      "An 11-year-old child in the United States is receiving Saxenda for weight management and has persistent vomiting. Which action is appropriate?",
+      [
+        "Increase the dose immediately",
+        "Reassure the family that persistent vomiting is harmless",
+        "Continue without reviewing the indication",
+        "Assess hydration and symptoms and promptly contact the prescribing clinician to review the indication and treatment"
+      ],
+      3,
+      "The US pediatric weight-management indication starts at age 12, and persistent symptoms require review."
+    ],
+    "keyIdea": "Verify the specific formulation, indication, jurisdiction and patient eligibility; gastrointestinal adverse effects can lead to dehydration.",
+    "keyIdeaAr": "تحقق من المستحضر والاستطباب والبلد وأهلية المريض؛ فقد تؤدي الأعراض الهضمية إلى الجفاف.",
+    "rationales": [
+      "Dose escalation may worsen adverse effects.",
+      "Persistent vomiting risks dehydration and other complications.",
+      "Age eligibility and adverse effects require review.",
+      "The US pediatric weight-management indication starts at age 12, and persistent symptoms require review."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1151 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "FDA: Saxenda pediatric weight management indication",
+        "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older"
+      }
+    ],
+    "reference": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
+    "answerDistinction": [
+      "Liraglutide products have different indications and age limits. Do not generalize Saxenda's US weight-management indication to every liraglutide product or country.",
+      "تختلف استطبابات وحدود العمر لمستحضرات الليراغلوتايد؛ فلا تعمم استطباب ساكسندا الأمريكي لضبط الوزن على جميع المستحضرات أو البلدان."
+    ]
+  },
+  {
+    "id": "nf-2814",
+    "number": 2814,
+    "title": "Question 2814",
+    "topic": "pharmacology",
+    "question": [
+      "Before giving a medication using bedside barcode administration, which practice is appropriate?",
+      [
+        "Verify two patient identifiers, scan the patient's wristband and medication, and reconcile any mismatch before administration",
+        "Scan a barcode copied onto a desk",
+        "Ignore an alert if the packaging looks familiar",
+        "Use the room number instead of patient identifiers"
+      ],
+      0,
+      "This combines identity verification with electronic matching."
+    ],
+    "keyIdea": "Barcode administration is an additional safety layer; it does not replace clinical judgment or identification checks.",
+    "keyIdeaAr": "يعد مسح الباركود طبقة إضافية من الأمان؛ ولا يغني عن الحكم السريري أو التحقق من الهوية.",
+    "rationales": [
+      "This combines identity verification with electronic matching.",
+      "Remote scanning defeats bedside verification.",
+      "Alerts require resolution.",
+      "Room number is not a reliable patient identifier."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1155 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ: Automated medication dispensing devices",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26943/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK26943/",
+    "answerDistinction": [
+      "If scanning fails, follow approved downtime or exception procedures rather than bypassing alerts or scanning another patient's barcode.",
+      "عند فشل المسح اتبع إجراءات التعطل أو الاستثناء المعتمدة بدلاً من تجاوز التنبيهات أو مسح رمز مريض آخر."
+    ]
+  },
+  {
+    "id": "nf-2815",
+    "number": 2815,
+    "title": "Question 2815",
+    "topic": "pharmacology",
+    "question": [
+      "A postoperative patient using opioid PCA repeatedly falls asleep during conversation but is arousable. What is the safest immediate nursing response?",
+      [
+        "Encourage additional PCA doses",
+        "Hold further opioid delivery according to protocol, assess ventilation and sedation closely, and notify the clinical team",
+        "Wait until the next routine observation",
+        "Ask family members to press the PCA button"
+      ],
+      1,
+      "Excessive sedation is an early warning sign requiring action and monitoring."
+    ],
+    "keyIdea": "Frequent drowsiness with drifting off during conversation is unacceptable opioid-related sedation.",
+    "keyIdeaAr": "النعاس المتكرر والغفوة أثناء الحديث علامة غير مقبولة للتهدئة المرتبطة بالأفيونات.",
+    "rationales": [
+      "Additional opioids can worsen sedation.",
+      "Excessive sedation is an early warning sign requiring action and monitoring.",
+      "Delayed assessment may miss respiratory depression.",
+      "PCA by proxy is unsafe except in specifically authorized protocols."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1158 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ: Patient safety events involving opioid dose stacking",
+        "url": "https://psnet.ahrq.gov/web-mm/patient-safety-events-involving-opioid-dose-stacking"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/web-mm/patient-safety-events-involving-opioid-dose-stacking",
+    "answerDistinction": [
+      "Minimal response, apnea or inadequate ventilation requires immediate emergency response, ventilatory support and opioid reversal as indicated. Normal sleep with easy awakening is different.",
+      "تستلزم الاستجابة الضعيفة أو انقطاع النفس أو عدم كفاية التهوية استجابة طارئة ودعم التهوية وعكس الأفيون عند الاستطباب؛ ويختلف ذلك عن النوم الطبيعي مع سهولة الإيقاظ."
+    ]
+  },
+  {
+    "id": "nf-2816",
+    "number": 2816,
+    "title": "Question 2816",
+    "topic": "pharmacology",
+    "question": [
+      "A nurse discovers an unattended unlabeled syringe containing clear fluid on the medication trolley. What should the nurse do?",
+      [
+        "Administer it if it resembles saline",
+        "Ask another nurse to guess its contents",
+        "Do not use it; dispose of it safely according to policy",
+        "Label it as sterile water without verification"
+      ],
+      2,
+      "Unknown medication must not be administered and requires safe disposal."
+    ],
+    "keyIdea": "Unattended unlabeled syringes are unidentifiable and should not be administered.",
+    "keyIdeaAr": "لا يمكن تحديد محتوى المحاقن غير الموسومة والمتروكة دون مراقبة ويجب عدم إعطائها.",
+    "rationales": [
+      "Appearance cannot identify medication.",
+      "Guessing does not establish identity.",
+      "Unknown medication must not be administered and requires safe disposal.",
+      "Retrospective labeling based on assumptions is unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1161 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ISMP: Adult IV push medication guidelines",
+        "url": "https://www.ismp.org/sites/default/files/attachments/2017-11/ISMP97-Guidelines-071415-3.%20FINAL.pdf"
+      }
+    ],
+    "reference": "https://www.ismp.org/sites/default/files/attachments/2017-11/ISMP97-Guidelines-071415-3.%20FINAL.pdf",
+    "answerDistinction": [
+      "An approved immediate preparation-to-administration exception applies only under strict policy conditions, not to an unattended syringe.",
+      "ينطبق استثناء التحضير والإعطاء الفوري المعتمد فقط ضمن شروط السياسة الصارمة وليس على محقنة متروكة دون مراقبة."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
