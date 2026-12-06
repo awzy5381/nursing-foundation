@@ -20582,6 +20582,1079 @@ const items=[
       "For an urgent concern, immediately locate authorized clinical staff rather than leaving the caller waiting indefinitely.",
       "عند وجود قلق عاجل اعثر فوراً على الطاقم السريري المخول بدلاً من ترك المتصل ينتظر دون حد."
     ]
+  },
+  {
+    "id": "nf-2604",
+    "number": 2604,
+    "title": "Question 2604",
+    "topic": "leadership",
+    "question": [
+      "A nurse observes a colleague consuming alcohol during a clinical shift and preparing to provide patient care. What is the priority response?",
+      [
+        "Protect patients from unsafe care and immediately notify the designated supervisor according to impairment policy",
+        "Wait until the colleague's next appraisal",
+        "Publicly diagnose the colleague with alcohol dependence",
+        "Ignore the behavior unless a patient is injured"
+      ],
+      0,
+      "Immediate safety measures and authorized escalation are necessary when impairment is suspected."
+    ],
+    "keyIdea": "Respond to observed impairment through established safety and professional support procedures.",
+    "keyIdeaAr": "استجب لعلامات القصور الملحوظة عبر إجراءات السلامة والدعم المهني المعتمدة.",
+    "rationales": [
+      "Immediate safety measures and authorized escalation are necessary when impairment is suspected.",
+      "Delay may expose patients to harm.",
+      "Diagnosis requires appropriate evaluation; report observations objectively.",
+      "A preventable safety risk must be addressed before injury occurs."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 758 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "For an immediate threat, obtain help and arrange safe coverage before routine administrative follow-up.",
+      "عند وجود تهديد فوري اطلب المساعدة ورتب تغطية آمنة قبل المتابعة الإدارية الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2605",
+    "number": 2605,
+    "title": "Question 2605",
+    "topic": "leadership",
+    "question": [
+      "A capable adult repeatedly asks about a serious diagnosis, but the spouse asks staff to conceal it. Which nursing response is appropriate?",
+      [
+        "Agree to deceive the patient indefinitely",
+        "Explore the spouse's concern and arrange timely truthful disclosure consistent with the patient's information preferences",
+        "Give the spouse sole authority over the patient's decisions",
+        "Refuse to acknowledge the patient's questions"
+      ],
+      1,
+      "A capable adult ordinarily has a right to relevant information and informed decisions."
+    ],
+    "keyIdea": "Support truthful communication while respecting the patient's choice about how much information they wish to receive.",
+    "keyIdeaAr": "ادعم التواصل الصادق مع احترام اختيار المريض لمقدار المعلومات التي يرغب في تلقيها.",
+    "rationales": [
+      "Deception undermines trust and autonomy.",
+      "A capable adult ordinarily has a right to relevant information and informed decisions.",
+      "The spouse does not automatically replace a capable decision-maker.",
+      "The patient's questions deserve a compassionate response."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 759 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If the patient explicitly requests that information be given to a designated family member, follow that preference within applicable law.",
+      "إذا طلب المريض صراحة إعطاء المعلومات لفرد محدد من الأسرة فاتبع تفضيله ضمن القانون المعمول به."
+    ]
+  },
+  {
+    "id": "nf-2606",
+    "number": 2606,
+    "title": "Question 2606",
+    "topic": "leadership",
+    "question": [
+      "A pediatric nurse floats to an adult medical ward and has limited recent experience in adult acute care. Which assignment is safest?",
+      [
+        "An unstable patient requiring unfamiliar advanced interventions without supervision",
+        "The highest-acuity patient solely because the float nurse is experienced in pediatrics",
+        "A stable patient with predictable needs within the float nurse's verified competence and available support",
+        "Any patient assigned randomly"
+      ],
+      2,
+      "Float assignments must match patient acuity and demonstrated competence."
+    ],
+    "keyIdea": "Assess the float nurse's scope, skills and orientation needs before assigning patients.",
+    "keyIdeaAr": "قيّم نطاق ممارسة الممرض المنتدب ومهاراته واحتياجات تهيئته قبل تكليف المرضى.",
+    "rationales": [
+      "Unfamiliar complex care without support is unsafe.",
+      "Experience in one specialty does not guarantee competence in another.",
+      "Float assignments must match patient acuity and demonstrated competence.",
+      "Random allocation ignores relevant skill differences."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 760 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing standards of delegation",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-4-nursing-standards-of-delegation"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/15-4-nursing-standards-of-delegation",
+    "answerDistinction": [
+      "Even stable patients may have unfamiliar procedures requiring supervision or reassignment.",
+      "حتى المرضى المستقرون قد يحتاجون إجراءات غير مألوفة تستدعي الإشراف أو إعادة التكليف."
+    ]
+  },
+  {
+    "id": "nf-2607",
+    "number": 2607,
+    "title": "Question 2607",
+    "topic": "leadership",
+    "question": [
+      "Which question is closed-ended?",
+      [
+        "What concerns do you have about the medication?",
+        "How has your treatment affected daily life?",
+        "Tell me about your symptoms.",
+        "Have you taken your prescribed morning medication today?"
+      ],
+      3,
+      "A yes-or-no response can answer the question."
+    ],
+    "keyIdea": "Closed-ended questions efficiently clarify specific facts; open-ended questions explore experiences.",
+    "keyIdeaAr": "توضح الأسئلة المغلقة حقائق محددة بكفاءة؛ وتستكشف الأسئلة المفتوحة التجارب.",
+    "rationales": [
+      "This invites a narrative.",
+      "This invites description.",
+      "This is an open invitation.",
+      "A yes-or-no response can answer the question."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 761 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "During urgent assessment use focused questions when necessary, then expand the history once safe.",
+      "أثناء التقييم العاجل استخدم الأسئلة المركزة عند الحاجة ثم وسع أخذ التاريخ بعد ضمان السلامة."
+    ]
+  },
+  {
+    "id": "nf-2608",
+    "number": 2608,
+    "title": "Question 2608",
+    "topic": "leadership",
+    "question": [
+      "A patient with hearing impairment uses lip-reading and residual hearing. Which approach supports communication?",
+      [
+        "Face the patient in good lighting, speak clearly at a comfortable pace and reduce background noise",
+        "Speak while facing away",
+        "Shout directly into the patient's ear",
+        "Cover the mouth unnecessarily while speaking"
+      ],
+      0,
+      "Visual cues and reduced competing noise can improve comprehension."
+    ],
+    "keyIdea": "Ask the patient which communication method works best and verify understanding.",
+    "keyIdeaAr": "اسأل المريض عن طريقة التواصل الأنسب له وتحقق من الفهم.",
+    "rationales": [
+      "Visual cues and reduced competing noise can improve comprehension.",
+      "Facing away removes visual cues.",
+      "Shouting may distort speech and cause discomfort.",
+      "Covering the mouth limits lip-reading."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 762 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If spoken communication is insufficient, use preferred writing, assistive technology or qualified sign-language interpretation.",
+      "إذا لم يكف التواصل الشفهي فاستخدم الكتابة المفضلة أو التقنيات المساعدة أو الترجمة المؤهلة للغة الإشارة."
+    ]
+  },
+  {
+    "id": "nf-2609",
+    "number": 2609,
+    "title": "Question 2609",
+    "topic": "leadership",
+    "question": [
+      "A nurse realizes that a used IV needle was discarded in ordinary waste and honestly reports the mistake. Which professional behavior is demonstrated by acknowledging the error and taking corrective action?",
+      [
+        "Avoidance of responsibility",
+        "Accountability",
+        "Patient abandonment",
+        "Confidentiality breach alone"
+      ],
+      1,
+      "Accountability involves accepting responsibility and addressing the consequences of one's actions."
+    ],
+    "keyIdea": "Reporting does not replace securing the hazard and arranging safe disposal according to policy.",
+    "keyIdeaAr": "لا يغني الإبلاغ عن تأمين الخطر وترتيب التخلص الآمن وفق السياسة.",
+    "rationales": [
+      "Avoidance would involve concealing or evading the issue.",
+      "Accountability involves accepting responsibility and addressing the consequences of one's actions.",
+      "The scenario describes unsafe disposal and reporting rather than abandonment.",
+      "The principal issue is professional responsibility."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 763 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If another person sustains a needlestick, obtain urgent occupational exposure evaluation in addition to incident reporting.",
+      "إذا تعرض شخص آخر لوخز إبرة فاطلب تقييماً عاجلاً للتعرض المهني إضافة إلى الإبلاغ عن الحادث."
+    ]
+  },
+  {
+    "id": "nf-2610",
+    "number": 2610,
+    "title": "Question 2610",
+    "topic": "leadership",
+    "question": [
+      "Where should verified demographic information such as the patient's name, date of birth and identification number be maintained for clinical care?",
+      [
+        "A public noticeboard",
+        "A staff member's personal social media account",
+        "The authorized patient health record",
+        "An unrelated patient's chart"
+      ],
+      2,
+      "The health record contains relevant patient identification and clinical information."
+    ],
+    "keyIdea": "Verify identifiers using the approved identification process and protect demographic data.",
+    "keyIdeaAr": "تحقق من المعرفات باستخدام إجراءات تحديد الهوية المعتمدة واحم البيانات الديموغرافية.",
+    "rationales": [
+      "Public display can breach privacy.",
+      "Personal social media is not an authorized clinical record.",
+      "The health record contains relevant patient identification and clinical information.",
+      "Wrong-patient documentation creates safety and privacy risks."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 765 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Demographic details alone are not a full clinical assessment; accurate clinical data must also be documented.",
+      "لا تكفي البيانات الديموغرافية وحدها للتقييم السريري الكامل؛ يجب توثيق البيانات السريرية الدقيقة أيضاً."
+    ]
+  },
+  {
+    "id": "nf-2611",
+    "number": 2611,
+    "title": "Question 2611",
+    "topic": "leadership",
+    "question": [
+      "A patient requests information about termination of pregnancy. What professional nursing approach is appropriate?",
+      [
+        "Shame the patient for asking",
+        "Promise access to every procedure regardless of applicable law",
+        "Withhold unrelated urgent healthcare",
+        "Provide respectful nonjudgmental care, clarify the patient's needs and facilitate appropriate counseling within applicable law and scope"
+      ],
+      3,
+      "Nonjudgmental care protects dignity and supports informed decision-making."
+    ],
+    "keyIdea": "Respect patient autonomy and confidentiality while following applicable professional and legal requirements.",
+    "keyIdeaAr": "احترم استقلالية المريض وسريته مع اتباع المتطلبات المهنية والقانونية المعمول بها.",
+    "rationales": [
+      "Shaming harms the therapeutic relationship.",
+      "Access and authorization depend on the jurisdiction and clinical circumstances.",
+      "Urgent care must not be withheld as punishment.",
+      "Nonjudgmental care protects dignity and supports informed decision-making."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 769 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If there is bleeding, severe pain or instability, urgent clinical assessment takes priority over routine counseling.",
+      "إذا وجد نزف أو ألم شديد أو عدم استقرار فالأولوية للتقييم السريري العاجل قبل الاستشارة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-2612",
+    "number": 2612,
+    "title": "Question 2612",
+    "topic": "leadership",
+    "question": [
+      "A nurse notices that an AI tool suggests a medication administration interval different from the verified order and approved hospital protocol. What is the appropriate action?",
+      [
+        "Do not independently adopt the AI recommendation; verify the order and clarify any clinically concerning discrepancy with the responsible clinician",
+        "Use the AI interval because it sounds more precise",
+        "Automatically administer both recommended doses",
+        "Ignore a potential error in the actual prescription without clarification"
+      ],
+      0,
+      "Medication administration must follow verified authorized instructions and appropriate clinical judgment."
+    ],
+    "keyIdea": "AI-generated advice cannot independently authorize treatment changes; discrepancies require clinical verification.",
+    "keyIdeaAr": "لا تخول نصيحة الذكاء الاصطناعي تغيير العلاج بصورة مستقلة؛ وتتطلب الاختلافات تحققاً سريرياً.",
+    "rationales": [
+      "Medication administration must follow verified authorized instructions and appropriate clinical judgment.",
+      "AI output is not an authorized order.",
+      "Combining regimens can cause overdose.",
+      "Potentially unsafe orders should be clarified."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 770 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety event investigation",
+        "url": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events",
+    "answerDistinction": [
+      "If an acute emergency is present, activate the appropriate emergency pathway and follow authorized protocols without delaying urgent care.",
+      "عند وجود طارئ حاد فعّل مسار الطوارئ المناسب واتبع البروتوكولات المخولة دون تأخير الرعاية العاجلة."
+    ]
+  },
+  {
+    "id": "nf-2613",
+    "number": 2613,
+    "title": "Question 2613",
+    "topic": "leadership",
+    "question": [
+      "Before a planned chemotherapy infusion, the nurse identifies a substantially low neutrophil count and a possible treatment safety concern. Which action best demonstrates patient advocacy?",
+      [
+        "Conceal the result to avoid delaying the appointment",
+        "Communicate the result promptly to the oncology team and verify treatment eligibility before proceeding",
+        "Independently prescribe a different chemotherapy dose",
+        "Assume every abnormal count requires permanent cancellation of treatment"
+      ],
+      1,
+      "Escalating a potential safety concern protects the patient's interests."
+    ],
+    "keyIdea": "Advocacy includes speaking up when clinical findings may affect safe treatment.",
+    "keyIdeaAr": "تشمل المناصرة التعبير عن المخاوف عندما قد تؤثر النتائج السريرية في سلامة العلاج.",
+    "rationales": [
+      "Concealment may expose the patient to harm.",
+      "Escalating a potential safety concern protects the patient's interests.",
+      "Dose changes require appropriate prescribing authority.",
+      "Eligibility depends on the regimen, clinical status and approved criteria."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 771 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If fever accompanies severe neutropenia, initiate the urgent febrile-neutropenia pathway rather than routine infusion clearance alone.",
+      "إذا ترافق الحمى مع نقص عدلات شديد فابدأ مسار حمى نقص العدلات العاجل بدلاً من الاكتفاء بالتحقق الروتيني للتسريب."
+    ]
+  },
+  {
+    "id": "nf-2614",
+    "number": 2614,
+    "title": "Question 2614",
+    "topic": "leadership",
+    "question": [
+      "Which nonverbal behavior generally supports active listening when acceptable to the patient?",
+      [
+        "Repeatedly look at a personal phone",
+        "Interrupt every sentence",
+        "Maintain comfortable culturally appropriate eye contact and an attentive posture",
+        "Stare intensely despite the patient's discomfort"
+      ],
+      2,
+      "Attentive posture and appropriate eye contact can communicate interest."
+    ],
+    "keyIdea": "Adapt nonverbal communication to cultural preferences and individual comfort.",
+    "keyIdeaAr": "كيّف التواصل غير اللفظي مع التفضيلات الثقافية وراحة الفرد.",
+    "rationales": [
+      "Phone distraction reduces attention.",
+      "Interruptions can prevent expression.",
+      "Attentive posture and appropriate eye contact can communicate interest.",
+      "Forced intense eye contact may cause discomfort."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 772 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Some patients prefer limited eye contact; verbal acknowledgment and other attentive behaviors can still demonstrate listening.",
+      "يفضل بعض المرضى تواصلاً بصرياً محدوداً؛ ويمكن للإقرار اللفظي وسلوكيات الانتباه الأخرى إظهار الاستماع."
+    ]
+  },
+  {
+    "id": "nf-2615",
+    "number": 2615,
+    "title": "Question 2615",
+    "topic": "leadership",
+    "question": [
+      "An older adult repeatedly fails to respond to spoken questions. The cause is not yet established. What should the nurse do initially?",
+      [
+        "Diagnose dementia solely from the lack of response",
+        "Assume hearing loss is definitely the cause without assessment",
+        "Speak louder indefinitely without checking understanding",
+        "Assess hearing, communication preferences, language and other possible barriers before assuming cognitive impairment"
+      ],
+      3,
+      "Several sensory, language and clinical factors may explain the difficulty."
+    ],
+    "keyIdea": "Assess potential barriers rather than making unsupported assumptions based on age.",
+    "keyIdeaAr": "قيّم الحواجز المحتملة بدلاً من افتراضات غير مدعومة بناءً على العمر.",
+    "rationales": [
+      "Nonresponse alone cannot diagnose dementia.",
+      "Hearing loss is possible but not established.",
+      "Communication should be individualized.",
+      "Several sensory, language and clinical factors may explain the difficulty."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 773 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "A sudden change in responsiveness or new neurological signs requires prompt clinical assessment.",
+      "يتطلب التغير المفاجئ في الاستجابة أو علامات عصبية جديدة تقييماً سريرياً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-2616",
+    "number": 2616,
+    "title": "Question 2616",
+    "topic": "leadership",
+    "question": [
+      "A culturally diverse healthcare team cares for patients with different beliefs and preferences. Which principle should guide care?",
+      [
+        "Use professional standards, applicable policy and individualized patient-centered care while respecting cultural differences",
+        "Require all patients to adopt the staff's cultural practices",
+        "Assume a shared nationality determines each patient's preferences",
+        "Ignore clinical safety whenever cultural beliefs are mentioned"
+      ],
+      0,
+      "Professional standards and respectful individualized care support safe equitable practice."
+    ],
+    "keyIdea": "Ask about individual beliefs and preferences rather than relying on stereotypes.",
+    "keyIdeaAr": "اسأل عن معتقدات الفرد وتفضيلاته بدلاً من الاعتماد على الصور النمطية.",
+    "rationales": [
+      "Professional standards and respectful individualized care support safe equitable practice.",
+      "Imposing beliefs violates respect for autonomy.",
+      "Individuals within cultural groups differ.",
+      "Cultural accommodation must be balanced with safety."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 776 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If a requested practice conflicts with safety, discuss acceptable alternatives respectfully.",
+      "إذا تعارضت ممارسة مطلوبة مع السلامة فناقش البدائل المقبولة باحترام."
+    ]
+  },
+  {
+    "id": "nf-2617",
+    "number": 2617,
+    "title": "Question 2617",
+    "topic": "leadership",
+    "question": [
+      "Day-shift and night-shift nurses blame each other for repeated care omissions. What should the charge nurse do after addressing immediate risks?",
+      [
+        "Assume night staff are always responsible",
+        "Review objective care and handover data with representatives from both shifts and agree on system improvements",
+        "Require each shift to stop communicating with the other",
+        "Punish both shifts without examining the omissions"
+      ],
+      1,
+      "A shared fact-based review can identify process failures and improve continuity."
+    ],
+    "keyIdea": "Use shared goals and standardized handover processes to reduce recurring cross-shift failures.",
+    "keyIdeaAr": "استخدم الأهداف المشتركة وعمليات التسليم الموحدة لتقليل الإخفاقات المتكررة بين الورديات.",
+    "rationales": [
+      "Unsupported blame is unfair.",
+      "A shared fact-based review can identify process failures and improve continuity.",
+      "Reduced communication may worsen omissions.",
+      "Punishment alone does not identify causes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 779 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If an omission is currently harming a patient, arrange immediate clinical correction before the broader review.",
+      "إذا كان الإغفال يضر مريضاً حالياً فرتب تصحيحاً سريرياً فورياً قبل المراجعة الأوسع."
+    ]
+  },
+  {
+    "id": "nf-2618",
+    "number": 2618,
+    "title": "Question 2618",
+    "topic": "leadership",
+    "question": [
+      "A patient awaiting discharge appears clinically worse than earlier, and the spouse expresses fear about going home. What should the nurse do first?",
+      [
+        "Proceed because discharge paperwork is complete",
+        "Only ask about the spouse's emotions without assessing the patient",
+        "Reassess the patient promptly and notify the responsible team of the deterioration before proceeding with discharge",
+        "Tell the family to manage new symptoms at home"
+      ],
+      2,
+      "New deterioration may make the discharge unsafe and requires clinical reassessment."
+    ],
+    "keyIdea": "Discharge readiness must be reassessed when clinical status changes.",
+    "keyIdeaAr": "يجب إعادة تقييم الجاهزية للخروج عند تغير الحالة السريرية.",
+    "rationales": [
+      "Paperwork does not override a change in condition.",
+      "Empathy is important but must not replace assessment of deterioration.",
+      "New deterioration may make the discharge unsafe and requires clinical reassessment.",
+      "Sending an unstable patient home may cause harm."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 781 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the patient is clinically stable and the main issue is caregiver anxiety, explore concerns and arrange appropriate education and support.",
+      "إذا كان المريض مستقراً وكانت المشكلة الأساسية قلق مقدم الرعاية فاستكشف المخاوف ورتب التثقيف والدعم المناسبين."
+    ]
+  },
+  {
+    "id": "nf-2619",
+    "number": 2619,
+    "title": "Question 2619",
+    "topic": "leadership",
+    "question": [
+      "A new clinical information system is being implemented. Which staff preparation approach best supports safe adoption?",
+      [
+        "Give staff passwords without training",
+        "Require independent use before demonstrating competence",
+        "Assume one lecture resolves every workflow problem",
+        "Provide role-specific training, supervised practice, competency assessment and accessible ongoing support"
+      ],
+      3,
+      "Training with practice and support promotes safe competent system use."
+    ],
+    "keyIdea": "Assess training needs, test workflows and evaluate competence during implementation.",
+    "keyIdeaAr": "قيّم احتياجات التدريب واختبر سير العمل وقيّم الكفاءة أثناء التنفيذ.",
+    "rationales": [
+      "Credentials alone do not establish competence.",
+      "Unsupported use may cause errors.",
+      "Complex implementation may require repeated support.",
+      "Training with practice and support promotes safe competent system use."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 782 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "A time-critical rollout may require phased access, additional supervision and a contingency plan.",
+      "قد يتطلب الإطلاق الحساس للوقت وصولاً مرحلياً وإشرافاً إضافياً وخطة طوارئ."
+    ]
+  },
+  {
+    "id": "nf-2620",
+    "number": 2620,
+    "title": "Question 2620",
+    "topic": "leadership",
+    "question": [
+      "A researcher tests whether irregular nursing sleep schedules are associated with the number of medication errors. Which variable is the specified outcome?",
+      [
+        "Number of medication errors",
+        "Sleep schedule regularity",
+        "The journal name",
+        "The researcher's job title"
+      ],
+      0,
+      "Medication errors are the dependent outcome in the stated question."
+    ],
+    "keyIdea": "Identify the dependent variable from the outcome the study aims to explain.",
+    "keyIdeaAr": "حدد المتغير التابع من النتيجة التي تهدف الدراسة إلى تفسيرها.",
+    "rationales": [
+      "Medication errors are the dependent outcome in the stated question.",
+      "Sleep schedule is the explanatory variable.",
+      "The journal is not a study outcome.",
+      "The researcher's role is not the measured outcome."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 783 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/introductory-statistics-2e",
+    "answerDistinction": [
+      "An observed association does not establish that sleep schedule caused the errors; other factors may contribute.",
+      "لا يثبت الارتباط الملحوظ أن جدول النوم سبب الأخطاء؛ فقد تساهم عوامل أخرى."
+    ]
+  },
+  {
+    "id": "nf-2621",
+    "number": 2621,
+    "title": "Question 2621",
+    "topic": "leadership",
+    "question": [
+      "A family member requests confidential clinical information about a capable adult patient, but no authorization for disclosure has been established. What should the nurse do?",
+      [
+        "Disclose the complete record because the requester is a relative",
+        "Verify consent or other lawful authority before disclosure and direct the request through an appropriate authorized channel",
+        "Confirm the diagnosis publicly",
+        "Share details if the relative promises secrecy"
+      ],
+      1,
+      "Family relationship alone does not establish authorization to receive protected information."
+    ],
+    "keyIdea": "Share clinical information only with authorized recipients for appropriate purposes.",
+    "keyIdeaAr": "شارك المعلومات السريرية فقط مع متلقين مخولين لأغراض مناسبة.",
+    "rationales": [
+      "The patient's privacy rights remain applicable.",
+      "Family relationship alone does not establish authorization to receive protected information.",
+      "Public confirmation is inappropriate.",
+      "A promise of secrecy does not create authorization."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 786 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If the patient lacks capacity, verify the legally authorized surrogate and disclose only information appropriate to that role.",
+      "إذا فقد المريض الأهلية فتحقق من البديل المخول قانونياً وأفصح فقط عن المعلومات المناسبة لدوره."
+    ]
+  },
+  {
+    "id": "nf-2622",
+    "number": 2622,
+    "title": "Question 2622",
+    "topic": "leadership",
+    "question": [
+      "A nurse manager wants to improve an inefficient clinical record system. What should be done before selecting a replacement?",
+      [
+        "Purchase the newest product without evaluating needs",
+        "Remove the existing system before a transition plan is ready",
+        "Assess workflow, data quality, safety, user needs and system requirements with relevant stakeholders",
+        "Choose solely by appearance"
+      ],
+      2,
+      "Assessment defines the requirements and risks a replacement must address."
+    ],
+    "keyIdea": "System improvement requires requirements analysis, testing, implementation planning and evaluation.",
+    "keyIdeaAr": "يتطلب تحسين النظام تحليل المتطلبات والاختبار وتخطيط التنفيذ والتقييم.",
+    "rationales": [
+      "Newness does not establish suitability.",
+      "An unplanned removal may disrupt care.",
+      "Assessment defines the requirements and risks a replacement must address.",
+      "Appearance is not sufficient to evaluate safety or usability."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 787 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "If a current defect poses immediate harm, implement approved interim safeguards while planning longer-term improvement.",
+      "إذا شكل خلل قائم ضرراً فورياً فطبق ضوابط مؤقتة معتمدة أثناء تخطيط التحسين طويل الأمد."
+    ]
+  },
+  {
+    "id": "nf-2623",
+    "number": 2623,
+    "title": "Question 2623",
+    "topic": "leadership",
+    "question": [
+      "In an experiment, a researcher assigns different educational interventions to participants and measures knowledge scores afterward. Which variable is deliberately manipulated?",
+      [
+        "The resulting knowledge score",
+        "The study's publication date",
+        "The participants' names",
+        "The educational intervention"
+      ],
+      3,
+      "The independent variable is the intervention manipulated by the researcher."
+    ],
+    "keyIdea": "In experiments the independent variable is manipulated; observational studies may instead measure an explanatory variable.",
+    "keyIdeaAr": "في التجارب يتلاعب الباحث بالمتغير المستقل؛ أما الدراسات الرصدية فقد تقيس متغيراً تفسيرياً.",
+    "rationales": [
+      "Knowledge score is the dependent outcome.",
+      "Publication timing is unrelated to the manipulation.",
+      "Names are not the intervention.",
+      "The independent variable is the intervention manipulated by the researcher."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 789 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Introductory Statistics",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/introductory-statistics-2e",
+    "answerDistinction": [
+      "If the question asks what is measured as the effect, the dependent variable is the answer.",
+      "إذا سأل السؤال عما يقاس باعتباره الأثر فالإجابة هي المتغير التابع."
+    ]
+  },
+  {
+    "id": "nf-2624",
+    "number": 2624,
+    "title": "Question 2624",
+    "topic": "leadership",
+    "question": [
+      "An older patient preparing for discharge cannot explain how to take prescribed medications. Which nursing action is most appropriate?",
+      [
+        "Assess barriers, provide individualized medication education with teach-back and arrange home support if needed",
+        "Discharge without checking understanding",
+        "Automatically assume the patient needs a home nurse for every medication",
+        "Tell the patient to memorize the prescription without explanation"
+      ],
+      0,
+      "Assessment and teach-back identify understanding and support appropriate assistance."
+    ],
+    "keyIdea": "Medication teaching should consider cognition, literacy, vision, dexterity, language and support.",
+    "keyIdeaAr": "ينبغي أن يراعي تثقيف الأدوية الإدراك ومحو الأمية والبصر والمهارة اليدوية واللغة والدعم.",
+    "rationales": [
+      "Assessment and teach-back identify understanding and support appropriate assistance.",
+      "Unverified understanding risks medication errors.",
+      "Home nursing depends on assessed needs and resources.",
+      "Memorization alone does not establish safe administration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 791 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the patient remains unable to self-administer safely, arrange an appropriate caregiver or professional support plan before discharge.",
+      "إذا بقي المريض غير قادر على إعطاء الأدوية لنفسه بأمان فرتب خطة دعم من مقدم رعاية أو مختص قبل الخروج."
+    ]
+  },
+  {
+    "id": "nf-2625",
+    "number": 2625,
+    "title": "Question 2625",
+    "topic": "leadership",
+    "question": [
+      "A capable adult with end-stage cancer declines further chemotherapy after discussing expected benefits and burdens. What should the nurse do?",
+      [
+        "Pressure the patient to accept chemotherapy",
+        "Respect the informed refusal, explore remaining concerns and coordinate continued appropriate care with the team",
+        "Administer chemotherapy without consent",
+        "Withdraw all nursing support as punishment"
+      ],
+      1,
+      "A capable adult may decline treatment after an informed voluntary decision."
+    ],
+    "keyIdea": "Support informed choices and continue appropriate symptom management and nursing care.",
+    "keyIdeaAr": "ادعم الخيارات المستنيرة واستمر في التدبير المناسب للأعراض والرعاية التمريضية.",
+    "rationales": [
+      "Pressure undermines autonomy.",
+      "A capable adult may decline treatment after an informed voluntary decision.",
+      "Treatment without authorization violates consent requirements.",
+      "Refusal of one therapy does not mean refusal of all care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 793 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ICN Code of Ethics for Nurses",
+        "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+      }
+    ],
+    "reference": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+    "answerDistinction": [
+      "If capacity or comprehension is uncertain, arrange appropriate assessment and clarification rather than assuming refusal is invalid.",
+      "إذا كانت الأهلية أو الفهم غير مؤكدين فرتب التقييم والتوضيح المناسبين بدلاً من افتراض بطلان الرفض."
+    ]
+  },
+  {
+    "id": "nf-2626",
+    "number": 2626,
+    "title": "Question 2626",
+    "topic": "leadership",
+    "question": [
+      "Which action is an example of nonverbal communication?",
+      [
+        "Providing a spoken explanation",
+        "Asking a verbal question",
+        "Offering appropriate reassuring touch with the patient's consent",
+        "Reading instructions aloud"
+      ],
+      2,
+      "Touch can convey meaning without spoken words."
+    ],
+    "keyIdea": "Nonverbal cues include posture, facial expression, gesture and touch; their meaning depends on context.",
+    "keyIdeaAr": "تشمل الإشارات غير اللفظية الوضعية وتعبيرات الوجه والإيماءات واللمس؛ ويعتمد معناها على السياق.",
+    "rationales": [
+      "A spoken explanation is verbal.",
+      "A verbal question uses words.",
+      "Touch can convey meaning without spoken words.",
+      "Reading aloud is verbal communication."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 796 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Touch may be unwelcome or culturally inappropriate; seek consent and use alternative supportive approaches when needed.",
+      "قد يكون اللمس غير مرغوب أو غير مناسب ثقافياً؛ اطلب الموافقة واستخدم بدائل داعمة عند الحاجة."
+    ]
+  },
+  {
+    "id": "nf-2627",
+    "number": 2627,
+    "title": "Question 2627",
+    "topic": "leadership",
+    "question": [
+      "Which responsibility best describes the charge nurse's shift-level role?",
+      [
+        "Perform every task personally regardless of team skills",
+        "Approve all hospital capital budgets independently",
+        "Provide no oversight after assigning patients",
+        "Coordinate patient care, staffing, assignments, communication and escalation of safety concerns"
+      ],
+      3,
+      "The charge nurse coordinates safe operations and patient care during the shift."
+    ],
+    "keyIdea": "The charge nurse integrates acuity, competencies, resources and communication to support safe care.",
+    "keyIdeaAr": "يدمج الممرض المسؤول شدة الحالات والكفاءات والموارد والتواصل لدعم الرعاية الآمنة.",
+    "rationales": [
+      "Performing every task prevents effective coordination.",
+      "Capital budgeting typically involves other management levels.",
+      "Assignments require appropriate oversight.",
+      "The charge nurse coordinates safe operations and patient care during the shift."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 798 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "A nurse manager generally has broader ongoing responsibility for unit operations, staffing development and performance.",
+      "يتحمل مدير التمريض عادة مسؤولية أوسع ومستمرة عن عمليات الوحدة وتطوير العاملين والأداء."
+    ]
+  },
+  {
+    "id": "nf-2628",
+    "number": 2628,
+    "title": "Question 2628",
+    "topic": "leadership",
+    "question": [
+      "A nurse manager wants to compare several possible decisions and their subsequent outcomes, probabilities and consequences in a branching diagram. Which tool is appropriate?",
+      [
+        "Decision tree",
+        "Histogram",
+        "Staff attendance list",
+        "Organizational chart"
+      ],
+      0,
+      "A decision tree represents alternatives and possible subsequent outcomes in branches."
+    ],
+    "keyIdea": "Decision trees help structure choices but depend on the quality of assumptions and estimates.",
+    "keyIdeaAr": "تساعد أشجار القرار على تنظيم الخيارات لكنها تعتمد على جودة الافتراضات والتقديرات.",
+    "rationales": [
+      "A decision tree represents alternatives and possible subsequent outcomes in branches.",
+      "A histogram displays a numerical distribution.",
+      "Attendance lists record presence.",
+      "An organizational chart depicts reporting relationships."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 799 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax nursing leadership and management",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/18-3-implementing-leadership-and-management-into-nursing-practice",
+    "answerDistinction": [
+      "A fishbone diagram is more suitable for organizing possible causes of an existing problem.",
+      "يعد مخطط عظم السمكة أنسب لتنظيم الأسباب المحتملة لمشكلة قائمة."
+    ]
+  },
+  {
+    "id": "nf-2629",
+    "number": 2629,
+    "title": "Question 2629",
+    "topic": "leadership",
+    "question": [
+      "A patient says, 'I feel worried about going home,' and the nurse responds, 'You are worried about going home.' Which therapeutic technique is being used?",
+      [
+        "Changing the subject",
+        "Restating",
+        "Giving advice",
+        "Disapproving"
+      ],
+      1,
+      "Restating repeats the central content to encourage clarification."
+    ],
+    "keyIdea": "Restating demonstrates attention and invites the patient to expand on their meaning.",
+    "keyIdeaAr": "تظهر إعادة الصياغة الانتباه وتدعو المريض إلى توضيح المعنى.",
+    "rationales": [
+      "The nurse remains on the same topic.",
+      "Restating repeats the central content to encourage clarification.",
+      "No recommendation is given.",
+      "The response does not express criticism."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 801 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "Reflection may focus on the underlying feeling, while clarification asks the patient to explain an ambiguous statement.",
+      "قد يركز الانعكاس على الشعور الكامن بينما يطلب الاستيضاح من المريض شرح عبارة غامضة."
+    ]
+  },
+  {
+    "id": "nf-2630",
+    "number": 2630,
+    "title": "Question 2630",
+    "topic": "leadership",
+    "question": [
+      "A patient with significant hearing impairment cannot understand spoken admission questions and indicates a preference for written communication. What should the nurse do?",
+      [
+        "Continue spoken questioning despite repeated misunderstanding",
+        "Ask unrelated visitors to answer every question",
+        "Use accessible written questions and verify understanding, arranging additional aids or interpretation if required",
+        "Assume inability to hear means inability to consent"
+      ],
+      2,
+      "Using the patient's preferred accessible method supports accurate communication."
+    ],
+    "keyIdea": "Match communication methods to individual abilities and preferences.",
+    "keyIdeaAr": "وائم طرق التواصل مع قدرات الفرد وتفضيلاته.",
+    "rationales": [
+      "Repeated ineffective speech does not solve the barrier.",
+      "Unrelated visitors are not appropriate substitutes.",
+      "Using the patient's preferred accessible method supports accurate communication.",
+      "Hearing impairment alone does not establish lack of capacity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 803 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-nursing"
+      }
+    ],
+    "reference": "https://openstax.org/details/books/fundamentals-nursing",
+    "answerDistinction": [
+      "If the patient uses sign language and complex information is being discussed, arrange qualified interpretation when needed.",
+      "إذا كان المريض يستخدم لغة الإشارة وتناقش معلومات معقدة فرتب ترجمة مؤهلة عند الحاجة."
+    ]
+  },
+  {
+    "id": "nf-2631",
+    "number": 2631,
+    "title": "Question 2631",
+    "topic": "leadership",
+    "question": [
+      "During rounds a nurse discovers that a required laboratory specimen has not been collected. Which initial action is appropriate?",
+      [
+        "Document that the specimen was collected",
+        "Collect it without checking whether timing or patient preparation still permits it",
+        "Ignore the omission until the next day",
+        "Determine urgency and current order status, communicate with the responsible staff and arrange safe timely collection"
+      ],
+      3,
+      "Assessment and communication support correction without creating another error."
+    ],
+    "keyIdea": "Address the patient's needs and verify the appropriate corrective action before reporting or reviewing the omission.",
+    "keyIdeaAr": "عالج احتياجات المريض وتحقق من الإجراء التصحيحي المناسب قبل الإبلاغ عن الإغفال أو مراجعته.",
+    "rationales": [
+      "False documentation is unacceptable.",
+      "Some tests require specific timing or preparation.",
+      "Delay may affect treatment decisions.",
+      "Assessment and communication support correction without creating another error."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 805 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ patient safety event investigation",
+        "url": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/strategies-and-approaches-investigating-patient-safety-events",
+    "answerDistinction": [
+      "A time-critical test linked to deterioration requires urgent escalation and collection as clinically indicated.",
+      "يتطلب الفحص الحساس للوقت المرتبط بالتدهور تصعيداً عاجلاً وجمع العينة حسب الاستطباب السريري."
+    ]
+  },
+  {
+    "id": "nf-2632",
+    "number": 2632,
+    "title": "Question 2632",
+    "topic": "leadership",
+    "question": [
+      "A group of healthcare professionals coordinates complementary tasks toward a shared patient-care goal and accepts mutual accountability. What best describes the group?",
+      [
+        "A healthcare team",
+        "A collection of unrelated individuals",
+        "A unilateral chain of command only",
+        "An uncoordinated audience"
+      ],
+      0,
+      "A team shares objectives, coordinated activity and accountability."
+    ],
+    "keyIdea": "Teams can include professionals of different disciplines and authority levels; equal rank is not required.",
+    "keyIdeaAr": "قد تضم الفرق مختصين من تخصصات ومستويات سلطة مختلفة؛ ولا يشترط تساوي الرتب.",
+    "rationales": [
+      "A team shares objectives, coordinated activity and accountability.",
+      "Unrelated individuals lack a shared operational purpose.",
+      "A hierarchy alone does not establish teamwork.",
+      "An audience does not coordinate care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 808 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ TeamSTEPPS",
+        "url": "https://www.ahrq.gov/teamstepps-program/index.html"
+      }
+    ],
+    "reference": "https://www.ahrq.gov/teamstepps-program/index.html",
+    "answerDistinction": [
+      "A committee may focus on reviewing issues or recommendations rather than directly coordinating patient-care delivery.",
+      "قد تركز اللجنة على مراجعة القضايا أو التوصيات بدلاً من التنسيق المباشر لتقديم الرعاية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
