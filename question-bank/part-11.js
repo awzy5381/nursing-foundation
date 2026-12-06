@@ -5298,6 +5298,1358 @@ const items=[
       "For effective coughing, encourage cough and monitor. In late pregnancy or inability to encircle the abdomen use chest thrusts instead. If unresponsive, begin CPR.",
       "مع السعال الفعال شجع السعال وراقب. في الحمل المتأخر أو تعذر إحاطة البطن استخدم الدفع الصدري بدلاً من البطني. عند فقد الاستجابة ابدأ الإنعاش."
     ]
+  },
+  {
+    "id": "nf-2192",
+    "number": 2192,
+    "title": "Question 2192",
+    "topic": "emergency",
+    "question": [
+      "A patient with suspected myxedema coma is hypotensive, hypoventilating and hypothermic at 35.5°C. While urgent endocrine treatment and organ support proceed, which warming measure is preferred?",
+      [
+        "Ice immersion",
+        "No protection from heat loss",
+        "Passive warming with blankets",
+        "Rapid peripheral heating with hot packs"
+      ],
+      2,
+      "Passive warming limits heat loss without abrupt peripheral vasodilation."
+    ],
+    "keyIdea": "Passive warming is an adjunct in myxedema coma, not a substitute for hormone treatment and organ support.",
+    "keyIdeaAr": "التدفئة السلبية إجراء مساعد في غيبوبة الوذمة المخاطية ولا تحل محل العلاج الهرموني ودعم الأعضاء.",
+    "rationales": [
+      "Cooling worsens hypothermia.",
+      "Preventing heat loss matters.",
+      "Passive warming limits heat loss without abrupt peripheral vasodilation.",
+      "Aggressive peripheral heat may worsen hypotension."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 158 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "2026 endocrine societies myxoedema coma consensus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/",
+    "answerDistinction": [
+      "In severe accidental hypothermia, active rewarming may be appropriate according to cause and severity. Do not generalize passive warming to every case.",
+      "في انخفاض الحرارة العرضي الشديد قد تناسب التدفئة النشطة حسب السبب والشدة. لا تعمم التدفئة السلبية."
+    ]
+  },
+  {
+    "id": "nf-2193",
+    "number": 2193,
+    "title": "Question 2193",
+    "topic": "emergency",
+    "question": [
+      "During CPR, a calm relative requests permission to witness resuscitation. A safe designated location and staff support are available. What is appropriate?",
+      [
+        "Interrupt compressions for unrestricted access",
+        "Offer supported family presence if consistent with patient wishes and policy",
+        "Automatically refuse all requests",
+        "Require the relative to perform CPR"
+      ],
+      1,
+      "Supported presence may be appropriate when safe."
+    ],
+    "keyIdea": "Family presence should be voluntary and supported while protecting patient dignity and resuscitation quality.",
+    "keyIdeaAr": "ينبغي أن يكون حضور الأسرة اختيارياً ومدعوماً مع حفظ كرامة المريض وجودة الإنعاش.",
+    "rationales": [
+      "CPR must not be interrupted for access.",
+      "Supported presence may be appropriate when safe.",
+      "Automatic refusal ignores individual circumstances.",
+      "Participation must not be required."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 160 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 ethics",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/ethics"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/ethics",
+    "answerDistinction": [
+      "If presence compromises safety or care, respectfully restrict it. Known patient wishes and local policy affect the decision.",
+      "إذا أعاق الحضور السلامة أو الرعاية فقيّده باحترام. تؤثر رغبة المريض المعروفة والسياسة المحلية في القرار."
+    ]
+  },
+  {
+    "id": "nf-2194",
+    "number": 2194,
+    "title": "Question 2194",
+    "topic": "emergency",
+    "question": [
+      "A deteriorating trauma patient needs urgent vascular access. Peripheral IV attempts have failed and further delay threatens resuscitation. Which alternative can a trained clinician use?",
+      [
+        "Intraosseous access per protocol",
+        "Repeat the failed IV indefinitely",
+        "Replace urgent vascular therapy with oral medication",
+        "Wait until spontaneous stabilization"
+      ],
+      0,
+      "IO provides emergency access when IV access is delayed."
+    ],
+    "keyIdea": "Intraosseous access is a rescue route when timely IV access is not feasible.",
+    "keyIdeaAr": "الوصول داخل العظم طريق إنقاذ عند تعذر الوصول الوريدي في الوقت المناسب.",
+    "rationales": [
+      "IO provides emergency access when IV access is delayed.",
+      "Repeated failed attempts delay treatment.",
+      "Oral therapy is inadequate for urgent vascular resuscitation.",
+      "Waiting may worsen instability."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 161 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      },
+      {
+        "label": "AHA 2025 adult ALS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "If IV access can be established promptly, it is generally preferred. Avoid IO placement in a fractured target bone or other contraindicated site.",
+      "إذا أمكن إنشاء وصول وريدي سريع فهو مفضل عادة. تجنب الوصول داخل عظم مكسور أو موقع ذي مانع آخر."
+    ]
+  },
+  {
+    "id": "nf-2195",
+    "number": 2195,
+    "title": "Question 2195",
+    "topic": "emergency",
+    "question": [
+      "An adult develops early compensated hypovolemic shock after acute blood loss. Which pattern is expected?",
+      [
+        "Persistent bradycardia and slow breathing as the usual early pattern",
+        "Increased urine output",
+        "Bounding pulses and warm skin as the defining finding",
+        "Tachycardia and tachypnea"
+      ],
+      3,
+      "Sympathetic compensation increases heart rate and breathing may accelerate."
+    ],
+    "keyIdea": "Blood pressure can remain normal early in hemorrhage; evaluate perfusion and trends.",
+    "keyIdeaAr": "قد يبقى الضغط طبيعياً في النزف المبكر؛ قيّم التروية واتجاه القياسات.",
+    "rationales": [
+      "Bradycardia is not the usual early hemorrhagic response.",
+      "Urine output may decline with reduced perfusion.",
+      "Vasoconstriction often causes cool skin.",
+      "Sympathetic compensation increases heart rate and breathing may accelerate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 162 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Beta blockers may blunt tachycardia. Hypotension with relative bradycardia after spinal injury may suggest neurogenic shock, but bleeding must still be excluded.",
+      "قد تخفف حاصرات بيتا تسرع القلب. هبوط الضغط مع بطء القلب النسبي بعد أذية العمود قد يوحي بصدمة عصبية مع ضرورة استبعاد النزف."
+    ]
+  },
+  {
+    "id": "nf-2196",
+    "number": 2196,
+    "title": "Question 2196",
+    "topic": "emergency",
+    "question": [
+      "A patient in suspected shock is alert, has no trauma and can tolerate lying flat without respiratory distress. Which initial position is reasonable while treatment proceeds?",
+      [
+        "Standing unsupported",
+        "Prone regardless of respiratory status",
+        "Supine if tolerated",
+        "Head-down Trendelenburg for every shock patient"
+      ],
+      2,
+      "Supine positioning is reasonable under these conditions."
+    ],
+    "keyIdea": "Positioning supports care but does not correct the underlying shock mechanism.",
+    "keyIdeaAr": "تدعم الوضعية الرعاية لكنها لا تعالج آلية الصدمة الأساسية.",
+    "rationales": [
+      "Standing risks falls and worse perfusion.",
+      "Prone positioning is not a universal shock treatment.",
+      "Supine positioning is reasonable under these conditions.",
+      "Head-down positioning is not routine for all shock."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 166 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "If supine positioning worsens breathing, adapt it. Trauma, pregnancy and pulmonary edema can change positioning decisions; leg elevation is not mandatory.",
+      "إذا زاد الاستلقاء ضيق النفس فعدّل الوضعية. قد تغير الرضوض والحمل والوذمة الرئوية القرار؛ رفع الساقين ليس إلزامياً."
+    ]
+  },
+  {
+    "id": "nf-2197",
+    "number": 2197,
+    "title": "Question 2197",
+    "topic": "emergency",
+    "question": [
+      "At an emergency department entrance, a man reports that his wife is bleeding heavily inside their car. What is the first nursing action?",
+      [
+        "Give routine discharge instructions",
+        "Activate assistance and promptly assess and triage the bleeding patient safely",
+        "Complete registration first",
+        "Tell him to return later"
+      ],
+      1,
+      "Heavy bleeding may be immediately life-threatening."
+    ],
+    "keyIdea": "Triage prioritizes actual or threatened life functions.",
+    "keyIdeaAr": "يعطي الفرز الأولوية للوظائف الحيوية المتأثرة أو المهددة.",
+    "rationales": [
+      "Discharge teaching does not address the emergency.",
+      "Heavy bleeding may be immediately life-threatening.",
+      "Registration must not delay urgent triage.",
+      "Delay may be dangerous."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 169 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "If the area is unsafe, request appropriate support before approaching. Once assessed, control severe hemorrhage and other life threats.",
+      "إذا كانت المنطقة غير آمنة فاطلب الدعم المناسب قبل الاقتراب. بعد التقييم اضبط النزف الشديد والتهديدات الأخرى للحياة."
+    ]
+  },
+  {
+    "id": "nf-2198",
+    "number": 2198,
+    "title": "Question 2198",
+    "topic": "emergency",
+    "question": [
+      "A decontaminated patient has confirmed organophosphate poisoning with excessive bronchial secretions and bronchospasm. Which prescribed medication counters muscarinic effects?",
+      [
+        "Atropine",
+        "Insulin",
+        "Naloxone",
+        "Vitamin K"
+      ],
+      0,
+      "Atropine blocks muscarinic acetylcholine effects."
+    ],
+    "keyIdea": "Atropine is used for cholinergic toxicity, not every chemical exposure. Staff safety and ventilatory support remain essential.",
+    "keyIdeaAr": "يستخدم الأتروبين للسمية الكولينية لا لجميع التعرضات الكيميائية. تبقى سلامة الطاقم ودعم التهوية أساسيين.",
+    "rationales": [
+      "Atropine blocks muscarinic acetylcholine effects.",
+      "Insulin is used for glucose-related indications.",
+      "Naloxone reverses opioid effects.",
+      "Vitamin K addresses selected coagulation problems."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 171 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 special circumstances",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+    "answerDistinction": [
+      "Different toxins need different treatments. Oxime therapy may also be indicated in organophosphate poisoning according to specialist protocols.",
+      "تتطلب السموم المختلفة علاجات مختلفة. قد يلزم الأوكسيم أيضاً في تسمم الفوسفات العضوية وفق بروتوكولات الاختصاصيين."
+    ]
+  },
+  {
+    "id": "nf-2199",
+    "number": 2199,
+    "title": "Question 2199",
+    "topic": "emergency",
+    "question": [
+      "Which patient waiting in a clinic requires immediate assessment?",
+      [
+        "A stable patient requesting a routine refill",
+        "A patient requesting an old vaccine record",
+        "A stable patient attending dietary education",
+        "A patient with heart failure who ran out of diuretics and now has new breathlessness and frothy sputum"
+      ],
+      3,
+      "New respiratory symptoms may indicate acute pulmonary congestion."
+    ],
+    "keyIdea": "Acute respiratory or circulatory changes take priority over stable routine needs.",
+    "keyIdeaAr": "تتقدم التغيرات التنفسية أو الدورانية الحادة على الاحتياجات الروتينية المستقرة.",
+    "rationales": [
+      "Stable refills are lower urgency.",
+      "Records are administrative.",
+      "Stable education is lower urgency.",
+      "New respiratory symptoms may indicate acute pulmonary congestion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 178 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Severe dyspnea, hypoxemia or confusion requires emergency escalation. A medication refill without new symptoms may be routine.",
+      "ضيق النفس الشديد أو نقص الأكسجة أو الارتباك يستلزم التصعيد الإسعافي. تجديد الدواء دون أعراض جديدة قد يكون روتينياً."
+    ]
+  },
+  {
+    "id": "nf-2200",
+    "number": 2200,
+    "title": "Question 2200",
+    "topic": "emergency",
+    "question": [
+      "A colleague suddenly coughs while eating but can speak clearly and cough forcefully. What should the nurse do initially?",
+      [
+        "Perform blind finger sweeps",
+        "Force the person to drink water",
+        "Encourage coughing and monitor closely",
+        "Immediately perform abdominal thrusts"
+      ],
+      2,
+      "Effective cough may clear mild obstruction."
+    ],
+    "keyIdea": "Differentiate effective cough from severe obstruction with inability to speak or cough effectively.",
+    "keyIdeaAr": "ميّز السعال الفعال عن الانسداد الشديد مع عدم القدرة على الكلام أو السعال الفعال.",
+    "rationales": [
+      "Blind sweeps may worsen obstruction.",
+      "Water is not an obstruction-clearing treatment.",
+      "Effective cough may clear mild obstruction.",
+      "Thrusts are for severe obstruction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 179 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 adult BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+    "answerDistinction": [
+      "If cough becomes ineffective, follow the 2025 AHA severe obstruction sequence. If unresponsive, begin CPR.",
+      "إذا أصبح السعال غير فعال فاتبع تسلسل AHA 2025 للانسداد الشديد. عند فقد الاستجابة ابدأ الإنعاش."
+    ]
+  },
+  {
+    "id": "nf-2201",
+    "number": 2201,
+    "title": "Question 2201",
+    "topic": "emergency",
+    "question": [
+      "Several ward patients are arriving in ICU. Which patient requires immediate bedside stabilization during handover?",
+      [
+        "Nonurgent transfer scheduled tomorrow",
+        "Acute respiratory failure with worsening oxygenation",
+        "Stable transfer for routine monitoring",
+        "Stable transfer for elective observation"
+      ],
+      1,
+      "Active respiratory failure threatens oxygen delivery."
+    ],
+    "keyIdea": "Use structured handover while addressing life threats rather than waiting for the report to finish.",
+    "keyIdeaAr": "استخدم تسليماً منظماً مع معالجة التهديدات للحياة بدلاً من انتظار اكتمال التقرير.",
+    "rationales": [
+      "A planned nonurgent transfer is lower priority.",
+      "Active respiratory failure threatens oxygen delivery.",
+      "Stable monitoring is less urgent.",
+      "Elective observation does not take priority over respiratory compromise."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 184 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "If another patient has cardiac arrest or catastrophic hemorrhage, prioritize immediate resuscitation needs and mobilize available teams.",
+      "إذا كان مريض آخر في توقف قلب أو نزف كارثي فرتب الأولوية حسب الحاجة للإنعاش وحشد الفرق المتاحة."
+    ]
+  },
+  {
+    "id": "nf-2202",
+    "number": 2202,
+    "title": "Question 2202",
+    "topic": "emergency",
+    "question": [
+      "A patient in cardiac arrest has an unverified handwritten request against CPR. No recognized DNR has been confirmed, and local policy requires CPR while uncertain wishes are clarified. What should the team do?",
+      [
+        "Start CPR while urgently verifying the directive",
+        "Ignore even a subsequently verified valid directive",
+        "Withhold all treatment and comfort measures",
+        "Delay all action until relatives arrive"
+      ],
+      0,
+      "Under the stated policy, initiate time-critical treatment while clarifying the directive."
+    ],
+    "keyIdea": "DNR validity depends on jurisdiction and institutional rules; this scenario explicitly states the applicable policy.",
+    "keyIdeaAr": "تعتمد صلاحية عدم الإنعاش على النظام وسياسة المؤسسة؛ يحدد السيناريو السياسة المعمول بها صراحة.",
+    "rationales": [
+      "Under the stated policy, initiate time-critical treatment while clarifying the directive.",
+      "Verified valid wishes require appropriate recognition.",
+      "DNR does not mean withholding all care.",
+      "Delay may harm the patient."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 186 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 ethics",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/ethics"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/ethics",
+    "answerDistinction": [
+      "A recognized valid DNACPR order may justify withholding CPR. Continue appropriate care and comfort measures irrespective of CPR status.",
+      "قد يبرر أمر عدم الإنعاش المعترف به عدم بدء الإنعاش. استمر بالرعاية وتخفيف المعاناة بغض النظر عن حالة الإنعاش."
+    ]
+  },
+  {
+    "id": "nf-2203",
+    "number": 2203,
+    "title": "Question 2203",
+    "topic": "emergency",
+    "question": [
+      "An adult with major burns receives protocol-guided fluid resuscitation. Heart rate is 120/min, but current urine output and perfusion trends are unavailable. Which nursing action is best?",
+      [
+        "Give repeated saline boluses based solely on heart rate",
+        "Stop all fluids without assessment",
+        "Increase fluid to an arbitrary rate",
+        "Assess urine output and other perfusion endpoints before protocol-guided adjustment"
+      ],
+      3,
+      "Titration requires response assessment and consideration of other causes of tachycardia."
+    ],
+    "keyIdea": "Burn resuscitation requires individualized monitoring to avoid both inadequate and excessive fluids.",
+    "keyIdeaAr": "يتطلب إنعاش الحروق مراقبة فردية لتجنب نقص السوائل وفرطها.",
+    "rationales": [
+      "Heart rate alone does not justify repeated boluses.",
+      "Stopping needed fluid may worsen shock.",
+      "Arbitrary rates ignore patient size and response.",
+      "Titration requires response assessment and consideration of other causes of tachycardia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 187 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ABA burn shock guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38051821/"
+      },
+      {
+        "label": "UTHealth burn resuscitation protocol",
+        "url": "https://med.uth.edu/surgery/burn-resuscitation-protocol/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/38051821/",
+    "answerDistinction": [
+      "Inadequate perfusion or urine output requires escalation and adjustment per protocol. Excessive edema or adequate output may alter the plan.",
+      "عدم كفاية التروية أو البول يستدعي التصعيد والتعديل وفق البروتوكول. قد تغير الوذمة المفرطة أو كفاية البول الخطة."
+    ]
+  },
+  {
+    "id": "nf-2204",
+    "number": 2204,
+    "title": "Question 2204",
+    "topic": "emergency",
+    "question": [
+      "A trauma patient has no obvious catastrophic external hemorrhage. Which structured framework guides the primary survey?",
+      [
+        "Disability and exposure before airway assessment",
+        "Routine discharge assessment",
+        "Airway, breathing, circulation, disability, exposure (ABCDE)",
+        "Complete medical history first"
+      ],
+      2,
+      "ABCDE identifies and treats immediate life threats systematically."
+    ],
+    "keyIdea": "Treat life threats as they are found and reassess after intervention.",
+    "keyIdeaAr": "عالج التهديدات للحياة عند اكتشافها وأعد التقييم بعد التدخل.",
+    "rationales": [
+      "Airway and breathing generally precede disability and exposure.",
+      "Discharge assessment is inappropriate.",
+      "ABCDE identifies and treats immediate life threats systematically.",
+      "History must not delay stabilization."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 188 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Catastrophic external hemorrhage may require control before conventional ABCDE. Cardiac arrest follows the resuscitation algorithm.",
+      "قد يتطلب النزف الخارجي الكارثي ضبطه قبل ABCDE التقليدي. توقف القلب يتبع خوارزمية الإنعاش."
+    ]
+  },
+  {
+    "id": "nf-2205",
+    "number": 2205,
+    "title": "Question 2205",
+    "topic": "emergency",
+    "question": [
+      "A child develops hypoxemia, tachypnea and patchy lung opacities after a significant blunt blow to the chest. Which injury best explains the findings?",
+      [
+        "Ankle sprain",
+        "Pulmonary contusion",
+        "Superficial abrasion alone",
+        "Appendicitis"
+      ],
+      1,
+      "Blunt trauma can injure lung tissue, causing hemorrhage and edema."
+    ],
+    "keyIdea": "Pulmonary contusion can evolve after blunt chest trauma. Mechanism alone does not prove the diagnosis.",
+    "keyIdeaAr": "قد تتطور كدمة الرئة بعد رض الصدر الكليل. آلية الإصابة وحدها لا تثبت التشخيص.",
+    "rationales": [
+      "An ankle injury is unrelated.",
+      "Blunt trauma can injure lung tissue, causing hemorrhage and edema.",
+      "An abrasion alone does not explain pulmonary opacities.",
+      "Appendicitis does not cause traumatic lung injury."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 190 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Sudden collapse immediately after precordial impact may suggest commotio cordis; unilateral absent breath sounds with instability raises concern for tension pneumothorax.",
+      "الانهيار المفاجئ بعد ضربة أمام القلب قد يوحي بارتجاج القلب؛ غياب أصوات التنفس أحادياً مع عدم الاستقرار يثير احتمال استرواح الصدر الضاغط."
+    ]
+  },
+  {
+    "id": "nf-2206",
+    "number": 2206,
+    "title": "Question 2206",
+    "topic": "emergency",
+    "question": [
+      "A child with a head injury has reduced consciousness, gurgling respirations and suspected cervical injury. What is the priority?",
+      [
+        "Maintain airway and ventilation while minimizing cervical movement",
+        "Take a detailed school history",
+        "Send directly to CT without airway stabilization",
+        "Measure abdominal circumference"
+      ],
+      0,
+      "Airway obstruction and hypoventilation are immediate threats."
+    ],
+    "keyIdea": "Prevent secondary brain injury by treating hypoxia and poor perfusion.",
+    "keyIdeaAr": "امنع الأذية الدماغية الثانوية بمعالجة نقص الأكسجة وضعف التروية.",
+    "rationales": [
+      "Airway obstruction and hypoventilation are immediate threats.",
+      "History is secondary.",
+      "Imaging must not delay lifesaving stabilization.",
+      "Abdominal circumference does not address the problem."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 192 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "With stable airway and breathing, assess circulation and neurologic status and arrange imaging. Major hemorrhage may need concurrent treatment.",
+      "عند استقرار مجرى الهواء والتنفس قيّم الدورة الدموية والحالة العصبية ورتب التصوير. قد يحتاج النزف الكبير علاجاً متزامناً."
+    ]
+  },
+  {
+    "id": "nf-2207",
+    "number": 2207,
+    "title": "Question 2207",
+    "topic": "emergency",
+    "question": [
+      "After airway and breathing stabilization, which assessment best evaluates developing burn shock in a patient with extensive burns?",
+      [
+        "Hair length and eye color",
+        "Burn appearance alone",
+        "Height only",
+        "BP, pulse, peripheral perfusion and urine output trends"
+      ],
+      3,
+      "These trends assess circulation and organ perfusion."
+    ],
+    "keyIdea": "Capillary leakage can deplete intravascular fluid even when tissue edema is visible.",
+    "keyIdeaAr": "قد يؤدي تسرب الشعيرات إلى نقص السوائل داخل الأوعية رغم وجود وذمة نسيجية.",
+    "rationales": [
+      "Hair and eye features do not assess shock.",
+      "Burn appearance cannot establish resuscitation adequacy.",
+      "Height alone cannot identify shock.",
+      "These trends assess circulation and organ perfusion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 193 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ABA burn shock guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38051821/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/38051821/",
+    "answerDistinction": [
+      "If airway edema or hypoxemia develops, airway and breathing become immediate priorities. Fluid adjustments require protocol-specific endpoints.",
+      "إذا ظهرت وذمة مجرى الهواء أو نقص الأكسجة تعود أولوية مجرى الهواء والتنفس. يتطلب تعديل السوائل مؤشرات البروتوكول."
+    ]
+  },
+  {
+    "id": "nf-2208",
+    "number": 2208,
+    "title": "Question 2208",
+    "topic": "emergency",
+    "question": [
+      "A medically stable 18-year-old has a spiral fracture and evidence of previously healed fractures. Abuse is a possibility. What is the appropriate initial nursing action?",
+      [
+        "Assume the fracture pattern proves abuse",
+        "Ignore previous injuries because the patient is an adult",
+        "Speak privately with the patient using nonjudgmental questions and assess safety",
+        "Publicly accuse the companion"
+      ],
+      2,
+      "Private assessment supports disclosure and safety planning."
+    ],
+    "keyIdea": "Assess the history and safety without assuming causation; follow local safeguarding requirements.",
+    "keyIdeaAr": "قيّم التاريخ والسلامة دون افتراض السبب؛ اتبع متطلبات الحماية المحلية.",
+    "rationales": [
+      "Fracture pattern alone cannot prove abuse.",
+      "Previous injuries warrant contextual assessment.",
+      "Private assessment supports disclosure and safety planning.",
+      "Public accusation can increase risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 195 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Immediate danger warrants urgent safeguarding. If medically unstable, prioritize lifesaving care while ensuring safety.",
+      "الخطر الفوري يستوجب حماية عاجلة. إذا كان المريض غير مستقر طبياً فتتقدم الرعاية المنقذة للحياة مع ضمان السلامة."
+    ]
+  },
+  {
+    "id": "nf-2209",
+    "number": 2209,
+    "title": "Question 2209",
+    "topic": "emergency",
+    "question": [
+      "A school nurse administers a prescribed rescue bronchodilator to a child with acute wheezing and breathing difficulty according to the asthma action plan. Which service is being provided?",
+      [
+        "Administrative record review only",
+        "Acute or emergency care",
+        "Screening asymptomatic students",
+        "Primary prevention before disease onset"
+      ],
+      1,
+      "This treats an acute symptom episode."
+    ],
+    "keyIdea": "School nursing combines preventive services and acute illness management.",
+    "keyIdeaAr": "يجمع التمريض المدرسي بين الخدمات الوقائية وتدبير الأمراض الحادة.",
+    "rationales": [
+      "Medication administration is direct care.",
+      "This treats an acute symptom episode.",
+      "The child has symptoms rather than a screening indication.",
+      "Asthma already exists."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 199 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Routine inhaler teaching between episodes is education. Severe symptoms or inadequate response require emergency escalation.",
+      "التعليم الروتيني للبخاخ بين النوبات تثقيف صحي. الأعراض الشديدة أو عدم الاستجابة يتطلبان التصعيد الإسعافي."
+    ]
+  },
+  {
+    "id": "nf-2210",
+    "number": 2210,
+    "title": "Question 2210",
+    "topic": "emergency",
+    "question": [
+      "During adult CPR, bag-mask ventilation does not produce visible chest rise. Which action corrects common reversible problems while minimizing interruptions?",
+      [
+        "Reposition the airway and optimize the mask seal, then reassess",
+        "Force larger breaths without checking the airway",
+        "Stop compressions until intubation",
+        "Assume ventilation is effective"
+      ],
+      0,
+      "Airway positioning and mask seal affect effective ventilation."
+    ],
+    "keyIdea": "Ventilate sufficiently to produce visible chest rise while avoiding excessive ventilation.",
+    "keyIdeaAr": "هوِّ بما يكفي لارتفاع الصدر بشكل مرئي مع تجنب فرط التهوية.",
+    "rationales": [
+      "Airway positioning and mask seal affect effective ventilation.",
+      "Excessive pressure may cause gastric inflation and harm.",
+      "Prolonged compression pauses reduce CPR quality.",
+      "Absent chest rise indicates ineffective ventilation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 201 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 adult BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+    "answerDistinction": [
+      "With suspected cervical trauma, start with jaw thrust and appropriate adjuncts; if ineffective, prioritize airway opening. Suspected obstruction needs specific assessment.",
+      "عند الاشتباه برض عنقي ابدأ بدفع الفك والوسائل المناسبة؛ إذا فشل فأعط الأولوية لفتح المجرى. يحتاج الانسداد المشتبه تقييماً نوعياً."
+    ]
+  },
+  {
+    "id": "nf-2211",
+    "number": 2211,
+    "title": "Question 2211",
+    "topic": "emergency",
+    "question": [
+      "A patient with facial trauma has blood and secretions obstructing the mouth and suspected cervical injury. What is the immediate priority?",
+      [
+        "Delay airway care until cervical imaging",
+        "Leave the patient unattended",
+        "Perform detailed dental assessment first",
+        "Maintain airway patency with appropriate suction and support while minimizing cervical motion"
+      ],
+      3,
+      "Blood and secretions can cause life-threatening obstruction."
+    ],
+    "keyIdea": "Coordinate airway management and spinal precautions; effective oxygenation takes priority.",
+    "keyIdeaAr": "نسق تدبير مجرى الهواء واحتياطات العمود؛ الأكسجة الفعالة لها الأولوية.",
+    "rationales": [
+      "Imaging must not delay airway care.",
+      "Unattended obstruction is dangerous.",
+      "Dental assessment is secondary.",
+      "Blood and secretions can cause life-threatening obstruction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 204 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      },
+      {
+        "label": "AHA 2025 adult BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "If basic maneuvers fail, escalate for advanced airway support. If the airway is stable, proceed with the remainder of the trauma survey.",
+      "إذا فشلت المناورات الأساسية فصعّد لدعم متقدم لمجرى الهواء. إذا استقر فأكمل مسح الرضوض."
+    ]
+  },
+  {
+    "id": "nf-2212",
+    "number": 2212,
+    "title": "Question 2212",
+    "topic": "emergency",
+    "question": [
+      "A trauma patient has chest pain and immediately life-threatening external bleeding from a leg wound. The airway is patent and the patient is breathing. What action cannot wait?",
+      [
+        "Send to imaging without controlling bleeding",
+        "Provide routine discharge instructions",
+        "Control catastrophic external hemorrhage while the team evaluates chest symptoms",
+        "Complete a pain history first"
+      ],
+      2,
+      "Catastrophic bleeding needs immediate control."
+    ],
+    "keyIdea": "Trauma priorities follow immediate threats, not pain scores alone.",
+    "keyIdeaAr": "تتبع أولويات الرضوض التهديدات الفورية لا درجات الألم وحدها.",
+    "rationales": [
+      "Imaging must not delay hemorrhage control.",
+      "Discharge education is inappropriate.",
+      "Catastrophic bleeding needs immediate control.",
+      "History would delay urgent treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 205 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "If bleeding is minor but chest pain is accompanied by severe respiratory compromise, prioritize that life threat. Concurrent care is preferred when staff are available.",
+      "إذا كان النزف طفيفاً وألم الصدر مع اضطراب تنفسي شديد فأعط الأولوية لذلك التهديد. يفضل العلاج المتزامن عند توفر الطاقم."
+    ]
+  },
+  {
+    "id": "nf-2213",
+    "number": 2213,
+    "title": "Question 2213",
+    "topic": "emergency",
+    "question": [
+      "Before substantial fluid resuscitation, a major burn causes plasma loss into tissue without significant red-cell loss. Which lab change may reflect hemoconcentration?",
+      [
+        "Normal hematocrit proving adequate resuscitation",
+        "Increased hematocrit",
+        "A guaranteed hematocrit fall from plasma loss alone",
+        "Platelet count as a definitive burn-depth test"
+      ],
+      1,
+      "Plasma loss can concentrate circulating red cells."
+    ],
+    "keyIdea": "Early burn-related plasma leakage can increase hematocrit.",
+    "keyIdeaAr": "قد يزيد تسرب البلازما المبكر المرتبط بالحرق الهيماتوكريت.",
+    "rationales": [
+      "Hematocrit alone cannot establish adequate perfusion.",
+      "Plasma loss can concentrate circulating red cells.",
+      "Isolated plasma loss tends to increase hematocrit.",
+      "Platelet count does not determine burn depth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 206 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "UTHealth burn resuscitation protocol",
+        "url": "https://med.uth.edu/surgery/burn-resuscitation-protocol/"
+      }
+    ],
+    "reference": "https://med.uth.edu/surgery/burn-resuscitation-protocol/",
+    "answerDistinction": [
+      "Fluid administration may cause hemodilution, and concurrent hemorrhage or anemia may change the pattern. Interpret serial results in context.",
+      "قد تسبب السوائل تخفيف الدم، وقد يغير النزف المتزامن أو فقر الدم النمط. فسّر النتائج المتسلسلة في سياقها."
+    ]
+  },
+  {
+    "id": "nf-2214",
+    "number": 2214,
+    "title": "Question 2214",
+    "topic": "emergency",
+    "question": [
+      "A stable patient with mixed full-thickness and partial-thickness burns reports severe pain and distress. What should the nurse do?",
+      [
+        "Assess pain, administer prescribed analgesia and reassess",
+        "Assume all full-thickness burns are painless throughout",
+        "Withhold analgesia until healing",
+        "Use reassurance alone regardless of pain"
+      ],
+      0,
+      "Analgesia with reassessment addresses actual pain."
+    ],
+    "keyIdea": "Burn depth and pain vary across the wound; assess rather than assuming absence of pain.",
+    "keyIdeaAr": "يختلف عمق الحرق والألم عبر الجرح؛ قيّم بدلاً من افتراض غياب الألم.",
+    "rationales": [
+      "Analgesia with reassessment addresses actual pain.",
+      "Adjacent areas and procedures may be very painful.",
+      "Withholding needed analgesia is inappropriate.",
+      "Reassurance alone may be insufficient."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 207 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Respiratory depression or instability requires ABC assessment and analgesia review. Procedural pain may need a separate plan.",
+      "يحتاج تثبيط التنفس أو عدم الاستقرار إلى تقييم الوظائف الحيوية ومراجعة التسكين. قد يتطلب ألم الإجراءات خطة منفصلة."
+    ]
+  },
+  {
+    "id": "nf-2215",
+    "number": 2215,
+    "title": "Question 2215",
+    "topic": "emergency",
+    "question": [
+      "Authorities recommend thyroid blocking for eligible people during a radioactive iodine emergency. Which medication serves this specific purpose?",
+      [
+        "Vitamin K",
+        "Naloxone",
+        "Atropine",
+        "Potassium iodide"
+      ],
+      3,
+      "KI reduces thyroid uptake of radioactive iodine when used as directed."
+    ],
+    "keyIdea": "Potassium iodide protects the thyroid from radioactive iodine, not from every form of radiation.",
+    "keyIdeaAr": "يحمي يوديد البوتاسيوم الدرقية من اليود المشع لا من جميع أشكال الإشعاع.",
+    "rationales": [
+      "Vitamin K does not block iodine uptake.",
+      "Naloxone reverses opioid effects.",
+      "Atropine does not provide thyroid protection.",
+      "KI reduces thyroid uptake of radioactive iodine when used as directed."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 209 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC potassium iodide guidance",
+        "url": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html",
+    "answerDistinction": [
+      "Other radioactive materials or external radiation are not addressed by KI. Use it only when directed by public-health or medical authorities.",
+      "لا يعالج KI المواد المشعة الأخرى أو الإشعاع الخارجي. استخدمه فقط بتوجيه الجهات الصحية أو الطبية."
+    ]
+  },
+  {
+    "id": "nf-2216",
+    "number": 2216,
+    "title": "Question 2216",
+    "topic": "emergency",
+    "question": [
+      "Following chest trauma, an adult has a respiratory rate of 6/min, shallow breathing and declining awareness. Which interpretation is most appropriate?",
+      [
+        "Proof of adequate gas exchange",
+        "No need for reassessment because a pulse is present",
+        "Severe ventilatory compromise",
+        "Normal quiet breathing"
+      ],
+      2,
+      "Slow shallow breathing with impaired awareness indicates inadequate ventilation."
+    ],
+    "keyIdea": "Respiratory compromise may cause tachypnea early or bradypnea with exhaustion or depressed drive.",
+    "keyIdeaAr": "قد يسبب اضطراب التنفس تسرعاً مبكراً أو بطئاً مع الإنهاك أو تثبيط الدافع التنفسي.",
+    "rationales": [
+      "These findings do not establish adequate gas exchange.",
+      "A pulse does not exclude respiratory failure.",
+      "Slow shallow breathing with impaired awareness indicates inadequate ventilation.",
+      "This is abnormal breathing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 210 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Rapid breathing with increased work also warrants assessment. Absent or inadequate breathing requires appropriate ventilation support and circulation assessment.",
+      "يستوجب التنفس السريع مع زيادة الجهد التقييم أيضاً. غياب التنفس أو عدم كفايته يتطلب دعم التهوية وتقييم الدورة الدموية."
+    ]
+  },
+  {
+    "id": "nf-2217",
+    "number": 2217,
+    "title": "Question 2217",
+    "topic": "emergency",
+    "question": [
+      "An unstable trauma patient is scheduled for CT. What must be addressed before transfer to the scanner?",
+      [
+        "CT regardless of respiratory compromise",
+        "Immediate ABC threats and safe monitored transport",
+        "All routine admission paperwork",
+        "Removal of monitoring"
+      ],
+      1,
+      "Treat immediate threats and arrange appropriate support for transport."
+    ],
+    "keyIdea": "Imaging should be coordinated with stabilization and trauma-team decisions.",
+    "keyIdeaAr": "ينبغي تنسيق التصوير مع التثبيت وقرارات فريق الرضوض.",
+    "rationales": [
+      "Imaging does not replace resuscitation.",
+      "Treat immediate threats and arrange appropriate support for transport.",
+      "Paperwork must not delay care.",
+      "Unstable patients require monitoring."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 212 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "If stable, proceed with indicated imaging promptly. In an unstable patient with internal hemorrhage, definitive bleeding control may take priority over CT.",
+      "إذا استقر المريض فأجر التصوير المناسب سريعاً. في عدم الاستقرار مع نزف داخلي قد يتقدم ضبط النزف النهائي على التصوير."
+    ]
+  },
+  {
+    "id": "nf-2218",
+    "number": 2218,
+    "title": "Question 2218",
+    "topic": "emergency",
+    "question": [
+      "During traumatic cardiac arrest with extensive blood loss, which reversible cause in the Hs and Ts framework is most directly implicated?",
+      [
+        "Hypovolemia",
+        "Chronic hypertension",
+        "Stable cataract",
+        "Chronic eczema"
+      ],
+      0,
+      "Major blood loss can cause critical hypovolemia and arrest."
+    ],
+    "keyIdea": "Trauma is a clinical context rather than one H or T; identify the specific reversible mechanism.",
+    "keyIdeaAr": "الرضوض سياق سريري وليست سبباً واحداً من Hs وTs؛ حدد الآلية المحددة القابلة للعكس.",
+    "rationales": [
+      "Major blood loss can cause critical hypovolemia and arrest.",
+      "Chronic hypertension is not the relevant reversible cause.",
+      "Cataract does not explain circulatory collapse.",
+      "Eczema does not explain traumatic arrest."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 213 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 adult ALS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+      },
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+    "answerDistinction": [
+      "Tension pneumothorax or tamponade may also cause traumatic arrest, depending on clinical findings.",
+      "قد يسبب استرواح الصدر الضاغط أو الاندحاس القلبي توقف القلب الرضي أيضاً حسب العلامات السريرية."
+    ]
+  },
+  {
+    "id": "nf-2219",
+    "number": 2219,
+    "title": "Question 2219",
+    "topic": "emergency",
+    "question": [
+      "A patient with suspected infection develops new hypotension and altered mental status. Which concern requires urgent escalation?",
+      [
+        "Uncomplicated infection requiring no reassessment",
+        "Normal aging",
+        "Definite septic shock without further evaluation",
+        "Possible sepsis with organ dysfunction and impaired perfusion"
+      ],
+      3,
+      "Hypotension and altered awareness suggest organ dysfunction and possible shock."
+    ],
+    "keyIdea": "Recognize and escalate suspected sepsis promptly without waiting for every formal criterion.",
+    "keyIdeaAr": "تعرف على الإنتان المشتبه وصعّد سريعاً دون انتظار اكتمال جميع المعايير.",
+    "rationales": [
+      "These are concerning findings, not uncomplicated infection.",
+      "Acute changes are not normal aging.",
+      "Formal septic shock criteria require further assessment.",
+      "Hypotension and altered awareness suggest organ dysfunction and possible shock."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 215 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Sepsis-3 definitions",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/",
+    "answerDistinction": [
+      "Sepsis-3 septic shock has additional criteria including vasopressor requirement and elevated lactate despite adequate volume resuscitation. Other shock causes remain possible.",
+      "للصدمة الإنتانية وفق Sepsis-3 معايير إضافية تشمل الحاجة لرافعات الضغط وارتفاع اللاكتات رغم الإنعاش الحجمي الكافي. تبقى أسباب الصدمة الأخرى ممكنة."
+    ]
+  },
+  {
+    "id": "nf-2220",
+    "number": 2220,
+    "title": "Question 2220",
+    "topic": "emergency",
+    "question": [
+      "A patient with neck and chest burns from an enclosed-space fire is awake and breathing spontaneously. Which action is appropriate alongside urgent airway assessment?",
+      [
+        "Use topical cream as sole treatment",
+        "Exclude carbon monoxide poisoning with normal standard pulse oximetry",
+        "Provide high-concentration oxygen for suspected smoke inhalation",
+        "Wait until all dressings are applied"
+      ],
+      2,
+      "High-concentration oxygen is indicated for suspected smoke inhalation and CO exposure."
+    ],
+    "keyIdea": "Neck and chest burns can coexist with airway edema and toxic inhalation.",
+    "keyIdeaAr": "قد تترافق حروق العنق والصدر مع وذمة مجرى الهواء والاستنشاق السام.",
+    "rationales": [
+      "Cream cannot treat inhalation injury.",
+      "Conventional pulse oximetry can be misleading in CO poisoning.",
+      "High-concentration oxygen is indicated for suspected smoke inhalation and CO exposure.",
+      "Dressings must not delay respiratory care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 218 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      },
+      {
+        "label": "AHA 2025 special circumstances",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Stridor or progressive swelling may require urgent advanced airway management. Isolated superficial burns without smoke exposure do not automatically require high-concentration oxygen.",
+      "قد يتطلب الصرير أو التورم المتفاقم تدبيراً متقدماً عاجلاً لمجرى الهواء. الحروق السطحية المعزولة دون دخان لا تتطلب تلقائياً أكسجين عالي التركيز."
+    ]
+  },
+  {
+    "id": "nf-2221",
+    "number": 2221,
+    "title": "Question 2221",
+    "topic": "emergency",
+    "question": [
+      "A trained rescuer must open the airway of an unresponsive adult with suspected cervical spine trauma. Which initial maneuver is preferred?",
+      [
+        "Avoid opening the airway",
+        "Jaw thrust without head extension",
+        "Forceful neck hyperextension",
+        "Blind finger sweep"
+      ],
+      1,
+      "Jaw thrust initially minimizes cervical movement."
+    ],
+    "keyIdea": "Spinal-motion precautions must be balanced against effective airway opening.",
+    "keyIdeaAr": "يجب موازنة احتياطات حركة العمود مع فتح مجرى الهواء الفعال.",
+    "rationales": [
+      "Oxygenation cannot be withheld.",
+      "Jaw thrust initially minimizes cervical movement.",
+      "Forceful extension is unnecessary.",
+      "Blind sweeping may worsen obstruction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 225 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 adult BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+    "answerDistinction": [
+      "If jaw thrust and appropriate airway adjunct fail, AHA guidance supports head tilt–chin lift because effective ventilation is essential.",
+      "إذا فشل دفع الفك والوسيلة الهوائية المناسبة تدعم إرشادات AHA إمالة الرأس ورفع الذقن لأن التهوية الفعالة أساسية."
+    ]
+  },
+  {
+    "id": "nf-2222",
+    "number": 2222,
+    "title": "Question 2222",
+    "topic": "emergency",
+    "question": [
+      "A toxicology team orders alkalinization for clinically significant salicylate poisoning. Which prescribed medication is used?",
+      [
+        "Sodium bicarbonate",
+        "Vitamin K as the usual antidote",
+        "Protamine",
+        "Naloxone"
+      ],
+      0,
+      "Bicarbonate is used for serum and urinary alkalinization."
+    ],
+    "keyIdea": "The recalled vitamin K answer is inaccurate. Alkalinization and electrolyte management may reduce salicylate toxicity and enhance elimination.",
+    "keyIdeaAr": "جواب فيتامين K المسترجع غير دقيق. قد يقلل جعل الوسط قلوياً وضبط الشوارد سمية الساليسيلات ويعزز الإطراح.",
+    "rationales": [
+      "Bicarbonate is used for serum and urinary alkalinization.",
+      "Vitamin K is not standard therapy for salicylate toxicity.",
+      "Protamine reverses heparin effects.",
+      "Naloxone reverses opioid effects."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 229 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACMT salicylate toxicity guidance",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4371029/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4371029/",
+    "answerDistinction": [
+      "Severe toxicity, altered mental status or pulmonary edema may require urgent hemodialysis consultation. Treatment is directed by toxicology and clinical findings.",
+      "قد تتطلب السمية الشديدة أو اضطراب الوعي أو الوذمة الرئوية استشارة عاجلة للغسيل الدموي. يوجه العلاج اختصاصي السموم والحالة السريرية."
+    ]
+  },
+  {
+    "id": "nf-2223",
+    "number": 2223,
+    "title": "Question 2223",
+    "topic": "emergency",
+    "question": [
+      "After resuscitation from drowning-related respiratory arrest, a child has persistent hypoxemia and elevated lactate. Which acid-base complication is plausible?",
+      [
+        "Inevitable metabolic alkalosis",
+        "Normal pH guaranteed by initial resuscitation",
+        "Normal electrolytes proving complete recovery",
+        "Acidosis due to inadequate ventilation and tissue hypoxia"
+      ],
+      3,
+      "Hypoventilation may cause respiratory acidosis and hypoxia may cause lactic acidosis."
+    ],
+    "keyIdea": "Drowning causes hypoxia that can progress from respiratory arrest to cardiac arrest.",
+    "keyIdeaAr": "يسبب الغرق نقص الأكسجة الذي قد يتطور من توقف التنفس إلى توقف القلب.",
+    "rationales": [
+      "Alkalosis is not inevitable.",
+      "Resuscitation does not guarantee normal gas exchange.",
+      "Electrolytes alone cannot establish recovery.",
+      "Hypoventilation may cause respiratory acidosis and hypoxia may cause lactic acidosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 230 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 special circumstances",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+    "answerDistinction": [
+      "As oxygenation and perfusion recover, acidosis may resolve. Persistent abnormalities require ongoing respiratory and circulatory assessment.",
+      "مع تحسن الأكسجة والتروية قد يزول الحماض. تستدعي الاضطرابات المستمرة تقييماً تنفسياً ودورانياً مستمراً."
+    ]
+  },
+  {
+    "id": "nf-2224",
+    "number": 2224,
+    "title": "Question 2224",
+    "topic": "emergency",
+    "question": [
+      "A trauma patient with major hemorrhage remains hypotensive after initial resuscitation. What should the nurse anticipate under a major hemorrhage protocol?",
+      [
+        "Oral iron alone",
+        "Delay until hemoglobin crosses a fixed threshold",
+        "Urgent blood-product resuscitation and definitive bleeding control",
+        "Unlimited crystalloid without reassessment"
+      ],
+      2,
+      "Major hemorrhage needs timely blood products and source control."
+    ],
+    "keyIdea": "Hemorrhagic shock requires restoring perfusion, oxygen-carrying capacity and coagulation while controlling bleeding.",
+    "keyIdeaAr": "تحتاج الصدمة النزفية استعادة التروية وقدرة حمل الأكسجين والتخثر مع ضبط النزف.",
+    "rationales": [
+      "Iron is not acute shock resuscitation.",
+      "Early hemoglobin may not reflect the extent of blood loss.",
+      "Major hemorrhage needs timely blood products and source control.",
+      "Excess crystalloid can worsen dilution and delay definitive treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 232 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Nonhemorrhagic volume loss may respond to crystalloid. Specific blood components follow local major hemorrhage protocols and clinical findings.",
+      "قد يستجيب فقد الحجم غير النزفي للبلوريات. تتبع مكونات الدم المحددة بروتوكول النزف الكبير المحلي والعلامات السريرية."
+    ]
+  },
+  {
+    "id": "nf-2225",
+    "number": 2225,
+    "title": "Question 2225",
+    "topic": "emergency",
+    "question": [
+      "A healthcare provider assesses an unresponsive adult who is not breathing normally. Which central pulse site is appropriate for the rapid BLS pulse check?",
+      [
+        "Radial artery as the required arrest pulse site",
+        "Carotid artery",
+        "Dorsalis pedis",
+        "Digital artery"
+      ],
+      1,
+      "The carotid is an appropriate adult central pulse site."
+    ],
+    "keyIdea": "Check for a definite pulse for no more than ten seconds; start compressions if uncertain.",
+    "keyIdeaAr": "تحقق من نبض مؤكد خلال عشر ثوانٍ كحد أقصى؛ ابدأ الضغطات إذا لم تتأكد.",
+    "rationales": [
+      "Radial is not the required central site.",
+      "The carotid is an appropriate adult central pulse site.",
+      "Distal pulses can disappear in low-flow states.",
+      "Digital pulses are unreliable for arrest assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 234 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025 adult BLS",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+    "answerDistinction": [
+      "Lay rescuers need not check a pulse to recognize presumed arrest. Infants require age-appropriate assessment.",
+      "لا يحتاج المنقذ غير الصحي لفحص النبض لتعرف توقف القلب المفترض. يحتاج الرضع تقييماً مناسباً للعمر."
+    ]
+  },
+  {
+    "id": "nf-2226",
+    "number": 2226,
+    "title": "Question 2226",
+    "topic": "emergency",
+    "question": [
+      "A thermal burn destroys the epidermis and entire dermis with superficial fat involvement but no muscle or bone injury. Which depth classification fits?",
+      [
+        "Full-thickness (third-degree) burn",
+        "Superficial burn",
+        "Superficial partial-thickness burn",
+        "Epidermal redness only"
+      ],
+      0,
+      "Complete dermal destruction establishes full thickness and may extend into fat."
+    ],
+    "keyIdea": "Depth classification is based on damaged tissue layers; deeper injury involving muscle or bone may be described as fourth degree.",
+    "keyIdeaAr": "يعتمد تصنيف العمق على طبقات الأنسجة المصابة؛ وقد توصف إصابة العضلات أو العظام بالدرجة الرابعة.",
+    "rationales": [
+      "Complete dermal destruction establishes full thickness and may extend into fat.",
+      "Superficial injury affects the epidermis.",
+      "Partial-thickness injury retains some dermis.",
+      "Redness alone represents a much shallower injury."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 235 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Moist painful blistered skin with viable dermis suggests partial-thickness injury. Burns can deepen and require reassessment.",
+      "الجلد الرطب المؤلم المتفقع مع أدمة حية يوحي بحرق جزئي السماكة. قد تتعمق الحروق وتحتاج إعادة تقييم."
+    ]
+  },
+  {
+    "id": "nf-2227",
+    "number": 2227,
+    "title": "Question 2227",
+    "topic": "emergency",
+    "question": [
+      "After suspected high spinal cord injury, an adult has hypotension, relative bradycardia and warm skin. Major bleeding is being actively excluded. Which shock mechanism is most consistent?",
+      [
+        "Typical compensated hemorrhagic shock as the only cause",
+        "Anaphylaxis proven by bradycardia alone",
+        "Spinal shock as a synonym for circulatory collapse",
+        "Neurogenic shock from loss of sympathetic tone"
+      ],
+      3,
+      "Loss of sympathetic vascular tone can cause hypotension and bradycardia."
+    ],
+    "keyIdea": "Neurogenic shock is circulatory; spinal shock is a neurologic phenomenon.",
+    "keyIdeaAr": "الصدمة العصبية اضطراب دوراني؛ أما الصدمة النخاعية فهي ظاهرة عصبية.",
+    "rationales": [
+      "Hemorrhage usually causes tachycardia and vasoconstriction but must still be excluded.",
+      "Bradycardia alone does not diagnose anaphylaxis.",
+      "Spinal shock describes transient neurologic reflex loss.",
+      "Loss of sympathetic vascular tone can cause hypotension and bradycardia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 240 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO Basic Emergency Care",
+        "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+    "answerDistinction": [
+      "Tachycardia, cool clammy skin and bleeding support hypovolemia. Mixed shock is possible; do not rely on pulse pattern alone.",
+      "يدعم تسرع القلب وبرودة الجلد وتعرقه والنزف نقص الحجم. قد تحدث صدمة مختلطة؛ لا تعتمد على نمط النبض وحده."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
