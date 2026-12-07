@@ -4527,31 +4527,31 @@
       "title": "Question 1829",
       "topic": "pediatric",
       "question": [
-        "At what age is cleft lip usually repaired?",
+        "According to the usual NHS treatment pathway, when is primary cleft lip repair typically planned for a medically fit infant?",
         [
-          "1-2 months",
-          "2-3 months",
-          "3-4 months",
-          "4-6 months"
+          "During the first week after birth",
+          "At 3–6 months of age",
+          "At 9–12 months of age",
+          "At 3–5 years of age"
         ],
         1,
-        "Correct: the lip is usually repaired at about 2-3 months, often following the 'rule of 10s' (about 10 weeks, 10 lb, Hb 10 g/dL)."
+        "Primary cleft lip repair is usually planned at 3–6 months in the NHS pathway."
       ],
-      "keyIdea": "Cleft lip is usually repaired at about 2-3 months; cleft palate is repaired later, often around 6-12 months.",
+      "keyIdea": "Cleft lip repair is typically planned at 3–6 months in the NHS pathway; cleft palate repair is usually at 6–12 months. Individual timing depends on the specialist team and infant readiness.",
       "rationales": [
-        "Too early; the infant is usually not yet stable enough or large enough for repair.",
-        "Correct: the lip is usually repaired at about 2-3 months, often following the 'rule of 10s' (about 10 weeks, 10 lb, Hb 10 g/dL).",
-        "Later than the usual timing, although repair may be delayed if the infant is unwell or underweight.",
-        "This is too late for the lip; it is nearer the timing for starting palate planning."
+        "Neonatal surgery is not routine in this pathway.",
+        "Primary cleft lip repair is usually planned at 3–6 months in the NHS pathway.",
+        "This range falls within the usual cleft palate repair period.",
+        "This is much later than routine primary cleft lip repair."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 142",
       "clinicalReferences": [
         {
-          "label": "NHS: Cleft lip and palate",
-          "url": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+          "label": "NHS: Cleft lip and palate — treatment",
+          "url": "https://www.nhs.uk/conditions/cleft-lip-and-palate/treatment/"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/cleft-lip-and-palate/"
+      "reference": "https://www.nhs.uk/conditions/cleft-lip-and-palate/treatment/"
     },
     {
       "id": "nf-1830",
