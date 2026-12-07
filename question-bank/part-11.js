@@ -39795,6 +39795,639 @@ const items=[
       "Neonates have different common organisms and treatment protocols. Laboratory testing guides pathogen identification and therapy.",
       "تختلف المسببات الشائعة وبروتوكولات العلاج لدى حديثي الولادة؛ وتوجه الفحوص المخبرية تحديد المسبب والعلاج."
     ]
+  },
+  {
+    "id": "nf-3121",
+    "number": 3121,
+    "title": "Question 3121",
+    "topic": "medical",
+    "question": [
+      "An adult with acute stroke has elevated blood pressure on admission. Which monitoring and treatment principle is appropriate?",
+      [
+        "Immediately normalize blood pressure to 120/80 mmHg in every stroke",
+        "Withhold further vital-sign measurements until discharge",
+        "Monitor blood pressure and neurological status closely; use stroke-type and treatment-specific targets",
+        "Select an antihypertensive independently without a prescribed plan"
+      ],
+      2,
+      "Blood pressure management differs by stroke type and reperfusion eligibility."
+    ],
+    "keyIdea": "Acute stroke blood pressure targets depend on ischemic versus hemorrhagic stroke, treatment eligibility and other clinical indications.",
+    "keyIdeaAr": "تعتمد أهداف ضغط الدم في السكتة الحادة على نوع السكتة وأهلية العلاج والاستطبابات السريرية الأخرى.",
+    "rationales": [
+      "Abrupt reduction can be harmful in some ischemic strokes.",
+      "Acute stroke requires ongoing assessment.",
+      "Blood pressure management differs by stroke type and reperfusion eligibility.",
+      "Medication requires an appropriate treatment plan."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1383 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG128: Stroke and TIA",
+        "url": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
+    "answerDistinction": [
+      "Patients receiving thrombolysis have specific blood pressure limits; intracerebral hemorrhage may require a different lowering strategy.",
+      "للمرضى الذين يتلقون إذابة الخثرة حدود محددة لضغط الدم؛ وقد يتطلب النزف داخل الدماغ استراتيجية خفض مختلفة."
+    ]
+  },
+  {
+    "id": "nf-3122",
+    "number": 3122,
+    "title": "Question 3122",
+    "topic": "medical",
+    "question": [
+      "An adult returns from initial ventriculoperitoneal shunt insertion with a documented neurosurgical order to remain flat for the first 24 hours. The patient is awake and stable. Which action is appropriate?",
+      [
+        "Follow the prescribed position and monitor neurological and respiratory status",
+        "Sit the patient upright immediately regardless of the order",
+        "Apply head-down tilt routinely",
+        "Assume the same flat-bed order is mandatory after every shunt procedure"
+      ],
+      0,
+      "Follow the specific postoperative plan while checking safety."
+    ],
+    "keyIdea": "Flat positioning may be ordered temporarily after initial shunt placement; it is not a universal rule.",
+    "keyIdeaAr": "قد يُطلب الاستلقاء المسطح مؤقتاً بعد تركيب التحويلة لأول مرة؛ لكنه ليس قاعدة عامة.",
+    "rationales": [
+      "Follow the specific postoperative plan while checking safety.",
+      "Changing the prescribed position requires clarification.",
+      "Head-down tilt is not a routine intervention.",
+      "Positioning requirements vary by procedure and patient."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1384 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Ventriculoperitoneal shunting",
+        "url": "https://www.medlineplus.gov/ency/article/003019.htm"
+      }
+    ],
+    "reference": "https://www.medlineplus.gov/ency/article/003019.htm",
+    "answerDistinction": [
+      "Airway compromise or acute neurological deterioration requires immediate assessment and escalation; clarify conflicting orders.",
+      "يتطلب تهديد مجرى الهواء أو التدهور العصبي الحاد تقييماً وتصعيداً فورياً؛ وتُراجع الأوامر المتعارضة."
+    ]
+  },
+  {
+    "id": "nf-3123",
+    "number": 3123,
+    "title": "Question 3123",
+    "topic": "medical",
+    "question": [
+      "A patient with spinal cord injury reports new tingling and numbness in both feet compared with the documented baseline. What should the nurse do first?",
+      [
+        "Assume this is expected and record it at discharge",
+        "Perform a focused neurological and neurovascular assessment, maintain indicated spinal precautions and escalate new deficits",
+        "Ask the patient to walk without assistance to test strength",
+        "Massage the spine forcefully"
+      ],
+      1,
+      "Compare sensation, motor function and relevant circulation findings with baseline and report deterioration."
+    ],
+    "keyIdea": "A new sensory or motor change after spinal cord injury requires prompt focused assessment and escalation.",
+    "keyIdeaAr": "يتطلب التغير الحسي أو الحركي الجديد بعد إصابة الحبل الشوكي تقييماً مركزاً وتصعيداً سريعاً.",
+    "rationales": [
+      "New findings warrant assessment.",
+      "Compare sensation, motor function and relevant circulation findings with baseline and report deterioration.",
+      "Unassisted walking may be unsafe.",
+      "Manipulation may be harmful."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1386 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Neurological observations",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neurological_Observations/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neurological_Observations/",
+    "answerDistinction": [
+      "An unchanged chronic deficit differs from a new or progressive deficit; sudden weakness or bladder dysfunction increases urgency.",
+      "يختلف العجز المزمن غير المتغير عن العجز الجديد أو المتفاقم؛ ويزيد الضعف المفاجئ أو اضطراب المثانة درجة الاستعجال."
+    ]
+  },
+  {
+    "id": "nf-3124",
+    "number": 3124,
+    "title": "Question 3124",
+    "topic": "medical",
+    "question": [
+      "A patient with elevated intracranial pressure has a cleared cervical spine and a prescribed head-elevation plan. Which positioning action should the nurse avoid?",
+      [
+        "Maintaining neutral neck alignment",
+        "Using the prescribed head-of-bed elevation",
+        "Checking alignment after repositioning",
+        "Maintaining marked neck flexion or rotation that may impede venous drainage"
+      ],
+      3,
+      "Marked flexion or rotation can compromise venous drainage."
+    ],
+    "keyIdea": "Neutral head and neck alignment may facilitate cerebral venous drainage in patients with raised ICP.",
+    "keyIdeaAr": "قد تساعد محاذاة الرأس والعنق بوضع محايد على التصريف الوريدي الدماغي عند ارتفاع الضغط داخل القحف.",
+    "rationales": [
+      "Neutral alignment supports venous return.",
+      "Use the individualized prescribed elevation.",
+      "Reassessment maintains alignment and safety.",
+      "Marked flexion or rotation can compromise venous drainage."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1389 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Log roll and neutral alignment",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Log_Roll/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Log_Roll/",
+    "answerDistinction": [
+      "Suspected cervical injury requires spinal precautions; positioning also depends on perfusion and the treating team's ICP plan.",
+      "تستلزم إصابة العنق المشتبه بها احتياطات العمود الفقري؛ ويعتمد الوضع أيضاً على التروية وخطة الفريق للضغط داخل القحف."
+    ]
+  },
+  {
+    "id": "nf-3125",
+    "number": 3125,
+    "title": "Question 3125",
+    "topic": "medical",
+    "question": [
+      "A patient with an acute left hemispheric stroke undergoes serial neurological observations. Which assessment plan is most appropriate?",
+      [
+        "Assess level of consciousness, pupils bilaterally, motor findings and other protocol-directed neurological observations",
+        "Assess only the left pupil",
+        "Assess only the right pupil",
+        "Record temperature alone as the neurological assessment"
+      ],
+      0,
+      "Serial comprehensive assessment detects neurological change."
+    ],
+    "keyIdea": "Stroke laterality does not justify limiting neurological observations to one pupil.",
+    "keyIdeaAr": "لا يبرر جانب السكتة الدماغية حصر المراقبة العصبية في حدقة واحدة.",
+    "rationales": [
+      "Serial comprehensive assessment detects neurological change.",
+      "One pupil is insufficient.",
+      "One pupil is insufficient.",
+      "Temperature does not replace neurological observations."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1393 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Neurological observations",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neurological_Observations/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neurological_Observations/",
+    "answerDistinction": [
+      "New pupil asymmetry, worsening consciousness or weakness warrants immediate evaluation and escalation.",
+      "يستلزم عدم تناظر الحدقتين الجديد أو تراجع الوعي أو الضعف تقييماً وتصعيداً فورياً."
+    ]
+  },
+  {
+    "id": "nf-3126",
+    "number": 3126,
+    "title": "Question 3126",
+    "topic": "pediatric",
+    "question": [
+      "During routine examination, a calm term newborn has a heart rate of 150/min, normal color, good perfusion and no breathing difficulty. What is the appropriate interpretation?",
+      [
+        "This heart rate alone proves neonatal sepsis",
+        "It is within the usual newborn range in this reassuring clinical context",
+        "Begin chest compressions solely because the rate exceeds 140/min",
+        "A normal heart rate excludes every neonatal illness"
+      ],
+      1,
+      "A rate of 150/min is within the usual 100–160/min range."
+    ],
+    "keyIdea": "A newborn heart rate is interpreted with activity, temperature, respiration and perfusion.",
+    "keyIdeaAr": "يُفسر معدل قلب حديث الولادة مع النشاط والحرارة والتنفس والتروية.",
+    "rationales": [
+      "Heart rate alone does not diagnose infection.",
+      "A rate of 150/min is within the usual 100–160/min range.",
+      "This rate does not indicate compressions.",
+      "A normal value cannot exclude all illness."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1399 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Physical examination of the newborn",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/care-of-newborns-and-infants/physical-examination-of-the-newborn"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/care-of-newborns-and-infants/physical-examination-of-the-newborn",
+    "answerDistinction": [
+      "A persistent abnormal rate or associated respiratory distress, poor perfusion or lethargy requires assessment.",
+      "يستلزم المعدل غير الطبيعي المستمر أو المصحوب بضيق التنفس أو ضعف التروية أو الخمول تقييماً."
+    ]
+  },
+  {
+    "id": "nf-3127",
+    "number": 3127,
+    "title": "Question 3127",
+    "topic": "pediatric",
+    "question": [
+      "A stable newborn with cleft lip and palate is learning to feed with a specialist-recommended bottle. Which position helps reduce nasal regurgitation during supervised feeding?",
+      [
+        "Flat supine with the bottle propped",
+        "Head-down with the neck extended",
+        "Supported semi-upright positioning",
+        "Unattended prone feeding"
+      ],
+      2,
+      "Semi-upright supported feeding can reduce nasal regurgitation."
+    ],
+    "keyIdea": "Cleft feeding strategies are adapted to anatomy, milk transfer and respiratory safety; supported semi-upright positioning is commonly used.",
+    "keyIdeaAr": "تُكيّف استراتيجيات التغذية في الشقوق حسب التشريح وانتقال الحليب وسلامة التنفس؛ ويشيع الوضع شبه القائم المدعوم.",
+    "rationales": [
+      "Flat bottle propping is unsafe.",
+      "Head-down positioning is inappropriate.",
+      "Semi-upright supported feeding can reduce nasal regurgitation.",
+      "Feeding requires supervision."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1405 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Cleft lip and palate infant feeding",
+        "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Cleft_lip_and_palate_infant_feeding/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/kidsinfo/fact_sheets/Cleft_lip_and_palate_infant_feeding/",
+    "answerDistinction": [
+      "An isolated cleft lip may permit direct breastfeeding; a cleft palate often requires specialized feeding equipment. Feeding position is not a sleep position.",
+      "قد يسمح شق الشفة المعزول بالرضاعة المباشرة؛ ويحتاج شق الحنك غالباً معدات تغذية خاصة. وضع الرضاعة ليس وضع النوم."
+    ]
+  },
+  {
+    "id": "nf-3128",
+    "number": 3128,
+    "title": "Question 3128",
+    "topic": "pediatric",
+    "question": [
+      "A clinically stable infant has recovered from an infection and is cleared for enteral feeding. The mother asks how breastfeeding may help prevent future illness. Which explanation is accurate?",
+      [
+        "Breastfeeding guarantees the infant will never develop sepsis",
+        "Breastfeeding replaces all vaccines",
+        "Breast milk should be withheld permanently after infection",
+        "Breastfeeding reduces the risk of some infections but does not replace immunization, hygiene or indicated medical care"
+      ],
+      3,
+      "Breastfeeding provides nutritional and immune benefits without eliminating infection risk."
+    ],
+    "keyIdea": "Breastfeeding is associated with protection against infections such as diarrhea and pneumonia.",
+    "keyIdeaAr": "ترتبط الرضاعة الطبيعية بالحماية من عدوى مثل الإسهال والالتهاب الرئوي.",
+    "rationales": [
+      "Protection is not absolute.",
+      "Vaccination remains important.",
+      "Previous infection alone is not a reason for permanent cessation.",
+      "Breastfeeding provides nutritional and immune benefits without eliminating infection risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1411 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Infant and young child feeding",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding/"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding/",
+    "answerDistinction": [
+      "A sick or unstable infant may need an individualized feeding plan; suspected sepsis requires urgent medical treatment.",
+      "قد يحتاج الرضيع المريض أو غير المستقر إلى خطة تغذية فردية؛ ويستلزم الإنتان المشتبه به علاجاً طبياً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-3129",
+    "number": 3129,
+    "title": "Question 3129",
+    "topic": "pediatric",
+    "question": [
+      "A healthy term newborn is breastfeeding on the first day of life. The parent worries that only a few milliliters of colostrum are transferred at each feed. Which response is appropriate?",
+      [
+        "Small early colostrum volumes can be normal; assess feeding effectiveness, weight and output rather than impose an exact stomach capacity",
+        "Every newborn must consume 60 mL per feed immediately after birth",
+        "A newborn's stomach capacity is exactly 6 mL regardless of size and age",
+        "Do not assess feeding if the baby has any wet diapers"
+      ],
+      0,
+      "Early colostrum volumes are often small and feeding adequacy is assessed clinically."
+    ],
+    "keyIdea": "Early milk volumes are small and rise over the first days. Clinical feeding adequacy matters more than a rigid stomach-volume figure.",
+    "keyIdeaAr": "تكون كميات الحليب المبكرة صغيرة وتزداد في الأيام الأولى؛ وتهم كفاية التغذية السريرية أكثر من رقم ثابت لحجم المعدة.",
+    "rationales": [
+      "Early colostrum volumes are often small and feeding adequacy is assessed clinically.",
+      "This is not a universal day-one requirement.",
+      "A fixed exact capacity is not reliable.",
+      "Output is one part of the assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1420 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Turkish Neonatal Society guideline on nutrition of the healthy term newborn",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6568295/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6568295/",
+    "answerDistinction": [
+      "Poor milk transfer, excessive weight loss, hypoglycemia or dehydration may require a feeding evaluation and individualized supplementation plan.",
+      "قد يتطلب ضعف انتقال الحليب أو نقص الوزن المفرط أو نقص السكر أو الجفاف تقييماً للتغذية وخطة دعم فردية."
+    ]
+  },
+  {
+    "id": "nf-3130",
+    "number": 3130,
+    "title": "Question 3130",
+    "topic": "pediatric",
+    "question": [
+      "A newborn with suspected congenital infection has microcephaly and petechiae. Which nursing action is most appropriate?",
+      [
+        "Assume every congenital infection is CMV without testing",
+        "Assess clinical status, arrange prescribed pathogen-specific investigations promptly and follow appropriate infection-control precautions",
+        "Wait until school age to arrange assessment",
+        "Apply airborne isolation for every congenital infection regardless of pathogen"
+      ],
+      1,
+      "Assessment, timely testing and appropriate precautions are essential."
+    ],
+    "keyIdea": "Congenital infection requires pathogen-specific evaluation; for suspected congenital CMV, viral testing within three weeks of birth distinguishes congenital from later infection.",
+    "keyIdeaAr": "تتطلب العدوى الخلقية تقييماً خاصاً بالمسبب؛ وعند الاشتباه بالفيروس المضخم للخلايا يميز الفحص خلال ثلاثة أسابيع من الولادة العدوى الخلقية عن العدوى اللاحقة.",
+    "rationales": [
+      "Several congenital infections can cause overlapping findings.",
+      "Assessment, timely testing and appropriate precautions are essential.",
+      "Diagnostic windows may be time-sensitive.",
+      "Precautions depend on the organism and clinical context."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1432 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Clinical overview of CMV",
+        "url": "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/",
+    "answerDistinction": [
+      "An unstable infant requires immediate stabilization; suspected infection must not be delayed for a single screening result.",
+      "يحتاج الرضيع غير المستقر إلى تثبيت فوري؛ ولا ينبغي تأخير تدبير العدوى المشتبه بها بسبب نتيجة فحص واحدة."
+    ]
+  },
+  {
+    "id": "nf-3131",
+    "number": 3131,
+    "title": "Question 3131",
+    "topic": "pediatric",
+    "question": [
+      "Parents of an infant born at 24 weeks ask the nurse whether survival can be predicted from gestational age alone. Which response is accurate?",
+      [
+        "All infants born at 24 weeks have exactly 60% survival",
+        "Survival is impossible before 28 weeks",
+        "Outcome estimates depend on gestational age, birth weight, clinical factors, treatment practices and current center-specific data",
+        "Survival is guaranteed if birth weight is 1 kg"
+      ],
+      2,
+      "Several factors influence outcomes; counseling should be individualized."
+    ],
+    "keyIdea": "Extremely preterm survival estimates must specify the population, active treatment and local outcomes.",
+    "keyIdeaAr": "يجب أن تحدد تقديرات بقاء الخدج شديدي الخداج المجتمع المدروس والعلاج النشط والنتائج المحلية.",
+    "rationales": [
+      "Rates vary across settings and populations.",
+      "Survival is possible at earlier gestations with specialized care.",
+      "Several factors influence outcomes; counseling should be individualized.",
+      "Birth weight does not guarantee survival."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1444 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACOG and SMFM: Periviable birth",
+        "url": "https://publications.smfm.org/publications/272-acog-smfm-obstetric-care-consensus-6-periviable-birth/"
+      }
+    ],
+    "reference": "https://publications.smfm.org/publications/272-acog-smfm-obstetric-care-consensus-6-periviable-birth/",
+    "answerDistinction": [
+      "Counseling also addresses long-term morbidity, family values and changing clinical circumstances with the neonatal team.",
+      "تشمل المشورة أيضاً المضاعفات طويلة المدى وقيم الأسرة والظروف السريرية المتغيرة مع فريق حديثي الولادة."
+    ]
+  },
+  {
+    "id": "nf-3132",
+    "number": 3132,
+    "title": "Question 3132",
+    "topic": "pediatric",
+    "question": [
+      "A 15-day-old infant suffers an in-hospital cardiac arrest. Resuscitation is ongoing and no return of spontaneous circulation has occurred. Which statement about stopping resuscitation is appropriate?",
+      [
+        "The bedside nurse must stop CPR automatically after 20 minutes",
+        "A single low end-tidal CO₂ value mandates termination",
+        "Use the delivery-room newborn stopping rule without considering the setting",
+        "Termination is a team decision based on the applicable resuscitation protocol, clinical circumstances and reversible causes"
+      ],
+      3,
+      "The responsible team makes an individualized decision."
+    ],
+    "keyIdea": "A neonatal delivery-room recommendation is not an automatic termination rule for later infant cardiac arrest.",
+    "keyIdeaAr": "لا تُعد توصية الإنعاش في غرفة الولادة قاعدة إيقاف تلقائية لتوقف قلب الرضيع لاحقاً.",
+    "rationales": [
+      "There is no universal automatic stopping time.",
+      "A single ETCO₂ cutoff should not determine pediatric termination.",
+      "Resuscitation immediately after birth is a distinct clinical context.",
+      "The responsible team makes an individualized decision."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1462 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA/AAP 2025: Pediatric advanced life support",
+        "url": "https://doi.org/10.1542/peds.2025-074351"
+      },
+      {
+        "label": "AHA/AAP 2025: Neonatal resuscitation",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation"
+      }
+    ],
+    "reference": "https://doi.org/10.1542/peds.2025-074351",
+    "answerDistinction": [
+      "AHA neonatal guidance discusses redirection of care around 20 minutes after birth if no heart rate is detected despite effective completion of resuscitation; this differs from subsequent pediatric arrest.",
+      "تناقش إرشادات حديثي الولادة إعادة توجيه الرعاية بعد نحو 20 دقيقة من الولادة إذا لم يظهر معدل قلب رغم استكمال الإنعاش بفعالية؛ وهذا يختلف عن توقف القلب اللاحق لدى الرضيع."
+    ]
+  },
+  {
+    "id": "nf-3133",
+    "number": 3133,
+    "title": "Question 3133",
+    "topic": "pediatric",
+    "question": [
+      "Immediately after vaginal birth, a term infant is vigorous, breathing well and has good tone. Which initial care is appropriate?",
+      [
+        "Dry and assess the infant while maintaining warmth, with supervised skin-to-skin care when safe",
+        "Place the infant in a mandatory zero-degree position regardless of condition",
+        "Separate every vigorous newborn for routine positive-pressure ventilation",
+        "Delay assessment until the first bath"
+      ],
+      0,
+      "Stable newborns benefit from warmth, assessment and appropriate skin-to-skin care."
+    ],
+    "keyIdea": "Initial newborn care is guided by breathing, tone, temperature and need for resuscitation.",
+    "keyIdeaAr": "تُوجه الرعاية الأولية لحديث الولادة بحسب التنفس والتوتر العضلي والحرارة والحاجة للإنعاش.",
+    "rationales": [
+      "Stable newborns benefit from warmth, assessment and appropriate skin-to-skin care.",
+      "Care depends on clinical status, not a universal angle.",
+      "A vigorous infant does not routinely need ventilation.",
+      "Assessment begins at birth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1479 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA/AAP 2025: Neonatal resuscitation",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation",
+    "answerDistinction": [
+      "An apneic or poorly breathing newborn requires prompt resuscitation assessment and appropriate airway support rather than routine skin-to-skin care alone.",
+      "يحتاج حديث الولادة المصاب بانقطاع النفس أو ضعف التنفس إلى تقييم إنعاش سريع ودعم مناسب لمجرى الهواء بدلاً من الاكتفاء بالتلامس الجلدي الروتيني."
+    ]
+  },
+  {
+    "id": "nf-3134",
+    "number": 3134,
+    "title": "Question 3134",
+    "topic": "medical",
+    "question": [
+      "An ENT surgeon uses an endoscope through the ear canal to repair a persistent tympanic membrane perforation. Which procedure is being performed?",
+      [
+        "Bronchoscopy",
+        "Tympanoplasty",
+        "Cystoscopy",
+        "Myringotomy for drainage without membrane repair"
+      ],
+      1,
+      "Tympanoplasty reconstructs or repairs the eardrum."
+    ],
+    "keyIdea": "Tympanoplasty is identified by the repair or reconstruction, not simply by use of an endoscope.",
+    "keyIdeaAr": "يُعرف رأب الطبلة بإصلاحها أو إعادة بنائها وليس بمجرد استخدام المنظار.",
+    "rationales": [
+      "Bronchoscopy examines the airways.",
+      "Tympanoplasty reconstructs or repairs the eardrum.",
+      "Cystoscopy examines the urinary bladder.",
+      "Myringotomy creates an opening for drainage and is not reconstruction of a persistent perforation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1525 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Johns Hopkins: Tympanoplasty",
+        "url": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/tympanoplasty"
+      }
+    ],
+    "reference": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/tympanoplasty",
+    "answerDistinction": [
+      "If an instrument is used only to inspect the ear canal and tympanic membrane, this does not by itself establish that tympanoplasty is occurring.",
+      "إذا استُخدمت أداة لفحص قناة الأذن وغشاء الطبلة فقط فلا يثبت ذلك بحد ذاته إجراء رأب الطبلة."
+    ]
+  },
+  {
+    "id": "nf-3135",
+    "number": 3135,
+    "title": "Question 3135",
+    "topic": "pediatric",
+    "question": [
+      "A healthy five-year-old needs a balanced diet. Which nutrient group generally provides a substantial share of daily energy, with emphasis on whole grains, fruit, vegetables and legumes?",
+      [
+        "Vitamins alone",
+        "Minerals alone",
+        "Carbohydrates",
+        "Water"
+      ],
+      2,
+      "Carbohydrate-rich foods contribute energy and may supply fiber and micronutrients."
+    ],
+    "keyIdea": "Carbohydrates commonly contribute a major share of energy; nutrient quality and balanced fat and protein intake also matter.",
+    "keyIdeaAr": "تسهم الكربوهيدرات عادة بجزء كبير من الطاقة؛ وتهم جودة الغذاء وتوازن الدهون والبروتين أيضاً.",
+    "rationales": [
+      "Vitamins do not provide energy.",
+      "Minerals do not supply calories.",
+      "Carbohydrate-rich foods contribute energy and may supply fiber and micronutrients.",
+      "Water supplies no calories."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1566 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Healthy diet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "answerDistinction": [
+      "Exact macronutrient targets vary by age, guideline and clinical condition; therapeutic diets should be prescribed individually.",
+      "تختلف أهداف المغذيات الكبرى الدقيقة بحسب العمر والإرشادات والحالة السريرية؛ وتُوصف الحميات العلاجية بصورة فردية."
+    ]
+  },
+  {
+    "id": "nf-3136",
+    "number": 3136,
+    "title": "Question 3136",
+    "topic": "pediatric",
+    "question": [
+      "A parent says, 'After my infant's cleft lip repair I must stop every episode of crying, even if I need to restrain the baby.' Which teaching is appropriate?",
+      [
+        "Crying always tears the repair",
+        "Keep the infant restrained continuously without a prescribed plan",
+        "Withhold pain relief so crying can be monitored",
+        "Comfort the infant, provide prescribed analgesia, assess feeding and other needs, and follow the surgeon's protection instructions"
+      ],
+      3,
+      "Routine responsive care and procedure-specific precautions support recovery."
+    ],
+    "keyIdea": "Cleft repair care includes responsive comfort, adequate pain control and specific protection instructions; caregivers cannot prevent every cry.",
+    "keyIdeaAr": "تشمل رعاية إصلاح الشق التهدئة المستجيبة وتسكين الألم الكافي وتعليمات الحماية المحددة؛ ولا يمكن منع كل بكاء.",
+    "rationales": [
+      "Normal crying is not proof that the repair has failed.",
+      "Restraints require a specific indication and monitoring.",
+      "Pain control is important.",
+      "Routine responsive care and procedure-specific precautions support recovery."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1605 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Nationwide Children's: Cleft lip repair",
+        "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair"
+      }
+    ],
+    "reference": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-lip-repair",
+    "answerDistinction": [
+      "Persistent inconsolability, bleeding, breathing difficulty or poor intake warrants clinical assessment.",
+      "يستلزم البكاء المستمر غير القابل للتهدئة أو النزف أو صعوبة التنفس أو ضعف المدخول تقييماً سريرياً."
+    ]
+  },
+  {
+    "id": "nf-3137",
+    "number": 3137,
+    "title": "Question 3137",
+    "topic": "pediatric",
+    "question": [
+      "A three-year-old has recurrent pneumonia and repeatedly coughs or chokes while drinking. Which congenital airway-digestive tract abnormality should be considered during specialist assessment?",
+      [
+        "Tracheoesophageal fistula",
+        "Isolated clubfoot",
+        "Patent foramen ovale as the confirmed cause",
+        "Uncomplicated refractive error"
+      ],
+      0,
+      "An H-type fistula may present with feeding-related cough and recurrent respiratory infection."
+    ],
+    "keyIdea": "An isolated tracheoesophageal fistula can allow material into the airway and present beyond the neonatal period.",
+    "keyIdeaAr": "قد يسمح الناسور الرغامي المريئي المعزول بمرور المواد إلى مجرى الهواء وقد يظهر بعد فترة حديثي الولادة.",
+    "rationales": [
+      "An H-type fistula may present with feeding-related cough and recurrent respiratory infection.",
+      "Clubfoot does not explain the pattern.",
+      "The presentation does not confirm a cardiac cause.",
+      "Refractive error does not explain respiratory symptoms."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1615 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Cough in children, differential diagnosis",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/symptoms-in-infants-and-children/cough-in-children"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/symptoms-in-infants-and-children/cough-in-children",
+    "answerDistinction": [
+      "Excessive salivation is particularly concerning in neonatal esophageal atresia, but is not a universal defining symptom of every fistula.",
+      "تثير زيادة اللعاب القلق خصوصاً عند رتق المريء الوليدي؛ لكنها ليست عرضاً تعريفياً عاماً لكل ناسور."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
