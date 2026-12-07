@@ -40650,6 +40650,968 @@ const items=[
       "Short bowel syndrome is a separate longer-term risk after extensive resection; acute deterioration takes priority over routine nutritional follow-up.",
       "متلازمة الأمعاء القصيرة خطر منفصل طويل المدى بعد الاستئصال الواسع؛ ويتقدم التدهور الحاد على المتابعة التغذوية الروتينية."
     ]
+  },
+  {
+    "id": "nf-3144",
+    "number": 3144,
+    "title": "Question 3144",
+    "topic": "mental",
+    "question": [
+      "A medically stable inpatient with bipolar disorder declines a voluntary group activity. Which response is most appropriate?",
+      [
+        "Threaten loss of visiting privileges",
+        "Explore the reason for declining and offer a suitable choice without coercion",
+        "Document noncompliance and end all therapeutic contact",
+        "Require participation regardless of the patient's concerns"
+      ],
+      1,
+      "Exploring preferences supports a collaborative therapeutic relationship."
+    ],
+    "keyIdea": "Encourage meaningful participation while respecting a person's choice and assessing barriers.",
+    "keyIdeaAr": "شجع المشاركة الهادفة مع احترام اختيار المريض وتقييم العوائق.",
+    "rationales": [
+      "Threats undermine voluntary participation.",
+      "Exploring preferences supports a collaborative therapeutic relationship.",
+      "Continued therapeutic engagement is appropriate.",
+      "Voluntary activity should not be forced."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1252 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Nurse-client relationship",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/6-1-nurse-client-relationship"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/6-1-nurse-client-relationship",
+    "answerDistinction": [
+      "If refusal reflects acute distress or safety concerns, assess and address those first; offer alternative activity when appropriate.",
+      "إذا كان الرفض ناتجاً عن ضيق حاد أو مخاوف تتعلق بالسلامة، فتُقيّم أولاً وتُعالج، ويُعرض نشاط بديل عند الملاءمة."
+    ]
+  },
+  {
+    "id": "nf-3145",
+    "number": 3145,
+    "title": "Question 3145",
+    "topic": "mental",
+    "question": [
+      "During a planned therapeutic conversation, a patient repeatedly returns to past experiences when discussion turns to an agreed difficult current goal. What is the nurse's most useful initial response?",
+      [
+        "Diagnose resistance solely because past events are discussed",
+        "Tell the patient to stop mentioning the past",
+        "Explore what makes the present goal difficult and whether the past experiences are relevant",
+        "Terminate the therapeutic relationship immediately"
+      ],
+      2,
+      "Curiosity helps identify avoidance, distress or relevant history without imposing a label."
+    ],
+    "keyIdea": "In psychodynamic terminology resistance may involve avoidance of therapeutic work, but discussing the past is not inherently resistance.",
+    "keyIdeaAr": "في المصطلح النفسي الديناميكي قد تتضمن المقاومة تجنب العمل العلاجي، لكن الحديث عن الماضي لا يُعد مقاومة بحد ذاته.",
+    "rationales": [
+      "Past-focused discussion alone is not sufficient to identify resistance.",
+      "A directive dismissal may prevent useful exploration.",
+      "Curiosity helps identify avoidance, distress or relevant history without imposing a label.",
+      "A difficult discussion is not a reason to terminate care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1256 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Psychoanalytic theories and therapies",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/2-1-psychoanalytic-theories-and-therapies"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/2-1-psychoanalytic-theories-and-therapies",
+    "answerDistinction": [
+      "If a persistent pattern of avoiding agreed therapeutic work is established, discuss it nonjudgmentally with the patient and therapist.",
+      "إذا ثبت نمط مستمر من تجنب العمل العلاجي المتفق عليه، فيُناقش دون أحكام مع المريض والمعالج."
+    ]
+  },
+  {
+    "id": "nf-3146",
+    "number": 3146,
+    "title": "Question 3146",
+    "topic": "mental",
+    "question": [
+      "A patient with paranoid personality disorder is reluctant to share personal details with a new nurse. Which approach is appropriate?",
+      [
+        "Introduce the nursing role clearly, explain procedures and build trust through consistent respectful contact",
+        "Demand immediate disclosure of all personal information",
+        "Make promises that cannot be kept",
+        "Use teasing to challenge the patient's suspicion"
+      ],
+      0,
+      "Predictable, respectful interactions can support trust."
+    ],
+    "keyIdea": "Nursing care for cluster A personality disorders is individualized, emphasizing safety, empathy and a reliable therapeutic relationship.",
+    "keyIdeaAr": "تُفرد الرعاية التمريضية لاضطرابات الشخصية من المجموعة أ، مع التركيز على السلامة والتعاطف والعلاقة العلاجية الموثوقة.",
+    "rationales": [
+      "Predictable, respectful interactions can support trust.",
+      "Coercive questioning can worsen mistrust.",
+      "Unreliable promises undermine the relationship.",
+      "Teasing may increase distress."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1267 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Personality disorder nursing care",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/18-3-nursing-care-and-treatment-approaches"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/18-3-nursing-care-and-treatment-approaches",
+    "answerDistinction": [
+      "Immediate danger or medical instability takes priority over routine relationship building.",
+      "يتقدم الخطر الفوري أو عدم الاستقرار الطبي على بناء العلاقة الروتيني."
+    ]
+  },
+  {
+    "id": "nf-3147",
+    "number": 3147,
+    "title": "Question 3147",
+    "topic": "mental",
+    "question": [
+      "A person with depression asks whether a low serotonin level is the sole proven cause of their illness. Which explanation is accurate?",
+      [
+        "Depression is always caused by one measurable serotonin deficiency",
+        "Depression has no biological contributors",
+        "A routine neurotransmitter blood test establishes the diagnosis",
+        "Serotonin and norepinephrine pathways are relevant to some treatments, but depression involves interacting biological, psychological and environmental factors"
+      ],
+      3,
+      "Depression is multifactorial."
+    ],
+    "keyIdea": "The pharmacology of antidepressants does not establish a single universal biochemical cause of depression.",
+    "keyIdeaAr": "لا تثبت آلية عمل مضادات الاكتئاب سبباً كيميائياً حيوياً واحداً لجميع حالات الاكتئاب.",
+    "rationales": [
+      "A single chemical deficiency is not an established universal explanation.",
+      "Biological contributors are recognized.",
+      "Routine neurotransmitter blood testing does not establish depression.",
+      "Depression is multifactorial."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1268 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIMH: Depression",
+        "url": "https://www.nimh.nih.gov/health/topics/depression"
+      }
+    ],
+    "reference": "https://www.nimh.nih.gov/health/topics/depression",
+    "answerDistinction": [
+      "Medication selection and diagnosis depend on clinical assessment, not an assumed neurotransmitter level.",
+      "يعتمد اختيار الدواء والتشخيص على التقييم السريري وليس على مستوى ناقل عصبي مفترض."
+    ]
+  },
+  {
+    "id": "nf-3148",
+    "number": 3148,
+    "title": "Question 3148",
+    "topic": "mental",
+    "question": [
+      "A patient with acute mania has lost substantial weight, eats very little and is continuously active. What should the nurse include in the care plan?",
+      [
+        "Ignore nutritional intake until the mood episode resolves",
+        "Assess intake, hydration and weight trends and arrange individualized nutritional support",
+        "Restrict all snacks to enforce scheduled meals",
+        "Assume activity guarantees adequate nutrition"
+      ],
+      1,
+      "Assessment identifies the actual nutritional and hydration needs."
+    ],
+    "keyIdea": "During mania, poor intake combined with sustained activity may create clinically significant nutritional and fluid deficits.",
+    "keyIdeaAr": "أثناء الهوس قد يؤدي ضعف المدخول مع النشاط المستمر إلى نقص غذائي وسوائل ذي أهمية سريرية.",
+    "rationales": [
+      "Nutritional deterioration can require prompt intervention.",
+      "Assessment identifies the actual nutritional and hydration needs.",
+      "Rigid restrictions may worsen inadequate intake.",
+      "High activity can increase energy requirements."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1273 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG185: Bipolar disorder",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+    "answerDistinction": [
+      "If a patient cannot sit for meals, appropriate portable nutrient-dense options may help; swallowing safety and medical stability determine the plan.",
+      "إذا تعذر الجلوس للوجبات فقد تساعد أطعمة مغذية سهلة الحمل؛ وتحدد سلامة البلع والاستقرار الطبي الخطة."
+    ]
+  },
+  {
+    "id": "nf-3149",
+    "number": 3149,
+    "title": "Question 3149",
+    "topic": "mental",
+    "question": [
+      "A patient with abdominal discomfort has had a reassuring initial assessment and reports major recent interpersonal stress. Which interpretation is appropriate?",
+      [
+        "Stress may contribute to symptoms, but medical causes and red flags still require appropriate assessment",
+        "Normal initial investigations prove that the symptoms are fabricated",
+        "Diagnose a somatic symptom disorder after a single brief encounter",
+        "Advise the patient never to seek medical care for new symptoms"
+      ],
+      0,
+      "Psychological and physical contributors may coexist."
+    ],
+    "keyIdea": "Psychosocial stress can affect physical symptoms without proving a psychological diagnosis or excluding disease.",
+    "keyIdeaAr": "قد تؤثر الضغوط النفسية الاجتماعية في الأعراض الجسدية دون أن تثبت تشخيصاً نفسياً أو تستبعد المرض.",
+    "rationales": [
+      "Psychological and physical contributors may coexist.",
+      "Normal tests do not establish fabrication.",
+      "Diagnosis requires more than a single unexplained symptom.",
+      "New or worsening symptoms may need medical evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1277 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Mental health assessment",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      }
+    ],
+    "reference": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+    "answerDistinction": [
+      "New severe pain, bleeding, fever or other red flags change the urgency of medical assessment.",
+      "يغير الألم الشديد الجديد أو النزف أو الحمى أو غيرها من العلامات التحذيرية درجة استعجال التقييم الطبي."
+    ]
+  },
+  {
+    "id": "nf-3150",
+    "number": 3150,
+    "title": "Question 3150",
+    "topic": "mental",
+    "question": [
+      "A patient with obsessive-compulsive disorder spends hours cleaning because of intrusive contamination fears. Which psychological treatment should the nurse support as part of the specialist plan?",
+      [
+        "Repeatedly reassure the patient that every object is completely sterile",
+        "Prevent all rituals abruptly without agreement or preparation",
+        "Cognitive behavioral therapy incorporating graded exposure and response prevention",
+        "Encourage increasingly elaborate cleaning rituals"
+      ],
+      2,
+      "ERP helps patients face feared cues and gradually resist compulsions in a structured plan."
+    ],
+    "keyIdea": "Exposure and response prevention is an evidence-based component of CBT for OCD.",
+    "keyIdeaAr": "التعرض ومنع الاستجابة مكون قائم على الأدلة من العلاج المعرفي السلوكي للوسواس القهري.",
+    "rationales": [
+      "Repeated reassurance may reinforce compulsive cycles.",
+      "Unplanned coercion can cause distress.",
+      "ERP helps patients face feared cues and gradually resist compulsions in a structured plan.",
+      "More rituals reinforce the cycle."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1281 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG31: OCD",
+        "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+    "answerDistinction": [
+      "Intensity of CBT and whether medication is added depend on impairment, preferences and clinical evaluation.",
+      "تعتمد شدة العلاج وإضافة الأدوية على التأثر الوظيفي والتفضيلات والتقييم السريري."
+    ]
+  },
+  {
+    "id": "nf-3151",
+    "number": 3151,
+    "title": "Question 3151",
+    "topic": "mental",
+    "question": [
+      "A patient describes dissatisfaction with personal identity, abilities and social roles. Which assessment domain is most directly relevant?",
+      [
+        "Visual acuity",
+        "Self-concept",
+        "Peripheral circulation",
+        "Hearing thresholds"
+      ],
+      1,
+      "Self-concept includes perceptions and beliefs about oneself."
+    ],
+    "keyIdea": "Self-concept concerns a person's perception of identity, abilities, roles and worth.",
+    "keyIdeaAr": "يتعلق مفهوم الذات بإدراك الشخص لهويته وقدراته وأدواره وقيمته.",
+    "rationales": [
+      "Vision is a separate assessment domain.",
+      "Self-concept includes perceptions and beliefs about oneself.",
+      "Circulation does not directly assess identity.",
+      "Hearing thresholds do not measure self-perception."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1283 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Mental health assessment",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      }
+    ],
+    "reference": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+    "answerDistinction": [
+      "An open question such as how the patient feels about themselves and their abilities can explore self-concept without assuming low self-esteem.",
+      "يمكن لسؤال مفتوح عن شعور المريض تجاه ذاته وقدراته أن يستكشف مفهوم الذات دون افتراض تدني تقديرها."
+    ]
+  },
+  {
+    "id": "nf-3152",
+    "number": 3152,
+    "title": "Question 3152",
+    "topic": "mental",
+    "question": [
+      "An inpatient reports new difficulties seeing and hearing. The chart documents bipolar disorder and recent disorganized speech. What should the nurse do?",
+      [
+        "Record visual and auditory hallucinations without clarification",
+        "Assume the patient has no sensory impairment",
+        "Ask about the experiences, assess vision and hearing concerns and safety, and arrange appropriate clinical evaluation",
+        "Ignore these symptoms as normal for bipolar disorder"
+      ],
+      2,
+      "Clarification and assessment distinguish perceptual symptoms from sensory or medical problems."
+    ],
+    "keyIdea": "Hallucinations are perceptions without a corresponding external stimulus; impaired vision or hearing alone does not establish them.",
+    "keyIdeaAr": "الهلوسة إدراك حسي دون منبه خارجي مقابل؛ ولا يثبت ضعف البصر أو السمع وجودها بمفرده.",
+    "rationales": [
+      "A sensory complaint is not necessarily a hallucination.",
+      "Physical sensory impairment is possible.",
+      "Clarification and assessment distinguish perceptual symptoms from sensory or medical problems.",
+      "New symptoms warrant evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1287 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG178: Psychosis and schizophrenia",
+        "url": "https://www.nice.org.uk/Guidance/CG178/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/Guidance/CG178/chapter/recommendations",
+    "answerDistinction": [
+      "If the patient reports threatening or command hallucinations, assess immediate safety and urgency; sudden sensory loss requires medical assessment.",
+      "إذا أبلغ المريض عن هلوسات آمرة أو مهددة، فتُقيّم السلامة الفورية والاستعجال؛ ويستلزم فقدان الحواس المفاجئ تقييماً طبياً."
+    ]
+  },
+  {
+    "id": "nf-3153",
+    "number": 3153,
+    "title": "Question 3153",
+    "topic": "mental",
+    "question": [
+      "An adult has an acute manic episode and is taking neither an antipsychotic nor a mood stabilizer. Under NICE CG185, which prescribed treatment is an appropriate initial option?",
+      [
+        "An antidepressant alone as the universal first-line treatment",
+        "Haloperidol, olanzapine, quetiapine or risperidone selected according to individual circumstances",
+        "A hypnotic alone as definitive treatment",
+        "Lithium at an arbitrary dose without monitoring"
+      ],
+      1,
+      "NICE lists these antipsychotics as initial options in this specific situation."
+    ],
+    "keyIdea": "Bipolar treatment depends on episode type and previous therapy; acute mania and long-term maintenance have different medication choices.",
+    "keyIdeaAr": "يعتمد علاج الاضطراب ثنائي القطب على نوع النوبة والعلاج السابق؛ وتختلف الخيارات الدوائية للهوس الحاد عن الوقاية طويلة المدى.",
+    "rationales": [
+      "Antidepressant monotherapy is not the standard treatment for acute mania.",
+      "NICE lists these antipsychotics as initial options in this specific situation.",
+      "Sleep support alone does not treat the mood episode.",
+      "Lithium requires prescribing and monitoring."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1289 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG185: Bipolar disorder",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+    "answerDistinction": [
+      "Lithium is a major long-term treatment option; acute bipolar depression has a different treatment pathway. Consider contraindications, monitoring and patient preferences.",
+      "يُعد الليثيوم خياراً مهماً للعلاج طويل المدى؛ وللاكتئاب ثنائي القطب الحاد مسار علاجي مختلف. تُراعى موانع الاستعمال والمراقبة وتفضيلات المريض."
+    ]
+  },
+  {
+    "id": "nf-3154",
+    "number": 3154,
+    "title": "Question 3154",
+    "topic": "mental",
+    "question": [
+      "A newly admitted psychiatric inpatient has no established nursing baseline. Which initial assessment plan is appropriate?",
+      [
+        "Complete immediate safety and physical assessment, assess mental state and needs, and orient the patient to the unit",
+        "Observe silently for 24 hours before checking vital signs",
+        "Begin group activities before assessing current risks",
+        "Assume the referral diagnosis excludes physical illness"
+      ],
+      0,
+      "Comprehensive admission assessment supports safe individualized care."
+    ],
+    "keyIdea": "Psychiatric admission assessment includes physical health, mental status, risk and psychosocial needs.",
+    "keyIdeaAr": "يشمل تقييم الدخول النفسي الصحة الجسدية والحالة العقلية والمخاطر والاحتياجات النفسية الاجتماعية.",
+    "rationales": [
+      "Comprehensive admission assessment supports safe individualized care.",
+      "Delayed physical assessment may miss urgent problems.",
+      "Activity planning follows assessment.",
+      "Psychiatric and physical illness can coexist."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1290 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Mental health assessment",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      }
+    ],
+    "reference": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+    "answerDistinction": [
+      "An immediate threat to airway, breathing, circulation or safety changes the sequence: stabilize and escalate before routine orientation.",
+      "يغير التهديد الفوري لمجرى الهواء أو التنفس أو الدورة الدموية أو السلامة ترتيب الإجراءات؛ فيُثبّت المريض ويُصعّد قبل التوجيه الروتيني."
+    ]
+  },
+  {
+    "id": "nf-3155",
+    "number": 3155,
+    "title": "Question 3155",
+    "topic": "mental",
+    "question": [
+      "A patient with OCD is distressed when another inpatient needs to use a shared bathroom that the patient has repeatedly cleaned. What should the nurse do?",
+      [
+        "Reserve the bathroom indefinitely for the patient's rituals",
+        "Mock the patient's fear of contamination",
+        "Force an unplanned intensive exposure exercise",
+        "Acknowledge distress, maintain fair access to the bathroom and support the agreed anxiety-management plan"
+      ],
+      3,
+      "Respectful limits and coping support preserve safety and shared access."
+    ],
+    "keyIdea": "Set clear, respectful limits while supporting the person's agreed OCD treatment, not punitive interruption of rituals.",
+    "keyIdeaAr": "ضع حدوداً واضحة ومحترمة مع دعم علاج الوسواس القهري المتفق عليه، لا إيقاف الطقوس بصورة عقابية.",
+    "rationales": [
+      "Indefinite ritual accommodation can impair others' access and reinforce compulsions.",
+      "Mockery undermines therapeutic care.",
+      "Exposure should be planned and collaborative.",
+      "Respectful limits and coping support preserve safety and shared access."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1291 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG31: OCD",
+        "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+    "answerDistinction": [
+      "A planned ERP session differs from an unexpected conflict over shared facilities; use the agreed therapeutic strategy.",
+      "تختلف جلسة التعرض ومنع الاستجابة المخططة عن النزاع غير المتوقع على مرافق مشتركة؛ وتُستخدم الاستراتيجية العلاجية المتفق عليها."
+    ]
+  },
+  {
+    "id": "nf-3156",
+    "number": 3156,
+    "title": "Question 3156",
+    "topic": "mental",
+    "question": [
+      "A patient refuses prescribed medication, saying the nurse is trying to poison them. Which initial response is best?",
+      [
+        "Acknowledge the fear without agreeing with the belief, explain and verify the medication, assess safety and discuss refusal with the team",
+        "Tell the patient the poison belief is true",
+        "Hide the medication in food without authorization",
+        "Insist that changing nurses always resolves the concern"
+      ],
+      0,
+      "Respectful clarification and assessment support informed treatment."
+    ],
+    "keyIdea": "Respond to medication-related suspicious beliefs without confrontation or confirmation of the belief; explore concerns and follow consent requirements.",
+    "keyIdeaAr": "استجب لمعتقدات الشك المتعلقة بالدواء دون مواجهة أو تأكيد المعتقد؛ واستكشف المخاوف واتبع متطلبات الموافقة.",
+    "rationales": [
+      "Respectful clarification and assessment support informed treatment.",
+      "Agreeing with the delusion reinforces it.",
+      "Covert administration requires specific legal and clinical safeguards.",
+      "A different staff member may help but is not a universal solution."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1295 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG76: Medicines adherence",
+        "url": "https://www.nice.org.uk/guidance/cg76/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg76/chapter/Recommendations",
+    "answerDistinction": [
+      "If refusal creates urgent clinical risk, seek team review of capacity, risks and applicable legal safeguards rather than administering covertly.",
+      "إذا أدى الرفض إلى خطر سريري عاجل، فاطلب مراجعة الفريق للأهلية والمخاطر والضوابط القانونية المعمول بها بدلاً من الإعطاء الخفي."
+    ]
+  },
+  {
+    "id": "nf-3157",
+    "number": 3157,
+    "title": "Question 3157",
+    "topic": "mental",
+    "question": [
+      "An older adult who recently lost a spouse has stopped bathing, frequently misses meals and is no longer taking prescribed medication reliably. Which nursing action is most appropriate?",
+      [
+        "Diagnose major depression solely from bereavement",
+        "Assess self-care ability, nutrition, medication access, mood, cognition, safety and support needs",
+        "Assume all neglect is a normal grief response",
+        "Arrange institutional placement without assessing preferences or ability"
+      ],
+      1,
+      "Comprehensive assessment identifies self-neglect and its contributors."
+    ],
+    "keyIdea": "Self-neglect may result from grief, depression, cognitive or physical impairment, or unmet social needs.",
+    "keyIdeaAr": "قد ينتج إهمال الذات عن الحزن أو الاكتئاب أو الضعف المعرفي أو الجسدي أو الاحتياجات الاجتماعية غير الملباة.",
+    "rationales": [
+      "Bereavement does not automatically establish major depression.",
+      "Comprehensive assessment identifies self-neglect and its contributors.",
+      "Potentially dangerous self-neglect requires evaluation.",
+      "Placement decisions require assessment and involvement of the person."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1298 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG222: Depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+    "answerDistinction": [
+      "Suicidal thoughts, severe dehydration or inability to meet essential needs may require urgent intervention.",
+      "قد تستلزم الأفكار الانتحارية أو الجفاف الشديد أو العجز عن تلبية الاحتياجات الأساسية تدخلاً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-3158",
+    "number": 3158,
+    "title": "Question 3158",
+    "topic": "mental",
+    "question": [
+      "In a theoretical discussion of defense mechanisms, an adult under stress temporarily resumes a previously outgrown pattern of dependence. Which term describes this psychodynamic concept?",
+      [
+        "Projection",
+        "Sublimation",
+        "Regression",
+        "Intellectualization"
+      ],
+      2,
+      "Regression refers to a return to earlier developmental behavior patterns."
+    ],
+    "keyIdea": "Regression is a theoretical defense mechanism, not a diagnosis inferred from childlike behavior alone.",
+    "keyIdeaAr": "النكوص آلية دفاعية نظرية، وليس تشخيصاً يُستنتج من السلوك الطفولي وحده.",
+    "rationales": [
+      "Projection attributes one's own feelings to others.",
+      "Sublimation channels impulses into acceptable activity.",
+      "Regression refers to a return to earlier developmental behavior patterns.",
+      "Intellectualization emphasizes abstract reasoning to manage emotional distress."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1299 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Psychoanalytic theories and therapies",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/2-1-psychoanalytic-theories-and-therapies"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/2-1-psychoanalytic-theories-and-therapies",
+    "answerDistinction": [
+      "In clinical practice, assess new behavioral change for distress, medical conditions, functional needs or medication effects before assigning a psychological explanation.",
+      "في الممارسة السريرية، يُقيّم تغير السلوك الجديد من حيث الضيق والمرض والاحتياجات الوظيفية وآثار الأدوية قبل إسناده إلى تفسير نفسي."
+    ]
+  },
+  {
+    "id": "nf-3159",
+    "number": 3159,
+    "title": "Question 3159",
+    "topic": "mental",
+    "question": [
+      "During a therapeutic conversation, a patient becomes tearful and then pauses silently while appearing willing for the nurse to remain. Which response is most therapeutic?",
+      [
+        "Immediately fill the silence with unrelated questions",
+        "Tell the patient crying is inappropriate",
+        "Leave without explanation",
+        "Remain calmly present, allow time for reflection and respond when the patient is ready"
+      ],
+      3,
+      "Therapeutic silence can communicate presence and give processing time."
+    ],
+    "keyIdea": "Silence can be a deliberate therapeutic communication technique when it respects the patient's needs.",
+    "keyIdeaAr": "قد يكون الصمت أسلوباً علاجياً مقصوداً في التواصل عندما يحترم احتياجات المريض.",
+    "rationales": [
+      "Unnecessary questions can interrupt reflection.",
+      "Judgment may inhibit expression.",
+      "Leaving abruptly can undermine support.",
+      "Therapeutic silence can communicate presence and give processing time."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1305 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Therapeutic communication",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+    "answerDistinction": [
+      "If silence reflects acute deterioration, dissociation or immediate safety concern, assess and intervene rather than remaining passively silent.",
+      "إذا عكس الصمت تدهوراً حاداً أو تفارقاً أو خطراً فورياً، فيجب التقييم والتدخل بدلاً من الصمت السلبي."
+    ]
+  },
+  {
+    "id": "nf-3160",
+    "number": 3160,
+    "title": "Question 3160",
+    "topic": "mental",
+    "question": [
+      "A patient with schizophrenia repeatedly removes an IV cannula. A PRN haloperidol order exists for specific severe agitation criteria. The patient is currently calm. Which nursing action is appropriate?",
+      [
+        "Give haloperidol automatically because the IV was removed four times",
+        "Assess reasons for removing the IV, its clinical necessity and the PRN indication before considering administration",
+        "Increase the ordered dose without consultation",
+        "Apply restraints as the routine first response"
+      ],
+      1,
+      "Assessment and least-restrictive care guide the response; medication must meet the order and clinical criteria."
+    ],
+    "keyIdea": "Prescribed PRN antipsychotic medication requires indication-specific assessment; address pain, distress and device needs first when safe.",
+    "keyIdeaAr": "يتطلب مضاد الذهان الموصوف عند الحاجة تقييماً خاصاً بالاستطباب؛ وتُعالج أسباب الألم والضيق واحتياجات الجهاز أولاً عندما يكون ذلك آمناً.",
+    "rationales": [
+      "IV removal does not by itself satisfy a medication indication.",
+      "Assessment and least-restrictive care guide the response; medication must meet the order and clinical criteria.",
+      "Dose changes require appropriate prescribing.",
+      "Restrictive measures are not routine first-line management."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1313 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG10: Violence and aggression",
+        "url": "https://www.nice.org.uk/guidance/ng10/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng10/chapter/Recommendations",
+    "answerDistinction": [
+      "If severe agitation presents immediate danger, use the emergency de-escalation and medication protocol with appropriate monitoring.",
+      "إذا شكل الهياج الشديد خطراً فورياً، فيُستخدم بروتوكول التهدئة والأدوية الطارئ مع المراقبة المناسبة."
+    ]
+  },
+  {
+    "id": "nf-3161",
+    "number": 3161,
+    "title": "Question 3161",
+    "topic": "mental",
+    "question": [
+      "A patient experiencing psychosis greets the newly introduced nurse as their sister. Which response is most appropriate?",
+      [
+        "I am your nurse. My name is Sara, and I am here to help you.",
+        "Yes, I am your sister and have come to take you home.",
+        "How could you possibly think that?",
+        "Refuse further conversation until the patient identifies the nurse correctly."
+      ],
+      0,
+      "A calm introduction provides accurate information without argument."
+    ],
+    "keyIdea": "Use simple reality-based communication and a calm, respectful approach to misidentification.",
+    "keyIdeaAr": "استخدم تواصلاً بسيطاً مستنداً إلى الواقع ونهجاً هادئاً محترماً عند الخطأ في التعرف على الأشخاص.",
+    "rationales": [
+      "A calm introduction provides accurate information without argument.",
+      "This reinforces misidentification.",
+      "Ridicule can increase distress.",
+      "Supportive care should not be withheld."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1319 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Therapeutic communication and relationships",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+    "answerDistinction": [
+      "New disorientation may indicate delirium or another medical problem, especially with abrupt onset or fluctuating attention.",
+      "قد يدل اضطراب التوجه الجديد على الهذيان أو مشكلة طبية أخرى، خصوصاً عند البداية المفاجئة أو تقلب الانتباه."
+    ]
+  },
+  {
+    "id": "nf-3162",
+    "number": 3162,
+    "title": "Question 3162",
+    "topic": "mental",
+    "question": [
+      "A person with schizophrenia holds a fixed persecutory belief despite contradictory evidence. How is this delusion classified in the conventional positive-negative symptom framework?",
+      [
+        "Negative symptom",
+        "Positive symptom",
+        "Extrapyramidal adverse effect",
+        "Normal cognitive aging"
+      ],
+      1,
+      "Delusions are additional or distorted thought content, classified as positive symptoms."
+    ],
+    "keyIdea": "Positive symptoms include delusions and hallucinations; negative symptoms include reduced emotional expression or motivation.",
+    "keyIdeaAr": "تشمل الأعراض الإيجابية الضلالات والهلوسات؛ وتشمل السلبية انخفاض التعبير العاطفي أو الدافعية.",
+    "rationales": [
+      "Negative symptoms involve diminished normal functions.",
+      "Delusions are additional or distorted thought content, classified as positive symptoms.",
+      "Extrapyramidal effects are movement-related adverse effects.",
+      "A persecutory delusion is not normal aging."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1325 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Schizophrenia",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/15-1-schizophrenia"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/15-1-schizophrenia",
+    "answerDistinction": [
+      "A reduced facial expression may be a negative symptom or have another cause, including medication effects; assess the full context.",
+      "قد يكون انخفاض تعبير الوجه عرضاً سلبياً أو نتيجة سبب آخر، بما في ذلك تأثير الدواء؛ ويُقيّم السياق الكامل."
+    ]
+  },
+  {
+    "id": "nf-3163",
+    "number": 3163,
+    "title": "Question 3163",
+    "topic": "mental",
+    "question": [
+      "A patient fears that hospital meals are poisoned and has begun avoiding food and fluids. Which approach is most appropriate?",
+      [
+        "Agree that staff are poisoning the food",
+        "Force the patient to eat immediately",
+        "Acknowledge distress, explore the concern, offer acceptable safe food options and assess intake and hydration with the team",
+        "Ignore refusal as long as the patient remains quiet"
+      ],
+      2,
+      "Individualized support addresses distress and physical needs without endorsing the belief."
+    ],
+    "keyIdea": "Persecutory beliefs affecting intake require respectful communication and active assessment of nutrition, hydration and safety.",
+    "keyIdeaAr": "تتطلب المعتقدات الاضطهادية المؤثرة في المدخول تواصلاً محترماً وتقييماً فعالاً للتغذية والترطيب والسلامة.",
+    "rationales": [
+      "Confirming the belief may reinforce it.",
+      "Coercion is not the routine response.",
+      "Individualized support addresses distress and physical needs without endorsing the belief.",
+      "Reduced intake can cause medical deterioration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1327 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Delusional disorder",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/15-3-delusional-disorder"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/15-3-delusional-disorder",
+    "answerDistinction": [
+      "Severe intake restriction or dehydration requires urgent clinical evaluation; any restrictive intervention must follow applicable safeguards.",
+      "يستلزم التقييد الشديد للمدخول أو الجفاف تقييماً سريرياً عاجلاً؛ ويجب أن يتبع أي تدخل تقييدي الضوابط المعمول بها."
+    ]
+  },
+  {
+    "id": "nf-3164",
+    "number": 3164,
+    "title": "Question 3164",
+    "topic": "mental",
+    "question": [
+      "What is a primary purpose of a voluntary mental-health peer-support group?",
+      [
+        "To replace every prescribed treatment",
+        "To establish psychiatric diagnoses without clinicians",
+        "To require all members to disclose private experiences",
+        "To provide mutual support, shared coping experiences and connection"
+      ],
+      3,
+      "Mutual support and shared experience are core purposes."
+    ],
+    "keyIdea": "Peer support can reduce isolation and facilitate coping through shared lived experience.",
+    "keyIdeaAr": "قد يقلل دعم الأقران العزلة ويسهل التكيف من خلال مشاركة التجارب الحياتية.",
+    "rationales": [
+      "Peer support complements rather than automatically replaces care.",
+      "Diagnosis requires appropriate professional assessment.",
+      "Disclosure should be voluntary and respectful.",
+      "Mutual support and shared experience are core purposes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1328 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Personality disorder nursing care",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/18-3-nursing-care-and-treatment-approaches"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/18-3-nursing-care-and-treatment-approaches",
+    "answerDistinction": [
+      "A crisis involving immediate danger or serious clinical deterioration requires professional assessment rather than reliance on a support group alone.",
+      "تتطلب الأزمة المصحوبة بخطر فوري أو تدهور سريري شديد تقييماً مهنياً بدلاً من الاعتماد على مجموعة الدعم وحدها."
+    ]
+  },
+  {
+    "id": "nf-3165",
+    "number": 3165,
+    "title": "Question 3165",
+    "topic": "mental",
+    "question": [
+      "A person presents with several nights without sleep, very little food intake and unusual behavior. What is the most appropriate initial nursing plan?",
+      [
+        "Assume insomnia is the only problem",
+        "Assess immediate safety, vital signs and physical status, mental state, medications/substances and ability to meet basic needs",
+        "Recommend a sedative before any assessment",
+        "Wait for a family member before checking for urgent risks"
+      ],
+      1,
+      "A comprehensive assessment identifies medical and psychiatric urgency."
+    ],
+    "keyIdea": "Changes in sleep, intake and behavior require assessment of medical causes, mental state and safety.",
+    "keyIdeaAr": "تتطلب تغيرات النوم والمدخول والسلوك تقييم الأسباب الطبية والحالة العقلية والسلامة.",
+    "rationales": [
+      "Several conditions may explain the presentation.",
+      "A comprehensive assessment identifies medical and psychiatric urgency.",
+      "Sedation before assessment may obscure a serious condition.",
+      "Urgent assessment should not be delayed."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1330 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Mental health assessment",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      }
+    ],
+    "reference": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+    "answerDistinction": [
+      "Abnormal vital signs, delirium, severe dehydration or immediate danger require urgent escalation before routine psychosocial work.",
+      "تستلزم العلامات الحيوية غير الطبيعية أو الهذيان أو الجفاف الشديد أو الخطر الفوري تصعيداً عاجلاً قبل العمل النفسي الاجتماعي الروتيني."
+    ]
+  },
+  {
+    "id": "nf-3166",
+    "number": 3166,
+    "title": "Question 3166",
+    "topic": "medical",
+    "question": [
+      "Which pattern is commonly associated with early typical Alzheimer disease and warrants cognitive assessment?",
+      [
+        "Persistent depressed mood as the sole diagnostic feature",
+        "Acute unilateral leg swelling",
+        "Progressively impaired ability to learn and recall recent information",
+        "A single episode of fever"
+      ],
+      2,
+      "Progressive episodic memory difficulty is common in typical Alzheimer disease."
+    ],
+    "keyIdea": "Typical Alzheimer disease often features progressive memory impairment, but diagnosis requires comprehensive assessment.",
+    "keyIdeaAr": "يتظاهر مرض ألزهايمر النمطي غالباً بتدهور الذاكرة التدريجي، لكن التشخيص يتطلب تقييماً شاملاً.",
+    "rationales": [
+      "Depression may coexist but is not the defining cognitive pattern.",
+      "Leg swelling is not a typical cognitive symptom.",
+      "Progressive episodic memory difficulty is common in typical Alzheimer disease.",
+      "Fever does not establish Alzheimer disease."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1340 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG97: Dementia",
+        "url": "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+    "answerDistinction": [
+      "Abrupt fluctuating confusion suggests delirium; depression and other disorders can also affect cognition and need evaluation.",
+      "يشير الارتباك المفاجئ المتقلب إلى الهذيان؛ وقد يؤثر الاكتئاب واضطرابات أخرى في الإدراك وتحتاج تقييماً."
+    ]
+  },
+  {
+    "id": "nf-3167",
+    "number": 3167,
+    "title": "Question 3167",
+    "topic": "medical",
+    "question": [
+      "A stroke survivor with right-sided weakness can transfer with assistance and wants to walk to the bathroom safely. Which rehabilitation goal is appropriate?",
+      [
+        "Require independent walking without an aid within 24 hours for every stroke survivor",
+        "Set a collaborative, measurable mobility goal based on baseline function and use the assessed level of assistance or device",
+        "Prescribe permanent bed rest to avoid falls",
+        "Ignore the patient's priorities and use one universal walking distance"
+      ],
+      1,
+      "Meaningful measurable goals reflect assessed abilities and preferences."
+    ],
+    "keyIdea": "Stroke rehabilitation goals are individualized, meaningful and measurable, with safety and assistive needs assessed.",
+    "keyIdeaAr": "تُفرد أهداف إعادة التأهيل بعد السكتة وتكون هادفة وقابلة للقياس مع تقييم السلامة والحاجة إلى الوسائل المساعدة.",
+    "rationales": [
+      "Recovery varies and arbitrary deadlines may be unsafe.",
+      "Meaningful measurable goals reflect assessed abilities and preferences.",
+      "Unnecessary immobility has harms.",
+      "Individual goals should incorporate patient priorities."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1357 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG236: Stroke rehabilitation",
+        "url": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations",
+    "answerDistinction": [
+      "Independent walking is appropriate only when assessed safe; some people need ongoing assistance or wheelchair mobility.",
+      "يكون المشي المستقل مناسباً فقط عند ثبوت سلامته؛ وقد يحتاج بعض المرضى إلى مساعدة مستمرة أو كرسي متحرك."
+    ]
+  },
+  {
+    "id": "nf-3168",
+    "number": 3168,
+    "title": "Question 3168",
+    "topic": "medical",
+    "question": [
+      "A patient being treated for bacterial meningitis has headache and marked photophobia. Which environmental intervention may improve comfort?",
+      [
+        "Dim the lights and reduce unnecessary noise while continuing prescribed treatment and monitoring",
+        "Keep bright lights directed into the eyes continuously",
+        "Stop neurological observations to maintain silence",
+        "Replace antibiotics with rest in a dark room"
+      ],
+      0,
+      "A low-stimulation environment may reduce discomfort."
+    ],
+    "keyIdea": "Photophobia may occur in meningitis; adjust the environment as a supportive comfort measure.",
+    "keyIdeaAr": "قد يحدث رهاب الضوء في التهاب السحايا؛ ويُعد تعديل البيئة إجراءً داعماً للراحة.",
+    "rationales": [
+      "A low-stimulation environment may reduce discomfort.",
+      "Bright light can worsen photophobia.",
+      "Required monitoring must continue.",
+      "Comfort measures cannot treat bacterial meningitis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1360 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG240: Meningitis",
+        "url": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations",
+    "answerDistinction": [
+      "New neurological deterioration or signs of sepsis take priority over comfort measures and require urgent escalation.",
+      "يتقدم التدهور العصبي الجديد أو علامات الإنتان على إجراءات الراحة ويستلزم تصعيداً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-3169",
+    "number": 3169,
+    "title": "Question 3169",
+    "topic": "medical",
+    "question": [
+      "A patient with Parkinson disease has difficulty bringing food to the mouth because of tremor and bradykinesia. Swallowing safety has been assessed and oral feeding is appropriate. Which support is most useful?",
+      [
+        "Rush meals to finish before tremor worsens",
+        "Use a standard texture restriction for every patient regardless of assessment",
+        "Allow sufficient time, offer manageable portions and use assessed adaptive utensils or assistance",
+        "Withhold all oral food solely because Parkinson disease is present"
+      ],
+      2,
+      "Individualized assistance promotes safe intake and independence."
+    ],
+    "keyIdea": "Parkinson-related motor impairment can require occupational and feeding support; swallowing difficulty needs separate evaluation.",
+    "keyIdeaAr": "قد يتطلب الضعف الحركي المرتبط بباركنسون دعماً وظيفياً وفي التغذية؛ وتحتاج صعوبة البلع تقييماً منفصلاً.",
+    "rationales": [
+      "Rushing can impair intake and independence.",
+      "Texture changes should reflect swallowing assessment.",
+      "Individualized assistance promotes safe intake and independence.",
+      "Parkinson disease alone does not establish unsafe swallowing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1377 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG71: Parkinson disease",
+        "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+    "answerDistinction": [
+      "Coughing, wet voice or recurrent chest infections during meals warrant swallowing reassessment and specialist referral; follow the prescribed food texture plan.",
+      "يستلزم السعال أو الصوت الرطب أو عدوى الصدر المتكررة أثناء الوجبات إعادة تقييم البلع والإحالة التخصصية؛ وتُتبع خطة قوام الطعام المقررة."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
