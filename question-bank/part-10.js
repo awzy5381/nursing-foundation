@@ -4787,31 +4787,31 @@
       "title": "Question 1837",
       "topic": "pediatric",
       "question": [
-        "Which is an appropriate position for a child after a tonsillectomy until fully awake?",
+        "A drowsy child is breathing spontaneously in the monitored PACU after tonsillectomy. The anesthesia team has approved a lateral recovery position. What is its main purpose?",
         [
-          "Side-lying with the neck flexed",
-          "Prone with slight neck extension",
-          "Supine with full neck extension",
-          "Trendelenburg"
+          "Induce deeper sleep",
+          "Support airway patency and allow oral secretions to drain",
+          "Prevent all postoperative bleeding",
+          "Replace respiratory monitoring"
         ],
         1,
-        "Correct: prone with slight neck extension lets blood and secretions drain from the mouth and keeps the airway open."
+        "Lateral recovery positioning can support airway patency and drainage when clinically appropriate."
       ],
-      "keyIdea": "Place the child prone or side-lying after tonsillectomy so drainage runs out of the mouth; avoid flat supine positioning until fully awake.",
+      "keyIdea": "Use a position that maintains the airway according to the anesthesia plan; lateral recovery is often appropriate for a drowsy spontaneously breathing child.",
       "rationales": [
-        "Side-lying helps drainage, but neck flexion narrows the airway and can hinder drainage.",
-        "Correct: prone with slight neck extension lets blood and secretions drain from the mouth and keeps the airway open.",
-        "Supine with full extension lets blood run to the back of the throat, raising aspiration risk, and full extension stresses the surgical area.",
-        "Trendelenburg increases head pressure and bleeding and does not help drainage."
+        "Deeper sleep is not the purpose.",
+        "Lateral recovery positioning can support airway patency and drainage when clinically appropriate.",
+        "Positioning cannot prevent all bleeding.",
+        "Respiratory monitoring remains necessary."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 150",
       "clinicalReferences": [
         {
-          "label": "NHS: Tonsillectomy",
-          "url": "https://www.nhs.uk/conditions/tonsillectomy/"
+          "label": "Pediatric recovery room care review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12109961/"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/tonsillectomy/"
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12109961/"
     },
     {
       "id": "nf-1838",
@@ -5431,31 +5431,31 @@
       "title": "Question 1857",
       "topic": "medical",
       "question": [
-        "What is the proper position for a child after an adenotonsillectomy in the post-anesthesia care unit (PACU) while still drowsy, to allow drainage of secretions and blood?",
+        "A spontaneously breathing child is drowsy after adenotonsillectomy in the PACU. No contraindication to lateral positioning is present. Which initial position is generally appropriate under the anesthesia team's plan?",
         [
-          "Prone",
-          "Squatting",
-          "Trendelenburg",
-          "Sitting"
+          "Supported lateral recovery position",
+          "Unsupported squatting",
+          "Routine head-down tilt",
+          "Unsupported sitting"
         ],
         0,
-        "Prone (or side-lying) with the head turned lets blood and secretions drain from the mouth instead of being aspirated or swallowed, so it is the classic exam position."
+        "A supported lateral position is commonly used during monitored recovery when appropriate."
       ],
-      "keyIdea": "Immediately after tonsillectomy, position the patient so blood and secretions drain from the mouth (prone or side-lying with the head turned) and watch for frequent swallowing as a sign of bleeding.",
+      "keyIdea": "Postanesthesia positioning is individualized to airway status, procedure and anesthesia guidance. Do not routinely prescribe prone positioning to every child.",
       "rationales": [
-        "Prone (or side-lying) with the head turned lets blood and secretions drain from the mouth instead of being aspirated or swallowed, so it is the classic exam position.",
-        "Squatting is not a recovery position and cannot be maintained safely by a drowsy patient.",
-        "Trendelenburg raises pressure in the head and neck, which can increase bleeding at the tonsil bed and risk aspiration.",
-        "Sitting upright is used later, once the patient is fully awake; while drowsy it risks airway collapse and does not drain blood forward."
+        "A supported lateral position is commonly used during monitored recovery when appropriate.",
+        "Squatting is unsafe in a drowsy child.",
+        "Routine head-down tilt is not indicated.",
+        "Unsupported sitting is unsafe for a drowsy child."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 170",
       "clinicalReferences": [
         {
-          "label": "AAP: Clinical Practice Guideline: Tonsillectomy in Children (Update)",
-          "url": "https://publications.aap.org/pediatrics/article/144/4/e20192104/76868"
+          "label": "Pediatric recovery room care review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12109961/"
         }
       ],
-      "reference": "https://publications.aap.org/pediatrics/article/144/4/e20192104/76868"
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12109961/"
     },
     {
       "id": "nf-1858",
@@ -8407,31 +8407,31 @@
       "title": "Question 1950",
       "topic": "fundamentals",
       "question": [
-        "What is the appropriate position for a patient immediately after a tonsillectomy?",
+        "A drowsy postoperative patient is breathing spontaneously and has no positioning contraindication. What must the nurse continue while the patient is in the prescribed lateral recovery position?",
         [
-          "Upright",
-          "Side-lying (lateral) with the upper leg flexed",
-          "Sitting",
-          "Supine with the neck extended"
+          "Stop observation once the patient is on their side",
+          "Monitor airway patency, ventilation, oxygenation and consciousness",
+          "Give oral fluids before swallowing is safe",
+          "Leave the patient alone until awake"
         ],
         1,
-        "The lateral (recovery) position lets blood and secretions drain from the mouth and prevents aspiration while the patient is still drowsy."
+        "Airway, ventilation, oxygenation and consciousness require ongoing monitoring."
       ],
-      "keyIdea": "After tonsillectomy, place the patient in the lateral recovery position until fully awake so secretions and blood drain out.",
+      "keyIdea": "Recovery positioning complements monitoring and airway support; it is not a guarantee against aspiration.",
       "rationales": [
-        "Upright positioning is used later for comfort, but immediately after surgery the airway is not protected from draining secretions.",
-        "The lateral (recovery) position lets blood and secretions drain from the mouth and prevents aspiration while the patient is still drowsy.",
-        "Sitting is not safe until the patient is fully awake with intact gag reflex.",
-        "Supine with the neck extended allows blood and secretions to pool in the throat and risks aspiration."
+        "A recovery position does not replace assessment.",
+        "Airway, ventilation, oxygenation and consciousness require ongoing monitoring.",
+        "Oral intake must wait until safe and permitted.",
+        "A drowsy postoperative patient requires appropriate supervision."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 263",
       "clinicalReferences": [
         {
-          "label": "NHS: Tonsillectomy",
-          "url": "https://www.nhs.uk/conditions/tonsillectomy/"
+          "label": "Pediatric recovery room care review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12109961/"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/tonsillectomy/"
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12109961/"
     },
     {
       "id": "nf-1951",
@@ -8503,31 +8503,31 @@
       "title": "Question 1953",
       "topic": "pediatric",
       "question": [
-        "A 6-year-old child has just returned from surgery following a tonsillectomy. To promote drainage of secretions and reduce the risk of aspiration, which position should the nurse place the child in immediately after surgery?",
+        "A six-year-old who is awake after tonsillectomy suddenly spits out fresh blood. While urgently calling for help, which position is appropriate if the child is stable and able to sit?",
         [
-          "Supine",
-          "High Fowler's",
-          "Prone",
-          "Trendelenburg"
+          "Flat supine with blood pooling in the mouth",
+          "Head-down tilt",
+          "Upright, leaning forward to help keep blood out of the airway",
+          "Prone with face pressed into bedding"
         ],
         2,
-        "Traditional exam teaching places the child prone (head turned to the side) so secretions drain by gravity out of the mouth."
+        "An awake stable child can sit leaning forward while the team urgently assesses bleeding."
       ],
-      "keyIdea": "Immediately after tonsillectomy the airway is protected by a position that lets blood and secretions drain from the mouth.",
+      "keyIdea": "Post-tonsillectomy bleeding requires urgent assessment. An awake stable child may sit leaning forward while airway and circulation are assessed.",
       "rationales": [
-        "Supine allows blood and secretions to pool in the throat and be aspirated.",
-        "High Fowler's is used after the child is fully awake, not while the airway is unprotected.",
-        "Traditional exam teaching places the child prone (head turned to the side) so secretions drain by gravity out of the mouth.",
-        "Trendelenburg increases pressure and bleeding risk and does not protect the airway."
+        "Blood pooling threatens the airway.",
+        "Head-down positioning is not routine management.",
+        "An awake stable child can sit leaning forward while the team urgently assesses bleeding.",
+        "Pressing the face into bedding compromises airway access."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 266",
       "clinicalReferences": [
         {
-          "label": "NHS: Tonsillectomy",
-          "url": "https://www.nhs.uk/conditions/tonsillectomy/"
+          "label": "RCH: Tonsillectomy postoperative nursing management",
+          "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Tonsillectomy_and_adenoidectomy_post_operative_nursing_management/"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/tonsillectomy/"
+      "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Tonsillectomy_and_adenoidectomy_post_operative_nursing_management/"
     },
     {
       "id": "nf-1954",
@@ -10587,31 +10587,31 @@
       "title": "Question 2018",
       "topic": "medical",
       "question": [
-        "What is the most important thing for the nurse to monitor after a tonsillectomy?",
+        "A child has a patent airway and stable breathing after tonsillectomy. Which finding requires urgent assessment for postoperative hemorrhage?",
         [
-          "Urine output",
-          "Bowel sounds",
-          "Signs of bleeding, such as frequent swallowing",
-          "Body weight"
+          "Normal urine output",
+          "Normal bowel sounds",
+          "Repeated swallowing with fresh blood in the mouth",
+          "Stable body weight"
         ],
         2,
-        "Hemorrhage from the tonsil bed is the major risk; frequent swallowing, vomiting bright red blood or restlessness suggests bleeding being swallowed."
+        "Repeated swallowing with fresh blood suggests postoperative bleeding requiring urgent assessment."
       ],
-      "keyIdea": "After tonsillectomy, watch for bleeding: frequent swallowing, clearing the throat and restlessness are early signs.",
+      "keyIdea": "Airway and breathing remain initial priorities; fresh bleeding or unexplained frequent swallowing after tonsillectomy requires prompt evaluation.",
       "rationales": [
-        "Urine output is useful for hydration but not the main immediate risk after this surgery.",
-        "Bowel sounds are not a priority since this surgery does not involve the gut.",
-        "Hemorrhage from the tonsil bed is the major risk; frequent swallowing, vomiting bright red blood or restlessness suggests bleeding being swallowed.",
-        "Body weight is not an urgent monitoring parameter after tonsillectomy."
+        "Normal urine output is not a bleeding sign.",
+        "Normal bowel sounds do not indicate tonsillar bleeding.",
+        "Repeated swallowing with fresh blood suggests postoperative bleeding requiring urgent assessment.",
+        "Stable weight is not an acute hemorrhage sign."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 331",
       "clinicalReferences": [
         {
-          "label": "MedlinePlus: Surgery",
-          "url": "https://medlineplus.gov/surgery.html"
+          "label": "RCH: Tonsillectomy postoperative nursing management",
+          "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Tonsillectomy_and_adenoidectomy_post_operative_nursing_management/"
         }
       ],
-      "reference": "https://medlineplus.gov/surgery.html"
+      "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Tonsillectomy_and_adenoidectomy_post_operative_nursing_management/"
     },
     {
       "id": "nf-2019",
