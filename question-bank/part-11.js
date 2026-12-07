@@ -36996,6 +36996,117 @@ const items=[
       "In a diagnosed unrepaired esophageal atresia with fistula, follow the specialist preoperative plan, which generally includes withholding oral feeds and prescribed pouch drainage. Respiratory compromise takes priority over routine care.",
       "في رتق المريء المشخص مع ناسور قبل الإصلاح تُتبع خطة الفريق المتخصص التي تشمل عادة منع التغذية الفموية وتصريف الجيب حسب الوصفة. ويُعطى اضطراب التنفس الأولوية على الرعاية الروتينية."
     ]
+  },
+  {
+    "id": "nf-3046",
+    "number": 3046,
+    "title": "Question 3046",
+    "topic": "pediatric",
+    "question": [
+      "A four-year-old needs a prescribed oral liquid medication and can swallow safely. Which nursing technique is most appropriate?",
+      [
+        "Force the entire dose rapidly into the back of the throat",
+        "Seat the child upright, explain simply and give measured small amounts using an oral syringe toward the inside of the cheek",
+        "Tell the child it is candy and leave the bottle nearby",
+        "Mix the entire dose into a full bottle without checking compatibility"
+      ],
+      1,
+      "Upright positioning, simple explanations and slow measured administration toward the cheek support safe swallowing."
+    ],
+    "keyIdea": "Preschool children benefit from developmentally appropriate explanations and safe, measured administration rather than coercion.",
+    "keyIdeaAr": "يستفيد أطفال ما قبل المدرسة من شرح يناسب نموهم وإعطاء الدواء بجرعة مقاسة وبطريقة آمنة بدلاً من الإكراه.",
+    "rationales": [
+      "Rapid forceful administration risks choking and distress.",
+      "Upright positioning, simple explanations and slow measured administration toward the cheek support safe swallowing.",
+      "Calling medicine candy is misleading and unsafe.",
+      "A full bottle may not be finished; compatibility and dose delivery must be verified."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1638 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Medicines for Children: Oral syringe administration",
+        "url": "https://www.medicinesforchildren.org.uk/advice-guides/giving-medicines/how-to-give-medicines-liquid-medicine-using-an-oral-syringe-from-a-bottle-fitted-with-a-bung/"
+      }
+    ],
+    "reference": "https://www.medicinesforchildren.org.uk/advice-guides/giving-medicines/how-to-give-medicines-liquid-medicine-using-an-oral-syringe-from-a-bottle-fitted-with-a-bung/",
+    "answerDistinction": [
+      "If the child cannot swallow safely, is vomiting or refuses despite support, reassess and seek a suitable medication plan; do not force the dose.",
+      "إذا لم يستطع الطفل البلع بأمان أو كان يتقيأ أو يرفض رغم الدعم فأعد التقييم واطلب خطة دوائية مناسبة؛ لا تجبره على الجرعة."
+    ]
+  },
+  {
+    "id": "nf-3047",
+    "number": 3047,
+    "title": "Question 3047",
+    "topic": "pediatric",
+    "question": [
+      "A parent is preparing to take a child home after successful closure of a patent ductus arteriosus. Which discharge instruction is most important?",
+      [
+        "Ignore new breathing difficulty if the procedure was successful",
+        "Stop attending all cardiology appointments",
+        "Follow the individualized discharge plan and seek urgent help for new breathing difficulty or blue discoloration",
+        "Keep the child on strict bed rest indefinitely"
+      ],
+      2,
+      "New breathing difficulty or cyanosis requires urgent medical attention; follow the individualized discharge instructions."
+    ],
+    "keyIdea": "After PDA closure, parents should recognize red flags and follow procedure-specific wound, activity and cardiology follow-up instructions.",
+    "keyIdeaAr": "بعد إغلاق القناة الشريانية السالكة ينبغي للوالدين معرفة علامات الخطر واتباع تعليمات الجرح والنشاط والمتابعة القلبية الخاصة بالإجراء.",
+    "rationales": [
+      "Respiratory deterioration requires assessment regardless of the procedure outcome.",
+      "Follow-up depends on the cardiology team's plan.",
+      "New breathing difficulty or cyanosis requires urgent medical attention; follow the individualized discharge instructions.",
+      "Activity restrictions are procedure-specific and not necessarily permanent."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1673 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Leeds Teaching Hospitals: PDA in newborn infants",
+        "url": "https://www.leedsth.nhs.uk/patients/resources/patent-ductus-arteriosus-pda-in-newborn-infants/"
+      }
+    ],
+    "reference": "https://www.leedsth.nhs.uk/patients/resources/patent-ductus-arteriosus-pda-in-newborn-infants/",
+    "answerDistinction": [
+      "Catheter and surgical closure have different access sites and recovery instructions. Severe breathing difficulty or cyanosis takes priority over routine follow-up.",
+      "يختلف موضع الدخول وتعليمات التعافي بين الإغلاق بالقسطرة والجراحة. ويُعطى ضيق التنفس الشديد أو الزرقة الأولوية على المتابعة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-3048",
+    "number": 3048,
+    "title": "Question 3048",
+    "topic": "pediatric",
+    "question": [
+      "A parent asks which nutrition plan best supports the growth of a healthy 18-month-old child. Which response is most appropriate?",
+      [
+        "Provide only protein-rich foods and exclude other food groups",
+        "Give only fruit juice to meet energy needs",
+        "Offer a varied age-appropriate diet containing adequate energy, protein and micronutrients",
+        "Replace meals with vitamin supplements regardless of dietary intake"
+      ],
+      2,
+      "Dietary diversity with adequate energy, protein and micronutrients supports healthy growth."
+    ],
+    "keyIdea": "A young child needs a balanced, diverse diet with appropriate textures and continued milk feeding as appropriate; no single nutrient is universally sufficient.",
+    "keyIdeaAr": "يحتاج الطفل الصغير إلى غذاء متوازن ومتنوع بقوام مناسب مع استمرار التغذية بالحليب حسب الحاجة؛ ولا يكفي عنصر غذائي واحد للجميع.",
+    "rationales": [
+      "Protein is important, but children also need energy, fats and micronutrients.",
+      "Juice alone cannot meet a child's nutritional needs.",
+      "Dietary diversity with adequate energy, protein and micronutrients supports healthy growth.",
+      "Supplements do not replace balanced meals and should be used when indicated."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1695 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Complementary feeding",
+        "url": "https://www.who.int/health-topics/complementary-feeding/"
+      }
+    ],
+    "reference": "https://www.who.int/health-topics/complementary-feeding/",
+    "answerDistinction": [
+      "A diagnosed nutrient deficiency, growth faltering or medical condition may require individualized dietary treatment or supplementation.",
+      "قد يتطلب نقص عنصر غذائي مثبت أو تعثر النمو أو حالة مرضية علاجاً غذائياً فردياً أو مكملات."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
