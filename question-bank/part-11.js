@@ -42360,6 +42360,380 @@ const items=[
       "Craniotomy alone does not justify a diuretic or hyperosmolar therapy. Monitor sodium, fluid status and neurological response as prescribed; tumor-related edema differs from traumatic edema.",
       "لا يبرر فتح القحف وحده إعطاء مدر أو علاج مفرط الأسمولية. راقب الصوديوم وحالة السوائل والاستجابة العصبية حسب الوصفة؛ تختلف وذمة الأورام عن الوذمة الرضية."
     ]
+  },
+  {
+    "id": "nf-3190",
+    "number": 3190,
+    "title": "Question 3190",
+    "topic": "maternity",
+    "question": [
+      "Parents visit their newborn with an open myelomeningocele in the neonatal unit for the first time. Which nursing response best supports attachment while protecting the infant?",
+      [
+        "Avoid discussing their baby until surgery is complete",
+        "Welcome the parents, acknowledge their feelings, describe the baby's individual strengths and facilitate safe contact with guidance from the neonatal team",
+        "Tell them there is no reason to be concerned",
+        "Encourage them to lift the infant without assistance despite positioning restrictions"
+      ],
+      1,
+      "Respectful family-centered communication and safe contact support attachment while protecting the lesion."
+    ],
+    "keyIdea": "Promote parent-infant attachment without ignoring the child's condition or required safety precautions.",
+    "keyIdeaAr": "عزّز ارتباط الوالدين بالرضيع دون تجاهل حالته أو احتياطات السلامة اللازمة.",
+    "rationales": [
+      "Delaying family involvement can unnecessarily interfere with bonding.",
+      "Respectful family-centered communication and safe contact support attachment while protecting the lesion.",
+      "False reassurance dismisses legitimate concerns.",
+      "Handling must protect the exposed lesion and follow the neonatal plan."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1395 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CHOP: Neonatal myelomeningocele pathway",
+        "url": "https://www.chop.edu/clinical-pathway/myelomeningocele-myeloschisis-neonatal-clinical-pathway"
+      }
+    ],
+    "reference": "https://www.chop.edu/clinical-pathway/myelomeningocele-myeloschisis-neonatal-clinical-pathway",
+    "answerDistinction": [
+      "If the lesion is still open, direct pressure and unapproved handling must be avoided; the team can demonstrate safe contact and positioning.",
+      "إذا كانت الآفة لا تزال مفتوحة فتجنب الضغط المباشر والمناولة غير المعتمدة؛ ويمكن للفريق تعليم الوالدين طرق التواصل والوضعية الآمنة."
+    ]
+  },
+  {
+    "id": "nf-3191",
+    "number": 3191,
+    "title": "Question 3191",
+    "topic": "maternity",
+    "question": [
+      "During breastfeeding, a young infant regurgitates a small amount of milk through the nose. The infant is pink, alert and breathing comfortably. What should the nurse do initially?",
+      [
+        "Continue feeding immediately without observing the infant",
+        "Pause the feed, support the awake infant upright and assess breathing before resuming as appropriate",
+        "Place the infant prone on a pillow for sleep",
+        "Perform deep nasal suction routinely"
+      ],
+      1,
+      "Supported upright positioning and observation are reasonable when the infant is stable."
+    ],
+    "keyIdea": "Distinguish uncomplicated spit-up from respiratory compromise; assess the infant rather than treating the appearance alone.",
+    "keyIdeaAr": "ميّز بين القلس البسيط وتأثر التنفس؛ قيّم الرضيع بدلاً من الاعتماد على المظهر وحده.",
+    "rationales": [
+      "Pausing permits assessment of feeding tolerance and airway safety.",
+      "Supported upright positioning and observation are reasonable when the infant is stable.",
+      "Prone sleep and pillows are unsafe for routine infant sleep.",
+      "Deep suction is not indicated for uncomplicated regurgitation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1424 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP HealthyChildren: Baby burping, hiccups and spit-up",
+        "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx"
+      }
+    ],
+    "reference": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx",
+    "answerDistinction": [
+      "Cyanosis, persistent choking, respiratory distress or recurrent poor feeding require prompt assessment. Routine sleep remains supine on a firm flat surface.",
+      "يتطلب الزراق أو الاختناق المستمر أو ضيق التنفس أو ضعف الرضاعة المتكرر تقييماً سريعاً. ويظل النوم المعتاد على الظهر فوق سطح ثابت ومستوٍ."
+    ]
+  },
+  {
+    "id": "nf-3192",
+    "number": 3192,
+    "title": "Question 3192",
+    "topic": "pediatric",
+    "question": [
+      "A stable infant is recovering from cleft palate repair in a monitored postoperative unit. The surgical team has given a specific positioning order. Which nursing principle is safest?",
+      [
+        "Use prone positioning for every infant after palate surgery",
+        "Follow the individualized postoperative positioning order while monitoring airway patency and protecting the repair",
+        "Ignore the surgical order and use the same position as for every healthy sleeping infant",
+        "Use pillows and positioning wedges at home without instructions"
+      ],
+      1,
+      "The procedure-specific plan and airway assessment determine safe monitored positioning."
+    ],
+    "keyIdea": "Postoperative positioning is individualized according to the procedure, airway status and clinical instructions.",
+    "keyIdeaAr": "تُحدد الوضعية بعد الجراحة بصورة فردية وفق الإجراء وحالة مجرى الهواء والتعليمات السريرية.",
+    "rationales": [
+      "Postoperative airway needs and protocols differ.",
+      "The procedure-specific plan and airway assessment determine safe monitored positioning.",
+      "Routine home sleep guidance does not replace monitored postoperative orders.",
+      "Unprescribed sleep positioners can be hazardous."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1449 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Seattle Children's: Cleft clinical standard work pathway",
+        "url": "https://www.aspo.us/assets/docs/csw-cleft-org-pathway.pdf"
+      },
+      {
+        "label": "Nationwide Children's: Cleft palate repair instructions",
+        "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-palate-repair-instructions-after-surgery"
+      }
+    ],
+    "reference": "https://www.aspo.us/assets/docs/csw-cleft-org-pathway.pdf",
+    "answerDistinction": [
+      "A monitored postoperative position is not a universal home-sleep recommendation. Clarify unclear orders and escalate airway obstruction immediately.",
+      "لا تُعد الوضعية المراقبة بعد الجراحة توصية عامة للنوم في المنزل. استوضح الأوامر غير الواضحة وصعّد انسداد مجرى الهواء فوراً."
+    ]
+  },
+  {
+    "id": "nf-3193",
+    "number": 3193,
+    "title": "Question 3193",
+    "topic": "fundamentals",
+    "question": [
+      "A community health report uses the WHO healthy-ageing population definition of people aged 60 years and older. How should an 81-year-old be categorized for this report?",
+      [
+        "Adolescent",
+        "Young adult",
+        "Older adult",
+        "Middle-aged adult"
+      ],
+      2,
+      "An 81-year-old meets the stated older-person definition."
+    ],
+    "keyIdea": "Age categories depend on the population definition and should not be used to infer an individual's functional capacity.",
+    "keyIdeaAr": "تعتمد الفئات العمرية على التعريف السكاني المستخدم ولا يجوز الاستدلال منها وحدها على القدرة الوظيفية للفرد.",
+    "rationales": [
+      "Adolescence is a much earlier life stage.",
+      "Young adulthood is a much earlier life stage.",
+      "An 81-year-old meets the stated older-person definition.",
+      "The report's threshold is 60 years."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1508 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Healthy ageing measurement",
+        "url": "https://www.who.int/health-topics/ageing/improving-understanding-measurement-and-monitoring-of-healthy-ageing"
+      }
+    ],
+    "reference": "https://www.who.int/health-topics/ageing/improving-understanding-measurement-and-monitoring-of-healthy-ageing",
+    "answerDistinction": [
+      "Some health systems use 65 years as a threshold. Regardless of the cutoff, assess function, frailty and needs individually.",
+      "تستخدم بعض الأنظمة الصحية 65 سنة حداً عمرياً. وبغض النظر عن الحد، قيّم الوظيفة والهشاشة والاحتياجات بصورة فردية."
+    ]
+  },
+  {
+    "id": "nf-3194",
+    "number": 3194,
+    "title": "Question 3194",
+    "topic": "assessment",
+    "question": [
+      "A trained clinician is performing a clinical breast examination after obtaining consent. Which palpation technique helps assess tissue at different depths?",
+      [
+        "Use light pressure only",
+        "Use deep pressure only",
+        "Use light, intermediate and deeper pressure systematically, adapting to the patient's anatomy and comfort",
+        "Palpate only the nipple"
+      ],
+      2,
+      "Graded pressure enables examination of superficial and deeper tissue."
+    ],
+    "keyIdea": "Systematic palpation at several depths supports clinical breast assessment when indicated.",
+    "keyIdeaAr": "يساعد الجس المنهجي على أعماق متعددة في تقييم الثدي السريري عند وجود استطباب.",
+    "rationales": [
+      "Light pressure alone does not adequately assess deeper tissue.",
+      "Deep pressure alone misses superficial assessment and may cause discomfort.",
+      "Graded pressure enables examination of superficial and deeper tissue.",
+      "Examination requires systematic assessment of the breast and relevant surrounding areas."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1524 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACS: Clinical breast examination performance recommendations",
+        "url": "https://doi.org/10.3322/canjclin.54.6.327"
+      }
+    ],
+    "reference": "https://doi.org/10.3322/canjclin.54.6.327",
+    "answerDistinction": [
+      "A palpable abnormality requires appropriate diagnostic evaluation. Clinical examination is not a replacement for indicated imaging or population screening.",
+      "يتطلب وجود كتلة أو تغير بالجس تقييماً تشخيصياً مناسباً. ولا يحل الفحص السريري محل التصوير المستطب أو برامج التحري السكاني."
+    ]
+  },
+  {
+    "id": "nf-3195",
+    "number": 3195,
+    "title": "Question 3195",
+    "topic": "community",
+    "question": [
+      "According to WHO global road-safety data, which cause of death is the leading cause among children and young people aged 5–29 years worldwide?",
+      [
+        "Road traffic injuries",
+        "Dental caries",
+        "Uncomplicated seasonal allergic rhinitis",
+        "Refractive errors"
+      ],
+      0,
+      "WHO identifies road traffic injuries as the leading cause of death in this global age group."
+    ],
+    "keyIdea": "Road traffic injury prevention is an important public-health priority for children and young people.",
+    "keyIdeaAr": "تُعد الوقاية من إصابات حوادث الطرق أولوية مهمة للصحة العامة لدى الأطفال والشباب.",
+    "rationales": [
+      "WHO identifies road traffic injuries as the leading cause of death in this global age group.",
+      "Dental caries is common but is not the leading cause of death in this group.",
+      "Uncomplicated allergic rhinitis is not the leading cause of death.",
+      "Refractive errors cause visual impairment, not the leading mortality burden."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1535 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Road traffic injuries",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries",
+    "answerDistinction": [
+      "Rankings of fatal and nonfatal injuries differ by age group, location and year; do not generalize this global mortality statistic to all childhood injuries.",
+      "تختلف مراتب الإصابات المميتة وغير المميتة حسب الفئة العمرية والمكان والسنة؛ لا تعمم إحصائية الوفيات العالمية على جميع إصابات الأطفال."
+    ]
+  },
+  {
+    "id": "nf-3196",
+    "number": 3196,
+    "title": "Question 3196",
+    "topic": "pediatric",
+    "question": [
+      "A hospitalized toddler cries loudly, calls for a parent and resists unfamiliar staff shortly after the parent leaves. In the traditional nursing model of separation responses, which phase is illustrated?",
+      [
+        "Protest",
+        "Despair",
+        "Detachment",
+        "Acceptance as a required fourth stage"
+      ],
+      0,
+      "Active distress and attempts to regain contact characterize protest."
+    ],
+    "keyIdea": "Support caregiver presence and age-appropriate comfort during hospitalization; separation responses are not a rigid diagnostic sequence.",
+    "keyIdeaAr": "ادعم وجود مقدم الرعاية ووسائل التهدئة المناسبة للعمر أثناء التنويم؛ ولا تُعد استجابات الانفصال تسلسلاً تشخيصياً ثابتاً.",
+    "rationales": [
+      "Active distress and attempts to regain contact characterize protest.",
+      "Despair is associated with withdrawal and reduced activity.",
+      "Detachment describes apparent adaptation or indifference after prolonged separation.",
+      "Acceptance is not a required fourth phase in this traditional model."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1614 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN: Planning care for the ill child",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK615330/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK615330/",
+    "answerDistinction": [
+      "Withdrawal after prolonged distress may suggest despair rather than adjustment. Also assess pain, fear and other causes of changed behavior.",
+      "قد يشير الانسحاب بعد الضيق المطول إلى اليأس لا إلى التكيف. قيّم أيضاً الألم والخوف والأسباب الأخرى لتغير السلوك."
+    ]
+  },
+  {
+    "id": "nf-3197",
+    "number": 3197,
+    "title": "Question 3197",
+    "topic": "pediatric",
+    "question": [
+      "An infant with congenital heart disease develops new rapid breathing and difficulty feeding. Which nursing response is most appropriate?",
+      [
+        "Place the infant head-up and assume no further action is needed",
+        "Stop the feed, assess airway, breathing, oxygenation and perfusion, and escalate according to the cardiac plan",
+        "Give a large oral feed to improve energy",
+        "Apply a universal oxygen target without considering the cardiac lesion"
+      ],
+      1,
+      "New tachypnea and feeding difficulty require assessment and appropriate escalation."
+    ],
+    "keyIdea": "Positioning and feeding plans in congenital heart disease are individualized; new respiratory symptoms require clinical assessment.",
+    "keyIdeaAr": "تُحدد خطط الوضعية والتغذية في أمراض القلب الخلقية بصورة فردية؛ وتتطلب الأعراض التنفسية الجديدة تقييماً سريرياً.",
+    "rationales": [
+      "Positioning alone does not address possible cardiac or respiratory deterioration.",
+      "New tachypnea and feeding difficulty require assessment and appropriate escalation.",
+      "Continuing a large feed can increase aspiration risk and workload.",
+      "Oxygen targets and treatment may differ with specific congenital lesions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1671 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Newborn pulse oximetry screening for critical congenital heart disease",
+        "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Pulse-Oximetry-Screening-to-Detect-Critical-Congenital-Heart-Disease.aspx"
+      }
+    ],
+    "reference": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Pulse-Oximetry-Screening-to-Detect-Critical-Congenital-Heart-Disease.aspx",
+    "answerDistinction": [
+      "Stable supervised feeding may use supported positioning. Cyanosis, poor perfusion or marked respiratory distress require urgent escalation; follow lesion-specific oxygen guidance.",
+      "قد تُستخدم وضعية مدعومة في الرضاعة المستقرة تحت الإشراف. ويتطلب الزراق أو ضعف التروية أو ضيق التنفس الشديد تصعيداً عاجلاً؛ اتبع إرشادات الأكسجين الخاصة بالآفة."
+    ]
+  },
+  {
+    "id": "nf-3198",
+    "number": 3198,
+    "title": "Question 3198",
+    "topic": "pharmacology",
+    "question": [
+      "A patient previously received repeated intramuscular iron dextran injections and now has persistent localized tissue hardening at an injection site. Which documented adverse effect should the nurse consider?",
+      [
+        "Injection-site fibrosis",
+        "Improved local muscle elasticity",
+        "Universal systemic iron deficiency caused by the injection site",
+        "Normal immediate therapeutic effect requiring no evaluation"
+      ],
+      0,
+      "Local atrophy or fibrosis is a documented adverse effect of intramuscular iron dextran."
+    ],
+    "keyIdea": "Intramuscular iron dextran can cause local tissue injury, including fibrosis and staining; the route must be product-specific.",
+    "keyIdeaAr": "قد يسبب ديكستران الحديد العضلي أذية نسيجية موضعية تشمل التليف والتصبغ؛ ويجب أن يكون طريق الإعطاء مناسباً للمستحضر المحدد.",
+    "rationales": [
+      "Local atrophy or fibrosis is a documented adverse effect of intramuscular iron dextran.",
+      "Persistent hardening is not evidence of improved muscle elasticity.",
+      "Injection-site hardening does not establish systemic iron deficiency.",
+      "Persistent tissue changes should be assessed rather than dismissed."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1697 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed: INFeD prescribing information",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99bf34be-cb8a-46d1-9637-5544dc2da287"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99bf34be-cb8a-46d1-9637-5544dc2da287",
+    "answerDistinction": [
+      "Do not infer that intramuscular iron is routinely preferred in children or that every iron product can be given intramuscularly. Severe hypersensitivity can occur with parenteral iron.",
+      "لا تستنتج أن الحديد العضلي هو الخيار المعتاد للأطفال أو أن كل مستحضرات الحديد قابلة للإعطاء العضلي. وقد يحدث فرط تحسس شديد مع الحديد الحقني."
+    ]
+  },
+  {
+    "id": "nf-3199",
+    "number": 3199,
+    "title": "Question 3199",
+    "topic": "medical",
+    "question": [
+      "An adult with a pleural drain and a nasogastric tube requires respiratory reassessment. Which approach to lung auscultation is appropriate?",
+      [
+        "Omit auscultation because tubes make lung sounds impossible to hear",
+        "Compare bilateral lung sounds at accessible chest sites while avoiding dressings and interpreting findings with the rest of the respiratory assessment",
+        "Disconnect the pleural drain to improve sound transmission",
+        "Remove the nasogastric tube before every assessment"
+      ],
+      1,
+      "Auscultation remains part of a focused assessment and can be adapted to accessible sites."
+    ],
+    "keyIdea": "Respiratory assessment includes breath sounds, respiratory effort, oxygenation and relevant device checks.",
+    "keyIdeaAr": "يشمل تقييم التنفس أصوات الرئتين وجهد التنفس والأكسجة وفحص الأجهزة ذات الصلة.",
+    "rationales": [
+      "Indwelling tubes do not eliminate the need for auscultation.",
+      "Auscultation remains part of a focused assessment and can be adapted to accessible sites.",
+      "Disconnecting the drainage system can be dangerous.",
+      "Routine removal is not indicated for auscultation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1793 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN: Manage chest tube drainage systems",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK594490/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK594490/",
+    "answerDistinction": [
+      "New unilateral loss of breath sounds, worsening distress or falling oxygen saturation requires urgent assessment rather than attribution to tubing.",
+      "يتطلب فقدان أصوات التنفس الجديد في جهة واحدة أو تفاقم الضيق أو انخفاض الإشباع تقييماً عاجلاً بدلاً من نسبه إلى الأنابيب."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
