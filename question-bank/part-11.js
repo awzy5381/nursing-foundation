@@ -43848,6 +43848,191 @@ const items=[
       "If the target volume or portion size changes, recalculate. Actual fluid plans depend on clinical status and orders.",
       "إذا تغير الحجم المستهدف أو حجم الحصة فأعد الحساب؛ وتعتمد خطة السوائل الفعلية على الحالة السريرية والأوامر."
     ]
+  },
+  {
+    "id": "nf-3230",
+    "number": 3230,
+    "title": "Question 3230",
+    "topic": "pharmacology",
+    "question": [
+      "A nurse is teaching an adult to use a prescribed Lovenox prefilled syringe for a subcutaneous abdominal injection. According to the manufacturer's instructions, which technique is appropriate?",
+      [
+        "Inject into a muscle at 90 degrees",
+        "Insert the needle at approximately 90 degrees into the pinched skin fold and avoid rubbing afterward",
+        "Always insert at 45 degrees regardless of device instructions",
+        "Massage the injection site vigorously"
+      ],
+      1,
+      "The Lovenox instructions specify insertion perpendicular to the skin fold and no rubbing afterward."
+    ],
+    "keyIdea": "Subcutaneous injection technique depends on the medication, needle and device; a universal 45-degree rule is inappropriate.",
+    "keyIdeaAr": "تعتمد طريقة الحقن تحت الجلد على الدواء والإبرة والجهاز؛ ولا تصلح قاعدة زاوية 45 درجة لجميع الحالات.",
+    "rationales": [
+      "The prescribed subcutaneous product must not be given intramuscularly.",
+      "The Lovenox instructions specify insertion perpendicular to the skin fold and no rubbing afterward.",
+      "The appropriate angle depends on the device and product instructions.",
+      "Rubbing can increase bruising."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1188 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed: Lovenox instructions for use",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59",
+    "answerDistinction": [
+      "For another heparin preparation or device, follow its instructions and institutional policy rather than copying the Lovenox technique.",
+      "عند استخدام مستحضر آخر من الهيبارين أو جهاز مختلف، اتبع تعليماته وسياسة المنشأة بدلاً من تعميم طريقة لوفينوكس."
+    ]
+  },
+  {
+    "id": "nf-3231",
+    "number": 3231,
+    "title": "Question 3231",
+    "topic": "pharmacology",
+    "question": [
+      "A kidney transplant recipient asks why corticosteroids may be included in the prescribed immunosuppressive regimen. Which explanation is most accurate?",
+      [
+        "They eliminate the need for transplant follow-up",
+        "They prevent every infection",
+        "They suppress immune responses involved in graft rejection",
+        "They permanently cure all causes of kidney disease"
+      ],
+      2,
+      "Corticosteroids suppress inflammatory and immune responses and may be used in prevention or treatment of rejection."
+    ],
+    "keyIdea": "Transplant immunosuppression balances rejection prevention against adverse effects including infection and metabolic complications.",
+    "keyIdeaAr": "يوازن تثبيط المناعة بعد الزرع بين الوقاية من الرفض والآثار الضارة مثل العدوى والمضاعفات الاستقلابية.",
+    "rationales": [
+      "Transplant recipients require ongoing monitoring.",
+      "Immunosuppression can increase infection risk.",
+      "Corticosteroids suppress inflammatory and immune responses and may be used in prevention or treatment of rejection.",
+      "They do not cure all kidney disorders."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1173 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS Blood and Transplant: Kidney transplant rejection",
+        "url": "https://www.nhsbt.nhs.uk/organ-transplantation/kidney/benefits-and-risks-of-a-kidney-transplant/risks-of-a-kidney-transplant/rejection-of-a-transplanted-kidney/"
+      }
+    ],
+    "reference": "https://www.nhsbt.nhs.uk/organ-transplantation/kidney/benefits-and-risks-of-a-kidney-transplant/risks-of-a-kidney-transplant/rejection-of-a-transplanted-kidney/",
+    "answerDistinction": [
+      "The exact maintenance regimen and treatment of suspected rejection are determined by the transplant team; do not stop prescribed immunosuppression independently.",
+      "يحدد فريق الزرع خطة العلاج الوقائي وعلاج الرفض المشتبه به؛ ولا توقف الأدوية المثبطة للمناعة من تلقاء نفسك."
+    ]
+  },
+  {
+    "id": "nf-3232",
+    "number": 3232,
+    "title": "Question 3232",
+    "topic": "pharmacology",
+    "question": [
+      "An adult is being treated for confirmed bacterial meningitis. The laboratory identifies the causative bacterium and reports antimicrobial susceptibility. Which principle should guide review of the prescribed antibiotic?",
+      [
+        "Select an antibiotic solely because the organism belongs to the genus Streptococcus",
+        "Stop antibiotics immediately when fever resolves",
+        "Use the same oral antibiotic for every cause of meningitis",
+        "Use organism-specific guidance, susceptibility results and appropriate central nervous system penetration"
+      ],
+      3,
+      "Organism-specific guidance and susceptibility help determine effective treatment at the infection site."
+    ],
+    "keyIdea": "Suspected bacterial meningitis requires prompt appropriate empiric antibiotics; confirmed results guide subsequent treatment review.",
+    "keyIdeaAr": "يتطلب الاشتباه بالتهاب السحايا الجرثومي علاجاً تجريبياً مناسباً سريعاً؛ وتوجه النتائج المؤكدة مراجعة العلاج لاحقاً.",
+    "rationales": [
+      "The genus name alone cannot determine effective treatment.",
+      "Resolution of fever does not establish completion of treatment.",
+      "Meningitis requires appropriate agents and routes for the specific organism.",
+      "Organism-specific guidance and susceptibility help determine effective treatment at the infection site."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1185 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG240: Bacterial meningitis recommendations",
+        "url": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations",
+    "answerDistinction": [
+      "Before organism identification, follow the urgent empiric treatment pathway; allergy, age, immune status and local resistance can change the regimen.",
+      "قبل تحديد العامل المسبب اتبع مسار العلاج التجريبي العاجل؛ وقد تغير الحساسية والعمر وحالة المناعة والمقاومة المحلية الخطة العلاجية."
+    ]
+  },
+  {
+    "id": "nf-3233",
+    "number": 3233,
+    "title": "Question 3233",
+    "topic": "maternity",
+    "question": [
+      "A patient in early pregnancy asks how common nausea and vomiting are. According to NHS patient guidance, approximately what proportion of pregnant women experience nausea, vomiting, or both?",
+      [
+        "8 out of 10",
+        "1 out of 100",
+        "Exactly 1 out of 2 in every population",
+        "Almost none"
+      ],
+      0,
+      "NHS guidance estimates that approximately eight in ten experience nausea, vomiting or both."
+    ],
+    "keyIdea": "Nausea and vomiting are common, but prevalence depends on whether nausea, vomiting or both are counted.",
+    "keyIdeaAr": "الغثيان والقيء شائعان في الحمل، لكن معدل الانتشار يعتمد على احتساب الغثيان أو القيء أو كليهما.",
+    "rationales": [
+      "NHS guidance estimates that approximately eight in ten experience nausea, vomiting or both.",
+      "This greatly underestimates their frequency.",
+      "Frequency varies by definition and population; the NHS estimate for either symptom is about eight in ten.",
+      "These symptoms are common in pregnancy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1009 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Severe vomiting in pregnancy",
+        "url": "https://www.nhs.uk/pregnancy/complications/severe-vomiting/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/pregnancy/complications/severe-vomiting/",
+    "answerDistinction": [
+      "Inability to retain fluids, dehydration, significant weight loss or severe symptoms warrants clinical assessment rather than reassurance based on prevalence.",
+      "يستلزم عدم القدرة على الاحتفاظ بالسوائل أو الجفاف أو فقدان الوزن الملحوظ أو الأعراض الشديدة تقييماً سريرياً بدلاً من الطمأنة بناء على الانتشار."
+    ]
+  },
+  {
+    "id": "nf-3234",
+    "number": 3234,
+    "title": "Question 3234",
+    "topic": "maternity",
+    "question": [
+      "A patient has just completed an uncomplicated ultrasound-guided amniocentesis. Which fetal assessment should the maternity team perform as part of immediate post-procedure care?",
+      [
+        "Estimate fetal weight from maternal pulse",
+        "Confirm fetal cardiac activity using ultrasound according to the procedure protocol",
+        "Delay any fetal assessment until the next routine visit",
+        "Perform a digital vaginal examination in every patient"
+      ],
+      1,
+      "Ultrasound confirmation of fetal cardiac activity is part of post-amniocentesis assessment."
+    ],
+    "keyIdea": "Post-amniocentesis care includes procedure-specific fetal assessment and advice about symptoms requiring urgent review.",
+    "keyIdeaAr": "تتضمن الرعاية بعد بزل السلى تقييم الجنين وفق البروتوكول وإرشادات الأعراض التي تستدعي مراجعة عاجلة.",
+    "rationales": [
+      "Maternal pulse does not measure fetal weight or cardiac activity.",
+      "Ultrasound confirmation of fetal cardiac activity is part of post-amniocentesis assessment.",
+      "Immediate procedure-specific assessment should not be deferred routinely.",
+      "A digital examination is not a routine substitute for fetal assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1125 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Mayo Clinic Health Information: Amniocentesis",
+        "url": "https://www.mymlc.com/health-information/tests-and-procedures/a/amniocentesis2/"
+      }
+    ],
+    "reference": "https://www.mymlc.com/health-information/tests-and-procedures/a/amniocentesis2/",
+    "answerDistinction": [
+      "Persistent abdominal pain, fever, vaginal bleeding or fluid leakage requires prompt maternity assessment; follow the local protocol, including RhD prophylaxis when indicated.",
+      "يستلزم استمرار ألم البطن أو الحمى أو النزف المهبلي أو تسرب السائل تقييماً توليدياً سريعاً؛ واتبع البروتوكول المحلي بما يشمل الوقاية بعامل RhD عند استطبابها."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
