@@ -37641,6 +37641,709 @@ const items=[
       "If the question asks about the percentage of hemoglobin binding sites occupied by oxygen, choose arterial oxygen saturation (SaO₂). If it asks about carbon dioxide pressure, choose PaCO₂.",
       "إذا سأل السؤال عن نسبة مواقع ارتباط الهيموغلوبين المشغولة بالأكسجين فالإجابة هي التشبع الشرياني SaO₂، وإذا سأل عن الضغط الجزئي لثاني أكسيد الكربون فالإجابة PaCO₂."
     ]
+  },
+  {
+    "id": "nf-3063",
+    "number": 3063,
+    "title": "Question 3063",
+    "topic": "medical",
+    "question": [
+      "An insulin-treated adult receiving continuous parenteral nutrition has an unexpected interruption because the replacement bag is delayed. What is the safest nursing response?",
+      [
+        "Wait without monitoring until pharmacy delivers the bag",
+        "Check blood glucose, contact the team and follow the prescribed interruption plan",
+        "Automatically infuse 10% dextrose at an arbitrary rate",
+        "Give an extra dose of insulin"
+      ],
+      1,
+      "Monitoring and a patient-specific plan address glucose and fluid risks."
+    ],
+    "keyIdea": "Unexpected interruption of PN requires assessment, especially with active insulin; a universal replacement fluid is not appropriate.",
+    "keyIdeaAr": "يتطلب توقف التغذية الوريدية غير المتوقع التقييم، خصوصاً عند استمرار تأثير الإنسولين؛ ولا يصلح محلول بديل موحد للجميع.",
+    "rationales": [
+      "Hypoglycemia may develop during interruption.",
+      "Monitoring and a patient-specific plan address glucose and fluid risks.",
+      "Dextrose requirement and rate depend on orders, glucose and insulin exposure.",
+      "Extra insulin may worsen hypoglycemia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1742 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Adult hospital PN guideline, 2025",
+        "url": "https://annals.edu.sg/singapore-clinical-guideline-on-parenteral-nutrition-in-adult-patients-in-the-acute-hospital-setting/"
+      }
+    ],
+    "reference": "https://annals.edu.sg/singapore-clinical-guideline-on-parenteral-nutrition-in-adult-patients-in-the-acute-hospital-setting/",
+    "answerDistinction": [
+      "If hypoglycemia occurs, treat under the hypoglycemia protocol. Children and patients with ongoing insulin may need different bridging plans.",
+      "عند حدوث نقص السكر يُعالج وفق البروتوكول. قد يحتاج الأطفال ومن يستمر لديهم تأثير الإنسولين إلى خطة تعويض مختلفة."
+    ]
+  },
+  {
+    "id": "nf-3064",
+    "number": 3064,
+    "title": "Question 3064",
+    "topic": "medical",
+    "question": [
+      "An adult with diabetes receives maintenance hemodialysis and has recurrent low glucose readings around dialysis sessions. Which medication plan needs individualized review?",
+      [
+        "The timing and dose of prescribed insulin",
+        "All medications must be permanently discontinued",
+        "Insulin must always be doubled before dialysis",
+        "Insulin is never affected by kidney function"
+      ],
+      0,
+      "Dialysis and reduced kidney function can change insulin requirements."
+    ],
+    "keyIdea": "Glucose trends, food intake, kidney function and dialysis schedule inform insulin adjustment.",
+    "keyIdeaAr": "تحدد قراءات السكر وتناول الطعام ووظائف الكلى وجدول الغسيل الحاجة إلى تعديل الإنسولين.",
+    "rationales": [
+      "Dialysis and reduced kidney function can change insulin requirements.",
+      "Medication decisions must be individualized.",
+      "An automatic increase could cause hypoglycemia.",
+      "Renal insulin clearance and dialysis-related changes affect glucose."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1746 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Glycemic management in dialysis-dependent kidney failure",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770169/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770169/",
+    "answerDistinction": [
+      "Do not use one fixed dialysis-day dose adjustment for every patient. Confirm the regimen with the treating team.",
+      "لا يُطبق تعديل ثابت لجرعة يوم الغسيل على جميع المرضى، بل تُراجع الخطة مع الفريق المعالج."
+    ]
+  },
+  {
+    "id": "nf-3065",
+    "number": 3065,
+    "title": "Question 3065",
+    "topic": "medical",
+    "question": [
+      "An outdoor worker develops weakness, heavy sweating and dizziness during extreme heat. Which interpretation is safest?",
+      [
+        "The symptoms prove isolated hyponatremia",
+        "The worker can continue working until collapse",
+        "Assess for heat illness, stop heat exposure and evaluate hydration and electrolytes as indicated",
+        "The worker has confirmed hyperkalemia"
+      ],
+      2,
+      "Cooling, assessment and appropriate medical evaluation are indicated."
+    ],
+    "keyIdea": "Heat illness may produce overlapping symptoms; the specific electrolyte abnormality cannot be inferred without assessment.",
+    "keyIdeaAr": "قد تتشابه أعراض أمراض الحرارة، ولا يمكن تحديد اضطراب الشوارد من الأعراض وحدها.",
+    "rationales": [
+      "Symptoms alone cannot identify the sodium level.",
+      "Continued heat exposure can worsen illness.",
+      "Cooling, assessment and appropriate medical evaluation are indicated.",
+      "A potassium abnormality requires evidence."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1747 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC NIOSH: Heat-related illnesses",
+        "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+    "answerDistinction": [
+      "Confusion, seizure or altered consciousness with heat exposure suggests possible heat stroke and requires emergency response and rapid cooling.",
+      "يشير الارتباك أو الاختلاج أو تغير الوعي مع التعرض للحرارة إلى احتمال ضربة الحرارة ويستلزم استجابة طارئة وتبريداً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-3066",
+    "number": 3066,
+    "title": "Question 3066",
+    "topic": "medical",
+    "question": [
+      "An alert, hemodynamically stable adult with COPD asks for a position to ease breathlessness while sitting. Which position may help?",
+      [
+        "Flat supine with no head support",
+        "Sitting forward with forearms supported",
+        "Head-down tilt",
+        "Prone with the face pressed into bedding"
+      ],
+      1,
+      "Supported forward leaning can ease breathing effort."
+    ],
+    "keyIdea": "Supported upright or forward-leaning positions may help some people with COPD breathe more comfortably.",
+    "keyIdeaAr": "قد تساعد وضعية الجلوس أو الميل للأمام مع إسناد الذراعين بعض مرضى الانسداد الرئوي المزمن على التنفس براحة أكبر.",
+    "rationales": [
+      "Supine positioning may worsen comfort in some patients.",
+      "Supported forward leaning can ease breathing effort.",
+      "Head-down tilt is not a routine breathlessness strategy.",
+      "This position may compromise the airway."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1754 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Cambridge University Hospitals: Breathing techniques",
+        "url": "https://www.cuh.nhs.uk/patient-information/breathing-techniques-to-ease-breathlessness/"
+      }
+    ],
+    "reference": "https://www.cuh.nhs.uk/patient-information/breathing-techniques-to-ease-breathlessness/",
+    "answerDistinction": [
+      "New severe breathlessness or low saturation requires urgent assessment; positioning is supportive, not definitive therapy.",
+      "يستلزم ضيق النفس الشديد الجديد أو انخفاض التشبع تقييماً عاجلاً؛ فالوضعية إجراء داعم وليست علاجاً نهائياً."
+    ]
+  },
+  {
+    "id": "nf-3067",
+    "number": 3067,
+    "title": "Question 3067",
+    "topic": "medical",
+    "question": [
+      "An adult with a diagnosed lung abscess develops severe hypoxemia despite initial oxygen, hypotension and increasing confusion. What should the nurse prioritize?",
+      [
+        "Emergency escalation and evaluation for critical care",
+        "Routine outpatient follow-up",
+        "Admission based solely on the name of the infection",
+        "Delay assessment until the next antibiotic dose"
+      ],
+      0,
+      "Respiratory and circulatory instability require immediate escalation."
+    ],
+    "keyIdea": "A lung abscess does not automatically require ICU admission; physiological instability and organ support requirements determine urgency.",
+    "keyIdeaAr": "لا يستلزم خراج الرئة العناية المركزة تلقائياً؛ إذ تحدد عدم الاستقرار والحاجة إلى دعم الأعضاء درجة الاستعجال.",
+    "rationales": [
+      "Respiratory and circulatory instability require immediate escalation.",
+      "Outpatient care is unsafe with instability.",
+      "Care level depends on severity and support required.",
+      "Delay risks worsening organ dysfunction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1755 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Lung abscess",
+        "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/lung-abscess/lung-abscess"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pulmonary-disorders/lung-abscess/lung-abscess",
+    "answerDistinction": [
+      "A stable patient with adequate oxygenation may be managed on a ward under an appropriate treatment plan.",
+      "قد يُعالج المريض المستقر ذو الأكسجة الكافية في الجناح وفق خطة علاج مناسبة."
+    ]
+  },
+  {
+    "id": "nf-3068",
+    "number": 3068,
+    "title": "Question 3068",
+    "topic": "medical",
+    "question": [
+      "A patient has productive cough, scattered wheezing and crackles. Which interpretation of these findings is most accurate?",
+      [
+        "They prove acute bronchitis",
+        "They exclude pneumonia",
+        "They identify a specific bacterial organism",
+        "They are nonspecific and require further assessment"
+      ],
+      3,
+      "History, examination, oxygenation and indicated tests refine the diagnosis."
+    ],
+    "keyIdea": "Respiratory sounds and sputum are useful findings but do not independently establish the disease.",
+    "keyIdeaAr": "تُعد أصوات التنفس والبلغم علامات مفيدة لكنها لا تحدد المرض بصورة مستقلة.",
+    "rationales": [
+      "Bronchitis cannot be established by these findings alone.",
+      "Pneumonia remains possible.",
+      "Auscultation cannot identify a pathogen.",
+      "History, examination, oxygenation and indicated tests refine the diagnosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1756 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG250: Pneumonia",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+    "answerDistinction": [
+      "Fever, focal signs or hypoxemia can raise suspicion for pneumonia and prompt further evaluation.",
+      "قد تزيد الحمى أو العلامات الموضعية أو نقص الأكسجة من احتمال الالتهاب الرئوي وتستدعي تقييماً إضافياً."
+    ]
+  },
+  {
+    "id": "nf-3069",
+    "number": 3069,
+    "title": "Question 3069",
+    "topic": "medical",
+    "question": [
+      "During preparation for a planned adult pleural drain insertion, what should the nurse understand about the insertion site?",
+      [
+        "Any intercostal space is equally safe",
+        "The trained operator selects the site using the indication, anatomy and imaging when appropriate, commonly within the triangle of safety",
+        "Every drain must be placed below the tenth rib",
+        "The same landmark is appropriate regardless of pleural pathology"
+      ],
+      1,
+      "The approach is selected to reduce injury and reach the target safely."
+    ],
+    "keyIdea": "Pleural drain site selection is a trained procedural decision; the triangle of safety is a common approach, not an inflexible rule.",
+    "keyIdeaAr": "اختيار موضع الأنبوب الجنبي قرار إجرائي للمتخصص المدرب؛ ومثلث الأمان موضع شائع وليس قاعدة مطلقة.",
+    "rationales": [
+      "Incorrect locations can injure organs.",
+      "The approach is selected to reduce injury and reach the target safely.",
+      "Low insertion can injure abdominal organs.",
+      "The indication and imaging affect placement."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1757 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "BTS clinical statement: Pleural procedures",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+      }
+    ],
+    "reference": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+    "answerDistinction": [
+      "Fluid drainage generally requires thoracic ultrasound guidance; emergency decompression follows a separate emergency protocol.",
+      "يتطلب تصريف السوائل الجنبية عادة توجيهاً بالموجات فوق الصوتية، أما تخفيف الضغط الطارئ فيتبع بروتوكولاً مختلفاً."
+    ]
+  },
+  {
+    "id": "nf-3070",
+    "number": 3070,
+    "title": "Question 3070",
+    "topic": "medical",
+    "question": [
+      "A patient with longstanding COPD develops pulmonary hypertension and right ventricular dysfunction attributed to chronic lung disease. What term describes this complication?",
+      [
+        "Left ventricular infarction",
+        "Cor pulmonale",
+        "Acute pericarditis",
+        "Isolated mitral stenosis"
+      ],
+      1,
+      "Right ventricular structural or functional changes from lung-related pulmonary hypertension describe cor pulmonale."
+    ],
+    "keyIdea": "Chronic lung disease can increase pulmonary vascular load and strain the right ventricle.",
+    "keyIdeaAr": "قد يزيد مرض الرئة المزمن الحمل على الأوعية الرئوية ويجهد البطين الأيمن.",
+    "rationales": [
+      "A left ventricular infarction is a different process.",
+      "Right ventricular structural or functional changes from lung-related pulmonary hypertension describe cor pulmonale.",
+      "Pericardial inflammation is not the mechanism described.",
+      "Mitral stenosis is left-sided valvular disease."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1758 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Right heart failure and cor pulmonale",
+        "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/heart-failure/right-heart-failure-and-cor-pulmonale"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/cardiovascular-disorders/heart-failure/right-heart-failure-and-cor-pulmonale",
+    "answerDistinction": [
+      "Right heart failure due primarily to left heart or congenital disease is not automatically cor pulmonale.",
+      "لا يُعد فشل القلب الأيمن الناتج أساساً عن مرض القلب الأيسر أو مرض خلقي قلباً رئوياً تلقائياً."
+    ]
+  },
+  {
+    "id": "nf-3071",
+    "number": 3071,
+    "title": "Question 3071",
+    "topic": "medical",
+    "question": [
+      "A patient with confirmed acute pulmonary embolism is frightened, dyspneic and has oxygen saturation of 84% on room air. Which nursing response is most appropriate?",
+      [
+        "Offer reassurance alone",
+        "Give a sedative without assessment",
+        "Provide prescribed or protocol-directed oxygen, assess ABCs and escalate urgently",
+        "Ask the patient to walk to reduce anxiety"
+      ],
+      2,
+      "Hypoxemia and possible deterioration require urgent support and evaluation."
+    ],
+    "keyIdea": "Oxygen treats hypoxemia in pulmonary embolism; it does not remove the embolus. Reassurance accompanies clinical treatment.",
+    "keyIdeaAr": "يعالج الأكسجين نقص الأكسجة في الانصمام الرئوي لكنه لا يزيل الصمة، وترافق الطمأنة العلاج السريري.",
+    "rationales": [
+      "Reassurance does not correct hypoxemia.",
+      "Sedation may impair respiratory status.",
+      "Hypoxemia and possible deterioration require urgent support and evaluation.",
+      "Exertion may worsen distress."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1768 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "2026 AHA/ACC acute pulmonary embolism guideline",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005"
+      }
+    ],
+    "reference": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005",
+    "answerDistinction": [
+      "If saturation is adequate, oxygen is not automatically needed solely for anxiety. Hemodynamic instability requires immediate escalation.",
+      "إذا كان التشبع كافياً فلا يلزم الأكسجين تلقائياً بسبب القلق وحده، ويستلزم عدم الاستقرار الدوري تصعيداً فورياً."
+    ]
+  },
+  {
+    "id": "nf-3072",
+    "number": 3072,
+    "title": "Question 3072",
+    "topic": "medical",
+    "question": [
+      "A patient with severe tonsillitis develops drooling, difficulty opening the mouth and inability to swallow saliva. Which outcome has immediate priority?",
+      [
+        "A patent airway and urgent assessment for a deep throat infection",
+        "Finishing a meal of solid food",
+        "Normal body temperature before airway assessment",
+        "Independent oral medication administration"
+      ],
+      0,
+      "These red flags may indicate a complication threatening the airway."
+    ],
+    "keyIdea": "Severe dysphagia, drooling or trismus warrants urgent assessment for airway-threatening infection.",
+    "keyIdeaAr": "يستلزم عسر البلع الشديد أو سيلان اللعاب أو صعوبة فتح الفم تقييماً عاجلاً لاحتمال عدوى تهدد مجرى الهواء.",
+    "rationales": [
+      "These red flags may indicate a complication threatening the airway.",
+      "Oral intake may be unsafe.",
+      "Airway assessment cannot wait for fever resolution.",
+      "Swallowing safety must first be established."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1770 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Tonsillitis",
+        "url": "https://www.nhs.uk/conditions/tonsillitis/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/tonsillitis/",
+    "answerDistinction": [
+      "When the airway and swallowing are safe, adequate hydration and tolerable soft foods become appropriate goals.",
+      "بعد التأكد من سلامة مجرى الهواء والبلع يصبح الترطيب الكافي والطعام اللين المحتمل هدفين مناسبين."
+    ]
+  },
+  {
+    "id": "nf-3073",
+    "number": 3073,
+    "title": "Question 3073",
+    "topic": "medical",
+    "question": [
+      "A student is preparing to clean the inner cannula of an adult tracheostomy. Which action should the supervising nurse correct?",
+      [
+        "Checking the manufacturer's instructions",
+        "Preparing an approved spare inner cannula",
+        "Using the technique required by local policy",
+        "Washing a disposable inner cannula for repeated reuse despite its single-use instructions"
+      ],
+      3,
+      "A single-use device must not be reprocessed contrary to instructions."
+    ],
+    "keyIdea": "Tracheostomy inner cannulas may be reusable or disposable. Cleaning or replacement follows device instructions and infection-control policy.",
+    "keyIdeaAr": "قد تكون القنية الداخلية لفغر الرغامى قابلة لإعادة الاستخدام أو للاستعمال مرة واحدة، ويُتبع دليل الجهاز وسياسة مكافحة العدوى عند تنظيفها أو استبدالها.",
+    "rationales": [
+      "Device instructions guide safe care.",
+      "A suitable spare helps maintain airway patency.",
+      "Technique depends on setting and policy.",
+      "A single-use device must not be reprocessed contrary to instructions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1772 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN: Tracheostomy care and suctioning",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593189/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593189/",
+    "answerDistinction": [
+      "Reusable cannulas can be cleaned using the approved method; a disposable cannula is replaced as instructed.",
+      "يمكن تنظيف القنية القابلة لإعادة الاستخدام بالطريقة المعتمدة، وتُستبدل القنية أحادية الاستعمال وفق التعليمات."
+    ]
+  },
+  {
+    "id": "nf-3074",
+    "number": 3074,
+    "title": "Question 3074",
+    "topic": "medical",
+    "question": [
+      "During tracheostomy assessment, the nurse sees new active bright-red bleeding from the stoma and the patient becomes breathless. What is the priority?",
+      [
+        "Document the bleeding at the next routine observation",
+        "Call emergency airway assistance and immediately assess and support oxygenation",
+        "Remove every airway device without a plan",
+        "Offer an oral drink"
+      ],
+      1,
+      "Airway assessment and emergency support are needed."
+    ],
+    "keyIdea": "Fresh active tracheostomy bleeding, especially with respiratory distress, requires urgent evaluation and airway support.",
+    "keyIdeaAr": "يتطلب النزف الحديث النشط من فغر الرغامى، خاصة مع ضيق النفس، تقييماً عاجلاً ودعم مجرى الهواء.",
+    "rationales": [
+      "Active bleeding can be a serious emergency.",
+      "Airway assessment and emergency support are needed.",
+      "Unplanned removal may cause loss of the airway.",
+      "Oral intake is unsafe during respiratory distress."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1779 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Gloucestershire Hospitals NHS: Tracheostomy care",
+        "url": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/caring-for-my-tracheostomy/"
+      }
+    ],
+    "reference": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/caring-for-my-tracheostomy/",
+    "answerDistinction": [
+      "Inspect the entire accessible stoma and surrounding skin during routine care; minor irritation still requires assessment, while active bleeding triggers emergency escalation.",
+      "تُفحص الفغرة والجلد المحيط بها أثناء العناية الروتينية؛ ويُقيّم التهيج البسيط أيضاً، أما النزف النشط فيستلزم تصعيداً طارئاً."
+    ]
+  },
+  {
+    "id": "nf-3075",
+    "number": 3075,
+    "title": "Question 3075",
+    "topic": "medical",
+    "question": [
+      "Which statement about pneumonia in a person with COPD is accurate?",
+      [
+        "COPD eliminates pneumonia risk",
+        "Every COPD exacerbation is pneumonia",
+        "Chronic lung disease increases pneumonia risk, but infection must be assessed separately",
+        "Pneumonia is required to diagnose COPD"
+      ],
+      2,
+      "COPD is a risk factor, not proof of concurrent infection."
+    ],
+    "keyIdea": "Chronic lung disease increases susceptibility to pneumonia; new infectious symptoms warrant separate assessment.",
+    "keyIdeaAr": "يزيد مرض الرئة المزمن احتمال الإصابة بالالتهاب الرئوي، وتستلزم أعراض العدوى الجديدة تقييماً منفصلاً.",
+    "rationales": [
+      "Chronic lung disease can increase susceptibility.",
+      "Exacerbations have multiple causes.",
+      "COPD is a risk factor, not proof of concurrent infection.",
+      "COPD is not defined by pneumonia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1780 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Pneumonia risk factors",
+        "url": "https://www.cdc.gov/pneumonia/risk-factors/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/pneumonia/risk-factors/index.html",
+    "answerDistinction": [
+      "New fever or focal respiratory findings may warrant investigations; an exacerbation without infection is also possible.",
+      "قد تستدعي الحمى الجديدة أو العلامات التنفسية الموضعية فحوصاً، وقد يحدث تفاقم دون عدوى."
+    ]
+  },
+  {
+    "id": "nf-3076",
+    "number": 3076,
+    "title": "Question 3076",
+    "topic": "medical",
+    "question": [
+      "A stable adult receiving prescribed oxygen by conventional nasal cannula at 6 L/min reports nasal dryness. What should the nurse consider?",
+      [
+        "Adding compatible humidification according to the device and local policy after assessing oxygen needs",
+        "Reducing oxygen to zero regardless of saturation",
+        "Applying petroleum jelly inside the nostrils near oxygen",
+        "Increasing oxygen solely to treat dryness"
+      ],
+      0,
+      "Humidification may improve comfort at higher conventional flows."
+    ],
+    "keyIdea": "AARC suggests considering humidification for supplemental oxygen flows above 4 L/min, particularly when discomfort occurs.",
+    "keyIdeaAr": "توصي إرشادات AARC بالنظر في الترطيب عند تدفقات الأكسجين التي تزيد على 4 لترات في الدقيقة، خصوصاً عند حدوث انزعاج.",
+    "rationales": [
+      "Humidification may improve comfort at higher conventional flows.",
+      "Oxygen should be titrated to the clinical target, not stopped arbitrarily.",
+      "Petroleum products should be avoided around oxygen.",
+      "Higher flow may worsen discomfort without improving the underlying issue."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1781 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AARC acute care oxygen guideline",
+        "url": "https://doi.org/10.4187/respcare.09294"
+      }
+    ],
+    "reference": "https://doi.org/10.4187/respcare.09294",
+    "answerDistinction": [
+      "Low-flow oxygen does not automatically require humidification; high-flow systems have their own humidification requirements.",
+      "لا يتطلب الأكسجين منخفض التدفق الترطيب تلقائياً، ولأنظمة التدفق العالي متطلبات ترطيب خاصة."
+    ]
+  },
+  {
+    "id": "nf-3077",
+    "number": 3077,
+    "title": "Question 3077",
+    "topic": "medical",
+    "question": [
+      "A patient with a pleural drain was stable but now develops new dyspnea between scheduled four-hourly observations. When should the nurse reassess the patient and drain?",
+      [
+        "At the next scheduled observation only",
+        "After the next routine medication round",
+        "Only if the collection chamber fills",
+        "Immediately, with escalation based on the findings"
+      ],
+      3,
+      "A change in clinical status requires prompt assessment."
+    ],
+    "keyIdea": "Pleural drain observation frequency is determined by clinical condition, risk, orders and local policy.",
+    "keyIdeaAr": "يتحدد تكرار مراقبة الأنبوب الجنبي وفق الحالة السريرية والخطر والأوامر والسياسة المحلية.",
+    "rationales": [
+      "Routine intervals do not apply to acute deterioration.",
+      "Delay can miss a dangerous complication.",
+      "Complications can occur without a full chamber.",
+      "A change in clinical status requires prompt assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1786 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NSW ACI: Pleural drain management competency",
+        "url": "https://aci.health.nsw.gov.au/networks/respiratory/resources/pleural-drains-in-adults/guidance-for-assessing-competency/recommendations-for-assessing-competency-in-nurses"
+      }
+    ],
+    "reference": "https://aci.health.nsw.gov.au/networks/respiratory/resources/pleural-drains-in-adults/guidance-for-assessing-competency/recommendations-for-assessing-competency-in-nurses",
+    "answerDistinction": [
+      "A stable patient may follow the prescribed routine schedule, while new symptoms or recent insertion may require more frequent checks.",
+      "قد يتبع المريض المستقر جدول المراقبة الروتيني المحدد، بينما تستلزم الأعراض الجديدة أو الإدخال الحديث مراقبة أكثر تكراراً."
+    ]
+  },
+  {
+    "id": "nf-3078",
+    "number": 3078,
+    "title": "Question 3078",
+    "topic": "medical",
+    "question": [
+      "An adult admitted to hospital with suspected community-acquired pneumonia is clinically stable. Which investigation commonly supports confirmation of the diagnosis?",
+      [
+        "Electroencephalogram",
+        "Chest radiograph",
+        "Routine bone density scan",
+        "Urine pregnancy test alone"
+      ],
+      1,
+      "Chest imaging can identify pulmonary infiltrates in the appropriate clinical setting."
+    ],
+    "keyIdea": "Chest radiography commonly supports hospital diagnosis of pneumonia alongside clinical assessment.",
+    "keyIdeaAr": "يساعد تصوير الصدر بالأشعة السينية عادة في تشخيص الالتهاب الرئوي في المستشفى إلى جانب التقييم السريري.",
+    "rationales": [
+      "An EEG evaluates electrical brain activity.",
+      "Chest imaging can identify pulmonary infiltrates in the appropriate clinical setting.",
+      "Bone density does not evaluate lung infection.",
+      "This does not confirm pneumonia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1787 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG250: Pneumonia",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+    "answerDistinction": [
+      "Community diagnosis can be clinical when imaging is not available; unstable patients need immediate assessment and treatment without avoidable delay.",
+      "قد يكون التشخيص في المجتمع سريرياً عند عدم توفر التصوير، ويحتاج غير المستقرين إلى تقييم وعلاج فوريين دون تأخير يمكن تجنبه."
+    ]
+  },
+  {
+    "id": "nf-3079",
+    "number": 3079,
+    "title": "Question 3079",
+    "topic": "medical",
+    "question": [
+      "After prescribed oxygen is started for a patient with hypoxemia, which finding provides the strongest evidence of improved oxygenation?",
+      [
+        "Less visible cyanosis alone",
+        "A normal temperature alone",
+        "A reliable oxygen saturation reading approaching the prescribed target with improved clinical status",
+        "The patient reports less pain while saturation remains low"
+      ],
+      2,
+      "Objective saturation and clinical response support improvement."
+    ],
+    "keyIdea": "Use reliable pulse oximetry, respiratory assessment and blood gases when indicated rather than skin color alone.",
+    "keyIdeaAr": "يُعتمد على قياس التأكسج الموثوق وتقييم التنفس وغازات الدم عند الحاجة بدلاً من لون الجلد وحده.",
+    "rationales": [
+      "Cyanosis is an insensitive and unreliable indicator by itself.",
+      "Temperature does not directly measure oxygenation.",
+      "Objective saturation and clinical response support improvement.",
+      "Pain relief does not establish oxygen correction."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1791 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AARC acute care oxygen guideline",
+        "url": "https://doi.org/10.4187/respcare.09294"
+      }
+    ],
+    "reference": "https://doi.org/10.4187/respcare.09294",
+    "answerDistinction": [
+      "Poor perfusion, motion or suspected dyshemoglobinemia can make pulse oximetry misleading; obtain additional assessment as indicated.",
+      "قد يضلل قياس التأكسج عند ضعف التروية أو الحركة أو الاشتباه باضطراب الهيموغلوبين، فتُجرى تقييمات إضافية عند الحاجة."
+    ]
+  },
+  {
+    "id": "nf-3080",
+    "number": 3080,
+    "title": "Question 3080",
+    "topic": "medical",
+    "question": [
+      "A patient with confirmed bacterial tonsillitis has been prescribed an appropriate antibiotic. Which finding best supports improvement in swallowing-related symptoms?",
+      [
+        "Worsening drooling",
+        "Increasing inability to open the mouth",
+        "New stridor",
+        "Reduced throat pain and ability to swallow fluids safely"
+      ],
+      3,
+      "Safe oral fluid intake and improving pain support recovery."
+    ],
+    "keyIdea": "Improvement is assessed clinically; antibiotics do not guarantee immediate symptom resolution and are not appropriate for all viral sore throats.",
+    "keyIdeaAr": "يُقيّم التحسن سريرياً؛ ولا تضمن المضادات الحيوية زوال الأعراض فوراً ولا تناسب جميع حالات التهاب الحلق الفيروسي.",
+    "rationales": [
+      "Worsening drooling is concerning.",
+      "Increasing trismus suggests a possible complication.",
+      "Stridor is a potential airway emergency.",
+      "Safe oral fluid intake and improving pain support recovery."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1792 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Tonsillitis",
+        "url": "https://www.nhs.uk/conditions/tonsillitis/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/tonsillitis/",
+    "answerDistinction": [
+      "Inability to swallow saliva, difficulty breathing or rapidly worsening symptoms require urgent evaluation rather than waiting for antibiotics to work.",
+      "يستلزم عدم القدرة على بلع اللعاب أو صعوبة التنفس أو التدهور السريع تقييماً عاجلاً بدلاً من انتظار تأثير المضاد الحيوي."
+    ]
+  },
+  {
+    "id": "nf-3081",
+    "number": 3081,
+    "title": "Question 3081",
+    "topic": "medical",
+    "question": [
+      "An adult after chest trauma develops severe respiratory distress, unilateral absent breath sounds and hypotension. Tension pneumothorax is suspected. What is the priority response?",
+      [
+        "Wait for a routine chest radiograph before escalation",
+        "Activate the emergency response, support oxygenation and prepare for immediate decompression by a qualified clinician",
+        "Give oxygen alone and reassess in four hours",
+        "Encourage ambulation"
+      ],
+      1,
+      "Emergency decompression addresses obstructive physiology while supportive care is provided."
+    ],
+    "keyIdea": "Tension pneumothorax is an emergency; severe respiratory or hemodynamic compromise requires immediate escalation and decompression by trained personnel.",
+    "keyIdeaAr": "استرواح الصدر الضاغط حالة طارئة؛ ويستلزم الاختلال التنفسي أو الدوري الشديد تصعيداً فورياً وتخفيف الضغط بواسطة مختصين مدربين.",
+    "rationales": [
+      "Severe compromise warrants emergency treatment without waiting for imaging.",
+      "Emergency decompression addresses obstructive physiology while supportive care is provided.",
+      "Oxygen alone cannot relieve tension physiology.",
+      "Activity is unsafe during shock."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1796 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG39: Major trauma",
+        "url": "https://www.nice.org.uk/guidance/ng39/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng39/chapter/Recommendations",
+    "answerDistinction": [
+      "Stable non-tension pneumothorax has a different management pathway based on symptoms, cause and clinical assessment.",
+      "يختلف تدبير استرواح الصدر غير الضاغط المستقر بحسب الأعراض والسبب والتقييم السريري."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
