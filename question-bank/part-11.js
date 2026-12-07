@@ -43515,6 +43515,117 @@ const items=[
       "NICE recommends clinician-directed low-dose aspirin prophylaxis for one high-risk factor or more than one moderate-risk factor; new hypertension or concerning symptoms require assessment.",
       "توصي NICE بالأسبرين منخفض الجرعة بإشراف الطبيب عند وجود عامل خطورة مرتفع واحد أو أكثر من عامل خطورة متوسط واحد؛ ويتطلب ارتفاع الضغط الجديد أو الأعراض المقلقة تقييماً."
     ]
+  },
+  {
+    "id": "nf-3221",
+    "number": 3221,
+    "title": "Question 3221",
+    "topic": "maternity",
+    "question": [
+      "A patient at 25 weeks of pregnancy had a spontaneous preterm birth in a previous pregnancy. She has no current bleeding, contractions or fluid leakage and asks whether intercourse is automatically prohibited. Which response is most appropriate?",
+      [
+        "Discuss her individual obstetric risk and any restrictions advised by her maternity team",
+        "Prohibit intercourse in every pregnancy after a preterm birth",
+        "Guarantee intercourse is safe even if bleeding or fluid leakage occurs",
+        "Prescribe strict bed rest for the remainder of pregnancy"
+      ],
+      0,
+      "A prior preterm birth warrants individualized counseling, not an automatic universal prohibition on intercourse."
+    ],
+    "keyIdea": "A previous preterm birth increases recurrence risk; current symptoms and specific obstetric advice determine activity recommendations.",
+    "keyIdeaAr": "تزيد الولادة المبكرة السابقة خطر تكرارها؛ وتحدد الأعراض الحالية وتوصيات فريق التوليد الخاصة بالمريضة إرشادات النشاط.",
+    "rationales": [
+      "A prior preterm birth warrants individualized counseling, not an automatic universal prohibition on intercourse.",
+      "Previous preterm birth alone does not justify a blanket prohibition.",
+      "Bleeding, contractions or suspected membrane rupture require prompt assessment, not reassurance.",
+      "Routine strict bed rest is not an appropriate automatic response to this history."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 893 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "UCLH: Antenatal care for women at increased risk of preterm birth",
+        "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/antenatal-care-women-increased-risk-preterm-birth"
+      }
+    ],
+    "reference": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/antenatal-care-women-increased-risk-preterm-birth",
+    "answerDistinction": [
+      "If bleeding, regular contractions or suspected rupture of membranes develops, seek prompt maternity assessment; follow any specific restrictions advised for current complications.",
+      "عند حدوث نزف أو تقلصات منتظمة أو اشتباه بتمزق الأغشية، يجب طلب تقييم توليدي عاجل واتباع القيود الخاصة بالمضاعفات الحالية."
+    ]
+  },
+  {
+    "id": "nf-3222",
+    "number": 3222,
+    "title": "Question 3222",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient has persistent overt hyperthyroidism that is inadequately controlled. Which obstetric complication is associated with this condition?",
+      [
+        "Guaranteed post-term delivery",
+        "Reduced risk of pregnancy complications",
+        "Increased risk of preterm birth",
+        "Permanent protection from preeclampsia"
+      ],
+      2,
+      "Inadequately treated hyperthyroidism is associated with premature birth and other pregnancy complications."
+    ],
+    "keyIdea": "Overt uncontrolled hyperthyroidism can increase maternal and fetal complications; regular thyroid monitoring and individualized treatment are important.",
+    "keyIdeaAr": "قد يزيد فرط نشاط الدرق الصريح غير المضبوط مضاعفات الأم والجنين؛ وتهم متابعة وظائف الدرق والعلاج الفردي.",
+    "rationales": [
+      "Uncontrolled hyperthyroidism does not guarantee prolonged pregnancy.",
+      "Poorly controlled disease increases rather than reduces maternal and fetal risks.",
+      "Inadequately treated hyperthyroidism is associated with premature birth and other pregnancy complications.",
+      "Hyperthyroidism does not prevent preeclampsia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1045 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIDDK: Thyroid disease and pregnancy",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/pregnancy-thyroid-disease"
+      }
+    ],
+    "reference": "https://www.niddk.nih.gov/health-information/endocrine-diseases/pregnancy-thyroid-disease",
+    "answerDistinction": [
+      "Mild or well-controlled disease has a different risk profile; do not infer preterm labor from thyroid status alone. New contractions or fluid leakage need obstetric assessment.",
+      "يختلف مستوى الخطورة في المرض الخفيف أو المضبوط جيداً؛ ولا يُشخّص المخاض المبكر من حالة الدرق وحدها. تستلزم التقلصات الجديدة أو تسرب السائل تقييماً توليدياً."
+    ]
+  },
+  {
+    "id": "nf-3223",
+    "number": 3223,
+    "title": "Question 3223",
+    "topic": "maternity",
+    "question": [
+      "A healthy breastfeeding mother asks how to include protein-rich foods in her diet while reducing mercury exposure. Which advice is appropriate?",
+      [
+        "Avoid every type of fish throughout lactation",
+        "Eat only protein foods and exclude grains and vegetables",
+        "Choose high-mercury fish as the main daily source of protein",
+        "Eat a varied balanced diet, including suitable protein foods and lower-mercury fish"
+      ],
+      3,
+      "A varied diet provides nutrients, and choosing lower-mercury fish reduces avoidable mercury exposure."
+    ],
+    "keyIdea": "Breastfeeding generally requires a varied nutritious diet; choose fish according to mercury guidance and adapt intake to individual nutritional needs.",
+    "keyIdeaAr": "تتطلب الرضاعة الطبيعية عادة غذاءً متنوعاً ومغذياً؛ ويُختار السمك وفق إرشادات الزئبق مع تكييف الغذاء حسب الاحتياجات الفردية.",
+    "rationales": [
+      "Many lower-mercury fish can be nutritious during breastfeeding.",
+      "A balanced diet includes a variety of food groups, not protein alone.",
+      "Higher-mercury fish can increase mercury exposure and should be limited or avoided according to guidance.",
+      "A varied diet provides nutrients, and choosing lower-mercury fish reduces avoidable mercury exposure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1113 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Maternal diet and breastfeeding",
+        "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html",
+    "answerDistinction": [
+      "Food allergies, a restricted diet or nutritional deficiency may require individualized advice; avoid unnecessary blanket food restrictions.",
+      "قد تستلزم حساسية الطعام أو الحمية المقيدة أو نقص المغذيات نصائح فردية؛ وتُتجنب القيود الغذائية الشاملة غير الضرورية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
