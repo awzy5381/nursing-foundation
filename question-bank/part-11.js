@@ -42734,6 +42734,413 @@ const items=[
       "New unilateral loss of breath sounds, worsening distress or falling oxygen saturation requires urgent assessment rather than attribution to tubing.",
       "يتطلب فقدان أصوات التنفس الجديد في جهة واحدة أو تفاقم الضيق أو انخفاض الإشباع تقييماً عاجلاً بدلاً من نسبه إلى الأنابيب."
     ]
+  },
+  {
+    "id": "nf-3200",
+    "number": 3200,
+    "title": "Question 3200",
+    "topic": "cardiac",
+    "question": [
+      "A patient reports exertional aching in the thigh that reliably improves with rest. Which statement about lower-extremity peripheral artery disease is correct?",
+      [
+        "Thigh pain always identifies the exact obstructed artery",
+        "Claudication can occur in different leg regions; history, vascular examination and objective testing are needed",
+        "Atherosclerosis affects only arteries below the knee",
+        "Pain location alone excludes nonvascular causes"
+      ],
+      1,
+      "Claudication location varies and objective testing helps establish PAD."
+    ],
+    "keyIdea": "Claudication may involve the buttock, thigh, calf or foot; use vascular assessment rather than an absolute location rule.",
+    "keyIdeaAr": "قد يظهر العرج المتقطع في الإلية أو الفخذ أو الربلة أو القدم؛ استخدم التقييم الوعائي بدلاً من قاعدة مطلقة للموقع.",
+    "rationales": [
+      "Symptoms cannot precisely locate every arterial lesion.",
+      "Claudication location varies and objective testing helps establish PAD.",
+      "Multiple arterial segments may be affected.",
+      "Musculoskeletal and neurological disorders can also cause leg pain."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 57 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "2024 ACC/AHA lower-extremity PAD guideline",
+        "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251"
+      }
+    ],
+    "reference": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251",
+    "answerDistinction": [
+      "Sudden limb pain with pallor, coldness or loss of pulses suggests acute ischemia and requires urgent assessment.",
+      "يشير الألم المفاجئ مع الشحوب أو البرودة أو غياب النبض إلى احتمال نقص التروية الحاد ويتطلب تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-3201",
+    "number": 3201,
+    "title": "Question 3201",
+    "topic": "community",
+    "question": [
+      "A public health nurse is planning tuberculosis surveillance during an international mass gathering such as Hajj. Which factor makes coordinated surveillance and infection prevention particularly important?",
+      [
+        "Close contact among large numbers of travelers from regions with differing TB burdens",
+        "The assumption that every international traveler has TB",
+        "Transmission of TB through mosquito bites",
+        "The absence of any respiratory infection risk at mass gatherings"
+      ],
+      0,
+      "Crowding and international mixing can facilitate respiratory infection transmission."
+    ],
+    "keyIdea": "Mass gatherings require coordinated risk-based surveillance and infection prevention without stigmatizing travelers.",
+    "keyIdeaAr": "تتطلب التجمعات الكبرى ترصداً منسقاً قائماً على المخاطر والوقاية من العدوى دون وصم المسافرين.",
+    "rationales": [
+      "Crowding and international mixing can facilitate respiratory infection transmission.",
+      "Travel history alone does not diagnose TB.",
+      "TB is primarily transmitted through airborne particles, not mosquitoes.",
+      "Mass gatherings can pose respiratory infection risks."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 83 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi MOH: Hajj health requirements",
+        "url": "https://www.moh.gov.sa/en/healthawareness/pilgrims-health/pages/default.aspx"
+      }
+    ],
+    "reference": "https://www.moh.gov.sa/en/healthawareness/pilgrims-health/pages/default.aspx",
+    "answerDistinction": [
+      "Suspected infectious pulmonary TB requires prompt evaluation and appropriate airborne precautions. Screening policies depend on current requirements.",
+      "يتطلب الاشتباه بالسل الرئوي المعدي تقييماً سريعاً واحتياطات انتقال عبر الهواء؛ وتختلف سياسات التحري حسب المتطلبات الحالية."
+    ]
+  },
+  {
+    "id": "nf-3202",
+    "number": 3202,
+    "title": "Question 3202",
+    "topic": "community",
+    "question": [
+      "A public health team is preparing a community disease survey. Before recruiting participants, which approach helps ensure the survey addresses local needs ethically?",
+      [
+        "Begin collecting identifiable information without explaining the purpose",
+        "Engage community representatives, define the survey objectives and establish consent and confidentiality procedures",
+        "Conduct health education instead of defining the survey objectives",
+        "Exclude community members from planning"
+      ],
+      1,
+      "Community engagement and a clear ethical plan support relevant and trustworthy data collection."
+    ],
+    "keyIdea": "Community assessment begins with purposeful planning and meaningful engagement; specific methods depend on the assessment framework.",
+    "keyIdeaAr": "يبدأ تقييم المجتمع بالتخطيط الهادف والمشاركة المجتمعية الفعالة؛ وتختلف الطرق حسب إطار التقييم.",
+    "rationales": [
+      "Participants need appropriate information and privacy safeguards.",
+      "Community engagement and a clear ethical plan support relevant and trustworthy data collection.",
+      "Health education may help but does not replace survey planning.",
+      "Excluding community perspectives can undermine relevance and trust."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 92 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC/ATSDR: Engaging the community",
+        "url": "https://www.atsdr.cdc.gov/pha-guidance/engaging_the_community/"
+      }
+    ],
+    "reference": "https://www.atsdr.cdc.gov/pha-guidance/engaging_the_community/",
+    "answerDistinction": [
+      "Health education may be a separate intervention or part of engagement, but it is not a universal first step for every survey.",
+      "قد يكون التثقيف الصحي تدخلاً مستقلاً أو جزءاً من المشاركة، لكنه ليس الخطوة الأولى الإلزامية لكل مسح."
+    ]
+  },
+  {
+    "id": "nf-3203",
+    "number": 3203,
+    "title": "Question 3203",
+    "topic": "emergency",
+    "question": [
+      "During first aid, an adult suddenly becomes unresponsive. The scene is safe. The nurse is trained in adult basic life support. What is the appropriate next response?",
+      [
+        "Continue the original first aid without reassessment",
+        "Activate emergency assistance and assess breathing and pulse promptly; start indicated resuscitation if arrest is identified",
+        "Wait several minutes to see whether consciousness returns",
+        "Give oral fluids immediately"
+      ],
+      1,
+      "Prompt activation and rapid assessment determine whether CPR or ventilatory support is needed."
+    ],
+    "keyIdea": "After scene safety, reassess responsiveness and vital functions and activate emergency assistance.",
+    "keyIdeaAr": "بعد التأكد من سلامة المكان، أعد تقييم الاستجابة والوظائف الحيوية وفعّل المساعدة الطارئة.",
+    "rationales": [
+      "A change in consciousness requires immediate reassessment.",
+      "Prompt activation and rapid assessment determine whether CPR or ventilatory support is needed.",
+      "Delay can worsen the outcome of cardiac or respiratory arrest.",
+      "An unresponsive patient cannot safely swallow oral fluids."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 211 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHA 2025: Adult basic life support",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+      }
+    ],
+    "reference": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/",
+    "answerDistinction": [
+      "For an unresponsive adult with absent or abnormal breathing, trained providers check for a definite pulse for no more than 10 seconds and begin CPR if none is felt.",
+      "للبالغ غير المستجيب مع تنفس غائب أو غير طبيعي، يتحقق الممارس المدرّب من وجود نبض مؤكد خلال عشر ثوانٍ كحد أقصى ويبدأ الإنعاش إذا لم يجده."
+    ]
+  },
+  {
+    "id": "nf-3204",
+    "number": 3204,
+    "title": "Question 3204",
+    "topic": "medical",
+    "question": [
+      "An adult with extensive burns develops findings concerning for sepsis from a possible wound infection. The team is preparing indicated systemic antimicrobial treatment. Which principle is appropriate?",
+      [
+        "Obtain appropriate cultures promptly when feasible without delaying urgent treatment",
+        "Give routine systemic prophylactic antibiotics to every patient with burns",
+        "Wait for the final wound culture report before treating suspected septic shock",
+        "Use a positive superficial swab alone to diagnose invasive infection"
+      ],
+      0,
+      "Appropriate cultures can inform subsequent antimicrobial selection without delaying urgent therapy."
+    ],
+    "keyIdea": "Antibiotic use depends on the clinical indication; cultures support targeted therapy but do not replace assessment.",
+    "keyIdeaAr": "يعتمد استخدام المضادات الحيوية على الاستطباب السريري؛ وتساعد المزارع على توجيه العلاج لكنها لا تغني عن التقييم.",
+    "rationales": [
+      "Appropriate cultures can inform subsequent antimicrobial selection without delaying urgent therapy.",
+      "Routine systemic prophylaxis is not recommended for all burn patients.",
+      "Waiting for final culture results may dangerously delay treatment.",
+      "Colonization does not by itself establish invasive infection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 219 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual Professional: Burns",
+        "url": "https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns",
+    "answerDistinction": [
+      "An uncomplicated burn without infection does not automatically need systemic antibiotics. Suspected sepsis requires prompt escalation and treatment.",
+      "لا يحتاج الحرق غير المصحوب بعدوى تلقائياً إلى مضادات جهازية. يتطلب الاشتباه بالإنتان تصعيداً وعلاجاً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-3205",
+    "number": 3205,
+    "title": "Question 3205",
+    "topic": "emergency",
+    "question": [
+      "Four adults require nursing attention. Which patient should be assessed immediately?",
+      [
+        "A stable patient awaiting routine discharge teaching",
+        "A patient with new crushing chest pain, diaphoresis and blood pressure of 78/46 mmHg",
+        "A patient requesting help with a routine meal",
+        "A stable patient requesting a scheduled dressing change"
+      ],
+      1,
+      "Chest pain with marked hypotension indicates possible life-threatening cardiovascular compromise."
+    ],
+    "keyIdea": "Triage prioritizes actual or impending physiological instability rather than diagnosis labels alone.",
+    "keyIdeaAr": "يعطي الفرز الأولوية لعدم الاستقرار الفسيولوجي الفعلي أو الوشيك وليس للتشخيص وحده.",
+    "rationales": [
+      "Routine teaching can wait when another patient is unstable.",
+      "Chest pain with marked hypotension indicates possible life-threatening cardiovascular compromise.",
+      "Meal assistance is not the immediate physiological priority in this comparison.",
+      "A routine dressing change in a stable patient can be deferred."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 226 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACC 2022 acute chest pain decision pathway",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2022.08.750"
+      }
+    ],
+    "reference": "https://www.jacc.org/doi/10.1016/j.jacc.2022.08.750",
+    "answerDistinction": [
+      "If another patient has airway obstruction, cardiac arrest or more immediate instability, priorities change; compare current assessment findings.",
+      "إذا كان لدى مريض آخر انسداد مجرى الهواء أو توقف القلب أو عدم استقرار أشد إلحاحاً، تتغير الأولويات؛ قارن نتائج التقييم الحالية."
+    ]
+  },
+  {
+    "id": "nf-3206",
+    "number": 3206,
+    "title": "Question 3206",
+    "topic": "medical",
+    "question": [
+      "During resuscitation of an adult with major burns, which laboratory monitoring plan is most appropriate?",
+      [
+        "Measure sodium only regardless of other findings",
+        "Monitor electrolytes including sodium and potassium, renal function and other indicated tests alongside clinical perfusion and urine output",
+        "Wait until all wounds have healed before checking electrolytes",
+        "Use the white blood cell count alone to determine fluid requirements"
+      ],
+      1,
+      "Major burns can disturb fluid balance, electrolytes and renal perfusion; trends guide care."
+    ],
+    "keyIdea": "Major burns require integrated monitoring of perfusion, fluid balance and laboratory abnormalities.",
+    "keyIdeaAr": "تتطلب الحروق الكبرى مراقبة متكاملة للتروية وتوازن السوائل والاضطرابات المخبرية.",
+    "rationales": [
+      "A single electrolyte cannot characterize the patient's fluid and metabolic status.",
+      "Major burns can disturb fluid balance, electrolytes and renal perfusion; trends guide care.",
+      "Early monitoring is necessary in extensive burns.",
+      "White cell count is not a sufficient resuscitation endpoint."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 237 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual Professional: Burns",
+        "url": "https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns",
+    "answerDistinction": [
+      "The urgent laboratory priority depends on the actual abnormality and clinical state, such as an ECG-associated potassium disturbance.",
+      "تعتمد الأولوية المخبرية العاجلة على الاضطراب الفعلي والحالة السريرية، مثل اضطراب البوتاسيوم المصحوب بتغيرات تخطيط القلب."
+    ]
+  },
+  {
+    "id": "nf-3207",
+    "number": 3207,
+    "title": "Question 3207",
+    "topic": "medical",
+    "question": [
+      "A patient with infectious conjunctivitis asks how to reduce transmission to family members. Which instruction is most appropriate?",
+      [
+        "Share towels so they can be washed together later",
+        "Wash hands regularly, avoid touching the eyes and do not share towels or eye products",
+        "Use the same eye-drop bottle for everyone in the household",
+        "Rely on a warm compress alone to prevent infection spread"
+      ],
+      1,
+      "Hand hygiene and avoiding shared personal items reduce transmission."
+    ],
+    "keyIdea": "Distinguish symptom comfort measures from infection-control measures.",
+    "keyIdeaAr": "ميّز بين إجراءات تخفيف الأعراض وإجراءات مكافحة العدوى.",
+    "rationales": [
+      "Shared towels may transmit infectious secretions.",
+      "Hand hygiene and avoiding shared personal items reduce transmission.",
+      "Sharing eye products can spread infection.",
+      "Compresses may relieve symptoms but do not replace hygiene."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 294 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Preventing conjunctivitis",
+        "url": "https://www.cdc.gov/conjunctivitis/prevention/index.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/conjunctivitis/prevention/index.html",
+    "answerDistinction": [
+      "Eye pain, light sensitivity, vision change or contact-lens-associated symptoms require timely clinical assessment rather than home treatment alone.",
+      "يتطلب ألم العين أو الحساسية للضوء أو تغير الرؤية أو الأعراض المرتبطة بالعدسات اللاصقة تقييماً سريرياً في الوقت المناسب بدلاً من العلاج المنزلي وحده."
+    ]
+  },
+  {
+    "id": "nf-3208",
+    "number": 3208,
+    "title": "Question 3208",
+    "topic": "fundamentals",
+    "question": [
+      "Which older inpatient has the clearest immediate need for assisted mobility and individualized fall precautions?",
+      [
+        "An independently mobile patient with stable gait and no current symptoms",
+        "A patient after stroke with new unilateral weakness, dizziness on standing and an unsafe unassisted transfer attempt",
+        "A patient sitting securely in a chair and awaiting a routine meal",
+        "A patient with no mobility limitations requesting reading material"
+      ],
+      1,
+      "Weakness, orthostatic symptoms and unsafe transfers create multiple immediate risks."
+    ],
+    "keyIdea": "Fall prevention is based on individual findings, including gait, strength, cognition, medicines and orthostatic symptoms.",
+    "keyIdeaAr": "تستند الوقاية من السقوط إلى النتائج الفردية بما فيها المشية والقوة والإدراك والأدوية والأعراض الانتصابية.",
+    "rationales": [
+      "The described patient has fewer immediate identified risk factors.",
+      "Weakness, orthostatic symptoms and unsafe transfers create multiple immediate risks.",
+      "The described situation does not indicate comparable immediate transfer risk.",
+      "No comparable mobility hazard is described."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 298 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG249: Falls assessment and prevention",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+    "answerDistinction": [
+      "A stroke diagnosis alone does not establish the highest fall risk. Reassess after clinical changes and tailor interventions to the patient.",
+      "لا يثبت تشخيص السكتة وحده أعلى خطر للسقوط. أعد التقييم بعد التغيرات السريرية وخصص التدخلات للمريض."
+    ]
+  },
+  {
+    "id": "nf-3209",
+    "number": 3209,
+    "title": "Question 3209",
+    "topic": "assessment",
+    "question": [
+      "A nurse is assessing direct and consensual pupillary responses during a neurological examination. Which equipment is appropriate?",
+      [
+        "A cotton swab to touch the cornea routinely",
+        "A penlight",
+        "A thermometer",
+        "A tuning fork placed against the eyelid"
+      ],
+      1,
+      "A penlight provides the controlled light stimulus needed to observe constriction."
+    ],
+    "keyIdea": "Pupillary light testing evaluates the response of each pupil to light, including the response of the opposite pupil.",
+    "keyIdeaAr": "يقيم اختبار منعكس الضوء الحدقي استجابة كل حدقة للضوء بما في ذلك استجابة الحدقة المقابلة.",
+    "rationales": [
+      "Routine pupillary light testing does not require corneal contact.",
+      "A penlight provides the controlled light stimulus needed to observe constriction.",
+      "A thermometer measures temperature.",
+      "A tuning fork is not used to elicit pupillary light responses."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 349 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Neurological observations",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neurological_Observations/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Neurological_Observations/",
+    "answerDistinction": [
+      "A newly unequal or nonreactive pupil, particularly with altered consciousness, requires prompt assessment and escalation.",
+      "يتطلب اختلاف حجم الحدقتين الجديد أو فقدان الاستجابة، خصوصاً مع تغير الوعي، تقييماً وتصعيداً سريعاً."
+    ]
+  },
+  {
+    "id": "nf-3210",
+    "number": 3210,
+    "title": "Question 3210",
+    "topic": "nutrition",
+    "question": [
+      "An adult presents with fatigue, dry skin and digital clubbing. The nurse also suspects inadequate nutritional intake. Which approach is most appropriate?",
+      [
+        "Diagnose malnutrition from clubbing alone",
+        "Use a validated nutritional risk assessment including weight history, BMI and recent intake, and evaluate other possible causes of the clinical findings",
+        "Exclude malnutrition if BMI is normal regardless of weight loss",
+        "Treat every case of digital clubbing with nutritional supplements alone"
+      ],
+      1,
+      "Weight trends, intake and BMI support nutritional risk screening; other findings need assessment."
+    ],
+    "keyIdea": "Malnutrition screening uses dietary intake and anthropometric trends, not a single nonspecific symptom.",
+    "keyIdeaAr": "يعتمد التحري عن سوء التغذية على المدخول الغذائي واتجاهات القياسات الجسمية وليس على عرض غير نوعي واحد.",
+    "rationales": [
+      "Clubbing is not diagnostic of malnutrition.",
+      "Weight trends, intake and BMI support nutritional risk screening; other findings need assessment.",
+      "Significant unintentional weight loss can indicate risk even with a normal BMI.",
+      "Clubbing may reflect underlying cardiopulmonary or other disease."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 438 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG32: Nutrition support for adults",
+        "url": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+    "answerDistinction": [
+      "New clubbing or acute lethargy requires appropriate clinical assessment; nutritional support alone may miss an important underlying condition.",
+      "يتطلب تعجر الأصابع الجديد أو الخمول الحاد تقييماً سريرياً مناسباً؛ وقد يؤدي الدعم الغذائي وحده إلى إغفال مرض كامن مهم."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
