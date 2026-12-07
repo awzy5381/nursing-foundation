@@ -36626,6 +36626,117 @@ const items=[
       "Milestones guide developmental surveillance but do not replace standardized screening when concerns arise.",
       "تساعد المعالم النمائية في المتابعة لكنها لا تحل محل الفحص المعياري عند وجود مخاوف."
     ]
+  },
+  {
+    "id": "nf-3036",
+    "number": 3036,
+    "title": "Question 3036",
+    "topic": "pediatric",
+    "question": [
+      "A 3-year-old with acute gastroenteritis has deeply sunken eyes, lethargy, cool mottled extremities and delayed capillary refill. Which interpretation best guides urgent nursing action?",
+      [
+        "Normal hydration because the child has tears",
+        "Mild dehydration suitable for routine home observation",
+        "Severe dehydration with possible circulatory compromise",
+        "Isolated eye disease without systemic fluid loss"
+      ],
+      2,
+      "This constellation indicates severe dehydration with concern for shock and requires urgent assessment and treatment."
+    ],
+    "keyIdea": "Estimate dehydration using weight change when available and a combination of clinical signs; sunken eyes alone do not establish severity.",
+    "keyIdeaAr": "يُقدَّر الجفاف بتغير الوزن عند توفره وبمجموعة من العلامات السريرية؛ ولا يكفي غؤور العينين وحده لتحديد شدته.",
+    "rationales": [
+      "The combined abnormal findings indicate systemic illness, regardless of tear production.",
+      "Lethargy and poor peripheral perfusion are not findings suitable for routine observation.",
+      "This constellation indicates severe dehydration with concern for shock and requires urgent assessment and treatment.",
+      "The history of gastrointestinal loss and abnormal perfusion suggest systemic dehydration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1629 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Royal Children's Hospital Melbourne: Dehydration",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/dehydration/",
+    "answerDistinction": [
+      "A well-appearing child with mild dehydration may tolerate oral rehydration; signs of shock require immediate ABC assessment and emergency management.",
+      "قد يتحمل الطفل بحالة عامة جيدة والمصاب بجفاف خفيف الإماهة الفموية؛ أما علامات الصدمة فتتطلب تقييماً فورياً لمجرى الهواء والتنفس والدورة الدموية وتدبيراً إسعافياً."
+    ]
+  },
+  {
+    "id": "nf-3037",
+    "number": 3037,
+    "title": "Question 3037",
+    "topic": "pediatric",
+    "question": [
+      "Two days after cleft palate repair, a toddler's parent asks whether a pacifier may be used. The postoperative instructions do not specify this. What should the nurse do?",
+      [
+        "Allow all pacifiers without checking",
+        "State that every child must permanently stop using a pacifier",
+        "Use a rigid oral toy instead",
+        "Check the surgeon's postoperative instructions before permitting pacifier use"
+      ],
+      3,
+      "The nurse should clarify surgeon-specific restrictions to protect the repair."
+    ],
+    "keyIdea": "Postoperative oral restrictions after cleft palate repair vary by surgical plan. Avoid hard objects and clarify pacifier use with the cleft team.",
+    "keyIdeaAr": "تختلف القيود المتعلقة بالفم بعد إصلاح الحنك المشقوق وفق الخطة الجراحية. يجب تجنب الأجسام الصلبة والاستفسار من الفريق المعالج عن استخدام اللهاية.",
+    "rationales": [
+      "Pacifier use depends on the repair and the surgical team's guidance.",
+      "A permanent universal prohibition is not supported.",
+      "Hard objects may traumatize the healing palate.",
+      "The nurse should clarify surgeon-specific restrictions to protect the repair."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1642 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Nationwide Children's Hospital: Cleft palate repair",
+        "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-palate-repair"
+      }
+    ],
+    "reference": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-palate-repair",
+    "answerDistinction": [
+      "If written instructions explicitly prohibit pacifiers, follow those instructions and offer an approved alternative for comfort. Cleft lip repair may have different restrictions.",
+      "إذا منعت التعليمات المكتوبة اللهاية صراحةً فتُتبع التعليمات ويُقدَّم بديل معتمد للتهدئة. وقد تختلف القيود بعد إصلاح الشفة المشقوقة."
+    ]
+  },
+  {
+    "id": "nf-3038",
+    "number": 3038,
+    "title": "Question 3038",
+    "topic": "pediatric",
+    "question": [
+      "According to European Association of Urology pediatric guidance, when is primary hypospadias repair usually performed if indicated?",
+      [
+        "Within the first 24 hours of life",
+        "Between 6 and 18 months of age",
+        "Only after puberty",
+        "At a mandatory age of exactly 3 years"
+      ],
+      1,
+      "The usual age range for primary repair is 6 to 18 months."
+    ],
+    "keyIdea": "Hypospadias repair is individualized according to anatomy, functional indications and specialist assessment. Early childhood is the usual period for primary repair, not solely because of body image.",
+    "keyIdeaAr": "يُحدَّد إصلاح الإحليل التحتي حسب التشريح والدواعي الوظيفية وتقييم الاختصاصي. وتُعد الطفولة المبكرة الفترة المعتادة للإصلاح الأولي، وليس ذلك بسبب صورة الجسم وحدها.",
+    "rationales": [
+      "Immediate neonatal surgery is not the usual recommended timing.",
+      "The usual age range for primary repair is 6 to 18 months.",
+      "Routine primary repair is generally planned much earlier than puberty.",
+      "There is no universal requirement to wait until exactly 3 years."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1646 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "EAU Guidelines on Paediatric Urology: Hypospadias",
+        "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/hypospadias"
+      }
+    ],
+    "reference": "https://uroweb.org/guidelines/paediatric-urology/chapter/hypospadias",
+    "answerDistinction": [
+      "Not every mild case requires surgery. Timing may change with associated anomalies, medical fitness and specialist recommendations; defer routine circumcision until urological assessment.",
+      "لا تستلزم كل حالة خفيفة الجراحة. وقد يتغير التوقيت حسب التشوهات المصاحبة والحالة الصحية وتوصيات الاختصاصي؛ ويؤجل الختان الروتيني حتى تقييم اختصاصي المسالك البولية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
