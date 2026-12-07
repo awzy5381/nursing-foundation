@@ -38344,6 +38344,746 @@ const items=[
       "Stable non-tension pneumothorax has a different management pathway based on symptoms, cause and clinical assessment.",
       "يختلف تدبير استرواح الصدر غير الضاغط المستقر بحسب الأعراض والسبب والتقييم السريري."
     ]
+  },
+  {
+    "id": "nf-3082",
+    "number": 3082,
+    "title": "Question 3082",
+    "topic": "pediatric",
+    "question": [
+      "A child with nephrotic syndrome has a prescribed fluid restriction because of edema. A routine spot urine protein sample is requested without any special preparation instructions. What should the nurse do?",
+      [
+        "Give a large water bolus to obtain urine quickly",
+        "Maintain the prescribed fluid plan and collect the sample as instructed",
+        "Stop all fluids until the child urinates",
+        "Cancel the sample because the child has edema"
+      ],
+      1,
+      "Routine collection does not justify changing the prescribed fluid allowance."
+    ],
+    "keyIdea": "Follow specimen-specific instructions and maintain the prescribed fluid allowance.",
+    "keyIdeaAr": "اتبع تعليمات جمع العينة الخاصة بالفحص وحافظ على كمية السوائل المقررة.",
+    "rationales": [
+      "Extra fluid may conflict with the treatment plan.",
+      "Routine collection does not justify changing the prescribed fluid allowance.",
+      "Withholding all fluids is not indicated.",
+      "Edema does not prevent urine testing."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1744 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Protein in urine",
+        "url": "https://medlineplus.gov/lab-tests/protein-in-urine/"
+      }
+    ],
+    "reference": "https://medlineplus.gov/lab-tests/protein-in-urine/",
+    "answerDistinction": [
+      "Some specialized urine tests require preparation; confirm those instructions with the team rather than independently changing a fluid restriction.",
+      "تتطلب بعض فحوص البول الخاصة تحضيراً محدداً؛ تُراجع التعليمات مع الفريق بدلاً من تغيير تقييد السوائل بصورة مستقلة."
+    ]
+  },
+  {
+    "id": "nf-3083",
+    "number": 3083,
+    "title": "Question 3083",
+    "topic": "medical",
+    "question": [
+      "A deceased-donor kidney is being transported for transplantation. Which preservation principle is most appropriate?",
+      [
+        "Every donor kidney remains equally viable for exactly 24 hours",
+        "The kidney should always be warmed during transport",
+        "Minimize cold ischemia time and follow the transplant team's preservation and acceptance protocol",
+        "A kidney's preservation time is independent of the preservation technique"
+      ],
+      2,
+      "Longer ischemia can impair graft function; the team determines suitability."
+    ],
+    "keyIdea": "Kidney preservation time should be minimized; suitability is a specialist decision rather than a fixed universal number.",
+    "keyIdeaAr": "ينبغي تقليل زمن حفظ الكلية دون تروية قدر الإمكان، وتحديد صلاحيتها قرار تخصصي وليس رقماً ثابتاً للجميع.",
+    "rationales": [
+      "There is no universal exact viability cutoff.",
+      "Preservation requires a controlled specialist method.",
+      "Longer ischemia can impair graft function; the team determines suitability.",
+      "Preservation method and donor factors influence risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1752 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "EAU renal transplantation guideline",
+        "url": "https://uroweb.org/guidelines/renal-transplantation/chapter/the-guideline"
+      }
+    ],
+    "reference": "https://uroweb.org/guidelines/renal-transplantation/chapter/the-guideline",
+    "answerDistinction": [
+      "The expected window varies by organ, donor condition and preservation method; static cold storage differs from machine perfusion.",
+      "تختلف المدة المتوقعة بحسب العضو وحالة المتبرع وطريقة الحفظ؛ فالحفظ البارد الساكن يختلف عن التروية الآلية."
+    ]
+  },
+  {
+    "id": "nf-3084",
+    "number": 3084,
+    "title": "Question 3084",
+    "topic": "medical",
+    "question": [
+      "An adult has severe unilateral throat pain, trismus and a peritonsillar swelling. A clinician obtains pus on needle aspiration from the swelling. Which diagnosis does this finding support?",
+      [
+        "Simple viral pharyngitis",
+        "Peritonsillar abscess",
+        "Allergic rhinitis",
+        "Uncomplicated laryngitis"
+      ],
+      1,
+      "Purulent material from the peritonsillar space supports an abscess."
+    ],
+    "keyIdea": "Pus obtained from a peritonsillar collection supports an abscess; aspiration itself without the result is not diagnostic.",
+    "keyIdeaAr": "يدعم الحصول على القيح من تجمع حول اللوزة تشخيص الخراج؛ أما إجراء الشفط دون معرفة نتيجته فلا يثبت التشخيص.",
+    "rationales": [
+      "Viral pharyngitis does not ordinarily produce a drainable peritonsillar pus collection.",
+      "Purulent material from the peritonsillar space supports an abscess.",
+      "Rhinitis does not explain a peritonsillar collection.",
+      "Laryngitis affects the larynx."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1764 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Peritonsillar abscess drainage",
+        "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/how-to-do-throat-procedures/how-to-drain-a-peritonsillar-abscess"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/how-to-do-throat-procedures/how-to-drain-a-peritonsillar-abscess",
+    "answerDistinction": [
+      "If bilateral collections are demonstrated, bilateral disease is possible; drooling or airway compromise requires urgent escalation.",
+      "عند إثبات تجمعين على الجانبين يمكن تشخيص إصابة ثنائية، ويستلزم سيلان اللعاب أو تهديد مجرى الهواء تصعيداً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-3085",
+    "number": 3085,
+    "title": "Question 3085",
+    "topic": "medical",
+    "question": [
+      "A young adult has recurrent wheezing with substantial day-to-day symptom variability and symptom-free intervals. Which condition should be specifically investigated rather than assuming COPD?",
+      [
+        "Asthma",
+        "Pulmonary embolism established by symptoms alone",
+        "Pleural effusion established by wheeze alone",
+        "Chronic bronchitis proven without testing"
+      ],
+      0,
+      "Variable respiratory symptoms are characteristic of asthma and require objective assessment."
+    ],
+    "keyIdea": "Asthma and COPD share obstructive symptoms; symptom variability and objective lung function testing help distinguish them.",
+    "keyIdeaAr": "يتشابه الربو والانسداد الرئوي المزمن في الأعراض الانسدادية؛ ويساعد تباين الأعراض والفحوص الموضوعية لوظائف الرئة على التفريق.",
+    "rationales": [
+      "Variable respiratory symptoms are characteristic of asthma and require objective assessment.",
+      "The pattern does not establish pulmonary embolism.",
+      "Wheezing does not establish pleural fluid.",
+      "The diagnosis cannot be confirmed from this description alone."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1766 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG115: COPD",
+        "url": "https://www.nice.org.uk/guidance/NG115/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/NG115/chapter/recommendations",
+    "answerDistinction": [
+      "Persistent post-bronchodilator obstruction and relevant exposure history favor COPD; some patients have features of both.",
+      "يرجح الانسداد المستمر بعد موسع القصبات مع تاريخ تعرض مناسب مرض الانسداد الرئوي المزمن؛ وقد تجتمع سمات المرضين."
+    ]
+  },
+  {
+    "id": "nf-3086",
+    "number": 3086,
+    "title": "Question 3086",
+    "topic": "medical",
+    "question": [
+      "A 78-year-old develops a new cough, fever of 39°C, focal crackles and reduced oxygen saturation. Which condition should the nurse suspect and arrange assessment for?",
+      [
+        "Isolated hypertension",
+        "Uncomplicated allergic rhinitis",
+        "Pneumonia",
+        "Normal age-related lung changes"
+      ],
+      2,
+      "The acute infectious and respiratory findings raise concern for pneumonia."
+    ],
+    "keyIdea": "An acute febrile respiratory illness with focal chest findings raises suspicion for pneumonia but requires clinical evaluation.",
+    "keyIdeaAr": "تزيد الحمى الحادة المصحوبة بأعراض تنفسية وعلامات صدرية موضعية احتمال الالتهاب الرئوي، لكنها تتطلب تقييماً سريرياً.",
+    "rationales": [
+      "Hypertension does not account for these findings.",
+      "Allergic rhinitis does not typically cause high fever and focal crackles.",
+      "The acute infectious and respiratory findings raise concern for pneumonia.",
+      "These are not normal findings of aging."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1774 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG250: Pneumonia",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations",
+    "answerDistinction": [
+      "Older adults may have atypical presentations; hypoxemia, new confusion or hemodynamic instability increase urgency.",
+      "قد تكون الأعراض غير نمطية لدى كبار السن؛ ويزيد نقص الأكسجة أو الارتباك الجديد أو عدم الاستقرار الدوري من درجة الاستعجال."
+    ]
+  },
+  {
+    "id": "nf-3087",
+    "number": 3087,
+    "title": "Question 3087",
+    "topic": "medical",
+    "question": [
+      "Which pair of procedures may be performed therapeutically using video-assisted thoracoscopic surgery (VATS) in selected patients?",
+      [
+        "Appendectomy and thyroidectomy",
+        "Lobectomy and surgical treatment of pneumothorax",
+        "Coronary angioplasty and dialysis",
+        "Cystoscopy and ureteral stent insertion"
+      ],
+      1,
+      "VATS is a minimally invasive thoracic approach used for selected lung resections and pneumothorax procedures."
+    ],
+    "keyIdea": "VATS can diagnose or treat thoracic disorders, including selected lung resections and pneumothorax repair.",
+    "keyIdeaAr": "يمكن استخدام جراحة الصدر بمساعدة الفيديو للتشخيص والعلاج، بما في ذلك استئصال أجزاء مختارة من الرئة وإصلاح استرواح الصدر.",
+    "rationales": [
+      "These are not thoracic operations.",
+      "VATS is a minimally invasive thoracic approach used for selected lung resections and pneumothorax procedures.",
+      "These procedures use other approaches.",
+      "These are urologic procedures."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1782 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "UCLH: VATS and thoracotomy",
+        "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/thoracic-surgery-information-patients-having-vats-thoracotomy-procedure"
+      }
+    ],
+    "reference": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/thoracic-surgery-information-patients-having-vats-thoracotomy-procedure",
+    "answerDistinction": [
+      "Not every pneumothorax or lung lesion requires VATS; indications and surgical suitability depend on the case.",
+      "لا يستلزم كل استرواح صدر أو آفة رئوية هذه الجراحة؛ ويتحدد الاستطباب وملاءمة الإجراء وفق الحالة."
+    ]
+  },
+  {
+    "id": "nf-3088",
+    "number": 3088,
+    "title": "Question 3088",
+    "topic": "medical",
+    "question": [
+      "Which feature of assist-control mechanical ventilation makes it useful when substantial ventilatory support is required?",
+      [
+        "It never delivers a breath unless the patient triggers it",
+        "It provides no mandatory breaths",
+        "It guarantees that the respiratory muscles perform no work",
+        "It maintains a minimum mandatory breath rate and supports triggered breaths according to the selected control variable"
+      ],
+      3,
+      "The mode supports patient-triggered breaths and provides timed breaths if necessary."
+    ],
+    "keyIdea": "Assist-control provides a minimum rate and supported breaths; actual muscle unloading depends on settings and patient interaction.",
+    "keyIdeaAr": "يوفر نمط المساعدة والتحكم معدلاً أدنى وأنفاساً مدعومة؛ ويعتمد مقدار تخفيف جهد العضلات على الإعدادات وتفاعل المريض.",
+    "rationales": [
+      "A minimum mandatory rate is provided.",
+      "Mandatory breaths are a defining feature.",
+      "Patient effort and synchrony depend on settings and physiology.",
+      "The mode supports patient-triggered breaths and provides timed breaths if necessary."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1784 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Overview of mechanical ventilation",
+        "url": "https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/overview-of-mechanical-ventilation?qt=Respiratory+arrest"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/overview-of-mechanical-ventilation?qt=Respiratory+arrest",
+    "answerDistinction": [
+      "Pressure support alone ordinarily requires spontaneous triggering, while assist-control has a timed backup rate.",
+      "يتطلب دعم الضغط وحده عادة تحفيزاً تلقائياً من المريض، بينما يوفر نمط المساعدة والتحكم معدلاً زمنياً احتياطياً."
+    ]
+  },
+  {
+    "id": "nf-3089",
+    "number": 3089,
+    "title": "Question 3089",
+    "topic": "medical",
+    "question": [
+      "A patient with an acute COPD exacerbation has an oxygen saturation of 82% on room air, dyspnea and increasing confusion. Which nursing problem takes immediate priority?",
+      [
+        "Impaired gas exchange",
+        "Deficient knowledge of long-term exercise plans",
+        "Disturbed body image",
+        "Risk for social isolation"
+      ],
+      0,
+      "Severe hypoxemia and altered mental status indicate an urgent oxygenation problem."
+    ],
+    "keyIdea": "Nursing priorities depend on assessed threats to life, not the diagnosis label alone.",
+    "keyIdeaAr": "تتحدد أولويات التمريض بحسب الأخطار المهددة للحياة التي يكشفها التقييم، وليس اسم المرض وحده.",
+    "rationales": [
+      "Severe hypoxemia and altered mental status indicate an urgent oxygenation problem.",
+      "Education follows stabilization.",
+      "Body image does not take priority over breathing.",
+      "Social needs are important but not immediately life-threatening."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1789 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG115: COPD",
+        "url": "https://www.nice.org.uk/guidance/NG115/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/NG115/chapter/recommendations",
+    "answerDistinction": [
+      "If the patient has airway obstruction, address the airway first; after stabilization other nursing problems may become priorities.",
+      "إذا كان مجرى الهواء مسدوداً فيُعالج أولاً، وبعد الاستقرار قد تصبح المشكلات التمريضية الأخرى أولويات."
+    ]
+  },
+  {
+    "id": "nf-3090",
+    "number": 3090,
+    "title": "Question 3090",
+    "topic": "pediatric",
+    "question": [
+      "A child with chronic illness and significant undernutrition is being assessed for infection risk. How does undernutrition affect the risk of pneumonia?",
+      [
+        "It provides immunity against pneumonia",
+        "It may weaken immune defenses and increase susceptibility",
+        "It proves that pneumonia is present",
+        "It eliminates the need for recommended vaccines"
+      ],
+      1,
+      "Insufficient nutrition may impair immune defenses."
+    ],
+    "keyIdea": "Undernutrition is one of several contributors to pneumonia susceptibility, particularly in children.",
+    "keyIdeaAr": "يُعد نقص التغذية أحد العوامل التي تزيد قابلية الإصابة بالالتهاب الرئوي، خاصة لدى الأطفال.",
+    "rationales": [
+      "Undernutrition does not protect against infection.",
+      "Insufficient nutrition may impair immune defenses.",
+      "Risk does not establish current disease.",
+      "Vaccination remains an important preventive measure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1797 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Pneumonia in children",
+        "url": "https://www.who.int/en/news-room/fact-sheets/detail/pneumonia"
+      }
+    ],
+    "reference": "https://www.who.int/en/news-room/fact-sheets/detail/pneumonia",
+    "answerDistinction": [
+      "Other factors include underlying disease, immune status, exposure and vaccination; assess symptoms separately.",
+      "تشمل العوامل الأخرى المرض الأساسي والمناعة والتعرض والتطعيم؛ ويجب تقييم الأعراض بصورة منفصلة."
+    ]
+  },
+  {
+    "id": "nf-3091",
+    "number": 3091,
+    "title": "Question 3091",
+    "topic": "pediatric",
+    "question": [
+      "Two days after cleft palate repair, a child returns for evaluation. The child has active oral bleeding, noisy breathing and apparent pain. Which action is the priority?",
+      [
+        "Complete a routine pain score before evaluating breathing",
+        "Offer a solid snack",
+        "Assess and support the airway and obtain urgent surgical assistance",
+        "Schedule follow-up for next week"
+      ],
+      2,
+      "Bleeding with abnormal breathing requires urgent airway and surgical assessment."
+    ],
+    "keyIdea": "After cleft repair, airway and bleeding concerns take priority over routine comfort care.",
+    "keyIdeaAr": "بعد إصلاح الحنك المشقوق تتقدم مشكلات مجرى الهواء والنزف على إجراءات الراحة الروتينية.",
+    "rationales": [
+      "Pain assessment is important but airway compromise is more urgent.",
+      "Feeding is unsafe during suspected airway compromise.",
+      "Bleeding with abnormal breathing requires urgent airway and surgical assessment.",
+      "Delay could be dangerous."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1675 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Nationwide Children's: Cleft palate postoperative care",
+        "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-palate-repair-instructions-after-surgery"
+      }
+    ],
+    "reference": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-palate-repair-instructions-after-surgery",
+    "answerDistinction": [
+      "When the airway is stable and there is no significant bleeding, assess pain, hydration, intake and healing.",
+      "عندما يكون مجرى الهواء مستقراً ولا يوجد نزف مهم، يُقيّم الألم والترطيب والمدخول والالتئام."
+    ]
+  },
+  {
+    "id": "nf-3092",
+    "number": 3092,
+    "title": "Question 3092",
+    "topic": "pediatric",
+    "question": [
+      "A 4-month-old has a respiratory rate of 75/min while crying. After calming, the infant still breathes rapidly with chest retractions. What should the nurse do next?",
+      [
+        "Provide a pillow for inclined unattended sleep",
+        "Assume crying explains all findings",
+        "Delay evaluation until the next feeding",
+        "Assess oxygenation and breathing promptly and escalate for pediatric evaluation"
+      ],
+      3,
+      "Persistent increased work of breathing warrants urgent assessment."
+    ],
+    "keyIdea": "Respiratory rate is best assessed when calm if feasible; persistent tachypnea or increased work of breathing is concerning.",
+    "keyIdeaAr": "يُفضل قياس معدل التنفس عند هدوء الطفل إن أمكن؛ ويثير استمرار تسرع التنفس أو زيادة جهده القلق.",
+    "rationales": [
+      "Inclined unattended sleep is unsafe.",
+      "Persistent tachypnea and retractions require evaluation.",
+      "Delay risks deterioration.",
+      "Persistent increased work of breathing warrants urgent assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1696 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG143: Fever in under fives",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
+    "answerDistinction": [
+      "Transient crying-related tachypnea may settle, but hypoxemia, retractions, poor feeding or altered responsiveness require prompt assessment.",
+      "قد يزول تسرع التنفس العابر المرتبط بالبكاء، لكن نقص الأكسجة أو الانكماشات الصدرية أو ضعف الرضاعة أو تغير الاستجابة يستلزم التقييم السريع."
+    ]
+  },
+  {
+    "id": "nf-3093",
+    "number": 3093,
+    "title": "Question 3093",
+    "topic": "pediatric",
+    "question": [
+      "A child with a major burn has leukocytosis shortly after the injury. Which interpretation is most appropriate?",
+      [
+        "The white blood cell count alone proves sepsis",
+        "Major burns may trigger a systemic inflammatory response; assess for infection using the full clinical picture",
+        "The child cannot develop infection",
+        "Antibiotic therapy must always be started solely because of leukocytosis"
+      ],
+      1,
+      "Thermal injury can produce inflammation and laboratory changes without proving infection."
+    ],
+    "keyIdea": "Major thermal injury can trigger inflammation; white blood cell abnormalities must be interpreted with clinical findings and trends.",
+    "keyIdeaAr": "قد تؤدي الإصابة الحرارية الكبيرة إلى التهاب جهازي؛ ويجب تفسير اضطراب الكريات البيضاء مع العلامات السريرية وتغيراتها.",
+    "rationales": [
+      "Leukocytosis is nonspecific.",
+      "Thermal injury can produce inflammation and laboratory changes without proving infection.",
+      "Burn patients can develop infection.",
+      "A single laboratory result does not establish an antibiotic indication."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1700 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Pediatric thermal injury inflammatory response study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29907215/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/29907215/",
+    "answerDistinction": [
+      "New organ dysfunction, concerning wound changes or deterioration should prompt evaluation for infection and sepsis.",
+      "يستدعي خلل الأعضاء الجديد أو تغيرات الجرح المقلقة أو التدهور تقييماً للعدوى والإنتان."
+    ]
+  },
+  {
+    "id": "nf-3094",
+    "number": 3094,
+    "title": "Question 3094",
+    "topic": "pediatric",
+    "question": [
+      "A postoperative infant has a closed, clean myelomeningocele incision. The nurse is preparing a scheduled dressing change. Which approach is appropriate?",
+      [
+        "Use the neurosurgical team's prescribed dressing and aseptic non-touch technique",
+        "Apply the same moist dressing used for every unrepaired open neural tube defect",
+        "Leave all wounds permanently uncovered regardless of orders",
+        "Scrub the incision vigorously"
+      ],
+      0,
+      "Closed postoperative wounds require procedure-specific care and aseptic dressing technique."
+    ],
+    "keyIdea": "A closed surgical incision is managed according to the operative team's plan; avoid extrapolating care of an exposed defect to the repaired wound.",
+    "keyIdeaAr": "يُعتنى بالشق الجراحي المغلق وفق خطة الفريق الجراحي؛ ولا تُعمم العناية بالعيب المكشوف على الجرح بعد الإصلاح.",
+    "rationales": [
+      "Closed postoperative wounds require procedure-specific care and aseptic dressing technique.",
+      "An unrepaired open defect has different protection requirements.",
+      "Dressing needs vary by wound and orders.",
+      "Vigorous scrubbing may damage healing tissue."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1703 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG125: Surgical site infections",
+        "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+    "answerDistinction": [
+      "An unrepaired open myelomeningocele requires specialized protection of exposed neural tissue before surgery.",
+      "يتطلب القيلة النخاعية السحائية المفتوحة غير المصلحة حماية تخصصية للأنسجة العصبية المكشوفة قبل الجراحة."
+    ]
+  },
+  {
+    "id": "nf-3095",
+    "number": 3095,
+    "title": "Question 3095",
+    "topic": "medical",
+    "question": [
+      "An adult with acute hypoventilation has pH 7.25, PaCO₂ 60 mmHg and bicarbonate 25 mmol/L. Which additional finding is consistent with acute respiratory acidosis?",
+      [
+        "Tetany from primary respiratory alkalosis",
+        "Painless jaundice as the defining manifestation",
+        "Headache and increasing drowsiness",
+        "A guaranteed normal level of consciousness"
+      ],
+      2,
+      "Acute hypercapnia can produce headache, confusion and drowsiness."
+    ],
+    "keyIdea": "Acute carbon dioxide retention can affect consciousness; assess ventilation and the underlying cause.",
+    "keyIdeaAr": "قد يؤثر احتباس ثاني أكسيد الكربون الحاد في الوعي؛ ويجب تقييم التهوية والسبب الأساسي.",
+    "rationales": [
+      "The gas pattern indicates respiratory acidosis, not alkalosis.",
+      "Jaundice is not a defining effect of CO₂ retention.",
+      "Acute hypercapnia can produce headache, confusion and drowsiness.",
+      "Mental status can deteriorate."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1706 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Respiratory acidosis",
+        "url": "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-acidosis?autoredirectid=37403&query=hypercapnia"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-acidosis?autoredirectid=37403&query=hypercapnia",
+    "answerDistinction": [
+      "Chronically elevated PaCO₂ may be partly compensated by renal bicarbonate retention; a falling pH or altered consciousness signals possible acute deterioration.",
+      "قد يُعوض ارتفاع PaCO₂ المزمن جزئياً باحتفاظ الكلى بالبيكربونات؛ ويشير انخفاض الأس الهيدروجيني أو تغير الوعي إلى احتمال تدهور حاد."
+    ]
+  },
+  {
+    "id": "nf-3096",
+    "number": 3096,
+    "title": "Question 3096",
+    "topic": "medical",
+    "question": [
+      "A patient with recurrent cystitis reports frequent use of scented bubble baths and genital deodorant. Which advice is reasonable?",
+      [
+        "Use stronger antiseptics internally",
+        "Avoid irritant scented products and consider showers instead of bubble baths while pursuing appropriate recurrent-UTI evaluation",
+        "Stop all water intake",
+        "Rely on bathing changes alone to treat active infection"
+      ],
+      1,
+      "Avoiding irritants is reasonable hygiene advice, not a substitute for clinical care."
+    ],
+    "keyIdea": "Avoid genital irritants; evidence for bathing changes alone preventing recurrent bacterial UTI is limited.",
+    "keyIdeaAr": "يُنصح بتجنب مهيجات المنطقة التناسلية؛ والأدلة على أن تغيير طريقة الاستحمام وحده يمنع عدوى البول البكتيرية المتكررة محدودة.",
+    "rationales": [
+      "Internal antiseptics may irritate tissues.",
+      "Avoiding irritants is reasonable hygiene advice, not a substitute for clinical care.",
+      "Fluid restriction is not a routine UTI prevention strategy.",
+      "Active infections require appropriate evaluation and treatment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1711 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Mersey Care NHS: UTI guide",
+        "url": "https://www.merseycare.nhs.uk/patient-leaflets/urinary-tract-infections-uti-guide"
+      }
+    ],
+    "reference": "https://www.merseycare.nhs.uk/patient-leaflets/urinary-tract-infections-uti-guide",
+    "answerDistinction": [
+      "Recurrent symptoms need assessment for contributing factors and individualized prevention; fever or flank pain raises concern for upper tract infection.",
+      "تتطلب الأعراض المتكررة تقييماً للعوامل المساهمة ووقاية فردية؛ وتثير الحمى أو ألم الخاصرة احتمال عدوى المسالك العلوية."
+    ]
+  },
+  {
+    "id": "nf-3097",
+    "number": 3097,
+    "title": "Question 3097",
+    "topic": "pediatric",
+    "question": [
+      "A child with acute glomerulonephritis, edema and a prescribed daily fluid limit is cared for by a nurse and nursing assistant. Which delegated action supports the plan?",
+      [
+        "Ask the assistant to independently change the fluid prescription",
+        "Offer unlimited fluids between observations",
+        "Remove access to all drinking water regardless of the care plan",
+        "Measure and record all permitted intake and report when the assigned allowance is approaching"
+      ],
+      3,
+      "Accurate intake records support adherence and nurse reassessment."
+    ],
+    "keyIdea": "Delegation of fluid monitoring must follow the prescribed allowance, staff competence and nursing supervision.",
+    "keyIdeaAr": "يجب أن يتبع تفويض مراقبة السوائل الكمية المقررة وكفاءة الموظف وإشراف الممرض.",
+    "rationales": [
+      "Prescribing and reassessing the restriction are not delegated decisions.",
+      "Unrecorded fluid may worsen overload.",
+      "The child still requires access to the prescribed allowance.",
+      "Accurate intake records support adherence and nurse reassessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1714 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Post-streptococcal glomerulonephritis",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Post-streptococcal_glomerulonephritis_%28PSGN%29/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/Post-streptococcal_glomerulonephritis_%28PSGN%29/",
+    "answerDistinction": [
+      "Without an ordered restriction, do not impose one solely because glomerulonephritis is present.",
+      "عند عدم وجود تقييد مقرر فلا يُفرض لمجرد تشخيص التهاب كبيبات الكلى."
+    ]
+  },
+  {
+    "id": "nf-3098",
+    "number": 3098,
+    "title": "Question 3098",
+    "topic": "medical",
+    "question": [
+      "A patient is discharged after improvement from acute pyelonephritis. Which instruction is appropriate when no fluid restriction is prescribed?",
+      [
+        "Maintain adequate hydration, complete prescribed treatment and seek care for recurrent fever or flank pain",
+        "Stop antibiotics immediately once symptoms improve",
+        "Avoid urination for long periods",
+        "Force a fixed large water volume even if a restriction is later prescribed"
+      ],
+      0,
+      "Adequate fluids and adherence are appropriate, with advice about recurrence."
+    ],
+    "keyIdea": "Discharge teaching combines treatment adherence, appropriate hydration and recognition of recurrent infection.",
+    "keyIdeaAr": "يجمع التثقيف عند الخروج بين الالتزام بالعلاج والترطيب المناسب والتعرف على تكرر العدوى.",
+    "rationales": [
+      "Adequate fluids and adherence are appropriate, with advice about recurrence.",
+      "Stopping early without advice risks treatment failure.",
+      "Prolonged urine holding is not a helpful routine measure.",
+      "Fluid advice must account for medical restrictions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1718 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Kidney infection",
+        "url": "https://www.nhs.uk/conditions/kidney-infection/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/kidney-infection/",
+    "answerDistinction": [
+      "Patients with renal or cardiac fluid restrictions need individualized hydration advice; severe or worsening symptoms require reassessment.",
+      "يحتاج مرضى تقييد السوائل الكلوي أو القلبي إلى نصائح فردية بشأن الترطيب، وتستلزم الأعراض الشديدة أو المتفاقمة إعادة التقييم."
+    ]
+  },
+  {
+    "id": "nf-3099",
+    "number": 3099,
+    "title": "Question 3099",
+    "topic": "medical",
+    "question": [
+      "Several months after kidney transplantation, a patient reports fever, new edema and reduced urine output. What is the safest nursing response?",
+      [
+        "Diagnose rejection without further testing",
+        "Reassure the patient that all symptoms are expected",
+        "Contact the transplant team urgently for evaluation of rejection, infection and other complications",
+        "Tell the patient to stop immunosuppressants immediately"
+      ],
+      2,
+      "Transplant complications may require urgent testing and treatment."
+    ],
+    "keyIdea": "New fever or reduced graft function after transplantation requires urgent assessment; rejection and infection may overlap.",
+    "keyIdeaAr": "تتطلب الحمى الجديدة أو تراجع وظيفة الطعم بعد الزراعة تقييماً عاجلاً؛ وقد تتشابه مظاهر الرفض والعدوى.",
+    "rationales": [
+      "Symptoms are not specific to rejection.",
+      "These symptoms warrant evaluation.",
+      "Transplant complications may require urgent testing and treatment.",
+      "Stopping immunosuppression without direction can be harmful."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1721 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHSBT: Warning signs after kidney transplant",
+        "url": "https://www.nhsbt.nhs.uk/organ-transplantation/kidney/living-with-a-kidney-transplant/warning-signs-after-a-kidney-transplant/"
+      }
+    ],
+    "reference": "https://www.nhsbt.nhs.uk/organ-transplantation/kidney/living-with-a-kidney-transplant/warning-signs-after-a-kidney-transplant/",
+    "answerDistinction": [
+      "Rejection can be asymptomatic and detected on blood tests; fever can indicate infection despite immunosuppression.",
+      "قد يكون الرفض دون أعراض ويُكتشف بفحوص الدم؛ وقد تشير الحمى إلى العدوى رغم تثبيط المناعة."
+    ]
+  },
+  {
+    "id": "nf-3100",
+    "number": 3100,
+    "title": "Question 3100",
+    "topic": "medical",
+    "question": [
+      "A patient with dysuria and urinary frequency is waiting for an ordered urine test tomorrow. Which interim instruction is appropriate if there is no fluid restriction?",
+      [
+        "Avoid drinking so the infection resolves",
+        "Drink adequate fluids, follow the treatment plan and seek earlier assessment if symptoms worsen or red flags appear",
+        "Delay all indicated treatment until the sample is collected regardless of severity",
+        "Use leftover antibiotics from another person"
+      ],
+      1,
+      "Adequate hydration is supportive, and worsening symptoms warrant reassessment."
+    ],
+    "keyIdea": "Hydration can support symptom management but does not replace appropriate UTI assessment and treatment.",
+    "keyIdeaAr": "قد يساعد الترطيب في تدبير الأعراض لكنه لا يحل محل التقييم والعلاج المناسبين لعدوى البول.",
+    "rationales": [
+      "Dehydration is not a treatment.",
+      "Adequate hydration is supportive, and worsening symptoms warrant reassessment.",
+      "The timing of sampling and treatment depends on clinical urgency.",
+      "Unprescribed antibiotics are unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1726 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Urinary tract infections",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/?src=conditionswidget"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/?src=conditionswidget",
+    "answerDistinction": [
+      "Fever, flank pain, systemic illness or pregnancy may change urgency; fluid restrictions also change hydration advice.",
+      "قد تغير الحمى أو ألم الخاصرة أو المرض الجهازي أو الحمل درجة الاستعجال؛ كما يغير تقييد السوائل نصائح الترطيب."
+    ]
+  },
+  {
+    "id": "nf-3101",
+    "number": 3101,
+    "title": "Question 3101",
+    "topic": "cardiac",
+    "question": [
+      "A patient with fluid overload receives prescribed loop diuretic therapy. Which trend, together with stable vital signs and improving congestion, best supports effective net fluid removal?",
+      [
+        "Increasing weight each morning",
+        "Increasing edema despite treatment",
+        "A single urine void without other assessment",
+        "A decrease in serial daily weights measured under comparable conditions"
+      ],
+      3,
+      "Comparable serial weights help assess changes in body fluid."
+    ],
+    "keyIdea": "Daily weight trends help track fluid removal; assess symptoms, intake/output, renal function and electrolytes alongside weight.",
+    "keyIdeaAr": "تساعد تغيرات الوزن اليومي في متابعة إزالة السوائل؛ وتُقيّم الأعراض والمدخول والإخراج ووظائف الكلى والشوارد مع الوزن.",
+    "rationales": [
+      "Weight gain may indicate persistent fluid retention.",
+      "Increasing edema is inconsistent with improving congestion.",
+      "One void cannot establish net fluid balance.",
+      "Comparable serial weights help assess changes in body fluid."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1728 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CUH: Monitoring heart failure symptoms",
+        "url": "https://www.cuh.nhs.uk/patient-information/monitoring-and-management-of-heart-failure-symptoms/"
+      }
+    ],
+    "reference": "https://www.cuh.nhs.uk/patient-information/monitoring-and-management-of-heart-failure-symptoms/",
+    "answerDistinction": [
+      "Excessive weight loss with hypotension or worsening renal function may indicate overdiuresis rather than a successful target.",
+      "قد يشير فقدان الوزن المفرط مع انخفاض الضغط أو تدهور وظائف الكلى إلى إفراط في الإدرار وليس بلوغ هدف علاجي مناسب."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
