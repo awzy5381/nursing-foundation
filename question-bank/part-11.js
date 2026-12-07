@@ -44657,6 +44657,1116 @@ const items=[
       "Excessive sedation, hypoventilation or clinical deterioration requires urgent assessment and the appropriate emergency response, not additional morphine. In a stable patient, further titration may be appropriate under an explicit protocol or order.",
       "يستلزم النعاس المفرط أو نقص التهوية أو التدهور السريري تقييماً عاجلاً والاستجابة الطارئة المناسبة وليس جرعة مورفين إضافية. أما المريض المستقر فقد يناسبه تعديل الجرعة ضمن بروتوكول أو أمر صريح."
     ]
+  },
+  {
+    "id": "nf-3251",
+    "number": 3251,
+    "title": "Question 3251",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient will be 38 years old at delivery. Which statement should guide risk assessment?",
+      [
+        "Advancing maternal age is a risk factor; assess other maternal and fetal findings before ranking overall risk.",
+        "Age alone determines the mode of delivery",
+        "Prior pregnancies eliminate all risk",
+        "Occupation determines obstetric risk"
+      ],
+      0,
+      "Age 35 or older at delivery is associated with increased adverse outcome risk, but management depends on the individual clinical picture."
+    ],
+    "keyIdea": "Age 35 or older at delivery is associated with increased adverse outcome risk, but management depends on the individual clinical picture.",
+    "keyIdeaAr": "يرتبط العمر 35 سنة فأكثر عند الولادة بزيادة احتمال بعض المضاعفات، لكن التقييم يعتمد على الحالة الفردية.",
+    "rationales": [
+      "Age 35 or older at delivery is associated with increased adverse outcome risk, but management depends on the individual clinical picture.",
+      "Age alone does not mandate cesarean delivery.",
+      "Prior pregnancy does not exclude complications.",
+      "Job title is not a sufficient risk assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 873 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ACOG/SMFM pregnancy at age 35 or older",
+        "url": "https://publications.smfm.org/publications/447-acog-smfm-obstetric-care-consensus-11-pregnancy-at/"
+      }
+    ],
+    "reference": "https://publications.smfm.org/publications/447-acog-smfm-obstetric-care-consensus-11-pregnancy-at/",
+    "answerDistinction": [
+      "Acute bleeding, severe hypertension or fetal compromise may outrank an age-related risk factor; evaluate current acuity.",
+      "قد تكون الأولوية للنزف الحاد أو ارتفاع الضغط الشديد أو تدهور الجنين بدلاً من عامل العمر؛ قيّم الحالة الحالية."
+    ]
+  },
+  {
+    "id": "nf-3252",
+    "number": 3252,
+    "title": "Question 3252",
+    "topic": "maternity",
+    "question": [
+      "A 17-year-old attends her first antenatal appointment. Which nursing approach is appropriate?",
+      [
+        "Classify all adolescents as identical in risk",
+        "Assess age-related pregnancy risks and individual medical and social needs without stereotyping.",
+        "Use marital or employment status as the sole risk factor",
+        "Assume age excludes pregnancy complications"
+      ],
+      1,
+      "Adolescent pregnancy is associated with increased risks in population data; individual circumstances guide care."
+    ],
+    "keyIdea": "Adolescent pregnancy is associated with increased risks in population data; individual circumstances guide care.",
+    "keyIdeaAr": "يرتبط حمل المراهقات بزيادة بعض المخاطر على مستوى السكان، لكن الرعاية تعتمد على ظروف كل مريضة.",
+    "rationales": [
+      "Risk varies between individuals.",
+      "Adolescent pregnancy is associated with increased risks in population data; individual circumstances guide care.",
+      "Social circumstances may affect care but cannot determine clinical risk alone.",
+      "Complications can occur at any maternal age."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 934 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO adolescent pregnancy",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy",
+    "answerDistinction": [
+      "Previous pregnancy loss requires review of its cause and gestational age; current obstetric complications may change priority.",
+      "يستلزم فقد الحمل السابق مراجعة السبب وعمر الحمل؛ وقد تغير المضاعفات الحالية الأولوية."
+    ]
+  },
+  {
+    "id": "nf-3253",
+    "number": 3253,
+    "title": "Question 3253",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient asks whether hypertensive disorders are an important pregnancy complication. Which response is most accurate?",
+      [
+        "They occur only during labor",
+        "They are always caused by gestational diabetes",
+        "They are important causes of maternal and fetal morbidity, and frequency depends on the disorder and population.",
+        "They occur in exactly the same proportion in every country"
+      ],
+      2,
+      "Hypertensive disorders include several diagnoses and have clinically important maternal and fetal consequences; a single universal prevalence is inappropriate."
+    ],
+    "keyIdea": "Hypertensive disorders include several diagnoses and have clinically important maternal and fetal consequences; a single universal prevalence is inappropriate.",
+    "keyIdeaAr": "تشمل اضطرابات ارتفاع الضغط عدة تشخيصات ولها آثار مهمة على الأم والجنين؛ ولا توجد نسبة انتشار واحدة تنطبق على الجميع.",
+    "rationales": [
+      "Hypertension may precede pregnancy or develop antenatally or postpartum.",
+      "Diabetes can increase risk but is not the universal cause.",
+      "Hypertensive disorders include several diagnoses and have clinically important maternal and fetal consequences; a single universal prevalence is inappropriate.",
+      "Prevalence varies by population, definition and data source."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 899 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG133 hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+    "answerDistinction": [
+      "If asked for a numerical prevalence, use a specified study, population and diagnostic category. Preeclampsia is not synonymous with all hypertension in pregnancy.",
+      "عند السؤال عن نسبة رقمية استخدم دراسة وفئة سكانية وتشخيصاً محدداً. لا تسمم الحمل مرادف لجميع اضطرابات الضغط في الحمل."
+    ]
+  },
+  {
+    "id": "nf-3254",
+    "number": 3254,
+    "title": "Question 3254",
+    "topic": "maternity",
+    "question": [
+      "Which is a recognized major contributor to stillbirth in global public-health guidance?",
+      [
+        "Routine antenatal appointments",
+        "Normal fetal movement",
+        "Maternal eye color",
+        "Maternal hypertension and other pregnancy complications"
+      ],
+      3,
+      "WHO identifies pregnancy and childbirth complications, maternal hypertension, infection, diabetes and fetal growth restriction among major contributors to stillbirth."
+    ],
+    "keyIdea": "WHO identifies pregnancy and childbirth complications, maternal hypertension, infection, diabetes and fetal growth restriction among major contributors to stillbirth.",
+    "keyIdeaAr": "تعد مضاعفات الحمل والولادة وارتفاع الضغط والعدوى والسكري وتقييد نمو الجنين من العوامل المهمة المرتبطة بولادة جنين ميت.",
+    "rationales": [
+      "Routine care helps identify risks rather than causing stillbirth.",
+      "Normal movements are not a cause.",
+      "Eye color is not an established cause.",
+      "WHO identifies pregnancy and childbirth complications, maternal hypertension, infection, diabetes and fetal growth restriction among major contributors to stillbirth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 920 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO stillbirth",
+        "url": "https://www.who.int/health-topics/stillbirth"
+      }
+    ],
+    "reference": "https://www.who.int/health-topics/stillbirth",
+    "answerDistinction": [
+      "The leading cause varies by setting and classification. Trauma can cause fetal death in a specific case but is not a universal leading cause.",
+      "يختلف السبب الأشيع حسب البيئة والتصنيف. قد تسبب الإصابة الرضحية وفاة الجنين في حالة معينة لكنها ليست السبب الأشيع دائماً."
+    ]
+  },
+  {
+    "id": "nf-3255",
+    "number": 3255,
+    "title": "Question 3255",
+    "topic": "maternity",
+    "question": [
+      "At 34 weeks, a patient with antepartum bleeding has a documented obstetric decision for cesarean birth. Which nursing preparation is most important?",
+      [
+        "Coordinate urgent maternal and fetal assessment, surgical readiness and blood-transfusion arrangements according to the team plan.",
+        "Delay preparation until routine clinic review",
+        "Perform an unrequested digital vaginal examination to determine placental position",
+        "Assume bleeding will stop without monitoring"
+      ],
+      0,
+      "Antepartum hemorrhage increases operative blood-loss risk; preparation must reflect urgency and the possibility of transfusion."
+    ],
+    "keyIdea": "Antepartum hemorrhage increases operative blood-loss risk; preparation must reflect urgency and the possibility of transfusion.",
+    "keyIdeaAr": "يزيد نزف ما قبل الولادة خطر فقد الدم أثناء الجراحة؛ ويجب أن تتناسب التجهيزات مع الإلحاح واحتمال نقل الدم.",
+    "rationales": [
+      "Antepartum hemorrhage increases operative blood-loss risk; preparation must reflect urgency and the possibility of transfusion.",
+      "Delay may be unsafe.",
+      "Digital examination can be hazardous when placenta previa has not been excluded.",
+      "Bleeding and maternal and fetal status need reassessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1003 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG192 caesarean birth",
+        "url": "https://www.nice.org.uk/guidance/ng192/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng192/chapter/Recommendations",
+    "answerDistinction": [
+      "In an unstable patient, activate the emergency hemorrhage pathway. Not every episode of antenatal bleeding requires cesarean; the obstetric indication is essential.",
+      "عند عدم الاستقرار فعّل مسار النزف الطارئ. لا تستلزم كل حالة نزف قبل الولادة قيصرية؛ فالاستطباب التوليدي ضروري."
+    ]
+  },
+  {
+    "id": "nf-3256",
+    "number": 3256,
+    "title": "Question 3256",
+    "topic": "maternity",
+    "question": [
+      "A patient reports recurring mild bloating and mood symptoms before menstruation that improve after the period starts. Which initial self-care advice is reasonable?",
+      [
+        "Eliminate all dietary sodium permanently",
+        "Track symptoms and try balanced meals, regular exercise and reduced caffeine if it worsens symptoms.",
+        "Ignore symptoms that substantially affect daily life",
+        "Start prescription hormone therapy without assessment"
+      ],
+      1,
+      "Lifestyle adjustments and symptom tracking can help with premenstrual symptoms; advice should be individualized."
+    ],
+    "keyIdea": "Lifestyle adjustments and symptom tracking can help with premenstrual symptoms; advice should be individualized.",
+    "keyIdeaAr": "قد تساعد التعديلات الحياتية وتسجيل الأعراض في تخفيف أعراض ما قبل الحيض، مع تخصيص النصائح لكل مريضة.",
+    "rationales": [
+      "Complete sodium elimination is not appropriate.",
+      "Lifestyle adjustments and symptom tracking can help with premenstrual symptoms; advice should be individualized.",
+      "Severe or disruptive symptoms warrant assessment.",
+      "Prescription therapy requires evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1025 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi MOH premenstrual syndrome",
+        "url": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/wh/pages/037.aspx"
+      }
+    ],
+    "reference": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/wh/pages/037.aspx",
+    "answerDistinction": [
+      "Persistent symptoms outside the premenstrual interval, severe mood symptoms or heavy bleeding require further assessment; dietary changes are not a universal cure.",
+      "تستلزم الأعراض المستمرة خارج الفترة السابقة للحيض أو الأعراض النفسية الشديدة أو النزف الغزير تقييماً إضافياً؛ والتغييرات الغذائية ليست علاجاً شاملاً."
+    ]
+  },
+  {
+    "id": "nf-3257",
+    "number": 3257,
+    "title": "Question 3257",
+    "topic": "maternity",
+    "question": [
+      "A multiparous patient was 7 cm dilated at the last examination and now reports sudden strong rectal pressure and an urge to push. What should the nurse do first?",
+      [
+        "Encourage immediate forceful pushing without assessment",
+        "Leave the patient alone until the next scheduled examination",
+        "Stay with the patient, assess for imminent birth and maternal/fetal wellbeing, summon assistance and arrange a consented examination if indicated.",
+        "Assume the urge means constipation"
+      ],
+      2,
+      "Sudden pressure may indicate rapid descent or progression; assess urgently and obtain appropriate assistance."
+    ],
+    "keyIdea": "Sudden pressure may indicate rapid descent or progression; assess urgently and obtain appropriate assistance.",
+    "keyIdeaAr": "قد يدل الضغط المفاجئ على نزول الجنين أو تقدم سريع للمخاض؛ قيّم الحالة عاجلاً واطلب المساعدة المناسبة.",
+    "rationales": [
+      "Full dilation and clinical circumstances should be assessed.",
+      "Imminent birth requires prompt attention.",
+      "Sudden pressure may indicate rapid descent or progression; assess urgently and obtain appropriate assistance.",
+      "Rectal pressure during labor may reflect fetal descent."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1038 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/recommendations",
+    "answerDistinction": [
+      "Visible crowning requires immediate birth readiness; an examination should not delay urgent assistance. Bleeding or suspected placenta previa changes examination safety.",
+      "يستلزم ظهور رأس الجنين الاستعداد الفوري للولادة؛ ولا ينبغي أن يؤخر الفحص طلب المساعدة العاجلة. يغير النزف أو الاشتباه بالمشيمة المنزاحة سلامة الفحص."
+    ]
+  },
+  {
+    "id": "nf-3258",
+    "number": 3258,
+    "title": "Question 3258",
+    "topic": "maternity",
+    "question": [
+      "A pregnant patient reports mild bilateral breast tenderness without redness, fever or a new lump. Which comfort advice is reasonable?",
+      [
+        "Massage any painful lump forcefully",
+        "Apply very hot water to numb the skin",
+        "Assume all breast symptoms in pregnancy are harmless",
+        "Wear a well-fitting supportive bra and use a comfortable cool or warm compress as tolerated."
+      ],
+      3,
+      "Hormonal breast tenderness is common and supportive measures can help; new concerning findings still need assessment."
+    ],
+    "keyIdea": "Hormonal breast tenderness is common and supportive measures can help; new concerning findings still need assessment.",
+    "keyIdeaAr": "ألم الثدي المرتبط بالهرمونات شائع وقد تساعد وسائل الدعم والراحة؛ لكن العلامات المقلقة الجديدة تحتاج تقييماً.",
+    "rationales": [
+      "Forceful massage may injure tissue.",
+      "Excessive heat can burn the skin.",
+      "Pregnancy does not exclude infection or other breast pathology.",
+      "Hormonal breast tenderness is common and supportive measures can help; new concerning findings still need assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1056 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS breast pain",
+        "url": "https://www.nhs.uk/symptoms/breast-pain/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/symptoms/breast-pain/",
+    "answerDistinction": [
+      "Fever, localized redness, a new mass or persistent focal pain warrants assessment rather than routine reassurance.",
+      "تستلزم الحمى أو الاحمرار الموضعي أو كتلة جديدة أو الألم الموضعي المستمر تقييماً بدلاً من الطمأنة فقط."
+    ]
+  },
+  {
+    "id": "nf-3259",
+    "number": 3259,
+    "title": "Question 3259",
+    "topic": "maternity",
+    "question": [
+      "A patient with HELLP syndrome has a markedly falling platelet count. Which medication-safety concern should the nurse raise before administering a newly prescribed drug?",
+      [
+        "Potential bleeding effects and the appropriateness of the drug and route in the current clinical context.",
+        "All prescribed medications must be stopped without review",
+        "A low platelet count never affects drug safety",
+        "Any intramuscular injection is automatically safer than other routes"
+      ],
+      0,
+      "Thrombocytopenia and possible coagulation abnormalities increase bleeding concerns; medication and procedure choices require individualized review."
+    ],
+    "keyIdea": "Thrombocytopenia and possible coagulation abnormalities increase bleeding concerns; medication and procedure choices require individualized review.",
+    "keyIdeaAr": "يزيد نقص الصفيحات واضطراب التخثر المحتمل مخاطر النزف؛ وتتطلب الأدوية والإجراءات مراجعة فردية.",
+    "rationales": [
+      "Thrombocytopenia and possible coagulation abnormalities increase bleeding concerns; medication and procedure choices require individualized review.",
+      "Essential treatments may be urgently needed.",
+      "Platelet count is relevant to bleeding risk.",
+      "Intramuscular administration can cause hematoma."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1058 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG133 hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+    "answerDistinction": [
+      "Magnesium sulfate and urgent antihypertensive treatment may be indicated despite HELLP; do not withhold necessary therapy based on a blanket prohibition.",
+      "قد يستطب كبريتات المغنيسيوم وعلاج الضغط العاجل رغم متلازمة HELLP؛ لا تحجب العلاج اللازم بناء على منع عام."
+    ]
+  },
+  {
+    "id": "nf-3260",
+    "number": 3260,
+    "title": "Question 3260",
+    "topic": "maternity",
+    "question": [
+      "A healthy breastfeeding mother asks whether she must drink exactly 800 mL more fluid every day. Which advice is appropriate?",
+      [
+        "Force a fixed extra volume regardless of symptoms",
+        "Drink adequate fluids regularly, keep water available during feeds and adjust intake to thirst and clinical needs.",
+        "Avoid water during breastfeeding",
+        "Drink only sweetened beverages"
+      ],
+      1,
+      "Fluid needs vary with climate, activity, diet and health; a fixed additional volume is not an individualized prescription."
+    ],
+    "keyIdea": "Fluid needs vary with climate, activity, diet and health; a fixed additional volume is not an individualized prescription.",
+    "keyIdeaAr": "تختلف احتياجات السوائل حسب المناخ والنشاط والغذاء والحالة الصحية؛ ولا تعد كمية إضافية ثابتة وصفة فردية.",
+    "rationales": [
+      "Fixed intake may not suit everyone.",
+      "Fluid needs vary with climate, activity, diet and health; a fixed additional volume is not an individualized prescription.",
+      "Adequate hydration is important.",
+      "Water is an appropriate choice."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1067 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS breastfeeding and diet",
+        "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-and-lifestyle/diet/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-and-lifestyle/diet/",
+    "answerDistinction": [
+      "Patients with kidney or heart disease may require a prescribed fluid plan; follow that plan rather than generic breastfeeding advice.",
+      "قد تحتاج المصابات بأمراض الكلى أو القلب إلى خطة سوائل محددة؛ اتبع تلك الخطة بدلاً من النصائح العامة."
+    ]
+  },
+  {
+    "id": "nf-3261",
+    "number": 3261,
+    "title": "Question 3261",
+    "topic": "maternity",
+    "question": [
+      "A postmenopausal patient has vaginal dryness and recurrent urinary infections. Which physiological change can contribute?",
+      [
+        "Increased fetal hCG",
+        "Increased placental progesterone",
+        "Reduced estrogen and associated changes in vaginal and urinary tract tissues",
+        "A universal increase in bladder capacity"
+      ],
+      2,
+      "Reduced estrogen after menopause can contribute to genitourinary tissue changes and recurrent UTI susceptibility."
+    ],
+    "keyIdea": "Reduced estrogen after menopause can contribute to genitourinary tissue changes and recurrent UTI susceptibility.",
+    "keyIdeaAr": "قد يسهم نقص الإستروجين بعد انقطاع الطمث في تغير أنسجة الجهاز البولي التناسلي وزيادة قابلية تكرار العدوى.",
+    "rationales": [
+      "hCG is associated with pregnancy.",
+      "The placenta is not present after menopause.",
+      "Reduced estrogen after menopause can contribute to genitourinary tissue changes and recurrent UTI susceptibility.",
+      "Bladder capacity does not universally increase."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1079 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG112 recurrent UTI",
+        "url": "https://www.nice.org.uk/guidance/ng112/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng112/chapter/recommendations",
+    "answerDistinction": [
+      "Urinary symptoms require appropriate evaluation; vaginal estrogen may be discussed for recurrent UTI according to guidance and individual history.",
+      "تحتاج الأعراض البولية إلى تقييم مناسب؛ ويمكن مناقشة الإستروجين المهبلي وفق الإرشادات والتاريخ الفردي."
+    ]
+  },
+  {
+    "id": "nf-3262",
+    "number": 3262,
+    "title": "Question 3262",
+    "topic": "maternity",
+    "question": [
+      "A patient in labor has confirmed HELLP syndrome and severe right upper quadrant pain. Which assessment approach is most appropriate?",
+      [
+        "Perform forceful repeated abdominal palpation to reproduce pain",
+        "Declare every external abdominal assessment contraindicated in all HELLP cases",
+        "Delay evaluation until the patient gives birth",
+        "Escalate urgently, assess maternal and fetal wellbeing and avoid unnecessary painful abdominal manipulation while following the obstetric plan."
+      ],
+      3,
+      "HELLP with severe abdominal pain requires urgent assessment; avoid unnecessary manipulation and individualize examinations."
+    ],
+    "keyIdea": "HELLP with severe abdominal pain requires urgent assessment; avoid unnecessary manipulation and individualize examinations.",
+    "keyIdeaAr": "تستلزم متلازمة HELLP المصحوبة بألم بطني شديد تقييماً عاجلاً؛ تجنب الضغط غير الضروري وخصص الفحوص للحالة.",
+    "rationales": [
+      "Forceful manipulation does not establish a safe diagnosis.",
+      "A blanket prohibition is unsupported; appropriate assessment remains necessary.",
+      "Delay risks deterioration.",
+      "HELLP with severe abdominal pain requires urgent assessment; avoid unnecessary manipulation and individualize examinations."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1094 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG133 hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+    "answerDistinction": [
+      "Suspected hepatic bleeding, hemodynamic instability or worsening symptoms require emergency escalation. Routine Leopold maneuvers in a stable pregnancy are a different context.",
+      "يستلزم الاشتباه بنزف كبدي أو عدم استقرار الدورة الدموية أو تفاقم الأعراض تصعيداً طارئاً. تختلف مناورات ليوبولد الروتينية في الحمل المستقر عن ذلك."
+    ]
+  },
+  {
+    "id": "nf-3263",
+    "number": 3263,
+    "title": "Question 3263",
+    "topic": "maternity",
+    "question": [
+      "The obstetric team is considering an internal fetal scalp electrode because external monitoring is inadequate. Which prerequisite is necessary for electrode placement?",
+      [
+        "Ruptured membranes, with adequate access and no applicable contraindication",
+        "Intact membranes throughout placement",
+        "A closed cervix with no access to the presenting part",
+        "Maternal oxygen administration in every case"
+      ],
+      0,
+      "A scalp electrode requires access to the fetal presenting part after membrane rupture and appropriate clinical assessment."
+    ],
+    "keyIdea": "A scalp electrode requires access to the fetal presenting part after membrane rupture and appropriate clinical assessment.",
+    "keyIdeaAr": "يحتاج قطب فروة رأس الجنين إلى الوصول للجزء المتقدم بعد تمزق الأغشية والتقييم السريري المناسب.",
+    "rationales": [
+      "A scalp electrode requires access to the fetal presenting part after membrane rupture and appropriate clinical assessment.",
+      "Intact membranes prevent direct scalp access.",
+      "Access to the presenting part is necessary.",
+      "Oxygen is not a universal prerequisite."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1096 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual fetal heart rate monitoring",
+        "url": "https://www.merckmanuals.com/home/women-s-health-issues/labor-and-delivery/fetal-heart-rate-monitoring-during-labor-and-delivery"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/home/women-s-health-issues/labor-and-delivery/fetal-heart-rate-monitoring-during-labor-and-delivery",
+    "answerDistinction": [
+      "External monitoring can be used with intact membranes. Prematurity, infection risks and other contraindications can preclude internal monitoring even after rupture.",
+      "يمكن استخدام المراقبة الخارجية مع سلامة الأغشية. وقد تمنع الخداج ومخاطر العدوى وموانع أخرى المراقبة الداخلية حتى بعد التمزق."
+    ]
+  },
+  {
+    "id": "nf-3264",
+    "number": 3264,
+    "title": "Question 3264",
+    "topic": "maternity",
+    "question": [
+      "The fetal head is crowning and the attending midwife is managing birth. The patient is exhausted and asks for comfort. Which assisting nursing action is appropriate while monitoring continues?",
+      [
+        "Leave the patient unattended",
+        "Offer calm encouragement, a cool damp cloth and hand support if welcomed.",
+        "Apply forceful fundal pressure",
+        "Insist on a position regardless of the birth plan"
+      ],
+      1,
+      "Individualized supportive care can reduce distress during birth and should complement ongoing maternal and fetal assessment."
+    ],
+    "keyIdea": "Individualized supportive care can reduce distress during birth and should complement ongoing maternal and fetal assessment.",
+    "keyIdeaAr": "تساعد الرعاية الداعمة المخصصة على تخفيف الضيق أثناء الولادة مع استمرار تقييم الأم والجنين.",
+    "rationales": [
+      "The patient requires continued support.",
+      "Individualized supportive care can reduce distress during birth and should complement ongoing maternal and fetal assessment.",
+      "Fundal pressure is not an appropriate routine comfort intervention.",
+      "Position should reflect patient preference and clinical safety."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1104 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG235 intrapartum care",
+        "url": "https://www.nice.org.uk/guidance/ng235/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng235/chapter/recommendations",
+    "answerDistinction": [
+      "If hemorrhage, fetal compromise or another emergency occurs, prioritize emergency management rather than comfort measures alone.",
+      "عند حدوث نزف أو تدهور الجنين أو طارئ آخر أعط الأولوية للتدبير الإسعافي لا لوسائل الراحة وحدها."
+    ]
+  },
+  {
+    "id": "nf-3265",
+    "number": 3265,
+    "title": "Question 3265",
+    "topic": "pharmacology",
+    "question": [
+      "An adult has low-severity community-acquired pneumonia and the clinician selects a beta-lactam according to the local guideline. Which statement about pneumococcal infection is correct?",
+      [
+        "Ampicillin is always the correct drug for every pneumococcal infection",
+        "Pneumococcal meningitis and mild pneumonia always have identical regimens",
+        "Antibiotic choice depends on infection site, severity, susceptibility and patient factors.",
+        "Antibiotics can be selected without checking allergy"
+      ],
+      2,
+      "Pneumococcal treatment is context-specific; guideline-directed amoxicillin can be suitable in low-severity community-acquired pneumonia but other syndromes require different management."
+    ],
+    "keyIdea": "Pneumococcal treatment is context-specific; guideline-directed amoxicillin can be suitable in low-severity community-acquired pneumonia but other syndromes require different management.",
+    "keyIdeaAr": "يعتمد علاج المكورات الرئوية على السياق؛ قد يناسب الأموكسيسيلين ذات الرئة المجتمعية خفيفة الشدة وفق الإرشادات بينما تتطلب الحالات الأخرى تدبيراً مختلفاً.",
+    "rationales": [
+      "A single drug is not universally appropriate.",
+      "Meningitis has distinct urgency and CNS penetration requirements.",
+      "Pneumococcal treatment is context-specific; guideline-directed amoxicillin can be suitable in low-severity community-acquired pneumonia but other syndromes require different management.",
+      "Allergy and contraindications matter."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1150 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG250 pneumonia",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+    "answerDistinction": [
+      "Severe disease, meningitis, resistance, allergy or treatment failure changes antimicrobial selection; follow the applicable guideline and culture results.",
+      "تغير الشدة والتهاب السحايا والمقاومة والحساسية وفشل العلاج اختيار المضاد؛ اتبع الإرشادات ونتائج الزرع."
+    ]
+  },
+  {
+    "id": "nf-3266",
+    "number": 3266,
+    "title": "Question 3266",
+    "topic": "pharmacology",
+    "question": [
+      "Which medication is an H1 antihistamine that may relieve allergic itching but can also cause drowsiness?",
+      [
+        "Metformin",
+        "Omeprazole",
+        "Furosemide",
+        "Diphenhydramine"
+      ],
+      3,
+      "Diphenhydramine blocks H1-mediated effects and may cause sedation and anticholinergic adverse effects."
+    ],
+    "keyIdea": "Diphenhydramine blocks H1-mediated effects and may cause sedation and anticholinergic adverse effects.",
+    "keyIdeaAr": "يخفف الديفينهيدرامين بعض أعراض الحساسية بحصر مستقبلات H1 وقد يسبب النعاس وتأثيرات مضادة للكولين.",
+    "rationales": [
+      "Metformin is used for glycemic management.",
+      "Omeprazole reduces gastric acid secretion.",
+      "Furosemide is a loop diuretic.",
+      "Diphenhydramine blocks H1-mediated effects and may cause sedation and anticholinergic adverse effects."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1153 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus diphenhydramine",
+        "url": "https://www.medlineplus.gov/druginfo/meds/a682539.html"
+      }
+    ],
+    "reference": "https://www.medlineplus.gov/druginfo/meds/a682539.html",
+    "answerDistinction": [
+      "Anaphylaxis requires emergency assessment and epinephrine as indicated, not antihistamine alone. Less sedating options may be preferred for routine allergy symptoms.",
+      "يتطلب التأق تقييماً إسعافياً وإبينفرين عند استطبابه لا مضاد الهيستامين وحده. وقد تفضل بدائل أقل تسبباً بالنعاس لأعراض الحساسية الروتينية."
+    ]
+  },
+  {
+    "id": "nf-3267",
+    "number": 3267,
+    "title": "Question 3267",
+    "topic": "pharmacology",
+    "question": [
+      "A patient with diabetes starts oral baclofen for spasticity. The medication label notes occasional blood glucose elevation. What should the nurse teach?",
+      [
+        "Monitor glucose according to the agreed plan and report persistent changes rather than automatically increasing insulin.",
+        "Every patient needs twice the usual insulin immediately",
+        "Stop diabetes treatment",
+        "Baclofen always causes severe hypoglycemia"
+      ],
+      0,
+      "Blood glucose elevation has been reported in some baclofen recipients; it does not establish a universal insulin requirement."
+    ],
+    "keyIdea": "Blood glucose elevation has been reported in some baclofen recipients; it does not establish a universal insulin requirement.",
+    "keyIdeaAr": "سجل ارتفاع سكر الدم لدى بعض متلقي الباكلوفين؛ ولا يثبت ذلك حاجة موحدة لزيادة الإنسولين.",
+    "rationales": [
+      "Blood glucose elevation has been reported in some baclofen recipients; it does not establish a universal insulin requirement.",
+      "Insulin changes require individual assessment and an authorized plan.",
+      "Diabetes treatment should not be stopped automatically.",
+      "The label does not establish universal severe hypoglycemia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1154 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed baclofen tablets",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69d0027a-cb46-4754-9225-071ec1ce4b37"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69d0027a-cb46-4754-9225-071ec1ce4b37",
+    "answerDistinction": [
+      "A glucose abnormality should be assessed for other causes and managed under the diabetes plan. Sedation, weakness and withdrawal risks also require attention.",
+      "يجب تقييم اضطراب السكر بحثاً عن أسباب أخرى وتدبيره وفق خطة السكري. كما تتطلب مخاطر النعاس والضعف والانسحاب الانتباه."
+    ]
+  },
+  {
+    "id": "nf-3268",
+    "number": 3268,
+    "title": "Question 3268",
+    "topic": "pharmacology",
+    "question": [
+      "Over time a patient receiving an opioid under supervision experiences less effect from the same dose, after other causes are assessed. Which term describes this adaptation?",
+      [
+        "Drug allergy",
+        "Tolerance",
+        "Withdrawal syndrome",
+        "Physical dependence alone"
+      ],
+      1,
+      "Tolerance means a reduced response after repeated exposure; uncontrolled pain alone is not enough to diagnose it."
+    ],
+    "keyIdea": "Tolerance means a reduced response after repeated exposure; uncontrolled pain alone is not enough to diagnose it.",
+    "keyIdeaAr": "التحمل الدوائي هو انخفاض الاستجابة بعد التعرض المتكرر؛ ولا يكفي استمرار الألم وحده لتشخيصه.",
+    "rationales": [
+      "Allergy is an immune-mediated or hypersensitivity reaction.",
+      "Tolerance means a reduced response after repeated exposure; uncontrolled pain alone is not enough to diagnose it.",
+      "Withdrawal refers to symptoms after reduction or cessation in a dependent patient.",
+      "Physical dependence and tolerance are related but distinct."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1159 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus opioid withdrawal",
+        "url": "https://medlineplus.gov/ency/article/000949.htm"
+      }
+    ],
+    "reference": "https://medlineplus.gov/ency/article/000949.htm",
+    "answerDistinction": [
+      "New pain may indicate disease progression, inadequate dosing or another cause. Reassess pain, ventilation and orders rather than independently escalating opioids.",
+      "قد يدل الألم الجديد على تقدم المرض أو عدم كفاية الجرعة أو سبب آخر. أعد تقييم الألم والتهوية والأوامر بدلاً من زيادة الأفيونات بصورة مستقلة."
+    ]
+  },
+  {
+    "id": "nf-3269",
+    "number": 3269,
+    "title": "Question 3269",
+    "topic": "pharmacology",
+    "question": [
+      "A patient asks about using an over-the-counter antacid while taking several prescribed medicines. What is the best nursing response?",
+      [
+        "Recommend any antacid without checking medications",
+        "Advise indefinite self-treatment of severe chest pain",
+        "Review the symptoms and medication list, explain general safety and coordinate pharmacist or prescriber advice about product choice and interactions.",
+        "Tell the patient that OTC products never interact"
+      ],
+      2,
+      "OTC antacids can interact with other medicines and may be inappropriate for some conditions; assess before recommending use."
+    ],
+    "keyIdea": "OTC antacids can interact with other medicines and may be inappropriate for some conditions; assess before recommending use.",
+    "keyIdeaAr": "قد تتداخل مضادات الحموضة غير الوصفية مع أدوية أخرى وقد لا تناسب بعض الحالات؛ لذا يلزم التقييم قبل التوصية.",
+    "rationales": [
+      "Products differ and may affect absorption or electrolytes.",
+      "Chest pain can require urgent evaluation.",
+      "OTC antacids can interact with other medicines and may be inappropriate for some conditions; assess before recommending use.",
+      "Nonprescription status does not eliminate interactions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1162 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus taking antacids",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000198.htm"
+      }
+    ],
+    "reference": "https://medlineplus.gov/ency/patientinstructions/000198.htm",
+    "answerDistinction": [
+      "Severe chest pain, bleeding, dysphagia or persistent symptoms warrants appropriate medical assessment rather than simply selecting an antacid.",
+      "يستلزم ألم الصدر الشديد أو النزف أو عسر البلع أو الأعراض المستمرة تقييماً طبياً مناسباً بدلاً من اختيار مضاد حموضة فقط."
+    ]
+  },
+  {
+    "id": "nf-3270",
+    "number": 3270,
+    "title": "Question 3270",
+    "topic": "pharmacology",
+    "question": [
+      "An adult with a major burn has significant edema and impaired tissue perfusion. The team needs rapid, predictable systemic analgesia. Which route is generally preferred when access and monitoring are available?",
+      [
+        "Intramuscular injection regardless of perfusion",
+        "Subcutaneous injection into severely edematous tissue",
+        "Oral treatment regardless of gastrointestinal function",
+        "Intravenous administration under an authorized monitored plan"
+      ],
+      3,
+      "Major burns can cause fluid shifts and impaired perfusion, making intramuscular and subcutaneous absorption unpredictable; IV delivery avoids tissue absorption."
+    ],
+    "keyIdea": "Major burns can cause fluid shifts and impaired perfusion, making intramuscular and subcutaneous absorption unpredictable; IV delivery avoids tissue absorption.",
+    "keyIdeaAr": "قد تسبب الحروق الكبرى تغيرات السوائل وضعف التروية مما يجعل الامتصاص العضلي وتحت الجلد غير متوقع؛ ويتجاوز الإعطاء الوريدي الامتصاص النسيجي.",
+    "rationales": [
+      "Poor perfusion makes intramuscular absorption unreliable.",
+      "Edema can impair subcutaneous absorption.",
+      "Gastrointestinal stasis can alter oral absorption.",
+      "Major burns can cause fluid shifts and impaired perfusion, making intramuscular and subcutaneous absorption unpredictable; IV delivery avoids tissue absorption."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1164 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Victorian State Trauma System early burn management",
+        "url": "https://trauma.reach.vic.gov.au/specialist/burns/early-management/"
+      }
+    ],
+    "reference": "https://trauma.reach.vic.gov.au/specialist/burns/early-management/",
+    "answerDistinction": [
+      "Minor burns and prehospital care without IV access may require different prescribed routes. Monitor analgesic effects, breathing and hemodynamics.",
+      "قد تحتاج الحروق البسيطة أو الرعاية قبل المستشفى دون وصول وريدي إلى طرق إعطاء أخرى موصوفة. راقب التسكين والتنفس والدورة الدموية."
+    ]
+  },
+  {
+    "id": "nf-3271",
+    "number": 3271,
+    "title": "Question 3271",
+    "topic": "pharmacology",
+    "question": [
+      "A patient takes warfarin at home and has several similar-looking medicine tablets. Which teaching helps reduce medication errors?",
+      [
+        "Keep medicines identifiable in labeled containers or a verified organizer and maintain an updated medication list.",
+        "Mix all tablets in an unmarked container",
+        "Adjust warfarin by tablet color without checking the prescribed dose",
+        "Discard the medication list after discharge"
+      ],
+      0,
+      "Accurate identification and an up-to-date medication list support safe anticoagulant use and interaction checks."
+    ],
+    "keyIdea": "Accurate identification and an up-to-date medication list support safe anticoagulant use and interaction checks.",
+    "keyIdeaAr": "يساعد التعرف الدقيق على الدواء وقائمة أدوية حديثة في الاستخدام الآمن لمضادات التخثر والتحقق من التداخلات.",
+    "rationales": [
+      "Accurate identification and an up-to-date medication list support safe anticoagulant use and interaction checks.",
+      "Unmarked mixed tablets increase error risk.",
+      "Tablet appearance alone does not verify dose.",
+      "The medication list helps coordinate safe care."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1169 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus warfarin",
+        "url": "https://www.medlineplus.gov/druginfo/meds/a682277.html"
+      }
+    ],
+    "reference": "https://www.medlineplus.gov/druginfo/meds/a682277.html",
+    "answerDistinction": [
+      "If a pharmacist prepares a labeled dose organizer it can be appropriate; INR monitoring, bleeding precautions and verified dosing remain necessary.",
+      "قد يناسب منظم الجرعات المسمى الذي يعده الصيدلي؛ وتظل مراقبة INR واحتياطات النزف والتحقق من الجرعة ضرورية."
+    ]
+  },
+  {
+    "id": "nf-3272",
+    "number": 3272,
+    "title": "Question 3272",
+    "topic": "mental",
+    "question": [
+      "After bereavement, an adult with depression has withdrawn from valued activities. Which initial nursing intervention is appropriate?",
+      [
+        "Require attendance at a group immediately",
+        "Assess mood, functioning and safety, then collaboratively plan manageable meaningful activity and support.",
+        "Assume all grief is a psychiatric disorder",
+        "Tell the patient to stop talking about the loss"
+      ],
+      1,
+      "Individual assessment and supported behavioral activation can be appropriate; social participation should be collaborative, not forced."
+    ],
+    "keyIdea": "Individual assessment and supported behavioral activation can be appropriate; social participation should be collaborative, not forced.",
+    "keyIdeaAr": "قد يكون التقييم الفردي والتنشيط السلوكي الداعم مناسبين؛ ويجب أن تكون المشاركة الاجتماعية تعاونية لا إجبارية.",
+    "rationales": [
+      "Forced participation can undermine trust.",
+      "Individual assessment and supported behavioral activation can be appropriate; social participation should be collaborative, not forced.",
+      "Grief is not automatically a disorder.",
+      "Dismissal prevents therapeutic assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1221 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG222 depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "answerDistinction": [
+      "Suicidal thoughts, inability to meet basic needs or severe deterioration require urgent assessment; normal grief may need compassionate support rather than a depression treatment pathway.",
+      "تستلزم أفكار الانتحار أو عدم القدرة على تلبية الاحتياجات الأساسية أو التدهور الشديد تقييماً عاجلاً؛ وقد يحتاج الحزن الطبيعي دعماً متعاطفاً لا مسار علاج الاكتئاب."
+    ]
+  },
+  {
+    "id": "nf-3273",
+    "number": 3273,
+    "title": "Question 3273",
+    "topic": "mental",
+    "question": [
+      "A patient receiving medication for bipolar disorder reports new sexual difficulties. What is the best nursing response?",
+      [
+        "Assume every mood stabilizer has the same adverse effects",
+        "Tell the patient to stop treatment immediately",
+        "Assess the symptoms and exact medication regimen and discuss possible adverse effects with the prescriber.",
+        "Dismiss the concern because it is unrelated to quality of life"
+      ],
+      2,
+      "Sexual dysfunction may occur with some psychotropic medicines, but individual drugs, illness and other factors must be reviewed."
+    ],
+    "keyIdea": "Sexual dysfunction may occur with some psychotropic medicines, but individual drugs, illness and other factors must be reviewed.",
+    "keyIdeaAr": "قد يحدث اضطراب الوظيفة الجنسية مع بعض الأدوية النفسية، لكن يجب مراجعة الدواء المحدد والمرض والعوامل الأخرى.",
+    "rationales": [
+      "Adverse-effect profiles differ between medications.",
+      "Abrupt discontinuation can destabilize illness.",
+      "Sexual dysfunction may occur with some psychotropic medicines, but individual drugs, illness and other factors must be reviewed.",
+      "Sexual health is relevant to wellbeing and adherence."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1222 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIMH mental health medications",
+        "url": "https://www.nimh.nih.gov/health/topics/mental-health-medications"
+      }
+    ],
+    "reference": "https://www.nimh.nih.gov/health/topics/mental-health-medications",
+    "answerDistinction": [
+      "Antidepressants, antipsychotics and mood stabilizers have different adverse-effect profiles; no class has universally the fewest effects.",
+      "تختلف الآثار الجانبية لمضادات الاكتئاب والذهان ومثبتات المزاج؛ ولا توجد فئة لها دائماً أقل الآثار."
+    ]
+  },
+  {
+    "id": "nf-3274",
+    "number": 3274,
+    "title": "Question 3274",
+    "topic": "mental",
+    "question": [
+      "Which receptor mechanism is shared by many conventional antipsychotic medicines?",
+      [
+        "Direct stimulation of insulin receptors",
+        "Irreversible inhibition of all serotonin receptors",
+        "Selective blockade of renal sodium channels",
+        "Dopamine D2 receptor antagonism"
+      ],
+      3,
+      "Many antipsychotics antagonize dopamine D2 receptors, but mechanisms vary and some drugs act as partial agonists or through other pathways."
+    ],
+    "keyIdea": "Many antipsychotics antagonize dopamine D2 receptors, but mechanisms vary and some drugs act as partial agonists or through other pathways.",
+    "keyIdeaAr": "تحصر أدوية عديدة مضادة للذهان مستقبلات الدوبامين D2، لكن الآليات تختلف وقد تعمل أدوية أخرى كناهضات جزئية أو عبر مسارات أخرى.",
+    "rationales": [
+      "Insulin signaling is not the conventional antipsychotic mechanism.",
+      "Serotonin effects differ by drug and are not universal irreversible blockade.",
+      "Renal sodium transport is not the principal mechanism.",
+      "Many antipsychotics antagonize dopamine D2 receptors, but mechanisms vary and some drugs act as partial agonists or through other pathways."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1225 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "D2 receptor partial agonists review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12681225/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12681225/",
+    "answerDistinction": [
+      "Aripiprazole is an example of a D2 partial agonist rather than a simple full antagonist; exact mechanism depends on the named medication.",
+      "الأريبيبرازول مثال على ناهض جزئي لمستقبل D2 وليس مضاداً كاملاً بسيطاً؛ تعتمد الآلية على الدواء المحدد."
+    ]
+  },
+  {
+    "id": "nf-3275",
+    "number": 3275,
+    "title": "Question 3275",
+    "topic": "mental",
+    "question": [
+      "A confused patient mistakes the nurse for a relative. The nurse gently says, 'I'm your nurse, Sara. You're in the hospital, and I'm here to help.' Which communication technique is demonstrated?",
+      [
+        "Presenting reality with supportive orientation",
+        "Giving false reassurance",
+        "Arguing with the patient",
+        "Changing the subject to avoid assessment"
+      ],
+      0,
+      "A calm, respectful correction provides accurate information without confrontation."
+    ],
+    "keyIdea": "A calm, respectful correction provides accurate information without confrontation.",
+    "keyIdeaAr": "يقدم التصحيح الهادئ المحترم معلومات دقيقة دون مواجهة.",
+    "rationales": [
+      "A calm, respectful correction provides accurate information without confrontation.",
+      "The statement gives accurate information rather than a false promise.",
+      "The nurse does not argue.",
+      "The response directly addresses the mistaken identity."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1228 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN therapeutic communication techniques",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK610828/table/ptii.tab1/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK610828/table/ptii.tab1/",
+    "answerDistinction": [
+      "New confusion requires evaluation for delirium and medical causes; do not repeatedly confront a distressed patient with established dementia.",
+      "يستلزم الارتباك الجديد تقييم الهذيان والأسباب الطبية؛ ولا تواجه مريض الخرف المنزعج بصورة متكررة."
+    ]
+  },
+  {
+    "id": "nf-3276",
+    "number": 3276,
+    "title": "Question 3276",
+    "topic": "mental",
+    "question": [
+      "An adult presents with severe agitation and immediate safety risk despite attempted de-escalation. A clinician is selecting rapid tranquillisation under NICE NG10. Which statement is correct?",
+      [
+        "Give haloperidol to every agitated patient regardless of cause",
+        "IM lorazepam alone or IM haloperidol with promethazine are options; selection depends on assessment, contraindications and monitoring.",
+        "Use sedation without evaluating medical causes or vital signs",
+        "Repeat any sedative automatically until the patient sleeps"
+      ],
+      1,
+      "Rapid tranquillisation requires a specific indication, authorized regimen, appropriate risk assessment and post-administration monitoring."
+    ],
+    "keyIdea": "Rapid tranquillisation requires a specific indication, authorized regimen, appropriate risk assessment and post-administration monitoring.",
+    "keyIdeaAr": "يتطلب التهدئة الدوائية السريعة استطباباً محدداً ونظاماً معتمداً وتقييم المخاطر والمراقبة بعد الإعطاء.",
+    "rationales": [
+      "The guideline specifies options and cautions, not universal haloperidol.",
+      "Rapid tranquillisation requires a specific indication, authorized regimen, appropriate risk assessment and post-administration monitoring.",
+      "Agitation may have urgent medical or toxicological causes.",
+      "Repeated medication without reassessment increases harm."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1229 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG10 violence and aggression",
+        "url": "https://www.nice.org.uk/guidance/ng10/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng10/chapter/Recommendations",
+    "answerDistinction": [
+      "Under this guideline prolonged QT, cardiovascular disease or no ECG favors avoiding the haloperidol/promethazine combination; suspected intoxication or respiratory compromise requires specific medical assessment.",
+      "وفق هذا الدليل يستدعي إطالة QT أو مرض القلب أو غياب التخطيط تجنب توليفة الهالوبيريدول والبروميثازين؛ ويتطلب الاشتباه بالتسمم أو ضعف التنفس تقييماً طبياً خاصاً."
+    ]
+  },
+  {
+    "id": "nf-3277",
+    "number": 3277,
+    "title": "Question 3277",
+    "topic": "mental",
+    "question": [
+      "A therapist helps a patient build a hierarchy of feared situations, teaches relaxation, then gradually pairs relaxation with progressively more challenging feared cues. Which traditional behavioral technique is this?",
+      [
+        "Free association",
+        "Electroconvulsive therapy",
+        "Systematic desensitization",
+        "Unstructured reassurance"
+      ],
+      2,
+      "Traditional systematic desensitization combines gradual exposure with a learned relaxation response."
+    ],
+    "keyIdea": "Traditional systematic desensitization combines gradual exposure with a learned relaxation response.",
+    "keyIdeaAr": "يجمع إزالة التحسس المنهجية التقليدية بين التعرض التدريجي واستجابة استرخاء متعلمة.",
+    "rationales": [
+      "Free association is a different psychodynamic technique.",
+      "ECT is a medical treatment, not this exposure procedure.",
+      "Traditional systematic desensitization combines gradual exposure with a learned relaxation response.",
+      "Reassurance alone lacks the structured fear hierarchy."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1234 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax Psychology 2e treatment",
+        "url": "https://openstax.org/books/psychology-2e/pages/16-2-types-of-treatment"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychology-2e/pages/16-2-types-of-treatment",
+    "answerDistinction": [
+      "Exposure therapy may use different protocols and does not always require relaxation; identify the explicit pairing in this stem.",
+      "قد يستخدم علاج التعرض بروتوكولات مختلفة ولا يستلزم الاسترخاء دائماً؛ لاحظ الجمع الصريح بينهما في السؤال."
+    ]
+  },
+  {
+    "id": "nf-3278",
+    "number": 3278,
+    "title": "Question 3278",
+    "topic": "mental",
+    "question": [
+      "After losing a job, a patient reports persistent worry, poor sleep and concentration difficulties related to finances. Which nursing assessment is most appropriate?",
+      [
+        "Diagnose a specific anxiety disorder solely from job loss",
+        "Ignore emotional symptoms because the problem is financial",
+        "Assume the symptoms are exclusively physical",
+        "Explore psychological distress, daily functioning, safety and practical social support needs."
+      ],
+      3,
+      "Financial hardship can contribute to psychological distress, but a diagnosis requires a broader clinical assessment."
+    ],
+    "keyIdea": "Financial hardship can contribute to psychological distress, but a diagnosis requires a broader clinical assessment.",
+    "keyIdeaAr": "قد تسهم الضائقة المالية في الضيق النفسي، لكن التشخيص يتطلب تقييماً سريرياً أوسع.",
+    "rationales": [
+      "The event alone does not establish a diagnosis.",
+      "Financial stress can affect mental wellbeing.",
+      "Physical and psychological effects may coexist.",
+      "Financial hardship can contribute to psychological distress, but a diagnosis requires a broader clinical assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1236 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG222 depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "answerDistinction": [
+      "If symptoms meet diagnostic criteria or there is acute safety risk, arrange appropriate clinical assessment; social-work support may address practical barriers.",
+      "إذا استوفت الأعراض معايير تشخيصية أو ظهر خطر حاد فرتب التقييم المناسب؛ وقد يساعد الدعم الاجتماعي في معالجة العوائق العملية."
+    ]
+  },
+  {
+    "id": "nf-3279",
+    "number": 3279,
+    "title": "Question 3279",
+    "topic": "mental",
+    "question": [
+      "An adult with clinically assessed major depression discusses medication treatment with the prescriber. Which class is commonly used when pharmacotherapy is indicated?",
+      [
+        "Antidepressants",
+        "Anticoagulants",
+        "Loop diuretics",
+        "Antibiotics"
+      ],
+      0,
+      "Antidepressants are a treatment option for depressive disorders, chosen according to severity, preferences, contraindications and individual history."
+    ],
+    "keyIdea": "Antidepressants are a treatment option for depressive disorders, chosen according to severity, preferences, contraindications and individual history.",
+    "keyIdeaAr": "تعد مضادات الاكتئاب خياراً لعلاج اضطرابات الاكتئاب وفق الشدة والتفضيلات وموانع الاستخدام والتاريخ الفردي.",
+    "rationales": [
+      "Antidepressants are a treatment option for depressive disorders, chosen according to severity, preferences, contraindications and individual history.",
+      "Anticoagulants treat or prevent thromboembolism.",
+      "Loop diuretics treat selected fluid-related conditions.",
+      "Antibiotics treat susceptible bacterial infections."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1245 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG222 depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "answerDistinction": [
+      "Less severe depression may be managed with psychological approaches; suspected bipolar disorder requires specific assessment before antidepressant treatment.",
+      "قد يعالج الاكتئاب الأقل شدة بطرق نفسية؛ ويتطلب الاشتباه بالاضطراب ثنائي القطب تقييماً خاصاً قبل العلاج بمضاد الاكتئاب."
+    ]
+  },
+  {
+    "id": "nf-3280",
+    "number": 3280,
+    "title": "Question 3280",
+    "topic": "mental",
+    "question": [
+      "A patient loudly claims to have extraordinary powers and appears increasingly agitated. Which nursing communication is most appropriate?",
+      [
+        "Argue until the patient admits the belief is false",
+        "Remain calm, acknowledge feelings without endorsing the claim, and assess immediate safety.",
+        "Confirm the extraordinary powers as factual",
+        "Mock the claim to encourage insight"
+      ],
+      1,
+      "Respectful nonconfrontational communication maintains rapport without reinforcing a delusion; agitation requires safety assessment."
+    ],
+    "keyIdea": "Respectful nonconfrontational communication maintains rapport without reinforcing a delusion; agitation requires safety assessment.",
+    "keyIdeaAr": "تحافظ الاستجابة المحترمة غير التصادمية على العلاقة العلاجية دون تعزيز الضلالة؛ ويتطلب الهياج تقييم السلامة.",
+    "rationales": [
+      "Argument can escalate distress.",
+      "Respectful nonconfrontational communication maintains rapport without reinforcing a delusion; agitation requires safety assessment.",
+      "Endorsing the claim reinforces inaccurate beliefs.",
+      "Mockery is disrespectful and may escalate agitation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1249 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN therapeutic communication techniques",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK610828/table/ptii.tab1/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK610828/table/ptii.tab1/",
+    "answerDistinction": [
+      "If there is imminent danger, activate the local safety response and use least restrictive appropriate measures; do not rely on conversation alone.",
+      "عند وجود خطر وشيك فعّل استجابة السلامة المحلية واستخدم أقل الوسائل تقييداً المناسبة؛ لا تعتمد على الحوار وحده."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
