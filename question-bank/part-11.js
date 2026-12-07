@@ -44033,6 +44033,129 @@ const items=[
       "Persistent abdominal pain, fever, vaginal bleeding or fluid leakage requires prompt maternity assessment; follow the local protocol, including RhD prophylaxis when indicated.",
       "يستلزم استمرار ألم البطن أو الحمى أو النزف المهبلي أو تسرب السائل تقييماً توليدياً سريعاً؛ واتبع البروتوكول المحلي بما يشمل الوقاية بعامل RhD عند استطبابها."
     ]
+  },
+  {
+    "id": "nf-3235",
+    "number": 3235,
+    "title": "Question 3235",
+    "topic": "pediatric",
+    "question": [
+      "An infant is breathing comfortably after cleft lip repair. The nurse notes a small amount of nasal secretion and no evidence of airway obstruction. Which action is appropriate before considering suction near the repair?",
+      [
+        "Perform deep nasal suction routinely",
+        "Follow the surgeon's procedure-specific instructions and avoid unnecessary suction",
+        "Insert an oral suction catheter across the repair",
+        "Delay assessment until the next shift"
+      ],
+      1,
+      "Suction restrictions depend on the operation; avoid unnecessary instrumentation and follow the surgical team's instructions."
+    ],
+    "keyIdea": "Protect a fresh cleft repair without neglecting airway assessment. Routine nasal suction is not a universal intervention.",
+    "keyIdeaAr": "احمِ موضع إصلاح الشق الحديث مع عدم إهمال تقييم مجرى الهواء. الشفط الأنفي الروتيني ليس إجراءً مناسباً لجميع الحالات.",
+    "rationales": [
+      "Routine deep suction can traumatize the surgical site and is not indicated without an assessment.",
+      "Suction restrictions depend on the operation; avoid unnecessary instrumentation and follow the surgical team's instructions.",
+      "Passing an instrument across a fresh repair can injure tissue.",
+      "The nurse should assess secretions and airway status promptly."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1694 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Children's Health Ireland: cleft lip and palate perioperative guidelines",
+        "url": "https://www.childrenshealthireland.ie/documents/2290/CHI_Cleft_Lip_and_Palate_Pre_and_Post_Operative_Guidelines_2024.pdf"
+      },
+      {
+        "label": "Seattle Children's: cleft lip and nose repair care",
+        "url": "https://www.seattlechildrens.org/pe/craniofacial/cleft-lip-nose-repair-care/"
+      }
+    ],
+    "reference": "https://www.childrenshealthireland.ie/documents/2290/CHI_Cleft_Lip_and_Palate_Pre_and_Post_Operative_Guidelines_2024.pdf",
+    "answerDistinction": [
+      "If secretions threaten ventilation or oxygenation, activate urgent airway support and follow the surgical airway plan. An unrepaired cleft has different feeding and airway considerations.",
+      "إذا هددت الإفرازات التهوية أو الأكسجة، اطلب دعم مجرى الهواء العاجل واتبع خطة الفريق الجراحي. تختلف اعتبارات التغذية ومجرى الهواء قبل إصلاح الشق."
+    ]
+  },
+  {
+    "id": "nf-3236",
+    "number": 3236,
+    "title": "Question 3236",
+    "topic": "medical",
+    "question": [
+      "An adult recovering from acute glomerulonephritis is clinically stable and asks whether strict bed rest must continue indefinitely. Which nursing response is most appropriate?",
+      [
+        "Every patient must remain in bed until all urine abnormalities resolve",
+        "Begin strenuous exercise without reviewing the care plan",
+        "Review symptoms, blood pressure, kidney function and the prescribed activity plan with the team",
+        "Stop all monitoring once the patient can walk"
+      ],
+      2,
+      "Activity and rest should be individualized according to stability, symptoms and clinician instructions."
+    ],
+    "keyIdea": "Activity restriction in glomerulonephritis depends on the acute clinical state and individualized orders, not the diagnosis alone.",
+    "keyIdeaAr": "تعتمد قيود النشاط في التهاب كبيبات الكلى على الحالة السريرية الحادة والأوامر الفردية، وليس على التشخيص وحده.",
+    "rationales": [
+      "An indefinite universal restriction is not supported; temporary rest may be indicated during acute illness.",
+      "Exercise intensity must be appropriate to clinical stability and the care plan.",
+      "Activity and rest should be individualized according to stability, symptoms and clinician instructions.",
+      "Renal and hemodynamic monitoring may remain necessary despite improved mobility."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1736 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: acute nephritic syndrome",
+        "url": "https://www.medlineplus.gov/ency/article/000495.htm"
+      },
+      {
+        "label": "Clinical practice guideline for renal rehabilitation",
+        "url": "https://link.springer.com/article/10.1186/s41100-019-0209-8"
+      }
+    ],
+    "reference": "https://www.medlineplus.gov/ency/article/000495.htm",
+    "answerDistinction": [
+      "Acute instability, significant symptoms or severe hypertension may warrant temporary rest and urgent assessment; stable recovery may permit gradual activity when approved.",
+      "قد يستلزم عدم الاستقرار الحاد أو الأعراض المهمة أو ارتفاع الضغط الشديد الراحة المؤقتة والتقييم العاجل، بينما قد يسمح الاستقرار بالعودة التدريجية للنشاط بعد الموافقة."
+    ]
+  },
+  {
+    "id": "nf-3237",
+    "number": 3237,
+    "title": "Question 3237",
+    "topic": "pediatric",
+    "question": [
+      "A parent asks whether every elective pediatric operation must occur before age three because older children may worry about changes to their bodies. Which response is most appropriate?",
+      [
+        "All operations must occur before three years of age",
+        "Body-image concerns never occur in young children",
+        "Delay all procedures until adolescence",
+        "The timing depends on the indication and surgical assessment; preparation should suit the child's development"
+      ],
+      3,
+      "Procedure timing is individualized, and developmentally appropriate preparation helps address fears."
+    ],
+    "keyIdea": "Developmental concerns influence preparation for surgery but do not determine a universal age for surgical intervention.",
+    "keyIdeaAr": "تؤثر المرحلة النمائية في تهيئة الطفل للجراحة، لكنها لا تحدد عمراً موحداً لإجراء جميع العمليات.",
+    "rationales": [
+      "There is no universal age cutoff for every operation.",
+      "Children's fears vary with development and individual experience; they cannot be excluded by age alone.",
+      "Some conditions require earlier intervention; a universal delay is inappropriate.",
+      "Procedure timing is individualized, and developmentally appropriate preparation helps address fears."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1636 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CHOP: preparing your child for surgery",
+        "url": "https://www.chop.edu/patients-and-visitors/guide-your-childs-surgery/preparing-your-child-surgery"
+      },
+      {
+        "label": "Nationwide Children's: emotionally prepare your child for surgery",
+        "url": "https://www.nationwidechildrens.org/family-resources-education/700childrens/2021/03/emotionally-prepare-child-surgery"
+      }
+    ],
+    "reference": "https://www.chop.edu/patients-and-visitors/guide-your-childs-surgery/preparing-your-child-surgery",
+    "answerDistinction": [
+      "When a question specifies a condition such as cleft repair, use the condition-specific timing recommendation. For an older child concerned about appearance, provide honest age-appropriate information and child-life support.",
+      "إذا حدد السؤال حالة مثل إصلاح الشق، فاعتمد التوقيت الموصى به لتلك الحالة. وعند قلق الطفل الأكبر بشأن المظهر، قدم معلومات صادقة مناسبة لعمره ودعم اختصاصي حياة الطفل."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
