@@ -119,11 +119,11 @@ function readerContext(l,subject){const index=subject.lessons.findIndex(item=>it
 
 function change(v,focus=true){quizReturn=null;view=v;current=null;selected=null;render();if(focus)main.focus();}
 let lastScrollKey='';
-function canGoBackInApp(){return !!((view==='learn'&&current)||(view==='practice'&&quizIds.length)||view!=='learn'||expandedGroup);}
-function goBackInApp(){if(view==='learn'&&current){if(quizReturn){resumeQuiz();return true;}const l=lessons.find(x=>x.id===current);if(l)expandedGroup=l.group;change('learn');return true;}if(view==='practice'&&quizIds.length){if(relatedOrigin)resumeRelated();else practiceHome();return true;}if(view!=='learn'){change('learn');return true;}if(expandedGroup){expandedGroup=null;render();return true;}return false;}
+function canGoBackInApp(){return !!((view==='learn'&&current)||(view==='practice'&&(quizIds.length||mockOpen))||view!=='learn'||expandedGroup);}
+function goBackInApp(){if(view==='learn'&&current){if(quizReturn){resumeQuiz();return true;}const l=lessons.find(x=>x.id===current);if(l)expandedGroup=l.group;change('learn');return true;}if(view==='practice'&&(quizIds.length||mockOpen)){if(relatedOrigin)resumeRelated();else practiceHome();return true;}if(view!=='learn'){change('learn');return true;}if(expandedGroup){expandedGroup=null;render();return true;}return false;}
 let lastBackState=null;function reportBackState(){const can=canGoBackInApp();if(can===lastBackState)return;lastBackState=can;try{if(typeof window!=='undefined'&&window.ReactNativeWebView&&typeof window.ReactNativeWebView.postMessage==='function')window.ReactNativeWebView.postMessage(JSON.stringify({canBack:can}));}catch{}}
 if(typeof window!=='undefined')window.nfGoBack=goBackInApp;
-function resetScrollOnNavigate(){reportBackState();const key=[view,current,state.stage,quizIndex,relatedOrigin?1:0].join('|');if(key===lastScrollKey)return;lastScrollKey=key;try{if(typeof window!=='undefined'&&typeof window.scrollTo==='function')window.scrollTo(0,0);}catch{}}
+function resetScrollOnNavigate(){reportBackState();const key=[view,current,state.stage,quizIndex,relatedOrigin?1:0,mockOpen&&mock?'m'+mock.index+(mock.submitted?'s':''):''].join('|');if(key===lastScrollKey)return;lastScrollKey=key;try{if(typeof window!=='undefined'&&typeof window.scrollTo==='function')window.scrollTo(0,0);}catch{}}
 function render(){resetScrollOnNavigate();localizeHeader();main.replaceChildren();if(!storageAvailable){const warning=el('p','Progress cannot be saved on this device right now. You can keep learning, but changes may be lost when you close or reload the page.','storage-warning');warning.setAttribute('role','status');main.append(warning);}document.querySelectorAll('nav button').forEach(b=>{if((state.stage||view==='practice')&&b.dataset.view===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});if(view==='learn'&&current){showLesson();return;}if(!state.stage){if(view==='practice')showQuiz();else showStagePicker();return;}if(view==='learn')showLearn();else if(view==='practice')showQuiz();else showProgress();}
 let expandedGroup=null;
 function activeStage(){return stages.find(s=>s.id===state.stage);}
@@ -264,7 +264,7 @@ function startQuiz(ids=lessonsForStage(state.stage).map(l=>l.id),mode='lesson'){
  saveSnleSession();
  change('practice');
 }
-function practiceHome(){relatedOrigin=null;quizIds=[];optionKey='';hintKey='';reportKey='';quizIndex=0;selected=null;sessionCorrect=0;sessionMissed=[];quizMode='lesson';change('practice');}
+function practiceHome(){mockOpen=false;relatedOrigin=null;quizIds=[];optionKey='';hintKey='';reportKey='';quizIndex=0;selected=null;sessionCorrect=0;sessionMissed=[];quizMode='lesson';change('practice');}
 function shuffledIds(ls,size){const ids=ls.map(l=>l.id);for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]];}return ids.slice(0,size);}
 const revisionModes={y1:['Anatomy review','14 extra questions based on your anatomy lessons.','Review anatomy',()=>anatomyReview,'revision'],y2:['Year 2 review','20 extra questions on medicines, common conditions and lab tests.','Review Year 2',()=>clinicalReview,'clinical-review'],y3:['Year 3 review','20 extra questions on nursing specialties.','Review Year 3',()=>specialtyReview,'specialty-review'],y4:['Year 4 review','15 extra questions on placement and safe decisions.','Review Year 4',()=>readinessReview,'readiness-review'],grad:['New nurse review','12 extra questions on everyday ward care.','Review first shifts',()=>newNurseReview,'new-nurse-review']};
 function modeItems(){return ({scenario:scenarios,revision:anatomyReview,'clinical-review':clinicalReview,'specialty-review':specialtyReview,'readiness-review':readinessReview,'new-nurse-review':newNurseReview,'question-bank':questionBank,'resuscitation':resuscitationBank,'imported-bank':importedBank,'all-practice':allPracticeItems})[quizMode]||lessons;}
@@ -433,9 +433,9 @@ function snleTopic(q){
  return 'medical';
 }
 const snleTopicById=new Map(importedBank.map(q=>[q.id,snleTopic(q)]));
-let snleConfig={topic:'all',mode:'unanswered',count:25};
-function snlePool(topic,mode,base=importedBank){
- return base.filter(q=>(topic==='all'||snleTopicById.get(q.id)===topic)&&(mode==='all'||(mode==='unanswered'&&typeof state.practiceAnswers[q.id]!=='boolean')||(mode==='incorrect'&&state.practiceAnswers[q.id]===false)||(mode==='flagged'&&state.flagged.includes(q.id))));
+let snleConfig={topic:'all',mode:'unanswered',count:25,pictures:false};
+function snlePool(topic,mode,base=importedBank,pictures=false){
+ return base.filter(q=>(!pictures||q.image)&&(topic==='all'||snleTopicById.get(q.id)===topic)&&(mode==='all'||(mode==='unanswered'&&typeof state.practiceAnswers[q.id]!=='boolean')||(mode==='incorrect'&&state.practiceAnswers[q.id]===false)||(mode==='flagged'&&state.flagged.includes(q.id))));
 }
 function snleWeakTopics(){
  return snleTopics.slice(1).map(([topic,label])=>{
@@ -491,22 +491,163 @@ function snleChoice(id,label,options,value){
 function snleExamBuilder(){
  const box=add(el('section',undefined,'snle-builder'),el('h3','Build your SNLE practice session'));
  const topics=snleTopics.map(([key,label])=>[key,label+' ('+snlePool(key,'all').length+')']);
+ const picRow=el('label',undefined,'snle-choice-option snle-picture-only'),picBox=el('input');picBox.type='checkbox';picBox.checked=snleConfig.pictures;picRow.append(picBox,el('span','Picture questions only'));
  const topic=snleSelect('snle-topic','Topic',topics,snleConfig.topic);
  const mode=snleChoice('snle-mode','Question selection',[['unanswered','Unanswered only (no repeats)'],['all','All questions — randomized'],['incorrect','Previously incorrect questions'],['flagged','Flagged questions']],snleConfig.mode);
  const count=el('input');count.id='snle-count';count.type='number';count.min='1';count.max='200';count.step='1';count.value=String(snleConfig.count);count.inputMode='numeric';const countLabel=el('label','Number of questions (1–200)');countLabel.setAttribute('for',count.id);
- const status=el('p',undefined,'snle-availability');status.setAttribute('role','status');const launch=btn('Start practice',()=>{const pool=snlePool(snleConfig.topic,snleConfig.mode);const n=Math.min(200,Math.max(1,Math.floor(Number(i18n.digits(count.value))||1)),pool.length);if(n>0)startQuiz(shuffledIds(pool,n),'imported-bank');},'primary snle-start');
- const update=()=>{snleConfig.topic=topic.control.value;snleConfig.mode=mode.control.value;const value=Math.floor(Number(i18n.digits(count.value)));if(Number.isFinite(value)&&value>=1&&value<=200)snleConfig.count=value;const available=snlePool(snleConfig.topic,snleConfig.mode).length;const actual=Math.min(available,200,Math.max(1,Number.isFinite(value)?value:1));status.textContent=tr(available+' matching questions available · '+actual+' in this session');launch.disabled=!available||!Number.isFinite(value)||value<1||value>200;};
- topic.control.addEventListener('change',update);mode.control.addEventListener('change',update);count.addEventListener('input',update);
+ const status=el('p',undefined,'snle-availability');status.setAttribute('role','status');const launch=btn('Start practice',()=>{const pool=snlePool(snleConfig.topic,snleConfig.mode,importedBank,snleConfig.pictures);const n=Math.min(200,Math.max(1,Math.floor(Number(i18n.digits(count.value))||1)),pool.length);if(n>0)startQuiz(shuffledIds(pool,n),'imported-bank');},'primary snle-start');
+ const update=()=>{snleConfig.topic=topic.control.value;snleConfig.mode=mode.control.value;snleConfig.pictures=picBox.checked;const value=Math.floor(Number(i18n.digits(count.value)));if(Number.isFinite(value)&&value>=1&&value<=200)snleConfig.count=value;const available=snlePool(snleConfig.topic,snleConfig.mode,importedBank,snleConfig.pictures).length;const actual=Math.min(available,200,Math.max(1,Number.isFinite(value)?value:1));status.textContent=tr(available+' matching questions available · '+actual+' in this session');launch.disabled=!available||!Number.isFinite(value)||value<1||value>200;};
+ topic.control.addEventListener('change',update);mode.control.addEventListener('change',update);picBox.addEventListener('change',update);count.addEventListener('input',update);
  const presets=el('div',undefined,'snle-presets');for(const n of [10,25,50,100,150,200])presets.append(btn(String(n),()=>{count.value=String(n);update();},'snle-preset'));
- box.append(add(el('div',undefined,'snle-builder-fields'),topic.field,mode.field,add(el('div',undefined,'snle-field'),countLabel,count)),presets,status,el('p','Unanswered mode excludes previously answered questions. If fewer questions remain, the session is shortened; answered questions are never added automatically.','meta'),launch);update();return box;
+ box.append(add(el('div',undefined,'snle-builder-fields'),topic.field,mode.field,add(el('div',undefined,'snle-field'),countLabel,count),add(el('div',undefined,'snle-field snle-field-wide'),picRow)),presets,status,el('p','Unanswered mode excludes previously answered questions. If fewer questions remain, the session is shortened; answered questions are never added automatically.','meta'),launch);update();return box;
 }
+const L=(en,ar)=>i18n.ar()?ar:en;
+const T=(tag,text,cls)=>el(tag,text,cls,false);
+const mockKey='nursing-mock-v1';
+const mockTiers=[{id:'mock50',tier:1,count:50,minutes:50},{id:'mock100',tier:2,count:100,minutes:100},{id:'mock120',tier:3,count:120,minutes:120}];
+const pictureBank=importedBank.filter(q=>q.image&&q.image.src);
+let mock=null,mockOpen=false,mockTimerId=0,mockShowAll=false;
+const mockTierName=t=>L('Tier '+t.tier+' · '+t.count+' questions · '+t.minutes+' minutes','المستوى '+t.tier+' · '+t.count+' سؤالًا · '+t.minutes+' دقيقة');
+function mockTime(ms){const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),r=s%60,p=n=>String(n).padStart(2,'0');return h?h+':'+p(m)+':'+p(r):p(m)+':'+p(r);}
+function readMock(){
+ try{
+  const m=JSON.parse(localStorage.getItem(mockKey)),t=mockTiers.find(x=>x.id===m?.tier);
+  if(!t||!Array.isArray(m.ids)||m.ids.length!==t.count||new Set(m.ids).size!==m.ids.length||m.ids.some(id=>!snleById.has(id))||!Number.isFinite(m.startedAt)||!Number.isFinite(m.endsAt))return null;
+  const answers={},orders={};
+  for(const id of m.ids){const n=snleById.get(id).question[1].length,a=m.answers?.[id],o=m.orders?.[id];if(Number.isInteger(a)&&a>=0&&a<n)answers[id]=a;orders[id]=Array.isArray(o)&&o.length===n&&new Set(o).size===n&&o.every(i=>Number.isInteger(i)&&i>=0&&i<n)?o:shuffledOrder(n);}
+  const index=Number.isInteger(m.index)&&m.index>=0&&m.index<m.ids.length?m.index:0;
+  return {tier:t.id,ids:m.ids,answers,orders,marks:Array.isArray(m.marks)?m.marks.filter(id=>m.ids.includes(id)):[],index,startedAt:m.startedAt,endsAt:m.endsAt,submitted:Number.isFinite(m.submitted?.at)?{at:m.submitted.at,auto:m.submitted.auto===true}:null};
+ }catch{return null;}
+}
+function mockSave(){try{if(mock)localStorage.setItem(mockKey,JSON.stringify(mock));else localStorage.removeItem(mockKey);}catch{}}
+function pickMockIds(n){
+ const groups=new Map();for(const q of importedBank){const t=snleTopicById.get(q.id);if(!groups.has(t))groups.set(t,[]);groups.get(t).push(q);}
+ const fresh=id=>typeof state.practiceAnswers[id]!=='boolean';
+ const picked=[],rest=[];
+ for(const list of groups.values()){const ids=shuffledIds(list,list.length),ordered=[...ids.filter(fresh),...ids.filter(id=>!fresh(id))],quota=Math.min(ordered.length,Math.floor(n*list.length/importedBank.length));picked.push(...ordered.slice(0,quota));rest.push(...ordered.slice(quota));}
+ const extra=shuffledIds(rest.map(id=>({id})),n-picked.length);
+ return shuffledIds([...picked,...extra].map(id=>({id})),n);
+}
+function startMock(tierId){
+ const t=mockTiers.find(x=>x.id===tierId);if(!t||importedBank.length<t.count)return;
+ if(mock&&!mock.submitted&&!window.confirm(L('Replace your unfinished mock exam?','هل تريد استبدال الاختبار التجريبي غير المكتمل؟')))return;
+ const ids=pickMockIds(t.count),now=Date.now();
+ mock={tier:t.id,ids,answers:{},orders:Object.fromEntries(ids.map(id=>[id,shuffledOrder(snleById.get(id).question[1].length)])),marks:[],index:0,startedAt:now,endsAt:now+t.minutes*60000,submitted:null};
+ mockSave();openMock();
+}
+function openMock(){relatedOrigin=null;quizIds=[];quizIndex=0;mockOpen=true;mockShowAll=false;view='practice';current=null;selected=null;render();main.focus();}
+function mockSubmit(auto){
+ if(!mock||mock.submitted)return;
+ clearInterval(mockTimerId);
+ mock.submitted={at:Math.min(Date.now(),mock.endsAt),auto:auto===true};
+ for(const id of mock.ids)if(id in mock.answers)state.practiceAnswers[id]=mock.answers[id]===snleById.get(id).question[2];
+ save();mockSave();mockOpen=true;render();main.focus();
+}
+function mockClose(){clearInterval(mockTimerId);mock=null;mockSave();mockOpen=false;practiceHome();}
+function mockJump(i){mock.index=i;mockSave();render();document.getElementById('mock-question')?.focus();}
+function mockTick(){
+ const node=document.getElementById('mock-timer');
+ if(!node||!mockOpen||!mock||mock.submitted){clearInterval(mockTimerId);return;}
+ const left=mock.endsAt-Date.now();
+ if(left<=0){clearInterval(mockTimerId);mockSubmit(true);return;}
+ node.textContent=mockTime(left);node.classList.toggle('mock-timer-low',left<300000);
+}
+function questionPicture(q){
+ if(!q.image||!q.image.src)return null;
+ const fig=el('figure',undefined,'question-picture'),img=el('img');
+ img.src=q.image.src;img.alt=q.image.alt||'';if(q.image.width)img.width=q.image.width;if(q.image.height)img.height=q.image.height;
+ fig.append(img);if(q.image.caption)fig.append(el('figcaption',q.image.caption,'meta',false));
+ return fig;
+}
+function showMock(){
+ if(mock.submitted){showMockResult();return;}
+ if(Date.now()>=mock.endsAt){mockSubmit(true);return;}
+ const t=mockTiers.find(x=>x.id===mock.tier),id=mock.ids[mock.index],q=snleById.get(id),opts=q.question[1],chosen=mock.answers[id];
+ const wrap=el('section',undefined,'lesson mock-exam');main.append(wrap);
+ const timer=el('span',mockTime(mock.endsAt-Date.now()),'mock-timer',false);timer.id='mock-timer';timer.setAttribute('role','timer');
+ const answered=Object.keys(mock.answers).length;
+ wrap.append(add(el('section',undefined,'quiz-tracker mock-head'),add(el('div',undefined,'quiz-tracker-head'),T('p',L('Mock exam · '+mockTierName(t),'اختبار تجريبي · '+mockTierName(t)),'eyebrow')||'',timer),meter(answered,mock.ids.length,'Practice progress'),T('p',L(answered+' of '+mock.ids.length+' answered','تمت الإجابة عن '+answered+' من '+mock.ids.length),'meta')));
+ const card=el('article',undefined,'card quiz-card');wrap.append(card);
+ const heading=el('p',L('Question '+(mock.index+1)+' of '+mock.ids.length,'السؤال '+(mock.index+1)+' من '+mock.ids.length),'eyebrow',false);heading.id='mock-question';heading.tabIndex=-1;
+ card.append(heading);
+ const pic=questionPicture(q);if(pic)card.append(pic);
+ card.append(englishEl('h1',q.question[0]),el('p','Choose the best answer.','answer-instruction'));
+ mock.orders[id].forEach(i=>{const b=englishBtn(opts[i],()=>{mock.answers[id]=i;mockSave();render();document.querySelector('.mock-exam .answer[aria-pressed=true]')?.focus();},'answer'+(chosen===i?' answer-selected':''));b.setAttribute('aria-pressed',String(chosen===i));card.append(b);});
+ const marked=mock.marks.includes(id);
+ const mark=btn(L(marked?'Marked for review ✓':'Mark for review',marked?'تم وضع علامة للمراجعة ✓':'وضع علامة للمراجعة'),()=>{mock.marks=marked?mock.marks.filter(x=>x!==id):[...mock.marks,id];mockSave();render();document.getElementById('mock-mark')?.focus();},'question-tool',false);mark.id='mock-mark';mark.setAttribute('aria-pressed',String(marked));
+ const prev=btn(L('← Previous','السابق →'),()=>mockJump(mock.index-1),undefined,false),next=btn(L('Next →','← التالي'),()=>mockJump(mock.index+1),'primary',false);
+ prev.disabled=mock.index===0;next.disabled=mock.index===mock.ids.length-1;
+ card.append(add(el('div',undefined,'actions mock-actions'),prev,next),add(el('div',undefined,'question-tools'),mark));
+ const nav=el('details',undefined,'card mock-navigator');nav.open=true;nav.append(T('summary',L('Question navigator','متنقل الأسئلة')));
+ const grid=el('div',undefined,'mock-grid');
+ mock.ids.forEach((qid,i)=>{const state_=qid in mock.answers?'answered':'unanswered',flagged=mock.marks.includes(qid),cell=btn(String(i+1),()=>mockJump(i),'mock-cell '+state_+(flagged?' marked':'')+(i===mock.index?' current':''),false);cell.setAttribute('aria-label',L('Question '+(i+1)+', '+state_+(flagged?', marked for review':''),'السؤال '+(i+1)+'، '+(state_==='answered'?'تمت الإجابة':'دون إجابة')+(flagged?'، عليه علامة':'')));if(i===mock.index)cell.setAttribute('aria-current','true');grid.append(cell);});
+ nav.append(grid);wrap.append(nav);
+ const submit=btn(L('Submit exam','تسليم الاختبار'),()=>{const left=mock.ids.length-Object.keys(mock.answers).length;if(window.confirm(left?L('Submit your exam? '+left+' question'+(left===1?' is':'s are')+' unanswered.','هل تريد تسليم الاختبار؟ يوجد '+left+' سؤالًا دون إجابة.'):L('Submit your exam?','هل تريد تسليم الاختبار؟')))mockSubmit(false);},'primary mock-submit',false);
+ wrap.append(submit,btn(L('Leave and resume later','المغادرة والعودة لاحقًا'),practiceHome,'exit-practice',false),T('p',L('The timer keeps running while you are away.','يستمر المؤقت أثناء غيابك.'),'meta'));
+ clearInterval(mockTimerId);mockTimerId=setInterval(mockTick,1000);
+}
+function showMockResult(){
+ const t=mockTiers.find(x=>x.id===mock.tier),total=mock.ids.length;
+ const rows=mock.ids.map(id=>{const q=snleById.get(id),a=mock.answers[id];return {id,q,a,status:a===undefined?'unanswered':a===q.question[2]?'correct':'incorrect'};});
+ const correct=rows.filter(r=>r.status==='correct').length,wrong=rows.filter(r=>r.status==='incorrect').length,blank=rows.length-correct-wrong,percent=Math.round(correct/total*100);
+ const wrap=el('section',undefined,'lesson mock-exam mock-result');main.append(wrap);
+ const used=Math.min(mock.submitted.at,mock.endsAt)-mock.startedAt;
+ const score=el('section',undefined,'card score-card result-card');
+ score.append(T('p',L('Mock exam complete · '+mockTierName(t),'اكتمل الاختبار التجريبي · '+mockTierName(t)),'eyebrow'),el('h2','Your result'),T('div',correct+' / '+total,'stat'),meter(correct,total,'Correct answers'),T('p',L(percent+'% correct · time used '+mockTime(used)+(mock.submitted.auto?' · time ran out':''),percent+'% إجابات صحيحة · الوقت المستغرق '+mockTime(used)+(mock.submitted.auto?' · انتهى الوقت':'')),'meta'),
+  add(el('div',undefined,'result-metrics'),add(el('div'),T('strong',String(correct)),el('span','Correct')),add(el('div'),el('strong',String(wrong),undefined,false),el('span','To revisit')),add(el('div'),el('strong',String(blank),undefined,false),el('span',L('Unanswered','دون إجابة'),undefined,false))),
+  el('p','This is practice and not an official SCFHS score.','meta'));
+ wrap.append(title('Mock exam','Review what to study next.'),score);
+ const byTopic=new Map();for(const r of rows){const k=snleTopicById.get(r.id),v=byTopic.get(k)||[0,0];v[1]++;if(r.status==='correct')v[0]++;byTopic.set(k,v);}
+ const topics=el('ul',undefined,'snle-weak-results');
+ for(const [key,label] of snleTopics.slice(1)){const v=byTopic.get(key);if(v)topics.append(add(el('li'),el('span',label),T('p',L(v[0]+' of '+v[1]+' correct',v[0]+' صحيحة من '+v[1]),'meta')));}
+ wrap.append(add(el('section',undefined,'card session-review'),el('h2','Results by topic'),topics));
+ const missed=rows.filter(r=>r.status!=='correct').map(r=>r.id);
+ const review=add(el('section',undefined,'card session-review mock-review'),el('h2','Review your answers'));
+ const toggle=btn(L(mockShowAll?'Show only incorrect and unanswered':'Show all questions',mockShowAll?'عرض الأسئلة الخاطئة وغير المجاب عنها فقط':'عرض جميع الأسئلة'),()=>{mockShowAll=!mockShowAll;render();},undefined,false);review.append(toggle);
+ rows.forEach((r,n)=>{
+  if(!mockShowAll&&r.status==='correct')return;
+  const label={correct:L('Correct','صحيحة'),incorrect:L('Incorrect','خاطئة'),unanswered:L('Unanswered','دون إجابة')}[r.status],opts=r.q.question[1],right=r.q.question[2];
+  const item=el('details',undefined,'mock-review-item mock-'+r.status);
+  const stem=r.q.question[0];item.append(add(el('summary'),el('span','Q'+(n+1)+' · '+label+' · ',undefined,false),englishEl('span',stem.length>110?stem.slice(0,107)+'…':stem)));
+  const pic=questionPicture(r.q);if(pic)item.append(pic);
+  item.append(englishEl('p',stem));
+  const list=el('ul',undefined,'mock-review-options');
+  opts.forEach((o,i)=>{const row=add(el('li',undefined,i===right?'answer-correct':(i===r.a?'answer-incorrect':'')),englishEl('strong',(i===right?'✓ ':i===r.a?'✗ ':'')+o));if(i===right||i===r.a)row.append(englishEl('p',(r.q.rationales||[])[i]||''));list.append(row);});
+  item.append(list);if(r.q.keyIdea)item.append(el('h3','Understand the question'),generalIdea(r.q));
+  const dist=answerDistinctions[r.id];if(dist){const [en,ar]=dist,note=el('p',i18n.ar()?ar:en,undefined,false);note.lang=i18n.ar()?'ar':'en';item.append(T('h3',i18n.ar()?'ما الذي قد يغيّر الإجابة؟':'What would change the answer?'),note);}
+  review.append(item);
+ });
+ if(!missed.length&&!mockShowAll)review.append(T('p',L('Every question was answered correctly.','تمت الإجابة عن جميع الأسئلة بشكل صحيح.'),'meta'));
+ wrap.append(review);
+ const actions=el('div',undefined,'actions');
+ if(missed.length)actions.append(btn(L('Practice '+missed.length+' missed questions','تدرّب على '+missed.length+' سؤالًا فاتك'),()=>{mockOpen=false;startQuiz(missed.slice(0,snleSessionLimit),'imported-bank');},'primary',false));
+ actions.append(btn(L('Back to mock exams','العودة إلى الاختبارات التجريبية'),mockClose,missed.length?undefined:'primary',false));
+ wrap.append(actions);
+}
+function snleMockPanel(){
+ const card=add(el('section',undefined,'snle-study-card mock-panel'),el('h3','Mock exams'),el('p','Timed exams with no feedback until you submit. Questions are drawn from every topic and favor ones you have not answered yet.','meta'));
+ if(mock&&!mock.submitted)card.append(T('p',L('Exam in progress · '+mockTime(mock.endsAt-Date.now())+' left','اختبار قيد التنفيذ · المتبقي '+mockTime(mock.endsAt-Date.now())),'meta'),btn(L('Resume mock exam','متابعة الاختبار التجريبي'),openMock,'primary',false));
+ if(mock&&mock.submitted)card.append(btn(L('View your last mock exam result','عرض نتيجة آخر اختبار تجريبي'),openMock,undefined,false));
+ for(const t of mockTiers){const b=btn(mockTierName(t),()=>startMock(t.id),'mock-tier',false);b.disabled=importedBank.length<t.count;card.append(b);}
+ return card;
+}
+function snlePictureCard(){
+ if(!pictureBank.length)return null;
+ const fresh=pictureBank.filter(q=>typeof state.practiceAnswers[q.id]!=='boolean').length,missedPics=pictureBank.filter(q=>state.practiceAnswers[q.id]===false).length;
+ const card=add(el('section',undefined,'snle-study-card picture-card'),el('h3','Picture questions'),T('p',L(pictureBank.length+' questions built around an image, such as ECG strips, syringes and pressure injuries. '+fresh+' not yet answered.',pictureBank.length+' سؤالًا يعتمد على صورة، مثل تخطيط القلب والمحاقن وقرح الضغط. '+fresh+' لم تتم الإجابة عنها بعد.'),'meta'));
+ const ids=[...shuffledIds(pictureBank.filter(q=>typeof state.practiceAnswers[q.id]!=='boolean'),pictureBank.length),...shuffledIds(pictureBank.filter(q=>typeof state.practiceAnswers[q.id]==='boolean'),pictureBank.length)].slice(0,snleSessionLimit-1);
+ card.append(btn(L('Practice picture questions','تدرّب على أسئلة الصور'),()=>startQuiz(ids,'imported-bank'),'primary',false));
+ if(missedPics)card.append(btn(L('Review '+missedPics+' missed picture questions','راجع '+missedPics+' من أسئلة الصور التي أخطأت فيها'),()=>startQuiz(shuffledIds(pictureBank.filter(q=>state.practiceAnswers[q.id]===false),200),'imported-bank'),undefined,false));
+ return card;
+}
+mock=readMock();
 function expandedBankPanel(){
  const panel=add(el('section',undefined,'card expanded-bank snle-bank'),el('p','SNLE exam preparation','eyebrow'),el('h2','SNLE — Saudi Nursing License Exam'),el('p',importedBank.length+' practice questions · Available to every nursing year','snle-count'),el('p','Independent exam preparation; not official SCFHS exam questions.','meta'));panel.id='snle-bank';panel.tabIndex=-1;
  if(!snleAcknowledged){panel.append(snleSourceNotice());return panel;}
  const about=btn('Source files and acknowledgement',()=>{snleAcknowledged=false;try{sessionStorage.removeItem('nursing-snle-source-ack-v1');}catch{}render();document.getElementById('snle-bank')?.focus();},'snle-about');panel.append(about);
  const attempted=importedBank.filter(q=>typeof state.practiceAnswers[q.id]==='boolean');const missed=attempted.filter(q=>state.practiceAnswers[q.id]===false);const unseen=importedBank.filter(q=>typeof state.practiceAnswers[q.id]!=='boolean');
  panel.append(el('p',attempted.length+' / '+importedBank.length+' attempted · '+missed.length+' to revisit','meta'),meter(attempted.length,Math.max(1,importedBank.length),'Question bank progress'));
- if(importedBank.length)panel.append(snleStudyActions(),snleExamBuilder());
+ if(importedBank.length)panel.append(snleStudyActions(),snleMockPanel(),...(pictureBank.length?[snlePictureCard()]:[]),snleExamBuilder());
  if(state.flagged.length)panel.append(btn('Review flagged questions ('+state.flagged.length+')',()=>startQuiz(state.flagged.slice(0,200),'all-practice')));
  if(importedBank.length){const input=el('input',undefined,'bank-search-input');input.type='search';input.placeholder=tr('Search topic or question number');input.setAttribute('aria-label',tr('Search nursing question bank'));const results=el('div',undefined,'bank-search-results');const run=()=>{const value=i18n.digits(input.value||'').trim().toLowerCase();if(!value){results.replaceChildren(el('p','Enter a keyword or question number.','meta'));return;}const numeric=value.match(/^(?:(?:q(?:uestion)?|السؤال|سؤال)\s*)?#?(\d+)$/);const found=importedBank.filter(q=>numeric?q.number===Number(numeric[1]):(q.question[0]+' '+q.keyIdea).toLowerCase().includes(value));results.replaceChildren(el('p',found.length+' matching questions','meta'));if(found.length)results.append(btn('Practice matching questions',()=>{const pool=snlePool('all',snleConfig.mode,found);if(pool.length)startQuiz(shuffledIds(pool,Math.min(snleConfig.count,200)),'imported-bank');else results.append(el('p','No questions match the selected question mode.','meta'));},'primary'));for(const q of found.slice(0,5))results.append(englishBtn('Q'+q.number+' · '+q.question[0],()=>startQuiz([q.id],'imported-bank'),'bank-search-result'));};input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault?.();run();}});panel.append(add(el('div',undefined,'bank-search'),input,btn('Search',run)),results);}
  panel.append(el('p','Flags and question-bank progress are saved on this device. Question reports are sent only when you send the email.','meta'));return panel;
@@ -688,6 +829,7 @@ function showAnswerFeedback(card,item,qkey){
  }
 }
 function showQuiz(){
+ if(mockOpen&&mock){showMock();return;}
  const wrap=el('section',undefined,'lesson');main.append(wrap);
  if(!quizIds.length){showPracticeHome(wrap);return;}
  if(quizIndex>=quizIds.length){showQuizResult(wrap);return;}
@@ -701,7 +843,7 @@ function showQuiz(){
  const report=btn('Report question',()=>{reportKey=reportKey===qkey?'':qkey;render();document.getElementById('report-question')?.focus();},'question-tool');report.id='report-question';report.setAttribute('aria-expanded',String(reportKey===qkey));
  const tools=add(el('div',undefined,'question-tools'),flag,report);
  if(selected===null){const hint=btn(hintKey===qkey?'Hide hint':'Show hint',()=>{hintKey=hintKey===qkey?'':qkey;saveSnleSession();render();document.getElementById('hint-question')?.focus();},'question-tool hint-tool');hint.id='hint-question';hint.setAttribute('aria-pressed',String(hintKey===qkey));tools.append(hint);}
- if(i18n.ar())card.append(el('p','Questions, answer choices and individual rationales remain in English. General concepts are available in Arabic.','language-notice'));card.append(tools,questionHeading(l,hintKey===qkey),el('p','Choose the best answer.','answer-instruction'));
+ if(i18n.ar())card.append(el('p','Questions, answer choices and individual rationales remain in English. General concepts are available in Arabic.','language-notice'));card.append(tools);{const pic=questionPicture(l);if(pic)card.append(pic);}card.append(questionHeading(l,hintKey===qkey),el('p','Choose the best answer.','answer-instruction'));
  if(hintKey===qkey&&selected===null)card.append(el('p','Focus on the highlighted clues in the question.','hint-note'));
  if(reportKey===qkey)card.append(reportPanel(l));
  orderFor(quizMode+':'+quizIndex+':'+l.id,opts.length).forEach(i=>{const opt=opts[i];const b=englishBtn(opt,()=>{if(selected!==null)return;selected=i;if(i===correct)sessionCorrect++;else sessionMissed.push(l.id);if(quizMode==='lesson')state.answers[l.id]=i===correct;state.practiceAnswers[l.id]=i===correct;if(quizMode==='imported-bank')saveSnleSession();else save();render();document.getElementById('feedback')?.focus();},'answer');b.setAttribute('aria-pressed',String(selected===i));if(selected!==null){b.disabled=true;if(i===correct){b.className+=' answer-correct';b.setAttribute('aria-label',opt+' — correct answer');}else if(i===selected){b.className+=' answer-incorrect';b.setAttribute('aria-label',opt+' — your answer, incorrect');}}card.append(b);});
