@@ -36737,6 +36737,265 @@ const items=[
       "Not every mild case requires surgery. Timing may change with associated anomalies, medical fitness and specialist recommendations; defer routine circumcision until urological assessment.",
       "لا تستلزم كل حالة خفيفة الجراحة. وقد يتغير التوقيت حسب التشوهات المصاحبة والحالة الصحية وتوصيات الاختصاصي؛ ويؤجل الختان الروتيني حتى تقييم اختصاصي المسالك البولية."
     ]
+  },
+  {
+    "id": "nf-3039",
+    "number": 3039,
+    "title": "Question 3039",
+    "topic": "pediatric",
+    "question": [
+      "The parents of a nine-year-old with a fracture ask whether every child of this age heals within six to eight weeks. Which response is most appropriate?",
+      [
+        "All fractures heal within exactly six weeks",
+        "Healing depends on the injured bone, fracture pattern, age and clinical progress",
+        "A cast should always be removed after two weeks",
+        "Healing can be confirmed solely by absence of pain"
+      ],
+      1,
+      "Healing depends on the injured bone, fracture pattern, age and clinical progress."
+    ],
+    "keyIdea": "Children often heal faster than adults, but age alone does not predict union. Follow the orthopedic plan, examination and imaging when indicated.",
+    "keyIdeaAr": "غالباً ما تلتئم كسور الأطفال أسرع من البالغين، لكن العمر وحده لا يحدد زمن الالتئام. تُتبع خطة اختصاصي العظام والفحص والتصوير عند الحاجة.",
+    "rationales": [
+      "There is no fixed healing period for all childhood fractures.",
+      "Healing depends on the injured bone, fracture pattern, age and clinical progress.",
+      "Cast duration must follow the orthopedic plan and healing assessment.",
+      "Pain improvement alone does not establish bony union."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1637 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH Melbourne: Fractures (broken bones)",
+        "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Fractures_broken_bones/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/kidsinfo/fact_sheets/Fractures_broken_bones/",
+    "answerDistinction": [
+      "An uncomplicated fracture of a specified bone may have a typical healing range; open, displaced or complicated fractures require individualized assessment.",
+      "قد يكون لكسر غير معقد في عظم محدد نطاق زمني معتاد؛ أما الكسور المفتوحة أو المزاحة أو المعقدة فتحتاج إلى تقييم فردي."
+    ]
+  },
+  {
+    "id": "nf-3040",
+    "number": 3040,
+    "title": "Question 3040",
+    "topic": "pediatric",
+    "question": [
+      "A healthy term infant is growing at an average rate during the first six months. Approximately how much total length gain is expected over this period?",
+      [
+        "2 cm",
+        "5 cm",
+        "15 cm",
+        "40 cm"
+      ],
+      2,
+      "At about 2.5 cm per month, six months corresponds to approximately 15 cm."
+    ],
+    "keyIdea": "Linear growth is rapid in early infancy; approximate averages help with exam calculations, while serial measurements on appropriate growth charts guide clinical assessment.",
+    "keyIdeaAr": "يكون نمو الطول سريعاً في بداية الرضاعة؛ تفيد المتوسطات التقريبية في الحسابات، بينما يعتمد التقييم السريري على القياسات المتتابعة على مخططات النمو المناسبة.",
+    "rationales": [
+      "Two centimetres is closer to a single month's gain than the six-month total.",
+      "Five centimetres is substantially below the approximate six-month average.",
+      "At about 2.5 cm per month, six months corresponds to approximately 15 cm.",
+      "Forty centimetres is substantially above typical six-month growth."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1649 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Physical growth of infants and children",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/growth-and-development/physical-growth-of-infants-and-children"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/growth-and-development/physical-growth-of-infants-and-children",
+    "answerDistinction": [
+      "The rate typically slows during the second half of infancy. Gestational age, measurement technique and growth trajectory matter more than a single exact target.",
+      "يتباطأ المعدل عادة في النصف الثاني من السنة الأولى. ويهم العمر الحملي وطريقة القياس ومسار النمو أكثر من رقم مستهدف واحد."
+    ]
+  },
+  {
+    "id": "nf-3041",
+    "number": 3041,
+    "title": "Question 3041",
+    "topic": "pediatric",
+    "question": [
+      "A school-age child has sore throat, fever, rhinorrhea and oral ulcers. Which interpretation is most consistent with this combination of symptoms?",
+      [
+        "Acute rheumatic fever is confirmed",
+        "Viral pharyngitis is more likely than group A streptococcal pharyngitis",
+        "All sore throats require immediate antibiotics",
+        "A negative rheumatic fever assessment identifies the specific virus"
+      ],
+      1,
+      "Rhinorrhea and oral ulcers favor a viral cause rather than typical group A streptococcal pharyngitis."
+    ],
+    "keyIdea": "Viral features help distinguish pharyngitis causes; when clear viral features are absent, appropriate GAS testing may be needed rather than guessing from examination alone.",
+    "keyIdeaAr": "تساعد السمات الفيروسية في التفريق بين أسباب التهاب البلعوم؛ وعند غيابها قد يلزم اختبار العقديات من المجموعة أ بدلاً من الاعتماد على الفحص وحده.",
+    "rationales": [
+      "These findings do not establish acute rheumatic fever.",
+      "Rhinorrhea and oral ulcers favor a viral cause rather than typical group A streptococcal pharyngitis.",
+      "Antibiotics are not indicated for viral pharyngitis.",
+      "A negative rheumatic fever assessment does not identify a viral pathogen."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1666 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Group A streptococcal pharyngitis",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+    "answerDistinction": [
+      "If the child has a typical streptococcal presentation without clear viral features, follow local testing guidance. Respiratory distress or inability to swallow requires urgent assessment.",
+      "إذا ظهرت سمات نموذجية للعقديات دون علامات فيروسية واضحة فتُتبع إرشادات الاختبار المحلية. ويستدعي ضيق التنفس أو العجز عن البلع تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-3042",
+    "number": 3042,
+    "title": "Question 3042",
+    "topic": "pediatric",
+    "question": [
+      "A child taking an antiseizure medication has recurrent seizures despite the prescribed regimen. The clinical team is considering therapeutic drug monitoring. Which statement is most accurate?",
+      [
+        "Every antiseizure medication requires daily serum measurements for life",
+        "Serum levels replace assessment of seizure frequency",
+        "Drug-level monitoring may be useful for selected medications and clinical indications",
+        "A normal serum concentration rules out all medication adverse effects"
+      ],
+      2,
+      "Drug-level monitoring may help evaluate uncontrolled seizures, suspected toxicity or adherence when appropriate for the medication."
+    ],
+    "keyIdea": "Antiseizure medication monitoring is drug- and indication-specific; use clinical findings together with levels when indicated rather than universal routine testing.",
+    "keyIdeaAr": "تعتمد مراقبة أدوية الصرع على نوع الدواء والداعي السريري؛ وتُستخدم النتائج المخبرية عند الحاجة مع التقييم السريري بدلاً من الفحص الروتيني للجميع.",
+    "rationales": [
+      "Daily lifelong measurements are not routinely required for all medications.",
+      "Clinical response, adherence and adverse effects remain important.",
+      "Drug-level monitoring may help evaluate uncontrolled seizures, suspected toxicity or adherence when appropriate for the medication.",
+      "Adverse effects can occur despite concentrations within a reference range."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1682 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG217: Treatment and monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng217/chapter/4-Principles-of-treatment-safety-monitoring-and-withdrawal"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng217/chapter/4-Principles-of-treatment-safety-monitoring-and-withdrawal",
+    "answerDistinction": [
+      "For stable seizure control without a specific indication, repeated serum levels may not be necessary. Follow the prescriber's medication-specific plan and do not stop treatment abruptly.",
+      "عند استقرار السيطرة على النوبات دون داعٍ محدد قد لا يلزم تكرار قياس المستوى. تُتبع خطة الطبيب الخاصة بالدواء ولا يُوقف العلاج فجأة."
+    ]
+  },
+  {
+    "id": "nf-3043",
+    "number": 3043,
+    "title": "Question 3043",
+    "topic": "pediatric",
+    "question": [
+      "The parents of a school-age child with Down syndrome ask which long-term daily-living goal is appropriate. Which goal should the nurse recommend?",
+      [
+        "Complete all personal-care tasks for the child regardless of ability",
+        "Avoid teaching new skills because development may be delayed",
+        "Require the child to perform all tasks without assistance immediately",
+        "Encourage increasing independence in hygiene and self-care with individualized support"
+      ],
+      3,
+      "Encouraging independence with appropriate support promotes participation and functional development."
+    ],
+    "keyIdea": "Support functional independence through realistic goals, practice, accommodations and collaboration with family and therapy teams.",
+    "keyIdeaAr": "يُدعم الاستقلال الوظيفي بأهداف واقعية وممارسة وتكييف مناسب وتعاون مع الأسرة وفريق العلاج.",
+    "rationales": [
+      "Unnecessary assistance can limit opportunities to develop skills.",
+      "Children with Down syndrome can learn and benefit from individualized teaching.",
+      "Goals must be achievable and matched to developmental ability and safety.",
+      "Encouraging independence with appropriate support promotes participation and functional development."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1688 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Health supervision for children and adolescents with Down syndrome",
+        "url": "https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-Children-and-Adolescents"
+      }
+    ],
+    "reference": "https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-Children-and-Adolescents",
+    "answerDistinction": [
+      "If the child has a motor, sensory or cognitive limitation, adapt tasks and provide the necessary assistance rather than insisting on unsupported independence.",
+      "إذا كان الطفل يعاني من صعوبات حركية أو حسية أو معرفية فتُكيّف المهام وتُقدَّم المساعدة اللازمة بدلاً من الإصرار على الاستقلال دون دعم."
+    ]
+  },
+  {
+    "id": "nf-3044",
+    "number": 3044,
+    "title": "Question 3044",
+    "topic": "pediatric",
+    "question": [
+      "A healthy term infant weighed 3 kg at birth. Using the approximate rule for average weight gain during infancy, what weight is expected near 12 months?",
+      [
+        "3 kg",
+        "6 kg",
+        "9 kg",
+        "15 kg"
+      ],
+      2,
+      "Birth weight is approximately tripled by one year: 3 × 3 = 9 kg."
+    ],
+    "keyIdea": "Birth weight commonly doubles by around five months and triples by about one year; these are approximate teaching rules, not mandatory individual targets.",
+    "keyIdeaAr": "يتضاعف وزن الولادة عادة قرب الشهر الخامس ويبلغ نحو ثلاثة أمثاله عند عمر سنة؛ وهذه قواعد تعليمية تقريبية وليست أهدافاً إلزامية لكل طفل.",
+    "rationales": [
+      "Remaining at birth weight at one year would be concerning.",
+      "Six kilograms is approximately twice the birth weight, a typical earlier milestone.",
+      "Birth weight is approximately tripled by one year: 3 × 3 = 9 kg.",
+      "Fifteen kilograms is five times the birth weight, not the usual one-year approximation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1698 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Physical growth of infants and children",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/growth-and-development/physical-growth-of-infants-and-children"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/growth-and-development/physical-growth-of-infants-and-children",
+    "answerDistinction": [
+      "Assess serial growth using appropriate charts, nutritional history and clinical status; use corrected age when indicated for infants born preterm.",
+      "يُقيَّم النمو المتتابع بمخططات النمو المناسبة والتاريخ الغذائي والحالة السريرية؛ ويُستخدم العمر المصحح عند الحاجة للرضع المولودين قبل الأوان."
+    ]
+  },
+  {
+    "id": "nf-3045",
+    "number": 3045,
+    "title": "Question 3045",
+    "topic": "pediatric",
+    "question": [
+      "An infant with a suspected tracheoesophageal fistula develops coughing, cyanosis and new crackles during an attempted oral feed. What is the priority nursing response?",
+      [
+        "Continue feeding to determine whether symptoms recur",
+        "Stop oral feeding, assess airway and breathing, and urgently escalate",
+        "Give another oral fluid to clear the secretions",
+        "Document the findings as expected and reassess at the next routine visit"
+      ],
+      1,
+      "Stop oral feeding, assess airway and breathing, and urgently escalate because aspiration and respiratory compromise are possible."
+    ],
+    "keyIdea": "A tracheoesophageal fistula can permit material to enter the airway. Coughing and cyanosis with feeding are important warning signs; crackles alone are nonspecific.",
+    "keyIdeaAr": "قد يسمح الناسور الرغامي المريئي بدخول المواد إلى مجرى الهواء. ويُعد السعال والزرقة أثناء التغذية علامتي إنذار مهمتين؛ أما الخراخر وحدها فهي غير نوعية.",
+    "rationales": [
+      "Continuing the feed risks further aspiration.",
+      "Stop oral feeding, assess airway and breathing, and urgently escalate because aspiration and respiratory compromise are possible.",
+      "Additional oral intake may worsen aspiration.",
+      "Cyanosis and new respiratory abnormalities require immediate assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1702 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Esophageal atresia",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/esophageal-atresia"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/esophageal-atresia",
+    "answerDistinction": [
+      "In a diagnosed unrepaired esophageal atresia with fistula, follow the specialist preoperative plan, which generally includes withholding oral feeds and prescribed pouch drainage. Respiratory compromise takes priority over routine care.",
+      "في رتق المريء المشخص مع ناسور قبل الإصلاح تُتبع خطة الفريق المتخصص التي تشمل عادة منع التغذية الفموية وتصريف الجيب حسب الوصفة. ويُعطى اضطراب التنفس الأولوية على الرعاية الروتينية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
