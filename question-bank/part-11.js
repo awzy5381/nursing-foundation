@@ -44156,6 +44156,285 @@ const items=[
       "When a question specifies a condition such as cleft repair, use the condition-specific timing recommendation. For an older child concerned about appearance, provide honest age-appropriate information and child-life support.",
       "إذا حدد السؤال حالة مثل إصلاح الشق، فاعتمد التوقيت الموصى به لتلك الحالة. وعند قلق الطفل الأكبر بشأن المظهر، قدم معلومات صادقة مناسبة لعمره ودعم اختصاصي حياة الطفل."
     ]
+  },
+  {
+    "id": "nf-3238",
+    "number": 3238,
+    "title": "Question 3238",
+    "topic": "community",
+    "question": [
+      "An older adult with chronic lung disease requires ongoing care after an acute admission. The family is considering discharge because they cannot afford continued hospitalization. What is the most appropriate nursing action?",
+      [
+        "Assume no long-term care is available for noncitizens",
+        "Arrange a multidisciplinary discharge assessment, including social work and available funding or care options",
+        "Discharge immediately without assessing the patient's needs",
+        "Insist that the family pay before discussing care alternatives"
+      ],
+      1,
+      "Assess medical and social needs, involve the patient and family, and coordinate with the discharge team to identify feasible safe care."
+    ],
+    "keyIdea": "Identify the actual financial and practical barriers, and coordinate a safe transition rather than generalizing eligibility by nationality.",
+    "keyIdeaAr": "حدد العوائق المالية والعملية الفعلية ونسق انتقالاً آمناً للرعاية بدلاً من تعميم الأهلية بناء على الجنسية.",
+    "rationales": [
+      "Nationality alone cannot establish which care services or benefits are available.",
+      "Assess medical and social needs, involve the patient and family, and coordinate with the discharge team to identify feasible safe care.",
+      "Financial concerns do not remove the need for clinical assessment and safe transition planning.",
+      "Care coordination and respectful discussion should not be withheld because of financial concerns."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 91 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AHRQ: Discharge planning and transitions of care",
+        "url": "https://psnet.ahrq.gov/primer/discharge-planning-and-transitions-care"
+      },
+      {
+        "label": "Systematic review: social work support for older adults at discharge",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36180976/"
+      }
+    ],
+    "reference": "https://psnet.ahrq.gov/primer/discharge-planning-and-transitions-care",
+    "answerDistinction": [
+      "If the question asks about eligibility for a particular Saudi service, use its current official criteria and the patient's insurance or residency circumstances. If the patient is unstable, prioritize clinical assessment and escalation.",
+      "إذا كان السؤال عن أهلية خدمة سعودية محددة، فارجع إلى شروطها الرسمية الحالية وظروف التأمين والإقامة. وإذا كان المريض غير مستقر، فأعط الأولوية للتقييم السريري والتصعيد."
+    ]
+  },
+  {
+    "id": "nf-3239",
+    "number": 3239,
+    "title": "Question 3239",
+    "topic": "community",
+    "question": [
+      "In the Saudi Ministry of Health national immunization schedule chart printed in December 2019, which two vaccines appear specifically in the nine-month age column, excluding the separate influenza schedule?",
+      [
+        "Hepatitis B and BCG",
+        "Rotavirus and Hib",
+        "Single-antigen measles and quadrivalent meningococcal conjugate vaccine (MCV4)",
+        "Hepatitis A and varicella"
+      ],
+      2,
+      "The chart lists single-antigen measles and MCV4 at nine months."
+    ],
+    "keyIdea": "Interpret vaccine schedules by country, edition, age and previous doses. This item tests a specified published Saudi chart, not a claim that an older chart is necessarily the current clinical schedule.",
+    "keyIdeaAr": "فسر جداول التطعيم وفق الدولة وإصدار الجدول والعمر والجرعات السابقة. يختبر هذا السؤال جدولاً سعودياً منشوراً محدداً ولا يفترض أن الجدول القديم هو الجدول السريري الحالي بالضرورة.",
+    "rationales": [
+      "These are not the two entries in the specified nine-month column.",
+      "These vaccines are listed at earlier infant ages in that chart.",
+      "The chart lists single-antigen measles and MCV4 at nine months.",
+      "These are listed at other ages in the specified chart."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 139 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi MOH: National Immunization Schedule, chart print dated December 2019",
+        "url": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/healthtips/documents/immunization-schedule.pdf"
+      },
+      {
+        "label": "Saudi MOH: Vaccination follow-up service",
+        "url": "https://www.moh.gov.sa/en/eservices/cards/pages/vaccination-follow-up.aspx"
+      }
+    ],
+    "reference": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/healthtips/documents/immunization-schedule.pdf",
+    "answerDistinction": [
+      "For real-time vaccination decisions, verify the current Saudi MOH schedule, catch-up requirements, prior doses and contraindications. The MMR schedule is distinct from the single-antigen measles entry in the specified chart.",
+      "لاتخاذ قرار تطعيم حالي، تحقق من جدول وزارة الصحة السعودية الحالي والجرعات التعويضية والجرعات السابقة وموانع التطعيم. ويختلف جدول اللقاح الثلاثي الفيروسي عن إدراج لقاح الحصبة المفرد في الجدول المحدد."
+    ]
+  },
+  {
+    "id": "nf-3240",
+    "number": 3240,
+    "title": "Question 3240",
+    "topic": "maternity",
+    "question": [
+      "A hospitalized pregnant patient reports dizziness when standing. Which approach should the nurse use to assess and reduce the patient's fall risk?",
+      [
+        "Use the hospital-approved risk assessment tool appropriate to the obstetric population and assess individual risk factors",
+        "Assume pregnancy protects against falls",
+        "Use a pediatric fall scale regardless of local policy",
+        "Choose the Morse Fall Scale as the only valid tool for every pregnant patient"
+      ],
+      0,
+      "A population-appropriate approved tool plus individual assessment supports targeted fall prevention."
+    ],
+    "keyIdea": "Fall prevention requires an individualized assessment and a tool suitable for the care setting. Obstetric-specific tools can account for population-specific factors.",
+    "keyIdeaAr": "تتطلب الوقاية من السقوط تقييماً فردياً وأداة مناسبة لبيئة الرعاية. ويمكن للأدوات الخاصة بالتوليد مراعاة عوامل الخطورة المميزة لهذه الفئة.",
+    "rationales": [
+      "A population-appropriate approved tool plus individual assessment supports targeted fall prevention.",
+      "Pregnancy can introduce additional fall risk factors.",
+      "A pediatric instrument is not automatically appropriate for an adult obstetric patient.",
+      "The Morse scale may be used by some institutions, but obstetric-specific tools also exist; no universal tool is established for all settings."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 288 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Comparative analysis of Morse and obstetric fall-risk tools",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39987950/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/39987950/",
+    "answerDistinction": [
+      "If the question explicitly identifies a hospital using Morse, follow that policy. If symptomatic hypotension, bleeding or another acute cause is suspected, assess and escalate rather than relying only on a score.",
+      "إذا حدد السؤال مستشفى يستخدم مقياس مورس، فاتبع سياسته. وعند الاشتباه بانخفاض ضغط عرضي أو نزف أو سبب حاد آخر، قيّم الحالة وصعّد الرعاية بدلاً من الاعتماد على الدرجة وحدها."
+    ]
+  },
+  {
+    "id": "nf-3241",
+    "number": 3241,
+    "title": "Question 3241",
+    "topic": "mental",
+    "question": [
+      "A nursing assistant is helping a stable hospitalized patient with known dementia who becomes distressed in a noisy room. Which action is appropriate?",
+      [
+        "Raise the voice and argue about the patient's mistakes",
+        "Speak calmly, reduce unnecessary noise and use short respectful instructions",
+        "Restrain the patient's arms to prevent disagreement",
+        "Ignore the patient until the distress stops"
+      ],
+      1,
+      "A quiet setting and calm, respectful communication support comprehension and reassurance."
+    ],
+    "keyIdea": "Use person-centered communication and reduce environmental overstimulation in dementia care.",
+    "keyIdeaAr": "استخدم تواصلاً يركز على الشخص وقلل المثيرات البيئية الزائدة عند رعاية المصاب بالخرف.",
+    "rationales": [
+      "Arguing or shouting can increase distress.",
+      "A quiet setting and calm, respectful communication support comprehension and reassurance.",
+      "Restraint is not an appropriate response to disagreement or distress alone.",
+      "Distress requires assessment and a supportive response."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 307 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Alzheimer's Society: communication during hospital stay",
+        "url": "https://www.alzheimers.org.uk/get-support/help-dementia-care/during-hospital-stay"
+      }
+    ],
+    "reference": "https://www.alzheimers.org.uk/get-support/help-dementia-care/during-hospital-stay",
+    "answerDistinction": [
+      "New or fluctuating confusion compared with baseline may indicate delirium or another acute illness and requires nursing assessment and escalation. Do not assume all confusion is due to dementia.",
+      "قد يشير الارتباك الجديد أو المتقلب مقارنة بالحالة الأساسية إلى الهذيان أو مرض حاد آخر ويستلزم التقييم التمريضي والتصعيد. لا تفترض أن كل ارتباك سببه الخرف."
+    ]
+  },
+  {
+    "id": "nf-3242",
+    "number": 3242,
+    "title": "Question 3242",
+    "topic": "fundamentals",
+    "question": [
+      "A patient provides a small clean-catch urine specimen for routine urinalysis. Before deciding whether the sample is sufficient, what should the nurse check?",
+      [
+        "A universal rule requiring exactly 30 mL for every test",
+        "The specific laboratory's required volume, collection container and test method",
+        "Whether the sample can be diluted with tap water",
+        "Whether every urine test requires a 24-hour collection"
+      ],
+      1,
+      "The receiving laboratory's requirements determine the acceptable sample volume and handling."
+    ],
+    "keyIdea": "Specimen acceptability depends on the test, container and laboratory-specific minimum volume; do not dilute or improvise.",
+    "keyIdeaAr": "تعتمد صلاحية العينة على الفحص والوعاء والحد الأدنى للحجم الذي يحدده المختبر؛ ولا تخفف العينة أو ترتجل طريقة جمعها.",
+    "rationales": [
+      "Volume requirements vary with the laboratory and test method.",
+      "The receiving laboratory's requirements determine the acceptable sample volume and handling.",
+      "Adding water alters the specimen and can invalidate results.",
+      "Routine urinalysis does not universally require a timed collection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 318 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "UW Medicine: complete urinalysis specimen requirements",
+        "url": "https://testguide.labmed.uw.edu/view/UAC?tabs=no"
+      },
+      {
+        "label": "University of Florida: urology specimen collection",
+        "url": "https://pathlabs.ufl.edu/client-services/specimen-shipping/specimen-collection-procedures-urology/"
+      }
+    ],
+    "reference": "https://testguide.labmed.uw.edu/view/UAC?tabs=no",
+    "answerDistinction": [
+      "A culture, a preservative tube, a timed collection or a specific pediatric method may have different volume and handling requirements.",
+      "قد تختلف متطلبات الحجم والتعامل عند طلب مزرعة أو استخدام أنبوب مادة حافظة أو جمع عينة زمنية أو طريقة خاصة بالأطفال."
+    ]
+  },
+  {
+    "id": "nf-3243",
+    "number": 3243,
+    "title": "Question 3243",
+    "topic": "fundamentals",
+    "question": [
+      "An adult is being positioned prone by a trained team using an approved positioning protocol. Which principle reduces avoidable abdominal compression?",
+      [
+        "Concentrate the patient's weight directly on the abdomen",
+        "Support and pad the chest and pelvis as appropriate while allowing abdominal expansion and checking pressure points",
+        "Place all weight on the face and neck",
+        "Omit pressure checks once the patient is positioned"
+      ],
+      1,
+      "Appropriate supports, alignment and pressure checks help minimize abdominal compression and protect vulnerable tissues."
+    ],
+    "keyIdea": "Prone care prioritizes airway, alignment, ventilation and pressure protection; support placement is individualized to the indication and equipment.",
+    "keyIdeaAr": "تعطي الرعاية في وضعية الانبطاح الأولوية لمجرى الهواء والمحاذاة والتهوية والوقاية من الضغط، ويخصص موضع الدعامات حسب الاستطباب والمعدات.",
+    "rationales": [
+      "Concentrating pressure on the abdomen can impair expansion and increase pressure-related risk.",
+      "Appropriate supports, alignment and pressure checks help minimize abdominal compression and protect vulnerable tissues.",
+      "Direct facial or neck loading is unsafe.",
+      "Ongoing reassessment is necessary because pressure and device-related injury can develop over time."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 329 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Nursing care related to surgical position",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10152920/"
+      },
+      {
+        "label": "A primer on proning in the emergency department",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/emp2.12175"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10152920/",
+    "answerDistinction": [
+      "Surgical positioning, awake proning and ventilated ICU proning have different protocols. Airway compromise or hemodynamic deterioration requires urgent assessment and escalation.",
+      "تختلف بروتوكولات الانبطاح الجراحي والانبطاح لدى المريض المستيقظ والانبطاح مع التهوية الآلية في العناية المركزة. ويستلزم تضرر مجرى الهواء أو تدهور الدورة الدموية تقييماً وتصعيداً عاجلين."
+    ]
+  },
+  {
+    "id": "nf-3244",
+    "number": 3244,
+    "title": "Question 3244",
+    "topic": "fundamentals",
+    "question": [
+      "A trained nursing team is preparing to reposition an adult upward in bed using an appropriate draw sheet under the local safe-handling protocol. Which placement principle is correct?",
+      [
+        "Support the patient's shoulders and hips on the sheet, with the head protected or supported as required by the technique",
+        "Place the sheet only under the ankles",
+        "Place the sheet only beneath the lumbar spine",
+        "Pull directly on the patient's arms instead of using the approved aid"
+      ],
+      0,
+      "Supporting the heavier body regions distributes the repositioning force; protect the head and neck and follow the technique's requirements."
+    ],
+    "keyIdea": "Use an appropriate repositioning aid, enough trained staff and friction reduction; do not rely on a universal sheet length for all devices.",
+    "keyIdeaAr": "استخدم وسيلة مناسبة لتغيير الوضعية وعدداً كافياً من العاملين المدربين وتقليل الاحتكاك؛ ولا تعتمد طولاً موحداً للملاءة في جميع الأجهزة.",
+    "rationales": [
+      "Supporting the heavier body regions distributes the repositioning force; protect the head and neck and follow the technique's requirements.",
+      "An ankle-only sheet does not support the main body weight.",
+      "A narrow lumbar-only sheet does not adequately support the shoulders and pelvis.",
+      "Pulling on the arms risks injury and does not follow safe-handling principles."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 330 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Pulling a patient up in bed",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000429.htm"
+      },
+      {
+        "label": "Open RN: Mobility",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK591828/"
+      }
+    ],
+    "reference": "https://medlineplus.gov/ency/patientinstructions/000429.htm",
+    "answerDistinction": [
+      "If the patient cannot assist, is heavy or has mobility restrictions, follow the facility's mechanical lift or friction-reducing device policy rather than attempting an unsafe manual lift.",
+      "إذا كان المريض لا يستطيع المساعدة أو كان وزنه مرتفعاً أو لديه قيود حركية، فاتبع سياسة المنشأة بشأن الرافعة الآلية أو وسائل تقليل الاحتكاك بدلاً من الرفع اليدوي غير الآمن."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
