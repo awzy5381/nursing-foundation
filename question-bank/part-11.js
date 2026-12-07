@@ -40826,14 +40826,18 @@ const items=[
     "pdfSource": "snle_remaining_questions.csv, data row 1273 (adapted recall; options authored)",
     "clinicalReferences": [
       {
+        "label": "Open RN 2025: Nursing interventions during mania",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK616988/table/ch8.tab7/?report=objectonly"
+      },
+      {
         "label": "NICE CG185: Bipolar disorder",
         "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations"
       }
     ],
-    "reference": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+    "reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK616988/table/ch8.tab7/?report=objectonly",
     "answerDistinction": [
-      "If a patient cannot sit for meals, appropriate portable nutrient-dense options may help; swallowing safety and medical stability determine the plan.",
-      "إذا تعذر الجلوس للوجبات فقد تساعد أطعمة مغذية سهلة الحمل؛ وتحدد سلامة البلع والاستقرار الطبي الخطة."
+      "If the patient cannot sit for meals, frequent energy- and protein-rich finger foods and drinks may help when safe. Individualize to nutritional needs, swallowing safety and medical status.",
+      "إذا تعذر على المريض الجلوس للوجبات فقد تساعد الوجبات الخفيفة المتكررة الغنية بالطاقة والبروتين والمشروبات عندما تكون آمنة. تُفرد الخطة وفق الاحتياجات الغذائية وسلامة البلع والحالة الطبية."
     ]
   },
   {
