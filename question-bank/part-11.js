@@ -41616,6 +41616,302 @@ const items=[
       "Coughing, wet voice or recurrent chest infections during meals warrant swallowing reassessment and specialist referral; follow the prescribed food texture plan.",
       "يستلزم السعال أو الصوت الرطب أو عدوى الصدر المتكررة أثناء الوجبات إعادة تقييم البلع والإحالة التخصصية؛ وتُتبع خطة قوام الطعام المقررة."
     ]
+  },
+  {
+    "id": "nf-3170",
+    "number": 3170,
+    "title": "Question 3170",
+    "topic": "mental",
+    "question": [
+      "A patient being assessed for schizophrenia has markedly disorganized speech and behavior. Which description uses current clinical terminology?",
+      [
+        "A defining feature of a separate hebephrenic subtype",
+        "Disorganization symptoms that may occur in schizophrenia",
+        "Evidence of dissociative identity disorder",
+        "A finding that alone establishes schizophrenia"
+      ],
+      1,
+      "Disorganized thought, speech and behavior are recognized symptom domains."
+    ],
+    "keyIdea": "Disorganization is a symptom domain, not a current schizophrenia subtype.",
+    "keyIdeaAr": "اضطراب تنظيم التفكير والكلام والسلوك من مجالات أعراض الفصام، وليس نوعاً فرعياً تشخيصياً مستقلاً حالياً.",
+    "rationales": [
+      "Historical subtypes are no longer used in current diagnostic classification.",
+      "Disorganized thought, speech and behavior are recognized symptom domains.",
+      "Dissociative identity disorder is a different condition.",
+      "Diagnosis requires a broader assessment and exclusion of other causes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1272 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIMH: Schizophrenia",
+        "url": "https://www.nimh.nih.gov/health/publications/schizophrenia"
+      }
+    ],
+    "reference": "https://www.nimh.nih.gov/health/publications/schizophrenia",
+    "answerDistinction": [
+      "Sudden laughter alone is nonspecific; evaluate mood, thought, behavior and medical or substance-related causes.",
+      "الضحك المفاجئ وحده غير نوعي؛ يجب تقييم المزاج والتفكير والسلوك والأسباب الطبية أو المتعلقة بالمواد."
+    ]
+  },
+  {
+    "id": "nf-3171",
+    "number": 3171,
+    "title": "Question 3171",
+    "topic": "mental",
+    "question": [
+      "During assessment using Peplau's anxiety model, a patient has a very narrow perceptual field, cannot concentrate on complex instructions and needs repeated simple directions, but can still respond to the nurse. Which level best fits?",
+      [
+        "Mild",
+        "Moderate",
+        "Severe",
+        "Panic"
+      ],
+      2,
+      "Severe anxiety markedly restricts attention and problem solving."
+    ],
+    "keyIdea": "Severe anxiety limits information processing; use calm, brief instructions and assess safety.",
+    "keyIdeaAr": "القلق الشديد يحد من معالجة المعلومات؛ استخدم تعليمات قصيرة وهادئة وقيّم السلامة.",
+    "rationales": [
+      "Mild anxiety generally preserves or improves attention.",
+      "Moderate anxiety narrows attention but permits refocusing more readily.",
+      "Severe anxiety markedly restricts attention and problem solving.",
+      "Panic may cause extreme disorganization and inability to respond effectively."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1316 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN: Anxiety disorders",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK617006/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK617006/",
+    "answerDistinction": [
+      "If the person cannot respond effectively at all or shows profound disorganization, consider panic-level anxiety while excluding medical causes.",
+      "إذا تعذر على الشخص الاستجابة بفعالية أو ظهر اضطراب شديد في السلوك، ففكر في مستوى الهلع مع استبعاد الأسباب الطبية."
+    ]
+  },
+  {
+    "id": "nf-3172",
+    "number": 3172,
+    "title": "Question 3172",
+    "topic": "mental",
+    "question": [
+      "In Erikson's psychosocial development theory, which developmental task is conventionally associated with early adulthood?",
+      [
+        "Trust versus mistrust",
+        "Industry versus inferiority",
+        "Intimacy versus isolation",
+        "Integrity versus despair"
+      ],
+      2,
+      "Early adulthood is conventionally associated with intimacy versus isolation."
+    ],
+    "keyIdea": "Developmental models are educational frameworks, not psychiatric diagnostic tests.",
+    "keyIdeaAr": "نماذج النمو أطر تعليمية وليست اختبارات لتشخيص الاضطرابات النفسية.",
+    "rationales": [
+      "Trust versus mistrust is associated with infancy.",
+      "Industry versus inferiority is associated with school age.",
+      "Early adulthood is conventionally associated with intimacy versus isolation.",
+      "Integrity versus despair is associated with later adulthood."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1332 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Interpersonal theories and therapies",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/2-2-interpersonal-theories-and-therapies"
+      }
+    ],
+    "reference": "https://openstax.org/books/psychiatric-mental-health/pages/2-2-interpersonal-theories-and-therapies",
+    "answerDistinction": [
+      "Identity versus role confusion is typically associated with adolescence; an individual's social withdrawal does not prove failure of a developmental stage.",
+      "يرتبط تكوين الهوية مقابل اضطراب الدور عادة بالمراهقة؛ ولا يثبت الانسحاب الاجتماعي وحده الفشل في مرحلة نمائية."
+    ]
+  },
+  {
+    "id": "nf-3173",
+    "number": 3173,
+    "title": "Question 3173",
+    "topic": "medical",
+    "question": [
+      "A patient with an external ventricular drain connected to a fluid-filled ICP transducer is repositioned. What should the trained nurse verify before interpreting the pressure reading?",
+      [
+        "The drainage chamber is placed at floor level",
+        "The transducer remains level with the prescribed anatomical reference and the system is configured for measurement",
+        "The drainage height is increased without an order",
+        "Every implanted ICP probe is re-zeroed at the bedside"
+      ],
+      1,
+      "Correct leveling and the prescribed measurement configuration are essential."
+    ],
+    "keyIdea": "A fluid-filled EVD pressure system is position dependent; follow the device and institutional protocol.",
+    "keyIdeaAr": "يعتمد قياس الضغط عبر نظام التصريف البطيني المملوء بالسائل على الوضعية؛ اتبع بروتوكول الجهاز والمؤسسة.",
+    "rationales": [
+      "Floor placement can cause incorrect readings and unsafe drainage.",
+      "Correct leveling and the prescribed measurement configuration are essential.",
+      "Drainage settings must follow the prescribed plan.",
+      "Some implanted sensors must not be re-zeroed after insertion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1349 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: External ventricular drains and ICP monitoring",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/External_Ventricular_Drains_and_Intracranial_Pressure_Monitoring/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/External_Ventricular_Drains_and_Intracranial_Pressure_Monitoring/",
+    "answerDistinction": [
+      "An intraparenchymal sensor differs from a fluid-filled EVD; zeroing and measurement configuration must follow the specific device instructions.",
+      "يختلف المستشعر داخل نسيج الدماغ عن نظام التصريف البطيني المملوء بالسائل؛ يجب اتباع تعليمات الجهاز الخاصة بالتصفير والقياس."
+    ]
+  },
+  {
+    "id": "nf-3174",
+    "number": 3174,
+    "title": "Question 3174",
+    "topic": "medical",
+    "question": [
+      "During observation after a head injury, a child who was previously alert becomes unusually drowsy and repeatedly falls asleep, although still responding when spoken to. What is the priority nursing action?",
+      [
+        "Allow uninterrupted sleep until the next routine observation",
+        "Give a sedative to improve rest",
+        "Promptly reassess neurological status and vital signs and escalate the change",
+        "Document normal sleep because the child can respond"
+      ],
+      2,
+      "A change in consciousness warrants immediate reassessment and escalation."
+    ],
+    "keyIdea": "New or increasing drowsiness after head injury is a warning sign, even if the child remains arousable.",
+    "keyIdeaAr": "النعاس الجديد أو المتزايد بعد إصابة الرأس علامة تحذيرية حتى إذا كان الطفل يستجيب عند إيقاظه.",
+    "rationales": [
+      "New drowsiness after head injury requires prompt evaluation.",
+      "Sedation can obscure neurological deterioration and is not indicated here.",
+      "A change in consciousness warrants immediate reassessment and escalation.",
+      "Response to speech does not exclude neurological deterioration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1358 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Head injury guideline",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/head_injury_guideline/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/head_injury_guideline/",
+    "answerDistinction": [
+      "Normal sleep in a neurologically stable child differs from new abnormal drowsiness; assess change from baseline rather than relying on a label such as lethargy.",
+      "يختلف النوم الطبيعي لدى طفل مستقر عصبياً عن النعاس غير الطبيعي الجديد؛ قيّم التغير عن الحالة الأساسية بدلاً من الاكتفاء بوصف الخمول."
+    ]
+  },
+  {
+    "id": "nf-3175",
+    "number": 3175,
+    "title": "Question 3175",
+    "topic": "medical",
+    "question": [
+      "A patient reports gradually worsening hearing. The nurse notices that the patient sometimes responds to ordinary speech. Which next step best evaluates the reported impairment?",
+      [
+        "Exclude hearing loss because speech is sometimes understood",
+        "Arrange appropriate hearing assessment or audiology referral",
+        "Diagnose sensorineural loss from the conversation alone",
+        "Speak loudly into the ear as the definitive hearing test"
+      ],
+      1,
+      "Structured hearing assessment can establish the type and severity of impairment."
+    ],
+    "keyIdea": "Adapt communication immediately while arranging appropriate assessment of hearing.",
+    "keyIdeaAr": "كيّف التواصل فوراً مع المريض ورتّب تقييماً مناسباً للسمع.",
+    "rationales": [
+      "Partial responses do not exclude hearing loss.",
+      "Structured hearing assessment can establish the type and severity of impairment.",
+      "Conversation alone cannot establish the mechanism of hearing loss.",
+      "Loud speech is neither a standardized assessment nor a definitive test."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1361 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi MOH: Hearing loss",
+        "url": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/diseases/mouth-ear-throat/pages/002.aspx"
+      }
+    ],
+    "reference": "https://www.moh.gov.sa/en/healthawareness/educationalcontent/diseases/mouth-ear-throat/pages/002.aspx",
+    "answerDistinction": [
+      "Sudden hearing loss requires urgent assessment rather than routine referral; communication support is not a substitute for diagnostic testing.",
+      "يتطلب فقدان السمع المفاجئ تقييماً عاجلاً بدلاً من الإحالة الروتينية؛ ولا يغني دعم التواصل عن الفحوص التشخيصية."
+    ]
+  },
+  {
+    "id": "nf-3176",
+    "number": 3176,
+    "title": "Question 3176",
+    "topic": "medical",
+    "question": [
+      "A patient is receiving treatment for bacterial meningitis. Which trend provides the most reassuring evidence of clinical improvement?",
+      [
+        "Fever decreases but consciousness worsens",
+        "Temperature falls toward normal, mental status improves and vital signs remain stable",
+        "Headache improves after analgesia but new seizures occur",
+        "Temperature normalizes after an antipyretic while perfusion deteriorates"
+      ],
+      1,
+      "Improvement across neurological and physiological measures is more reassuring than temperature alone."
+    ],
+    "keyIdea": "Evaluate recovery using neurological status, vital signs and the overall clinical trajectory, not temperature alone.",
+    "keyIdeaAr": "قيّم التعافي باستخدام الحالة العصبية والعلامات الحيوية والمسار السريري العام وليس الحرارة وحدها.",
+    "rationales": [
+      "Worsening consciousness requires urgent assessment despite defervescence.",
+      "Improvement across neurological and physiological measures is more reassuring than temperature alone.",
+      "New seizures indicate a concerning change.",
+      "Poor perfusion requires escalation regardless of temperature."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1365 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG240: Bacterial meningitis",
+        "url": "https://www.nice.org.uk/guidance/NG240/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/NG240/chapter/recommendations",
+    "answerDistinction": [
+      "New seizures, declining consciousness or circulatory instability override reassuring changes in temperature.",
+      "تتقدم أهمية الاختلاجات الجديدة أو تراجع الوعي أو عدم استقرار الدورة الدموية على أي تحسن مطمئن في الحرارة."
+    ]
+  },
+  {
+    "id": "nf-3177",
+    "number": 3177,
+    "title": "Question 3177",
+    "topic": "medical",
+    "question": [
+      "An adult with brain metastases has symptomatic vasogenic edema and mass effect. Which prescribed medication is commonly used for temporary relief of edema-related neurological symptoms?",
+      [
+        "Dexamethasone",
+        "Warfarin",
+        "Insulin glargine",
+        "Salbutamol"
+      ],
+      0,
+      "Dexamethasone can reduce tumor-associated vasogenic edema."
+    ],
+    "keyIdea": "Corticosteroids can temporarily relieve symptomatic edema from brain metastases but do not replace definitive treatment.",
+    "keyIdeaAr": "قد تخفف الكورتيكوستيرويدات مؤقتاً الوذمة العرضية الناتجة عن نقائل الدماغ لكنها لا تغني عن العلاج النهائي.",
+    "rationales": [
+      "Dexamethasone can reduce tumor-associated vasogenic edema.",
+      "Anticoagulation does not treat vasogenic edema.",
+      "Insulin treats hyperglycemia, not tumor-related edema.",
+      "Salbutamol is a bronchodilator."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1369 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "ASCO/SNO: Steroid use in metastatic brain tumors",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7098828/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7098828/",
+    "answerDistinction": [
+      "Do not generalize steroid use to traumatic brain injury or asymptomatic metastases; acute intracranial deterioration needs urgent specialist management.",
+      "لا تعمم استخدام الستيرويدات على إصابات الدماغ الرضية أو النقائل غير العرضية؛ ويتطلب التدهور الحاد داخل القحف تدبيراً تخصصياً عاجلاً."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
