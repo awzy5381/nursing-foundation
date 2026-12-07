@@ -275,7 +275,7 @@ for(const file of ['content.js',...Array.from({length:11},(_,i)=>'question-bank/
 const run=expr=>vm.runInContext(expr,full);
 const tap=label=>{const n=walk(fullMain).find(x=>x.tagName==='button'&&x.textContent===label);assert.ok(n,'Missing button '+label);n.click();};
 tap('Year 1 · Foundations');fullNav[1].click();assert.ok(walk(fullMain).some(n=>n.textContent==='SNLE — Saudi Nursing License Exam'));
-run("startQuiz(['nf-1','nf-2'],'imported-bank')");assert.equal(run('importedBank.length'),3081);
+run("startQuiz(['nf-1','nf-2'],'imported-bank')");assert.equal(run('importedBank.length'),3101);
 assert.equal(run("snlePool('leadership','all').filter(q=>q.number>=1367&&q.number<1388).length"),16);
 assert.equal(run("snlePool('community','all').filter(q=>q.number>=1367&&q.number<1388).length"),2);
 assert.ok(run("snlePool('fundamentals','all').some(q=>q.id==='nf-1369')"));
