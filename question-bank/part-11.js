@@ -43326,6 +43326,195 @@ const items=[
       "Do not memorize one exact newborn count as universally correct; approximately 206 bones is the conventional adult count.",
       "لا تحفظ عدداً دقيقاً واحداً لعظام الوليد على أنه صحيح دائماً؛ ويبلغ العدد التقليدي لعظام البالغ نحو 206."
     ]
+  },
+  {
+    "id": "nf-3216",
+    "number": 3216,
+    "title": "Question 3216",
+    "topic": "maternity",
+    "question": [
+      "A woman has previously delivered twins at term during one pregnancy and has had no other pregnancies. Under the convention that parity counts pregnancies reaching at least 20 weeks, how is she classified?",
+      [
+        "Multipara because twins count twice",
+        "Primipara because one pregnancy reached the parity threshold",
+        "Nullipara because the babies were twins",
+        "Primigravida regardless of whether she is currently pregnant"
+      ],
+      1,
+      "She has had one pregnancy reaching the stated parity threshold."
+    ],
+    "keyIdea": "Parity counts pregnancies reaching the defined gestational threshold, not the number of babies born.",
+    "keyIdeaAr": "يحسب التكافؤ الولادي عدد الأحمال التي بلغت الحد الحملي المحدد، لا عدد المواليد.",
+    "rationales": [
+      "A multiple birth counts as one pregnancy for parity, not two.",
+      "She has had one pregnancy reaching the stated parity threshold.",
+      "A term delivery establishes parity.",
+      "Gravidity counts pregnancies; primigravida describes a first pregnancy, not previous deliveries."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1004 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Evaluation of the obstetric patient",
+        "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/evaluation-of-the-obstetric-patient"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/evaluation-of-the-obstetric-patient",
+    "answerDistinction": [
+      "A second pregnancy reaching the stated threshold would make her multiparous; local documentation conventions may vary.",
+      "إذا بلغ حمل ثانٍ الحد المذكور تصبح متعددة الولادات؛ وقد تختلف اصطلاحات التوثيق المحلية."
+    ]
+  },
+  {
+    "id": "nf-3217",
+    "number": 3217,
+    "title": "Question 3217",
+    "topic": "maternity",
+    "question": [
+      "A healthy pregnant patient notices a gradually darkening vertical line along the midline of her abdomen without itching or pain. What is the most likely explanation?",
+      [
+        "An expected pigmentary change called linea nigra",
+        "A definitive sign of intrahepatic cholestasis",
+        "A sign of acute abdominal infection",
+        "A diagnostic finding of gestational diabetes"
+      ],
+      0,
+      "Linea nigra is a common physiological pigmentary change during pregnancy."
+    ],
+    "keyIdea": "Hormonal changes during pregnancy can increase skin pigmentation, including linea nigra and melasma.",
+    "keyIdeaAr": "قد تزيد التغيرات الهرمونية أثناء الحمل تصبغ الجلد، بما في ذلك الخط الأسود والكلف.",
+    "rationales": [
+      "Linea nigra is a common physiological pigmentary change during pregnancy.",
+      "Cholestasis typically causes itching and requires clinical and biochemical assessment.",
+      "An isolated gradual pigmentary change does not establish infection.",
+      "Gestational diabetes is assessed using glucose testing, not skin pigmentation alone."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1060 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Skin and hair changes during pregnancy",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000611.htm"
+      }
+    ],
+    "reference": "https://medlineplus.gov/ency/patientinstructions/000611.htm",
+    "answerDistinction": [
+      "New severe itching, jaundice or a rapidly changing lesion requires assessment rather than routine reassurance.",
+      "تتطلب الحكة الشديدة الجديدة أو اليرقان أو الآفة سريعة التغير تقييماً بدلاً من الطمأنة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-3218",
+    "number": 3218,
+    "title": "Question 3218",
+    "topic": "maternity",
+    "question": [
+      "An awake mother recovering from a cesarean birth wants to breastfeed while lying down to avoid pressure on her incision. Which instruction is appropriate?",
+      [
+        "Place the infant face down on a pillow",
+        "Leave the sleeping infant on the adult bed after feeding",
+        "Try supported side-lying with the infant facing her and the airway clear; return the infant to a separate safe sleep surface after feeding",
+        "Use an inclined sleeper as the routine feeding and sleep surface"
+      ],
+      2,
+      "Supported side-lying can reduce incision pressure while allowing attachment; separate supine sleep remains important."
+    ],
+    "keyIdea": "Side-lying is one breastfeeding position, not a recommendation for infant sleep or a universal best position.",
+    "keyIdeaAr": "الرضاعة على الجانب إحدى وضعيات الرضاعة، وليست توصية لنوم الرضيع أو أفضل وضعية في كل الحالات.",
+    "rationales": [
+      "A pillow and prone positioning can compromise infant safety.",
+      "Adult beds are not recommended routine infant sleep surfaces.",
+      "Supported side-lying can reduce incision pressure while allowing attachment; separate supine sleep remains important.",
+      "An inclined sleeper is not a recommended safe infant sleep surface."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1061 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Breastfeeding positions",
+        "url": "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/breastfeeding-positions/"
+      },
+      {
+        "label": "AAP: Safe infant sleep recommendations",
+        "url": "https://doi.org/10.1542/peds.2022-057990"
+      }
+    ],
+    "reference": "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/breastfeeding-positions/",
+    "answerDistinction": [
+      "If the mother is sedated, very sleepy or cannot hold the infant safely, arrange assistance; a supported rugby hold is another option when awake.",
+      "إذا كانت الأم تحت تأثير المهدئات أو شديدة النعاس أو لا تستطيع حمل الرضيع بأمان فرتب المساعدة؛ ووضعية كرة القدم المدعومة خيار آخر عند اليقظة."
+    ]
+  },
+  {
+    "id": "nf-3219",
+    "number": 3219,
+    "title": "Question 3219",
+    "topic": "maternity",
+    "question": [
+      "After vaginal birth, the placenta has been delivered. Which finding during the routine placental examination should be promptly reported because it suggests retained tissue?",
+      [
+        "An intact maternal surface with all lobules present",
+        "A normal umbilical cord insertion",
+        "Complete membranes without an apparent defect",
+        "An apparent missing placental lobule or incomplete membranes"
+      ],
+      3,
+      "Missing tissue raises concern for retained placental fragments and requires assessment."
+    ],
+    "keyIdea": "Inspect the placenta and membranes for completeness because retained tissue can contribute to postpartum bleeding and infection.",
+    "keyIdeaAr": "افحص اكتمال المشيمة والأغشية لأن بقايا الأنسجة قد تسهم في نزف ما بعد الولادة والعدوى.",
+    "rationales": [
+      "An intact surface is reassuring but does not exclude every complication.",
+      "Cord insertion alone does not establish retained tissue.",
+      "Complete membranes are reassuring.",
+      "Missing tissue raises concern for retained placental fragments and requires assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1069 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MSF: Normal third stage of labour",
+        "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/8-1-normal-third-stage-of-labour-51417770.html"
+      }
+    ],
+    "reference": "https://medicalguidelines.msf.org/en/viewport/ONC/english/8-1-normal-third-stage-of-labour-51417770.html",
+    "answerDistinction": [
+      "Heavy bleeding or hemodynamic instability requires immediate hemorrhage response; do not delay treatment for a routine examination.",
+      "يتطلب النزف الغزير أو عدم استقرار الدورة الدموية استجابة فورية للنزف؛ ولا تؤخر العلاج لإجراء فحص روتيني."
+    ]
+  },
+  {
+    "id": "nf-3220",
+    "number": 3220,
+    "title": "Question 3220",
+    "topic": "maternity",
+    "question": [
+      "At an antenatal visit, a patient has never previously given birth at or beyond the parity threshold. Under NICE NG133, how should nulliparity be classified in preeclampsia risk assessment?",
+      [
+        "A moderate risk factor",
+        "A diagnosis of preeclampsia by itself",
+        "A reason to omit blood pressure checks",
+        "A guarantee that severe disease will develop"
+      ],
+      0,
+      "Nulliparity is listed as a moderate risk factor in NICE NG133."
+    ],
+    "keyIdea": "Risk assessment combines maternal history and clinical factors; nulliparity alone does not diagnose preeclampsia.",
+    "keyIdeaAr": "يجمع تقييم الخطورة بين التاريخ المرضي والعوامل السريرية؛ ولا يشخص عدم سبق الولادة مقدمات الارتعاج بمفرده.",
+    "rationales": [
+      "Nulliparity is listed as a moderate risk factor in NICE NG133.",
+      "Preeclampsia requires clinical diagnostic findings, not parity alone.",
+      "Routine antenatal blood pressure assessment remains important.",
+      "A risk factor does not predict an inevitable outcome."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1098 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG133: Hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations",
+    "answerDistinction": [
+      "NICE recommends clinician-directed low-dose aspirin prophylaxis for one high-risk factor or more than one moderate-risk factor; new hypertension or concerning symptoms require assessment.",
+      "توصي NICE بالأسبرين منخفض الجرعة بإشراف الطبيب عند وجود عامل خطورة مرتفع واحد أو أكثر من عامل خطورة متوسط واحد؛ ويتطلب ارتفاع الضغط الجديد أو الأعراض المقلقة تقييماً."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
