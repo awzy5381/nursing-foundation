@@ -76,14 +76,15 @@ async function testView(browser,engine,viewport,base){
   await visible(heading(page,'About these practice questions'),'source acknowledgement before entering SNLE');
   const sourceDisclosure=page.locator('.snle-source-details summary');
   await visible(sourceDisclosure,'source count and disclosure');
-  assert.match(await sourceDisclosure.textContent(),/View study filenames \(31\)/);
+  assert.match(await sourceDisclosure.textContent(),/View study filenames \(32\)/);
   await sourceDisclosure.click();
   const listedSourceFiles=await page.locator('.snle-source-files li').allTextContents();
   eq(new Set(listedSourceFiles).size,listedSourceFiles.length,'distinct source filenames');
   const namedSourceFiles=new Set([...require('./question-bank/part-8.js'),...require('./question-bank/part-9.js'),...require('./question-bank/part-10.js')]
    .flatMap(q=>q.pdfSource.split(';').map(source=>source.trim().match(/^(.+?\.(?:pdf|docx))(?=,|$)/i)?.[1])).filter(Boolean));
-  eq(listedSourceFiles.length,namedSourceFiles.size+6,'all cited files and six original files are listed');
+  eq(listedSourceFiles.length,namedSourceFiles.size+7,'all cited files and seven original files are listed');
   for(const source of namedSourceFiles)assert.ok(listedSourceFiles.includes(source),'missing disclaimer filename: '+source);
+  assert.ok(listedSourceFiles.includes('snle_remaining_questions.csv'),'missing CSV source attribution');
   eq(await page.locator('.snle-source-files a').count(),0,'no links to source files');
   await visible(page.getByText('Leadership practice questions were also supplied as text.',{exact:true}),'text source attribution');
   eq(await page.locator('.snle-source-notice a').count(),1,'submission email is the only link');
