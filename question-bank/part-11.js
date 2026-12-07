@@ -44435,6 +44435,228 @@ const items=[
       "If the patient cannot assist, is heavy or has mobility restrictions, follow the facility's mechanical lift or friction-reducing device policy rather than attempting an unsafe manual lift.",
       "إذا كان المريض لا يستطيع المساعدة أو كان وزنه مرتفعاً أو لديه قيود حركية، فاتبع سياسة المنشأة بشأن الرافعة الآلية أو وسائل تقليل الاحتكاك بدلاً من الرفع اليدوي غير الآمن."
     ]
+  },
+  {
+    "id": "nf-3245",
+    "number": 3245,
+    "title": "Question 3245",
+    "topic": "pharmacology",
+    "question": [
+      "A prescription specifies two equally spaced doses over each 24-hour period. What is the interval between doses?",
+      [
+        "6 hours",
+        "8 hours",
+        "12 hours",
+        "24 hours"
+      ],
+      2,
+      "Dividing 24 hours by two gives a 12-hour interval."
+    ],
+    "keyIdea": "Equal spacing is a calculation; follow the actual medication order, administration record and timing requirements.",
+    "keyIdeaAr": "التوزيع المتساوي للجرعات عملية حسابية؛ اتبع أمر الدواء الفعلي وسجل إعطائه ومتطلبات التوقيت.",
+    "rationales": [
+      "Six-hour spacing gives four doses per day.",
+      "Eight-hour spacing gives three doses per day.",
+      "Dividing 24 hours by two gives a 12-hour interval.",
+      "Twenty-four-hour spacing gives one dose per day."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1192 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Medication orders",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders"
+      }
+    ],
+    "reference": "https://openstax.org/books/fundamentals-nursing/pages/11-1-medication-orders",
+    "answerDistinction": [
+      "If the order merely says twice daily, the approved schedule may use morning and evening or meal-related times rather than exact 12-hour intervals. A q12h order specifically requires 12-hour spacing.",
+      "إذا نص الأمر فقط على مرتين يومياً فقد يكون الجدول المعتمد صباحاً ومساءً أو مرتبطاً بالوجبات بدلاً من فاصل دقيق قدره 12 ساعة. أما الأمر كل 12 ساعة فيحدد هذا الفاصل صراحةً."
+    ]
+  },
+  {
+    "id": "nf-3246",
+    "number": 3246,
+    "title": "Question 3246",
+    "topic": "pharmacology",
+    "question": [
+      "Several prescribed medications are due at the same time for a clinically stable inpatient. One is listed as time-critical on the medication administration record. Which approach is safest?",
+      [
+        "Give all medications alphabetically",
+        "Always give vancomycin first regardless of its timing",
+        "Prioritize the time-critical order while checking required assessments, compatibility and the approved administration windows",
+        "Give the fastest oral medication first and postpone the rest indefinitely"
+      ],
+      2,
+      "Time-critical medications require special attention to timing while maintaining all medication safety checks."
+    ],
+    "keyIdea": "Use the indication, ordered timing, clinical urgency and hospital medication policy to plan administration.",
+    "keyIdeaAr": "استخدم الاستطباب والتوقيت المحدد والأولوية السريرية وسياسة الأدوية في المستشفى لتخطيط الإعطاء.",
+    "rationales": [
+      "Alphabetical order does not reflect clinical urgency.",
+      "A three-times-daily order alone does not make vancomycin the first medication in every situation.",
+      "Time-critical medications require special attention to timing while maintaining all medication safety checks.",
+      "Convenience does not determine urgency or permit indefinite delays."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1202 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN: Administration of enteral medications",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596740/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596740/",
+    "answerDistinction": [
+      "A STAT order, a deterioration in the patient's condition or a medication that must precede a procedure may change the priority. Escalate unavoidable delays and clarify incompatible orders.",
+      "قد يغير الأمر العاجل أو تدهور حالة المريض أو دواء يجب إعطاؤه قبل إجراء طبي ترتيب الأولوية. صعّد التأخيرات التي لا يمكن تجنبها واستوضح الأوامر غير المتوافقة."
+    ]
+  },
+  {
+    "id": "nf-3247",
+    "number": 3247,
+    "title": "Question 3247",
+    "topic": "pharmacology",
+    "question": [
+      "A prescriber has ordered a specifically authorized intramuscular formulation of iron dextran (INFeD). After verifying the product, route and required precautions, which injection technique helps prevent leakage into subcutaneous tissue?",
+      [
+        "Intradermal wheal technique",
+        "Z-track technique",
+        "Subcutaneous injection",
+        "Intravenous push technique"
+      ],
+      1,
+      "The INFeD prescribing information recommends Z-track for its intramuscular administration to minimize tissue leakage."
+    ],
+    "keyIdea": "Z-track is a product-specific intramuscular technique; verify the exact iron product and its authorized route. Iron dextran has serious hypersensitivity risks.",
+    "keyIdeaAr": "تقنية المسار المتعرج Z-track خاصة بالإعطاء العضلي وفق المستحضر؛ تحقق من منتج الحديد وطريق إعطائه المعتمد. يرتبط ديكستران الحديد بخطر فرط التحسس الشديد.",
+    "rationales": [
+      "Intradermal administration is not the prescribed route.",
+      "The INFeD prescribing information recommends Z-track for its intramuscular administration to minimize tissue leakage.",
+      "Subcutaneous administration is not the authorized route in this scenario.",
+      "Changing the route without an authorized order is unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1205 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed: INFeD prescribing information",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=99bf34be-cb8a-46d1-9637-5544dc2da287&type=display"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=99bf34be-cb8a-46d1-9637-5544dc2da287&type=display",
+    "answerDistinction": [
+      "Many parenteral iron preparations are intravenous only. INFeD requires product-label precautions, appropriate test dosing before the first therapeutic dose and readiness to manage anaphylaxis; even a tolerated test dose does not eliminate risk.",
+      "كثير من مستحضرات الحديد الحقني مخصصة للوريد فقط. يتطلب INFeD احتياطات النشرة والجرعة الاختبارية المناسبة قبل الجرعة العلاجية الأولى والاستعداد للتعامل مع التأق؛ ولا تنفي سلامة الجرعة الاختبارية الخطر."
+    ]
+  },
+  {
+    "id": "nf-3248",
+    "number": 3248,
+    "title": "Question 3248",
+    "topic": "pharmacology",
+    "question": [
+      "An adult has prescribed lisinopril and furosemide for hypertension. Before giving the scheduled doses, which nursing assessment is most relevant to safe coadministration?",
+      [
+        "Hair color and visual acuity",
+        "Blood pressure, volume status, recent renal function and electrolytes including potassium",
+        "Whether both tablets are the same color",
+        "Only the patient's temperature"
+      ],
+      1,
+      "Both drugs may affect blood pressure, fluid status, kidney function and electrolytes; check the orders, current findings and hold parameters."
+    ],
+    "keyIdea": "An ACE inhibitor and loop diuretic can be prescribed together, but assess blood pressure, kidney function, fluid status and potassium rather than assuming the effects cancel each other.",
+    "keyIdeaAr": "قد يوصف مثبط الإنزيم المحول للأنجيوتنسين مع مدر عروة، لكن قيّم ضغط الدم ووظائف الكلى وحالة السوائل والبوتاسيوم بدلاً من افتراض أن تأثيراتهما تلغي بعضها.",
+    "rationales": [
+      "These findings do not address the main combined medication risks.",
+      "Both drugs may affect blood pressure, fluid status, kidney function and electrolytes; check the orders, current findings and hold parameters.",
+      "Tablet appearance does not establish safe administration.",
+      "Temperature alone does not assess the principal risks."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1210 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed: lisinopril prescribing information",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d32923fe-a323-43c6-af46-bcba7274b0bf"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d32923fe-a323-43c6-af46-bcba7274b0bf",
+    "answerDistinction": [
+      "Symptomatic hypotension, dehydration, significant renal deterioration or an abnormal potassium level requires review of the orders and prompt clinical escalation as appropriate. Stable findings and verified orders support routine administration.",
+      "يستلزم انخفاض الضغط العرضي أو الجفاف أو تدهور وظائف الكلى الملحوظ أو اضطراب البوتاسيوم مراجعة الأوامر والتصعيد السريري حسب الحاجة. تدعم النتائج المستقرة والأوامر المتحققة الإعطاء الروتيني."
+    ]
+  },
+  {
+    "id": "nf-3249",
+    "number": 3249,
+    "title": "Question 3249",
+    "topic": "pharmacology",
+    "question": [
+      "An adult taking prescribed low-dose aspirin develops fatigue and reports dark, tarry stools. The nurse promptly escalates possible gastrointestinal bleeding. Which laboratory test helps assess associated anemia?",
+      [
+        "Complete blood count with hemoglobin",
+        "INR as a direct measure of aspirin activity",
+        "Serum amylase as a measure of platelet inhibition",
+        "HbA1c as an acute bleeding marker"
+      ],
+      0,
+      "A CBC helps assess hemoglobin and platelet count, although early hemoglobin may not reflect acute blood loss."
+    ],
+    "keyIdea": "Monitor aspirin-related adverse effects and bleeding risk. A CBC can assess anemia, but is not a routine test for titrating aspirin's antiplatelet effect.",
+    "keyIdeaAr": "راقب الآثار الجانبية للأسبرين وخطر النزف. يساعد تعداد الدم الكامل في تقييم فقر الدم لكنه ليس فحصاً روتينياً لمعايرة تأثير الأسبرين المضاد للصفيحات.",
+    "rationales": [
+      "A CBC helps assess hemoglobin and platelet count, although early hemoglobin may not reflect acute blood loss.",
+      "INR is not a direct measure of aspirin's antiplatelet activity.",
+      "Amylase is not a measure of platelet inhibition.",
+      "HbA1c reflects longer-term glycemia rather than acute bleeding."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1212 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "BMJ: Practical prescribing — aspirin",
+        "url": "https://www.bmj.com/content/390/bmj-2024-081606"
+      }
+    ],
+    "reference": "https://www.bmj.com/content/390/bmj-2024-081606",
+    "answerDistinction": [
+      "If the question asks about warfarin monitoring, INR is relevant. Suspected major bleeding requires immediate clinical assessment regardless of the first hemoglobin result.",
+      "إذا كان السؤال عن مراقبة الوارفارين فإن INR ذو صلة. ويستلزم الاشتباه بنزف كبير تقييماً سريرياً فورياً بغض النظر عن نتيجة الهيموغلوبين الأولى."
+    ]
+  },
+  {
+    "id": "nf-3250",
+    "number": 3250,
+    "title": "Question 3250",
+    "topic": "pharmacology",
+    "question": [
+      "An inpatient reports persistent severe pain after a prescribed IV morphine dose. What should the nurse do before considering further opioid administration?",
+      [
+        "Repeat the same dose immediately without checking the order",
+        "Reassess pain, sedation, breathing, vital signs, time since administration and the authorized titration plan",
+        "Assume the patient has opioid tolerance",
+        "Stop monitoring because the first dose was ineffective"
+      ],
+      1,
+      "Reassessment and verification of the authorized plan are essential before any additional opioid is administered."
+    ],
+    "keyIdea": "An inadequate response does not justify an automatic repeat dose. Assess pain, adverse effects and the underlying cause, then follow authorized orders and escalate when needed.",
+    "keyIdeaAr": "لا تبرر الاستجابة غير الكافية تكرار الجرعة تلقائياً. قيّم الألم والآثار الجانبية والسبب الأساسي ثم اتبع الأوامر المعتمدة وصعّد الرعاية عند الحاجة.",
+    "rationales": [
+      "Unassessed repeat dosing can cause accumulation and respiratory depression.",
+      "Reassessment and verification of the authorized plan are essential before any additional opioid is administered.",
+      "Persistent pain alone does not establish tolerance.",
+      "An ineffective analgesic response still requires monitoring and investigation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1217 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "DailyMed: Morphine sulfate injection prescribing information",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9362eca1-2bc9-4f72-8895-0b9179bfeb2b"
+      }
+    ],
+    "reference": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9362eca1-2bc9-4f72-8895-0b9179bfeb2b",
+    "answerDistinction": [
+      "Excessive sedation, hypoventilation or clinical deterioration requires urgent assessment and the appropriate emergency response, not additional morphine. In a stable patient, further titration may be appropriate under an explicit protocol or order.",
+      "يستلزم النعاس المفرط أو نقص التهوية أو التدهور السريري تقييماً عاجلاً والاستجابة الطارئة المناسبة وليس جرعة مورفين إضافية. أما المريض المستقر فقد يناسبه تعديل الجرعة ضمن بروتوكول أو أمر صريح."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
