@@ -41912,6 +41912,454 @@ const items=[
       "Do not generalize steroid use to traumatic brain injury or asymptomatic metastases; acute intracranial deterioration needs urgent specialist management.",
       "لا تعمم استخدام الستيرويدات على إصابات الدماغ الرضية أو النقائل غير العرضية؛ ويتطلب التدهور الحاد داخل القحف تدبيراً تخصصياً عاجلاً."
     ]
+  },
+  {
+    "id": "nf-3178",
+    "number": 3178,
+    "title": "Question 3178",
+    "topic": "mental",
+    "question": [
+      "A colleague privately tells a nurse that they have stopped prescribed maintenance treatment for bipolar disorder. There is no current evidence of impaired practice or immediate danger. What is the most appropriate initial response?",
+      [
+        "Discuss the issue with the entire team",
+        "Listen privately, encourage prompt contact with their treating clinician and offer support",
+        "Tell the colleague to restart the original dose immediately",
+        "Assume that bipolar disorder makes the colleague unfit to work"
+      ],
+      1,
+      "A private, supportive conversation encourages safe professional review."
+    ],
+    "keyIdea": "Respect confidentiality and support safe treatment review; assess actual safety concerns rather than assuming incapacity.",
+    "keyIdeaAr": "احترم السرية وادعم مراجعة العلاج الآمن؛ قيّم المخاطر الفعلية بدلاً من افتراض عدم الأهلية.",
+    "rationales": [
+      "Unnecessary disclosure breaches privacy.",
+      "A private, supportive conversation encourages safe professional review.",
+      "Restarting a medicine requires individualized medical advice.",
+      "A diagnosis alone does not establish impairment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1251 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG185: Bipolar disorder",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+      },
+      {
+        "label": "NMC: Raising concerns",
+        "url": "https://www.nmc.org.uk/standards/guidance/raising-concerns-guidance-for-nurses-and-midwives/read-raising-concerns-online/"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+    "answerDistinction": [
+      "If there is evidence of unsafe practice or imminent harm, promptly escalate through workplace safety procedures; do not rely on a private discussion alone.",
+      "إذا ظهرت دلائل على ممارسة غير آمنة أو خطر وشيك، صعّد الأمر فوراً وفق إجراءات السلامة المهنية؛ ولا تكتفِ بالحديث الخاص."
+    ]
+  },
+  {
+    "id": "nf-3179",
+    "number": 3179,
+    "title": "Question 3179",
+    "topic": "mental",
+    "question": [
+      "Under Article 13 of Saudi Arabia's Mental Health Care Law, which situation meets the stated criteria for standard involuntary admission to a mental health treatment facility?",
+      [
+        "Any psychiatric diagnosis regardless of risk",
+        "A family request alone",
+        "Clear evidence of severe mental disorder with danger or substantial likelihood of danger, necessary inpatient care, and written approval by two psychiatrists",
+        "A patient's refusal of a routine appointment"
+      ],
+      2,
+      "The law requires all of these conditions for standard involuntary admission."
+    ],
+    "keyIdea": "Involuntary psychiatric admission requires statutory justification and safeguards, not merely a diagnosis.",
+    "keyIdeaAr": "يتطلب الدخول الإلزامي للعلاج النفسي مبررات وضمانات نظامية، وليس مجرد وجود تشخيص.",
+    "rationales": [
+      "A diagnosis alone is insufficient.",
+      "Family preference alone does not meet the statutory criteria.",
+      "The law requires all of these conditions for standard involuntary admission.",
+      "Refusal alone does not establish the statutory conditions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1270 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi Bureau of Experts: Mental Health Care Law, Article 13",
+        "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/107f22b5-81a2-47ee-84bc-a9a700f2907a/1"
+      }
+    ],
+    "reference": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/107f22b5-81a2-47ee-84bc-a9a700f2907a/1",
+    "answerDistinction": [
+      "Emergency admission and temporary detention have separate provisions; do not apply Article 13 as a universal rule outside Saudi Arabia.",
+      "للدخول الإسعافي والتحفظ المؤقت أحكام منفصلة؛ لا تطبق المادة الثالثة عشرة بوصفها قاعدة عامة خارج السعودية."
+    ]
+  },
+  {
+    "id": "nf-3180",
+    "number": 3180,
+    "title": "Question 3180",
+    "topic": "mental",
+    "question": [
+      "An adult reports sudden visual loss after a major stressful event. Initial tests are unrevealing. Which statement about functional neurological disorder (FND) is accurate?",
+      [
+        "Stress and normal tests alone confirm FND",
+        "A clinician must identify positive findings supporting FND and assess for other causes of visual loss",
+        "The symptom is necessarily intentional",
+        "No further assessment is required"
+      ],
+      1,
+      "Positive clinical features and appropriate differential assessment support diagnosis."
+    ],
+    "keyIdea": "FND is a positive clinical diagnosis; symptoms are real and stress is neither necessary nor sufficient.",
+    "keyIdeaAr": "الاضطراب العصبي الوظيفي تشخيص قائم على علامات سريرية إيجابية؛ الأعراض حقيقية والضغط النفسي ليس شرطاً لازماً ولا كافياً.",
+    "rationales": [
+      "Stress and normal tests alone cannot establish FND.",
+      "Positive clinical features and appropriate differential assessment support diagnosis.",
+      "Functional symptoms are not assumed to be voluntary.",
+      "Sudden visual loss requires appropriate urgent evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1307 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Functional Neurological Disorder: Diagnostic pitfalls",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37775197/"
+      }
+    ],
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/37775197/",
+    "answerDistinction": [
+      "Sudden visual loss requires urgent assessment for ocular or neurological causes; do not dismiss it as psychological because of a recent stressor.",
+      "يتطلب فقدان البصر المفاجئ تقييماً عاجلاً للأسباب العينية والعصبية؛ لا تعتبره نفسياً لمجرد وجود ضغوط حديثة."
+    ]
+  },
+  {
+    "id": "nf-3181",
+    "number": 3181,
+    "title": "Question 3181",
+    "topic": "mental",
+    "question": [
+      "A hospitalized patient has an order for an as-needed bedtime hypnotic for insomnia. At the scheduled assessment the patient is sleeping normally. What should the nurse do?",
+      [
+        "Wake the patient solely to give the PRN dose",
+        "Give the oral tablet without waking the patient",
+        "Do not administer the unnecessary PRN dose; document and reassess if indicated",
+        "Give a double dose the following night"
+      ],
+      2,
+      "No dose is needed while the symptom is absent; documentation and reassessment are appropriate."
+    ],
+    "keyIdea": "PRN sleep medicine is given when its prescribed indication and safe administration conditions are met.",
+    "keyIdeaAr": "يعطى الدواء المنوم عند الحاجة عندما يتحقق الاستطباب الموصوف وشروط الإعطاء الآمن.",
+    "rationales": [
+      "The PRN indication is absent.",
+      "Oral medication requires safe administration to an awake patient.",
+      "No dose is needed while the symptom is absent; documentation and reassessment are appropriate.",
+      "Doubling a hypnotic can cause harm."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1314 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Zolpidem",
+        "url": "https://medlineplus.gov/druginfo/meds/a693025.html"
+      }
+    ],
+    "reference": "https://medlineplus.gov/druginfo/meds/a693025.html",
+    "answerDistinction": [
+      "A regularly scheduled medication is different from PRN therapy; review the order and clarify any proposed omission according to policy.",
+      "يختلف الدواء المجدول بانتظام عن العلاج عند الحاجة؛ راجع الوصفة واستوضح أي جرعة مقترح حجبها وفق السياسة."
+    ]
+  },
+  {
+    "id": "nf-3182",
+    "number": 3182,
+    "title": "Question 3182",
+    "topic": "mental",
+    "question": [
+      "A patient with bipolar disorder reports hearing a voice that other people cannot hear. Which assessment is most important before selecting a nursing care priority?",
+      [
+        "Whether the voice gives commands and whether the patient intends to act on them",
+        "Whether the patient agrees with the nurse about the weather",
+        "Whether the patient knows the names of all medications",
+        "Whether the voice speaks loudly or softly, without assessing its content"
+      ],
+      0,
+      "Command content and intent help identify immediate safety risk."
+    ],
+    "keyIdea": "Assess hallucination content, distress, intent and safety before assigning nursing priorities.",
+    "keyIdeaAr": "قيّم محتوى الهلوسة والضيق والنية والسلامة قبل تحديد أولويات الرعاية التمريضية.",
+    "rationales": [
+      "Command content and intent help identify immediate safety risk.",
+      "Agreement about unrelated topics does not determine risk.",
+      "Medication knowledge does not establish immediate risk.",
+      "Volume alone does not determine danger."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1315 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN: Thought disorders",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK616969/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK616969/",
+    "answerDistinction": [
+      "A hallucination without dangerous commands may call for supportive communication and symptom assessment; commands to harm require immediate safety measures.",
+      "قد تتطلب الهلوسة التي لا تتضمن أوامر خطيرة تواصلاً داعماً وتقييم الأعراض؛ أما أوامر الإيذاء فتتطلب إجراءات سلامة فورية."
+    ]
+  },
+  {
+    "id": "nf-3183",
+    "number": 3183,
+    "title": "Question 3183",
+    "topic": "mental",
+    "question": [
+      "A patient with an acute manic episode is pacing continuously, climbing onto furniture and acting impulsively. Which nursing care priority is most urgent?",
+      [
+        "Improve long-term social skills before other interventions",
+        "Prevent immediate injury through assessment, supervision and environmental safety",
+        "Encourage competitive activities to increase stimulation",
+        "Require an extensive written reflection before addressing safety"
+      ],
+      1,
+      "The observed unsafe behavior creates an immediate injury risk."
+    ],
+    "keyIdea": "Safety priorities follow observed behavior and risk, not the diagnostic label alone.",
+    "keyIdeaAr": "تتحدد أولويات السلامة وفق السلوك الملحوظ والخطر وليس التشخيص وحده.",
+    "rationales": [
+      "Long-term goals follow immediate safety needs.",
+      "The observed unsafe behavior creates an immediate injury risk.",
+      "Increased stimulation may worsen agitation.",
+      "Reflection does not address immediate hazards."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1318 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE CG185: Bipolar disorder",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+    "answerDistinction": [
+      "Hypomania without unsafe behavior does not automatically establish an injury diagnosis; assess impulsivity, judgment, sleep and individual risks.",
+      "لا يثبت الهوس الخفيف دون سلوك غير آمن وجود خطر إصابة تلقائياً؛ قيّم الاندفاع والحكم والنوم والمخاطر الفردية."
+    ]
+  },
+  {
+    "id": "nf-3184",
+    "number": 3184,
+    "title": "Question 3184",
+    "topic": "mental",
+    "question": [
+      "A patient with a dissociative disorder reports recurrent gaps in autobiographical memory. Which approach best informs the nursing care plan?",
+      [
+        "Assume global cognitive impairment in every dissociative disorder",
+        "Assess the specific memory disturbance, orientation, functioning and safety needs",
+        "Demand immediate recall of all traumatic experiences",
+        "Assume the patient is intentionally withholding information"
+      ],
+      1,
+      "Individual symptom and functional assessment guides care."
+    ],
+    "keyIdea": "Dissociative symptoms may involve memory, identity or detachment; identify the patient's actual care needs.",
+    "keyIdeaAr": "قد تشمل أعراض التفارق الذاكرة أو الهوية أو الشعور بالانفصال؛ حدد احتياجات المريض الفعلية.",
+    "rationales": [
+      "Dissociation does not establish global cognitive impairment.",
+      "Individual symptom and functional assessment guides care.",
+      "Forcing trauma recall can be distressing and is inappropriate.",
+      "Memory gaps are not evidence of intentional deception."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1326 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Dissociative disorders",
+        "url": "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/",
+    "answerDistinction": [
+      "New confusion, fluctuating attention or neurological findings require assessment for other causes rather than automatic attribution to dissociation.",
+      "يتطلب الارتباك الجديد أو تذبذب الانتباه أو العلامات العصبية تقييم أسباب أخرى بدلاً من نسبها تلقائياً إلى التفارق."
+    ]
+  },
+  {
+    "id": "nf-3185",
+    "number": 3185,
+    "title": "Question 3185",
+    "topic": "mental",
+    "question": [
+      "Which history is a recognized association with dissociative disorders, although it does not establish the diagnosis?",
+      [
+        "A preference for quiet study",
+        "A previous traumatic experience",
+        "Normal developmental variation alone",
+        "A single night of restful sleep"
+      ],
+      1,
+      "Previous trauma is a recognized association."
+    ],
+    "keyIdea": "Trauma may contribute to dissociation, but causes are complex and individual assessment is essential.",
+    "keyIdeaAr": "قد تسهم الصدمات في التفارق، لكن الأسباب معقدة والتقييم الفردي ضروري.",
+    "rationales": [
+      "Study preference does not establish risk.",
+      "Previous trauma is a recognized association.",
+      "Normal development alone does not establish a disorder.",
+      "Restful sleep is not an established risk factor."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1335 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Dissociative disorders",
+        "url": "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/",
+    "answerDistinction": [
+      "Do not infer a trauma history from a diagnosis or treat family history alone as diagnostic; use sensitive assessment.",
+      "لا تستنتج وجود صدمة من التشخيص ولا تعتبر التاريخ العائلي وحده تشخيصياً؛ استخدم تقييماً حساساً."
+    ]
+  },
+  {
+    "id": "nf-3186",
+    "number": 3186,
+    "title": "Question 3186",
+    "topic": "medical",
+    "question": [
+      "Following removal of a brain tumor, which trend is most reassuring during serial neurological observations?",
+      [
+        "The patient hears instructions but develops new unilateral weakness",
+        "Pain improves but one pupil becomes newly dilated",
+        "The patient returns toward baseline alertness and command following, with stable pupils and motor function",
+        "The patient becomes harder to awaken despite normal temperature"
+      ],
+      2,
+      "Improvement toward baseline across neurological domains is reassuring."
+    ],
+    "keyIdea": "Serial assessment after neurosurgery includes consciousness, pupils, motor responses and other prescribed observations.",
+    "keyIdeaAr": "يشمل التقييم المتكرر بعد جراحة الأعصاب الوعي والحدقتين والاستجابات الحركية والملاحظات الأخرى المقررة.",
+    "rationales": [
+      "New weakness requires escalation.",
+      "A new pupillary abnormality requires urgent review.",
+      "Improvement toward baseline across neurological domains is reassuring.",
+      "Reduced consciousness is concerning despite normal temperature."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1339 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Cancer Research UK: After brain tumour surgery",
+        "url": "https://www.cancerresearchuk.org/about-cancer/brain-tumours/treatment/surgery/after-surgery"
+      }
+    ],
+    "reference": "https://www.cancerresearchuk.org/about-cancer/brain-tumours/treatment/surgery/after-surgery",
+    "answerDistinction": [
+      "Any new focal deficit or decline in consciousness overrides isolated improvement in communication or pain.",
+      "تتقدم أهمية أي عجز عصبي بؤري جديد أو تراجع في الوعي على التحسن المعزول في التواصل أو الألم."
+    ]
+  },
+  {
+    "id": "nf-3187",
+    "number": 3187,
+    "title": "Question 3187",
+    "topic": "medical",
+    "question": [
+      "A community nurse discovers that an older adult with dementia has run out of prescribed medication and the primary caregiver is struggling to manage refills. What is the best response?",
+      [
+        "Use another patient's medication",
+        "Tell the caregiver to wait until the next routine appointment regardless of the medicine",
+        "Review the medication list and interruption, contact the prescriber or pharmacist promptly and arrange practical refill support",
+        "Double the next dose to replace all missed doses"
+      ],
+      2,
+      "Medication reconciliation and coordinated supply address immediate and ongoing needs."
+    ],
+    "keyIdea": "Address medication access, adherence barriers and caregiver support through coordinated review.",
+    "keyIdeaAr": "عالج صعوبات الوصول إلى الأدوية والالتزام بها واحتياجات مقدم الرعاية من خلال مراجعة منسقة.",
+    "rationales": [
+      "Medicines must not be shared.",
+      "Some medication interruptions require timely review.",
+      "Medication reconciliation and coordinated supply address immediate and ongoing needs.",
+      "Doubling doses may cause harm."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1345 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG97: Dementia care",
+        "url": "https://www.nice.org.uk/guidance/ng97/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng97/chapter/recommendations",
+    "answerDistinction": [
+      "Urgency depends on the interrupted medicine, missed doses and current symptoms; acute deterioration needs urgent clinical assessment.",
+      "تعتمد درجة الاستعجال على الدواء المنقطع والجرعات الفائتة والأعراض الحالية؛ يتطلب التدهور الحاد تقييماً عاجلاً."
+    ]
+  },
+  {
+    "id": "nf-3188",
+    "number": 3188,
+    "title": "Question 3188",
+    "topic": "medical",
+    "question": [
+      "A stable patient with hemiparesis is positioned supine according to an individualized rehabilitation plan. The nurse uses a trochanter roll alongside the lateral hip and thigh. What is its purpose?",
+      [
+        "Prevent external rotation of the hip",
+        "Force maximal hip flexion",
+        "Prevent all venous thrombosis",
+        "Treat acute cerebral ischemia"
+      ],
+      0,
+      "The roll supports alignment and limits outward rotation."
+    ],
+    "keyIdea": "A trochanter roll supports neutral lower-limb alignment when appropriate.",
+    "keyIdeaAr": "تدعم لفافة المدور المحاذاة المحايدة للطرف السفلي عند ملاءمتها.",
+    "rationales": [
+      "The roll supports alignment and limits outward rotation.",
+      "It is not intended to force hip flexion.",
+      "Positioning alone cannot eliminate thrombosis risk.",
+      "A positioning aid does not treat cerebral ischemia."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1347 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Rajiv Gandhi University of Health Sciences: Basic Nursing SOP, trochanter rolls",
+        "url": "https://www.rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf"
+      }
+    ],
+    "reference": "https://www.rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf",
+    "answerDistinction": [
+      "Respect orthopedic restrictions, check skin and comfort, and do not delay emergency stroke assessment to apply positioning aids.",
+      "احترم القيود العظمية وافحص الجلد والراحة ولا تؤخر التقييم الإسعافي للسكتة الدماغية من أجل تطبيق وسائل الوضعية."
+    ]
+  },
+  {
+    "id": "nf-3189",
+    "number": 3189,
+    "title": "Question 3189",
+    "topic": "medical",
+    "question": [
+      "A child with severe traumatic brain injury has undergone neurosurgery and develops documented intracranial hypertension. Which prescribed treatment is supported by pediatric severe TBI guidelines for acute ICP control?",
+      [
+        "Routine oral thiazide therapy",
+        "Intravenous 3% hypertonic saline under the specialist protocol",
+        "Unrestricted hypotonic IV fluids",
+        "Routine corticosteroids for traumatic cerebral edema"
+      ],
+      1,
+      "Hypertonic saline is recommended for intracranial hypertension in pediatric severe TBI."
+    ],
+    "keyIdea": "Hyperosmolar treatment can control raised ICP in selected patients; treatment depends on the cause, age and specialist assessment.",
+    "keyIdeaAr": "قد يضبط العلاج مفرط الأسمولية ارتفاع الضغط داخل القحف في حالات مختارة؛ يعتمد العلاج على السبب والعمر والتقييم التخصصي.",
+    "rationales": [
+      "Thiazides are not recommended acute ICP therapy.",
+      "Hypertonic saline is recommended for intracranial hypertension in pediatric severe TBI.",
+      "Hypotonic fluids may aggravate cerebral edema.",
+      "Routine corticosteroids are not recommended for traumatic intracranial hypertension."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1374 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Brain Trauma Foundation: Pediatric severe TBI guidelines",
+        "url": "https://braintrauma.org/coma/guidelines/pediatric"
+      }
+    ],
+    "reference": "https://braintrauma.org/coma/guidelines/pediatric",
+    "answerDistinction": [
+      "Craniotomy alone does not justify a diuretic or hyperosmolar therapy. Monitor sodium, fluid status and neurological response as prescribed; tumor-related edema differs from traumatic edema.",
+      "لا يبرر فتح القحف وحده إعطاء مدر أو علاج مفرط الأسمولية. راقب الصوديوم وحالة السوائل والاستجابة العصبية حسب الوصفة؛ تختلف وذمة الأورام عن الوذمة الرضية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
