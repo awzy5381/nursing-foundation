@@ -37107,6 +37107,117 @@ const items=[
       "A diagnosed nutrient deficiency, growth faltering or medical condition may require individualized dietary treatment or supplementation.",
       "قد يتطلب نقص عنصر غذائي مثبت أو تعثر النمو أو حالة مرضية علاجاً غذائياً فردياً أو مكملات."
     ]
+  },
+  {
+    "id": "nf-3049",
+    "number": 3049,
+    "title": "Question 3049",
+    "topic": "pediatric",
+    "question": [
+      "One day after pediatric hydrocele repair, the scrotum is mildly bruised and swollen, pain is controlled, and the child is passing urine normally. What is the appropriate nursing response?",
+      [
+        "Assume every color change indicates infection",
+        "Assess and document the findings, then reinforce the surgeon's postoperative instructions and red flags",
+        "Apply ice directly to the skin for several hours",
+        "Ignore any subsequent increase in swelling or pain"
+      ],
+      1,
+      "Assess the extent and progression, then reinforce the individualized postoperative plan."
+    ],
+    "keyIdea": "Some scrotal swelling and bruising may be expected after hydrocele surgery; assess trends, pain, urinary function and concerning changes.",
+    "keyIdeaAr": "قد يحدث بعض تورم الصفن والكدمات بعد إصلاح القيلة المائية؛ ويجب تقييم تطور الأعراض والألم والتبول والعلامات المقلقة.",
+    "rationales": [
+      "Mild bruising and swelling may occur during normal recovery.",
+      "Assess the extent and progression, then reinforce the individualized postoperative plan.",
+      "Direct prolonged ice application can injure skin and is not a universal order.",
+      "Increasing swelling or severe pain needs assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1634 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Seattle Children's: Hydrocele repair care",
+        "url": "https://www.seattlechildrens.org/pe/urology/hydrocele-repair-care/"
+      }
+    ],
+    "reference": "https://www.seattlechildrens.org/pe/urology/hydrocele-repair-care/",
+    "answerDistinction": [
+      "Sudden severe pain, rapidly increasing swelling, fever, bleeding or difficulty urinating requires prompt surgical assessment rather than reassurance alone.",
+      "يحتاج الألم الشديد المفاجئ أو ازدياد التورم بسرعة أو الحمى أو النزف أو صعوبة التبول إلى تقييم جراحي سريع بدلاً من الاكتفاء بالطمأنة."
+    ]
+  },
+  {
+    "id": "nf-3050",
+    "number": 3050,
+    "title": "Question 3050",
+    "topic": "pediatric",
+    "question": [
+      "A parent notices a thin yellow-white film over the surgical site several days after hypospadias repair. The child is afebrile, pain is improving and urine drains normally. What is the best teaching?",
+      [
+        "Scrape off the film using a sharp object",
+        "Start unprescribed antibiotics immediately",
+        "A thin film can be part of healing; follow the surgical care plan and monitor for warning signs",
+        "A yellow film proves the repair has failed"
+      ],
+      2,
+      "A thin film may be normal healing; follow the prescribed wound-care plan."
+    ],
+    "keyIdea": "Differentiate a thin healing film from progressive wound drainage, redness, fever or impaired urinary drainage after hypospadias repair.",
+    "keyIdeaAr": "يجب التفريق بين الطبقة الرقيقة المصاحبة للالتئام وبين الإفرازات المتزايدة أو الاحمرار أو الحمى أو اضطراب تصريف البول بعد إصلاح الإحليل التحتي.",
+    "rationales": [
+      "Scraping may disrupt healing tissue.",
+      "Antibiotics require clinical indication and prescription.",
+      "A thin film may be normal healing; follow the prescribed wound-care plan.",
+      "The appearance alone does not establish failure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1677 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CHOP: Hypospadias repair FAQs",
+        "url": "https://www.chop.edu/health-resources/hypospadias-repair-frequently-asked-questions-about-hypospadias-surgery"
+      }
+    ],
+    "reference": "https://www.chop.edu/health-resources/hypospadias-repair-frequently-asked-questions-about-hypospadias-surgery",
+    "answerDistinction": [
+      "Fever, spreading redness, increased pain or blocked urinary drainage requires prompt contact with the treating team. Do not remove dressings unless instructed.",
+      "تتطلب الحمى أو انتشار الاحمرار أو ازدياد الألم أو انسداد تصريف البول التواصل السريع مع الفريق المعالج. لا تُزال الضمادات إلا حسب التعليمات."
+    ]
+  },
+  {
+    "id": "nf-3051",
+    "number": 3051,
+    "title": "Question 3051",
+    "topic": "pediatric",
+    "question": [
+      "An infant is recovering from cleft palate repair. The surgical team has authorized soft foods of an age-appropriate texture. Which parental teaching is most appropriate?",
+      [
+        "Offer hard crunchy foods to strengthen the repair",
+        "Provide only juice until the wound heals",
+        "Provide varied soft nutritious foods and adequate fluids using the feeding method approved by the surgical team",
+        "Avoid all protein-containing foods"
+      ],
+      2,
+      "Approved soft foods, balanced nutrition and hydration support healing while protecting the repair."
+    ],
+    "keyIdea": "Protect the repair while maintaining appropriate energy, protein and fluid intake; texture and feeding equipment depend on the surgical instructions.",
+    "keyIdeaAr": "تُحمى منطقة الإصلاح مع الحفاظ على مدخول مناسب من الطاقة والبروتين والسوائل؛ ويعتمد قوام الغذاء وأدوات التغذية على تعليمات الجراح.",
+    "rationales": [
+      "Hard foods may damage healing tissue.",
+      "Juice alone does not meet nutritional requirements.",
+      "Approved soft foods, balanced nutrition and hydration support healing while protecting the repair.",
+      "Protein contributes to healing and should not be routinely excluded."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1699 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Nationwide Children's: Cleft palate repair instructions",
+        "url": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-palate-repair-instructions-after-surgery"
+      }
+    ],
+    "reference": "https://www.nationwidechildrens.org/family-resources-education/health-wellness-and-safety-resources/helping-hands/cleft-palate-repair-instructions-after-surgery",
+    "answerDistinction": [
+      "If the surgeon prescribes a different texture or feeding method, follow that plan. Reduced wet diapers, inability to drink or bleeding warrants review.",
+      "إذا وصف الجراح قواماً أو طريقة تغذية مختلفة فتُتبع خطته. ويستدعي قلة الحفاضات المبللة أو عدم القدرة على الشرب أو النزف المراجعة."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
