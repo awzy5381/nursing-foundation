@@ -4947,31 +4947,31 @@
       "title": "Question 1842",
       "topic": "pediatric",
       "question": [
-        "What is the best site to measure temperature in a young child when the rectal route is not available?",
+        "Under NICE fever guidance, which method should be used to measure temperature in a two-week-old infant?",
         [
-          "Oral",
-          "Tympanic",
-          "Axillary",
-          "Rectal"
+          "Oral thermometer",
+          "Infrared tympanic thermometer",
+          "Electronic thermometer in the axilla",
+          "Routine rectal thermometer"
         ],
         2,
-        "The axillary site is safe, non-invasive and recommended when the rectal route is unavailable, although it reads slightly lower than core temperature."
+        "NICE recommends electronic axillary measurement for infants younger than four weeks."
       ],
-      "keyIdea": "When the rectal route cannot be used in a young child, the axillary site is the preferred safe alternative.",
+      "keyIdea": "Use age-specific temperature measurement guidance; under NICE, infants younger than four weeks are measured with an electronic axillary thermometer.",
       "rationales": [
-        "Oral measurement needs a cooperative child who can hold the probe under the tongue with the mouth closed, which young children cannot do safely.",
-        "The tympanic route is affected by ear wax and technique and is less reliable in young children, so it is not the preferred alternative here.",
-        "The axillary site is safe, non-invasive and recommended when the rectal route is unavailable, although it reads slightly lower than core temperature.",
-        "The question states the rectal route is not available, so it cannot be the answer."
+        "Oral measurement is not recommended at this age.",
+        "NICE lists infrared tympanic measurement for children from four weeks of age, not this neonate.",
+        "NICE recommends electronic axillary measurement for infants younger than four weeks.",
+        "NICE does not recommend routine rectal measurement for children under five."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 155",
       "clinicalReferences": [
         {
-          "label": "NHS: Fever in children",
-          "url": "https://www.nhs.uk/conditions/fever-in-children/"
+          "label": "NICE NG143: Fever in under 5s",
+          "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
         }
       ],
-      "reference": "https://www.nhs.uk/conditions/fever-in-children/"
+      "reference": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
     },
     {
       "id": "nf-1843",
@@ -6487,31 +6487,31 @@
       "title": "Question 1890",
       "topic": "pediatric",
       "question": [
-        "A 9-year-old child has a femur fracture. Approximately how long will it need to heal?",
+        "A school-age child with a femoral shaft fracture treated with a hip spica attends the six-week orthopedic appointment. What should guide the decision to remove the cast?",
         [
-          "2-3 weeks",
-          "About 4 weeks",
-          "6-8 weeks",
-          "12 weeks or more"
+          "Six weeks automatically proves complete union",
+          "The child's request alone",
+          "The orthopedic examination, follow-up radiographs and treatment plan",
+          "The age of the child alone"
         ],
         2,
-        "Femoral fractures in a school-age child typically need about 6-8 weeks to unite."
+        "The orthopedic examination, follow-up radiographs and treatment plan guide cast removal."
       ],
-      "keyIdea": "Healing time rises with age and bone size; a school-age femur fracture needs about 6-8 weeks.",
+      "keyIdea": "Some femoral shaft fracture pathways schedule review and possible cast removal at six weeks, but assessment and radiographs determine readiness.",
       "rationales": [
-        "Two to three weeks is too short for a large weight-bearing bone like the femur; this fits small bones or infants.",
-        "Four weeks is typical for younger children or small bones, not for a school-age femur.",
-        "Femoral fractures in a school-age child typically need about 6-8 weeks to unite.",
-        "Twelve weeks or more is expected in adults or with complications such as delayed union, not typical for a child."
+        "Elapsed time alone does not confirm satisfactory healing.",
+        "The child's comfort matters but does not establish stability.",
+        "The orthopedic examination, follow-up radiographs and treatment plan guide cast removal.",
+        "Fracture characteristics and progress matter in addition to age."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 203",
       "clinicalReferences": [
         {
-          "label": "MedlinePlus: Fractures",
-          "url": "https://medlineplus.gov/fractures.html"
+          "label": "RCH: Femoral shaft fracture clinic follow-up",
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/femoral_shaft_outpatient/"
         }
       ],
-      "reference": "https://medlineplus.gov/fractures.html"
+      "reference": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/femoral_shaft_outpatient/"
     },
     {
       "id": "nf-1891",
@@ -6839,31 +6839,31 @@
       "title": "Question 1901",
       "topic": "pediatric",
       "question": [
-        "What is the typical timing for bone healing in a child 5 years of age?",
+        "A five-year-old has an uncomplicated distal radial buckle fracture. According to the RCH wrist buckle injury pathway, how long is a removable splint generally worn?",
         [
-          "3-5 weeks",
-          "4-6 weeks",
-          "7-9 weeks",
-          "10-12 weeks"
+          "Three weeks",
+          "Three months",
+          "One day",
+          "One year"
         ],
         0,
-        "Preschool children usually heal in about 3-5 weeks because of rapid bone growth and strong periosteum."
+        "Three weeks is the usual splint duration for this specified buckle injury."
       ],
-      "keyIdea": "The younger the child, the faster the fracture heals.",
+      "keyIdea": "A distal radial buckle injury is usually managed with removable support for three weeks; this duration cannot be applied to every fracture in a five-year-old.",
       "rationales": [
-        "Preschool children usually heal in about 3-5 weeks because of rapid bone growth and strong periosteum.",
-        "Four to six weeks is closer to older school-age children.",
-        "Seven to nine weeks is longer than expected for this age.",
-        "Ten to twelve weeks is typical of adults or complicated fractures."
+        "Three weeks is the usual splint duration for this specified buckle injury.",
+        "Three months is not the routine duration for an uncomplicated buckle injury.",
+        "One day is shorter than the usual immobilization period.",
+        "A year is not appropriate routine immobilization."
       ],
       "pdfSource": "SNLE 2026 recall patterns, item 214",
       "clinicalReferences": [
         {
-          "label": "MedlinePlus: Fractures",
-          "url": "https://medlineplus.gov/fractures.html"
+          "label": "RCH: Wrist buckle injury",
+          "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Fracture_care_buckle_injury/"
         }
       ],
-      "reference": "https://medlineplus.gov/fractures.html"
+      "reference": "https://www.rch.org.au/kidsinfo/fact_sheets/Fracture_care_buckle_injury/"
     },
     {
       "id": "nf-1902",
