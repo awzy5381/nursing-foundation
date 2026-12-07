@@ -40428,6 +40428,228 @@ const items=[
       "Excessive salivation is particularly concerning in neonatal esophageal atresia, but is not a universal defining symptom of every fistula.",
       "تثير زيادة اللعاب القلق خصوصاً عند رتق المريء الوليدي؛ لكنها ليست عرضاً تعريفياً عاماً لكل ناسور."
     ]
+  },
+  {
+    "id": "nf-3138",
+    "number": 3138,
+    "title": "Question 3138",
+    "topic": "medical",
+    "question": [
+      "An intubated patient with intracranial hypertension has intermittent ICP elevations during coughing. The airway is currently patent, but secretions may later require suction. Which nursing approach is safest?",
+      [
+        "Suction on a fixed schedule regardless of need",
+        "Minimize unnecessary stimulation and coughing, but perform clinically indicated airway clearance with appropriate monitoring",
+        "Withhold suction even when secretions obstruct ventilation",
+        "Ignore changes in oxygenation to prevent stimulating the patient"
+      ],
+      1,
+      "Avoid avoidable stimulation while preserving effective ventilation and airway patency."
+    ],
+    "keyIdea": "Coughing and suctioning can transiently raise ICP; necessary airway care must not be withheld.",
+    "keyIdeaAr": "قد يرفع السعال والشفط الضغط داخل القحف مؤقتاً؛ لكن لا يجوز حجب العناية الضرورية بمجرى الهواء.",
+    "rationales": [
+      "Unnecessary suction can increase ICP.",
+      "Avoid avoidable stimulation while preserving effective ventilation and airway patency.",
+      "An obstructed airway can cause hypoxemia and worsen brain injury.",
+      "Oxygenation is essential to preventing secondary injury."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1391 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Review: Management of intracranial hypertension in ICU",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7241587/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7241587/",
+    "answerDistinction": [
+      "When secretion retention threatens ventilation, follow the individualized airway and ICP management plan, reassess oxygenation and escalate sustained deterioration.",
+      "عندما يهدد تراكم الإفرازات التهوية، تُتبع خطة مجرى الهواء والضغط داخل القحف الفردية، وتُعاد مراقبة الأكسجة ويُصعّد التدهور المستمر."
+    ]
+  },
+  {
+    "id": "nf-3139",
+    "number": 3139,
+    "title": "Question 3139",
+    "topic": "pediatric",
+    "question": [
+      "A visitor says she is the mother's sister and asks to take a hospitalized newborn away from the nursery. Her authorization has not been established. What should the nurse do?",
+      [
+        "Release the infant because the visitor knows the mother's name",
+        "Remove the infant identification bands",
+        "Keep the infant secure, verify authorization and identity according to hospital policy, and escalate concerning behavior",
+        "Allow the visitor to leave without checking the infant's identity"
+      ],
+      2,
+      "Verification protects the infant and respects authorized caregiver arrangements."
+    ],
+    "keyIdea": "Infant security relies on identification checks and verified authorized transfers, not claimed family relationships.",
+    "keyIdeaAr": "يعتمد أمن الرضيع على التحقق من الهوية والنقل المصرح به، وليس على ادعاء صلة القرابة.",
+    "rationales": [
+      "Knowledge of a name is not authorization.",
+      "Identification bands are a security measure.",
+      "Verification protects the infant and respects authorized caregiver arrangements.",
+      "Unverified transfer creates a security risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1446 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Basic newborn care",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-1-basic-newborn-care"
+      }
+    ],
+    "reference": "https://openstax.org/books/maternal-newborn-nursing/pages/24-1-basic-newborn-care",
+    "answerDistinction": [
+      "An authorized caregiver may receive the infant after required identity and security checks; a suspected abduction requires the facility emergency security response.",
+      "يمكن تسليم الرضيع لمقدم رعاية مصرح له بعد التحقق المطلوب من الهوية والأمن؛ ويستلزم الاشتباه بالاختطاف تفعيل استجابة الأمن الطارئة في المنشأة."
+    ]
+  },
+  {
+    "id": "nf-3140",
+    "number": 3140,
+    "title": "Question 3140",
+    "topic": "fundamentals",
+    "question": [
+      "A literature reviewer identifies a recording of a research presentation at a professional conference. The study has not been published as a full journal article. How should the reviewer classify and handle this source?",
+      [
+        "A peer-reviewed full journal article automatically",
+        "Primary patient data collected by the reviewer",
+        "An established clinical practice guideline",
+        "A potentially unpublished or grey-literature source; assess its methods and seek fuller reporting"
+      ],
+      3,
+      "Conference material may help identify unpublished studies but often has limited reporting."
+    ],
+    "keyIdea": "Unpublished conference reports can contribute to evidence searches; assess quality and avoid double-counting the same study.",
+    "keyIdeaAr": "قد تسهم تقارير المؤتمرات غير المنشورة في البحث عن الأدلة؛ ويجب تقييم الجودة وتجنب عد الدراسة نفسها مرتين.",
+    "rationales": [
+      "Conference reporting does not establish full journal peer review.",
+      "The reviewer did not collect the original patient observations.",
+      "A research presentation is not automatically a guideline.",
+      "Conference material may help identify unpublished studies but often has limited reporting."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1523 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Cochrane Handbook: Collecting data",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05"
+      }
+    ],
+    "reference": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "answerDistinction": [
+      "If the same study later appears in a full publication, link the reports and extract the most complete reliable data.",
+      "إذا نُشرت الدراسة نفسها لاحقاً في تقرير كامل، فتُربط التقارير وتُستخلص البيانات الأكثر اكتمالاً وموثوقية."
+    ]
+  },
+  {
+    "id": "nf-3141",
+    "number": 3141,
+    "title": "Question 3141",
+    "topic": "pediatric",
+    "question": [
+      "An alert adolescent with repeated vomiting needs a noninvasive temperature measurement. An approved infrared tympanic thermometer is available, and the ear canal is suitable. Which approach is reasonable?",
+      [
+        "Measure tympanically using the validated device and manufacturer's technique",
+        "Force the adolescent to hold an oral thermometer during active vomiting",
+        "Estimate temperature by touch alone",
+        "Use an unvalidated device regardless of the reading"
+      ],
+      0,
+      "Tympanic thermometry can be appropriate for this age and clinical context."
+    ],
+    "keyIdea": "Temperature routes depend on age, device, clinical condition and local policy; tympanic measurement is an acceptable option for many adolescents.",
+    "keyIdeaAr": "تعتمد طرق قياس الحرارة على العمر والجهاز والحالة السريرية والسياسة المحلية؛ ويعد القياس الطبلي خياراً مقبولاً لكثير من المراهقين.",
+    "rationales": [
+      "Tympanic thermometry can be appropriate for this age and clinical context.",
+      "An oral device is unsuitable during active vomiting.",
+      "Touch does not provide a reliable quantitative temperature.",
+      "Validated equipment and correct technique matter."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1545 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Outpatient management of fever in children and adolescents",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247625/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247625/",
+    "answerDistinction": [
+      "A cooperative adolescent without vomiting may use a suitable oral thermometer. Lethargy, poor perfusion or serious illness warrants prompt clinical assessment regardless of temperature route.",
+      "قد يستخدم المراهق المتعاون دون قيء ميزان حرارة فموياً مناسباً. ويستلزم الخمول أو ضعف التروية أو المرض الشديد تقييماً سريعاً بغض النظر عن طريقة القياس."
+    ]
+  },
+  {
+    "id": "nf-3142",
+    "number": 3142,
+    "title": "Question 3142",
+    "topic": "pediatric",
+    "question": [
+      "A trained clinician needs an arterial blood gas from a four-month-old infant who has no arterial catheter. Which vessel is a common option when its circulation and accessibility are suitable?",
+      [
+        "Median cubital vein",
+        "Radial artery",
+        "External jugular vein",
+        "Dorsal hand vein"
+      ],
+      1,
+      "The radial artery is commonly used for arterial sampling when appropriate."
+    ],
+    "keyIdea": "Arterial gas sampling requires an arterial source; site selection depends on perfusion, anatomy, access, expertise and policy.",
+    "keyIdeaAr": "يتطلب فحص غازات الدم الشرياني مصدراً شريانياً؛ ويعتمد اختيار الموضع على التروية والتشريح وإمكانية الوصول والخبرة والسياسة.",
+    "rationales": [
+      "A venous specimen is not an arterial gas.",
+      "The radial artery is commonly used for arterial sampling when appropriate.",
+      "The external jugular vein provides venous blood.",
+      "A dorsal hand vein is not an artery."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1551 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Pediatric radial arterial gas sampling study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12708563/"
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12708563/",
+    "answerDistinction": [
+      "An existing arterial catheter may be used under protocol. Capillary or venous gas can answer some acid-base and ventilation questions, but is not interchangeable for arterial oxygen tension.",
+      "يمكن استخدام قسطرة شريانية موجودة وفق البروتوكول. وقد تجيب الغازات الشعرية أو الوريدية عن بعض أسئلة الحمض والقاعدة والتهوية، لكنها لا تعادل الضغط الجزئي الشرياني للأكسجين."
+    ]
+  },
+  {
+    "id": "nf-3143",
+    "number": 3143,
+    "title": "Question 3143",
+    "topic": "pediatric",
+    "question": [
+      "Following abdominal surgery for necrotizing enterocolitis, a neonate develops increasing abdominal distension, abdominal wall erythema, temperature instability and worsening perfusion. Which action is the priority?",
+      [
+        "Assume these findings indicate expected postoperative healing",
+        "Begin routine feeding without reassessment",
+        "Escalate urgently for evaluation of intra-abdominal infection, sepsis or another surgical complication",
+        "Assess only the skin incision and disregard systemic findings"
+      ],
+      2,
+      "The constellation of abdominal and systemic signs requires urgent assessment."
+    ],
+    "keyIdea": "After surgery for NEC, monitor both the surgical site and systemic status; new abdominal or circulatory deterioration may indicate a serious complication.",
+    "keyIdeaAr": "بعد جراحة التهاب الأمعاء والقولون الناخر، راقب موضع الجراحة والحالة الجهازية؛ فقد يشير التدهور البطني أو الدوري الجديد إلى مضاعفة خطيرة.",
+    "rationales": [
+      "Systemic deterioration is not expected healing.",
+      "Feeding must follow the surgical plan and current condition.",
+      "The constellation of abdominal and systemic signs requires urgent assessment.",
+      "Intra-abdominal complications may occur without obvious external wound changes."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1630 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck: Necrotizing enterocolitis",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/necrotizing-enterocolitis"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/necrotizing-enterocolitis",
+    "answerDistinction": [
+      "Short bowel syndrome is a separate longer-term risk after extensive resection; acute deterioration takes priority over routine nutritional follow-up.",
+      "متلازمة الأمعاء القصيرة خطر منفصل طويل المدى بعد الاستئصال الواسع؛ ويتقدم التدهور الحاد على المتابعة التغذوية الروتينية."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
