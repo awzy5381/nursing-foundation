@@ -43141,6 +43141,191 @@ const items=[
       "New clubbing or acute lethargy requires appropriate clinical assessment; nutritional support alone may miss an important underlying condition.",
       "يتطلب تعجر الأصابع الجديد أو الخمول الحاد تقييماً سريرياً مناسباً؛ وقد يؤدي الدعم الغذائي وحده إلى إغفال مرض كامن مهم."
     ]
+  },
+  {
+    "id": "nf-3211",
+    "number": 3211,
+    "title": "Question 3211",
+    "topic": "maternity",
+    "question": [
+      "According to Article 22 of Saudi Arabia's Law of Practicing Healthcare Professions, which statement describes the medical exceptions stated in that article regarding termination of pregnancy?",
+      [
+        "It is always allowed on request regardless of gestational age",
+        "It may be necessary to save the mother's life; before four completed months, serious harm to her health may also qualify under the specified medical committee process",
+        "Only fetal sex determines eligibility",
+        "A nurse may independently authorize termination"
+      ],
+      1,
+      "The article states a life-saving exception and a specified early-pregnancy serious-health-harm provision."
+    ],
+    "keyIdea": "Apply the specific Saudi legal and clinical process, including required specialist review and documentation, rather than assuming an absolute rule.",
+    "keyIdeaAr": "طبّق الإجراءات النظامية والسريرية السعودية المحددة، بما يشمل المراجعة التخصصية والتوثيق اللازمين، بدلاً من افتراض قاعدة مطلقة.",
+    "rationales": [
+      "Article 22 does not provide unrestricted authorization.",
+      "The article states a life-saving exception and a specified early-pregnancy serious-health-harm provision.",
+      "Fetal sex is not the stated criterion.",
+      "The law and implementing procedures govern authorization; a nurse does not independently authorize it."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 88 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Saudi Bureau of Experts: Law of Practicing Healthcare Professions, Article 22",
+        "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f1de206c-eef4-4a76-904a-a9a700f2899a/1"
+      }
+    ],
+    "reference": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f1de206c-eef4-4a76-904a-a9a700f2899a/1",
+    "answerDistinction": [
+      "This question concerns the wording of Article 22; actual cases require the applicable implementing regulations, consent requirements and specialist legal or ethics review.",
+      "يتعلق السؤال بصياغة المادة الثانية والعشرين؛ وتتطلب الحالات الفعلية تطبيق اللائحة التنفيذية ومتطلبات الموافقة والمراجعة القانونية أو الأخلاقية التخصصية."
+    ]
+  },
+  {
+    "id": "nf-3212",
+    "number": 3212,
+    "title": "Question 3212",
+    "topic": "maternity",
+    "question": [
+      "At 32 weeks of pregnancy a woman reports persistent leakage of clear fluid before labor. Under NICE NG25, what diagnostic approach is appropriate for suspected preterm prelabor rupture of membranes?",
+      [
+        "Use nitrazine alone as the definitive test",
+        "Offer sterile speculum assessment for pooling; if no pooling is seen, consider the recommended vaginal fluid biomarker test",
+        "Perform repeated routine digital vaginal examinations",
+        "Rule out membrane rupture because contractions are absent"
+      ],
+      1,
+      "Speculum assessment and indicated biomarker testing are the recommended pathway."
+    ],
+    "keyIdea": "Use gestation-specific clinical assessment for suspected membrane rupture; do not rely on vaginal pH alone.",
+    "keyIdeaAr": "استخدم التقييم السريري المناسب لعمر الحمل عند الاشتباه بتمزق الأغشية؛ ولا تعتمد على درجة حموضة المهبل وحدها.",
+    "rationales": [
+      "NICE advises against nitrazine for diagnosing P-PROM.",
+      "Speculum assessment and indicated biomarker testing are the recommended pathway.",
+      "Unnecessary digital examinations can increase infection risk.",
+      "Rupture can precede labor."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 910 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG25: Preterm labour and birth",
+        "url": "https://www.nice.org.uk/guidance/ng25/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng25/chapter/recommendations",
+    "answerDistinction": [
+      "Other guidelines may use different tests. Under NICE, visible pooling supports diagnosis; absent pooling requires the specified further assessment and interpretation of results in clinical context.",
+      "قد تستخدم إرشادات أخرى فحوصاً مختلفة. وفق NICE يدعم تجمع السائل التشخيص، وعند غيابه يلزم التقييم الإضافي المحدد وتفسير النتائج ضمن السياق السريري."
+    ]
+  },
+  {
+    "id": "nf-3213",
+    "number": 3213,
+    "title": "Question 3213",
+    "topic": "maternity",
+    "question": [
+      "A newborn dies shortly after birth. The parents are tearful and ask what happens next. What is the most appropriate nursing response?",
+      [
+        "Avoid discussing the baby to prevent distress",
+        "Offer compassionate presence, clear information, choices about time with the baby and appropriate bereavement follow-up",
+        "Require the parents to create keepsakes even if they decline",
+        "Tell the parents to try for another pregnancy immediately"
+      ],
+      1,
+      "Individualized compassionate support and follow-up address immediate and ongoing needs."
+    ],
+    "keyIdea": "Provide individualized bereavement care, respect the family's preferences, and offer ongoing support.",
+    "keyIdeaAr": "قدّم رعاية فردية في الفقد واحترم تفضيلات الأسرة واعرض الدعم المستمر.",
+    "rationales": [
+      "Avoidance can make parents feel isolated.",
+      "Individualized compassionate support and follow-up address immediate and ongoing needs.",
+      "Memory-making should be optional and culturally sensitive.",
+      "This response dismisses their grief."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 935 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS Scotland: Pregnancy loss, stillbirth and neonatal death",
+        "url": "https://www.sad.scot.nhs.uk/bereavement/pregnancy-loss-stillbirth-and-neonatal-death"
+      }
+    ],
+    "reference": "https://www.sad.scot.nhs.uk/bereavement/pregnancy-loss-stillbirth-and-neonatal-death",
+    "answerDistinction": [
+      "Genetic counseling may be appropriate when a genetic cause is suspected; it does not replace immediate emotional care or general bereavement follow-up.",
+      "قد تكون الاستشارة الوراثية مناسبة عند الاشتباه بسبب وراثي؛ لكنها لا تحل محل الرعاية العاطفية الفورية أو متابعة الفقد العامة."
+    ]
+  },
+  {
+    "id": "nf-3214",
+    "number": 3214,
+    "title": "Question 3214",
+    "topic": "maternity",
+    "question": [
+      "A mother living with HIV is taking antiretroviral therapy and asks about feeding her newborn. Which statement is accurate when no national feeding policy or viral-load result has been specified?",
+      [
+        "ART eliminates all risk of HIV transmission through breast milk",
+        "Every country recommends the same infant feeding approach",
+        "Feeding decisions should follow national guidance and specialist counseling; ART reduces but does not eliminate transmission risk",
+        "Breastfeeding advice can be given without considering treatment adherence or infant follow-up"
+      ],
+      2,
+      "Individualized advice incorporates the national approach and clinical circumstances."
+    ],
+    "keyIdea": "WHO supports breastfeeding with ART in settings where national authorities adopt that strategy; safe replacement feeding avoids transmission through breast milk.",
+    "keyIdeaAr": "تدعم منظمة الصحة العالمية الرضاعة مع العلاج المضاد للفيروسات في البيئات التي تعتمد سلطاتها الوطنية تلك الاستراتيجية؛ وتتجنب التغذية البديلة الآمنة انتقال الفيروس عبر حليب الأم.",
+    "rationales": [
+      "Transmission risk is reduced, not guaranteed to be zero.",
+      "National recommendations and resources differ.",
+      "Individualized advice incorporates the national approach and clinical circumstances.",
+      "Treatment adherence, viral suppression and infant monitoring are important."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 954 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Infant feeding for prevention of mother-to-child HIV transmission",
+        "url": "https://www.who.int/tools/elena/interventions/hiv-infant-feeding"
+      }
+    ],
+    "reference": "https://www.who.int/tools/elena/interventions/hiv-infant-feeding",
+    "answerDistinction": [
+      "When a specific country or guideline is named, follow its recommendations, including management of detectable viral load, infant prophylaxis and testing.",
+      "عند تحديد بلد أو إرشاد بعينه اتبع توصياته، بما يشمل تدبير الحمل الفيروسي القابل للكشف ووقاية الرضيع وفحوصه."
+    ]
+  },
+  {
+    "id": "nf-3215",
+    "number": 3215,
+    "title": "Question 3215",
+    "topic": "pediatric",
+    "question": [
+      "A parent asks why a newborn's skeleton contains more separate skeletal elements than a typical adult's skeleton. Which explanation is best?",
+      [
+        "Some skeletal elements gradually fuse during growth",
+        "Adults normally lose hundreds of bones through injury",
+        "Newborns have exactly 206 bones and adults have exactly 300",
+        "Bones disappear whenever a child begins walking"
+      ],
+      0,
+      "Developmental fusion reduces the number of separate bones."
+    ],
+    "keyIdea": "Skeletal elements fuse during development; the exact newborn bone count depends on counting conventions and development.",
+    "keyIdeaAr": "تلتحم بعض العناصر الهيكلية أثناء النمو؛ ويختلف العدد الدقيق لعظام الوليد باختلاف طريقة العد ومرحلة التطور.",
+    "rationales": [
+      "Developmental fusion reduces the number of separate bones.",
+      "Normal skeletal development does not depend on fractures.",
+      "A typical adult has approximately 206 bones; newborn counts are higher and variable.",
+      "Walking does not cause bones to disappear."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1443 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Cleveland Clinic: Bones anatomy and function",
+        "url": "https://my.clevelandclinic.org/health/body/25176-bones"
+      }
+    ],
+    "reference": "https://my.clevelandclinic.org/health/body/25176-bones",
+    "answerDistinction": [
+      "Do not memorize one exact newborn count as universally correct; approximately 206 bones is the conventional adult count.",
+      "لا تحفظ عدداً دقيقاً واحداً لعظام الوليد على أنه صحيح دائماً؛ ويبلغ العدد التقليدي لعظام البالغ نحو 206."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
