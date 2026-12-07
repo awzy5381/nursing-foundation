@@ -37530,6 +37530,117 @@ const items=[
       "If perfusion is restored but kidney dysfunction persists, assess for intrinsic injury or obstruction and other contributing causes. Treatment depends on volume status and clinical evaluation.",
       "إذا عادت التروية واستمر الخلل الكلوي فيُبحث عن أذية كلوية داخلية أو انسداد وأسباب أخرى. يعتمد العلاج على حالة حجم السوائل والتقييم السريري."
     ]
+  },
+  {
+    "id": "nf-3060",
+    "number": 3060,
+    "title": "Question 3060",
+    "topic": "medical",
+    "question": [
+      "A patient reports three episodes of diarrhea and two episodes of vomiting, but none of the output was measured. How should the nurse document gastrointestinal fluid loss?",
+      [
+        "Record exactly 1,000 mL as measured output",
+        "Use episode count to calculate an exact total volume",
+        "Document the episodes and that volume is unknown; measure subsequent losses when feasible",
+        "Record zero output because no measurement was obtained"
+      ],
+      2,
+      "Document what is known, distinguish any estimate from measurement, and measure further losses when feasible."
+    ],
+    "keyIdea": "Intake and output records distinguish measured volume from estimated or unmeasured losses. Assess hydration alongside the record.",
+    "keyIdeaAr": "يجب التفريق في سجل المدخول والإخراج بين الكميات المقاسة والمقدرة أو غير المقاسة، مع تقييم حالة الترطيب.",
+    "rationales": [
+      "A fixed volume cannot be assumed from episode counts.",
+      "Episode sizes vary; counts do not give an exact volume.",
+      "Document what is known, distinguish any estimate from measurement, and measure further losses when feasible.",
+      "Unmeasured loss is not equivalent to no loss."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1738 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "OpenStax: Nursing assessment for fluid and electrolytes",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes"
+      }
+    ],
+    "reference": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+    "answerDistinction": [
+      "If actual volumes are supplied, add them in the same units. If not, avoid inventing a precise number; assess fluid balance using clinical findings and other measurements.",
+      "إذا توفرت الأحجام الفعلية فتُجمع بالوحدة نفسها. وإلا فلا يُختلق رقم دقيق، ويُقيّم توازن السوائل بالعلامات السريرية والقياسات الأخرى."
+    ]
+  },
+  {
+    "id": "nf-3061",
+    "number": 3061,
+    "title": "Question 3061",
+    "topic": "pediatric",
+    "question": [
+      "A child has clinically confirmed dehydration after vomiting and diarrhea. Serum sodium is 137 mmol/L. Which description is most consistent with this result?",
+      [
+        "Hypernatremic dehydration",
+        "Isonatremic (isotonic) dehydration",
+        "Hyponatremic dehydration",
+        "No dehydration because sodium is normal"
+      ],
+      1,
+      "A normal sodium concentration is consistent with isonatremic dehydration when fluid deficit is already confirmed."
+    ],
+    "keyIdea": "Dehydration can occur even with normal serum sodium. Sodium classification and clinical severity are different.",
+    "keyIdeaAr": "قد يحدث الجفاف رغم أن صوديوم المصل طبيعي. تصنيف الجفاف بحسب الصوديوم يختلف عن تحديد شدته السريرية.",
+    "rationales": [
+      "The sodium concentration is not elevated.",
+      "A normal sodium concentration is consistent with isonatremic dehydration when fluid deficit is already confirmed.",
+      "The sodium concentration is not low.",
+      "A normal sodium value does not exclude a fluid deficit."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1745 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "SAEM: Pediatric dehydration",
+        "url": "https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for-students/online-education/peds-em-curriculum/dehydration"
+      }
+    ],
+    "reference": "https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for-students/online-education/peds-em-curriculum/dehydration",
+    "answerDistinction": [
+      "A clearly low or high sodium concentration changes the sodium classification. Weight change, perfusion and other clinical findings determine severity; sodium alone does not.",
+      "يغيّر انخفاض الصوديوم أو ارتفاعه الواضح التصنيف، بينما تحدد تغيرات الوزن والتروية وغيرها من العلامات السريرية الشدة، وليس الصوديوم وحده."
+    ]
+  },
+  {
+    "id": "nf-3062",
+    "number": 3062,
+    "title": "Question 3062",
+    "topic": "medical",
+    "question": [
+      "Which arterial blood gas variable represents the partial pressure of dissolved oxygen in arterial blood?",
+      [
+        "PaCO₂",
+        "HCO₃⁻",
+        "pH",
+        "PaO₂"
+      ],
+      3,
+      "PaO₂ represents arterial oxygen partial pressure, usually reported in mmHg."
+    ],
+    "keyIdea": "PaO₂ is an oxygen pressure, not oxygen saturation or total blood oxygen content.",
+    "keyIdeaAr": "يمثل PaO₂ الضغط الجزئي للأكسجين الشرياني، وليس نسبة تشبع الهيموغلوبين أو محتوى الدم الكلي من الأكسجين.",
+    "rationales": [
+      "PaCO₂ is the arterial partial pressure of carbon dioxide.",
+      "Bicarbonate is a component of acid–base balance.",
+      "pH describes hydrogen ion activity, not oxygen pressure.",
+      "PaO₂ represents arterial oxygen partial pressure, usually reported in mmHg."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1769 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Arterial blood gas test",
+        "url": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
+      }
+    ],
+    "reference": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/",
+    "answerDistinction": [
+      "If the question asks about the percentage of hemoglobin binding sites occupied by oxygen, choose arterial oxygen saturation (SaO₂). If it asks about carbon dioxide pressure, choose PaCO₂.",
+      "إذا سأل السؤال عن نسبة مواقع ارتباط الهيموغلوبين المشغولة بالأكسجين فالإجابة هي التشبع الشرياني SaO₂، وإذا سأل عن الضغط الجزئي لثاني أكسيد الكربون فالإجابة PaCO₂."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
