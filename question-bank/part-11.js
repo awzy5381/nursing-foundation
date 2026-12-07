@@ -39223,11 +39223,15 @@ const items=[
     "pdfSource": "snle_remaining_questions.csv, data row 1550 (adapted recall; options authored)",
     "clinicalReferences": [
       {
+        "label": "WHO: Head circumference velocity",
+        "url": "https://www.who.int/tools/child-growth-standards/standards/head-circumference-velocity"
+      },
+      {
         "label": "NICE NG75: Faltering growth",
         "url": "https://www.nice.org.uk/guidance/ng75/chapter/recommendations"
       }
     ],
-    "reference": "https://www.nice.org.uk/guidance/ng75/chapter/recommendations",
+    "reference": "https://www.who.int/tools/child-growth-standards/standards/head-circumference-velocity",
     "answerDistinction": [
       "Rapid centile crossing or abnormal development may warrant further clinical evaluation; consider gestational age and measurement quality.",
       "قد يستدعي تجاوز المئينات بسرعة أو اضطراب التطور تقييماً إضافياً؛ ويُراعى عمر الحمل ودقة القياس."
@@ -39260,11 +39264,15 @@ const items=[
     "pdfSource": "snle_remaining_questions.csv, data row 1556 (adapted recall; options authored)",
     "clinicalReferences": [
       {
+        "label": "NICE NG254: Evaluating sepsis risk in under 16s",
+        "url": "https://www.nice.org.uk/guidance/ng254/chapter/Evaluating-risk-level"
+      },
+      {
         "label": "RCH: Pediatric surgery discharge care",
         "url": "https://www.rch.org.au/kidsinfo/fact_sheets/day_surgery_general_surgery_discharge_care/"
       }
     ],
-    "reference": "https://www.rch.org.au/kidsinfo/fact_sheets/day_surgery_general_surgery_discharge_care/",
+    "reference": "https://www.nice.org.uk/guidance/ng254/chapter/Evaluating-risk-level",
     "answerDistinction": [
       "Mild local swelling without systemic signs may be expected for some procedures, but fever with poor perfusion changes urgency.",
       "قد يُتوقع تورم موضعي بسيط دون علامات جهازية بعد بعض العمليات، لكن الحمى مع ضعف التروية تغير درجة الاستعجال."
