@@ -43626,6 +43626,228 @@ const items=[
       "Food allergies, a restricted diet or nutritional deficiency may require individualized advice; avoid unnecessary blanket food restrictions.",
       "قد تستلزم حساسية الطعام أو الحمية المقيدة أو نقص المغذيات نصائح فردية؛ وتُتجنب القيود الغذائية الشاملة غير الضرورية."
     ]
+  },
+  {
+    "id": "nf-3224",
+    "number": 3224,
+    "title": "Question 3224",
+    "topic": "maternity",
+    "question": [
+      "A breastfeeding mother reports sore, mildly red nipples and says she scrubs them with soap before every feed. Which teaching is appropriate?",
+      [
+        "Continue scrubbing before each feed",
+        "Avoid routine soap on the nipples, gently cleanse during normal bathing, and assess attachment",
+        "Apply alcohol to the nipples before feeding",
+        "Assume redness always means bacterial infection"
+      ],
+      1,
+      "Gentle hygiene and assessment of attachment address irritation and a common cause of soreness."
+    ],
+    "keyIdea": "Nipple soreness and redness require assessment of feeding technique and skin condition; routine washing with soap before feeds is unnecessary.",
+    "keyIdeaAr": "يستلزم ألم الحلمة واحمرارها تقييم طريقة الرضاعة وحالة الجلد؛ ولا يلزم غسل الحلمة بالصابون قبل كل رضعة.",
+    "rationales": [
+      "Repeated scrubbing can dry and irritate nipple skin.",
+      "Gentle hygiene and assessment of attachment address irritation and a common cause of soreness.",
+      "Alcohol can irritate and dry the skin.",
+      "Redness alone does not establish infection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1100 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Sore nipples",
+        "url": "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/sore-nipples/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/sore-nipples/",
+    "answerDistinction": [
+      "Persistent pain, nipple damage, fever or spreading breast redness warrants further assessment rather than hygiene advice alone.",
+      "يستلزم استمرار الألم أو تشقق الحلمة أو الحمى أو انتشار احمرار الثدي تقييماً إضافياً بدلاً من الاكتفاء بنصائح النظافة."
+    ]
+  },
+  {
+    "id": "nf-3225",
+    "number": 3225,
+    "title": "Question 3225",
+    "topic": "maternity",
+    "question": [
+      "An alert mother recovering from a cesarean birth wants to breastfeed but incision pain is interfering with feeding. Which nursing action is most appropriate?",
+      [
+        "Assess pain, arrange prescribed breastfeeding-compatible analgesia and assist with a comfortable supported feeding position",
+        "Tell her that she must tolerate the pain without help",
+        "Discontinue breastfeeding solely because she had surgery",
+        "Place the infant directly over the painful incision"
+      ],
+      0,
+      "Individualized pain relief and positioning can support comfortable breastfeeding."
+    ],
+    "keyIdea": "Pain assessment, appropriate analgesia and supported positioning work together to support feeding after surgery.",
+    "keyIdeaAr": "يساعد تقييم الألم وتسكينه الملائم ودعم وضعية الرضاعة على تسهيل الرضاعة بعد الجراحة.",
+    "rationales": [
+      "Individualized pain relief and positioning can support comfortable breastfeeding.",
+      "Untreated pain can interfere with recovery and feeding.",
+      "Cesarean birth alone is not a contraindication to breastfeeding.",
+      "Direct pressure on the incision can worsen discomfort."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1040 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Breastfeeding questions answered",
+        "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/your-questions-answered/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/your-questions-answered/",
+    "answerDistinction": [
+      "Unexpected severe or worsening pain, fever, wound changes or maternal sedation require assessment and additional safety measures.",
+      "يستلزم الألم الشديد غير المتوقع أو المتزايد أو الحمى أو تغيرات الجرح أو نعاس الأم تقييماً وتدابير أمان إضافية."
+    ]
+  },
+  {
+    "id": "nf-3226",
+    "number": 3226,
+    "title": "Question 3226",
+    "topic": "pharmacology",
+    "question": [
+      "An adult receiving a routine peripheral IV infusion is stable when the pump stops and displays an occlusion alarm. What should the nurse do first?",
+      [
+        "Increase the pump pressure limit without assessment",
+        "Force a saline flush through the IV catheter",
+        "Assess the patient, IV site and tubing for obstruction or infiltration and follow the pump-specific procedure",
+        "Silence the alarm and leave the room"
+      ],
+      2,
+      "Patient and line assessment can identify a kink, closed clamp or compromised IV access before safe troubleshooting."
+    ],
+    "keyIdea": "An occlusion alarm signals interrupted flow; assess the patient and line, never force a flush or repeatedly override an unexplained alarm.",
+    "keyIdeaAr": "يشير إنذار الانسداد إلى توقف التدفق؛ قيّم المريض والخط الوريدي ولا تدفع المحلول بالقوة أو تتجاوز الإنذار غير المفسر بشكل متكرر.",
+    "rationales": [
+      "Increasing the pressure limit can mask an unresolved obstruction.",
+      "Forcing a flush against resistance may cause harm.",
+      "Patient and line assessment can identify a kink, closed clamp or compromised IV access before safe troubleshooting.",
+      "Ignoring the alarm leaves the prescribed infusion interrupted."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1175 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "FDA: Infusion pump risk reduction strategies for clinicians",
+        "url": "https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians"
+      }
+    ],
+    "reference": "https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians",
+    "answerDistinction": [
+      "For a time-critical infusion, promptly arrange safe alternative delivery and escalate while resolving the alarm; suspected extravasation requires the agent-specific protocol.",
+      "في التسريب الحرج زمنياً رتّب بديلاً آمناً سريعاً وصعّد المشكلة؛ ويتطلب الاشتباه بالتسرب خارج الوريد اتباع بروتوكول الدواء المحدد."
+    ]
+  },
+  {
+    "id": "nf-3227",
+    "number": 3227,
+    "title": "Question 3227",
+    "topic": "pharmacology",
+    "question": [
+      "A patient with stable angina is prescribed sublingual nitroglycerin tablets for use at home. Which statement demonstrates correct medication teaching?",
+      [
+        "Store tablets loose in a hot car",
+        "Stand up quickly immediately after a dose",
+        "Swallow each tablet with a full meal",
+        "Keep tablets in their original tightly closed container, sit down for dosing, and follow the prescribed chest-pain emergency plan"
+      ],
+      3,
+      "Correct storage, seated administration and a clear emergency plan promote safety."
+    ],
+    "keyIdea": "Teach the exact formulation, storage, prescribed dosing and when to seek emergency help; do not treat new or persistent chest pain as routine angina.",
+    "keyIdeaAr": "علّم المريض نوع المستحضر وطريقة حفظه والجرعة الموصوفة ومتى يطلب الطوارئ؛ ولا تعتبر ألم الصدر الجديد أو المستمر ذبحة مستقرة معتادة.",
+    "rationales": [
+      "Heat and inappropriate storage can compromise the product.",
+      "Nitroglycerin can cause dizziness or hypotension.",
+      "Sublingual tablets are placed under the tongue as directed.",
+      "Correct storage, seated administration and a clear emergency plan promote safety."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1177 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "MedlinePlus: Nitroglycerin sublingual",
+        "url": "https://medlineplus.gov/druginfo/meds/a601086.html"
+      }
+    ],
+    "reference": "https://medlineplus.gov/druginfo/meds/a601086.html",
+    "answerDistinction": [
+      "New, severe, unusual or persistent chest pain needs prompt emergency assessment; recent PDE5 inhibitor use or hypotension can make nitrates unsafe.",
+      "يستلزم ألم الصدر الجديد أو الشديد أو غير المعتاد أو المستمر تقييماً طارئاً سريعاً؛ وقد يمنع انخفاض الضغط أو الاستخدام الحديث لمثبطات PDE5 إعطاء النترات."
+    ]
+  },
+  {
+    "id": "nf-3228",
+    "number": 3228,
+    "title": "Question 3228",
+    "topic": "pharmacology",
+    "question": [
+      "In a calculation exercise, an IV solution contains 200 mg of medication in a final volume of 500 mL. The verified order increases the infusion from 8 mg/hour to 12 mg/hour without changing the solution concentration. What is the new pump rate?",
+      [
+        "30 mL/hour",
+        "12 mL/hour",
+        "20 mL/hour",
+        "60 mL/hour"
+      ],
+      0,
+      "The concentration is 0.4 mg/mL; 12 mg/hour divided by 0.4 mg/mL equals 30 mL/hour."
+    ],
+    "keyIdea": "Calculate concentration first, then divide the prescribed dose per hour by concentration. Verify the authorized order, drug limits and pump setting before administering.",
+    "keyIdeaAr": "احسب التركيز أولاً ثم اقسم الجرعة الموصوفة في الساعة على التركيز؛ وتحقق من الأمر المعتمد وحدود الدواء وإعداد المضخة قبل الإعطاء.",
+    "rationales": [
+      "The concentration is 0.4 mg/mL; 12 mg/hour divided by 0.4 mg/mL equals 30 mL/hour.",
+      "12 is the prescribed dose in mg/hour, not the volumetric rate.",
+      "20 mL/hour delivers the previous 8 mg/hour.",
+      "60 mL/hour delivers 24 mg/hour at this concentration."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1196 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN Nursing Skills: Math calculations",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596732/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596732/",
+    "answerDistinction": [
+      "If the bag concentration changes or the prescription specifies a total dose instead of a rate, obtain the complete order and recalculate rather than applying a proportional increase blindly.",
+      "إذا تغير تركيز الكيس أو حدد الأمر جرعة كلية بدلاً من معدل الجرعة، فاحصل على الأمر الكامل وأعد الحساب بدلاً من زيادة المعدل تلقائياً."
+    ]
+  },
+  {
+    "id": "nf-3229",
+    "number": 3229,
+    "title": "Question 3229",
+    "topic": "pharmacology",
+    "question": [
+      "In a fluid-intake calculation exercise, a total planned oral intake of 600 mL is divided into equal 150 mL portions. How many portions make up the total?",
+      [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      2,
+      "600 divided by 150 equals four portions."
+    ],
+    "keyIdea": "Divide total volume by volume per portion when the units match; this calculation does not determine a patient's fluid prescription.",
+    "keyIdeaAr": "اقسم الحجم الكلي على حجم الحصة عندما تتطابق الوحدات؛ ولا يحدد هذا الحساب وصفة السوائل للمريض.",
+    "rationales": [
+      "Two portions provide only 300 mL.",
+      "Three portions provide 450 mL.",
+      "600 divided by 150 equals four portions.",
+      "Six portions provide 900 mL."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1215 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Open RN Nursing Skills: Math calculations",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK596732/"
+      }
+    ],
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK596732/",
+    "answerDistinction": [
+      "If the target volume or portion size changes, recalculate. Actual fluid plans depend on clinical status and orders.",
+      "إذا تغير الحجم المستهدف أو حجم الحصة فأعد الحساب؛ وتعتمد خطة السوائل الفعلية على الحالة السريرية والأوامر."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
