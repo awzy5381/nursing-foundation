@@ -39084,6 +39084,709 @@ const items=[
       "Excessive weight loss with hypotension or worsening renal function may indicate overdiuresis rather than a successful target.",
       "قد يشير فقدان الوزن المفرط مع انخفاض الضغط أو تدهور وظائف الكلى إلى إفراط في الإدرار وليس بلوغ هدف علاجي مناسب."
     ]
+  },
+  {
+    "id": "nf-3102",
+    "number": 3102,
+    "title": "Question 3102",
+    "topic": "pediatric",
+    "question": [
+      "A 4-year-old exposed to household tobacco smoke has fever, cough and increased work of breathing. Which interpretation is most appropriate?",
+      [
+        "Smoke exposure establishes a diagnosis of asthma",
+        "The child requires prompt respiratory assessment; pneumonia is an important possibility",
+        "Smoke exposure proves bacterial pneumonia",
+        "Fever excludes respiratory infection"
+      ],
+      1,
+      "Acute respiratory symptoms with fever warrant evaluation for pneumonia and other causes."
+    ],
+    "keyIdea": "Household air pollution increases pneumonia risk; assess the symptomatic child rather than assuming the diagnosis from exposure.",
+    "keyIdeaAr": "يزيد تلوث الهواء المنزلي خطر الالتهاب الرئوي؛ ويجب تقييم الطفل المصاب بالأعراض بدلاً من افتراض التشخيص بسبب التعرض.",
+    "rationales": [
+      "Asthma cannot be diagnosed from exposure alone.",
+      "Acute respiratory symptoms with fever warrant evaluation for pneumonia and other causes.",
+      "Risk factors are not diagnostic tests.",
+      "Fever can accompany respiratory infection."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1539 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Pneumonia in children",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
+      }
+    ],
+    "reference": "https://www.who.int/news-room/fact-sheets/detail/pneumonia",
+    "answerDistinction": [
+      "Wheeze without fever can suggest other disorders, but hypoxemia or increased work of breathing requires prompt evaluation regardless of cause.",
+      "قد يرجح الأزيز دون حمى اضطرابات أخرى، لكن نقص الأكسجة أو زيادة جهد التنفس يستلزم تقييماً سريعاً بغض النظر عن السبب."
+    ]
+  },
+  {
+    "id": "nf-3103",
+    "number": 3103,
+    "title": "Question 3103",
+    "topic": "pediatric",
+    "question": [
+      "According to the routine US CDC childhood schedule, an infant received DTaP at 2 and 4 months and has no contraindications. At what age is the next routine dose scheduled?",
+      [
+        "6 months",
+        "9 years",
+        "12 years",
+        "No further dose is required"
+      ],
+      0,
+      "The third routine dose is scheduled at six months."
+    ],
+    "keyIdea": "The CDC routine DTaP primary series is scheduled at 2, 4 and 6 months, followed by boosters.",
+    "keyIdeaAr": "تحدد جداول CDC الجرعات الأساسية للقاح DTaP في عمر شهرين وأربعة وستة أشهر، ثم جرعات داعمة.",
+    "rationales": [
+      "The third routine dose is scheduled at six months.",
+      "This is not the routine infant schedule.",
+      "This is not the routine infant schedule.",
+      "The series requires additional doses."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1547 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: DTaP vaccine recommendations",
+        "url": "https://www.cdc.gov/vaccines/hcp/by-disease/dtap-tdap-td.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/vaccines/hcp/by-disease/dtap-tdap-td.html",
+    "answerDistinction": [
+      "National schedules and catch-up intervals can differ; follow the applicable schedule and vaccine-specific guidance.",
+      "قد تختلف الجداول الوطنية وفترات الاستدراك؛ فيُتبع الجدول المعمول به وتعليمات اللقاح المحدد."
+    ]
+  },
+  {
+    "id": "nf-3104",
+    "number": 3104,
+    "title": "Question 3104",
+    "topic": "pediatric",
+    "question": [
+      "A child has acute watery diarrhea and vomiting. Which finding would confirm rotavirus as the cause when etiologic testing is indicated?",
+      [
+        "Three episodes of vomiting",
+        "Moderate dehydration alone",
+        "A positive validated stool rotavirus antigen or nucleic acid test",
+        "Age younger than ten years"
+      ],
+      2,
+      "Laboratory detection can establish the viral etiology."
+    ],
+    "keyIdea": "Clinical gastroenteritis findings do not identify rotavirus reliably; pathogen-specific testing is needed when confirmation matters.",
+    "keyIdeaAr": "لا تحدد علامات التهاب المعدة والأمعاء فيروس الروتا بصورة موثوقة؛ ويلزم اختبار نوعي عند الحاجة إلى تأكيد المسبب.",
+    "rationales": [
+      "Vomiting has many causes.",
+      "Dehydration describes severity, not etiology.",
+      "Laboratory detection can establish the viral etiology.",
+      "Age alone is not diagnostic."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1548 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC Pink Book: Rotavirus",
+        "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-19-rotavirus.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-19-rotavirus.html",
+    "answerDistinction": [
+      "Most uncomplicated gastroenteritis management focuses on hydration; testing is guided by severity, public health needs and clinical context.",
+      "يركز تدبير معظم الحالات غير المعقدة على الترطيب؛ وتحدد الشدة واحتياجات الصحة العامة والسياق السريري الحاجة إلى الفحص."
+    ]
+  },
+  {
+    "id": "nf-3105",
+    "number": 3105,
+    "title": "Question 3105",
+    "topic": "pediatric",
+    "question": [
+      "A parent asks whether every healthy infant must gain exactly 6 cm in head circumference during the first three months. Which response is best?",
+      [
+        "Yes, exactly 6 cm is required in all infants",
+        "A single measurement establishes brain growth and development",
+        "Head circumference does not change after birth",
+        "Growth varies; use accurate serial measurements on an appropriate age- and sex-specific chart"
+      ],
+      3,
+      "Serial measurements better identify concerning growth patterns."
+    ],
+    "keyIdea": "Head growth is monitored using the trajectory on validated growth charts rather than an inflexible expected increment.",
+    "keyIdeaAr": "تُراقب زيادة محيط الرأس عبر المسار على مخططات النمو المعتمدة بدلاً من اشتراط زيادة ثابتة.",
+    "rationales": [
+      "Average growth is not a mandatory target.",
+      "Interpret measurements over time with clinical assessment.",
+      "Head circumference normally increases during infancy.",
+      "Serial measurements better identify concerning growth patterns."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1550 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG75: Faltering growth",
+        "url": "https://www.nice.org.uk/guidance/ng75/chapter/recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng75/chapter/recommendations",
+    "answerDistinction": [
+      "Rapid centile crossing or abnormal development may warrant further clinical evaluation; consider gestational age and measurement quality.",
+      "قد يستدعي تجاوز المئينات بسرعة أو اضطراب التطور تقييماً إضافياً؛ ويُراعى عمر الحمل ودقة القياس."
+    ]
+  },
+  {
+    "id": "nf-3106",
+    "number": 3106,
+    "title": "Question 3106",
+    "topic": "pediatric",
+    "question": [
+      "A child recovering from hypospadias repair develops fever, increasing lethargy, tachycardia and poor peripheral perfusion. Which concern should take priority?",
+      [
+        "Possible serious infection or sepsis requiring urgent assessment",
+        "Normal healing without further assessment",
+        "Expected body-image concerns only",
+        "Routine discharge teaching before reassessment"
+      ],
+      0,
+      "Systemic deterioration after surgery requires urgent evaluation."
+    ],
+    "keyIdea": "Postoperative systemic deterioration may indicate infection or another serious complication; bacteremia cannot be established without appropriate testing.",
+    "keyIdeaAr": "قد يشير التدهور الجهازي بعد الجراحة إلى عدوى أو مضاعفة خطيرة أخرى؛ ولا يُثبت تجرثم الدم دون الفحوص المناسبة.",
+    "rationales": [
+      "Systemic deterioration after surgery requires urgent evaluation.",
+      "These findings should not be dismissed as normal.",
+      "Psychological care does not take priority over instability.",
+      "Urgent assessment precedes routine education."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1556 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Pediatric surgery discharge care",
+        "url": "https://www.rch.org.au/kidsinfo/fact_sheets/day_surgery_general_surgery_discharge_care/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/kidsinfo/fact_sheets/day_surgery_general_surgery_discharge_care/",
+    "answerDistinction": [
+      "Mild local swelling without systemic signs may be expected for some procedures, but fever with poor perfusion changes urgency.",
+      "قد يُتوقع تورم موضعي بسيط دون علامات جهازية بعد بعض العمليات، لكن الحمى مع ضعف التروية تغير درجة الاستعجال."
+    ]
+  },
+  {
+    "id": "nf-3107",
+    "number": 3107,
+    "title": "Question 3107",
+    "topic": "pediatric",
+    "question": [
+      "A parent reports that a school-age child with known hepatitis B has visibly worsening jaundice. Which telephone advice is appropriate?",
+      [
+        "Wait until the next annual appointment",
+        "Arrange prompt medical assessment and advise emergency evaluation if confusion, bleeding or severe illness develops",
+        "Give an unprescribed herbal liver remedy",
+        "Assume the jaundice indicates recovery"
+      ],
+      1,
+      "Clinical review can assess disease progression and urgent warning signs."
+    ],
+    "keyIdea": "New or worsening jaundice in a child with liver disease should be evaluated rather than managed by observation alone.",
+    "keyIdeaAr": "يجب تقييم اليرقان الجديد أو المتفاقم لدى طفل مصاب بمرض كبدي بدلاً من الاكتفاء بالمراقبة.",
+    "rationales": [
+      "Worsening jaundice warrants assessment.",
+      "Clinical review can assess disease progression and urgent warning signs.",
+      "Unverified remedies may be harmful.",
+      "Jaundice worsening does not establish recovery."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1575 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NSW Health: Pediatric liver dysfunction referral criteria",
+        "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/liver-dysfunction-paediatric.aspx"
+      }
+    ],
+    "reference": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/liver-dysfunction-paediatric.aspx",
+    "answerDistinction": [
+      "Altered consciousness, significant bleeding or severe systemic illness may indicate urgent liver dysfunction and require emergency assessment.",
+      "قد يشير تغير الوعي أو النزف المهم أو المرض الجهازي الشديد إلى خلل كبدي عاجل ويستلزم التقييم الطارئ."
+    ]
+  },
+  {
+    "id": "nf-3108",
+    "number": 3108,
+    "title": "Question 3108",
+    "topic": "pediatric",
+    "question": [
+      "Following day-case orchiopexy, which statement by a parent indicates a need for further wound-care teaching?",
+      [
+        "I will follow the written bathing instructions",
+        "I will watch for increasing redness, swelling and fever",
+        "I will scrub the incision repeatedly and peel away the surgical tape",
+        "I will contact the surgical team if pain becomes severe"
+      ],
+      2,
+      "Scrubbing and premature tape removal may disrupt healing."
+    ],
+    "keyIdea": "Postoperative wound care follows the surgeon's instructions and avoids unnecessary trauma to healing tissue.",
+    "keyIdeaAr": "تتبع العناية بالجرح بعد العملية تعليمات الجراح وتتجنب إحداث أذى غير ضروري للأنسجة الملتئمة.",
+    "rationales": [
+      "Procedure-specific instructions should be followed.",
+      "Monitoring for complications is appropriate.",
+      "Scrubbing and premature tape removal may disrupt healing.",
+      "Severe pain warrants assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1578 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Pediatric surgery discharge care",
+        "url": "https://www.rch.org.au/kidsinfo/fact_sheets/day_surgery_general_surgery_discharge_care/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/kidsinfo/fact_sheets/day_surgery_general_surgery_discharge_care/",
+    "answerDistinction": [
+      "Timing of bathing differs by dressing and operation; do not apply a universal bathing rule.",
+      "يختلف توقيت الاستحمام حسب الضماد والعملية؛ فلا تُطبق قاعدة استحمام موحدة."
+    ]
+  },
+  {
+    "id": "nf-3109",
+    "number": 3109,
+    "title": "Question 3109",
+    "topic": "pediatric",
+    "question": [
+      "An unvaccinated school-age child has high fever, cough, coryza and conjunctivitis followed by a spreading maculopapular rash beginning on the face. Which response is most appropriate?",
+      [
+        "Assume ordinary chickenpox and share a waiting room",
+        "Diagnose measles solely from rash location without testing",
+        "Delay precautions until laboratory confirmation",
+        "Suspect measles, institute appropriate airborne precautions and arrange urgent evaluation/testing"
+      ],
+      3,
+      "Early precautions and appropriate notification/testing reduce transmission."
+    ],
+    "keyIdea": "Measles suspicion is supported by the combination of prodromal symptoms and rash progression, not rash location alone.",
+    "keyIdeaAr": "يدعم اجتماع الأعراض البادرية وتطور الطفح الاشتباه بالحصبة، وليس موضع الطفح وحده.",
+    "rationales": [
+      "The clinical pattern warrants measles consideration.",
+      "The findings are suggestive, not independently confirmatory.",
+      "Precautions should not wait when measles is suspected.",
+      "Early precautions and appropriate notification/testing reduce transmission."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1579 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Measles clinical diagnosis",
+        "url": "https://www.cdc.gov/measles/hcp/communication-resources/clinical-diagnosis-fact-sheet.html"
+      }
+    ],
+    "reference": "https://www.cdc.gov/measles/hcp/communication-resources/clinical-diagnosis-fact-sheet.html",
+    "answerDistinction": [
+      "Vesicular lesions in different stages may suggest varicella; other rash illnesses remain possible and require assessment.",
+      "قد تشير الحويصلات في مراحل مختلفة إلى جدري الماء؛ وتبقى أمراض الطفح الأخرى محتملة وتحتاج تقييماً."
+    ]
+  },
+  {
+    "id": "nf-3110",
+    "number": 3110,
+    "title": "Question 3110",
+    "topic": "pediatric",
+    "question": [
+      "A nurse wants to understand whether a school-age child feels emotionally supported at home. Which opening question is most appropriate?",
+      [
+        "How do you feel when you spend time with the people who care for you?",
+        "Your parents make you feel unsafe, don't they?",
+        "You are happy at home, correct?",
+        "Why don't you behave better for your parents?"
+      ],
+      0,
+      "An open neutral question allows the child's own account."
+    ],
+    "keyIdea": "Ask developmentally appropriate, neutral questions and listen to the child's own description.",
+    "keyIdeaAr": "اطرح أسئلة محايدة مناسبة للمرحلة النمائية واستمع إلى وصف الطفل بنفسه.",
+    "rationales": [
+      "An open neutral question allows the child's own account.",
+      "This is a leading question.",
+      "This suggests a preferred answer.",
+      "This is blaming and may discourage disclosure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1583 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG76: Child abuse and neglect",
+        "url": "https://www.nice.org.uk/guidance/ng76/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng76/chapter/Recommendations",
+    "answerDistinction": [
+      "If safeguarding concerns emerge, assess immediate safety and follow the applicable safeguarding pathway without conducting an amateur investigation.",
+      "عند ظهور مخاوف تتعلق بحماية الطفل تُقيّم السلامة الفورية ويُتبع مسار الحماية المعتمد دون إجراء تحقيق غير متخصص."
+    ]
+  },
+  {
+    "id": "nf-3111",
+    "number": 3111,
+    "title": "Question 3111",
+    "topic": "pediatric",
+    "question": [
+      "A school-age child becomes withdrawn after repeated humiliating comparisons with classmates and siblings. Which area should the nurse assess specifically?",
+      [
+        "Visual acuity as the only possible concern",
+        "Self-esteem and emotional safety",
+        "Blood group as the explanation",
+        "Assume the behavior proves a psychiatric diagnosis"
+      ],
+      1,
+      "Repeated humiliation can affect self-worth and may warrant safeguarding assessment."
+    ],
+    "keyIdea": "Persistent criticism and humiliation can harm a child's emotional wellbeing; assess the child's experience and safety.",
+    "keyIdeaAr": "قد يضر النقد والإذلال المستمران بصحة الطفل النفسية؛ ويجب تقييم تجربته وسلامته.",
+    "rationales": [
+      "Visual assessment alone does not address the described concern.",
+      "Repeated humiliation can affect self-worth and may warrant safeguarding assessment.",
+      "Blood type does not explain this presentation.",
+      "A behavioral change requires assessment, not automatic diagnosis."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1587 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG76: Child abuse and neglect",
+        "url": "https://www.nice.org.uk/guidance/ng76/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng76/chapter/Recommendations",
+    "answerDistinction": [
+      "A new behavioral change can also arise from illness, grief or other stressors; consider multiple causes and safeguarding obligations.",
+      "قد ينشأ تغير السلوك أيضاً عن مرض أو حزن أو ضغوط أخرى؛ وتُراعى الأسباب المتعددة وواجبات الحماية."
+    ]
+  },
+  {
+    "id": "nf-3112",
+    "number": 3112,
+    "title": "Question 3112",
+    "topic": "pediatric",
+    "question": [
+      "A hospitalized 18-month-old is at risk of falling and is sleeping in an age-appropriate hospital cot. Which nursing action best reduces risk?",
+      [
+        "Leave the cot side down when unattended",
+        "Use an adult bed with unrestricted access",
+        "Use the cot sides as designed, lock brakes and maintain appropriate supervision",
+        "Use physical restraints routinely for every toddler"
+      ],
+      2,
+      "Correct equipment and individualized supervision reduce falls."
+    ],
+    "keyIdea": "Pediatric fall prevention uses appropriate cot or bed selection, safe equipment and individualized supervision.",
+    "keyIdeaAr": "تستخدم الوقاية من سقوط الأطفال مهداً أو سريراً مناسباً ومعدات آمنة وإشرافاً فردياً.",
+    "rationales": [
+      "An open side increases fall risk when unattended.",
+      "Equipment must be age-appropriate.",
+      "Correct equipment and individualized supervision reduce falls.",
+      "Routine restraint is not an appropriate universal measure."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1591 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Pediatric falls prevention",
+        "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Falls_prevention/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Falls_prevention/",
+    "answerDistinction": [
+      "Older children may need a low bed and assisted mobility; assess entrapment risk before using rails.",
+      "قد يحتاج الأطفال الأكبر إلى سرير منخفض ومساعدة أثناء الحركة؛ ويُقيّم خطر الانحشار قبل استخدام الحواجز."
+    ]
+  },
+  {
+    "id": "nf-3113",
+    "number": 3113,
+    "title": "Question 3113",
+    "topic": "pediatric",
+    "question": [
+      "At a well-child visit, a parent of a 4-year-old asks for a practical injury-prevention recommendation. Which teaching is appropriate?",
+      [
+        "Allow riding unrestrained in the rear seat",
+        "Use an adult seat belt regardless of child size",
+        "Stop using restraints once the child can walk",
+        "Use an approved car restraint appropriate for the child's size and follow local safety guidance"
+      ],
+      3,
+      "Age, size, restraint limits and local guidance determine safe use."
+    ],
+    "keyIdea": "Anticipatory guidance includes developmentally appropriate prevention of road, water, burn and other household injuries.",
+    "keyIdeaAr": "يشمل الإرشاد الاستباقي الوقاية المناسبة للعمر من إصابات الطرق والماء والحروق وغيرها من إصابات المنزل.",
+    "rationales": [
+      "Unrestrained travel increases injury risk.",
+      "Adult belts may not fit a preschool child.",
+      "Walking ability does not determine vehicle restraint needs.",
+      "Age, size, restraint limits and local guidance determine safe use."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1592 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "CDC: Preventing child passenger injury",
+        "url": "https://www.cdc.gov/child-passenger-safety/prevention/"
+      }
+    ],
+    "reference": "https://www.cdc.gov/child-passenger-safety/prevention/",
+    "answerDistinction": [
+      "The exact restraint type depends on height, weight, manufacturer limits and local guidance rather than one universal age cutoff.",
+      "يتحدد نوع مقعد الأمان حسب الطول والوزن وحدود الشركة المصنعة والإرشادات المحلية وليس بحد عمري موحد."
+    ]
+  },
+  {
+    "id": "nf-3114",
+    "number": 3114,
+    "title": "Question 3114",
+    "topic": "pediatric",
+    "question": [
+      "An infant has a peripheral IV near a joint and requires an approved splint to reduce cannula movement. Which principle is appropriate?",
+      [
+        "Secure the limb without excessive pressure, keep the insertion site visible and reassess circulation and skin",
+        "Cover the insertion site completely with opaque tight tape",
+        "Apply a tight circumferential restraint to eliminate all movement",
+        "Leave the device unchecked until removal"
+      ],
+      0,
+      "Securement must allow inspection and avoid constriction."
+    ],
+    "keyIdea": "IV securement and splinting are device-care measures; they should preserve site visibility and circulation.",
+    "keyIdeaAr": "تثبيت القنية والجبيرة من إجراءات العناية بالجهاز؛ ويجب أن يسمحا برؤية الموضع ويحافظا على الدورة الدموية.",
+    "rationales": [
+      "Securement must allow inspection and avoid constriction.",
+      "The site must remain assessable.",
+      "Tight wrapping risks tissue and circulation injury.",
+      "Regular reassessment is necessary."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1596 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "RCH: Peripheral IV access",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/intravenous_access_peripheral/"
+      }
+    ],
+    "reference": "https://www.rch.org.au/clinicalguide/guideline_index/intravenous_access_peripheral/",
+    "answerDistinction": [
+      "A restraint for behavioral control has separate indications and safeguards; do not treat every splint as a restraint or apply a generic location rule.",
+      "للقيود المستخدمة لضبط السلوك استطبابات وضوابط منفصلة؛ ولا تُعامل كل جبيرة كقيد ولا تُطبق قاعدة موضعية عامة."
+    ]
+  },
+  {
+    "id": "nf-3115",
+    "number": 3115,
+    "title": "Question 3115",
+    "topic": "pediatric",
+    "question": [
+      "A parent of a child with recurrent UTI reports using an herbal preparation instead of seeking assessment. Which response is most therapeutic?",
+      [
+        "All natural products are safe in children",
+        "Tell me what you have been giving; let's review its safety and arrange appropriate assessment for the urinary symptoms",
+        "Stop talking about herbs because it is irrelevant",
+        "Continue it as the sole treatment for fever and flank pain"
+      ],
+      1,
+      "Respectful inquiry allows safety assessment and appropriate care."
+    ],
+    "keyIdea": "Discuss complementary treatments nonjudgmentally, document products and check safety with the treating team.",
+    "keyIdeaAr": "ناقش العلاجات التكميلية دون إصدار أحكام، ووثق المستحضرات وراجع سلامتها مع الفريق المعالج.",
+    "rationales": [
+      "Natural products may have adverse effects and interactions.",
+      "Respectful inquiry allows safety assessment and appropriate care.",
+      "Dismissing the parent may hinder communication.",
+      "Potential upper UTI requires prompt assessment."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1598 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NCCIH: Children and complementary health approaches",
+        "url": "https://www.nccih.nih.gov/health/children-and-the-use-of-complementary-health-approaches"
+      }
+    ],
+    "reference": "https://www.nccih.nih.gov/health/children-and-the-use-of-complementary-health-approaches",
+    "answerDistinction": [
+      "Even if a complementary approach is safe, it must not delay indicated diagnosis or treatment.",
+      "حتى إن كان العلاج التكميلي آمناً، فلا ينبغي أن يؤخر التشخيص أو العلاج المطلوب."
+    ]
+  },
+  {
+    "id": "nf-3116",
+    "number": 3116,
+    "title": "Question 3116",
+    "topic": "pediatric",
+    "question": [
+      "A child has several clearly demarcated, milk-white, nonscaly patches on the face. Which condition is a reasonable differential diagnosis?",
+      [
+        "Acute appendicitis",
+        "Otitis media",
+        "Vitiligo",
+        "Bacterial pneumonia"
+      ],
+      2,
+      "Vitiligo can produce depigmented patches; clinical assessment is needed."
+    ],
+    "keyIdea": "Vitiligo produces areas of pigment loss, but hypopigmented facial lesions can also have other causes.",
+    "keyIdeaAr": "يسبب البهاق مناطق فقدان الصبغة، لكن البقع الوجهية ناقصة التصبغ قد تنتج عن أسباب أخرى.",
+    "rationales": [
+      "Appendicitis does not explain these lesions.",
+      "Otitis media does not cause this characteristic pigment pattern.",
+      "Vitiligo can produce depigmented patches; clinical assessment is needed.",
+      "Pneumonia is not a cause of this pattern."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1603 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Vitiligo",
+        "url": "https://www.nhs.uk/conditions/vitiligo/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/vitiligo/",
+    "answerDistinction": [
+      "Scale, partial pigment loss or other findings may suggest fungal disease or pityriasis alba; diagnosis may require examination under suitable light.",
+      "قد تشير القشور أو نقص الصبغة الجزئي أو علامات أخرى إلى مرض فطري أو النخالية البيضاء؛ وقد يتطلب التشخيص الفحص تحت إضاءة مناسبة."
+    ]
+  },
+  {
+    "id": "nf-3117",
+    "number": 3117,
+    "title": "Question 3117",
+    "topic": "pediatric",
+    "question": [
+      "A school-age child with known spina bifida occulta reports new lower-limb weakness and loss of previously established bladder control. What should the nurse do?",
+      [
+        "Reassure the family because occulta never causes symptoms",
+        "Recommend waiting until adulthood",
+        "Attribute the change to school stress without assessment",
+        "Arrange prompt clinical evaluation for possible neurologic or spinal complications"
+      ],
+      3,
+      "New weakness and bladder dysfunction warrant evaluation."
+    ],
+    "keyIdea": "Many people with spina bifida occulta are asymptomatic; new neurological or sphincter symptoms require assessment.",
+    "keyIdeaAr": "لا تظهر أعراض لدى كثير ممن لديهم السنسنة المشقوقة الخفية؛ لكن الأعراض العصبية أو اضطراب المصرتين الجديد يستلزمان التقييم.",
+    "rationales": [
+      "New neurological symptoms cannot be dismissed.",
+      "Delay can risk deterioration.",
+      "Medical causes require assessment.",
+      "New weakness and bladder dysfunction warrant evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1604 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Spina bifida",
+        "url": "https://www.nhs.uk/conditions/spina-bifida/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/spina-bifida/",
+    "answerDistinction": [
+      "Acute severe or progressive weakness or bladder/bowel dysfunction may require emergency assessment rather than routine follow-up.",
+      "قد يستلزم الضعف الحاد الشديد أو المتفاقم أو اضطراب المثانة والأمعاء تقييماً طارئاً بدلاً من المتابعة الروتينية."
+    ]
+  },
+  {
+    "id": "nf-3118",
+    "number": 3118,
+    "title": "Question 3118",
+    "topic": "pediatric",
+    "question": [
+      "A child receiving palliative care asks the nurse, 'Am I going to die?' Which initial response supports therapeutic communication?",
+      [
+        "Can you tell me what you have been thinking about or what worries you? I am here to listen.",
+        "No, nobody dies here.",
+        "You are too young to discuss this.",
+        "Let's talk about something happier and never return to this question."
+      ],
+      0,
+      "Explore understanding and fears, then provide honest, developmentally appropriate information with the team."
+    ],
+    "keyIdea": "Respond to questions about death with listening, honesty and age-appropriate language, in partnership with family and the clinical team.",
+    "keyIdeaAr": "استجب لأسئلة الموت بالاستماع والصدق ولغة مناسبة للعمر بالشراكة مع الأسرة والفريق السريري.",
+    "rationales": [
+      "Explore understanding and fears, then provide honest, developmentally appropriate information with the team.",
+      "False reassurance can undermine trust.",
+      "Children differ in their understanding and information needs.",
+      "Avoidance leaves concerns unaddressed."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1608 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Guidance for Pediatric End-of-Life Care",
+        "url": "https://doi.org/10.1542/peds.2022-057011"
+      }
+    ],
+    "reference": "https://doi.org/10.1542/peds.2022-057011",
+    "answerDistinction": [
+      "Exploration is not a way to evade the question: offer a truthful response within professional scope and involve the palliative team as needed.",
+      "الاستكشاف ليس وسيلة للتهرب من السؤال؛ بل تُقدم إجابة صادقة ضمن نطاق الممارسة ويُشرك فريق الرعاية التلطيفية عند الحاجة."
+    ]
+  },
+  {
+    "id": "nf-3119",
+    "number": 3119,
+    "title": "Question 3119",
+    "topic": "pediatric",
+    "question": [
+      "A healthy school-age child has difficulty settling at bedtime. Which nonpharmacological recommendation should the nurse emphasize first?",
+      [
+        "Give a caffeinated drink in the evening",
+        "Maintain a consistent, calming bedtime routine and sleep schedule",
+        "Use a screen in bed until the child falls asleep",
+        "Give sedatives without clinical advice"
+      ],
+      1,
+      "A predictable routine supports healthy sleep."
+    ],
+    "keyIdea": "Consistent sleep schedules and calming routines support sleep; a specific drink is not a universal remedy.",
+    "keyIdeaAr": "تساعد مواعيد النوم المنتظمة والروتين الهادئ على النوم؛ ولا يُعد مشروب محدد علاجاً عاماً.",
+    "rationales": [
+      "Caffeine can interfere with sleep.",
+      "A predictable routine supports healthy sleep.",
+      "Bedtime screen use can interfere with sleep.",
+      "Unprescribed sedatives are unsafe."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1609 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "AAP: Healthy sleep habits",
+        "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx"
+      }
+    ],
+    "reference": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx",
+    "answerDistinction": [
+      "Persistent snoring, daytime sleepiness, pain or sustained insomnia warrants assessment for underlying causes.",
+      "يستدعي الشخير المستمر أو النعاس النهاري أو الألم أو الأرق المتواصل تقييم الأسباب الأساسية."
+    ]
+  },
+  {
+    "id": "nf-3120",
+    "number": 3120,
+    "title": "Question 3120",
+    "topic": "pediatric",
+    "question": [
+      "A febrile child has neck stiffness and altered responsiveness. Which statement about the likely pathogen is safest for the nurse?",
+      [
+        "All childhood meningitis is caused by pneumococcus",
+        "Vaccinated children cannot have bacterial meningitis",
+        "Possible bacterial meningitis requires emergency evaluation; organisms vary with age and risk factors",
+        "Antibiotics must always wait for final culture results"
+      ],
+      2,
+      "Urgent evaluation and age-specific treatment pathways are appropriate."
+    ],
+    "keyIdea": "Streptococcus pneumoniae and Neisseria meningitidis are important pathogens in older infants and children, but epidemiology and age affect likely causes.",
+    "keyIdeaAr": "تُعد المكورات الرئوية والسحائية من المسببات المهمة لدى الرضع الأكبر والأطفال، لكن العمر والوبائيات يؤثران في المسببات المحتملة.",
+    "rationales": [
+      "Multiple pathogens cause meningitis.",
+      "Vaccination reduces risk but does not eliminate it.",
+      "Urgent evaluation and age-specific treatment pathways are appropriate.",
+      "Treatment should not be delayed when urgent bacterial meningitis therapy is indicated."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1616 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG240: Meningitis and meningococcal disease",
+        "url": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations",
+    "answerDistinction": [
+      "Neonates have different common organisms and treatment protocols. Laboratory testing guides pathogen identification and therapy.",
+      "تختلف المسببات الشائعة وبروتوكولات العلاج لدى حديثي الولادة؛ وتوجه الفحوص المخبرية تحديد المسبب والعلاج."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
