@@ -37218,6 +37218,318 @@ const items=[
       "If the surgeon prescribes a different texture or feeding method, follow that plan. Reduced wet diapers, inability to drink or bleeding warrants review.",
       "إذا وصف الجراح قواماً أو طريقة تغذية مختلفة فتُتبع خطته. ويستدعي قلة الحفاضات المبللة أو عدم القدرة على الشرب أو النزف المراجعة."
     ]
+  },
+  {
+    "id": "nf-3052",
+    "number": 3052,
+    "title": "Question 3052",
+    "topic": "pediatric",
+    "question": [
+      "An 18-month-old cannot stand still on a scale. The clinic has a calibrated scale with a tared caregiver-and-child mode. Which method is appropriate under the WHO growth-assessment approach?",
+      [
+        "Estimate the child's weight from age",
+        "Ask the caregiver to report a remembered weight",
+        "Weigh the caregiver, tare the scale, then weigh the caregiver holding the child",
+        "Place the child unsupported on an elevated adult scale"
+      ],
+      2,
+      "Tared caregiver-and-child weighing allows a safe measurement when a young child cannot stand independently."
+    ],
+    "keyIdea": "Use calibrated equipment and a safe age-appropriate weighing technique. WHO teaches tared weighing for children under two years.",
+    "keyIdeaAr": "تُستخدم أجهزة معايرة وطريقة وزن آمنة مناسبة للعمر. وتوصي منظمة الصحة العالمية بطريقة الوزن بعد تصفير الميزان للأطفال دون سنتين.",
+    "rationales": [
+      "Age does not provide an accurate measured weight.",
+      "A remembered weight may be outdated.",
+      "Tared caregiver-and-child weighing allows a safe measurement when a young child cannot stand independently.",
+      "Unsupported positioning creates a fall risk."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1659 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "WHO: Child growth assessment training",
+        "url": "https://www.who.int/publications/i/item/9789241595070/"
+      }
+    ],
+    "reference": "https://www.who.int/publications/i/item/9789241595070/",
+    "answerDistinction": [
+      "An appropriate pediatric scale is another option according to local measurement procedures; use comparable conditions for serial measurements.",
+      "يمكن استخدام ميزان أطفال مناسب وفق إجراءات القياس المحلية؛ وتُراعى الظروف المتشابهة في القياسات المتتابعة."
+    ]
+  },
+  {
+    "id": "nf-3053",
+    "number": 3053,
+    "title": "Question 3053",
+    "topic": "pediatric",
+    "question": [
+      "Why are infants particularly vulnerable to dehydration during vomiting and diarrhea?",
+      [
+        "They have no daily fluid requirements",
+        "Their metabolic and fluid requirements relative to body size are higher, and they depend on caregivers for fluids",
+        "They can always independently obtain water",
+        "Their evaporative water losses are negligible"
+      ],
+      1,
+      "Higher relative requirements and dependence on caregivers increase vulnerability to fluid loss."
+    ],
+    "keyIdea": "Infants have higher relative fluid requirements and limited ability to communicate thirst or obtain fluids, increasing dehydration risk.",
+    "keyIdeaAr": "للرضع احتياجات سوائل نسبية أعلى وقدرة محدودة على التعبير عن العطش أو الحصول على السوائل، مما يزيد خطر الجفاف.",
+    "rationales": [
+      "Infants have substantial daily fluid requirements.",
+      "Higher relative requirements and dependence on caregivers increase vulnerability to fluid loss.",
+      "Infants cannot independently obtain adequate fluid.",
+      "Their relatively large surface area contributes to evaporative losses."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1685 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Merck Manual: Dehydration in children",
+        "url": "https://www.merckmanuals.com/professional/pediatrics/dehydration-and-fluid-therapy-in-children/dehydration-in-children"
+      }
+    ],
+    "reference": "https://www.merckmanuals.com/professional/pediatrics/dehydration-and-fluid-therapy-in-children/dehydration-in-children",
+    "answerDistinction": [
+      "Continue age-appropriate feeding and use oral rehydration as clinically indicated. Young infants with poor intake, lethargy or reduced urine output need prompt assessment.",
+      "تُستمر التغذية المناسبة للعمر وتُستخدم الإماهة الفموية حسب الحالة. يحتاج الرضيع الصغير مع ضعف المدخول أو الخمول أو قلة البول إلى تقييم سريع."
+    ]
+  },
+  {
+    "id": "nf-3054",
+    "number": 3054,
+    "title": "Question 3054",
+    "topic": "pediatric",
+    "question": [
+      "A school-age child wears glasses for myopia. The parent asks whether eating vitamin A-rich foods will eliminate the need for glasses. Which response is accurate?",
+      [
+        "Vitamin A-rich foods support normal vision but do not correct myopia",
+        "Vitamin A always reverses myopia",
+        "The child should stop wearing glasses immediately",
+        "High-dose vitamin A supplements are routinely necessary"
+      ],
+      0,
+      "Vitamin A supports normal retinal function; myopia is a refractive error."
+    ],
+    "keyIdea": "Vitamin A is essential for normal vision, but a nutritional deficiency and an optical refractive error are different conditions.",
+    "keyIdeaAr": "فيتامين أ ضروري للرؤية الطبيعية، لكن نقصه الغذائي يختلف عن اضطراب انكسار الضوء في العين.",
+    "rationales": [
+      "Vitamin A supports normal retinal function; myopia is a refractive error.",
+      "Myopia reflects the eye's focusing characteristics, not necessarily vitamin A deficiency.",
+      "Prescribed optical correction should continue as advised.",
+      "High-dose vitamin A is not routinely indicated and excess can be harmful."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1701 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH ODS: Vitamin A",
+        "url": "https://ods.od.nih.gov/factsheets/vitamina-HealthProfessional/"
+      },
+      {
+        "label": "National Eye Institute: Refractive errors",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
+      }
+    ],
+    "reference": "https://ods.od.nih.gov/factsheets/vitamina-HealthProfessional/",
+    "answerDistinction": [
+      "Night blindness or suspected vitamin A deficiency warrants appropriate clinical assessment. Continue prescribed refractive correction and a varied diet.",
+      "يحتاج العشى الليلي أو الاشتباه بنقص فيتامين أ إلى تقييم مناسب. ويُستمر في التصحيح البصري الموصوف والغذاء المتنوع."
+    ]
+  },
+  {
+    "id": "nf-3055",
+    "number": 3055,
+    "title": "Question 3055",
+    "topic": "medical",
+    "question": [
+      "A woman with recurrent urinary tract infections asks about perineal hygiene. Which instruction is appropriate as part of a broader prevention plan?",
+      [
+        "Wipe from back to front after elimination",
+        "Wipe from front to back after using the toilet",
+        "Use strong antiseptics inside the vagina daily",
+        "Avoid seeking evaluation for repeated symptomatic infections"
+      ],
+      1,
+      "Front-to-back wiping is conventional hygiene advice intended to limit fecal contamination."
+    ],
+    "keyIdea": "Front-to-back wiping is standard low-risk hygiene advice, although evidence that hygiene measures alone prevent recurrent UTI is limited.",
+    "keyIdeaAr": "يُعد المسح من الأمام إلى الخلف نصيحة نظافة منخفضة المخاطر، لكن الأدلة على أن النظافة وحدها تمنع تكرر العدوى البولية محدودة.",
+    "rationales": [
+      "This direction can move fecal material toward the urethral region.",
+      "Front-to-back wiping is conventional hygiene advice intended to limit fecal contamination.",
+      "Intravaginal antiseptic use can cause irritation and is not routine prevention.",
+      "Recurrent symptomatic infections merit clinical evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1708 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Urinary tract infections",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "label": "NIH: Urinary tract infections",
+        "url": "https://health.nih.gov/health-topics-a-z/utis"
+      }
+    ],
+    "reference": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+    "answerDistinction": [
+      "Recurrent infections require individualized assessment and may need other preventive interventions. No single hygiene practice guarantees prevention.",
+      "تحتاج العدوى المتكررة إلى تقييم فردي وقد تتطلب تدابير وقائية أخرى. ولا تضمن ممارسة نظافة واحدة الوقاية."
+    ]
+  },
+  {
+    "id": "nf-3056",
+    "number": 3056,
+    "title": "Question 3056",
+    "topic": "medical",
+    "question": [
+      "A patient reports severe lower abdominal pain and inability to urinate several hours after cystoscopy. Which action is the priority?",
+      [
+        "Reassure that all pain is normal and discharge",
+        "Offer a warm bath and postpone assessment until tomorrow",
+        "Encourage unlimited fluids despite inability to void",
+        "Assess urgently for urinary retention or other complications and notify the treating team"
+      ],
+      3,
+      "Severe pain and inability to urinate require urgent assessment for complications."
+    ],
+    "keyIdea": "Mild transient dysuria can follow cystoscopy, but severe pain, inability to void, fever or significant bleeding requires prompt evaluation.",
+    "keyIdeaAr": "قد يحدث عسر تبول خفيف عابر بعد تنظير المثانة، لكن الألم الشديد أو عدم القدرة على التبول أو الحمى أو النزف الملحوظ يتطلب تقييماً سريعاً.",
+    "rationales": [
+      "Severe pain and inability to void are warning signs.",
+      "A comfort measure must not delay assessment.",
+      "Forced fluid intake may worsen discomfort with retention.",
+      "Severe pain and inability to urinate require urgent assessment for complications."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1712 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NHS: Complications of cystoscopy",
+        "url": "https://www.nhs.uk/tests-and-treatments/cystoscopy/complications/"
+      },
+      {
+        "label": "NHS: How cystoscopy is done",
+        "url": "https://www.nhs.uk/tests-and-treatments/cystoscopy/how-its-done/"
+      }
+    ],
+    "reference": "https://www.nhs.uk/tests-and-treatments/cystoscopy/complications/",
+    "answerDistinction": [
+      "With mild expected discomfort, normal voiding and no red flags, prescribed analgesia and appropriate hydration may be sufficient. Follow procedure-specific instructions.",
+      "عند وجود انزعاج خفيف متوقع مع تبول طبيعي ودون علامات خطر قد يكفي المسكن الموصوف والإماهة المناسبة. وتُتبع تعليمات الإجراء."
+    ]
+  },
+  {
+    "id": "nf-3057",
+    "number": 3057,
+    "title": "Question 3057",
+    "topic": "medical",
+    "question": [
+      "A stable patient has completed an intravenous pyelogram and has no fluid restriction or swallowing difficulty. Which discharge instruction is appropriate?",
+      [
+        "Avoid all oral fluids for the next day",
+        "Drink fluids as advised and follow any individualized contrast aftercare instructions",
+        "Drink several litres immediately regardless of tolerance",
+        "Ignore any delayed allergic symptoms"
+      ],
+      1,
+      "Appropriate oral hydration and individualized instructions are usual aftercare."
+    ],
+    "keyIdea": "After IVP, oral fluid intake may be encouraged if clinically appropriate. Respect prescribed fluid limits and contrast-specific monitoring plans.",
+    "keyIdeaAr": "بعد تصوير الجهاز البولي الوريدي يمكن تشجيع السوائل الفموية إذا كانت مناسبة سريرياً، مع مراعاة قيود السوائل وخطة مراقبة مادة التباين.",
+    "rationales": [
+      "Routine postprocedure fluid avoidance is not indicated.",
+      "Appropriate oral hydration and individualized instructions are usual aftercare.",
+      "Excessive forced fluid intake is not necessary and can be harmful.",
+      "Delayed adverse symptoms require appropriate evaluation."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1719 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "Johns Hopkins Medicine: Intravenous pyelogram",
+        "url": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/intravenous-pyelogram"
+      }
+    ],
+    "reference": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/intravenous-pyelogram",
+    "answerDistinction": [
+      "For heart failure, advanced kidney disease or a prescribed fluid restriction, confirm the individualized fluid plan rather than advising unrestricted intake.",
+      "عند قصور القلب أو مرض كلوي متقدم أو وجود تقييد موصوف للسوائل تُراجع الخطة الفردية بدلاً من نصح المريض بشرب سوائل غير محدودة."
+    ]
+  },
+  {
+    "id": "nf-3058",
+    "number": 3058,
+    "title": "Question 3058",
+    "topic": "medical",
+    "question": [
+      "During recurrent UTI prevention teaching, which statement indicates the need for further education?",
+      [
+        "I will seek assessment for repeated symptomatic infections",
+        "I will avoid delaying urination unnecessarily",
+        "I will use vaginal douches regularly to clean inside the vagina",
+        "I will drink suitable amounts of water within my medical fluid plan"
+      ],
+      2,
+      "Routine vaginal douching is not recommended and may irritate the genital area."
+    ],
+    "keyIdea": "Avoid routine intravaginal douching and irritating products; counsel about safe hygiene without portraying it as a guaranteed method of UTI prevention.",
+    "keyIdeaAr": "تُتجنب الغسولات المهبلية الداخلية والمنتجات المهيجة، وتُشرح النظافة الآمنة دون اعتبارها طريقة مضمونة لمنع العدوى البولية.",
+    "rationales": [
+      "Repeated symptomatic infections warrant assessment.",
+      "Avoiding unnecessary delay in voiding is appropriate general advice.",
+      "Routine vaginal douching is not recommended and may irritate the genital area.",
+      "Appropriate hydration respects individual medical restrictions."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1723 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NIH: Urinary tract infections",
+        "url": "https://health.nih.gov/health-topics-a-z/utis"
+      },
+      {
+        "label": "NHS: Urinary tract infections",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      }
+    ],
+    "reference": "https://health.nih.gov/health-topics-a-z/utis",
+    "answerDistinction": [
+      "For recurrent UTI, investigate relevant risk factors and follow the individualized prevention plan. Do not substitute douching for treatment.",
+      "عند تكرر العدوى البولية تُقيَّم عوامل الخطورة وتُتبع الخطة الوقائية الفردية. ولا تُستخدم الغسولات بديلاً للعلاج."
+    ]
+  },
+  {
+    "id": "nf-3059",
+    "number": 3059,
+    "title": "Question 3059",
+    "topic": "medical",
+    "question": [
+      "An adult with profuse vomiting and diarrhea has hypotension, reduced urine output and a rising creatinine. Which mechanism is the most likely initial contributor to acute kidney injury?",
+      [
+        "Reduced renal perfusion from intravascular volume depletion",
+        "A urinary stone proven to obstruct both kidneys",
+        "A congenital absence of both kidneys",
+        "Increased glomerular filtration from excess circulating volume"
+      ],
+      0,
+      "Volume depletion and hypotension can reduce renal perfusion and cause prerenal AKI."
+    ],
+    "keyIdea": "Hypovolemia can produce prerenal AKI through reduced kidney perfusion. AKI also has intrinsic renal and postrenal causes.",
+    "keyIdeaAr": "قد يسبب نقص حجم الدم إصابة كلوية حادة قبل كلوية نتيجة انخفاض التروية. كما توجد أسباب كلوية داخلية وأسباب انسدادية بعد كلوية.",
+    "rationales": [
+      "Volume depletion and hypotension can reduce renal perfusion and cause prerenal AKI.",
+      "There is no evidence of bilateral obstruction in this scenario.",
+      "Congenital absence does not fit the presentation.",
+      "The presentation suggests reduced rather than increased perfusion."
+    ],
+    "pdfSource": "snle_remaining_questions.csv, data row 1730 (adapted recall; options authored)",
+    "clinicalReferences": [
+      {
+        "label": "NICE NG148: Acute kidney injury",
+        "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      }
+    ],
+    "reference": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "answerDistinction": [
+      "If perfusion is restored but kidney dysfunction persists, assess for intrinsic injury or obstruction and other contributing causes. Treatment depends on volume status and clinical evaluation.",
+      "إذا عادت التروية واستمر الخلل الكلوي فيُبحث عن أذية كلوية داخلية أو انسداد وأسباب أخرى. يعتمد العلاج على حالة حجم السوائل والتقييم السريري."
+    ]
   }
 ];
 if(typeof module!=='undefined'&&module.exports)module.exports=items;else{(globalThis.nursingImportedBank??=[]).push(...items);for(const item of items)answerDistinctions[item.id]=item.answerDistinction;}
