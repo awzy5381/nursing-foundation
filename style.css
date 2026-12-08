@@ -375,3 +375,15 @@ header .theme-switch{width:40px;height:40px;min-height:40px}
 .mock-review-options .answer-correct{background:#e1f3ea}
 .mock-review-options .answer-incorrect{background:#fbe4e2}
 @media(max-width:600px){.mock-actions{grid-template-columns:minmax(0,1fr)}}
+
+.mock-review-item summary{display:block;list-style:none;min-height:44px}
+.mock-review-item summary::-webkit-details-marker{display:none}
+.mock-review-badge{display:inline-block;margin-bottom:.3rem;padding:.15rem .6rem;border-radius:999px;font-size:.85rem;font-weight:700;white-space:nowrap;background:#e1f3ea;color:#17594e}
+.mock-incorrect .mock-review-badge{background:#fbe4e2;color:#a3201f}
+.mock-unanswered .mock-review-badge{background:#fdf0d8;color:#8a5610}
+.mock-review-stem{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:600;line-height:1.5}
+.mock-review-item[open] .mock-review-stem{display:block;overflow:visible}
+.mock-review-tag{display:inline-block;margin:.2rem 0;padding:.05rem .5rem;border-radius:999px;font-size:.8rem;font-weight:700;background:rgba(0,0,0,.07)}
+.mock-review-options li{direction:ltr;text-align:left}
+.mock-review-options li p{margin:.3rem 0 0;font-weight:400}
+html[dir=rtl] .mock-review-tag{direction:rtl;display:block;width:fit-content;margin-inline-start:auto}
