@@ -216,3 +216,6 @@ html[data-theme=dark] .mock-review-item{background:#131a16;border-color:#547468}
 html[data-theme=dark] .mock-review-options .answer-correct{background:#1d3a33}
 html[data-theme=dark] .mock-review-options .answer-incorrect{background:#4a2321}
 html[data-theme=dark] .mock-incorrect{border-inline-start-color:#ff8f86}
+
+html[data-theme=dark] .snle-field .snle-picture-only{border-color:#5c7e71}
+html[data-theme=dark] .snle-field .snle-picture-only:has(input:checked){background:#1d3a33;border-color:#4fb39a}
