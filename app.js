@@ -609,11 +609,10 @@ function showMockResult(){
   if(!mockShowAll&&r.status==='correct')return;
   const label={correct:L('Correct','صحيحة'),incorrect:L('Incorrect','خاطئة'),unanswered:L('Unanswered','دون إجابة')}[r.status],opts=r.q.question[1],right=r.q.question[2];
   const item=el('details',undefined,'mock-review-item mock-'+r.status);
-  const stem=r.q.question[0];item.append(add(el('summary'),el('span','Q'+(n+1)+' · '+label+' · ',undefined,false),englishEl('span',stem.length>110?stem.slice(0,107)+'…':stem)));
+  const stem=r.q.question[0];item.append(add(el('summary'),T('span',(n+1)+'. '+label,'mock-review-badge'),englishEl('span',stem,'mock-review-stem')));
   const pic=questionPicture(r.q);if(pic)item.append(pic);
-  item.append(englishEl('p',stem));
   const list=el('ul',undefined,'mock-review-options');
-  opts.forEach((o,i)=>{const row=add(el('li',undefined,i===right?'answer-correct':(i===r.a?'answer-incorrect':'')),englishEl('strong',(i===right?'✓ ':i===r.a?'✗ ':'')+o));if(i===right||i===r.a)row.append(englishEl('p',(r.q.rationales||[])[i]||''));list.append(row);});
+  opts.forEach((o,i)=>{const row=add(el('li',undefined,i===right?'answer-correct':(i===r.a?'answer-incorrect':'')),englishEl('strong',(i===right?'✓ ':i===r.a?'✗ ':'')+o));if(i===right||i===r.a){row.append(T('span',i===right?L('Correct answer','الإجابة الصحيحة'):L('Your answer','إجابتك'),'mock-review-tag'));row.append(englishEl('p',(r.q.rationales||[])[i]||''));}list.append(row);});
   item.append(list);if(r.q.keyIdea)item.append(el('h3','Understand the question'),generalIdea(r.q));
   const dist=answerDistinctions[r.id];if(dist){const [en,ar]=dist,note=el('p',i18n.ar()?ar:en,undefined,false);note.lang=i18n.ar()?'ar':'en';item.append(T('h3',i18n.ar()?'ما الذي قد يغيّر الإجابة؟':'What would change the answer?'),note);}
   review.append(item);

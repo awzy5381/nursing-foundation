@@ -219,3 +219,8 @@ html[data-theme=dark] .mock-incorrect{border-inline-start-color:#ff8f86}
 
 html[data-theme=dark] .snle-field .snle-picture-only{border-color:#5c7e71}
 html[data-theme=dark] .snle-field .snle-picture-only:has(input:checked){background:#1d3a33;border-color:#4fb39a}
+
+html[data-theme=dark] .mock-review-badge{background:#1d3a33;color:#8fe0c8}
+html[data-theme=dark] .mock-incorrect .mock-review-badge{background:#4a1f1d;color:#ffb4ad}
+html[data-theme=dark] .mock-unanswered .mock-review-badge{background:#4a3715;color:#f3cf8a}
+html[data-theme=dark] .mock-review-tag{background:rgba(255,255,255,.14)}
