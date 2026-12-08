@@ -81,10 +81,13 @@ async function openBank(page,base){await page.goto(base,{waitUntil:'load'});awai
   }
   // picture questions
   const card=page.locator('.picture-card');await card.waitFor();
-  ok((await card.textContent()).includes('31 questions built around an image'),tag+' picture card counts 31');
+  ok((await card.textContent()).includes('67 questions built around an image'),tag+' picture card counts 67');
   await page.getByRole('button',{name:'Practice picture questions',exact:true}).click();
   const img=page.locator('.question-picture img');await img.waitFor();
-  ok(await img.evaluate(i=>i.complete&&i.naturalWidth>0),tag+' picture loads');
+  await page.waitForFunction(() => {
+   const picture=document.querySelector('.question-picture img');
+   return picture?.complete && picture.naturalWidth>0;
+  });
   ok((await img.getAttribute('alt')).length>10,tag+' picture has alt text');
   for(let k=0;k<5;k++){
    ok((await page.locator('.question-picture img').count())===1,tag+' every picture-mode question shows a picture');
@@ -95,7 +98,7 @@ async function openBank(page,base){await page.goto(base,{waitUntil:'load'});awai
   // builder checkbox restricts to pictures
   await page.locator('.snle-picture-only input').check();
   const status=await page.locator('.snle-availability').textContent();
-  ok(/^\d+ matching questions available/.test(status)&&parseInt(status)<=31,tag+' picture-only filter: '+status);
+  ok(/^\d+ matching questions available/.test(status)&&parseInt(status)<=67,tag+' picture-only filter: '+status);
   ok(errors.length===0,tag+' page errors '+errors.join('|'));
   await page.screenshot({path:path.join(__dirname,'browser-test-results','mock-picture-'+tag+'.png')});
   await ctx.close();

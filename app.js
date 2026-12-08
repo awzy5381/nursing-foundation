@@ -555,6 +555,7 @@ function mockTick(){
 function questionPicture(q){
  if(!q.image||!q.image.src)return null;
  const fig=el('figure',undefined,'question-picture'),img=el('img');
+ if(q.image.fallbackSrc)img.addEventListener('error',()=>{img.src=q.image.fallbackSrc;},{once:true});
  img.src=q.image.src;img.alt=q.image.alt||'';if(q.image.width)img.width=q.image.width;if(q.image.height)img.height=q.image.height;
  fig.append(img);if(q.image.caption)fig.append(el('figcaption',q.image.caption,'meta',false));
  return fig;
