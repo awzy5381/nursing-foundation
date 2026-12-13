@@ -507,6 +507,8 @@ const mockKey='nursing-mock-v1';
 const mockTiers=[{id:'mock50',tier:1,count:50,minutes:50},{id:'mock100',tier:2,count:100,minutes:100},{id:'mock120',tier:3,count:120,minutes:120}];
 const pictureBank=importedBank.filter(q=>q.image&&q.image.src);
 let mock=null,mockOpen=false,mockTimerId=0,mockShowAll=false;
+const mockTierShort=t=>L('Tier '+t.tier,'المستوى '+t.tier);
+const mockTierDetail=t=>L(t.count+' questions · '+t.minutes+' minutes','\u200E'+t.count+'\u200E سؤالًا · \u200E'+t.minutes+'\u200E دقيقة');
 const mockTierName=t=>L('Tier '+t.tier+' · '+t.count+' questions · '+t.minutes+' minutes','المستوى '+t.tier+' · '+t.count+' سؤالًا · '+t.minutes+' دقيقة');
 function mockTime(ms){const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),r=s%60,p=n=>String(n).padStart(2,'0');return h?h+':'+p(m)+':'+p(r):p(m)+':'+p(r);}
 function readMock(){
@@ -567,7 +569,7 @@ function showMock(){
  const wrap=el('section',undefined,'lesson mock-exam');main.append(wrap);
  const timer=el('span',mockTime(mock.endsAt-Date.now()),'mock-timer',false);timer.id='mock-timer';timer.setAttribute('role','timer');
  const answered=Object.keys(mock.answers).length;
- wrap.append(add(el('section',undefined,'quiz-tracker mock-head'),add(el('div',undefined,'quiz-tracker-head'),T('p',L('Mock exam · '+mockTierName(t),'اختبار تجريبي · '+mockTierName(t)),'eyebrow')||'',timer),meter(answered,mock.ids.length,'Practice progress'),T('p',L(answered+' of '+mock.ids.length+' answered','تمت الإجابة عن '+answered+' من '+mock.ids.length),'meta')));
+ wrap.append(add(el('section',undefined,'quiz-tracker mock-head'),add(el('div',undefined,'quiz-tracker-head'),T('p',L('Mock exam · '+mockTierShort(t),'اختبار تجريبي · '+mockTierShort(t)),'eyebrow')||'',timer),meter(answered,mock.ids.length,'Practice progress'),T('p',L(answered+' of '+mock.ids.length+' answered','تمت الإجابة عن '+answered+' من '+mock.ids.length),'meta')));
  const card=el('article',undefined,'card quiz-card');wrap.append(card);
  const heading=el('p',L('Question '+(mock.index+1)+' of '+mock.ids.length,'السؤال '+(mock.index+1)+' من '+mock.ids.length),'eyebrow',false);heading.id='mock-question';heading.tabIndex=-1;
  card.append(heading);
@@ -594,7 +596,7 @@ function showMockResult(){
  const wrap=el('section',undefined,'lesson mock-exam mock-result');main.append(wrap);
  const used=Math.min(mock.submitted.at,mock.endsAt)-mock.startedAt;
  const score=el('section',undefined,'card score-card result-card');
- score.append(T('p',L('Mock exam complete · '+mockTierName(t),'اكتمل الاختبار التجريبي · '+mockTierName(t)),'eyebrow'),el('h2','Your result'),T('div',correct+' / '+total,'stat'),meter(correct,total,'Correct answers'),T('p',L(percent+'% correct · time used '+mockTime(used)+(mock.submitted.auto?' · time ran out':''),percent+'% إجابات صحيحة · الوقت المستغرق '+mockTime(used)+(mock.submitted.auto?' · انتهى الوقت':'')),'meta'),
+ score.append(T('p',L('Mock exam complete · '+mockTierShort(t),'اكتمل الاختبار التجريبي · '+mockTierShort(t)),'eyebrow'),el('h2','Your result'),(()=>{const d=T('div',correct+' / '+total,'stat mock-score');d.dir='ltr';return d;})(),meter(correct,total,'Correct answers'),T('p',L(percent+'% correct · time used '+mockTime(used)+(mock.submitted.auto?' · time ran out':''),'\u200E'+percent+'%\u200E إجابات صحيحة · الوقت المستغرق \u200E'+mockTime(used)+'\u200E'+(mock.submitted.auto?' · انتهى الوقت':'')),'meta'),
   add(el('div',undefined,'result-metrics'),add(el('div'),T('strong',String(correct)),el('span','Correct')),add(el('div'),el('strong',String(wrong),undefined,false),el('span','To revisit')),add(el('div'),el('strong',String(blank),undefined,false),el('span',L('Unanswered','دون إجابة'),undefined,false))),
   el('p','This is practice and not an official SCFHS score.','meta'));
  wrap.append(title('Mock exam','Review what to study next.'),score);
@@ -628,7 +630,7 @@ function snleMockPanel(){
  const card=add(el('section',undefined,'snle-study-card mock-panel'),el('h3','Mock exams'),el('p','Timed exams with no feedback until you submit. Questions are drawn from every topic and favor ones you have not answered yet.','meta'));
  if(mock&&!mock.submitted)card.append(T('p',L('Exam in progress · '+mockTime(mock.endsAt-Date.now())+' left','اختبار قيد التنفيذ · المتبقي '+mockTime(mock.endsAt-Date.now())),'meta'),btn(L('Resume mock exam','متابعة الاختبار التجريبي'),openMock,'primary',false));
  if(mock&&mock.submitted)card.append(btn(L('View your last mock exam result','عرض نتيجة آخر اختبار تجريبي'),openMock,undefined,false));
- for(const t of mockTiers){const b=btn(mockTierName(t),()=>startMock(t.id),'mock-tier',false);b.disabled=importedBank.length<t.count;card.append(b);}
+ for(const t of mockTiers){const b=btn('',()=>startMock(t.id),'mock-tier',false);b.append(T('strong',mockTierShort(t)),T('span',mockTierDetail(t)));b.disabled=importedBank.length<t.count;card.append(b);}
  return card;
 }
 function snlePictureCard(){

@@ -31,7 +31,7 @@ async function openBank(page,base){await page.goto(base,{waitUntil:'load'});awai
   page.on('dialog',d=>d.accept());
   await openBank(page,base);
   // three tiers with the requested counts and minutes
-  const tiers=await page.locator('.mock-tier').allTextContents();
+  const tiers=await page.locator('.mock-tier').evaluateAll(n=>n.map(b=>b.querySelector('strong').textContent+' · '+b.querySelector('span').textContent));
   assert.deepEqual(tiers,['Tier 1 · 50 questions · 50 minutes','Tier 2 · 100 questions · 100 minutes','Tier 3 · 120 questions · 120 minutes'],tag+' tiers');checks++;
   // tier 1: 50 questions, 50:00 timer
   await page.locator('.mock-tier').nth(0).click();

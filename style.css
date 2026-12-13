@@ -387,3 +387,25 @@ header .theme-switch{width:40px;height:40px;min-height:40px}
 .mock-review-options li{direction:ltr;text-align:left}
 .mock-review-options li p{margin:.3rem 0 0;font-weight:400}
 html[dir=rtl] .mock-review-tag{direction:rtl;display:block;width:fit-content;margin-inline-start:auto}
+
+/* UI refresh: feedback, mock exam tiers and result, spacing rhythm */
+.feedback{padding:16px 16px 14px;border:1px solid #cfe4d8;border-inline-start:5px solid var(--green);border-radius:14px}
+.feedback.wrong{border-color:#ecd2a6;border-inline-start-color:#c27b18}
+.feedback>strong{display:flex;align-items:center;gap:.5rem;font-size:1.1rem;margin-bottom:.5rem;color:var(--green)}
+.feedback>strong::before{content:'✓';display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font-size:.9rem}
+.feedback.wrong>strong{color:#8a5610}
+.feedback.wrong>strong::before{content:'!';background:#c27b18}
+.feedback .answer-summary{margin:0 0 .9rem;padding:.55rem .75rem;border-radius:10px;background:rgba(255,255,255,.7);color:#19352f;font-weight:600}
+.feedback h3{margin:1.1rem 0 .35rem;font-size:1rem}
+.feedback .answer-distinction{margin:1rem 0 .4rem}
+.feedback summary{min-height:44px;display:flex;align-items:center;font-weight:650;cursor:pointer}
+.feedback details{margin-top:.6rem}
+.mock-panel .mock-tier{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;width:100%;min-height:64px;margin-top:.6rem;padding:.7rem 1rem;text-align:start;border-inline-start:5px solid var(--green)}
+.mock-panel .mock-tier strong{font-size:1.05rem}
+.mock-panel .mock-tier span{font-size:.88rem;font-weight:500;color:var(--muted)}
+.mock-panel .mock-tier:disabled{opacity:.5}
+.result-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.result-metrics>div{padding:12px 6px}
+.mock-score{font-size:3rem;line-height:1.1;text-align:start;margin:.4rem 0 .6rem}
+.mock-head .eyebrow{font-size:.85rem}
+.mock-timer{font-variant-numeric:tabular-nums}
