@@ -14,7 +14,7 @@ const server=http.createServer((req,res)=>{
 });
 let checks=0;const ok=(c,m)=>{assert.ok(c,m);checks++;};
 async function enterBank(page){
- await page.getByRole('button',{name:'Open SNLE question bank',exact:true}).click();
+ await page.getByRole('button',{name:'Open SNLE exam',exact:true}).click();
  const ack=page.getByRole('button',{name:'I understand — continue to SNLE',exact:true});
  if(await ack.count())await ack.click();
  await page.getByRole('heading',{name:'Mock exams',exact:true}).waitFor();

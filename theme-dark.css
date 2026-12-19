@@ -230,3 +230,7 @@ html[data-theme=dark] .feedback>strong{color:#8fe0c8}
 html[data-theme=dark] .feedback.wrong>strong{color:#f3cf8a}
 html[data-theme=dark] .feedback .answer-summary{background:rgba(255,255,255,.08);color:#e7f1ed}
 html[data-theme=dark] .mock-panel .mock-tier span{color:#bbcbc5}
+
+html[data-theme=dark] .welcome-choice{background:#1b2723;border-color:#2f4a40}
+html[data-theme=dark] .welcome-exam{background:linear-gradient(145deg,#0f4a41,#1d6f61)}
+html[data-theme=dark] .welcome-choice-text{color:#bbcbc5}
