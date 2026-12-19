@@ -409,3 +409,15 @@ html[dir=rtl] .mock-review-tag{direction:rtl;display:block;width:fit-content;mar
 .mock-score{font-size:3rem;line-height:1.1;text-align:start;margin:.4rem 0 .6rem}
 .mock-head .eyebrow{font-size:.85rem}
 .mock-timer{font-variant-numeric:tabular-nums}
+
+/* Welcome: two entry choices */
+.welcome-choices{display:grid;gap:1rem;max-width:640px;margin:0 auto}
+.welcome-title{font-size:clamp(1.5rem,6vw,2rem);margin:.4rem 0 .2rem}
+.welcome-choice{padding:1.4rem 1.3rem;border-radius:20px;border:1px solid var(--border);background:var(--paper,#fcfefd);box-shadow:var(--shadow,0 8px 24px #153c3510)}
+.welcome-choice h2{font-size:1.35rem;margin:.2rem 0 .5rem}
+.welcome-choice-text{color:var(--muted);margin:0 0 1rem}
+.welcome-exam{background:linear-gradient(145deg,#0f4a41,#1d6f61);color:#fff;border-color:transparent}
+.welcome-exam .eyebrow,.welcome-exam h2,.welcome-exam .welcome-choice-text{color:#fff}
+.welcome-exam .welcome-choice-text{opacity:.9}
+.welcome-exam .primary{background:#fff;color:#0f4a41;border-color:#fff}
+.welcome-choice .primary{width:100%;min-height:50px;justify-content:center;text-align:center}

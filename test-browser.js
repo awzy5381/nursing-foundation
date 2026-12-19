@@ -54,15 +54,18 @@ async function testView(browser,engine,viewport,base){
  const tag=engine+'-'+viewport.width+'x'+viewport.height;
  try{
   await page.goto(base,{waitUntil:'load'});
+  await visible(heading(page,'What would you like to do?'),'welcome choice');
+  eq(await page.locator('.welcome-choice').count(),2,'two welcome choices');
+  await page.keyboard.press('Tab');
+  eq(await page.evaluate(()=>document.activeElement?.textContent),'Skip to content','keyboard skip link');
+  await page.keyboard.press('Enter');
+  eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
+  await page.getByRole('button',{name:'Choose your year',exact:true}).click();
   await visible(heading(page,'Choose your nursing year'),'year picker');
   await layout(page,tag+' picker');
   eq(await page.locator('.year-card').count(),5,'five redesigned year cards');
   eq(await page.locator('.year-card .stage-mark').count(),5,'five decorative year marks');
   eq(await page.locator('nav button').count(),3,'exactly three main tabs');
-  await page.keyboard.press('Tab');
-  eq(await page.evaluate(()=>document.activeElement?.textContent),'Skip to content','keyboard skip link');
-  await page.keyboard.press('Enter');
-  eq(await page.evaluate(()=>document.activeElement?.id),'main','skip link focus');
   const theme0=await page.evaluate(()=>document.documentElement.dataset.theme);
   await page.locator('#theme-switch').click();
   eq(await page.evaluate(()=>document.documentElement.dataset.theme),theme0==='dark'?'light':'dark','theme switch toggles');
@@ -112,7 +115,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Flag question');
   await click(page,standaloneQuestion.question[1][(standaloneQuestion.question[2]+1)%4]);
   await page.reload({waitUntil:'load'});
-  await click(page,'Open SNLE question bank');
+  await click(page,'Open SNLE exam');
   await click(page,'Continue my session');
   await visible(heading(page,standaloneQuestion.question[0]),'resumed at the saved question');
   eq(JSON.stringify(await page.locator('.answer').allTextContents()),JSON.stringify(originalOrder),'saved choice order');
@@ -217,6 +220,7 @@ async function testView(browser,engine,viewport,base){
   eq(await page.locator('html').getAttribute('dir'),'rtl','Arabic language survives reload');
   await page.locator('#language-switch').click();
   eq(await page.locator('html').getAttribute('dir'),'ltr','return to English after reload');
+  await click(page,'Choose your year');
   await click(page,'Change year');
   await click(page,'Year 2 · Clinical foundations');
   await click(page,'Practice');
@@ -280,6 +284,7 @@ async function testView(browser,engine,viewport,base){
   await click(page,'Done · continue');
   await visible(heading(page,"Skin and its protective role"),'next lesson');
   await page.reload({waitUntil:'load'});
+  await click(page,'Choose your year');
   await visible(heading(page,'Small lessons. Real confidence.'),'restore stage');
   eq(await page.evaluate(()=>JSON.parse(localStorage.getItem('nursing-foundation-v1')).done.includes('cells')),true,'saved lesson survives reload');
   await click(page,'Practice');await visible(page.locator('.practice-hero'),'quick quiz banner');await visible(page.locator('.practice-overview'),'practice summary');eq(await page.locator('.practice-activity').count(),3,'three practice activities');await layout(page,tag+' practice home');await click(page,'Review anatomy');

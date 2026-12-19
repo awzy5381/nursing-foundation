@@ -23,6 +23,7 @@ const storage=new Map();
 const ctx=vm.createContext({document:{querySelector:()=>main,querySelectorAll:()=>nav,createElement:t=>new Element(t),getElementById:id=>walk(main).find(n=>n.id===id)},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},window:{confirm:()=>true}});
 for(const file of ['content.js','curriculum.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),ctx,{filename:file});
 const check=expr=>vm.runInContext(expr,ctx);
+check('welcomeSeen=true;render()');
 click('Year 1 · Foundations');
 click('Continue: Cells and tissues');
 assert.equal(check('current'),'cells');
@@ -273,6 +274,7 @@ const fullMain=new Element('main');const fullNav=['learn','practice','progress']
 const full=vm.createContext({document:{querySelector:()=>fullMain,querySelectorAll:()=>fullNav,createElement:t=>new Element(t),getElementById:id=>walk(fullMain).find(n=>n.id===id)},localStorage:{getItem:k=>fullStorage.get(k)||null,setItem:(k,v)=>fullStorage.set(k,v)},window:{confirm:()=>true}});
 for(const file of ['content.js',...Array.from({length:14},(_,i)=>'question-bank/part-'+(i+1)+'.js'),'curriculum.js','app.js'])vm.runInContext(fs.readFileSync(file,'utf8'),full,{filename:file});
 const run=expr=>vm.runInContext(expr,full);
+run('welcomeSeen=true;render()');
 const tap=label=>{const n=walk(fullMain).find(x=>x.tagName==='button'&&x.textContent===label);assert.ok(n,'Missing button '+label);n.click();};
 tap('Year 1 · Foundations');fullNav[1].click();assert.ok(walk(fullMain).some(n=>n.textContent==='SNLE — Saudi Nursing License Exam'));
 run("startQuiz(['nf-1','nf-2'],'imported-bank')");assert.equal(run('importedBank.length'),3380);
